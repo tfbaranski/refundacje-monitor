@@ -43,7 +43,8 @@ jobs:
         run: python analysis/build.py
       - name: Zapis danych
         if: always()
-        run: python scripts/commit_data.py "Dane: przebieg $(date -u +%Y-%m-%dT%H:%MZ)"
+        run: |
+          python scripts/commit_data.py "Dane - przebieg $(date -u +%Y-%m-%dT%H:%MZ)"
   scrape-pl:
     if: github.event_name == 'workflow_dispatch' && github.event.inputs.runner == 'pl'
     runs-on: [self-hosted, pl]
