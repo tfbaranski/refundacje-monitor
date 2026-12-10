@@ -65,7 +65,7 @@ def process_docs(rec, old, year):
         d.setdefault("pierwsze_wykrycie", NOW)
         need_text = text_pages(d) is not None and not d.get("tekst")
         need_arch = archive.enabled() and not d.get("archiwum")
-        if NO_FILES or not (need_text or need_arch or not d.get("sha")):
+        if NO_FILES or not (need_text or need_arch):
             continue
         try:
             b = download(d["url"])
