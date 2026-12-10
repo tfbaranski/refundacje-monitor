@@ -13,77 +13,86 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 178/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/178/AW/178_AW_OTAD.4131.26.2026_Imfinzi_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "d5879f2166dcd2ddbce0c832ce3b2e7e1e05848570a8e7a24cd2e10db7c2f153",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/178/AW_d5879f2166.txt",
    "rozmiar": 1715758,
-   "tekst": "teksty/aotmit/2026/178/AW_d5879f2166.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/178_AW_d5879f21_178_AW_OTAD.4131.26.2026_Imfinzi_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 178/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/178/AW/178_AW_OTAD.4131.26.2026_Imfinzi_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "71863fb28c62febe857ba41333478c5eef4a5df8b296d47f63395baa72cdfd18",
-   "rozmiar": 18155882
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 18155882,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/178_AW_71863fb2_178_AW_OTAD.4131.26.2026_Imfinzi_AKL.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 178/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/178/AW/178_AW_OTAD.4131.26.2026_Imfinzi_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "b992370a31b26b3f406420adc50ddb621bc7370693ca501a2042b957e19bfc55",
-   "rozmiar": 28335824
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 28335824,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/178_AW_b992370a_178_AW_OTAD.4131.26.2026_Imfinzi_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 178/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/178/AW/178_AW_OTAD.4131.26.2026_Imfinzi_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "20eacebea2cedf87feb39fa22f14f3de33f7bd21496c57b5973912fefacebee6",
-   "rozmiar": 17282740
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 17282740,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/178_AW_20eacebe_178_AW_OTAD.4131.26.2026_Imfinzi_BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 178/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/178/AW/178_AW_OTAD.4131.26.2026_Imfinzi_odpowiedz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "3f110b2416587a9b398e28d392b0f157f8d41a66f500f110e49361f547ed4a91",
-   "rozmiar": 2645215
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 2645215,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/178_AW_3f110b24_178_AW_OTAD.4131.26.2026_Imfinzi_odpowiedz.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 178/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/178/AWA/178_AWA_OTAD.4131.26.2026%20Imfinzi%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "21437c4dc92be184debab9b62758e6eed0ba70a2aa0ad5f9319973527183338e",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/178/AWA_21437c4dc9.txt",
    "rozmiar": 935705,
-   "tekst": "teksty/aotmit/2026/178/AWA_21437c4dc9.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/178_AWA_21437c4d_178_AWA_OTAD.4131.26.2026_20Imfinzi_20BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej do zlecenia 178/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/178/UW/178_UW_FORM_%20OTAD.4131.26.2026_Imfinzi.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "7ea654d32cf11363a2b5012437e9e671424d5f367794596b796dbc853d21fa6a",
-   "rozmiar": 44595
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 44595,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/178_UW_7ea654d3_178_UW_FORM__20OTAD.4131.26.2026_Imfinzi.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 175/2026 do zlecenia: 178/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/178/SRP/261102.319.175%20Imfinzi%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "ee82525ee006b0d717ba3b1b61c62762ba5b10a761f3735965c528ba22151c0b",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/178/SRP_ee82525ee0.txt",
    "rozmiar": 532379,
-   "tekst": "teksty/aotmit/2026/178/SRP_ee82525ee0.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/178_SRP_ee82525e_261102.319.175_20Imfinzi_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 181/2026 do zlecenia 178/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/178/REK/2026%2011%2006%20Rekomendacja%20181_2026%20Infinzi%20Biuletyn_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "a226102b9f258736398bfd721c1baf8568d549a66ed59ccf17269c439b6daa9c",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/178/REK_a226102b9f.txt",
    "rozmiar": 603164,
-   "tekst": "teksty/aotmit/2026/178/REK_a226102b9f.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/178_REK_a226102b_2026_2011_2006_20Rekomendacja_20181_2026_20Infinzi_20Biuletyn_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

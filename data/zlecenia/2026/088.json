@@ -10,280 +10,311 @@
    "typ": "RPT",
    "nazwa": "Raport RM mózgu i pnia mózgu bez i ze wzmocnieniem kontrastowym, RM przysadki mózgowej",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/088/RPT/Raport%20RM%20mózgu%20i%20pnia%20mózgu%20bez%20i%20ze%20wzmocnieniem%20kontrastowym,%20RM%20przysadki%20mózgowej%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "3b894c646d9f4b013296360850f3491ca3a48d138cebce7957d6830a07f85253",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/088/RPT_3b894c646d.txt",
    "rozmiar": 1739558,
-   "tekst": "teksty/aotmit/2026/088/RPT_3b894c646d.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/088_RPT_3b894c64_Raport_20RM_20mozgu_20i_20pnia_20mozgu_20bez_20i_20ze_20wzmocnieniem_20kontrastowym_20RM_20przysadki_20mozgowej_20REOPTR.pdf"
   },
   {
    "typ": "RPT",
    "nazwa": "Raport Telemonitoring elektrokardiograficzny długoterminowy ciągły oraz zdarzeniowy",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/088/RPT/Raport%20Telemonitoring%20elektrokardiograficzny%20długoterminowy%20ciągły%20oraz%20zdarzeniowy%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "106f964480da55693b1f4cfcf857439efc782fae533395ca2305b2401d0dbec7",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/088/RPT_106f964480.txt",
    "rozmiar": 1905250,
-   "tekst": "teksty/aotmit/2026/088/RPT_106f964480.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/088_RPT_106f9644_Raport_20Telemonitoring_20elektrokardiograficzny_20dugoterminowy_20ciagy_20oraz_20zdarzeniowy_20REOPTR.pdf"
   },
   {
    "typ": "RPT",
    "nazwa": "Raport RM serca z oceną perfuzji w obciążeniu",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/088/RPT/Raport%20RM%20serca%20z%20oceną%20perfuzji%20w%20obciążeniu%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "bc990ffc019987f976446aa8b60745d262667f130fbbf3447c7df8014ad9f1fd",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/088/RPT_bc990ffc01.txt",
    "rozmiar": 2260149,
-   "tekst": "teksty/aotmit/2026/088/RPT_bc990ffc01.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/088_RPT_bc990ffc_Raport_20RM_20serca_20z_20ocena_20perfuzji_20w_20obciazeniu_20REOPTR.pdf"
   },
   {
    "typ": "RPT",
    "nazwa": "Raport Przeciwciała przeciw dekarboksylazie kwasu glutaminowego (anty-GAD)",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/088/RPT/Raport%20Przeciwciała%20przeciw%20dekarboksylazie%20kwasu%20glutaminowego%20(anty-GAD).pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "7522b4e525b165c527c383da53d6514be83a099ec944aea2ecb5bd8d8aee0532",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/088/RPT_7522b4e525.txt",
    "rozmiar": 852007,
-   "tekst": "teksty/aotmit/2026/088/RPT_7522b4e525.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/088_RPT_7522b4e5_Raport_20Przeciwciaa_20przeciw_20dekarboksylazie_20kwasu_20glutaminowego_20_anty-GAD_.pdf"
   },
   {
    "typ": "RPT",
    "nazwa": "Raport Przeciwciała przeciw beta 2 glikoproteinie IgM i IgG",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/088/RPT/Raport%20Przeciwciała%20przeciw%20beta%202%20glikoproteinie%20IgM%20i%20IgG%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "46d51bc3fe6007a06dd10e3a758a139f02f0cc50e6d1189ea80e2eae667d5365",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/088/RPT_46d51bc3fe.txt",
    "rozmiar": 1060551,
-   "tekst": "teksty/aotmit/2026/088/RPT_46d51bc3fe.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/088_RPT_46d51bc3_Raport_20Przeciwciaa_20przeciw_20beta_202_20glikoproteinie_20IgM_20i_20IgG_20REOPTR.pdf"
   },
   {
    "typ": "RPT",
    "nazwa": "Raport Tomografia komputerowa serca",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/088/RPT/DRiSSOZ.4100.1.2026%20Raport_Tomografia%20komputerowa%20serca_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "6a60384822468cb8cbb881fd7fdf9076df9ba4649e235f2da635f004cd56ae28",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/088/RPT_6a60384822.txt",
    "rozmiar": 888959,
-   "tekst": "teksty/aotmit/2026/088/RPT_6a60384822.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/088_RPT_6a603848_DRiSSOZ.4100.1.2026_20Raport_Tomografia_20komputerowa_20serca_REOPTR.pdf"
   },
   {
    "typ": "RPT",
    "nazwa": "Raport Echokardiografia obciążeniowa–wysiłkowa",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/088/RPT/DRiSSOZ.4100.1.2026%20Raport_Echokardiografia%20obciążeniowa-wysiłkowa_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "fe4abd998bc186e9be2bd8152a0955f8c9e810fa0fe697a3fd868f3125bbcb4f",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/088/RPT_fe4abd998b.txt",
    "rozmiar": 937146,
-   "tekst": "teksty/aotmit/2026/088/RPT_fe4abd998b.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/088_RPT_fe4abd99_DRiSSOZ.4100.1.2026_20Raport_Echokardiografia_20obciazeniowa-wysikowa_REOPTR.pdf"
   },
   {
    "typ": "RPT",
    "nazwa": "Raport Poligrafia",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/088/RPT/Raport%20Poligrafia.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "2628c045618e89df413651fa78c4284ffbd0593c1a7846cb4736dc26a3a241dc",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/088/RPT_2628c04561.txt",
    "rozmiar": 568675,
-   "tekst": "teksty/aotmit/2026/088/RPT_2628c04561.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/088_RPT_2628c045_Raport_20Poligrafia.pdf"
   },
   {
    "typ": "RPT",
    "nazwa": "Raport Ergospirometria, Sześciominutowy test marszu",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/088/RPT/Raport%20Ergospirometria,%20Sześciominutowy%20test%20marszu.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "4f02424ea3cecc38eb695262e71fc06a0f99b1ca647f9509af8838b8747b9f46",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/088/RPT_4f02424ea3.txt",
    "rozmiar": 521355,
-   "tekst": "teksty/aotmit/2026/088/RPT_4f02424ea3.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/088_RPT_4f02424e_Raport_20Ergospirometria_20Szesciominutowy_20test_20marszu.pdf"
   },
   {
    "typ": "RPT",
    "nazwa": "Raport Wielodniowe monitorowanie czynności serca metodą Holtera (analogowego lub cyfrowego).",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/088/RPT/DRiSSOZ.4100.1.2026%20Raport%20Holter%20wielodniowy_do%20zabezpieczenia_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "a21af5ea67e400a6ac8c8a35d9fda19e299536cf466d79847a524408d110883a",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/088/RPT_a21af5ea67.txt",
    "rozmiar": 1431228,
-   "tekst": "teksty/aotmit/2026/088/RPT_a21af5ea67.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/088_RPT_a21af5ea_DRiSSOZ.4100.1.2026_20Raport_20Holter_20wielodniowy_do_20zabezpieczenia_REOPTR.pdf"
   },
   {
    "typ": "RPT",
    "nazwa": "Raport Diagnostyka kardiologiczna amyloidozy serca AL",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/088/RPT/DRiSSOZ.4100.1.2026%20Raport%20-%20Diagnostyka%20amyloidozy_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "af2fb3fa6fd0dbfc5bea7cf975c4944d13d1bd7e0ec913ba9150ab8e4c71f2ef",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/088/RPT_af2fb3fa6f.txt",
    "rozmiar": 718424,
-   "tekst": "teksty/aotmit/2026/088/RPT_af2fb3fa6f.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/088_RPT_af2fb3fa_DRiSSOZ.4100.1.2026_20Raport_20-_20Diagnostyka_20amyloidozy_REOPTR.pdf"
   },
   {
    "typ": "RPT",
    "nazwa": "Raport RM serca dla pacjenta z urządzeniem wszczepialnym",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/088/RPT/Raport%20RM%20serca%20dla%20pacjenta%20z%20urządzeniem%20wszczepialnym%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "69faa09664739d1844a63b352ceb210615ebdbf5a2560c20098d2056b75ebce6",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/088/RPT_69faa09664.txt",
    "rozmiar": 1680662,
-   "tekst": "teksty/aotmit/2026/088/RPT_69faa09664.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/088_RPT_69faa096_Raport_20RM_20serca_20dla_20pacjenta_20z_20urzadzeniem_20wszczepialnym_20REOPTR.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 104/2026 do zlecenia: 88/2026 - Przeciwciała przeciw dekarboksylazie kwasu glutaminowego (anty-GAD)",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/088/SRP/260727.208.104%20Przeciwciała%20dekarboksylaza%20kwas%20glutaminowy%20artykuł%2031h%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "57571c29653cb07a3b521dcabdadc3aacc7383623f90f4fa6595c12ea37057b4",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/088/SRP_57571c2965.txt",
    "rozmiar": 366187,
-   "tekst": "teksty/aotmit/2026/088/SRP_57571c2965.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/088_SRP_57571c29_260727.208.104_20Przeciwciaa_20dekarboksylaza_20kwas_20glutaminowy_20artyku_2031h_20zacz.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 103/2026 do zlecenia: 88/2026 - Przeciwciała przeciw beta 2 glikoproteinie IgM i IgG",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/088/SRP/260727.207.103%20Przeciwciała%20beta%202%20glikoproteina%20artykuł%2031c%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "d73d21bb701962d916f5266af15c5265e004c01c7c4cbfb53b24dec2add2cca7",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/088/SRP_d73d21bb70.txt",
    "rozmiar": 389794,
-   "tekst": "teksty/aotmit/2026/088/SRP_d73d21bb70.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/088_SRP_d73d21bb_260727.207.103_20Przeciwciaa_20beta_202_20glikoproteina_20artyku_2031c_20zacz.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 102/2026 do zlecenia: 88/2026 - Poligrafa",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/088/SRP/260727.206.102%20Poligrafia%20ambulatoryjna%20artykuł%2031c%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "4de4f08690594153f76c503e05735d5fb8f66358931dc332f90512cf898652a3",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/088/SRP_4de4f08690.txt",
    "rozmiar": 389248,
-   "tekst": "teksty/aotmit/2026/088/SRP_4de4f08690.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/088_SRP_4de4f086_260727.206.102_20Poligrafia_20ambulatoryjna_20artyku_2031c_20zacz.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 101/2026 do zlecenia: 88/2026 - RM serca pacjentów z urządzeniem wszczepialnym",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/088/SRP/260727.205.101%20Rezonans%20serca%20nadzór%20kardiologiczny%20artykuł%2031c%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "140c1d312d6dd4641b43a4de56921de68ab74c217d808aa8decb571c4321822e",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/088/SRP_140c1d312d.txt",
    "rozmiar": 385028,
-   "tekst": "teksty/aotmit/2026/088/SRP_140c1d312d.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/088_SRP_140c1d31_260727.205.101_20Rezonans_20serca_20nadzor_20kardiologiczny_20artyku_2031c_20zacz.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 100/2026 do zlecenia: 88/2026 - RM serca z oceną perfuzji w obciążeniu",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/088/SRP/260727.204.100%20Rezonans%20serca%20artykuł%2031c%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "b6ef504e94ea8014d9360f7f4505a0e913fbbbc5d50685fa150b6f3701154070",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/088/SRP_b6ef504e94.txt",
    "rozmiar": 386574,
-   "tekst": "teksty/aotmit/2026/088/SRP_b6ef504e94.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/088_SRP_b6ef504e_260727.204.100_20Rezonans_20serca_20artyku_2031c_20zacz.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 99/2026 do zlecenia: 88/2026 - RM mózgu, pnia mózgu i przysadki",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/088/SRP/260727.203.99%20Rezonans%20mózgu%20i%20przysadki%20artykuł%2031c%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "f94d7e990c34f9b99262aaed5af36d7eae47d4479d59cd4b20127d77943410a5",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/088/SRP_f94d7e990c.txt",
    "rozmiar": 373505,
-   "tekst": "teksty/aotmit/2026/088/SRP_f94d7e990c.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/088_SRP_f94d7e99_260727.203.99_20Rezonans_20mozgu_20i_20przysadki_20artyku_2031c_20zacz.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 95/2026 do zlecenia: 88/2026 - Telemonitoring elektrokardiograficzny długoterminowy ciągły oraz zdarzeniowy",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/088/SRP/260720.196.95.%20Telemonitoring%20artykuł%2031c%20zacz_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "6a0042faa5bbc95bf081ab07810b02e9aabe833ff30c3f63bacb1fd6fc304c9d",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/088/SRP_6a0042faa5.txt",
    "rozmiar": 375534,
-   "tekst": "teksty/aotmit/2026/088/SRP_6a0042faa5.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/088_SRP_6a0042fa_260720.196.95._20Telemonitoring_20artyku_2031c_20zacz_REOPTR.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 94/2026 do zlecenia: 88/2026 - Wielodniowe monitorowanie czynności serca metodą Holtera",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/088/SRP/260720.195.94%20Holter%20artykuł%2031c%20zacz_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "13cbedc468d3fcb14d53a11f87b9bda4af66e1e429d61ec671bd68d33eecab27",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/088/SRP_13cbedc468.txt",
    "rozmiar": 376456,
-   "tekst": "teksty/aotmit/2026/088/SRP_13cbedc468.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/088_SRP_13cbedc4_260720.195.94_20Holter_20artyku_2031c_20zacz_REOPTR.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 90/2026 do zlecenia: 88/2026 - Diagnostyka kardiologiczna amyloidozy serca AL",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/088/SRP/260713.188.90%20Amyloidoza%20artykuł%2031c%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "8d4c3e6e9f617e61a4ebb5e3224862876fc77489148143324d3cf24de0dcab97",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/088/SRP_8d4c3e6e9f.txt",
    "rozmiar": 373950,
-   "tekst": "teksty/aotmit/2026/088/SRP_8d4c3e6e9f.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/088_SRP_8d4c3e6e_260713.188.90_20Amyloidoza_20artyku_2031c_20zacz.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 88/2026 do zlecenia: 88/2026 - Tomografia komputerowa serca",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/088/SRP/260713.186.88%20Tomografia%20serca%20artykuł%2031c%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "562d1a17ea59aaeb6388f8e95be8ebe423672290f63a4a917a07b50e3b55af35",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/088/SRP_562d1a17ea.txt",
    "rozmiar": 369109,
-   "tekst": "teksty/aotmit/2026/088/SRP_562d1a17ea.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/088_SRP_562d1a17_260713.186.88_20Tomografia_20serca_20artyku_2031c_20zacz.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 88/2026 do zlecenia: 88/2026 - Echokardiografia obciążeniowa – wysiłkowa",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/088/SRP/260713.185.87%20Echokardiografia%20artykuł%2031c%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "28f78b118cb96d3fe8d8dec4b6b8804cdb8582f79af3618a30659ec380421bd8",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/088/SRP_28f78b118c.txt",
    "rozmiar": 413906,
-   "tekst": "teksty/aotmit/2026/088/SRP_28f78b118c.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/088_SRP_28f78b11_260713.185.87_20Echokardiografia_20artyku_2031c_20zacz.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja 110 2026 Przeciwciała przeciw dekarboksylazie kwasu glutaminowego",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/088/REK/Rekomendacja%20110%202026%20Przeciwciała%20przeciw%20dekarboksylazie%20kwasu%20glutaminowego.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "268fac26f1ffe0b0ab866481b5ab24e19665aeabb6522cb87d7e314f4a03b253",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/088/REK_268fac26f1.txt",
    "rozmiar": 162995,
-   "tekst": "teksty/aotmit/2026/088/REK_268fac26f1.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/088_REK_268fac26_Rekomendacja_20110_202026_20Przeciwciaa_20przeciw_20dekarboksylazie_20kwasu_20glutaminowego.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja 109 2026 Oznaczenie przeciwciał przeciw beta 2‑glikoproteinie I",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/088/REK/Rekomendacja%20109%202026%20Oznaczenie%20przeciwciał%20przeciw%20beta%202‑glikoproteinie%20I.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "9124620abf8ebc7903c64aa9d33bf89f30a166d0368696c5010946f7ee7882a2",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/088/REK_9124620abf.txt",
    "rozmiar": 165046,
-   "tekst": "teksty/aotmit/2026/088/REK_9124620abf.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/088_REK_9124620a_Rekomendacja_20109_202026_20Oznaczenie_20przeciwcia_20przeciw_20beta_202glikoproteinie_20I.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja 108 2026 Poligrafia krążeniowo oddechowa.pdf",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/088/REK/Rekomendacja%20108%202026%20Poligrafia%20krążeniowo%20oddechowa.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "75d712ab95ac8dc7cd7b65ce1117a3ebf804344080642689ccbb9cd4568e61e1",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/088/REK_75d712ab95.txt",
    "rozmiar": 176667,
-   "tekst": "teksty/aotmit/2026/088/REK_75d712ab95.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/088_REK_75d712ab_Rekomendacja_20108_202026_20Poligrafia_20krazeniowo_20oddechowa.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja 107 2026 Rezonans serca z urządzeniem wszczepialnym",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/088/REK/Rekomendacja%20107%202026%20Rezonans%20serca%20z%20urządzeniem%20wszczepialnym.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "1bb771391f4d873b8ebd06ab89d2e219dc29dc277b66a3bf1f4157a137da3e2b",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/088/REK_1bb771391f.txt",
    "rozmiar": 162490,
-   "tekst": "teksty/aotmit/2026/088/REK_1bb771391f.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/088_REK_1bb77139_Rekomendacja_20107_202026_20Rezonans_20serca_20z_20urzadzeniem_20wszczepialnym.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja 106 2026 Rezonans magnetyczny serca z oceną perfuzji w obciążeniu",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/088/REK/Rekomendacja%20106%202026%20Rezonans%20magnetyczny%20serca%20z%20oceną%20perfuzji%20w%20obciążeniu.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "5335ca7335cde41bf8d5f05cc036d16dcbd9e86b34aa34cb5390123b40851fc0",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/088/REK_5335ca7335.txt",
    "rozmiar": 182600,
-   "tekst": "teksty/aotmit/2026/088/REK_5335ca7335.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/088_REK_5335ca73_Rekomendacja_20106_202026_20Rezonans_20magnetyczny_20serca_20z_20ocena_20perfuzji_20w_20obciazeniu.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja 105 2026 Rezonans magnetyczny mózgu, pnia mózgu i przysadki",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/088/REK/Rekomendacja%20105%202026%20Rezonans%20magnetyczny%20mózgu,%20pnia%20mózgu%20i%20przysadki.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "4a32aa7d8fdde34ce9866dff68bfcd39773317a44fdaa51922ff9c71bc0271d5",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/088/REK_4a32aa7d8f.txt",
    "rozmiar": 170691,
-   "tekst": "teksty/aotmit/2026/088/REK_4a32aa7d8f.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/088_REK_4a32aa7d_Rekomendacja_20105_202026_20Rezonans_20magnetyczny_20mozgu_20pnia_20mozgu_20i_20przysadki.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja 101 2026 Telemonitoring elektrokardiograficzny",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/088/REK/Rekomendacja%20101%202026%20Telemonitoring%20elektrokardiograficzny.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "727c41918402959ccf8adeab97ef05fb8e8489c3aa780579a281cee0ecae76c6",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/088/REK_727c419184.txt",
    "rozmiar": 179803,
-   "tekst": "teksty/aotmit/2026/088/REK_727c419184.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/088_REK_727c4191_Rekomendacja_20101_202026_20Telemonitoring_20elektrokardiograficzny.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja 100 2026 Wielodniowe monitorowanie czynności serca",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/088/REK/Rekomendacja%20100%202026%20Wielodniowe%20monitorowanie%20czynności%20serca.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "5f99bdd6e9d09ba6d3639218cc8e1267ab988bf0d9a93e3fb7a449f7915e6a72",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/088/REK_5f99bdd6e9.txt",
    "rozmiar": 161763,
-   "tekst": "teksty/aotmit/2026/088/REK_5f99bdd6e9.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/088_REK_5f99bdd6_Rekomendacja_20100_202026_20Wielodniowe_20monitorowanie_20czynnosci_20serca.pdf"
   },
   {
    "typ": "REK",
@@ -295,28 +326,31 @@
    "typ": "REK",
    "nazwa": "Rekomendacja 95 2026 Tomografia komputerowa serca",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/088/REK/Rekomendacja%2095%202026%20Tomografia%20komputerowa%20serca.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "99214263c6294e6fcd8653806de60526ac1cf8e1317edd3fb4c85cf77a95b991",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/088/REK_99214263c6.txt",
    "rozmiar": 167183,
-   "tekst": "teksty/aotmit/2026/088/REK_99214263c6.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/088_REK_99214263_Rekomendacja_2095_202026_20Tomografia_20komputerowa_20serca.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja 94 2026 Echokardiografia",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/088/REK/Rekomendacja%2094%202026%20Echokardiografia.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "220143d78806398df525355ab582b033c793fd94e2c5e5021e942d6cb393d225",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/088/REK_220143d788.txt",
    "rozmiar": 161375,
-   "tekst": "teksty/aotmit/2026/088/REK_220143d788.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/088_REK_220143d7_Rekomendacja_2094_202026_20Echokardiografia.pdf"
   },
   {
    "typ": "OPZ",
    "nazwa": "OPINIA 50 2026 w sprawie 6 minutowego testu marszu oraz ergospirometrii",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/088/OPZ/OPINIA%2050%202026%20w%20sprawie%206%20minutowego%20testu%20marszu%20oraz%20ergospirometrii.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "22747f15a6c9108b16707b8b052f501ca71cd9c332b430ff8c6a796b4229e2c0",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/088/OPZ_22747f15a6.txt",
    "rozmiar": 166745,
-   "tekst": "teksty/aotmit/2026/088/OPZ_22747f15a6.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/088_OPZ_22747f15_OPINIA_2050_202026_20w_20sprawie_206_20minutowego_20testu_20marszu_20oraz_20ergospirometrii.pdf"
   }
  ],
  "zglaszajacy": [],

@@ -13,59 +13,66 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 179/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/179/AW/179_AW_OTOW.4131.12.2026_Keytruda_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "1bb844cced3f435e4202ba44d6f0fcbd707d880944598b9de7f014b55b5681ab",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/179/AW_1bb844cced.txt",
    "rozmiar": 7694898,
-   "tekst": "teksty/aotmit/2026/179/AW_1bb844cced.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/179_AW_1bb844cc_179_AW_OTOW.4131.12.2026_Keytruda_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 179/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/179/AW/179_AW_OTOW.4131.12.2026_Keytruda_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "2e30a9e62422c92fb5d4c8a0397909abdc3bff64f8aadb4e13c726248fb28159",
-   "rozmiar": 6412473
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 6412473,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/179_AW_2e30a9e6_179_AW_OTOW.4131.12.2026_Keytruda_AKL.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 179/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/179/AW/179_AW_OTOW.4131.12.2026_Keytruda_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "aeeebc4e140e920f72497c42e0ddac3856f548e663485a1ba0a1f4fb8f304508",
-   "rozmiar": 6709344
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 6709344,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/179_AW_aeeebc4e_179_AW_OTOW.4131.12.2026_Keytruda_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 179/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/179/AW/179_AW_OTOW.4131.12.2026_Keytruda_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "befc0b54de5d493780cf44de55f24e20a0377f97eb1c7e557efce73be618b10d",
-   "rozmiar": 5421277
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 5421277,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/179_AW_befc0b54_179_AW_OTOW.4131.12.2026_Keytruda_BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 179/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/179/AW/179_AW_OTOW.4131.12.2026_Keytruda_Aneks.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "3a939c48633baa1c886a8eb1959f3b7fd9faaf4d63b9b4275803ed041d098f9d",
-   "rozmiar": 1245442
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 1245442,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/179_AW_3a939c48_179_AW_OTOW.4131.12.2026_Keytruda_Aneks.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 179/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/179/AWA/179_AWA_OTOW.4131.12.2026_Keytruda_BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "b6ebfebfcbc6a1ee7dd53ed6d2d256c7af32842b80f04d6074ae61ac1997085b",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/179/AWA_b6ebfebfcb.txt",
    "rozmiar": 1336548,
-   "tekst": "teksty/aotmit/2026/179/AWA_b6ebfebfcb.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/179_AWA_b6ebfebf_179_AWA_OTOW.4131.12.2026_Keytruda_BIP.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej do zlecenia 179/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/179/UW/179_UW_FORM_OTOW.4131.12.2026_Keytruda.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "b55ffc2328c7a814bba3fda6ed6a4d3472b8306d539c34944038e538333355af",
-   "rozmiar": 44498
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 44498,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/179_UW_b55ffc23_179_UW_FORM_OTOW.4131.12.2026_Keytruda.docx"
   }
  ],
  "zglaszajacy": [

@@ -14,76 +14,85 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 12/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/012/AW/12_Zilbrysq_DOWM.4131.3.2026_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "66431cde8698895958bfeb2a6642eb862baea1559a02b214dd23f30db11265e6",
-   "rozmiar": 19234373
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 19234373,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/012_AW_66431cde_12_Zilbrysq_DOWM.4131.3.2026_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 12/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/012/AW/12_Zilbrysq_DOWM.4131.3.2026_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "80a233bd9c3c90fc24048a2930b4736cc3c1c9489f68e60a37501a5ba78a3165",
-   "rozmiar": 16028364
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 16028364,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/012_AW_80a233bd_12_Zilbrysq_DOWM.4131.3.2026_AKL.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 12/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/012/AW/12_Zilbrysq_DOWM.4131.3.2026_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "c1dd3a67ef765110de0d08b69769706011877b24a5e49e274f47592ebbe9e001",
-   "rozmiar": 10413745
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 10413745,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/012_AW_c1dd3a67_12_Zilbrysq_DOWM.4131.3.2026_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 12/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/012/AW/12_Zilbrysq_DOWM.4131.3.2026_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "769fd438977b70212df279fa0ed872ca3053e3636384ff4c58c8511e712ea2d7",
-   "rozmiar": 7346830
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 7346830,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/012_AW_769fd438_12_Zilbrysq_DOWM.4131.3.2026_BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 12/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/012/AW/12_Zilbrysq_DOWM.4131.3.2026_odp_wym_min.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "fa93abd2923d074a128082cef99274236d56bbb1678bbaae66dde781976554e9",
-   "rozmiar": 11095363
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 11095363,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/012_AW_fa93abd2_12_Zilbrysq_DOWM.4131.3.2026_odp_wym_min.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 12/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/012/AWA/12_Zilbrysq_DOWM.4131.3.2026_AWA_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "f30029bdeea423484c86e1ee71dab31af3b4b35145cac2c9b3f629e04c68ac5e",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/012/AWA_f30029bdee.txt",
    "rozmiar": 1568301,
-   "tekst": "teksty/aotmit/2026/012/AWA_f30029bdee.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/012_AWA_f30029bd_12_Zilbrysq_DOWM.4131.3.2026_AWA_BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 12/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/012/UW/12%20formularz%20uwag%20DOWM.4131.3.2026%20Zilbrysq.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "1cf1ec2a76a0ea026bd5d1ed62b1b0f1ca394b7824ac2bf96bd1028ed09f5ae7",
-   "rozmiar": 44236
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 44236,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/012_UW_1cf1ec2a_12_20formularz_20uwag_20DOWM.4131.3.2026_20Zilbrysq.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 69/2026 do zlecenia: 12/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/012/SRP/260525.154.69%20Zilbrysq%20artykuł%2035%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "f539e3538460aa2614ac3a03007b0a57dc563c76398511a42c969ff30144f0dc",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/012/SRP_f539e35384.txt",
    "rozmiar": 402933,
-   "tekst": "teksty/aotmit/2026/012/SRP_f539e35384.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/012_SRP_f539e353_260525.154.69_20Zilbrysq_20artyku_2035_20zacz.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 74/2026 do zlecenia MZ nr 12/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/012/REK/2026%2005%2028%20Rekomendacja%2074_2026%20Zilbrysq%20Biuletyn_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "8cac5fe405078f1174e995d2e7092e2b2f4758a03bd2429ab6e53a5166fa6c78",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/012/REK_8cac5fe405.txt",
    "rozmiar": 524522,
-   "tekst": "teksty/aotmit/2026/012/REK_8cac5fe405.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/012_REK_8cac5fe4_2026_2005_2028_20Rekomendacja_2074_2026_20Zilbrysq_20Biuletyn_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

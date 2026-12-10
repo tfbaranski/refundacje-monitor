@@ -12,19 +12,21 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/094/RPT/Materiały%20analityczne%20zmiany%20w%20programie%20lekowym%20B.10%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "add7a5fe659d1d92057b9dbb338c7953b35f244a8525b1c4e9de839e14ca635a",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/094/RPT_add7a5fe65.txt",
    "rozmiar": 3538188,
-   "tekst": "teksty/aotmit/2026/094/RPT_add7a5fe65.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/094_RPT_add7a5fe_Materiay_20analityczne_20zmiany_20w_20programie_20lekowym_20B.10_20BIP_REOPTR.pdf"
   },
   {
    "typ": "OPZ",
    "nazwa": "Opinia nr 40/2026 do zlecenia MZ nr 94/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/094/OPZ/2026%2006%2003%20Opinia%2040_2026%20zmiany%20B10%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "4560d7f3d785aff153f71d413a43e2a0f49c8639c1dacd45d8d398376dbdf0d1",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/094/OPZ_4560d7f3d7.txt",
    "rozmiar": 257749,
-   "tekst": "teksty/aotmit/2026/094/OPZ_4560d7f3d7.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/094_OPZ_4560d7f3_2026_2006_2003_20Opinia_2040_2026_20zmiany_20B10_20BIP_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [],

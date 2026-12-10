@@ -12,28 +12,31 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/112/RPT/DOWM.414.3.2026%20Mytelase.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "ee9e71c793c15776d783659e541cacc08d8b79dc121cfd92a038ddd0ead7e3c1",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/112/RPT_ee9e71c793.txt",
    "rozmiar": 890220,
-   "tekst": "teksty/aotmit/2026/112/RPT_ee9e71c793.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/112_RPT_ee9e71c7_DOWM.414.3.2026_20Mytelase.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 143/2026 do zlecenia: 112/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/112/SRP/260928.281.143%20Mytelase%20artykuł%2039%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "18864c03a0ad84456c716fce44aae11cf192c08f0e8aae7b19ef72c216806e5f",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/112/SRP_18864c03a0.txt",
    "rozmiar": 369155,
-   "tekst": "teksty/aotmit/2026/112/SRP_18864c03a0.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/112_SRP_18864c03_260928.281.143_20Mytelase_20artyku_2039_20zacz.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 149/2026 do zlecenia MZ nr 112/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/112/REK/2026%2010%2001%20Rekomendacja%20149_2026%20Mytelase_Biuletyn.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "3320ff4c2915a9f248bf275264c559b3d6d08d9f2365effbd5b0be302e3d83ce",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/112/REK_3320ff4c29.txt",
    "rozmiar": 631110,
-   "tekst": "teksty/aotmit/2026/112/REK_3320ff4c29.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/112_REK_3320ff4c_2026_2010_2001_20Rekomendacja_20149_2026_20Mytelase_Biuletyn.pdf"
   }
  ],
  "zglaszajacy": [],

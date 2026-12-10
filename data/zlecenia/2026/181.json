@@ -13,59 +13,66 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 181/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/181/AW/181_AW_OTAP.4131.12.2026_Libtayo_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "9f45926200554269a9225dc46f8674504435e163c1c6458450c85ba0c5ed99ac",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/181/AW_9f45926200.txt",
    "rozmiar": 8500275,
-   "tekst": "teksty/aotmit/2026/181/AW_9f45926200.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/181_AW_9f459262_181_AW_OTAP.4131.12.2026_Libtayo_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 181/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/181/AW/181_AW_OTAP.4131.12.2026_Libtayo_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "280dc96655b00aa3b13e8513e57db7f748fddcf9888224bf37c6818f693865a0",
-   "rozmiar": 11614495
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 11614495,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/181_AW_280dc966_181_AW_OTAP.4131.12.2026_Libtayo_AKL.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 181/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/181/AW/181_AW_OTAP.4131.12.2026_Libtayo_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "f41232aa82dc627c7919c3246f7508b2ebca0ff0c4e018321a95a0e12498d7ac",
-   "rozmiar": 13744979
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 13744979,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/181_AW_f41232aa_181_AW_OTAP.4131.12.2026_Libtayo_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 181/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/181/AW/181_AW_OTAP.4131.12.2026_Libtayo_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "d9a76647e6d3018e92d8db4a732d411b8404098e0fe8a2a14923ecf41118e89b",
-   "rozmiar": 5230826
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 5230826,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/181_AW_d9a76647_181_AW_OTAP.4131.12.2026_Libtayo_BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 181/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/181/AW/181_AW_OTAP.4131.12.2026_Libtayo_ODP.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "73f114b64cd0dead760d00ae020f657c59d5ccd2a5fc725a18fd234c1ee9f3e4",
-   "rozmiar": 164043
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 164043,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/181_AW_73f114b6_181_AW_OTAP.4131.12.2026_Libtayo_ODP.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 181/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/181/AWA/OTAP.4131.12.2026%20Libtayo_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "6ff389da3c32a5b2edb0cd16fa83f2c643aa6df209315a4ba2f77c9fca20da00",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/181/AWA_6ff389da3c.txt",
    "rozmiar": 800400,
-   "tekst": "teksty/aotmit/2026/181/AWA_6ff389da3c.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/181_AWA_6ff389da_OTAP.4131.12.2026_20Libtayo_BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 181/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/181/UW/181_formularz%20uwag_Libtayo_OTAP.4131.12.2026.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "b6f43447bfc2e30dff80f0237d81f9d2d4a47ac1a6d00f102baa3d76e8ee56d9",
-   "rozmiar": 44348
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 44348,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/181_UW_b6f43447_181_formularz_20uwag_Libtayo_OTAP.4131.12.2026.docx"
   }
  ],
  "zglaszajacy": [],

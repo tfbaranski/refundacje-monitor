@@ -12,19 +12,21 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/075/RPT/DOWM.414.4.2026_Plenadren.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "db6bddf3b1c2d4dd0bd969090aafa0cdf953f5c51ce23bcd1ad5b23bdaa11c7d",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/075/RPT_db6bddf3b1.txt",
    "rozmiar": 1000380,
-   "tekst": "teksty/aotmit/2026/075/RPT_db6bddf3b1.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/075_RPT_db6bddf3_DOWM.414.4.2026_Plenadren.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 185/2026 do zlecenia: 75/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/075/SRP/261130.334.185%20Plenadren%20artykuł%2039%20zacz%20.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "039f2a45ab0c0bd01744345377bc30c545cb173a06801f6e18ac30616309d57a",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/075/SRP_039f2a45ab.txt",
    "rozmiar": 378308,
-   "tekst": "teksty/aotmit/2026/075/SRP_039f2a45ab.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/075_SRP_039f2a45_261130.334.185_20Plenadren_20artyku_2039_20zacz_20.pdf"
   }
  ],
  "zglaszajacy": [],

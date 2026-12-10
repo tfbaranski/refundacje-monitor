@@ -13,76 +13,85 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 85/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/085/AW/85_AW_OTOW.4130.8.2026_Metopirone_APD_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "9b4878daada594bd34c0ea07ac6b171eaabc0bcf3743f5feb01f41cfb5942de0",
-   "rozmiar": 4161677
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 4161677,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/085_AW_9b4878da_85_AW_OTOW.4130.8.2026_Metopirone_APD_REOPTR.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 85/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/085/AW/85_AW_OTOW.4130.8.2026_Metopirone_AKL_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "0a7e5fbd9a5c7827e0aca6d59aec0c8ba46f41d8fd45ed60af25ae3d71183f8c",
-   "rozmiar": 7198406
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 7198406,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/085_AW_0a7e5fbd_85_AW_OTOW.4130.8.2026_Metopirone_AKL_REOPTR.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 85/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/085/AW/85_AW_OTOW.4130.8.2026_Metopirone_AE_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "2408f0cee54bed58e3de03cd6ca982bcef800ecb1fd6e49f60e198d89e8a7f73",
-   "rozmiar": 4090940
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 4090940,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/085_AW_2408f0ce_85_AW_OTOW.4130.8.2026_Metopirone_AE_REOPTR.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 85/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/085/AW/85_AW_OTOW.4130.8.2026_Metopirone_BIA_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "2d377ac87b5027fffff956cffbce74dab5d5e3ba104641dcc351fe885e53c3dc",
-   "rozmiar": 1886015
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 1886015,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/085_AW_2d377ac8_85_AW_OTOW.4130.8.2026_Metopirone_BIA_REOPTR.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 85/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/085/AW/85_AW_OTOW.4130.8.2026_Metopirone_odp_wym_min_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "65503942f0d7d7f12c5cae16a787763e50d2cfd623c8d422ebd1b1621b52b98b",
-   "rozmiar": 758582
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 758582,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/085_AW_65503942_85_AW_OTOW.4130.8.2026_Metopirone_odp_wym_min_REOPTR.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 85/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/085/AWA/85_AWA_Metopirone_OTOW.4130.8.2026_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "f678930f3514207161cfd8c742f1a5bed84c04717a3e5f7f9d3f0dc62d052c3c",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/085/AWA_f678930f35.txt",
    "rozmiar": 1303676,
-   "tekst": "teksty/aotmit/2026/085/AWA_f678930f35.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/085_AWA_f678930f_85_AWA_Metopirone_OTOW.4130.8.2026_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 85/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/085/UW/85_UW_FORM_OTOW.4130.8.2026_Metopirone.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "8cadf8648501beeb917ade823d076be9a1c4ec4771a33472e64457d03e25b452",
-   "rozmiar": 42084
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 42084,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/085_UW_8cadf864_85_UW_FORM_OTOW.4130.8.2026_Metopirone.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 153/2026 do zlecenia: 85/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/085/SRP/20261019.295.153%20Metopirone%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "b4ff4f115d437fdda8ca0a1fc1727d53af421a3e8bda641b245b326612d3d6bf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/085/SRP_b4ff4f115d.txt",
    "rozmiar": 542033,
-   "tekst": "teksty/aotmit/2026/085/SRP_b4ff4f115d.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/085_SRP_b4ff4f11_20261019.295.153_20Metopirone_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 159/2026 do zlecenia 85/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/085/REK/2026%2010%2023%20Rekomendacja%20159_2026%20Metopirone%20Biuletyn_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "1605462b9e967481501770add0d8c94e0711f573ea8aa5c270655bdc25577d9e",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/085/REK_1605462b9e.txt",
    "rozmiar": 639406,
-   "tekst": "teksty/aotmit/2026/085/REK_1605462b9e.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/085_REK_1605462b_2026_2010_2023_20Rekomendacja_20159_2026_20Metopirone_20Biuletyn_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

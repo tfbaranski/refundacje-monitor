@@ -11,19 +11,21 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/153/RPT/Raport_Syrolimus_off-label_BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "41c42454ec1be21057dd442367fd8ca9dab6278e9432f9ac09ace00a0eefef26",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/153/RPT_41c42454ec.txt",
    "rozmiar": 428747,
-   "tekst": "teksty/aotmit/2026/153/RPT_41c42454ec.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/153_RPT_41c42454_Raport_Syrolimus_off-label_BIP.pdf"
   },
   {
    "typ": "ORP",
    "nazwa": "ORP 133/2026 do zlecenia: 153/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/153/ORP/260914.271.133%20Sirolimusum%20artykuł%2040%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "8d2f9fb84bee0c4fa74d835266ddc144412e875d4bdeb6bb3972c6acd56fb9ff",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/153/ORP_8d2f9fb84b.txt",
    "rozmiar": 389198,
-   "tekst": "teksty/aotmit/2026/153/ORP_8d2f9fb84b.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/153_ORP_8d2f9fb8_260914.271.133_20Sirolimusum_20artyku_2040_20zacz.pdf"
   }
  ],
  "zglaszajacy": [],

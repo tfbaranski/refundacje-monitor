@@ -13,77 +13,86 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 171/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/171/AW/171_AW_OTLI.4313.6.2026_Tibsovo_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "d7c03e3eb573c5fa86ed437f6709933b99ffb178ffabd993648f5d8558f793d9",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/171/AW_d7c03e3eb5.txt",
    "rozmiar": 4303007,
-   "tekst": "teksty/aotmit/2026/171/AW_d7c03e3eb5.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/171_AW_d7c03e3e_171_AW_OTLI.4313.6.2026_Tibsovo_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 171/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/171/AW/171_AW_OTLI.4313.6.2026_Tibsovo_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "59be41b2c7d722c63199f0b0db963a4e83da9155635ea5b3203b483c9bbe61d0",
-   "rozmiar": 10386577
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 10386577,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/171_AW_59be41b2_171_AW_OTLI.4313.6.2026_Tibsovo_AKL.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 171/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/171/AW/171_AW_OTLI.4313.6.2026_Tibsovo_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "638745d0032df12f8b6dc1305520b822eebe7a893a8126a04d6a06c3f7027dd6",
-   "rozmiar": 6522410
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 6522410,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/171_AW_638745d0_171_AW_OTLI.4313.6.2026_Tibsovo_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 171/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/171/AW/171_AW_OTLI.4313.6.2026_Tibsovo_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "0411a8661fd03e0a1f066c7058f93912915bce0d5a496f812b4408ee77004ae6",
-   "rozmiar": 4850164
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 4850164,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/171_AW_0411a866_171_AW_OTLI.4313.6.2026_Tibsovo_BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Odpowiedź do zlecenia 171/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/171/AW/171_AW_OTLI.4131.6.2026_Tibsovo_odp_wym_min.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "fbf01e351fba986373c052d149b0cd3c124a9420fb8b0fc6fc852f6bf9adc292",
-   "rozmiar": 874754
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 874754,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/171_AW_fbf01e35_171_AW_OTLI.4131.6.2026_Tibsovo_odp_wym_min.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 171/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/171/AWA/171_AWA_OTLI.4131.6.2026_Tibsovo_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "8e71d6e122eac77c675275f2d5445135498afd9e7d3f4f1ac4750720fcd458ca",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/171/AWA_8e71d6e122.txt",
    "rozmiar": 1031503,
-   "tekst": "teksty/aotmit/2026/171/AWA_8e71d6e122.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/171_AWA_8e71d6e1_171_AWA_OTLI.4131.6.2026_Tibsovo_BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej do zlecenia 171/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/171/UW/171_UW_FORM_OTLI.4131.6.2026_Tibsovo.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "423648e6cf79e23f44d70b2608547a35d94541a2951b7922d659fbb7e828e7d2",
-   "rozmiar": 41993
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 41993,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/171_UW_423648e6_171_UW_FORM_OTLI.4131.6.2026_Tibsovo.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 151/2026 do zlecenia: 171/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/171/SRP/20261019.293.151%20Tibsovo%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "f4d99304c27a2e84046ae1e938f30c278de8bec2cf62dacee4b41f24b68b21c0",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/171/SRP_f4d99304c2.txt",
    "rozmiar": 559629,
-   "tekst": "teksty/aotmit/2026/171/SRP_f4d99304c2.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/171_SRP_f4d99304_20261019.293.151_20Tibsovo_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 157/2026 do zlecenia 171/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/171/REK/Rekomendacja%20157_2026%20Tibsovo%20publikacja%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "fc7e83775cc7efbf4eb158ed47944ffcf31fa72eb6d5bd6ac8296552b1ffd638",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/171/REK_fc7e83775c.txt",
    "rozmiar": 712576,
-   "tekst": "teksty/aotmit/2026/171/REK_fc7e83775c.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/171_REK_fc7e8377_Rekomendacja_20157_2026_20Tibsovo_20publikacja_20BIP_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

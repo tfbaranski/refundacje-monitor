@@ -13,77 +13,86 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 82/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/082/AW/APD_Andembry_12.03.2026_czarna_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "b02546ba8c25781d6d46b56d46e45c260b4bc3dba40e1ef90e88d9c0b19ccfd1",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/082/AW_b02546ba8c.txt",
    "rozmiar": 1612047,
-   "tekst": "teksty/aotmit/2026/082/AW_b02546ba8c.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/082_AW_b02546ba_APD_Andembry_12.03.2026_czarna_REOPTR.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 82/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/082/AW/AK_Andembry_12.03.2026_czarna_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "a32ca426d7651f983dc040dc58abd98a935ea664dcc68ecad72118ae8fb5d919",
-   "rozmiar": 5642941
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 5642941,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/082_AW_a32ca426_AK_Andembry_12.03.2026_czarna_REOPTR.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 82/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/082/AW/AE_Andembry_06.08.2026_czarna_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "e596cace5adb9175b366860a7fe04c78f3262c33f8ea020223b1140ca619afb5",
-   "rozmiar": 1018445
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 1018445,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/082_AW_e596cace_AE_Andembry_06.08.2026_czarna_REOPTR.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 82/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/082/AW/BIA_Andembry_06.08.2026_czarna_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "8d91f725287821c454955b099389a3135787c6dca952e2b416db97b715059ddc",
-   "rozmiar": 620048
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 620048,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/082_AW_8d91f725_BIA_Andembry_06.08.2026_czarna_REOPTR.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 82/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/082/AW/Uzupełnienie_Andembry_07.08.2026_czarna_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "b21e3d8b6fbe7f98731fedc28cca4645d207585c5f874ad7855edd10ba35be61",
-   "rozmiar": 2716174
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 2716174,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/082_AW_b21e3d8b_Uzupenienie_Andembry_07.08.2026_czarna_REOPTR.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 82/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/082/AWA/OTAP.4131.7.2026_Andembry%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "c0ae5c17fe9157f1a38d29706ef740ff7c3184927cf7df03587fa07fb9ad7f3a",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/082/AWA_c0ae5c17fe.txt",
    "rozmiar": 8021235,
-   "tekst": "teksty/aotmit/2026/082/AWA_c0ae5c17fe.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/082_AWA_c0ae5c17_OTAP.4131.7.2026_Andembry_20BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 82/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/082/UW/82_UW_FORM_OTAP.4131.7.2026_Andembry.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "8de3d833cfa97a146040e06df2ccf0075f981030c7face088c32798e96e3bfc5",
-   "rozmiar": 50435
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 50435,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/082_UW_8de3d833_82_UW_FORM_OTAP.4131.7.2026_Andembry.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP do zlecenia: 82/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/082/SRP/261005.285.147%20Adembry%20artykuł%2035%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "91f7271eb20e43f68420f2cda546f27673ab13a8aa6d5509d1659e64fb247d7b",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/082/SRP_91f7271eb2.txt",
    "rozmiar": 467700,
-   "tekst": "teksty/aotmit/2026/082/SRP_91f7271eb2.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/082_SRP_91f7271e_261005.285.147_20Adembry_20artyku_2035_20BIP_20REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 153/2026 do zlecenia 82/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/082/REK/2026%2010%2006%20Rekomendacja%20153_2026%20Andembry%20Biuletyn_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "eee1abf84d1fac202653eb4ae2c002f8dc31b5b6f906808a6cd233fd5fe74e6f",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/082/REK_eee1abf84d.txt",
    "rozmiar": 521099,
-   "tekst": "teksty/aotmit/2026/082/REK_eee1abf84d.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/082_REK_eee1abf8_2026_2010_2006_20Rekomendacja_20153_2026_20Andembry_20Biuletyn_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

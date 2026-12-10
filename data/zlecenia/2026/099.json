@@ -11,28 +11,31 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/099/RPT/DMIOSZ.4100.5.2026%20Raport%20gruźlica%20wielolekooporna_zakreslenia_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "cfd835d95694fe8ed1c7b8d0db77e103eaeff5bbe24ca52534d5bda8c93d5460",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/099/RPT_cfd835d956.txt",
    "rozmiar": 2920472,
-   "tekst": "teksty/aotmit/2026/099/RPT_cfd835d956.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/099_RPT_cfd835d9_DMIOSZ.4100.5.2026_20Raport_20gruzlica_20wielolekooporna_zakreslenia_REOPTR.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 142/2026 do zlecenia: 99/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/099/SRP/260928.280.142%20Leczenie%20ambulatoryjne%20gruźlicy%20artykuł%2031c%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "f311573f348eb96f99ed7ee648e4f71611b14fdedd81afa381d2a4916dac7b41",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/099/SRP_f311573f34.txt",
    "rozmiar": 390029,
-   "tekst": "teksty/aotmit/2026/099/SRP_f311573f34.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/099_SRP_f311573f_260928.280.142_20Leczenie_20ambulatoryjne_20gruzlicy_20artyku_2031c_20zacz.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 148/2026 do zlecenia MZ nr 99/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/099/REK/Rekomendacja%20148%202026%20Leczenie%20gruźlicy%20wielolekoopornej.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "d16e5412847f2893f7f3113fb0d58d41b5464f4d4887a058e80d51cb9100f42c",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/099/REK_d16e541284.txt",
    "rozmiar": 170724,
-   "tekst": "teksty/aotmit/2026/099/REK_d16e541284.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/099_REK_d16e5412_Rekomendacja_20148_202026_20Leczenie_20gruzlicy_20wielolekoopornej.pdf"
   }
  ],
  "zglaszajacy": [],

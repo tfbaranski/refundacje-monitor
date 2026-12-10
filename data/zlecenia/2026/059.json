@@ -12,28 +12,31 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/059/RPT/Raport_Renastart_BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "07a506628e7f2f6cc223d5478a37cfaa0d594702bb350d6035f82d8b8dd264b6",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/059/RPT_07a506628e.txt",
    "rozmiar": 1020986,
-   "tekst": "teksty/aotmit/2026/059/RPT_07a506628e.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/059_RPT_07a50662_Raport_Renastart_BIP.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 79/2026 do zlecenia: 59/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/059/SRP/260615.171.79%20Renastart%20artykuł%2039%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "f9d81528099fdc34ee5799401b9c6c81e98ad2902c47778f22cc377417946d76",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/059/SRP_f9d8152809.txt",
    "rozmiar": 373028,
-   "tekst": "teksty/aotmit/2026/059/SRP_f9d8152809.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/059_SRP_f9d81528_260615.171.79_20Renastart_20artyku_2039_20zacz.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 85/2026 do zlecenia MZ nr 59/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/059/REK/Rekomendacja%20nr%2085_2026%20Renastart_BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "f89d2656c69e4daa8a8d6fdd80f2cb4757975b243ae22a5845f630f59d3491c1",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/059/REK_f89d2656c6.txt",
    "rozmiar": 387536,
-   "tekst": "teksty/aotmit/2026/059/REK_f89d2656c6.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/059_REK_f89d2656_Rekomendacja_20nr_2085_2026_20Renastart_BIP.pdf"
   }
  ],
  "zglaszajacy": [],

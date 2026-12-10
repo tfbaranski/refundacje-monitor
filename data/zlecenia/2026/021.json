@@ -13,76 +13,85 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 21/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/021/AW/21_Jaypirca_OTAD.4131.3.2026_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "bdfbaae93093bd80253d0f01aea30d1e22c598020eba3f39824ba888bff93145",
-   "rozmiar": 18390721
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 18390721,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/021_AW_bdfbaae9_21_Jaypirca_OTAD.4131.3.2026_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 21/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/021/AW/21_Jaypirca_OTAD.4131.3.2026_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "7851b0bb8a350f57703087be1bebba76c5dd31fa7d917606c3f4d207c2ec3018",
-   "rozmiar": 29148527
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 29148527,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/021_AW_7851b0bb_21_Jaypirca_OTAD.4131.3.2026_AKL.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 21/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/021/AW/21_Jaypirca_OTAD.4131.3.2026_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "6dd781995cfceba51a5d338233e9f3396e168a95b5ee479f86979da9a853c273",
-   "rozmiar": 10599278
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 10599278,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/021_AW_6dd78199_21_Jaypirca_OTAD.4131.3.2026_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 21/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/021/AW/21_Jaypirca_OTAD.4131.3.2026_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "30b12f0172166e7a65738a909e0d48ec46368886088d90b4a74649ab139a1398",
-   "rozmiar": 3116300
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 3116300,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/021_AW_30b12f01_21_Jaypirca_OTAD.4131.3.2026_BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 21/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/021/AW/21_Jaypirca_OTAD.4131.3.2026_odpowiedz_wym_min.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "d976e7f273e74e94c6c8be3d71a4d0a7be7e80c9c40d3609c70e02fa8e5f8a93",
-   "rozmiar": 485949
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 485949,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/021_AW_d976e7f2_21_Jaypirca_OTAD.4131.3.2026_odpowiedz_wym_min.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 21/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/021/AWA/21_OTAD.4131.3.2026_AWA_Jaypirca_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "bc8890cbd1dac1369c8f204b874b871998eb41eb7d014af312c2c85abc974796",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/021/AWA_bc8890cbd1.txt",
    "rozmiar": 1017739,
-   "tekst": "teksty/aotmit/2026/021/AWA_bc8890cbd1.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/021_AWA_bc8890cb_21_OTAD.4131.3.2026_AWA_Jaypirca_BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 21/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/021/UW/21_Formularz%20uwag_OTAD.4131.3.2026_Jaypirca.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "cf045db188a8d0362e696e625fb7f022360499b4181dd5b54750ca993decb0d4",
-   "rozmiar": 44300
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 44300,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/021_UW_cf045db1_21_Formularz_20uwag_OTAD.4131.3.2026_Jaypirca.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 45/2026 do zlecenia: 21/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/021/SRP/260420.114.45%20Jaypirca%20chłoniaki%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "3bb1ec80c9099f9d5502b475ba68b6c797caf5589fc01f94ef32643e08891593",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/021/SRP_3bb1ec80c9.txt",
    "rozmiar": 441015,
-   "tekst": "teksty/aotmit/2026/021/SRP_3bb1ec80c9.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/021_SRP_3bb1ec80_260420.114.45_20Jaypirca_20choniaki_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 49/2026 do zlecenia 21/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/021/REK/2026%2004%2030%20Rekomendacja%2049_2026%20Jaypirca%20Publikacja_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "a4a870b3f3965640c3217a4d778b0adb8486e956aa5533427ea9b4ee1a468933",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/021/REK_a4a870b3f3.txt",
    "rozmiar": 457299,
-   "tekst": "teksty/aotmit/2026/021/REK_a4a870b3f3.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/021_REK_a4a870b3_2026_2004_2030_20Rekomendacja_2049_2026_20Jaypirca_20Publikacja_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [],

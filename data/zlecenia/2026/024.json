@@ -13,76 +13,85 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego i analiza kliniczna do zlecenia 24/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/024/AW/24_AW_Wainzua_OTAD.4131.5.2026_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "0ca1c0c80c175d8c4f616ea6eb69324109754cd329e5de7ec1131de8d0b94805",
-   "rozmiar": 15289949
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 15289949,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/024_AW_0ca1c0c8_24_AW_Wainzua_OTAD.4131.5.2026_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 24/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/024/AW/24_AW_Wainzua_OTAD.4131.5.2026_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "2fdabbb3a236c71359a7b4cd0d47d3ad132a2c23e13dbc986eece65ae3ce62a6",
-   "rozmiar": 6388544
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 6388544,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/024_AW_2fdabbb3_24_AW_Wainzua_OTAD.4131.5.2026_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 24/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/024/AW/24_AW_Wainzua_OTAD.4131.5.2026_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "2c165de2af71b81f4d6a1b9a54cb67afeb1841a9c60f93b90260daaeefc3db29",
-   "rozmiar": 6167061
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 6167061,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/024_AW_2c165de2_24_AW_Wainzua_OTAD.4131.5.2026_BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 24/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/024/AW/24_AW_Wainzua_OTAD.4131.5.2026_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "e1905491ff892433c060952b3d415437f32756537a8b44551050a3d74f8d4479",
-   "rozmiar": 14523132
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 14523132,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/024_AW_e1905491_24_AW_Wainzua_OTAD.4131.5.2026_AKL.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 24/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/024/AW/24_AW_Wainzua_OTAD.4131.5.2026_Aneks.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "08b6b68abee7faa12e21b0ae805b1b3a306f132408f147216c9df48014e09b94",
-   "rozmiar": 916454
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 916454,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/024_AW_08b6b68a_24_AW_Wainzua_OTAD.4131.5.2026_Aneks.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 24/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/024/AWA/24_Wainzua_OTAD.4131.5.2026_raport_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "f31ed277cd8bef0257f59ed66af8f1d6f05191df5cbe365f97254e646acfdb43",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/024/AWA_f31ed277cd.txt",
    "rozmiar": 776096,
-   "tekst": "teksty/aotmit/2026/024/AWA_f31ed277cd.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/024_AWA_f31ed277_24_Wainzua_OTAD.4131.5.2026_raport_BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 24/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/024/UW/24_Formularz%20uwag_OTAD.4131.5.2026_Wainzua.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "f77857354ea0f0268709fdb860457a933010fb3af5eebc2755870ebbb237c81a",
-   "rozmiar": 44521
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 44521,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/024_UW_f7785735_24_Formularz_20uwag_OTAD.4131.5.2026_Wainzua.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 61/2026 do zlecenia 24/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/024/SRP/260511.139.61%20Wainzua%20artykuł%2035_zacz_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "0f0ff9e7b2ef10ccdf8a7607fc346d38b84b369c3a8a0b980561b23f24c77d87",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/024/SRP_0f0ff9e7b2.txt",
    "rozmiar": 544105,
-   "tekst": "teksty/aotmit/2026/024/SRP_0f0ff9e7b2.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/024_SRP_0f0ff9e7_260511.139.61_20Wainzua_20artyku_2035_zacz_BIP_REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 66/2026 do zlecenia 24/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/024/REK/2026%2005%2018%20Rekomendacja%2066_2026%20Wainzua%20Publikacja_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "11a95825540e40b6e568f97bceca1f1ea513b04b8ff844cce837b782e165b246",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/024/REK_11a9582554.txt",
    "rozmiar": 406603,
-   "tekst": "teksty/aotmit/2026/024/REK_11a9582554.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/024_REK_11a95825_2026_2005_2018_20Rekomendacja_2066_2026_20Wainzua_20Publikacja_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

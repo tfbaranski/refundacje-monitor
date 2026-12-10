@@ -13,77 +13,86 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 79/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/079/AW/79_Ultomiris_DOWM.4131.8.2026_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "401920a6eeb959588cd52b8ed41f25508e6be6bcae7da003790cd89a59a2b8f5",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/079/AW_401920a6ee.txt",
    "rozmiar": 1765928,
-   "tekst": "teksty/aotmit/2026/079/AW_401920a6ee.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/079_AW_401920a6_79_Ultomiris_DOWM.4131.8.2026_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 79/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/079/AW/79_Ultomiris_DOWM.4131.8.2026_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "7395450675428963a0686f8050dbcd5cfea74b04a09069f73865f590c8fb3677",
-   "rozmiar": 1652005
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 1652005,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/079_AW_73954506_79_Ultomiris_DOWM.4131.8.2026_AKL.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 79/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/079/AW/79_Ultomiris_DOWM.4131.8.2026_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "917feb2dceebb556208337df1f68f0ef03ec8487bfc1ad900809ae198262291c",
-   "rozmiar": 1714243
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 1714243,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/079_AW_917feb2d_79_Ultomiris_DOWM.4131.8.2026_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 79/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/079/AW/79_Ultomiris_DOWM.4131.8.2026_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "54567ff90f767ff324e795a7ae181524bb5f5b64cd4ee657f5e8f274277d37da",
-   "rozmiar": 1068782
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 1068782,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/079_AW_54567ff9_79_Ultomiris_DOWM.4131.8.2026_BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 79/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/079/AW/79_Ultomiris_DOWM.4131.8.2026_odp_wym_min.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "4f38b631e25444f5df507b2a5ded715687f1b0a2fe1fb856ee7fc7ea2ef0fcd1",
-   "rozmiar": 984006
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 984006,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/079_AW_4f38b631_79_Ultomiris_DOWM.4131.8.2026_odp_wym_min.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 79/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/079/AWA/79_Ultomiris_DOWM.4131.8.2026_AWA_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "4a3fa6d1d0e78c7bbc64ee7c9bb549d40fad6e848b0da6a929e487a9ba6b2bd2",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/079/AWA_4a3fa6d1d0.txt",
    "rozmiar": 1189720,
-   "tekst": "teksty/aotmit/2026/079/AWA_4a3fa6d1d0.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/079_AWA_4a3fa6d1_79_Ultomiris_DOWM.4131.8.2026_AWA_BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 79/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/079/UW/79%20formularz%20uwag%20DOWM.4131.8.2026%20Ultomiris.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "1f064d8f28eec4fe66f1bc43299ee27e75c0d9150cdcfbbe4808d49e54ac58fb",
-   "rozmiar": 44677
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 44677,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/079_UW_1f064d8f_79_20formularz_20uwag_20DOWM.4131.8.2026_20Ultomiris.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 129/2026 do zlecenia: 79/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/079/SRP/260907.257.129%20Ultomiris%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "bf37077100fd11c504981c9a32041cd5c0b8a60e72acc2edc9cfbecb985089ed",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/079/SRP_bf37077100.txt",
    "rozmiar": 556064,
-   "tekst": "teksty/aotmit/2026/079/SRP_bf37077100.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/079_SRP_bf370771_260907.257.129_20Ultomiris_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 135/2026 do zlecenia MZ 79/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/079/REK/2026%2009%2011%20Rekomendacja%20135_2026%20Ultomiris%20Biuletyn_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "0402a1e20d806650725ba3dd08197bc0963340ff8c777e3baf7765517cacb73e",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/079/REK_0402a1e20d.txt",
    "rozmiar": 687133,
-   "tekst": "teksty/aotmit/2026/079/REK_0402a1e20d.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/079_REK_0402a1e2_2026_2009_2011_20Rekomendacja_20135_2026_20Ultomiris_20Biuletyn_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

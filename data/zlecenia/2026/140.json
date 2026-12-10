@@ -12,28 +12,31 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/140/RPT/DWOK.414.5.2026_Radicut%20RAPORT.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "cc559e340fbb61623b3ec79d7fee2c621844210857fef69057acbc074283ed32",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/140/RPT_cc559e340f.txt",
    "rozmiar": 612843,
-   "tekst": "teksty/aotmit/2026/140/RPT_cc559e340f.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/140_RPT_cc559e34_DWOK.414.5.2026_Radicut_20RAPORT.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 137/2026 do zlecenia: 140/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/140/SRP/260921.273.137%20RADICUT%20artykuł%2039%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "3182e29c2bd39a0f579d364d495be7b5c519c50f9d88ba7c653445ca4a71732a",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/140/SRP_3182e29c2b.txt",
    "rozmiar": 382092,
-   "tekst": "teksty/aotmit/2026/140/SRP_3182e29c2b.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/140_SRP_3182e29c_260921.273.137_20RADICUT_20artyku_2039_20zacz.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 143/2026 do zlecenia MZ nr 140/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/140/REK/2026%2009%2025%20Rekomendacja%20143_2026%20Radicut%20Publikacja%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "367c04f6e4509ef2aeba6eabc27c330257376fa514cce872f3de57c938303354",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/140/REK_367c04f6e4.txt",
    "rozmiar": 702882,
-   "tekst": "teksty/aotmit/2026/140/REK_367c04f6e4.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/140_REK_367c04f6_2026_2009_2025_20Rekomendacja_20143_2026_20Radicut_20Publikacja_20BIP_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [],

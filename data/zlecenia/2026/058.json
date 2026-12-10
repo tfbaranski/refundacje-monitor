@@ -12,19 +12,21 @@
    "typ": "ORP",
    "nazwa": "ORP 65/2026 do zlecenia: 58/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/058/ORP/260413.109.65%20Karboplatyna%20w%20skojarzeniu%20artykuł%2040_zacz_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "bec7f00f7c2bc87097bd8dbd2f7f08903b3556245c7e991b8c9a9c68abfade69",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/058/ORP_bec7f00f7c.txt",
    "rozmiar": 400898,
-   "tekst": "teksty/aotmit/2026/058/ORP_bec7f00f7c.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/058_ORP_bec7f00f_260413.109.65_20Karboplatyna_20w_20skojarzeniu_20artyku_2040_zacz_BIP_REOPTR.pdf"
   },
   {
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/058/RPT/DWOK.415.1.2026%20offlabel%20kabroplatyna%20skojarzenie%20B141FM_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "236e9610e2587afb7877e09c79c9bd948f35d0f073aa4f0880a3aad3e0a85b72",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/058/RPT_236e9610e2.txt",
    "rozmiar": 649934,
-   "tekst": "teksty/aotmit/2026/058/RPT_236e9610e2.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/058_RPT_236e9610_DWOK.415.1.2026_20offlabel_20kabroplatyna_20skojarzenie_20B141FM_BIP_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [],

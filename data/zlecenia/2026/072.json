@@ -13,76 +13,85 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 72/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/072/AW/72_AW_Tepmetko_OTAD.4131.9.2026_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "2031334038f4fee550ee2052b95af8b6dd1ec8f74b803f5b6dcd9340e91d75c4",
-   "rozmiar": 16697440
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 16697440,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/072_AW_20313340_72_AW_Tepmetko_OTAD.4131.9.2026_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 72/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/072/AW/72_AW_Tepmetko_OTAD.4131.9.2026_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "8eed5ac3b0eade5dfd6163c5837ec234621ef4367d8520ec094414b52402a5e4",
-   "rozmiar": 29719125
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 29719125,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/072_AW_8eed5ac3_72_AW_Tepmetko_OTAD.4131.9.2026_AKL.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 72/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/072/AW/72_AW_Tepmetko_OTAD.4131.9.2026_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "c5e5e87b46b39e97fbb9e9bdee19153fcbc6141bb3f072bf4fb37da1b2c07dc9",
-   "rozmiar": 14071314
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 14071314,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/072_AW_c5e5e87b_72_AW_Tepmetko_OTAD.4131.9.2026_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 72/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/072/AW/72_AW_Tepmetko_OTAD.4131.9.2026_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "4646fd595079bf02f20ddca73cd08d0f2290b25948a1a7d8cae8106d72cefe2c",
-   "rozmiar": 10825748
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 10825748,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/072_AW_4646fd59_72_AW_Tepmetko_OTAD.4131.9.2026_BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 72/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/072/AW/72_AW_Tepmetko_OTAD.4131.9.2026_odpowiedz_wym_min.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "ae9c452fc6471cc2d0b9de1a2bd2e0086f33ed558d4dc91d2d759c34326b57eb",
-   "rozmiar": 3934473
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 3934473,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/072_AW_ae9c452f_72_AW_Tepmetko_OTAD.4131.9.2026_odpowiedz_wym_min.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 72/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/072/AWA/Tepmetko%20(tepotynib)%20raport%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "553baf63a37cfae14f3c95efdde9e3914c657fc0c0ae514ecf8ddff387963885",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/072/AWA_553baf63a3.txt",
    "rozmiar": 971584,
-   "tekst": "teksty/aotmit/2026/072/AWA_553baf63a3.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/072_AWA_553baf63_Tepmetko_20_tepotynib_20raport_20BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 72/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/072/UW/72_UW_FORM_%20OTAD.4131.9.2026_Tepmetko.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "81d8bb2eaaa8d2144f17c7a96e6ef470e120272fa58d6d67e13639e50bcbb9e5",
-   "rozmiar": 44776
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 44776,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/072_UW_81d8bb2e_72_UW_FORM__20OTAD.4131.9.2026_Tepmetko.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 108/2026 do zlecenia: 72/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/072/SRP/260728.217.108%20Tepmetko%20artykuł%2035_zacz%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "a32a417be49c432fb34ba53fa84b038b0ea2f9c878afa1b5009787cee8ea7cb0",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/072/SRP_a32a417be4.txt",
    "rozmiar": 483468,
-   "tekst": "teksty/aotmit/2026/072/SRP_a32a417be4.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/072_SRP_a32a417b_260728.217.108_20Tepmetko_20artyku_2035_zacz_20BIP_20REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 114/2026 do zlecenia MZ nr 72/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/072/REK/Rekomendacja%20nr%20114_2026%20do%20zlecenia%20MZ%20nr%2072_2026_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "0c8640809f8a5c3c561588cd6d137efd90136001e4cb23994671d2236c2cf656",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/072/REK_0c8640809f.txt",
    "rozmiar": 687364,
-   "tekst": "teksty/aotmit/2026/072/REK_0c8640809f.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/072_REK_0c864080_Rekomendacja_20nr_20114_2026_20do_20zlecenia_20MZ_20nr_2072_2026_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

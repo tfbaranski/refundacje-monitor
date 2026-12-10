@@ -13,77 +13,86 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 53/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/053/AW/053_AW_OTAP.4130.6.2026_Beyfortus_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "afaaf278055ba89d53d1a1ddef49d382c6fc04cfa6607523b67b89f3da13228c",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/053/AW_afaaf27805.txt",
    "rozmiar": 12390669,
-   "tekst": "teksty/aotmit/2026/053/AW_afaaf27805.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/053_AW_afaaf278_053_AW_OTAP.4130.6.2026_Beyfortus_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 53/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/053/AW/053_AW_OTAP.4130.6.2026_Beyfortus_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "1dee5d13fac7d18340e98ab3b9a211239dbd472fc889eee14d09fa3f1218a59f",
-   "rozmiar": 14521764
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 14521764,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/053_AW_1dee5d13_053_AW_OTAP.4130.6.2026_Beyfortus_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 53/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/053/AW/053_AW_OTAP.4130.6.2026_Beyfortus_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "5e00020461d81361b2eca566a7926f335a83f323e86c0b6bf52bba96dc9efea1",
-   "rozmiar": 10712716
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 10712716,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/053_AW_5e000204_053_AW_OTAP.4130.6.2026_Beyfortus_BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 53/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/053/AW/053_AW_OTAP.4130.6.2026_Beyfortus_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "3333eb162ecca40bfd495de2348830c877a52a1055aa47abdae1cfc1c12c0621",
-   "rozmiar": 13761065
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 13761065,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/053_AW_3333eb16_053_AW_OTAP.4130.6.2026_Beyfortus_AKL.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 53/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/053/AW/053_AW_OTAP.4130.6.2026_Beyfortus_odp_wym_min.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "f4aaeec936dc715e9c470c088d75e77ed462a6737294f59222f252e504b4f460",
-   "rozmiar": 4680002
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 4680002,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/053_AW_f4aaeec9_053_AW_OTAP.4130.6.2026_Beyfortus_odp_wym_min.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 53/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/053/AWA/053_AWA_OTAP.4130.6.2026_Beyfortus_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "c6669ad3e1df9b2023b17d611004b4400fb3ab77655d1c9f7addc14f2608fc78",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/053/AWA_c6669ad3e1.txt",
    "rozmiar": 1543042,
-   "tekst": "teksty/aotmit/2026/053/AWA_c6669ad3e1.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/053_AWA_c6669ad3_053_AWA_OTAP.4130.6.2026_Beyfortus_BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 53/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/053/UW/053_UW_FORM_OTAP.4130.6.2026_Beyfortus.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "9ab2751f154cbff8fc3c34cd7b4aee127602ee61fd559e818db4b60f06c810ea",
-   "rozmiar": 41758
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 41758,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/053_UW_9ab2751f_053_UW_FORM_OTAP.4130.6.2026_Beyfortus.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 106/2026 do zlecenia: 53/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/053/SRP/260728.215.106%20Beyfortus%20apteka%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "5a2eac7597d6758ee8734b3b53e989f0f061b7ca7887ac50ddfc53e8441c108b",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/053/SRP_5a2eac7597.txt",
    "rozmiar": 557183,
-   "tekst": "teksty/aotmit/2026/053/SRP_5a2eac7597.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/053_SRP_5a2eac75_260728.215.106_20Beyfortus_20apteka_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja 112/2026 do zlecenia 53/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/053/REK/2026%2007%2031%20Rekomendacja%20112_2026%20Beyfortus%20apteka%20Biuletyn_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "6592d1f0c5e9fbd28a75347fe18058c4a7af7acfef67bf058076634278822642",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/053/REK_6592d1f0c5.txt",
    "rozmiar": 674234,
-   "tekst": "teksty/aotmit/2026/053/REK_6592d1f0c5.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/053_REK_6592d1f0_2026_2007_2031_20Rekomendacja_20112_2026_20Beyfortus_20apteka_20Biuletyn_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

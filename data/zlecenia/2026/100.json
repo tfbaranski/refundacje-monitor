@@ -12,28 +12,31 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/100/RPT/OTOW.414.4.2026%20Basecal%20200.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "e49e33be07ef0c5392cb3cb65f472eec5eeabc7a6dd8560d1083854af67a6cf0",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/100/RPT_e49e33be07.txt",
    "rozmiar": 1085231,
-   "tekst": "teksty/aotmit/2026/100/RPT_e49e33be07.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/100_RPT_e49e33be_OTOW.414.4.2026_20Basecal_20200.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 150/2026 do zlecenia: 100/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/100/SRP/261012.288.150%20Basecal%20200%20artykuł%2039%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "5ff322dc23ac57fa0a5b90110cf04c78d5aaa6c7945196640d981b92e39b5ef4",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/100/SRP_5ff322dc23.txt",
    "rozmiar": 412015,
-   "tekst": "teksty/aotmit/2026/100/SRP_5ff322dc23.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/100_SRP_5ff322dc_261012.288.150_20Basecal_20200_20artyku_2039_20zacz.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 156/2026 do zlecenia 100/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/100/REK/2026%2010%2014%20%20Rekomendacja%20156_2026%20Basecal%20Biuletyn.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "720b68a4e2aeac08c22e1ad370eb8c29360f6caf5a92da738611b4e44bd7b060",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/100/REK_720b68a4e2.txt",
    "rozmiar": 692275,
-   "tekst": "teksty/aotmit/2026/100/REK_720b68a4e2.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/100_REK_720b68a4_2026_2010_2014_20_20Rekomendacja_20156_2026_20Basecal_20Biuletyn.pdf"
   }
  ],
  "zglaszajacy": [],

@@ -13,69 +13,77 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 7/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/007/AW/007_OTOW.4130.3.2026_Vaxigrip_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "38b761d2807373081abb156064a3812a0cebb7cb6c8528bef8774f847ff2bc89",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/007/AW_38b761d280.txt",
    "rozmiar": 1390755,
-   "tekst": "teksty/aotmit/2026/007/AW_38b761d280.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/007_AW_38b761d2_007_OTOW.4130.3.2026_Vaxigrip_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 7/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/007/AW/007_OTOW.4130.3.2026_Vaxigrip_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "cd97f38364a97be754275c856deddd4b8ed815c69aa745ddfee281ae0a0cce22",
-   "rozmiar": 3474160
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 3474160,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/007_AW_cd97f383_007_OTOW.4130.3.2026_Vaxigrip_AKL.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 7/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/007/AW/007_OTOW.4130.3.2026_Vaxigrip_AE%20BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "8a123ecce0f75bfa39ae796a3892024af222eda8929409cfaab755e497897e5c",
-   "rozmiar": 1089476
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 1089476,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/007_AW_8a123ecc_007_OTOW.4130.3.2026_Vaxigrip_AE_20BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 7/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/007/AW/007_OTOW.4130.3.2026_Vaxigrip_ODP.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "9d07b701d3a5857bfd222338ad8f0f081de803f645fd2aa7faffcf61d9ae928e",
-   "rozmiar": 704963
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 704963,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/007_AW_9d07b701_007_OTOW.4130.3.2026_Vaxigrip_ODP.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 7/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/007/AWA/007_OTOW.4130.3.2026_Vaxigrip_AWA_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "46f2509f527878b3ce1169a14b0e85224cad46982b3129ec3cd97f9d272fbcc8",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/007/AWA_46f2509f52.txt",
    "rozmiar": 1603987,
-   "tekst": "teksty/aotmit/2026/007/AWA_46f2509f52.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/007_AWA_46f2509f_007_OTOW.4130.3.2026_Vaxigrip_AWA_BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 7/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/007/UW/007%20formularz%20uwag%20OTOW.4130.3.2026%20Vaxigrip.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "a2aba455004e8ee9d57c5a2bee6cec2300d101faac0f8f60b2a1c25123ddb058",
-   "rozmiar": 45254
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 45254,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/007_UW_a2aba455_007_20formularz_20uwag_20OTOW.4130.3.2026_20Vaxigrip.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 48/2026 do zlecenia: 7/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/007/SRP/260420.117.48%20Vaxigrip%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "efa4688fad132e58278f2dfd6821a5fbb291266911fb1eaa4b850e08e081b202",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/007/SRP_efa4688fad.txt",
    "rozmiar": 406780,
-   "tekst": "teksty/aotmit/2026/007/SRP_efa4688fad.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/007_SRP_efa4688f_260420.117.48_20Vaxigrip_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 52/2026 do zlecenia 7/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/007/REK/Rekomendacja%20nr%2052_2026%20do%20zlecenia%20MZ%20nr%207_2026_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "d5d5c6dd5e96633eb9132d5a5f69a5393fb2f9502fa5c70f1368fce0e6716d56",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/007/REK_d5d5c6dd5e.txt",
    "rozmiar": 394175,
-   "tekst": "teksty/aotmit/2026/007/REK_d5d5c6dd5e.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/007_REK_d5d5c6dd_Rekomendacja_20nr_2052_2026_20do_20zlecenia_20MZ_20nr_207_2026_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [],

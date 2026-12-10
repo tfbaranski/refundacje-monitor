@@ -13,77 +13,86 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 172/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/172/AW/172_OTOW.4131.11.2026_Kisunla_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "57af39610951bbaaeac33e8cf48e63083af648ed663d9e8dc46212e954fcecfd",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/172/AW_57af396109.txt",
    "rozmiar": 1825617,
-   "tekst": "teksty/aotmit/2026/172/AW_57af396109.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/172_AW_57af3961_172_OTOW.4131.11.2026_Kisunla_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 172/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/172/AW/172_OTOW.4131.11.2026_Kisunla_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "df8c19ba5c5d3655262947cfe69280c2d8cb8dde862a23e4b200ef46a384952f",
-   "rozmiar": 3810951
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 3810951,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/172_AW_df8c19ba_172_OTOW.4131.11.2026_Kisunla_AKL.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 172/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/172/AW/172_OTOW.4131.11.2026_Kisunla_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "a283be72502a3b61d1fd997ffa599aeb207646c452552dbb0fff2f961786fb19",
-   "rozmiar": 1481445
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 1481445,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/172_AW_a283be72_172_OTOW.4131.11.2026_Kisunla_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 172/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/172/AW/172_OTOW.4131.11.2026_Kisunla_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "313e8826b7b004454047284506d61fd42e08481f325b3051c46a1987227e84d2",
-   "rozmiar": 5683381
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 5683381,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/172_AW_313e8826_172_OTOW.4131.11.2026_Kisunla_BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 172/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/172/AW/172_OTOW.4131.11.2026_Kisunla_Uzupełnienia.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "20cbca068a9a11ffcece17b75999050d587c4874ac41c6bf22a4bac5fec4cd1f",
-   "rozmiar": 1383321
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 1383321,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/172_AW_20cbca06_172_OTOW.4131.11.2026_Kisunla_Uzupenienia.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 172/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/172/AWA/OTOW.4131.11.2026%20Kisunla%20BIP%2016.11%20zabezp.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "0ec0d4ff03e3fa506a0871aaeefed3b17982dc948fab07892837f45aa4e8d6fb",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/172/AWA_0ec0d4ff03.txt",
    "rozmiar": 2065095,
-   "tekst": "teksty/aotmit/2026/172/AWA_0ec0d4ff03.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/172_AWA_0ec0d4ff_OTOW.4131.11.2026_20Kisunla_20BIP_2016.11_20zabezp.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 172/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/172/UW/172%20formularz%20uwag%20OTOW.4131.11.2026%20Kisunla.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "2f0a5ce035a1221b3e109e937f87e1afb93f82db4873f90cdf42fd205e531df1",
-   "rozmiar": 45483
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 45483,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/172_UW_2f0a5ce0_172_20formularz_20uwag_20OTOW.4131.11.2026_20Kisunla.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 176/2026 do zlecenia: 172/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/172/SRP/261116.323.176%20Kisunla%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "4bde8481b819e857c8515de3a55afcdc1faebb638ded6c3b4865867d9f269999",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/172/SRP_4bde8481b8.txt",
    "rozmiar": 598040,
-   "tekst": "teksty/aotmit/2026/172/SRP_4bde8481b8.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/172_SRP_4bde8481_261116.323.176_20Kisunla_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 183/2026 do zlecenia 172/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/172/REK/Rekomendacja%20183_2026%20Kisunla%20Biuletyn_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "5c524008bc4aded4572abe194468cc41d3b6f66c33a4783726115e485b825c4c",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/172/REK_5c524008bc.txt",
    "rozmiar": 687362,
-   "tekst": "teksty/aotmit/2026/172/REK_5c524008bc.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/172_REK_5c524008_Rekomendacja_20183_2026_20Kisunla_20Biuletyn_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

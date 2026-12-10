@@ -13,68 +13,76 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 188/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/188/AW/188_AW_Orserdu_OTAD.4131.27.2026_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "913ce83bcef20bca252144d4059041f5e55a18025206c9a8154e8fa856bdc06c",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/188/AW_913ce83bce.txt",
    "rozmiar": 8897358,
-   "tekst": "teksty/aotmit/2026/188/AW_913ce83bce.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/188_AW_913ce83b_188_AW_Orserdu_OTAD.4131.27.2026_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 188/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/188/AW/188_AW_Orserdu_OTAD.4131.27.2026_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "4b172e2be56e28d94bbee827a82603d9a5a884aa9c633fa7988eb22098e431e2",
-   "rozmiar": 12140317
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 12140317,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/188_AW_4b172e2b_188_AW_Orserdu_OTAD.4131.27.2026_AKL.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 188/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/188/AW/188_AW_Orserdu_OTAD.4131.27.2026_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "57033647321c6818c20ae7d14580a73f0cc77a48a878d94af04453a8d7c2b413",
-   "rozmiar": 7626746
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 7626746,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/188_AW_57033647_188_AW_Orserdu_OTAD.4131.27.2026_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 188/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/188/AW/188_AW_Orserdu_OTAD.4131.27.2026_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "172e9ce2aca3f7bacaf64892949f1edf46723d300ac1f4a9e0503af53c4fb486",
-   "rozmiar": 6467185
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 6467185,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/188_AW_172e9ce2_188_AW_Orserdu_OTAD.4131.27.2026_BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 188/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/188/AW/188_AW_Orserdu_OTAD.4131.27.2026_uzupełnienia_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "57ee5e7a061bd73a7587c1f29126736e68f2b14d410f3e1b940fd4a63a4de525",
-   "rozmiar": 193512
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 193512,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/188_AW_57ee5e7a_188_AW_Orserdu_OTAD.4131.27.2026_uzupenienia_REOPTR.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 188/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/188/AWA/188_%20Orserdu_OTAD.4131.27.2026_%20raport_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "92d63d27945ab5820af74bb30eda01b6751a0a19e878a000f0320787796ebf2e",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/188/AWA_92d63d2794.txt",
    "rozmiar": 1233521,
-   "tekst": "teksty/aotmit/2026/188/AWA_92d63d2794.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/188_AWA_92d63d27_188__20Orserdu_OTAD.4131.27.2026__20raport_BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 188/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/188/UW/188_UW_FORM_OTAD.4131.27.2026_Orserdu.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "8993f621352a37e4af18a5b9563a74eb4fb4d8a63ede0ae735c397303f872dc1",
-   "rozmiar": 44531
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 44531,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/188_UW_8993f621_188_UW_FORM_OTAD.4131.27.2026_Orserdu.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 184/2026 do zlecenia: 188/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/188/SRP/261130.333.184%20Orserdu%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "ce55a8f80df24710e9d5f152c6aabda7575385a79323906800fc545f32c98c1a",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/188/SRP_ce55a8f80d.txt",
    "rozmiar": 477846,
-   "tekst": "teksty/aotmit/2026/188/SRP_ce55a8f80d.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/188_SRP_ce55a8f8_261130.333.184_20Orserdu_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

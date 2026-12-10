@@ -13,77 +13,86 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 121/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/121/AW/121_Aquipta_DOWM.4130.1.2026_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "25d14fcc1ad6cd70f08945fd15f28453aa76364c3356b176a084b637b75cb215",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/121/AW_25d14fcc1a.txt",
    "rozmiar": 8000843,
-   "tekst": "teksty/aotmit/2026/121/AW_25d14fcc1a.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/121_AW_25d14fcc_121_Aquipta_DOWM.4130.1.2026_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 121/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/121/AW/121_Aquipta_DOWM.4130.1.2026_AK.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "24589f1f764ce1ac2104f8f06cd0baf7b7f785abf4c3815a402d14abfeb25ad8",
-   "rozmiar": 11807789
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 11807789,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/121_AW_24589f1f_121_Aquipta_DOWM.4130.1.2026_AK.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 121/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/121/AW/121_Aquipta_DOWM.4130.1.2026_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "87c0c238e488f153f132653050a932fffb8be63f086ae7b655a45247cba673a0",
-   "rozmiar": 6283736
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 6283736,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/121_AW_87c0c238_121_Aquipta_DOWM.4130.1.2026_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 121/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/121/AW/121_Aquipta_DOWM.4130.1.2026_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "f2ad8ed42fadee2c857624c4c80e154546bcfbf7e8623f1cf36a15e430a25f1e",
-   "rozmiar": 6535796
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 6535796,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/121_AW_f2ad8ed4_121_Aquipta_DOWM.4130.1.2026_BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 121/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/121/AW/121_Aquipta_DOWM.4130.1.2026_odp_wym_min.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "b07d4ff9c3ee12d58b5263aec7871386473e4b94b9da975aaf961578a1d3e501",
-   "rozmiar": 4049065
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 4049065,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/121_AW_b07d4ff9_121_Aquipta_DOWM.4130.1.2026_odp_wym_min.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 121/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/121/AWA/121_Aquipta_DOWM.4130.1.2026_AWA_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "1e1146c9e4291a41fab3127c4dd6054bed77af00b87561bb3bef75cda1db23dd",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/121/AWA_1e1146c9e4.txt",
    "rozmiar": 1318980,
-   "tekst": "teksty/aotmit/2026/121/AWA_1e1146c9e4.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/121_AWA_1e1146c9_121_Aquipta_DOWM.4130.1.2026_AWA_BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 121/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/121/UW/121%20formularz%20uwag%20DOWM.4130.1.2026%20Aquipta.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "b2300a091bd7dcbb0d03e34c83805bc20e35fa6bdb678953520a57ca10073ca1",
-   "rozmiar": 54811
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 54811,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/121_UW_b2300a09_121_20formularz_20uwag_20DOWM.4130.1.2026_20Aquipta.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 161/2026 do zlecenia: 121/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/121/SRP/261026.303.161%20Aquipta%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "414a8cfc5e79205884275b78fed52af89bc7ab41caf32c2246882d0921ea977e",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/121/SRP_414a8cfc5e.txt",
    "rozmiar": 465814,
-   "tekst": "teksty/aotmit/2026/121/SRP_414a8cfc5e.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/121_SRP_414a8cfc_261026.303.161_20Aquipta_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacji Prezesa nr 167/2026 do zlecenia MZ 121/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/121/REK/Rekomendacja%20167_2026%20Aquipta%20Biuletyn_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "5bf75ad66ed4bab01221065d0bdd6a02431458b5cb0606c7375f42d511654883",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/121/REK_5bf75ad66e.txt",
    "rozmiar": 628324,
-   "tekst": "teksty/aotmit/2026/121/REK_5bf75ad66e.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/121_REK_5bf75ad6_Rekomendacja_20167_2026_20Aquipta_20Biuletyn_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

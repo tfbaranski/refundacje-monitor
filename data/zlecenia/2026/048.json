@@ -13,77 +13,86 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 48/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/048/AW/48_AW_OTOW.4131.3.2026_APD_Cejemly.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "6a6dbf1ea4ee07ff61ed8684855e34122845f0d2b4fb4229391680a00a2f4394",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/048/AW_6a6dbf1ea4.txt",
    "rozmiar": 11191713,
-   "tekst": "teksty/aotmit/2026/048/AW_6a6dbf1ea4.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/048_AW_6a6dbf1e_48_AW_OTOW.4131.3.2026_APD_Cejemly.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 48/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/048/AW/48_AW_OTOW.4131.3.2026_AE_Cejemly.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "f185a5dddcbd7f12feadb0c080f2609fe0ccd2663ab59fd640ffe7b7458ad06e",
-   "rozmiar": 10460166
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 10460166,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/048_AW_f185a5dd_48_AW_OTOW.4131.3.2026_AE_Cejemly.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 48/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/048/AW/48_AW_OTOW.4131.3.2026_AKL_Cejemly_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "a13eda328c2a2a6c57f719b13e022faaa247b3ec798129ff5ac9eebd8798c582",
-   "rozmiar": 64029478
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 64029478,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/048_AW_a13eda32_48_AW_OTOW.4131.3.2026_AKL_Cejemly_REOPTR.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 48/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/048/AW/48_AW_OTOW.4131.3.2026_BIA_Cejemly.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "c4f16b1c22b6235e41f877c61e1563c9906be0bd4b9cb711b6869f089b1d93ce",
-   "rozmiar": 5984556
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 5984556,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/048_AW_c4f16b1c_48_AW_OTOW.4131.3.2026_BIA_Cejemly.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 48/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/048/AW/48_AW_OTOW.4131.3.2026_ODP_Cejemly.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "7d825dfd67a8d641efebe00ca8db8500df545281863bc617564419c7b3592229",
-   "rozmiar": 14588869
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 14588869,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/048_AW_7d825dfd_48_AW_OTOW.4131.3.2026_ODP_Cejemly.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 48/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/048/AWA/48_OTOW.4131.3.2026_Cejemly_AWA_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "69bee352f6ead30b3927ab706d5976d0ccf982ec5184ab5e147d1ba0922596c0",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/048/AWA_69bee352f6.txt",
    "rozmiar": 1283881,
-   "tekst": "teksty/aotmit/2026/048/AWA_69bee352f6.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/048_AWA_69bee352_48_OTOW.4131.3.2026_Cejemly_AWA_BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 48/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/048/UW/48_UW_FORM_OTOW.4131.3.2026_Cejemly.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "7077b11542dfd3e829a7381534e4363818f9b57557541b71c63c6557ad0d342e",
-   "rozmiar": 43882
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 43882,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/048_UW_7077b115_48_UW_FORM_OTOW.4131.3.2026_Cejemly.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 98/2026 do zlecenia: 189/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/048/SRP/260720.199.98.%20Cejemly%20artykuł%2035%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "a7d644af53167ab946f399d09dd8fbf63934993f3a5b7094a793ced4512e6380",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/048/SRP_a7d644af53.txt",
    "rozmiar": 562939,
-   "tekst": "teksty/aotmit/2026/048/SRP_a7d644af53.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/048_SRP_a7d644af_260720.199.98._20Cejemly_20artyku_2035_20BIP_20REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 104/2026 do zlecenia MZ nr 48/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/048/REK/Rekomendacja%20nr%20104_2026%20do%20zlecenia%20MZ%20nr%2048_2026_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "f4dd28b39049fec1ddbc4899fc660ba4a60d7e10326b6a8b7bb3f886e2071107",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/048/REK_f4dd28b390.txt",
    "rozmiar": 683370,
-   "tekst": "teksty/aotmit/2026/048/REK_f4dd28b390.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/048_REK_f4dd28b3_Rekomendacja_20nr_20104_2026_20do_20zlecenia_20MZ_20nr_2048_2026_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

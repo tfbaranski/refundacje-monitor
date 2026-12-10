@@ -1,0 +1,238 @@
+[
+ {
+  "czas": "2026-12-10T17:11:11+00:00",
+  "id": "35/2026",
+  "produkt": "Iqirvo",
+  "program": "B.183",
+  "rodzaj": "zdarzenie",
+  "etap": "obwieszczenie",
+  "opis": "Obwieszczenie – refundacja od 01.10.2026 (1/1 GTIN, B.183)",
+  "url": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-16-wrzesnia-2026-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-pazdziernika-2026-r",
+  "data": "2026-09-16"
+ },
+ {
+  "czas": "2026-12-10T17:11:11+00:00",
+  "id": "35/2026",
+  "produkt": "Iqirvo",
+  "program": "B.183",
+  "rodzaj": "status",
+  "opis": "Status: Uchwała Komisji Ekonomicznej → Refundacja (obwieszczenie)"
+ },
+ {
+  "czas": "2026-12-10T17:11:11+00:00",
+  "id": "33/2026",
+  "produkt": "Ramizek Plus",
+  "program": null,
+  "rodzaj": "zdarzenie",
+  "etap": "obwieszczenie",
+  "opis": "Obwieszczenie – refundacja od 01.07.2026 (1/1 GTIN)",
+  "url": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-17-czerwca-2026-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-lipca-2026-r",
+  "data": "2026-06-17"
+ },
+ {
+  "czas": "2026-12-10T17:11:11+00:00",
+  "id": "33/2026",
+  "produkt": "Ramizek Plus",
+  "program": null,
+  "rodzaj": "status",
+  "opis": "Status: Rekomendacja Prezesa AOTMiT → Refundacja (obwieszczenie)"
+ },
+ {
+  "czas": "2026-12-10T17:11:11+00:00",
+  "id": "27/2026",
+  "produkt": "Omvoh",
+  "program": "B.32",
+  "rodzaj": "zdarzenie",
+  "etap": "obwieszczenie",
+  "opis": "Obwieszczenie – refundacja od 01.10.2026 (2/2 GTIN, B.32)",
+  "url": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-16-wrzesnia-2026-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-pazdziernika-2026-r",
+  "data": "2026-09-16"
+ },
+ {
+  "czas": "2026-12-10T17:11:11+00:00",
+  "id": "27/2026",
+  "produkt": "Omvoh",
+  "program": "B.32",
+  "rodzaj": "status",
+  "opis": "Status: Uchwała Komisji Ekonomicznej → Refundacja (obwieszczenie)"
+ },
+ {
+  "czas": "2026-12-10T17:11:11+00:00",
+  "id": "25/2026",
+  "produkt": "Amvuttra",
+  "program": "B.162",
+  "rodzaj": "zdarzenie",
+  "etap": "obwieszczenie",
+  "opis": "Obwieszczenie – refundacja od 01.10.2026 (1/1 GTIN, B.162)",
+  "url": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-16-wrzesnia-2026-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-pazdziernika-2026-r",
+  "data": "2026-09-16"
+ },
+ {
+  "czas": "2026-12-10T17:11:11+00:00",
+  "id": "25/2026",
+  "produkt": "Amvuttra",
+  "program": "B.162",
+  "rodzaj": "status",
+  "opis": "Status: Uchwała Komisji Ekonomicznej → Refundacja (obwieszczenie)"
+ },
+ {
+  "czas": "2026-12-10T17:11:11+00:00",
+  "id": "20/2026",
+  "produkt": "Influvac",
+  "program": null,
+  "rodzaj": "zdarzenie",
+  "etap": "obwieszczenie",
+  "opis": "Obwieszczenie – refundacja od 01.07.2026 (1/1 GTIN)",
+  "url": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-17-czerwca-2026-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-lipca-2026-r",
+  "data": "2026-06-17"
+ },
+ {
+  "czas": "2026-12-10T17:11:11+00:00",
+  "id": "20/2026",
+  "produkt": "Influvac",
+  "program": null,
+  "rodzaj": "status",
+  "opis": "Status: Uchwała Komisji Ekonomicznej → Refundacja (obwieszczenie)"
+ },
+ {
+  "czas": "2026-12-10T17:11:11+00:00",
+  "id": "17/2026",
+  "produkt": "Braftovi",
+  "program": "B.4",
+  "rodzaj": "zdarzenie",
+  "etap": "obwieszczenie",
+  "opis": "Obwieszczenie – refundacja od 01.10.2026 (1/1 GTIN, B.4)",
+  "url": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-16-wrzesnia-2026-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-pazdziernika-2026-r",
+  "data": "2026-09-16"
+ },
+ {
+  "czas": "2026-12-10T17:11:11+00:00",
+  "id": "17/2026",
+  "produkt": "Braftovi",
+  "program": "B.4",
+  "rodzaj": "status",
+  "opis": "Status: Uchwała Komisji Ekonomicznej → Refundacja (obwieszczenie)"
+ },
+ {
+  "czas": "2026-12-10T17:11:11+00:00",
+  "id": "13/2026",
+  "produkt": "VORAXAZE",
+  "program": "B.181",
+  "rodzaj": "zdarzenie",
+  "etap": "obwieszczenie",
+  "opis": "Obwieszczenie – refundacja od 01.10.2026 (1/1 GTIN, B.181)",
+  "url": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-16-wrzesnia-2026-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-pazdziernika-2026-r",
+  "data": "2026-09-16"
+ },
+ {
+  "czas": "2026-12-10T17:11:11+00:00",
+  "id": "13/2026",
+  "produkt": "VORAXAZE",
+  "program": "B.181",
+  "rodzaj": "status",
+  "opis": "Status: Uchwała Komisji Ekonomicznej → Refundacja (obwieszczenie)"
+ },
+ {
+  "czas": "2026-12-10T17:11:11+00:00",
+  "id": "8/2026",
+  "produkt": "Efluelda",
+  "program": null,
+  "rodzaj": "zdarzenie",
+  "etap": "obwieszczenie",
+  "opis": "Obwieszczenie – refundacja od 01.07.2026 (1/1 GTIN)",
+  "url": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-17-czerwca-2026-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-lipca-2026-r",
+  "data": "2026-06-17"
+ },
+ {
+  "czas": "2026-12-10T17:11:11+00:00",
+  "id": "8/2026",
+  "produkt": "Efluelda",
+  "program": null,
+  "rodzaj": "status",
+  "opis": "Status: Uchwała Komisji Ekonomicznej → Refundacja (obwieszczenie)"
+ },
+ {
+  "czas": "2026-12-10T17:11:11+00:00",
+  "id": "7/2026",
+  "produkt": "Vaxigrip",
+  "program": null,
+  "rodzaj": "zdarzenie",
+  "etap": "obwieszczenie",
+  "opis": "Obwieszczenie – refundacja od 01.07.2026 (1/1 GTIN)",
+  "url": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-17-czerwca-2026-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-lipca-2026-r",
+  "data": "2026-06-17"
+ },
+ {
+  "czas": "2026-12-10T17:11:11+00:00",
+  "id": "7/2026",
+  "produkt": "Vaxigrip",
+  "program": null,
+  "rodzaj": "status",
+  "opis": "Status: Uchwała Komisji Ekonomicznej → Refundacja (obwieszczenie)"
+ },
+ {
+  "czas": "2026-12-10T17:11:11+00:00",
+  "id": "6/2026",
+  "produkt": "Lyvdelzi",
+  "program": "B.183",
+  "rodzaj": "zdarzenie",
+  "etap": "obwieszczenie",
+  "opis": "Obwieszczenie – refundacja od 01.10.2026 (1/1 GTIN, B.183)",
+  "url": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-16-wrzesnia-2026-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-pazdziernika-2026-r",
+  "data": "2026-09-16"
+ },
+ {
+  "czas": "2026-12-10T17:11:11+00:00",
+  "id": "6/2026",
+  "produkt": "Lyvdelzi",
+  "program": "B.183",
+  "rodzaj": "status",
+  "opis": "Status: Uchwała Komisji Ekonomicznej → Refundacja (obwieszczenie)"
+ },
+ {
+  "czas": "2026-12-10T17:11:11+00:00",
+  "id": "5/2026",
+  "produkt": "Ayvakyt",
+  "program": "B.115",
+  "rodzaj": "zdarzenie",
+  "etap": "obwieszczenie",
+  "opis": "Obwieszczenie – refundacja od 01.01.2026 (1/1 GTIN, B.115)",
+  "url": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-18-grudnia-2025-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-stycznia-2026-r",
+  "data": "2025-12-18"
+ },
+ {
+  "czas": "2026-12-10T17:11:11+00:00",
+  "id": "5/2026",
+  "produkt": "Ayvakyt",
+  "program": "B.115",
+  "rodzaj": "status",
+  "opis": "Status: Uchwała Komisji Ekonomicznej → Refundacja (obwieszczenie)"
+ },
+ {
+  "czas": "2026-12-10T17:11:11+00:00",
+  "id": "3/2026",
+  "produkt": "Embavi",
+  "program": null,
+  "rodzaj": "zdarzenie",
+  "etap": "obwieszczenie",
+  "opis": "Obwieszczenie – refundacja od 01.07.2026 (2/2 GTIN)",
+  "url": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-17-czerwca-2026-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-lipca-2026-r",
+  "data": "2026-06-17"
+ },
+ {
+  "czas": "2026-12-10T17:11:11+00:00",
+  "id": "3/2026",
+  "produkt": "Embavi",
+  "program": null,
+  "rodzaj": "status",
+  "opis": "Status: Uchwała Komisji Ekonomicznej → Refundacja (obwieszczenie)"
+ },
+ {
+  "czas": "2026-12-10T17:11:11+00:00",
+  "id": "1/2026",
+  "produkt": "Ladinorm",
+  "program": null,
+  "rodzaj": "nowy_proces",
+  "opis": "Nowe zlecenie MZ: Ladinorm, Ramiprilum + Bisoprololi fumaras, kaps. twarde, 5 mg + 5 mg, 30 szt., GTIN: 05995327198385; Ladinorm, Ramiprilum + Bisoprololi fumaras, kaps. twarde, "
+ }
+]

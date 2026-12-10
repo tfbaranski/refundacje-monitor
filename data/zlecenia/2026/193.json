@@ -11,10 +11,11 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/193/RPT/193_DRTM.4121.2.2026_Zmiany%20w%20programie%20B.125._BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "096d7499acfc1c456ee292fce1d0ba053a16a4a303271dac9983a73bd0c0cc96",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/193/RPT_096d7499ac.txt",
    "rozmiar": 1352529,
-   "tekst": "teksty/aotmit/2026/193/RPT_096d7499ac.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/193_RPT_096d7499_193_DRTM.4121.2.2026_Zmiany_20w_20programie_20B.125._BIP_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [],

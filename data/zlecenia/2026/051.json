@@ -13,77 +13,86 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 51/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/051/AW/51_Imaavy_DOWM.4131.6.2026_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "6374ca2f7f51a9b3031cb91bdbf9487b683aba418cc8d83ed2f628704d99c50e",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/051/AW_6374ca2f7f.txt",
    "rozmiar": 1522489,
-   "tekst": "teksty/aotmit/2026/051/AW_6374ca2f7f.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/051_AW_6374ca2f_51_Imaavy_DOWM.4131.6.2026_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 51/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/051/AW/51_Imaavy_DOWM.4131.6.2026_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "d5657cf3f89eb393d516c7cfc75818cc8f55826381a58d2efd362a9deea496ea",
-   "rozmiar": 3911102
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 3911102,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/051_AW_d5657cf3_51_Imaavy_DOWM.4131.6.2026_AKL.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 51/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/051/AW/51_Imaavy_DOWM.4131.6.2026_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "8208cb6860a0367cf2c378dbb7c885a88321a16a9be07772a5dc6728dfb2140b",
-   "rozmiar": 1347153
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 1347153,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/051_AW_8208cb68_51_Imaavy_DOWM.4131.6.2026_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 51/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/051/AW/51_Imaavy_DOWM.4131.6.2026_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "537fa9974caa1f013c3e660012241638e57d206873e22ef6835c238946ed9cc7",
-   "rozmiar": 894281
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 894281,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/051_AW_537fa997_51_Imaavy_DOWM.4131.6.2026_BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 51/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/051/AW/51_Imaavy_DOWM.4131.6.2026_odp_wym_min.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "f497bf8bd7223e58030957ea3a32c3516052d0327249ca71aac9ef8ba7557b70",
-   "rozmiar": 340366
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 340366,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/051_AW_f497bf8b_51_Imaavy_DOWM.4131.6.2026_odp_wym_min.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 51/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/051/AWA/51_Imaavy_DOWM.4131.6.2026_AWA_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "f1100e81717a4cb964b595afb7b62bad4c52f2fdc5c459bfa20a991986635143",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/051/AWA_f1100e8171.txt",
    "rozmiar": 1528733,
-   "tekst": "teksty/aotmit/2026/051/AWA_f1100e8171.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/051_AWA_f1100e81_51_Imaavy_DOWM.4131.6.2026_AWA_BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 51/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/051/UW/51%20formularz%20uwag%20DOWM.4131.6.2026%20Imaavy.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "ff03f0412a0b7d96ca411c4db216519f9e03111148717aece9a90c6d9a555685",
-   "rozmiar": 44279
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 44279,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/051_UW_ff03f041_51_20formularz_20uwag_20DOWM.4131.6.2026_20Imaavy.docx"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 103/2026 dozlecenia 51/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/051/REK/2026%2007%2022%20Rekomendacja%20103_2026%20Imaavy%20Biuletyn_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "afb110f9c7ce7c50e63354fa2593b04978688e86ba396c832fc52b0a4998e50f",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/051/REK_afb110f9c7.txt",
    "rozmiar": 533300,
-   "tekst": "teksty/aotmit/2026/051/REK_afb110f9c7.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/051_REK_afb110f9_2026_2007_2022_20Rekomendacja_20103_2026_20Imaavy_20Biuletyn_REOPTR.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 97/2026 do zlecenia: 189/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/051/SRP/260720.198.97%20Imaavy%20artykuł%2035%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "3ffe5c3000cc7892b4d1528247a48403cb84770b9f458cfa7dd6fb3913413d9f",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/051/SRP_3ffe5c3000.txt",
    "rozmiar": 548715,
-   "tekst": "teksty/aotmit/2026/051/SRP_3ffe5c3000.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/051_SRP_3ffe5c30_260720.198.97_20Imaavy_20artyku_2035_20BIP_20REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

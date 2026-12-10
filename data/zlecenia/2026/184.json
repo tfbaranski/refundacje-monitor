@@ -12,28 +12,31 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/184/RPT/184_OTOW.414.7.2026_Calcort%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "fdc8e1757f35028f85a11777e85e1dfa98ec589864558a9b1341d922824808ba",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/184/RPT_fdc8e1757f.txt",
    "rozmiar": 486221,
-   "tekst": "teksty/aotmit/2026/184/RPT_fdc8e1757f.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/184_RPT_fdc8e175_184_OTOW.414.7.2026_Calcort_20BIP.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 180/2026 do zlecenia: 184/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/184/SRP/261116.327.180%20Calcort%20artykuł%2039%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "eb3c4d22c1c4f8deddcb37e6e454b329f6f4ae47fbaec5774901483a78d5581f",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/184/SRP_eb3c4d22c1.txt",
    "rozmiar": 364958,
-   "tekst": "teksty/aotmit/2026/184/SRP_eb3c4d22c1.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/184_SRP_eb3c4d22_261116.327.180_20Calcort_20artyku_2039_20zacz.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 187/2026 do zlecenia 184/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/184/REK/Rekomendacja%20nr%20187_2026%20Calcort%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "3408fcd2845601cd28b88d4165bd6a01abf188e4e730c4289fbf6be00068fb8b",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/184/REK_3408fcd284.txt",
    "rozmiar": 652133,
-   "tekst": "teksty/aotmit/2026/184/REK_3408fcd284.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/184_REK_3408fcd2_Rekomendacja_20nr_20187_2026_20Calcort_20BIP.pdf"
   }
  ],
  "zglaszajacy": [],

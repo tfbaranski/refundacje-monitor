@@ -13,77 +13,86 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 142/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/142/AW/142_AW_PKU_GMPro_Delight_OTLI.4130.2.2026_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "cddfa287cc40f1726c3bcd54bde77d9108540d4579dc459b220afa6db96cc3f8",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/142/AW_cddfa287cc.txt",
    "rozmiar": 6934274,
-   "tekst": "teksty/aotmit/2026/142/AW_cddfa287cc.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/142_AW_cddfa287_142_AW_PKU_GMPro_Delight_OTLI.4130.2.2026_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 142/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/142/AW/142_AW_PKU_GMPro_Delight_OTLI.4130.2.2026_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "afcd4885dae12ac5281308f91720e8c414e247daff9c6471a2b39df40b2b606e",
-   "rozmiar": 12525378
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 12525378,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/142_AW_afcd4885_142_AW_PKU_GMPro_Delight_OTLI.4130.2.2026_AKL.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 142/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/142/AW/142_AW_PKU_GMPro_Delight_OTLI.4130.2.2026_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "04fc77f88240f066acf6ae357aff15829515629d043f7c09675aaeda724409d4",
-   "rozmiar": 5376969
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 5376969,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/142_AW_04fc77f8_142_AW_PKU_GMPro_Delight_OTLI.4130.2.2026_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 142/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/142/AW/142_AW_PKU_GMPro_Delight_OTLI.4130.2.2026_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "e749f70ed6756f59637d3504d6c8442773038a0525cf4361ab1e344e79c66f82",
-   "rozmiar": 7251381
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 7251381,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/142_AW_e749f70e_142_AW_PKU_GMPro_Delight_OTLI.4130.2.2026_BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 142/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/142/AW/142_AW_PKU_GMPro_Delight_OTLI.4130.2.2026_odpowiedz_wym_min.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "e5b1669ea3918d21d4f796e9ca9bf90368d0ea570343407f19091bf8af9aa115",
-   "rozmiar": 250212
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 250212,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/142_AW_e5b1669e_142_AW_PKU_GMPro_Delight_OTLI.4130.2.2026_odpowiedz_wym_min.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 142/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/142/AWA/142_AWA_PKU_GMPro_Delight_OTLI.4130.2.2026_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "63134a9f72290a762015aa556fb5a50414ca18969492e563547ec0ad1f2d4ffa",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/142/AWA_63134a9f72.txt",
    "rozmiar": 707901,
-   "tekst": "teksty/aotmit/2026/142/AWA_63134a9f72.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/142_AWA_63134a9f_142_AWA_PKU_GMPro_Delight_OTLI.4130.2.2026_BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 142/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/142/UW/142_UW_FORM_OTLI.4130.2.2026_PKU_GMPro_Delight.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "aed0e06d30f693cd4740d04787f677f2334ca77db72b10081a7f75127fa99a3a",
-   "rozmiar": 42666
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 42666,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/142_UW_aed0e06d_142_UW_FORM_OTLI.4130.2.2026_PKU_GMPro_Delight.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 130/2026 do zlecenia: 142/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/142/SRP/260907.258.130%20PKU%20GMPro%20DelightBerry,%20Delight%20Tropical%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "cb89aba2217a99eef0f8237675aabd2ee931229a83c6d5568d03593f644f7b41",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/142/SRP_cb89aba221.txt",
    "rozmiar": 535849,
-   "tekst": "teksty/aotmit/2026/142/SRP_cb89aba221.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/142_SRP_cb89aba2_260907.258.130_20PKU_20GMPro_20DelightBerry_20Delight_20Tropical_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 136/2026 do zlecenia MZ nr 142/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/142/REK/Rekomendacja%20136_2026%20PKU%20GMPro%20Delight%20publikacja_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "ce7e1c424785bd40acc6b1d40a7e666b9c05872b380b50ecff21ed8be1438d3b",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/142/REK_ce7e1c4247.txt",
    "rozmiar": 649144,
-   "tekst": "teksty/aotmit/2026/142/REK_ce7e1c4247.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/142_REK_ce7e1c42_Rekomendacja_20136_2026_20PKU_20GMPro_20Delight_20publikacja_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [],

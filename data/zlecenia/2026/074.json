@@ -13,77 +13,86 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 74/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/074/AW/74_Vyvgart_DOWM.4131.7.2026_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "47f7985f5bc1bd0c80147f5b187a3070b57b6148937e9851867d4428cf12bc6d",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/074/AW_47f7985f5b.txt",
    "rozmiar": 10333508,
-   "tekst": "teksty/aotmit/2026/074/AW_47f7985f5b.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/074_AW_47f7985f_74_Vyvgart_DOWM.4131.7.2026_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 74/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/074/AW/74_Vyvgart_DOWM.4131.7.2026_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "75e86c7ebd381069d46589a732131c4ac06bfac2deed8872c1769ec62c273fca",
-   "rozmiar": 25648712
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 25648712,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/074_AW_75e86c7e_74_Vyvgart_DOWM.4131.7.2026_AKL.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 74/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/074/AW/74_Vyvgart_DOWM.4131.7.2026_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "a653233c3fa42140c6a919d4bf20cad3633effec2f45f8ad55231c6f7e5f23a9",
-   "rozmiar": 9574907
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 9574907,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/074_AW_a653233c_74_Vyvgart_DOWM.4131.7.2026_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 74/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/074/AW/74_Vyvgart_DOWM.4131.7.2026_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "2f11b6bcf83ded78ef7a99f13aa96e9eea7e54686a60c537840d4cf72d4ae3d0",
-   "rozmiar": 7757058
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 7757058,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/074_AW_2f11b6bc_74_Vyvgart_DOWM.4131.7.2026_BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 74/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/074/AW/74_Vyvgart_DOWM.4131.7.2026_dop_wym_min.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "c67de5dbde76b8a60ab85baa4f5d88661c37236e51388326be76cbbd4551134b",
-   "rozmiar": 412058
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 412058,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/074_AW_c67de5db_74_Vyvgart_DOWM.4131.7.2026_dop_wym_min.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 74/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/074/AWA/74_Vyvgart_DOWM.4131.7.2026_AWA_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "07cc2560560cbb0e1176dc384ec6c6f3e70c8bd31b40b859c0c614e4b1468ecd",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/074/AWA_07cc256056.txt",
    "rozmiar": 1087468,
-   "tekst": "teksty/aotmit/2026/074/AWA_07cc256056.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/074_AWA_07cc2560_74_Vyvgart_DOWM.4131.7.2026_AWA_BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 74/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/074/UW/74%20formularz%20uwag%20DOWM.4131.7.2026%20Vyvgart.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "b10946e59158f69e0896039887c17040cfa18216ea51cafd685d27aa38ec16f7",
-   "rozmiar": 44680
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 44680,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/074_UW_b10946e5_74_20formularz_20uwag_20DOWM.4131.7.2026_20Vyvgart.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 136/2026 do zlecenia: 74/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/074/SRP/260914.268.136%20Vyvgart%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "6c3b6e7d28483a52a68dd4b47319097aaeb8097ceb13b2e2315812a86f459727",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/074/SRP_6c3b6e7d28.txt",
    "rozmiar": 533701,
-   "tekst": "teksty/aotmit/2026/074/SRP_6c3b6e7d28.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/074_SRP_6c3b6e7d_260914.268.136_20Vyvgart_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 142/2026 do zlecenia MZ nr 74/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/074/REK/2026%2009%2018%20Rekomendacja%20142_2026%20Vyvgart%20Biuletyn_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "4c6f58c026bd45778bfd119c571100f3ce7655e112991230a2af6f5ffd4126da",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/074/REK_4c6f58c026.txt",
    "rozmiar": 716714,
-   "tekst": "teksty/aotmit/2026/074/REK_4c6f58c026.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/074_REK_4c6f58c0_2026_2009_2018_20Rekomendacja_20142_2026_20Vyvgart_20Biuletyn_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

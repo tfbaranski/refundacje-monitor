@@ -13,76 +13,85 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 15/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/015/AW/15_AW_OTLI.4130.1.2026_Lokelma_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "24f8dfcaa0fc3974e8904c5ae43de4be1bbd52ff8bed0a6b5e2a8fb978a503ae",
-   "rozmiar": 17286625
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 17286625,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/015_AW_24f8dfca_15_AW_OTLI.4130.1.2026_Lokelma_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 15/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/015/AW/15_AW_OTLI.4130.1.2026_Lokelma_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "8182a99bf754fe0b8681b064b9752d4ab62e1ac8b135896ace4c5b000b493677",
-   "rozmiar": 22593688
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 22593688,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/015_AW_8182a99b_15_AW_OTLI.4130.1.2026_Lokelma_AKL.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 15/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/015/AW/15_AW_OTLI.4130.1.2026_Lokelma_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "89750c65e35b6e9aa5b04f6305fde57fb5d55bb4e731b83bcbfd83a12be8bc38",
-   "rozmiar": 22255197
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 22255197,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/015_AW_89750c65_15_AW_OTLI.4130.1.2026_Lokelma_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 15/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/015/AW/15_AW_OTLI.4130.1.2026_Lokelma_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "6b431ce4fd21f619928876c58c9968e50d0d53723a9d7271d1cce5b5e87ddf1b",
-   "rozmiar": 10827812
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 10827812,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/015_AW_6b431ce4_15_AW_OTLI.4130.1.2026_Lokelma_BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 15/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/015/AW/15_AW_OTLI.4130.1.2026_Lokelma_odp_wym_min.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "80a6ba0f3dd31c851d03bdcea9fcb0798174749bca297048ab4f744deebb96fd",
-   "rozmiar": 3173759
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 3173759,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/015_AW_80a6ba0f_15_AW_OTLI.4130.1.2026_Lokelma_odp_wym_min.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 15/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/015/AWA/15_AW_OTLI.4130.1.2026_Lokelma_BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "4db9ed4093ee7d43236ae5f81d99b51a39b1f3eba0fe1ca77154c5fd6691a3f1",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/015/AWA_4db9ed4093.txt",
    "rozmiar": 7263126,
-   "tekst": "teksty/aotmit/2026/015/AWA_4db9ed4093.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/015_AWA_4db9ed40_15_AW_OTLI.4130.1.2026_Lokelma_BIP.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 15/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/015/UW/15_UW_FORM_OTLI.4130.1.2026_Lokelma.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "34b436a8a52f2f8b5806e014573ca94d3a13dddfc99f425cc98215dcde2d4b6a",
-   "rozmiar": 42307
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 42307,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/015_UW_34b436a8_15_UW_FORM_OTLI.4130.1.2026_Lokelma.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 58/2026 do zlecenia: 15/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/015/SRP/260504.134.58%20Lokelma%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "2c45fa9fea99e114ebc4717de4c9e1339ad62fcebb6dce0f4710be5e67a28754",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/015/SRP_2c45fa9fea.txt",
    "rozmiar": 518298,
-   "tekst": "teksty/aotmit/2026/015/SRP_2c45fa9fea.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/015_SRP_2c45fa9f_260504.134.58_20Lokelma_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 63/2026 do zlecenia 15/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/015/REK/2026%2005%2007%20Rekomendacja%2063_2026%20Lokelma%20Biuletyn_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "0a2996cd91861c64606a2aca6b2e44333cc7b882f6058cb2dd075e27f3c35c9c",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/015/REK_0a2996cd91.txt",
    "rozmiar": 561922,
-   "tekst": "teksty/aotmit/2026/015/REK_0a2996cd91.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/015_REK_0a2996cd_2026_2005_2007_20Rekomendacja_2063_2026_20Lokelma_20Biuletyn_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

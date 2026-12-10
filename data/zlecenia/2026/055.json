@@ -13,76 +13,85 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 55/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/055/AW/55_OTOW.4130.6.2026_Anzupgo_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "ebb150d30a1c3ae9db78e9b8d96dc4f603fa7726e2d123648f223b64f0be2b5d",
-   "rozmiar": 15211187
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 15211187,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/055_AW_ebb150d3_55_OTOW.4130.6.2026_Anzupgo_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 55/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/055/AW/55_OTOW.4130.6.2026_Anzupgo_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "a056d7570b825619fb9095dac0ebfc6b4a99a14fb03a7e8a0ea2e7febb2df513",
-   "rozmiar": 28135844
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 28135844,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/055_AW_a056d757_55_OTOW.4130.6.2026_Anzupgo_AKL.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 55/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/055/AW/55_OTOW.4130.6.2026_Anzupgo_CUA.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "9e24bd901a1f79375e25061673816c600d2598f9bf3af1d85f7dcdb017751964",
-   "rozmiar": 11194484
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 11194484,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/055_AW_9e24bd90_55_OTOW.4130.6.2026_Anzupgo_CUA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 55/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/055/AW/55_OTOW.4130.6.2026_Anzupgo_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "d51f64672ad76dd41b2b0cf396abb5389af8dd09b20d7f2f6661149fd78e78e3",
-   "rozmiar": 6986849
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 6986849,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/055_AW_d51f6467_55_OTOW.4130.6.2026_Anzupgo_BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 55/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/055/AW/55_OTOW.4130.6.2026_Anzupgo_Uzupelnienia.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "382c5d83f7c93e4a5cf7f3c92f8ca343261fd261e4a10b3a9cb7ea28b3245569",
-   "rozmiar": 14267342
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 14267342,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/055_AW_382c5d83_55_OTOW.4130.6.2026_Anzupgo_Uzupelnienia.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 55/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/055/AWA/055_OTOW.4130.6.2026_Anzupgo_AWA_BIP%20v2_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "bf16ad0e5d61ebb184c1efd002d631d87f11fdafb1cb450fe4e1286b7dd6175d",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/055/AWA_bf16ad0e5d.txt",
    "rozmiar": 1459128,
-   "tekst": "teksty/aotmit/2026/055/AWA_bf16ad0e5d.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/055_AWA_bf16ad0e_055_OTOW.4130.6.2026_Anzupgo_AWA_BIP_20v2_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 55/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/055/UW/055%20formularz%20uwag%20OTOW.4130.6.2026%20Anzupgo.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "26bb18ff7dcc926a50c7937413d95e972bac08372dd36b866ba3e328aa9189c1",
-   "rozmiar": 45267
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 45267,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/055_UW_26bb18ff_055_20formularz_20uwag_20OTOW.4130.6.2026_20Anzupgo.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 107/2026 do zlecenia: 55/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/055/SRP/260728.216.107%20Anzupgo%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "439154f7138364585bfc75649066d62944c359aedf37c59f5ae3220f70b1dbf3",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/055/SRP_439154f713.txt",
    "rozmiar": 515078,
-   "tekst": "teksty/aotmit/2026/055/SRP_439154f713.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/055_SRP_439154f7_260728.216.107_20Anzupgo_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 113/2026 do zlecenia MZ nr 55/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/055/REK/Rekomendacja%20113_2026%20Anzupgo%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "2da5ef3555731b0fa5f774f07dde072cb683974152d1072dd997acea9c6cd490",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/055/REK_2da5ef3555.txt",
    "rozmiar": 662655,
-   "tekst": "teksty/aotmit/2026/055/REK_2da5ef3555.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/055_REK_2da5ef35_Rekomendacja_20113_2026_20Anzupgo_20BIP_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [],

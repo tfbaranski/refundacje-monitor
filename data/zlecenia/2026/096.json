@@ -11,10 +11,11 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/096/RPT/OTLI.4121.2.2026_off_B6%20zaczernienia_anonymized_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "459def02936c457f0d186affa53479bd9de0107cdcd8b553c3a5c996e4516aea",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/096/RPT_459def0293.txt",
    "rozmiar": 639447,
-   "tekst": "teksty/aotmit/2026/096/RPT_459def0293.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/096_RPT_459def02_OTLI.4121.2.2026_off_B6_20zaczernienia_anonymized_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [],

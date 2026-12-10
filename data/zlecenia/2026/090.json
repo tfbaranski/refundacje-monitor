@@ -11,19 +11,21 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/090/RPT/Raport%20analityczny%20Porada%20leczenia%20zeza.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "ebb31cc7ea1b6cc49ae4e8880fc832cb1bbfe9e9a3b0afb407b41a08ac69b545",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/090/RPT_ebb31cc7ea.txt",
    "rozmiar": 1075971,
-   "tekst": "teksty/aotmit/2026/090/RPT_ebb31cc7ea.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/090_RPT_ebb31cc7_Raport_20analityczny_20Porada_20leczenia_20zeza.pdf"
   },
   {
    "typ": "OPZ",
    "nazwa": "Opinia 57/2026 do zlecenia 90/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/090/OPZ/OPINIA%2057%202026%20w%20sprawie%20zmiany%20warunków%20porady%20leczenie%20zeza.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "5082a1614d3f2acc8b01bb441d4a45a02a52ec29a1fb96e1d6ecd4f3248d6e4d",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/090/OPZ_5082a1614d.txt",
    "rozmiar": 168681,
-   "tekst": "teksty/aotmit/2026/090/OPZ_5082a1614d.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/090_OPZ_5082a161_OPINIA_2057_202026_20w_20sprawie_20zmiany_20warunkow_20porady_20leczenie_20zeza.pdf"
   }
  ],
  "zglaszajacy": [],

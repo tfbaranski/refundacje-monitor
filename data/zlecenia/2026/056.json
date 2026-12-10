@@ -12,28 +12,31 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/056/RPT/56_OTLI.414.2.2026_Lyfnua_Raport_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "8abacd798f152a028400ef88947a4a4a662eb9538db28133773e6222dc3ebea6",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/056/RPT_8abacd798f.txt",
    "rozmiar": 669407,
-   "tekst": "teksty/aotmit/2026/056/RPT_8abacd798f.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/056_RPT_8abacd79_56_OTLI.414.2.2026_Lyfnua_Raport_REOPTR.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 123/2026 do zlecenia: 56/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/056/SRP/260824.244.123%20Lyfnua%20artykuł%2039%20zacz%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "5924632acf9f26af3e2ac450c89162a978b22f09c6384d66380923e03bfee649",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/056/SRP_5924632acf.txt",
    "rozmiar": 536619,
-   "tekst": "teksty/aotmit/2026/056/SRP_5924632acf.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/056_SRP_5924632a_260824.244.123_20Lyfnua_20artyku_2039_20zacz_20BIP_20REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 129/2026 do zlecenia MZ nr 56/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/056/REK/2026%2008%2031%20Rekomendacja%20nr%20129_2026%20Lyfnua_BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "cecfe91668b223bcdbe5420bc5ef313435ceebb2f5328cd592d131940c817596",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/056/REK_cecfe91668.txt",
    "rozmiar": 644479,
-   "tekst": "teksty/aotmit/2026/056/REK_cecfe91668.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/056_REK_cecfe916_2026_2008_2031_20Rekomendacja_20nr_20129_2026_20Lyfnua_BIP.pdf"
   }
  ],
  "zglaszajacy": [],

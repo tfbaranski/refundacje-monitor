@@ -12,10 +12,11 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/031/RPT/OTAD.415.2.2026_Ramiprilum-Indapamidum_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "3785df81cecba388da835becf206e9709aa68fc8f08ffdadbb29bc8a51b01319",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/031/RPT_3785df81ce.txt",
    "rozmiar": 1023386,
-   "tekst": "teksty/aotmit/2026/031/RPT_3785df81ce.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/031_RPT_3785df81_OTAD.415.2.2026_Ramiprilum-Indapamidum_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [],

@@ -11,28 +11,31 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/042/RPT/DMiOSZ.4100.1.2026%20Raport%20Endoprotezoplastyka%20robotowa_zakreslenia_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "cf96278a11d1dd15af8894ea2c8bebf30ea46846823542afc335f188ddaf92c9",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/042/RPT_cf96278a11.txt",
    "rozmiar": 4535032,
-   "tekst": "teksty/aotmit/2026/042/RPT_cf96278a11.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/042_RPT_cf96278a_DMiOSZ.4100.1.2026_20Raport_20Endoprotezoplastyka_20robotowa_zakreslenia_REOPTR.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 157/2026 do zlecenia: 42/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/042/SRP/261026.299.157%20endoprotezoplastyki%20kolana%20artykuł%2031c%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "9f03c0c894fd611695265f0509a7c671eb63f35f4484337ca2346c329e037e1c",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/042/SRP_9f03c0c894.txt",
    "rozmiar": 368934,
-   "tekst": "teksty/aotmit/2026/042/SRP_9f03c0c894.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/042_SRP_9f03c0c8_261026.299.157_20endoprotezoplastyki_20kolana_20artyku_2031c_20zacz.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 163/2026 do zlecenia 42/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/042/REK/Rekomendacja%20163%202026%20Endoprotezoplastyka%20kolana%20wspomagana%20robotowo.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "7d17b2e783461b12b448eda8c1319a4abb24efa2f3a8a1f4b9d9657bf01cd879",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/042/REK_7d17b2e783.txt",
    "rozmiar": 174470,
-   "tekst": "teksty/aotmit/2026/042/REK_7d17b2e783.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/042_REK_7d17b2e7_Rekomendacja_20163_202026_20Endoprotezoplastyka_20kolana_20wspomagana_20robotowo.pdf"
   }
  ],
  "zglaszajacy": [],

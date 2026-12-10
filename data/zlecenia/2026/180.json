@@ -13,59 +13,66 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 180/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/180/AW/Saphnelo%20SC%20APD%20v_1.0.docx%20(wersja%20czarna).pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "47da3b3b9894c17716f98470ebb09ba74200975bcb5ba7f77d646349732b512a",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/180/AW_47da3b3b98.txt",
    "rozmiar": 2833428,
-   "tekst": "teksty/aotmit/2026/180/AW_47da3b3b98.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/180_AW_47da3b3b_Saphnelo_20SC_20APD_20v_1.0.docx_20_wersja_20czarna_.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 180/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/180/AW/Saphnelo%20SC%20AKL%20v_1.0%20(wersja%20czarna).pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "b05ea0022f3561ffe56545fd5a6289672f2a5191d26f2ccaf3d2e3685bf4a43c",
-   "rozmiar": 7173856
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 7173856,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/180_AW_b05ea002_Saphnelo_20SC_20AKL_20v_1.0_20_wersja_20czarna_.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 180/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/180/AW/Saphnelo%20SC%20CMA%20v_1.0%20(wersja%20czarna).pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "0adb582d230b0ca49dcfae9b7d56ac354a7997cd00ece52d26837e6c3c59f4e5",
-   "rozmiar": 1043373
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 1043373,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/180_AW_0adb582d_Saphnelo_20SC_20CMA_20v_1.0_20_wersja_20czarna_.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 180/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/180/AW/Saphnelo%20SC%20BIA%20v_1.0%20(wersja%20czarna).pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "8546f261c5371c4032ea390f23ea2c2c309008bd906026ad515b3429b1e2520a",
-   "rozmiar": 1059178
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 1059178,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/180_AW_8546f261_Saphnelo_20SC_20BIA_20v_1.0_20_wersja_20czarna_.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 180/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/180/AW/Saphnelo_SC_odpowiedź%20na%20minimalne%2006%2011%202026%20(wersja%20czarna).pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "28740c70812d8d1069aa4a1cd805cffc7c0971ed6dd31f9af552838a44ed9137",
-   "rozmiar": 800336
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 800336,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/180_AW_28740c70_Saphnelo_SC_odpowiedz_20na_20minimalne_2006_2011_202026_20_wersja_20czarna_.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 180/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/180/AWA/DOWM.4131.12.2026_AWA_Saphnelo(anifrolumabum)%20-%20BIP%20reoptr.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "da77efdd0fb5982b7bafea166c63a0f4e9930e9189328db4d0dbb54f572d151f",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/180/AWA_da77efdd0f.txt",
    "rozmiar": 801803,
-   "tekst": "teksty/aotmit/2026/180/AWA_da77efdd0f.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/180_AWA_da77efdd_DOWM.4131.12.2026_AWA_Saphnelo_anifrolumabum_20-_20BIP_20reoptr.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 180/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/180/UW/180%20formularz%20uwag%20DOWM.4131.12.2026%20Saphnelo.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "1f83a42817facdb57076e5494118bfc52910525e30bc8eba4a10d77285d6aa4b",
-   "rozmiar": 44693
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 44693,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/180_UW_1f83a428_180_20formularz_20uwag_20DOWM.4131.12.2026_20Saphnelo.docx"
   }
  ],
  "zglaszajacy": [

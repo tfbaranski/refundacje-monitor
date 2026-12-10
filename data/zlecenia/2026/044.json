@@ -13,77 +13,86 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 44/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/044/AW/44_AW_4131.3.2026%20_Dupixent_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "658556aeac357f380ee6f6b083ee849472236904e61656ef146ff13b9de0ec80",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/044/AW_658556aeac.txt",
    "rozmiar": 6469249,
-   "tekst": "teksty/aotmit/2026/044/AW_658556aeac.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/044_AW_658556ae_44_AW_4131.3.2026_20_Dupixent_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 44/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/044/AW/44_AW_4131.3.2026%20_Dupixent_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "5846629fa00641c9b3011cab96b00230347dee321df0713f578b8613d7d2604b",
-   "rozmiar": 9333996
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 9333996,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/044_AW_5846629f_44_AW_4131.3.2026_20_Dupixent_AKL.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 44/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/044/AW/44_AW_4131.3.2026%20_Dupixent_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "87fe1783c7bd8b7c4d4248ed0807b65399922255238d9a7fb2a2d662009a5560",
-   "rozmiar": 8598096
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 8598096,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/044_AW_87fe1783_44_AW_4131.3.2026_20_Dupixent_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 44/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/044/AW/44_AW_4131.3.2026%20_Dupixent_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "213eeb0fc26b06486369c6948b3f3ada22102676479f9abfce6f798bccc2250b",
-   "rozmiar": 4338852
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 4338852,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/044_AW_213eeb0f_44_AW_4131.3.2026_20_Dupixent_BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 44/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/044/AW/44_AW_4131.3.2026%20_Dupixent_ODP.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "ae12b776a7d32e736e7f5978d9a5910db74f58a04224507a7853d14c714d8cb5",
-   "rozmiar": 2820793
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 2820793,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/044_AW_ae12b776_44_AW_4131.3.2026_20_Dupixent_ODP.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 44/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/044/AWA/DWOK.4131.3.2026%20Raport%20Dupixent%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "68a103e4bf46db4d343325f7867721347712d146cb59c0795032cc1ea28de6f5",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/044/AWA_68a103e4bf.txt",
    "rozmiar": 940847,
-   "tekst": "teksty/aotmit/2026/044/AWA_68a103e4bf.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/044_AWA_68a103e4_DWOK.4131.3.2026_20Raport_20Dupixent_20BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 44/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/044/UW/044%20uwagi%20do%20analizy%20DWOK.4131.3.2026%20Dupixent.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "ac453a6da3817a4fef339b6336a5757e2c93eec0f76f775fd59d98c771e97019",
-   "rozmiar": 37127
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 37127,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/044_UW_ac453a6d_044_20uwagi_20do_20analizy_20DWOK.4131.3.2026_20Dupixent.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 68/2026 do zlecenia: 44/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/044/SRP/260525.153.68%20Dupixent%20artykuł%2035%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "99827c61301035434482f9f485f0ecc78682712248346dcb6239a52a137d5bd2",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/044/SRP_99827c6130.txt",
    "rozmiar": 548182,
-   "tekst": "teksty/aotmit/2026/044/SRP_99827c6130.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/044_SRP_99827c61_260525.153.68_20Dupixent_20artyku_2035_20BIP_20REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 73/2026 do zlecenia MZ nr 44/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/044/REK/Rekomendacja%20nr%2073_2026%20do%20zlecenia%20MZ%20nr%2044_2026_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "f3fbb5cbc9ba36af36dcce3adc57e8d1d4be91dc57a7dab2a6718b2c552d7105",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/044/REK_f3fbb5cbc9.txt",
    "rozmiar": 525266,
-   "tekst": "teksty/aotmit/2026/044/REK_f3fbb5cbc9.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/044_REK_f3fbb5cb_Rekomendacja_20nr_2073_2026_20do_20zlecenia_20MZ_20nr_2044_2026_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

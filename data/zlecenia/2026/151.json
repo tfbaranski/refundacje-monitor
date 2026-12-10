@@ -11,19 +11,21 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/151/RPT/Raport_Mykofenolan_off-label_BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "8a76bd54584cdf938fcd417bc30a69e37557cf9691ed7b5eb50393769fd07574",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/151/RPT_8a76bd5458.txt",
    "rozmiar": 514299,
-   "tekst": "teksty/aotmit/2026/151/RPT_8a76bd5458.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/151_RPT_8a76bd54_Raport_Mykofenolan_off-label_BIP.pdf"
   },
   {
    "typ": "ORP",
    "nazwa": "ORP 134/2026 do zlecenia: 151/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/151/ORP/260914.272.134%20Mycophenolas%20mofetil%20artykuł%2040%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "55d9781f68fd9f6c4db92839aaf6a497040be82eff6e5f0831b332cdf1523da6",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/151/ORP_55d9781f68.txt",
    "rozmiar": 373020,
-   "tekst": "teksty/aotmit/2026/151/ORP_55d9781f68.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/151_ORP_55d9781f_260914.272.134_20Mycophenolas_20mofetil_20artyku_2040_20zacz.pdf"
   }
  ],
  "zglaszajacy": [],

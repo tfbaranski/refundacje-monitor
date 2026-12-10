@@ -13,69 +13,77 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 160/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/160/AW/160_AW_Nucala_OTLI.4131.5.2026_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "6c29ab42b44e96f93f68331e4b55c620458c59bd4eee666639655c74040c6c5c",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/160/AW_6c29ab42b4.txt",
    "rozmiar": 8074978,
-   "tekst": "teksty/aotmit/2026/160/AW_6c29ab42b4.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/160_AW_6c29ab42_160_AW_Nucala_OTLI.4131.5.2026_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 160/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/160/AW/160_AW_Nucala_OTLI.4131.5.2026_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "a1e56e3371a6269ff9ec09a0ddeb333ecc8539523f2980aca862394a6787426a",
-   "rozmiar": 27956991
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 27956991,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/160_AW_a1e56e33_160_AW_Nucala_OTLI.4131.5.2026_AKL.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 160/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/160/AW/160_AW_Nucala_OTLI.4131.5.2026_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "d2be0f38754ca6e0b266ca4e618f6bdc36ba55c1c3bcd5c2637665f940522b2b",
-   "rozmiar": 11791516
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 11791516,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/160_AW_d2be0f38_160_AW_Nucala_OTLI.4131.5.2026_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 160/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/160/AW/160_AW_Nucala_OTLI.4131.5.2026_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "728041561e461f2bace3e84c71fe28dbd2c347f564fc2276f72b21fdc69c1e81",
-   "rozmiar": 8447146
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 8447146,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/160_AW_72804156_160_AW_Nucala_OTLI.4131.5.2026_BIA.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 160/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/160/AWA/160_AWA_Nucala_OTLI.4131.5.2026.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "3f4f2fa65155f00ad86908ce3bdc2623b06bd50fea05ebb4043eabadfc57790f",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/160/AWA_3f4f2fa651.txt",
    "rozmiar": 6778376,
-   "tekst": "teksty/aotmit/2026/160/AWA_3f4f2fa651.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/160_AWA_3f4f2fa6_160_AWA_Nucala_OTLI.4131.5.2026.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 160/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/160/UW/160_UW_FORM_OTLI.4131.5.2026_Nucala.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "bcd6d0b8863d468bd3c4696f4a2c18e6c6602909234530e5fa50cb1bcf7d2b8c",
-   "rozmiar": 42623
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 42623,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/160_UW_bcd6d0b8_160_UW_FORM_OTLI.4131.5.2026_Nucala.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 160/2026 do zlecenia: 160/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/160/SRP/261026.302.160%20Nucala%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "fc04b179bc1f2ac910d613a9e3595c5c6ca67d1f626d460c5d8dc83e88d2195d",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/160/SRP_fc04b179bc.txt",
    "rozmiar": 479034,
-   "tekst": "teksty/aotmit/2026/160/SRP_fc04b179bc.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/160_SRP_fc04b179_261026.302.160_20Nucala_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 166/2026 do zlecenia 160/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/160/REK/Rekomendacja%20nr%20166_2026%20do%20zlecenia%20160_2026_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "18d67fc2e17e130f5a7fde9f87d99ca6cc30dff0f1a3249e9a8a25a71a3234d8",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/160/REK_18d67fc2e1.txt",
    "rozmiar": 795840,
-   "tekst": "teksty/aotmit/2026/160/REK_18d67fc2e1.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/160_REK_18d67fc2_Rekomendacja_20nr_20166_2026_20do_20zlecenia_20160_2026_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

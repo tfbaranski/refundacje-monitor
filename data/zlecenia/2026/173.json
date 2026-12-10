@@ -12,28 +12,31 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/173/RPT/DWOK.414.7.2026_Fungizone%20v%201.0%202026-10-14%20.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "bd664686226e22f096d8f05ea8b682928610207e85544352e8d79948dfed6da1",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/173/RPT_bd66468622.txt",
    "rozmiar": 736711,
-   "tekst": "teksty/aotmit/2026/173/RPT_bd66468622.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/173_RPT_bd664686_DWOK.414.7.2026_Fungizone_20v_201.0_202026-10-14_20.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 155/2026 do zlecenia: 173/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/173/SRP/20261026.297.155%20Fungizone%20artykuł%2039%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "20f478ec027bbeb73de14c7fcf50bf2f9850f5770b0ae4f1b2dbb7aced903bc9",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/173/SRP_20f478ec02.txt",
    "rozmiar": 380668,
-   "tekst": "teksty/aotmit/2026/173/SRP_20f478ec02.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/173_SRP_20f478ec_20261026.297.155_20Fungizone_20artyku_2039_20zacz.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 161/2026 do zlecenia 173/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/173/REK/2026%2010%2023%20%20Rekomendacja%20161_2026%20Fungizone%20Biuletyn.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "48938210a2e3de2bb25562cbd10c8ef1b5a0c29bb7775518d80539b9e25c3a91",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/173/REK_48938210a2.txt",
    "rozmiar": 612908,
-   "tekst": "teksty/aotmit/2026/173/REK_48938210a2.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/173_REK_48938210_2026_2010_2023_20_20Rekomendacja_20161_2026_20Fungizone_20Biuletyn.pdf"
   }
  ],
  "zglaszajacy": [],

@@ -12,10 +12,11 @@
    "typ": "ORP",
    "nazwa": "ORP 125/2026 do zlecenia: 166/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/166/ORP/260824.249.125%20toksyna%20botulina%20typu%20A%20artykuł%2040%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "ec10930b54854570fc97522e79052eaa2cf81083f8cd0116bdbc81108e95747f",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/166/ORP_ec10930b54.txt",
    "rozmiar": 383355,
-   "tekst": "teksty/aotmit/2026/166/ORP_ec10930b54.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/166_ORP_ec10930b_260824.249.125_20toksyna_20botulina_20typu_20A_20artyku_2040_20zacz.pdf"
   }
  ],
  "zglaszajacy": [],

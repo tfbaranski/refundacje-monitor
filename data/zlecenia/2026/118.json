@@ -11,28 +11,31 @@
    "typ": "SRP",
    "nazwa": "ORP 98/2026 do zlecenia 118/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/118/SRP/260713.190.98%20Wenetoklaks%20I%20linia%20artykuł%2040%20zacz%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "8ca17f8f54e9def47d9da8abcc15928b86a1d646b431ae1b180e743c534c2193",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/118/SRP_8ca17f8f54.txt",
    "rozmiar": 411822,
-   "tekst": "teksty/aotmit/2026/118/SRP_8ca17f8f54.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/118_SRP_8ca17f8f_260713.190.98_20Wenetoklaks_20I_20linia_20artyku_2040_20zacz_20REOPTR.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "ORP 99/2026 do zlecenia 118/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/118/SRP/260713.191.99%20Wenetoklaks%20II%20linia%20artykuł%2040%20zacz%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "e870714ff0cb03dcd37a14f9f22fe1e8e309ef834255c21be26d6d1461c0f80b",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/118/SRP_e870714ff0.txt",
    "rozmiar": 410400,
-   "tekst": "teksty/aotmit/2026/118/SRP_e870714ff0.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/118_SRP_e870714f_260713.191.99_20Wenetoklaks_20II_20linia_20artyku_2040_20zacz_20REOPTR.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "ORP 100/2026 do zlecenia 118/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/118/SRP/260713.192.100%20Wenetoklaks%20HSCT%20artykuł%2040%20zacz%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "7e5ee1396c50956e1fef5a38b98d964eae401597c6a6e936c71987062f3c72f1",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/118/SRP_7e5ee1396c.txt",
    "rozmiar": 427479,
-   "tekst": "teksty/aotmit/2026/118/SRP_7e5ee1396c.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/118_SRP_7e5ee139_260713.192.100_20Wenetoklaks_20HSCT_20artyku_2040_20zacz_20REOPTR.pdf"
   }
  ],
  "zglaszajacy": [],

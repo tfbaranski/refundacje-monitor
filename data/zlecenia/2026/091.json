@@ -11,55 +11,61 @@
    "typ": "RPT",
    "nazwa": "Raport Oznaczenie IGFBP-3",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/091/RPT/Raport%20Oznaczenie%20IGFBP-3.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "e372a325eca9640dc7ea1a94c8a5f984c6ef36c5c6b598b50fa392d1c76785bb",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/091/RPT_e372a325ec.txt",
    "rozmiar": 5819428,
-   "tekst": "teksty/aotmit/2026/091/RPT_e372a325ec.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/091_RPT_e372a325_Raport_20Oznaczenie_20IGFBP-3.pdf"
   },
   {
    "typ": "RPT",
    "nazwa": "Raport Oznaczenie osmolalności moczu",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/091/RPT/Raport%20Oznaczenie%20osmolalnosci%20moczu.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "4e69fdedba5499ad57ff0503c1f5fca13d3479949f71ff91862766f7dafe03c1",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/091/RPT_4e69fdedba.txt",
    "rozmiar": 1873144,
-   "tekst": "teksty/aotmit/2026/091/RPT_4e69fdedba.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/091_RPT_4e69fded_Raport_20Oznaczenie_20osmolalnosci_20moczu.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 118/2026 do zlecenia: 91/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/091/SRP/260824.239.118%20IGFBP3%20białko%20wiążace%20IGF-1%20artykuł%2031c%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "3deb3651db1c5f2b735fb6e638d80d45232081166018679fe46cf309b1c339cb",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/091/SRP_3deb3651db.txt",
    "rozmiar": 384538,
-   "tekst": "teksty/aotmit/2026/091/SRP_3deb3651db.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/091_SRP_3deb3651_260824.239.118_20IGFBP3_20biako_20wiazace_20IGF-1_20artyku_2031c_20zacz.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 119/2026 do zlecenia: 91/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/091/SRP/260824.240.119%20osmolalność%20moczu%20artykuł%2031c%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "72f55776f67bb25c037b8ac1bbde3c0f7d3d09092231dbfe5dec81066dc8f522",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/091/SRP_72f55776f6.txt",
    "rozmiar": 398852,
-   "tekst": "teksty/aotmit/2026/091/SRP_72f55776f6.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/091_SRP_72f55776_260824.240.119_20osmolalnosc_20moczu_20artyku_2031c_20zacz.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja 125/2026 Oznaczenie osmolalności moczu",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/091/REK/Rekomendacja%20nr%20125%202026%20Oznaczenie%20osmolalnosci%20moczu.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "f6f4802cffda0761a638e1ab934e59544d91afdbec86fe37f2d673ee450823fc",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/091/REK_f6f4802cff.txt",
    "rozmiar": 638849,
-   "tekst": "teksty/aotmit/2026/091/REK_f6f4802cff.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/091_REK_f6f4802c_Rekomendacja_20nr_20125_202026_20Oznaczenie_20osmolalnosci_20moczu.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja 124/2026 Oznaczenie IGFBP-3",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/091/REK/Rekomendacja%20124%202026%20Oznaczenie%20IGFBP-3.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "5736f1f54a50d95bf1e8a703259665e50046953bba3b5c05c533bd34bcd90606",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/091/REK_5736f1f54a.txt",
    "rozmiar": 686122,
-   "tekst": "teksty/aotmit/2026/091/REK_5736f1f54a.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/091_REK_5736f1f5_Rekomendacja_20124_202026_20Oznaczenie_20IGFBP-3.pdf"
   }
  ],
  "zglaszajacy": [],

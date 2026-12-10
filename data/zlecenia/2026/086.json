@@ -13,77 +13,86 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 86/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/086/AW/86_AW_Imbruvica_OTAD.4131.10.2026_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "98a592f50a3e1add0b0e202e46f43e896897cdf8585d84b4611c6c54b3af8f7e",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/086/AW_98a592f50a.txt",
    "rozmiar": 6293825,
-   "tekst": "teksty/aotmit/2026/086/AW_98a592f50a.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/086_AW_98a592f5_86_AW_Imbruvica_OTAD.4131.10.2026_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 86/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/086/AW/86_AW_Imbruvica_OTAD.4131.10.2026_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "6995bf1486ba1f4359de77800bc0032f8712edb3c845921bea629400e6449afe",
-   "rozmiar": 8597127
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 8597127,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/086_AW_6995bf14_86_AW_Imbruvica_OTAD.4131.10.2026_AKL.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 86/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/086/AW/86_AW_Imbruvica_OTAD.4131.10.2026_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "427beb25591a34e07f0e017f748c763e603e1d398ec3fb9093658be280e3fcb1",
-   "rozmiar": 17461057
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 17461057,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/086_AW_427beb25_86_AW_Imbruvica_OTAD.4131.10.2026_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 86/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/086/AW/86_AW_Imbruvica_OTAD.4131.10.2026_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "43b21f5881ed1d236dd36519c80930c49a0f1aa4af30e1588a8ae69ca9ad8d17",
-   "rozmiar": 4079778
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 4079778,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/086_AW_43b21f58_86_AW_Imbruvica_OTAD.4131.10.2026_BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 86/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/086/AW/86_AW_Imbruvica_OTAD.4131.10.2026_uzupelnienia.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "8a196900b40b11819dcfca7bb8c9fc129c055636aeadb6d3e95af25a480ee872",
-   "rozmiar": 3790385
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 3790385,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/086_AW_8a196900_86_AW_Imbruvica_OTAD.4131.10.2026_uzupelnienia.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 86/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/086/AWA/86_Imbruvica_OTAD.4131.10.2026_raport_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "afa2cc6bdebfd05610a86a6147c594763abe0fc2f2a1d45b854f7857d304a700",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/086/AWA_afa2cc6bde.txt",
    "rozmiar": 1099910,
-   "tekst": "teksty/aotmit/2026/086/AWA_afa2cc6bde.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/086_AWA_afa2cc6b_86_Imbruvica_OTAD.4131.10.2026_raport_BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 86/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/086/UW/86_Formularz%20uwag_OTAD.4131.10.2026_Imbruvica.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "e82c9a1f7f719cad42c1547a619f12bb8648d509f0c03e34dc1d8319c31a73e0",
-   "rozmiar": 44537
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 44537,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/086_UW_e82c9a1f_86_Formularz_20uwag_OTAD.4131.10.2026_Imbruvica.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 116/2026 do zlecenia: 86/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/086/SRP/260817.232.116%20Imbruvica%20artykuł%2035%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "3b1cba5bbfaea44ca837af69b30e61ca4f93abed3ed3cd4fd45a67486fc09849",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/086/SRP_3b1cba5bbf.txt",
    "rozmiar": 549946,
-   "tekst": "teksty/aotmit/2026/086/SRP_3b1cba5bbf.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/086_SRP_3b1cba5b_260817.232.116_20Imbruvica_20artyku_2035_20BIP_20REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja Prezesa nr 122/2026 do zlecenia 86/2026.",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/086/REK/2026%2008%2027%20Rekomendacja%20122_2026%20Imbruvica%20Publikacja_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "6cd5db2b59b28e0970c77a0cf89c110298ed38696d208ceccfa3dc295c53f1c6",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/086/REK_6cd5db2b59.txt",
    "rozmiar": 652983,
-   "tekst": "teksty/aotmit/2026/086/REK_6cd5db2b59.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/086_REK_6cd5db2b_2026_2008_2027_20Rekomendacja_20122_2026_20Imbruvica_20Publikacja_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

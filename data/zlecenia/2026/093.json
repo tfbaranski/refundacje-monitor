@@ -12,28 +12,31 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/093/RPT/093_DRTM.4121.1.2026%20Zmiany%20w%20programie%20B.44.%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "3c0bec00995830803250e946247d5ea3e4cfe7baf37bc903835e9548049a8a1a",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/093/RPT_3c0bec0099.txt",
    "rozmiar": 1096523,
-   "tekst": "teksty/aotmit/2026/093/RPT_3c0bec0099.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/093_RPT_3c0bec00_093_DRTM.4121.1.2026_20Zmiany_20w_20programie_20B.44._20BIP_REOPTR.pdf"
   },
   {
    "typ": "ORP",
    "nazwa": "ORP 94/2026 do zlecenia: 93/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/093/ORP/260629.178.94%20Program%20lekowy%20B.44%20artykuł%2031s%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "28217034674f45b40a3e1761cfd1c06a5e781f309492ce80df543e606b3d5550",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/093/ORP_2821703467.txt",
    "rozmiar": 408132,
-   "tekst": "teksty/aotmit/2026/093/ORP_2821703467.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/093_ORP_28217034_260629.178.94_20Program_20lekowy_20B.44_20artyku_2031s_20zacz.pdf"
   },
   {
    "typ": "OPZ",
    "nazwa": "Opinia nr 46/2026 do zlecenia MZ nr 93/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/093/OPZ/2026%2007%2003%20Opinia%20zmiany%20program%20lekowy%20B.44%20Biulety_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "72b595539f8ad8b5943a9afc5fe7eaa66bf5faec62db83b3bc0b7061d4f7d974",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/093/OPZ_72b595539f.txt",
    "rozmiar": 303754,
-   "tekst": "teksty/aotmit/2026/093/OPZ_72b595539f.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/093_OPZ_72b59553_2026_2007_2003_20Opinia_20zmiany_20program_20lekowy_20B.44_20Biulety_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [],

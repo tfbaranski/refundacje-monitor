@@ -11,82 +11,91 @@
    "typ": "RPT",
    "nazwa": "Raport - profil steroidowy w moczu",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/018/RPT/Raport%20analityczny%20profil%20steroidowy%20w%20moczu%20Biuletyn%20Informacji%20Publicznej%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "ee0970c0accd1f2cfa3d8860968615331ab419391a5473b76ebebc0d6d80a4e5",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/018/RPT_ee0970c0ac.txt",
    "rozmiar": 9282615,
-   "tekst": "teksty/aotmit/2026/018/RPT_ee0970c0ac.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/018_RPT_ee0970c0_Raport_20analityczny_20profil_20steroidowy_20w_20moczu_20Biuletyn_20Informacji_20Publicznej_20REOPTR.pdf"
   },
   {
    "typ": "RPT",
    "nazwa": "Raport - makroprolaktyna",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/018/RPT/Raport%20analityczny%20badanie%20makroprolaktyny%20Biuletyn%20Informacji%20Publicznej%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "e0faf82d17ab20ad9a5d3da0bfb015a8b8dbd48528fdea322cd1d225bc122414",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/018/RPT_e0faf82d17.txt",
    "rozmiar": 6868620,
-   "tekst": "teksty/aotmit/2026/018/RPT_e0faf82d17.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/018_RPT_e0faf82d_Raport_20analityczny_20badanie_20makroprolaktyny_20Biuletyn_20Informacji_20Publicznej_20REOPTR.pdf"
   },
   {
    "typ": "RPT",
    "nazwa": "Raport - inhibina B",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/018/RPT/Raport%20analityczny%20badanie%20inhibiny%20B%20Biuletyn%20Informacji%20Publicznej%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "facee90a994f658076ebf1dbc94c6280de3c38ab4ba104a526e92411b900bf2b",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/018/RPT_facee90a99.txt",
    "rozmiar": 8188603,
-   "tekst": "teksty/aotmit/2026/018/RPT_facee90a99.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/018_RPT_facee90a_Raport_20analityczny_20badanie_20inhibiny_20B_20Biuletyn_20Informacji_20Publicznej_20REOPTR.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 41/2026 do zlecenia: 18/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/018/SRP/260413.101.41%20Profil%20steroidowy%20moczu%20artykuł%2031c_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "47c69310f8bafad740412970e7014c9e43fd87c33761e54964b190922a3d9c89",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/018/SRP_47c69310f8.txt",
    "rozmiar": 312783,
-   "tekst": "teksty/aotmit/2026/018/SRP_47c69310f8.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/018_SRP_47c69310_260413.101.41_20Profil_20steroidowy_20moczu_20artyku_2031c_zacz.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 42/2026 do zlecenia: 18/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/018/SRP/260413.102.42%20Makroprolaktyna%20artykuł%2031c_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "7d74e9ed87b7d492873b3bc493b660ba612315af23e31b0b91d5c9b65b8704bb",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/018/SRP_7d74e9ed87.txt",
    "rozmiar": 295300,
-   "tekst": "teksty/aotmit/2026/018/SRP_7d74e9ed87.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/018_SRP_7d74e9ed_260413.102.42_20Makroprolaktyna_20artyku_2031c_zacz.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 43/2026 do zlecenia: 18/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/018/SRP/260413.103.43%20Inhibina%20B%20artykuł%2031c_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "a8dc595520305cc7b220ad2b72b8c41eccf6340202957d212e1b57e8a1c64ad9",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/018/SRP_a8dc595520.txt",
    "rozmiar": 285423,
-   "tekst": "teksty/aotmit/2026/018/SRP_a8dc595520.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/018_SRP_a8dc5955_260413.103.43_20Inhibina_20B_20artyku_2031c_zacz.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 45/2026 do zlecenia 18/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/018/REK/Rekomendacja%2045%202026%20profil%20steroidowy%20w%20moczu.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "ac70996a61299d12a4472eec9ec5f2d55ae7fb9434f7bf9e7880ae4b72572d49",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/018/REK_ac70996a61.txt",
    "rozmiar": 173997,
-   "tekst": "teksty/aotmit/2026/018/REK_ac70996a61.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/018_REK_ac70996a_Rekomendacja_2045_202026_20profil_20steroidowy_20w_20moczu.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 46/2026 do zlecenia 18/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/018/REK/Rekomendacja%2046%202026%20makroprolaktyna.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "a846410041cc2155e17c3a5cd7f707bd9a4a4fa48c80311883976292e3361734",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/018/REK_a846410041.txt",
    "rozmiar": 162156,
-   "tekst": "teksty/aotmit/2026/018/REK_a846410041.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/018_REK_a8464100_Rekomendacja_2046_202026_20makroprolaktyna.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 47/2026 do zlecenia 18/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/018/REK/Rekomendacja%2047%202026%20inhibina%20B.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "42592fdef9085bc162c95673c231d2dd37388c3d035e418174d7a86d1cb765bc",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/018/REK_42592fdef9.txt",
    "rozmiar": 163546,
-   "tekst": "teksty/aotmit/2026/018/REK_42592fdef9.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/018_REK_42592fde_Rekomendacja_2047_202026_20inhibina_20B.pdf"
   }
  ],
  "zglaszajacy": [],

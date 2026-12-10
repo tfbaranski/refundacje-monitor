@@ -13,85 +13,95 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 108/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/108/AW/108_OTOW.4131.7.2026_Yorvipath_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "78b9bee9cbf86ff8d85dcea41c0794ffe7e68a8d240460c3c59e19e63a494b11",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/108/AW_78b9bee9cb.txt",
    "rozmiar": 26159530,
-   "tekst": "teksty/aotmit/2026/108/AW_78b9bee9cb.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/108_AW_78b9bee9_108_OTOW.4131.7.2026_Yorvipath_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 108/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/108/AW/108_OTOW.4131.7.2026_Yorvipath_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "64557b8a2eb4aa7e1cba0adc8a6f039803358e540ebdc66a17ee6e5c1a3e1644",
-   "rozmiar": 64109552
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 64109552,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/108_AW_64557b8a_108_OTOW.4131.7.2026_Yorvipath_AKL.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 108/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/108/AW/108_OTOW.4131.7.2026_Yorvipath_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "f839b04d769db4d43d1b99bdb84991f1aab686c6f176ff4aaaf4c12100d92b9b",
-   "rozmiar": 10683264
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 10683264,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/108_AW_f839b04d_108_OTOW.4131.7.2026_Yorvipath_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 108/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/108/AW/108_OTOW.4131.7.2026_Yorvipath_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "929136bf59c6dbdc484df111d65a8b5c59956d9540b434900926b1d02b37bc08",
-   "rozmiar": 5456652
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 5456652,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/108_AW_929136bf_108_OTOW.4131.7.2026_Yorvipath_BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 108/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/108/AW/108_OTOW.4131.7.2026_Yorvipath_UZUP.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "2ff4e9e65dae26240afbee5e061374d1c3ea238382f5928b7acc9f077f9e8605",
-   "rozmiar": 1751295
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 1751295,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/108_AW_2ff4e9e6_108_OTOW.4131.7.2026_Yorvipath_UZUP.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 108/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/108/AW/108_OTOW.4131.7.2026_Yorvipath_ODP.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "19ea7ff5985ea569d91cf82e2318a2bb7c6343e563a6c1b43bfb528b8abe5c62",
-   "rozmiar": 4103866
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 4103866,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/108_AW_19ea7ff5_108_OTOW.4131.7.2026_Yorvipath_ODP.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 108/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/108/AWA/108_OTOW.4131.7.2026_Yorvipath_AWA_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "ba953cd4d17f21144fd633d8f41e8ccf5ca4101bd7eb2983ef3ccdd1c3e2a69c",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/108/AWA_ba953cd4d1.txt",
    "rozmiar": 1048094,
-   "tekst": "teksty/aotmit/2026/108/AWA_ba953cd4d1.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/108_AWA_ba953cd4_108_OTOW.4131.7.2026_Yorvipath_AWA_BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 108/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/108/UW/108%20uwagi%20do%20analizy%20OTOW.4131.7.2026%20Yorvipath.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "e932d8290c08de7cda5ab006281d4f729f4504ba2b3ddc073f08bd0e7697747e",
-   "rozmiar": 44462
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 44462,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/108_UW_e932d829_108_20uwagi_20do_20analizy_20OTOW.4131.7.2026_20Yorvipath.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 135/2026 do zlecenia: 108/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/108/SRP/260914.267.135%20Yorvipath%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "4e4041938bc0feca4abf90a9ce42fc34ed06129338c310444b62c475cc6f3328",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/108/SRP_4e4041938b.txt",
    "rozmiar": 553196,
-   "tekst": "teksty/aotmit/2026/108/SRP_4e4041938b.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/108_SRP_4e404193_260914.267.135_20Yorvipath_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 141/2026 do zlecenia MZ nr 108/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/108/REK/2026%2009%2018%20Rekomendacja%20141_2026%20Yorvipath%20Publikacja%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "e19d0f9fae263f5075791998f2f79f8e64ec4bbb8eca9bcc9bfc0c247370f055",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/108/REK_e19d0f9fae.txt",
    "rozmiar": 698380,
-   "tekst": "teksty/aotmit/2026/108/REK_e19d0f9fae.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/108_REK_e19d0f9f_2026_2009_2018_20Rekomendacja_20141_2026_20Yorvipath_20Publikacja_20BIP_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

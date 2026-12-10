@@ -13,77 +13,86 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 27/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/027/AW/27_AW_Omvoh_OTAD.4131.6.2026_APD_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "26a5793cd664fd410235de42e123ab8e27f71a1f7b0c81c6815a1881f4f4dcae",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/027/AW_26a5793cd6.txt",
    "rozmiar": 1287089,
-   "tekst": "teksty/aotmit/2026/027/AW_26a5793cd6.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/027_AW_26a5793c_27_AW_Omvoh_OTAD.4131.6.2026_APD_REOPTR.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 27/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/027/AW/27_AW_Omvoh_OTAD.4131.6.2026_AKL_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "a44c1edec5d1a70a77065a389c90fc14357908a0fc0b020ab83a8e366c34f0c6",
-   "rozmiar": 9297717
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 9297717,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/027_AW_a44c1ede_27_AW_Omvoh_OTAD.4131.6.2026_AKL_REOPTR.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 27/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/027/AW/27_AW_Omvoh_OTAD.4131.6.2026_AE_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "8e7b4afa5b5f859d47af1dc278d98e6749ee15710c3729a0c3fe20337e1bdeb1",
-   "rozmiar": 2000693
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 2000693,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/027_AW_8e7b4afa_27_AW_Omvoh_OTAD.4131.6.2026_AE_REOPTR.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 27/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/027/AW/27_AW_Omvoh_OTAD.4131.6.2026_BIA_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "090790b1a555ba49aeac4183a3ffcccbd543778cd856c45ae477c26a3fe224cd",
-   "rozmiar": 869840
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 869840,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/027_AW_090790b1_27_AW_Omvoh_OTAD.4131.6.2026_BIA_REOPTR.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 27/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/027/AW/27_AW_Omvoh%20_%20OTAD.4131.6.2026_odpowiedz_wym_min_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "41a36bffea7de7437c2565488e34658ed5328bedc79055cad59c7c6c34b0dc6c",
-   "rozmiar": 239385
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 239385,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/027_AW_41a36bff_27_AW_Omvoh_20__20OTAD.4131.6.2026_odpowiedz_wym_min_REOPTR.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 27/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/027/AWA/027_AW%20Omvoh%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "c1e621277ff5c71d84b6e9883fc5794e887bc36cb878ac3858b21e3add662745",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/027/AWA_c1e621277f.txt",
    "rozmiar": 983033,
-   "tekst": "teksty/aotmit/2026/027/AWA_c1e621277f.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/027_AWA_c1e62127_027_AW_20Omvoh_20BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 27/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/027/UW/027_UW_FORM_%20Omvoh.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "6c54dae91f9d7b5cfc648dcaf5d53072352e00af2985c6b08735fb935267896f",
-   "rozmiar": 43992
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 43992,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/027_UW_6c54dae9_027_UW_FORM__20Omvoh.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 66/2026 do zlecenia: 27/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/027/SRP/260518.149.66%20Omvoh%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "c393c09d8e4264d921b9ea2a1719251f488720e54f4a62bdd2c5cc3e3ff199bb",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/027/SRP_c393c09d8e.txt",
    "rozmiar": 547678,
-   "tekst": "teksty/aotmit/2026/027/SRP_c393c09d8e.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/027_SRP_c393c09d_260518.149.66_20Omvoh_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 71/2026 do zlecenia 27/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/027/REK/2026%2005%2020%20Rekomendacja%2071_2026%20Omvoh%20publikacja_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "f851fec065e20036d22c052efc4a0f1a675e2245e7b2d4b25bd42b3a23753449",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/027/REK_f851fec065.txt",
    "rozmiar": 501332,
-   "tekst": "teksty/aotmit/2026/027/REK_f851fec065.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/027_REK_f851fec0_2026_2005_2020_20Rekomendacja_2071_2026_20Omvoh_20publikacja_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

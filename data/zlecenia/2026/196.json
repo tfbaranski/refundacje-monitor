@@ -11,10 +11,11 @@
    "typ": "ORP",
    "nazwa": "ORP 144/2026 do zlecenia: 196/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/196/ORP/261102.321.144%20nivolumabum_relatlimabum%20artykuł%2040%20zacz%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "fe11b2e3c8dc919f1a8c9ab495595ca579c687be71e444bc4bcb63999bece136",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/196/ORP_fe11b2e3c8.txt",
    "rozmiar": 544292,
-   "tekst": "teksty/aotmit/2026/196/ORP_fe11b2e3c8.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/196_ORP_fe11b2e3_261102.321.144_20nivolumabum_relatlimabum_20artyku_2040_20zacz_20BIP_20REOPTR.pdf"
   }
  ],
  "zglaszajacy": [],

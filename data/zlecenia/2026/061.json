@@ -13,69 +13,77 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 61/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/061/AW/APD_Sanofi_Suliqua_2026_2.0_po_minimalnych_zaczernione.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "4421ad5e348254e51a1d239ab77832101ca9f886bbda0260fef2e24a2644f42c",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/061/AW_4421ad5e34.txt",
    "rozmiar": 12068830,
-   "tekst": "teksty/aotmit/2026/061/AW_4421ad5e34.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/061_AW_4421ad5e_APD_Sanofi_Suliqua_2026_2.0_po_minimalnych_zaczernione.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 61/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/061/AW/AK_Sanofi_Suliqua_2026_2.0_po_minimalnych_zaczernione.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "9e5daedfdc713ded95921d85ca400bebba9684b4e393cc9a4b8e97f2ff27992a",
-   "rozmiar": 39587023
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 39587023,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/061_AW_9e5daedf_AK_Sanofi_Suliqua_2026_2.0_po_minimalnych_zaczernione.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 61/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/061/AW/CUA_Sanofi_Suliqua_2026_2.0_po_minimalnych_zaczernione.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "e9eded8881b7b7fee1995d29795096c16e64f1a7b45f9d7fb3496024d00f0ec3",
-   "rozmiar": 9828311
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 9828311,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/061_AW_e9eded88_CUA_Sanofi_Suliqua_2026_2.0_po_minimalnych_zaczernione.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 61/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/061/AW/BIA_Sanofi_Suliqua_2026_2.0_po_minimalnych_zaczernione.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "04cbbfc95dd411c1fa73c1636b503f6aff349e37bb65504975a43a71362d19ba",
-   "rozmiar": 3304216
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 3304216,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/061_AW_04cbbfc9_BIA_Sanofi_Suliqua_2026_2.0_po_minimalnych_zaczernione.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 61/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/061/AWA/Analiza%20weryfikacyjna%20Suliqua_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "60a9b00a73e06413862388ff7c21182cce647373e13c0644581f2d8d3f0a59fc",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/061/AWA_60a9b00a73.txt",
    "rozmiar": 1891494,
-   "tekst": "teksty/aotmit/2026/061/AWA_60a9b00a73.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/061_AWA_60a9b00a_Analiza_20weryfikacyjna_20Suliqua_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 61/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/061/UW/61_UW_FORM_OTAP.4130.8.2026_Suliqua.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "76041a695fd70b621da77ab8a9d30a6b04f3d28cef8ffe6da4ca4dcc3e1c7388",
-   "rozmiar": 46956
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 46956,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/061_UW_76041a69_61_UW_FORM_OTAP.4130.8.2026_Suliqua.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 109/2026 do zlecenia: 61/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/061/SRP/260803.219.109%20Suliqua%20artykuł%2035_zacz%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "f618774fc24b16a7236eadaa101e0978206d3cd8b6299b0ed06b35da775e9f90",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/061/SRP_f618774fc2.txt",
    "rozmiar": 488756,
-   "tekst": "teksty/aotmit/2026/061/SRP_f618774fc2.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/061_SRP_f618774f_260803.219.109_20Suliqua_20artyku_2035_zacz_20BIP_20REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 115/2026 do zlecenia 61/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/061/REK/2026%2008%2010%20Rekomendacja%20115_2026%20Suliqua%20Publikacja_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "427badc6c3ddaf477f695e7a5609965f2853920a1296004f1c8408babfa95bc7",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/061/REK_427badc6c3.txt",
    "rozmiar": 710166,
-   "tekst": "teksty/aotmit/2026/061/REK_427badc6c3.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/061_REK_427badc6_2026_2008_2010_20Rekomendacja_20115_2026_20Suliqua_20Publikacja_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

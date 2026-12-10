@@ -13,76 +13,85 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 25/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/025/AW/025_APD_AMVUTTRA.PDF",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "d5e761720ee886aea0701a40b7f42a0310857fe268d7c9ae63dad5f7369db25b",
-   "rozmiar": 10475940
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 10475940,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/025_AW_d5e76172_025_APD_AMVUTTRA.PDF"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 25/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/025/AW/025_AKL_AMVUTTRA.PDF",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "bd7a6b6ae797565116eca4e5a530645e8503026011a0a942842c7cbcf08b058a",
-   "rozmiar": 34131293
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 34131293,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/025_AW_bd7a6b6a_025_AKL_AMVUTTRA.PDF"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 25/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/025/AW/025_AE_AMVUTTRA.PDF",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "e1b23e8d43bf86f5f935d15b5ce6ddcf2dd3481cce874d668d5726c33961b7fa",
-   "rozmiar": 13377014
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 13377014,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/025_AW_e1b23e8d_025_AE_AMVUTTRA.PDF"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 25/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/025/AW/025_BIA_AMVUTTRA.PDF",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "41530ec5b516c5eb127a2acc330007c7e4e89288edb72cd34e87c941a3a47812",
-   "rozmiar": 8132686
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 8132686,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/025_AW_41530ec5_025_BIA_AMVUTTRA.PDF"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 25/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/025/AW/025_Odpowiedz%20na%20wym%20min%20AMVUTTRA.PDF",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "881ffefb5fe2eef1c656ea383901b677214fe2bcab6ee784f3e877104e4bf9da",
-   "rozmiar": 1199510
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 1199510,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/025_AW_881ffefb_025_Odpowiedz_20na_20wym_20min_20AMVUTTRA.PDF"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 25/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/025/AWA/Analiza%20weryfikacyjna%20Amvuttra%20BIP%2025%202026_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "6f68899eb8b74d51a3a86ff4e0b72e96848ce80676e6db62a89815861feb568f",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/025/AWA_6f68899eb8.txt",
    "rozmiar": 1193487,
-   "tekst": "teksty/aotmit/2026/025/AWA_6f68899eb8.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/025_AWA_6f68899e_Analiza_20weryfikacyjna_20Amvuttra_20BIP_2025_202026_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 25/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/025/UW/25_UW_FORM_OTAP.4131.1.2026_Amvuttra.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "9b8b564aaa9ef649643f950322fb2b86bcecb69d34fb170ec86a870e449ea44c",
-   "rozmiar": 47429
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 47429,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/025_UW_9b8b564a_25_UW_FORM_OTAP.4131.1.2026_Amvuttra.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 75/2026 do zlecenia: 25/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/025/SRP/260608.167.75%20Amvuttra%20artykuł%2035%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "04ad566cd69bce8d8e1acec73f3808e9a5e4ceb1de710941889e73db2635f586",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/025/SRP_04ad566cd6.txt",
    "rozmiar": 549789,
-   "tekst": "teksty/aotmit/2026/025/SRP_04ad566cd6.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/025_SRP_04ad566c_260608.167.75_20Amvuttra_20artyku_2035_20REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 80/2026 do zlecenia 25/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/025/REK/2026%2006%2015%20Rekomendacja%2080_2026%20Amvuttra%20Publikacja%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "885281fa6c8f948a1155fe77bf02d8429a2f1dcf350a33bef7b6de4fb1b22e41",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/025/REK_885281fa6c.txt",
    "rozmiar": 681613,
-   "tekst": "teksty/aotmit/2026/025/REK_885281fa6c.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/025_REK_885281fa_2026_2006_2015_20Rekomendacja_2080_2026_20Amvuttra_20Publikacja_20BIP_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

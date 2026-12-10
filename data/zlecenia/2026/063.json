@@ -11,28 +11,31 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/063/RPT/2026%2005%2027%20RAPORT%20Przeciwciała%20cukrzyca%20typu%201%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "0261700cd2b99bc3379c28af13edfc10d527ab120cad6fa691a1a7241095719c",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/063/RPT_0261700cd2.txt",
    "rozmiar": 2231637,
-   "tekst": "teksty/aotmit/2026/063/RPT_0261700cd2.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/063_RPT_0261700c_2026_2005_2027_20RAPORT_20Przeciwciaa_20cukrzyca_20typu_201_20BIP_20REOPTR.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 70/2026 do zlecenia: 63/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/063/SRP/260601.157.70%20Diagnostyka%20cukrzycy%20artykuł%2031c_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "8e19ef1fda77dad5772fe66cd30a428806ca6e3645519c10b2dbb3e3cbd57400",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/063/SRP_8e19ef1fda.txt",
    "rozmiar": 384036,
-   "tekst": "teksty/aotmit/2026/063/SRP_8e19ef1fda.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/063_SRP_8e19ef1f_260601.157.70_20Diagnostyka_20cukrzycy_20artyku_2031c_zacz.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 75/2026 do zlecenia MZ nr 63/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/063/REK/Rekomendacja%2075%202026%20Diagnostyka%20autoimmunologicznego%20podłoża%20cukrzycy.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "86b7891246319003eba7353f8c4f0c85f6a5a5edc049956c3c7478cb88472de7",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/063/REK_86b7891246.txt",
    "rozmiar": 177487,
-   "tekst": "teksty/aotmit/2026/063/REK_86b7891246.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/063_REK_86b78912_Rekomendacja_2075_202026_20Diagnostyka_20autoimmunologicznego_20podoza_20cukrzycy.pdf"
   }
  ],
  "zglaszajacy": [],

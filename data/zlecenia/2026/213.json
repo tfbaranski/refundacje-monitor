@@ -11,28 +11,31 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/213/RPT/DRiSSOZ.4103.1.2026%20RAPORT%20Endoskopowa%20Dyssekcja%20Podśluzówkowa%20BIP_REOPTR_Zredagowany.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "f557ea24959a0e6c8dca03be32d084f380b58d20d9ff71bbf7382f8b39525f94",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/213/RPT_f557ea2495.txt",
    "rozmiar": 13708686,
-   "tekst": "teksty/aotmit/2026/213/RPT_f557ea2495.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/213_RPT_f557ea24_DRiSSOZ.4103.1.2026_20RAPORT_20Endoskopowa_20Dyssekcja_20Podsluzowkowa_20BIP_REOPTR_Zredagowany.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 181/2026 do zlecenia: 213/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/213/SRP/261130.330.181%20Endoskopowa%20dyssekcja%20artykuł%2031h%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "080f7158aa4aeb23606d9e43a97d5cdaa2b4926c38d3cba56e40781fd3bdd8f4",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/213/SRP_080f7158aa.txt",
    "rozmiar": 370233,
-   "tekst": "teksty/aotmit/2026/213/SRP_080f7158aa.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/213_SRP_080f7158_261130.330.181_20Endoskopowa_20dyssekcja_20artyku_2031h_20zacz.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 188/2026 do zlecenia 213/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/213/REK/Rekomendacja%20188%202026%20Endoskopowa%20dyssekcja%20podśluzówkowa.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "09698c6328f28a717e2f73e2f00cf1d2b08951ebf6b048c90976359abfee06ae",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/213/REK_09698c6328.txt",
    "rozmiar": 153555,
-   "tekst": "teksty/aotmit/2026/213/REK_09698c6328.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/213_REK_09698c63_Rekomendacja_20188_202026_20Endoskopowa_20dyssekcja_20podsluzowkowa.pdf"
   }
  ],
  "zglaszajacy": [],

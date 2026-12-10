@@ -12,10 +12,11 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/165/RPT/165_RPT_DRTM.415.5.2026_Xeomin_off-label_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "a3e326095b65f0a89379d74ff495c615a87226fb65ae18c3092537fd11e9c049",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/165/RPT_a3e326095b.txt",
    "rozmiar": 724374,
-   "tekst": "teksty/aotmit/2026/165/RPT_a3e326095b.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/165_RPT_a3e32609_165_RPT_DRTM.415.5.2026_Xeomin_off-label_BIP_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [],

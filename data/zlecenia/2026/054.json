@@ -13,77 +13,86 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 54/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/054/AW/054_OTOW.4131.4.2026_Mounjaro_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "2f3f64aa49feffaf44d9b2c35334b01003d09e8365bf1e5cc08b2ad16db32221",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/054/AW_2f3f64aa49.txt",
    "rozmiar": 5833742,
-   "tekst": "teksty/aotmit/2026/054/AW_2f3f64aa49.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/054_AW_2f3f64aa_054_OTOW.4131.4.2026_Mounjaro_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 54/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/054/AW/054_OTOW.4131.4.2026_Mounjaro_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "730388d8eb9e8c9f19cda9a7a444403d4e85a85d522e7df592e854ea56bda186",
-   "rozmiar": 13098946
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 13098946,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/054_AW_730388d8_054_OTOW.4131.4.2026_Mounjaro_AKL.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 54/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/054/AW/054_OTOW.4131.4.2026_Mounjaro_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "b62c8454ae43fe37168514791bc8b77e8f5bbbfa708ffeabb9be9afebc10287e",
-   "rozmiar": 8438284
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 8438284,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/054_AW_b62c8454_054_OTOW.4131.4.2026_Mounjaro_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 54/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/054/AW/054_OTOW.4131.4.2026_Mounjaro_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "4b85f52e54c673e646a27343e5536241bbb1cc2e84b76258f4073d8c5c3df89e",
-   "rozmiar": 7423260
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 7423260,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/054_AW_4b85f52e_054_OTOW.4131.4.2026_Mounjaro_BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 54/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/054/AW/054_OTOW.4131.4.2026_Mounjaro_UZUP.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "f136b6833495b248a7fa4d2f5eec15009a03f75aadb357084cdf0adf0e3cb6fa",
-   "rozmiar": 167000
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 167000,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/054_AW_f136b683_054_OTOW.4131.4.2026_Mounjaro_UZUP.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 54/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/054/AWA/054_OTOW.4131.4.2026_Mounjaro_AWA_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "8938875ef67312fd3495a0615aad0f517a9c2d501ac4656cf50dde9f6e274f89",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/054/AWA_8938875ef6.txt",
    "rozmiar": 2193737,
-   "tekst": "teksty/aotmit/2026/054/AWA_8938875ef6.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/054_AWA_8938875e_054_OTOW.4131.4.2026_Mounjaro_AWA_BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 54/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/054/UW/054%20uwagi%20do%20analizy%20OTOW.4131.4.2026%20Mounjaro.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "e55ae08f50ba609194e6b2246e6d4dd71e2d0014951cc751ced79bda7e0a6dc7",
-   "rozmiar": 44206
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 44206,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/054_UW_e55ae08f_054_20uwagi_20do_20analizy_20OTOW.4131.4.2026_20Mounjaro.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 81/2026 do zlecenia: 54/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/054/SRP/260629.175.81%20Mounjaro%20KwikPen%20artykuł%2035%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "cf8bf9fff4bf3c20be62b16269167250cc1e2e741ec197c64f35dfad8d24cecd",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/054/SRP_cf8bf9fff4.txt",
    "rozmiar": 406819,
-   "tekst": "teksty/aotmit/2026/054/SRP_cf8bf9fff4.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/054_SRP_cf8bf9ff_260629.175.81_20Mounjaro_20KwikPen_20artyku_2035_20zacz.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 87/2026 do zlecenia MZ nr 54/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/054/REK/Rekomendacja%20nr%2087_2026%20do%20zlecenia%20MZ%20nr%2054_2026_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "ecdbad09bd7ea25f18d2a925448c6bf865b15e5cc46e0f02c4c293870d9d06bf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/054/REK_ecdbad09bd.txt",
    "rozmiar": 690909,
-   "tekst": "teksty/aotmit/2026/054/REK_ecdbad09bd.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/054_REK_ecdbad09_Rekomendacja_20nr_2087_2026_20do_20zlecenia_20MZ_20nr_2054_2026_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

@@ -11,19 +11,21 @@
    "typ": "ORP",
    "nazwa": "ORP 111/2026 do zlecenia: 148/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/148/ORP/260810.226.111%20Tavneos%20artykuł%2033%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "640cc963330f5d57305896cc6bdfee658e5984fdef539f997793f168ade5cb02",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/148/ORP_640cc96333.txt",
    "rozmiar": 552815,
-   "tekst": "teksty/aotmit/2026/148/ORP_640cc96333.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/148_ORP_640cc963_260810.226.111_20Tavneos_20artyku_2033_20BIP_20REOPTR.pdf"
   },
   {
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/148/RPT/Tavneos%20Opracowanie%20Biuletyn_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "8884580350777dd1a14ed86cf85cd1c83c7edaf69b8ac7f613c1a7dad4f153d3",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/148/RPT_8884580350.txt",
    "rozmiar": 424992,
-   "tekst": "teksty/aotmit/2026/148/RPT_8884580350.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/148_RPT_88845803_Tavneos_20Opracowanie_20Biuletyn_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [],

@@ -12,28 +12,31 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/101/RPT/Raport%20Oznaczania%20przeciwciał%20przeciwko%20gliadynie.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "44c701108280017a11abf0f1604861b36279787f957c86081bc33e178106844b",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/101/RPT_44c7011082.txt",
    "rozmiar": 1055476,
-   "tekst": "teksty/aotmit/2026/101/RPT_44c7011082.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/101_RPT_44c70110_Raport_20Oznaczania_20przeciwcia_20przeciwko_20gliadynie.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 120/2026 do zlecenia: 101/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/101/SRP/260824.241.120%20przeciwciała%20przeciwko%20gliadynie%20artykuł%2031h%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "b2c85c153dc4cf485500b2fa8f86ca2d03819cf564c2422df32b313a4781fcc9",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/101/SRP_b2c85c153d.txt",
    "rozmiar": 377387,
-   "tekst": "teksty/aotmit/2026/101/SRP_b2c85c153d.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/101_SRP_b2c85c15_260824.241.120_20przeciwciaa_20przeciwko_20gliadynie_20artyku_2031h_20zacz.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/101/REK/Rekomendacja%20126%202026%20Oznaczenie%20przeciwciał%20przeciwko%20gliadynie.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "ca036ceab0d192dd9826c29ef6ad84a0dd0d18f38821c0ea94ee2ffad978dba5",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/101/REK_ca036ceab0.txt",
    "rozmiar": 646928,
-   "tekst": "teksty/aotmit/2026/101/REK_ca036ceab0.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/101_REK_ca036cea_Rekomendacja_20126_202026_20Oznaczenie_20przeciwcia_20przeciwko_20gliadynie.pdf"
   }
  ],
  "zglaszajacy": [],

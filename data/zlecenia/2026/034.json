@@ -13,77 +13,86 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 34/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/034/AW/34_AW_Tezspire_OTAD.4131.7.2026_APD_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "c147bdd6ec653f077e843efbbbe5e959634a0dba87d5e230e3edf57b3457fbb7",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/034/AW_c147bdd6ec.txt",
    "rozmiar": 22367403,
-   "tekst": "teksty/aotmit/2026/034/AW_c147bdd6ec.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/034_AW_c147bdd6_34_AW_Tezspire_OTAD.4131.7.2026_APD_REOPTR.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 34/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/034/AW/34_AW_Tezspire_OTAD.4131.7.2026_AKL_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "bf8926defc6b910b4b020ee2ea5b8e95aebd765e73822fcb6bbc80ff7c9964ff",
-   "rozmiar": 25493329
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 25493329,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/034_AW_bf8926de_34_AW_Tezspire_OTAD.4131.7.2026_AKL_REOPTR.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 34/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/034/AW/34_AW_Tezspire_OTAD.4131.7.2026_AE_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "68bdca9916042160708d2cf1dda162b22afc12ed04756b4d76dcc8b812083f8c",
-   "rozmiar": 2357763
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 2357763,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/034_AW_68bdca99_34_AW_Tezspire_OTAD.4131.7.2026_AE_REOPTR.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 34/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/034/AW/34_AW_Tezspire_OTAD.4131.7.2026_BIA_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "41e4316f0f8d06099b0bc8e22b2a1762578f464e50a497906473305b9bc8606a",
-   "rozmiar": 1593157
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 1593157,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/034_AW_41e4316f_34_AW_Tezspire_OTAD.4131.7.2026_BIA_REOPTR.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 34/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/034/AW/34_AW_Tezspire_%20OTAD.4131.7.2026_odpowiedz_wym_min_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "7a691d83ca85fa4a9ee86b27d2065256f9d6d429f71468c9a277a66ea2b0d561",
-   "rozmiar": 706079
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 706079,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/034_AW_7a691d83_34_AW_Tezspire__20OTAD.4131.7.2026_odpowiedz_wym_min_REOPTR.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 34/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/034/AWA/34%20AWA%20Tezspire%20(tezepelumab)%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "cb7ddbe165cd9553bde488ae8c377582ca24deb84cb512b36dea9560a8cc5de5",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/034/AWA_cb7ddbe165.txt",
    "rozmiar": 1034332,
-   "tekst": "teksty/aotmit/2026/034/AWA_cb7ddbe165.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/034_AWA_cb7ddbe1_34_20AWA_20Tezspire_20_tezepelumab_20BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 34/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/034/UW/34_UW_FORM_%20OTAD.4131.7.2026_Tezspire.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "2af01c5500e335b2b1f16a20d679b6a12cd98fd254d9c3cba9e3090af8c4fdc9",
-   "rozmiar": 44758
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 44758,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/034_UW_2af01c55_34_UW_FORM__20OTAD.4131.7.2026_Tezspire.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 76/2026 do zlecenia: 34/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/034/SRP/260608.168.76%20Tezspire%20artykuł%2035%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "7a5d45896655c937e2f438dec36081a51a8ea97dff1610790715eaeb4708b4bc",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/034/SRP_7a5d458966.txt",
    "rozmiar": 569104,
-   "tekst": "teksty/aotmit/2026/034/SRP_7a5d458966.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/034_SRP_7a5d4589_260608.168.76_20Tezspire_20artyku_2035_20REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 81/2026 do zlecenia 34/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/034/REK/2026%2006%2019%20Rekomendacja%20Tezspire%20Publikacja_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "b279842ecb049012fb7fa1d9769191e202468ef2b0b3cdcb22188bbeb891a2d3",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/034/REK_b279842ecb.txt",
    "rozmiar": 729611,
-   "tekst": "teksty/aotmit/2026/034/REK_b279842ecb.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/034_REK_b279842e_2026_2006_2019_20Rekomendacja_20Tezspire_20Publikacja_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

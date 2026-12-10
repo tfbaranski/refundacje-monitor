@@ -11,28 +11,31 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/146/RPT/2026%2009%2022%20Raport%20Porada%20pielęgniarska%20leczenia%20ran%20w%20AOS.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "cfda615b69c3124a73992213ae2030b9f23aea7f4cfdd7a6ac2670dac2dd6a9d",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/146/RPT_cfda615b69.txt",
    "rozmiar": 1903740,
-   "tekst": "teksty/aotmit/2026/146/RPT_cfda615b69.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/146_RPT_cfda615b_2026_2009_2022_20Raport_20Porada_20pielegniarska_20leczenia_20ran_20w_20AOS.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 141/2026 do zlecenia: 146/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/146/SRP/260928.279.141%20Porada%20pielegniarska%20-%20rany%20artykuł%2031c%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "fc72b30fe8001a56691f38a0776f4c5649525687418e1fc56d485b7fee9bd50c",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/146/SRP_fc72b30fe8.txt",
    "rozmiar": 378474,
-   "tekst": "teksty/aotmit/2026/146/SRP_fc72b30fe8.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/146_SRP_fc72b30f_260928.279.141_20Porada_20pielegniarska_20-_20rany_20artyku_2031c_20zacz.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 147/2026 do zlecenia MZ nr 146/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/146/REK/Rekomendacja%20147%202026%20Porada%20pielęgniarska%20leczenie%20ran%20przewlekłych.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "64a797996a3820f91f2e21de9469ed3732d6f02e7f5c17abcf6d02318e9052da",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/146/REK_64a797996a.txt",
    "rozmiar": 171790,
-   "tekst": "teksty/aotmit/2026/146/REK_64a797996a.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/146_REK_64a79799_Rekomendacja_20147_202026_20Porada_20pielegniarska_20leczenie_20ran_20przewlekych.pdf"
   }
  ],
  "zglaszajacy": [],

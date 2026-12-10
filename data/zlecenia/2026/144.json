@@ -11,10 +11,11 @@
    "typ": "ORP",
    "nazwa": "ORP 115/2026 do zlecenia: 144/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/144/ORP/260810.230.115%20cenobamat%20artykuł%2040%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "9d26e20a63ba0c6997d7425c5af70eaec0dcbbddcbe15815372bcdd9589fce3d",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/144/ORP_9d26e20a63.txt",
    "rozmiar": 371931,
-   "tekst": "teksty/aotmit/2026/144/ORP_9d26e20a63.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/144_ORP_9d26e20a_260810.230.115_20cenobamat_20artyku_2040_20zacz.pdf"
   }
  ],
  "zglaszajacy": [],

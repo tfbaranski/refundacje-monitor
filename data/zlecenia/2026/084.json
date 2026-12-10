@@ -12,19 +12,21 @@
    "typ": "ORP",
    "nazwa": "ORP 90/2026 do zlecenia: 84/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/084/ORP/260601.165.90%20Zmiany%20w%20programie%20lekowym%20B.6.%20artykuł%2031s_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "68ed522c57d4f97e0d9985d369ec69c13aa0489790a80514b9a4c56fcf4becd9",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/084/ORP_68ed522c57.txt",
    "rozmiar": 454273,
-   "tekst": "teksty/aotmit/2026/084/ORP_68ed522c57.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/084_ORP_68ed522c_260601.165.90_20Zmiany_20w_20programie_20lekowym_20B.6._20artyku_2031s_zacz.pdf"
   },
   {
    "typ": "OPZ",
    "nazwa": "Opinia nr 43/2026 do zlecenia MZ nr 84/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/084/OPZ/Opinia%20nr%2043_2026%20do%20zlecenia%20MZ%20nr%2084_2026_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "62ec1d5762199b7d7ceae268e22fd3c8ed4350a4695023f258f28ba8f0b72969",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/084/OPZ_62ec1d5762.txt",
    "rozmiar": 268967,
-   "tekst": "teksty/aotmit/2026/084/OPZ_62ec1d5762.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/084_OPZ_62ec1d57_Opinia_20nr_2043_2026_20do_20zlecenia_20MZ_20nr_2084_2026_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [],

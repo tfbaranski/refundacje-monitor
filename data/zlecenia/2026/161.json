@@ -13,77 +13,86 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 161/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/161/AW/161_AW_OTLI.4313.4.2026_Dawnzera_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "de37835fb4612bd3d6b4a808324af023d1f27d30b28e801c8309270210629321",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/161/AW_de37835fb4.txt",
    "rozmiar": 3618333,
-   "tekst": "teksty/aotmit/2026/161/AW_de37835fb4.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/161_AW_de37835f_161_AW_OTLI.4313.4.2026_Dawnzera_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 161/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/161/AW/161_AW_OTLI.4313.4.2026_Dawnzera_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "64e776863ec7833fe1bb127adc168e70edd700f5acd607f88ea96a5496b0a59f",
-   "rozmiar": 9503109
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 9503109,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/161_AW_64e77686_161_AW_OTLI.4313.4.2026_Dawnzera_AKL.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 161/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/161/AW/161_AW_OTLI.4313.4.2026_Dawnzera_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "1574514369a367bb32e4b44709127ef74a6d8465d9724fd68b36178f1370af17",
-   "rozmiar": 5283900
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 5283900,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/161_AW_15745143_161_AW_OTLI.4313.4.2026_Dawnzera_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 161/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/161/AW/161_AW_OTLI.4313.4.2026_Dawnzera_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "96369ec9d774f4b6bbba2201f38d189d9fcea7d2b0d2310a66c99492181c27ee",
-   "rozmiar": 3209574
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 3209574,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/161_AW_96369ec9_161_AW_OTLI.4313.4.2026_Dawnzera_BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 161/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/161/AW/161_AW_OTLI.4131.4.2026_Dawnzera_odp_wym_min.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "59cd40b0496eb60fae9b403596e1fbfb609dfe5ed529f22ba7d3c2a977af695a",
-   "rozmiar": 880234
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 880234,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/161_AW_59cd40b0_161_AW_OTLI.4131.4.2026_Dawnzera_odp_wym_min.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 161/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/161/AWA/161_AW_OTLI.4131.4.2026_Dawnzera%20_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "bceeb4e6ce97ef8b754f796ff3836021a936dfc0e9e541df5b4fffcf72924133",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/161/AWA_bceeb4e6ce.txt",
    "rozmiar": 1098971,
-   "tekst": "teksty/aotmit/2026/161/AWA_bceeb4e6ce.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/161_AWA_bceeb4e6_161_AW_OTLI.4131.4.2026_Dawnzera_20_BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej do zlecenia 161/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/161/UW/161_UW_FORM_OTLI.4131.4.2026_Dawnzera.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "c58c6789a9ef7055dbdde7efc3770f15b7d2d4fadae90866df3686fb0d9b3448",
-   "rozmiar": 42235
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 42235,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/161_UW_c58c6789_161_UW_FORM_OTLI.4131.4.2026_Dawnzera.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 158/2026 do zlecenia: 161/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/161/SRP/261026.300.158%20Dawnzera%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "585d77b8c0698565c7da6098a1438f7a242dd28ca4a79530ef39ad67f4236ed9",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/161/SRP_585d77b8c0.txt",
    "rozmiar": 493711,
-   "tekst": "teksty/aotmit/2026/161/SRP_585d77b8c0.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/161_SRP_585d77b8_261026.300.158_20Dawnzera_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 164/2026 do zlecenia 161/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/161/REK/2026%2010%2029%20Rekomendacja%20164_2026%20Dawnzera%20Biuletyn_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "92c9e2b938c76e26f06a504a8d46eb5e90924e5351ba8afac39114f3eae28fd3",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/161/REK_92c9e2b938.txt",
    "rozmiar": 683115,
-   "tekst": "teksty/aotmit/2026/161/REK_92c9e2b938.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/161_REK_92c9e2b9_2026_2010_2029_20Rekomendacja_20164_2026_20Dawnzera_20Biuletyn_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

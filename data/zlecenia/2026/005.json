@@ -13,77 +13,86 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 5/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/005/AW/Ayvakyt%20(awaprytynib)_APD_1.1_czarne_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "3e285f5283b8262554030fe1da7c8aa15c352d6759d5c96ec5470a89f6df82fa",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/005/AW_3e285f5283.txt",
    "rozmiar": 1003018,
-   "tekst": "teksty/aotmit/2026/005/AW_3e285f5283.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/005_AW_3e285f52_Ayvakyt_20_awaprytynib__APD_1.1_czarne_REOPTR.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 5/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/005/AW/Ayvakyt%20(awaprytynib)_AKL_1.1_czarne_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "ef14929e6c1be402030c9853e5d7af2b0c9a6e5791ec953f4d827fd80697b18c",
-   "rozmiar": 4278851
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 4278851,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/005_AW_ef14929e_Ayvakyt_20_awaprytynib__AKL_1.1_czarne_REOPTR.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 5/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/005/AW/Ayvakyt%20(awaprytynib)_AE_1.1_czarne_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "146a131a4b869983df5cd691f19e321b5e3a092f98d7719a5ad430cd31fba953",
-   "rozmiar": 2338814
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 2338814,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/005_AW_146a131a_Ayvakyt_20_awaprytynib__AE_1.1_czarne_REOPTR.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 5/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/005/AW/Ayvakyt%20(awaprytynib)_BIA_1.1_czarne_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "55ba50c3ae74952490b679a023e7faab1bbad6049d504d6a9a7d1c77e623071b",
-   "rozmiar": 963430
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 963430,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/005_AW_55ba50c3_Ayvakyt_20_awaprytynib__BIA_1.1_czarne_REOPTR.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 5/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/005/AW/Odpowiedzi%20na%20Minimalne%20wymagania_Ayvakyt_czarne_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "dbbc9e3e41edcbb83322b42bba934cc337dae6bdac4d9aa009633f9aede9539e",
-   "rozmiar": 122873
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 122873,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/005_AW_dbbc9e3e_Odpowiedzi_20na_20Minimalne_20wymagania_Ayvakyt_czarne_REOPTR.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 5/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/005/AWA/Analiza%20Ayvakyt%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "332ad3883bfb198627bc7cf0d4bbae67b268f38337c5ee8408ec66de6cd79006",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/005/AWA_332ad3883b.txt",
    "rozmiar": 1018130,
-   "tekst": "teksty/aotmit/2026/005/AWA_332ad3883b.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/005_AWA_332ad388_Analiza_20Ayvakyt_20BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 5/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/005/UW/005_UW_FORM_DOWM.4131.1.2026_Ayvakyt.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "a62fc436d9b8019df0a815f835ac6feb5eb89d001642a07d77cae0245b1d3765",
-   "rozmiar": 44639
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 44639,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/005_UW_a62fc436_005_UW_FORM_DOWM.4131.1.2026_Ayvakyt.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 57/2026 do zlecenia: 5/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/005/SRP/260427.133.57%20Ayvakyt%20mastocytozy%20układowe%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "996acc21197d16fb96913f0a240ba9c6f6dc729e1f4b1c40af9942963791d637",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/005/SRP_996acc2119.txt",
    "rozmiar": 465639,
-   "tekst": "teksty/aotmit/2026/005/SRP_996acc2119.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/005_SRP_996acc21_260427.133.57_20Ayvakyt_20mastocytozy_20ukadowe_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja 61/2026 Prezesa AOTMiT do zlecenia 5/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/005/REK/2026%2005%2006%20Rekomendacja%2061_2026%20Ayvakyt%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "cb96b03a34ec0d3eca185bd6019c68f10b89243d0c8f4959c14ea3624c0102dc",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/005/REK_cb96b03a34.txt",
    "rozmiar": 415912,
-   "tekst": "teksty/aotmit/2026/005/REK_cb96b03a34.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/005_REK_cb96b03a_2026_2005_2006_20Rekomendacja_2061_2026_20Ayvakyt_20BIP_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

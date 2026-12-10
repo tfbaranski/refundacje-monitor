@@ -11,46 +11,51 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/087/RPT/Raport_analityczny.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "69efa98f3f7797827b929cb6218f0e81e2c9cf95c81ae2047d2dfa4097943416",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/087/RPT_69efa98f3f.txt",
    "rozmiar": 1073545,
-   "tekst": "teksty/aotmit/2026/087/RPT_69efa98f3f.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/087_RPT_69efa98f_Raport_analityczny.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 92/2026 do zlecenia: 87/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/087/SRP/260720.193.92%20Porada%20edukacyjna%20cukrzyca%20i%20otyłość%20artykuł%2031c%20zacz_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "298a81535a297af8dd62aee29a5e0a7294b82bad2b6906b4fc12a9a21ab7a213",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/087/SRP_298a81535a.txt",
    "rozmiar": 399440,
-   "tekst": "teksty/aotmit/2026/087/SRP_298a81535a.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/087_SRP_298a8153_260720.193.92_20Porada_20edukacyjna_20cukrzyca_20i_20otyosc_20artyku_2031c_20zacz_REOPTR.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 93/2026 do zlecenia: 87/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/087/SRP/260720.194.93%20Porada%20edukacyjna%20insulinoterapia%20artykuł%2031c%20zacz_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "c015e3fe17edceb1c7c75a272cf5b8cd000114615fc80c9b79ffba709d5bd3c6",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/087/SRP_c015e3fe17.txt",
    "rozmiar": 397357,
-   "tekst": "teksty/aotmit/2026/087/SRP_c015e3fe17.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/087_SRP_c015e3fe_260720.194.93_20Porada_20edukacyjna_20insulinoterapia_20artyku_2031c_20zacz_REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 98/2026 do zlecenia MZ nr 87/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/087/REK/Rekomendacja%2098%202026%20Porada%20edukacyjno-dietetyczna%20dla%20pacjentów%20z%20cukrzycą%20i%20otyłością.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "87866161941cfbb0cca25af56081d4bccbacb147f35a7642e7e2985193fc2d67",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/087/REK_8786616194.txt",
    "rozmiar": 684000,
-   "tekst": "teksty/aotmit/2026/087/REK_8786616194.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/087_REK_87866161_Rekomendacja_2098_202026_20Porada_20edukacyjno-dietetyczna_20dla_20pacjentow_20z_20cukrzyca_20i_20otyoscia.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 99/2026 do zlecenia MZ nr 87/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/087/REK/Rekomendacja%2099%202026%20Porada%20edukacyjna%20dotycząca%20insulinoterapii%20i%20technologii%20monitorowania%20glikemii.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "9fd8a336f55a76717e9e0d0cd19de18eb868120e58ada950d89f360066fa6148",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/087/REK_9fd8a336f5.txt",
    "rozmiar": 669099,
-   "tekst": "teksty/aotmit/2026/087/REK_9fd8a336f5.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/087_REK_9fd8a336_Rekomendacja_2099_202026_20Porada_20edukacyjna_20dotyczaca_20insulinoterapii_20i_20technologii_20monitorowania_20glikemii.pdf"
   }
  ],
  "zglaszajacy": [],

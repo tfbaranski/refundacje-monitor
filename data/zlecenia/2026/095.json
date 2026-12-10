@@ -11,10 +11,11 @@
    "typ": "ORP",
    "nazwa": "ORP 87/2026 do zlecenia: 95/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/095/ORP/260601.162.87%20Zmiany%20w%20programie%20lekowym%20B.10.%20artykuł%2031s_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "90ed61610b5649a1ba7ab2edbead25480138bae6c5942d479dacb16d357ea927",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/095/ORP_90ed61610b.txt",
    "rozmiar": 394733,
-   "tekst": "teksty/aotmit/2026/095/ORP_90ed61610b.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/095_ORP_90ed6161_260601.162.87_20Zmiany_20w_20programie_20lekowym_20B.10._20artyku_2031s_zacz.pdf"
   }
  ],
  "zglaszajacy": [],

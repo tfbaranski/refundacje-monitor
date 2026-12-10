@@ -13,77 +13,86 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 114/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/114/AW/114_AW_Lunsumio_OTAD.4131.12.2026_APD_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "504c914bf66204a29df05c67f169a545c64e68661bf19123f24dbd43482cb1f1",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/114/AW_504c914bf6.txt",
    "rozmiar": 2164864,
-   "tekst": "teksty/aotmit/2026/114/AW_504c914bf6.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/114_AW_504c914b_114_AW_Lunsumio_OTAD.4131.12.2026_APD_REOPTR.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 114/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/114/AW/114_AW_Lunsumio_OTAD.4131.12.2026_AKL_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "607279c4db6937f017402b3d2665dff17519672a3c772e06cbea93fcab6a353f",
-   "rozmiar": 1417486
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 1417486,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/114_AW_607279c4_114_AW_Lunsumio_OTAD.4131.12.2026_AKL_REOPTR.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 114/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/114/AW/114_AW_Lunsumio_OTAD.4131.12.2026_AE_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "5e5d3e905a4501d57aa2e9a4b8ac11b89bcfd273eaaa46e587105ca9ae9c3f8a",
-   "rozmiar": 958804
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 958804,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/114_AW_5e5d3e90_114_AW_Lunsumio_OTAD.4131.12.2026_AE_REOPTR.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 114/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/114/AW/114_AW_Lunsumio_OTAD.4131.12.2026_BIA_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "6a78f2b58b554f71fc38200d537847b85f79c247416f2f89a9cb4e7bc8fb58ee",
-   "rozmiar": 1110825
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 1110825,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/114_AW_6a78f2b5_114_AW_Lunsumio_OTAD.4131.12.2026_BIA_REOPTR.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 114/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/114/AW/114_AW_Lunsumio_OTAD.4131.12.2026_uzupelnienia.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "789075257c2682e45ecc72686d8f42af67f32ee64abb6d926337644805ff5fcd",
-   "rozmiar": 898333
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 898333,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/114_AW_78907525_114_AW_Lunsumio_OTAD.4131.12.2026_uzupelnienia.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 114/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/114/AWA/114_Lunsumio_OTAD.4131.12.2026_raport_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "4a0a6fa02a967e5948df1258312e322be225b11c5e13a2a46e7ce81b407ad2d9",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/114/AWA_4a0a6fa02a.txt",
    "rozmiar": 730410,
-   "tekst": "teksty/aotmit/2026/114/AWA_4a0a6fa02a.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/114_AWA_4a0a6fa0_114_Lunsumio_OTAD.4131.12.2026_raport_BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 114/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/114/UW/114_Formularz%20uwag_OTAD.4131.12.2026_Lunsumio.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "15dd68044d708960f1c21b292c96603faae43f4fc561ee27db040b815a4f7655",
-   "rozmiar": 44608
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 44608,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/114_UW_15dd6804_114_Formularz_20uwag_OTAD.4131.12.2026_Lunsumio.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 114/2026 do zlecenia: 114/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/114/SRP/260810.225.114%20Lunsumio%20artykuł%2035%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "60d1edc02716d9c0cd360b82219fac6d107df931c07a926307fe3f813814b93f",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/114/SRP_60d1edc027.txt",
    "rozmiar": 534351,
-   "tekst": "teksty/aotmit/2026/114/SRP_60d1edc027.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/114_SRP_60d1edc0_260810.225.114_20Lunsumio_20artyku_2035_20BIP_20REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 120/2026 do zlecenia MZ nr 114/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/114/REK/2026%2008%2013%20Rekomendacja%20120_2026%20Lunsumio%20Publikacja%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "fadc19b6f2e2b80ed1869d0cef2a38d893b6136612842b6cc0795a02d7a0a3e3",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/114/REK_fadc19b6f2.txt",
    "rozmiar": 692651,
-   "tekst": "teksty/aotmit/2026/114/REK_fadc19b6f2.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/114_REK_fadc19b6_2026_2008_2013_20Rekomendacja_20120_2026_20Lunsumio_20Publikacja_20BIP_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

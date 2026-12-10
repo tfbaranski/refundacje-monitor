@@ -13,76 +13,85 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 80/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/080/AW/080_AW_OTAP.4130.7_Prolutex_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "6fe048478630cebdec2eef392baa1e3597c1a3168eab0d1670e88d50a2804a06",
-   "rozmiar": 7820869
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 7820869,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/080_AW_6fe04847_080_AW_OTAP.4130.7_Prolutex_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 80/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/080/AW/080_AW_OTAP.4130.7_Prolutex_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "c177ecbfbe06521ba794a30c62fc2da53d73d5fe0cc1e9d0ea9235ab49e06913",
-   "rozmiar": 17619850
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 17619850,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/080_AW_c177ecbf_080_AW_OTAP.4130.7_Prolutex_AKL.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 80/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/080/AW/080_AW_OTAP.4130.7_Prolutex_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "67882f0a43e858f6bfbb88b502f2fc07fd59623bc10e373b9c24cc373aed12c7",
-   "rozmiar": 5945911
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 5945911,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/080_AW_67882f0a_080_AW_OTAP.4130.7_Prolutex_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 80/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/080/AW/080_AW_OTAP.4130.7_Prolutex_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "88e768255cf4e5ab882faebccf622e7b5ea8dd7766046c45bca92d3f47fe6df1",
-   "rozmiar": 5537423
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 5537423,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/080_AW_88e76825_080_AW_OTAP.4130.7_Prolutex_BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 80/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/080/AW/080_AW_OTAP.4130.7_Prolutex_ODP.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "f0a9ec4e8edad4eadf21c33cde3be1cc5a6d8ce80a734551542eb787bcc7248a",
-   "rozmiar": 762645
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 762645,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/080_AW_f0a9ec4e_080_AW_OTAP.4130.7_Prolutex_ODP.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 80/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/080/AWA/080_OTAP.4130.7.2026%20Prolutex_BIP_dodatkowe_zaczernienia_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "f3025df346491d36fb0a93e07569953faa7dd422c6bed66efd87653f09e4aee7",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/080/AWA_f3025df346.txt",
    "rozmiar": 632082,
-   "tekst": "teksty/aotmit/2026/080/AWA_f3025df346.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/080_AWA_f3025df3_080_OTAP.4130.7.2026_20Prolutex_BIP_dodatkowe_zaczernienia_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 80/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/080/UW/080_UW_FORM_OTAP.4130.7.2026_Prolutex.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "90894abc657e5b288732b32651d5655adfeb5cb34c9f7a7cffde55eb055dad90",
-   "rozmiar": 40699
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 40699,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/080_UW_90894abc_080_UW_FORM_OTAP.4130.7.2026_Prolutex.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 117/2026 do zlecenia: 80/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/080/SRP/260817.233.117%20Prolutex%20artykuł%2035%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "37a7212f2b3855ef26933cac8e47ad3cca28a71454d63a4c566d321104835252",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/080/SRP_37a7212f2b.txt",
    "rozmiar": 535648,
-   "tekst": "teksty/aotmit/2026/080/SRP_37a7212f2b.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/080_SRP_37a7212f_260817.233.117_20Prolutex_20artyku_2035_20BIP_20REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacji nr 123/2026 do zlecenia MZ nr 80/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/080/REK/2026%2008%2021%20Rekomendacja%20123_2026%20Prolutex%20Publikacja_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "5dc608c767c2e2636c134218d87730002341bd9d06b0043c1e8b6d687c78586a",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/080/REK_5dc608c767.txt",
    "rozmiar": 635625,
-   "tekst": "teksty/aotmit/2026/080/REK_5dc608c767.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/080_REK_5dc608c7_2026_2008_2021_20Rekomendacja_20123_2026_20Prolutex_20Publikacja_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

@@ -12,28 +12,31 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/060/RPT/OTOW.414.3.2026%20Ztalmy%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "0679d389462ef6811e39ec43589fbb2945d47df2f261a0a142c212ce7d5a2c70",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/060/RPT_0679d38946.txt",
    "rozmiar": 812208,
-   "tekst": "teksty/aotmit/2026/060/RPT_0679d38946.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/060_RPT_0679d389_OTOW.414.3.2026_20Ztalmy_20BIP_REOPTR.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 110/2026 do zlecenia: 60/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/060/SRP/260803.220.110%20Ztalmy%20artykuł%2039%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "afe687462f0f15f7b3b9ddade028dae688097fc05bae5e451807fc462c5db499",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/060/SRP_afe687462f.txt",
    "rozmiar": 382971,
-   "tekst": "teksty/aotmit/2026/060/SRP_afe687462f.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/060_SRP_afe68746_260803.220.110_20Ztalmy_20artyku_2039_20zacz.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacji nr 116/2026 do zlecenia MZ nr 60/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/060/REK/Rekomendacja%20nr%20116_2026%20Ztalmy%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "d53cc4f154215e16426f8a874ee857b7119918d9a8e6af4d5cd7f7305ac89be3",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/060/REK_d53cc4f154.txt",
    "rozmiar": 658232,
-   "tekst": "teksty/aotmit/2026/060/REK_d53cc4f154.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/060_REK_d53cc4f1_Rekomendacja_20nr_20116_2026_20Ztalmy_20BIP.pdf"
   }
  ],
  "zglaszajacy": [],

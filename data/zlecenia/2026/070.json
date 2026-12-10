@@ -11,28 +11,31 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/070/RPT/Raport_zmiany_PL_B29_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "0897dc51c8e633b78e28e545fd410d696fc1ab8ea7a3aea0fb03ac297cb836e7",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/070/RPT_0897dc51c8.txt",
    "rozmiar": 606089,
-   "tekst": "teksty/aotmit/2026/070/RPT_0897dc51c8.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/070_RPT_0897dc51_Raport_zmiany_PL_B29_BIP_REOPTR.pdf"
   },
   {
    "typ": "ORP",
    "nazwa": "ORP 109/2026 do zlecenia: 70/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/070/ORP/260728.218.109%20Zmiany%20w%20programie%20lekowym%20B.29.%20artykuł%2031s%20zacz%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "d0ab339926e88276f5665c7e601419bef694fcef3d76f6db03b9afd89b775acc",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/070/ORP_d0ab339926.txt",
    "rozmiar": 494019,
-   "tekst": "teksty/aotmit/2026/070/ORP_d0ab339926.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/070_ORP_d0ab3399_260728.218.109_20Zmiany_20w_20programie_20lekowym_20B.29._20artyku_2031s_20zacz_20BIP_20REOPTR.pdf"
   },
   {
    "typ": "OPZ",
    "nazwa": "Opinia 56/2026 do zlecenia 70/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/070/OPZ/Opinia%2056_2026%20Zmiany%20w%20programie%20lekowym%20B29%20Biuletyn_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "602523faf6914c946bbc3c22c9e8a445f8d4fb31d3d171918e53a6a90197f0e4",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/070/OPZ_602523faf6.txt",
    "rozmiar": 548921,
-   "tekst": "teksty/aotmit/2026/070/OPZ_602523faf6.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/070_OPZ_602523fa_Opinia_2056_2026_20Zmiany_20w_20programie_20lekowym_20B29_20Biuletyn_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [],

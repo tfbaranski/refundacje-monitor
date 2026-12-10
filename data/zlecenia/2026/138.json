@@ -13,85 +13,95 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 138/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/138/AW/APD_Koselugo_FV_po%20MW_czarna_.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "63bd8a51e177d7f0f8d8a01cbbe6768289c19b8d5e6d9f0ca737038c4a898ef1",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/138/AW_63bd8a51e1.txt",
    "rozmiar": 13123992,
-   "tekst": "teksty/aotmit/2026/138/AW_63bd8a51e1.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/138_AW_63bd8a51_APD_Koselugo_FV_po_20MW_czarna_.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 138/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/138/AW/AKL_Koselugo_FV_po%20MW_czarna_.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "9db1b26beee2e2dd083c65c62835df83be2c79e8eb33b71e552edb49c904a1fd",
-   "rozmiar": 20745550
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 20745550,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/138_AW_9db1b26b_AKL_Koselugo_FV_po_20MW_czarna_.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 138/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/138/AW/AE_Koselugo_FV_po%20MW_czarna.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "34610ed2b3bf14d8fc51e529132f0ab52302b4459f0ddfd12855fe6f49675ddc",
-   "rozmiar": 18317468
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 18317468,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/138_AW_34610ed2_AE_Koselugo_FV_po_20MW_czarna.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 138/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/138/AW/BIA_Koselugo_FV_po%20MW_czarna.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "773cc1b88fc1e7b712d61fca877b897311e6e0dc8be84ced04c24e869ee64ccc",
-   "rozmiar": 1205410
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 1205410,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/138_AW_773cc1b8_BIA_Koselugo_FV_po_20MW_czarna.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 138/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/138/AW/Koselugo_dorośli_odpowiedź_MW_2026_FV_czarna.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "65e16412eb8876744a67cb6dd29f898f5cd1f8572f2d9019fe04abc1139f3b4d",
-   "rozmiar": 4303220
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 4303220,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/138_AW_65e16412_Koselugo_dorosli_odpowiedz_MW_2026_FV_czarna.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 138/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/138/AWA/DOWM.4131.9.2026_AWA_Koselugo_selumetynib_zabezpieczony_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "8d3b014f2620fdff399e7dadfaff09dd610f6cea6d13243caee8ffe268a72cc8",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/138/AWA_8d3b014f26.txt",
    "rozmiar": 8357751,
-   "tekst": "teksty/aotmit/2026/138/AWA_8d3b014f26.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/138_AWA_8d3b014f_DOWM.4131.9.2026_AWA_Koselugo_selumetynib_zabezpieczony_REOPTR.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Errata do Analizy weryfikacyjnej Agencji do zlecenia 138/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/138/AWA/ERRATA_DOWM.4131.9.2026_Koselugo_zabezpieczony.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "28d7643a0ec8d2100302c7023d02301a2b1b9594b9a2ee6bd9ad65e1533d9861",
-   "rozmiar": 273300
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 273300,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/138_AWA_28d7643a_ERRATA_DOWM.4131.9.2026_Koselugo_zabezpieczony.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 138/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/138/UW/138%20formularz%20uwag%20DOWM.4131.9.2026%20Koselugo.docx",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "1655876ed677fe2c6bb39e3559d76b8fd6b3be3fd68a557478e7489be0b9c6b3",
-   "rozmiar": 44559
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "rozmiar": 44559,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/138_UW_1655876e_138_20formularz_20uwag_20DOWM.4131.9.2026_20Koselugo.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 148/2026 do zlecenia: 138/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/138/SRP/261012.286.148%20Koselugo%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "06da52530133910cd77d9217cc45c38d035626750499a9e9f10e95b954b0307d",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/138/SRP_06da525301.txt",
    "rozmiar": 496066,
-   "tekst": "teksty/aotmit/2026/138/SRP_06da525301.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/138_SRP_06da5253_261012.286.148_20Koselugo_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 154/2026 do zlecenia 138/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/138/REK/Rekomendacja%20154_2026%20Koselugo%20Publikacja_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "sha": "877875290a6ea8f8ecb2d1c42bf6365ba543b2b699990ffa0d2e2022c0ec8168",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "tekst": "teksty/aotmit/2026/138/REK_877875290a.txt",
    "rozmiar": 684660,
-   "tekst": "teksty/aotmit/2026/138/REK_877875290a.txt"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/138_REK_87787529_Rekomendacja_20154_2026_20Koselugo_20Publikacja_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [
