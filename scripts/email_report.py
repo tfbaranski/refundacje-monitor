@@ -6,7 +6,7 @@
 
 Wysyłka przez Resend (SMTP smtp.resend.com, użytkownik „resend”, hasło = klucz API):
   RESEND_API_KEY, MAIL_FROM (adres w domenie zweryfikowanej w Resend), MAIL_TO (adresy po przecinku).
-Alternatywnie dowolny SMTP: SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASSWORD. Bez klucza i SMTP_HOST działa jak --podglad.
+Klucz Resend może być też w SMTP_PASSWORD (bez SMTP_HOST). Alternatywnie dowolny SMTP: SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASSWORD. Bez klucza i SMTP_HOST działa jak --podglad.
 """
 import datetime as dt, html, json, os, smtplib, ssl, sys
 from email.message import EmailMessage
@@ -99,8 +99,9 @@ def text_version(groups, period):
 def smtp_conf():
     if os.environ.get("SMTP_HOST"):
         return os.environ["SMTP_HOST"], int(os.environ.get("SMTP_PORT") or 465), os.environ["SMTP_USER"], os.environ["SMTP_PASSWORD"]
-    if os.environ.get("RESEND_API_KEY"):
-        return "smtp.resend.com", 465, "resend", os.environ["RESEND_API_KEY"]
+    key = os.environ.get("RESEND_API_KEY") or os.environ.get("SMTP_PASSWORD")  # klucz Resend może być zapisany jako SMTP_PASSWORD
+    if key:
+        return "smtp.resend.com", 465, os.environ.get("SMTP_USER") or "resend", key
     return None
 
 
@@ -118,7 +119,10 @@ def send(msg):
 def main():
     args = sys.argv[1:]
     mode = "tydzien" if "tydzien" in args else "zmiany"
+    print("Ustawione:", ", ".join(k for k in ("RESEND_API_KEY", "SMTP_HOST", "SMTP_USER", "SMTP_PASSWORD", "MAIL_FROM", "MAIL_TO") if os.environ.get(k)) or "brak")
     preview = "--podglad" in args or not smtp_conf()
+    if not preview and not (os.environ.get("MAIL_FROM") and os.environ.get("MAIL_TO")):
+        sys.exit("Brak sekretu MAIL_FROM albo MAIL_TO – nie wysyłam.")
     outdir = ROOT / "_email"
     now = dt.datetime.now(TZ)
     state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
