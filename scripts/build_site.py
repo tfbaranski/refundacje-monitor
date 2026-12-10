@@ -23,7 +23,7 @@ def build(out: Path, shared=False):
     zm = []
     for f in sorted((DATA / "zmiany").glob("*.json"))[-3:]:
         zm += [c for c in load(f, []) if c.get("czas", "") >= since]
-    data = {"wygenerowano": pr.get("wygenerowano"), "etapy": pr["etapy"], "slownik": pr["slownik_zalecen"],
+    data = {"wygenerowano": pr.get("wygenerowano"), "etapy": pr["etapy"], "slownik": pr["slownik_zalecen"], "slownik_powodow": pr.get("slownik_powodow", []),
             "procesy": pr["procesy"], "zmiany": sorted(zm, key=lambda c: c["czas"], reverse=True)[:400],
             "zrodla": stan.get("zrodla", {}), "ostatni_przebieg": stan.get("ostatni_przebieg")}
     out.mkdir(parents=True, exist_ok=True)

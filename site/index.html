@@ -85,7 +85,7 @@ select:focus-visible,.search input:focus-visible,.fbtn:focus-visible{outline:3px
 .ev a{text-decoration:none}
 .ev a:hover{text-decoration:underline}
 /* szczegóły */
-.det{position:fixed;inset:0 0 0 auto;width:min(860px,100%);background:var(--panel);border-left:1px solid var(--line);box-shadow:-12px 0 32px rgba(0,0,0,.14);z-index:40;overflow:auto;padding:22px 26px 40px;transform:translateX(102%);transition:transform .2s}
+.det{overflow-x:hidden;position:fixed;inset:0 0 0 auto;width:min(860px,100%);background:var(--panel);border-left:1px solid var(--line);box-shadow:-12px 0 32px rgba(0,0,0,.14);z-index:40;overflow:auto;padding:22px 26px 40px;transform:translateX(102%);transition:transform .2s}
 .det.open{transform:none}
 .shade{position:fixed;inset:0;background:rgba(0,0,0,.25);z-index:39;display:none}
 .shade.open{display:block}
@@ -96,7 +96,7 @@ select:focus-visible,.search input:focus-visible,.fbtn:focus-visible{outline:3px
 .facts div{background:var(--bg);border-radius:8px;padding:8px 10px;font-size:12.5px;color:var(--muted)}
 .facts b{display:block;color:var(--ink);font-size:14.5px;font-weight:600;font-variant-numeric:tabular-nums}
 @media(max-width:700px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.big-tl{position:relative;height:74px;margin:10px 4px 4px}
+.big-tl{position:relative;height:74px;margin:10px 46px 4px}
 .big-tl .track{position:absolute;left:0;right:0;top:30px;height:8px;border-radius:4px;background:var(--bg);border:1px solid var(--line)}
 .big-tl .mk{position:absolute;top:26px;width:16px;height:16px;margin-left:-8px;border-radius:50%;border:2px solid var(--panel);box-shadow:0 0 0 1px var(--line)}
 .big-tl .mk.plan{background:var(--panel)!important;border:2px dashed var(--ink2)}
@@ -154,7 +154,7 @@ footer{margin:30px 0;color:var(--muted);font-size:12.5px}
     <select id="f-prog" aria-label="Program lekowy"><option value="">Program: wszystkie</option></select>
     <select id="f-obszar" aria-label="Obszar"><option value="">Obszar: wszystkie</option><option value="onkologiczne">onkologiczne</option><option value="nieonkologiczne">nieonkologiczne</option></select>
     <select id="f-wsk" aria-label="Pewność wskazania"><option value="">Wskazanie: każde</option><option value="potwierdzone">potwierdzone</option><option value="szacunek">szacunek</option><option value="brak">nie da się oszacować</option></select>
-    <select id="f-zal" aria-label="Zalecenie"><option value="">Zalecenie: każde</option></select>
+    <select id="f-zal" aria-label="Zalecenie"><option value="">Zalecenie / powód: każde</option></select>
     <select id="f-wn" aria-label="Wnioskodawca"><option value="">Wnioskodawca: każdy</option></select>
     <select id="f-typ" aria-label="Rodzaj zlecenia"></select>
     <button class="fbtn" id="f-late" aria-pressed="false" title="Ponad 12 miesięcy od wniosku i bez obwieszczenia">Po terminie 12 mies.</button>
@@ -199,7 +199,8 @@ function init(d){
   const progs={};P.forEach(p=>{if(p.program)progs[p.program]=p.program_nazwa||''});
   Object.keys(progs).sort((a,b)=>parseFloat(a.slice(2))-parseFloat(b.slice(2))).forEach(c=>$('#f-prog').insertAdjacentHTML('beforeend',`<option value="${c}">${c} ${esc(progs[c].slice(0,60))}</option>`));
   $('#f-prog').insertAdjacentHTML('beforeend','<option value="-">bez programu / nieustalony</option>');
-  d.slownik.forEach(z=>$('#f-zal').insertAdjacentHTML('beforeend',`<option value="${z.kod}">${esc(z.etykieta)}</option>`));
+  $('#f-zal').insertAdjacentHTML('beforeend','<optgroup label="Warunki i zalecenia">'+d.slownik.map(z=>`<option value="${z.kod}">${esc(z.etykieta)}</option>`).join('')+'</optgroup>');
+  $('#f-zal').insertAdjacentHTML('beforeend','<optgroup label="Uzasadnienie">'+(d.slownik_powodow||[]).map(z=>`<option value="${z.kod}">${esc(z.etykieta)}</option>`).join('')+'</optgroup>');
   const wn={};P.forEach(p=>{const n=p.wnioskodawca?.nazwa;if(n)wn[n]=(wn[n]||0)+1});
   Object.keys(wn).sort((a,b)=>a.localeCompare(b,'pl')).forEach(n=>$('#f-wn').insertAdjacentHTML('beforeend',`<option>${esc(n)}</option>`));
   const typy={};P.forEach(p=>typy[p.typ]=(typy[p.typ]||0)+1);
@@ -234,7 +235,7 @@ function match(p){
   if(F.prog){if(F.prog==='-'?p.program:p.program!==F.prog)return false}
   if(F.obszar&&p.obszar!==F.obszar)return false;
   if(F.wsk&&p.wskazanie?.pewnosc!==F.wsk)return false;
-  if(F.zal&&!p.zalecenia.some(z=>z.kod===F.zal))return false;
+  if(F.zal&&!p.zalecenia.some(z=>z.kod===F.zal)&&!(p.powody||[]).some(z=>z.kod===F.zal))return false;
   if(F.wn&&p.wnioskodawca?.nazwa!==F.wn)return false;
   if(F.late&&!p.po_terminie)return false;
   if(F.q){const h=[p.id,p.produkt,p.marki.join(' '),p.substancje.join(' '),p.wnioskodawca?.nazwa,p.program,p.program_nazwa,p.wskazanie?.tekst,p.awa_nr,p.gtin.join(' ')].join(' ').toLowerCase();
@@ -310,9 +311,9 @@ function legend(){
 }
 function sidebar(){
   const lim=new Date(Date.now()+60*864e5).toISOString().slice(0,10),up=[];
-  P.forEach(p=>p.zdarzenia.forEach(e=>{if(e.data&&e.data>=today&&e.data<=lim&&e.etap!=='wniosek')up.push([e,p])}));
+  base().forEach(p=>p.zdarzenia.forEach(e=>{if(e.data&&e.data>today&&e.data<=lim&&e.etap!=='wniosek'&&(e.plan||e.data>today))up.push([e,p])}));
   up.sort((a,b)=>a[0].data.localeCompare(b[0].data));
-  $('#upcoming').innerHTML=up.length?up.slice(0,40).map(([e,p])=>`<div class="ev"><time>${fmtS(e.data)}</time><div><a href="#id=${encodeURIComponent(p.id)}"><b>${esc(p.marka)}</b></a> · ${esc(ETAP[e.etap])}${p.program?` <span class="bnr">${p.program}</span>`:''}</div></div>`).join(''):'<p class="note">Brak zaplanowanych zdarzeń w planie RP, harmonogramach KE i projektach obwieszczeń.</p>';
+  $('#upcoming').innerHTML=up.length?up.slice(0,40).map(([e,p])=>`<div class="ev"><time>${fmtS(e.data)}</time><div><a href="#id=${encodeURIComponent(p.id)}"><b>${esc(p.marka)}</b></a> · ${esc(e.label||ETAP[e.etap])}${p.program?` <span class="bnr">${p.program}</span>`:''}</div></div>`).join(''):'<p class="note">Brak zaplanowanych zdarzeń w planie RP, harmonogramach KE i projektach obwieszczeń.</p>';
   const ch=D.zmiany||[];
   $('#changes').innerHTML=ch.length?ch.slice(0,30).map(c=>`<div class="ev"><time>${fmtS(c.czas.slice(0,10))}</time><div><a href="#id=${encodeURIComponent(c.id)}"><b>${esc(c.produkt||c.id)}</b></a> · ${esc(c.opis)}</div></div>`).join(''):'<p class="note">Zmiany pojawią się po kolejnych przebiegach (porównanie z poprzednim dniem).</p>';
   const NAMES={aotmit_zlecenia_2026:'AOTMiT – zlecenia MZ 2026',rp_protokoly:'RP – protokoły',rp_plan:'RP – plan pracy',rp_posiedzenia:'RP – komunikaty',ke:'Komisja Ekonomiczna',obwieszczenia:'Obwieszczenia i projekty'};
@@ -340,7 +341,9 @@ function openDet(p){
   const w=p.wskazanie||{};
   const rek=p.rekomendacja, srp=p.stanowisko_rp;
   const zal=p.zalecenia.length?`<div class="zal">${p.zalecenia.map(z=>`<div class="${z.grupa}"><b>${esc(z.etykieta)}</b> <span class="note">(${z.zrodlo==='REK'?'rekomendacja Prezesa':'stanowisko RP'}${z.warunek?', warunek':''})</span><q>${esc(z.zdanie)}</q></div>`).join('')}</div>`
-    :`<p class="note">${rek||srp?'Nie rozpoznano standardowych zaleceń w treści dokumentów.':'Rekomendacja i stanowisko RP nie zostały jeszcze opublikowane.'}</p>`;
+    :`<p class="note">${rek||srp?'Brak warunków lub zaleceń w części decyzyjnej dokumentów.':'Rekomendacja i stanowisko RP nie zostały jeszcze opublikowane.'}</p>`;
+  const pw=p.powody||[];
+  const pow=pw.length?`<p class="note" style="margin:10px 0 4px">Uzasadnienie (standaryzowane):</p><div class="pills" style="margin-bottom:10px">${pw.map(z=>`<span class="pill ${z.grupa==='+'?'good':z.grupa==='-'?'bad':''}" title="${esc(z.zdanie)}">${z.grupa==='+'?'＋ ':z.grupa==='-'?'− ':''}${esc(z.etykieta)}</span>`).join('')}</div><p class="note" style="margin:0 0 6px">Warunki i zalecenia:</p>`:'';
   const docs=p.dokumenty.length?`<ul class="docs">${p.dokumenty.map(d=>`<li><span class="t">${esc(d.typ)}</span><span style="flex:1"><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.nazwa)}</a> <span class="note">${d.wykryto?'· wykryto '+fmtS(d.wykryto):''}</span></span>${d.archiwum?`<a class="arc" href="${esc(d.archiwum)}" target="_blank" rel="noopener">kopia</a>`:''}</li>`).join('')}</ul>`:'<p class="note">Brak dokumentów na karcie zlecenia.</p>';
   $('#det').innerHTML=`<button class="close" id="cls">Zamknij ✕</button>
     <div class="note">Zlecenie MZ ${esc(p.id)} · ${esc(p.typ)} · <a href="${esc(p.url)}" target="_blank" rel="noopener">karta w BIP AOTMiT</a></div>
@@ -356,9 +359,9 @@ function openDet(p){
     ${p.awa_tytul?`<p class="note">Tytuł AWA ${esc(p.awa_nr||'')}: ${esc(p.awa_tytul)}</p>`:''}
     <h3>Rekomendacja i zalecenia</h3>
     <p>${srp?`Stanowisko RP: <b>${esc(srp.wynik||'nieodczytane')}</b>${srp.data?' ('+fmt(srp.data)+')':''} · `:''}${rek?`Rekomendacja Prezesa: <b>${esc(rek.wynik||'nieodczytana')}</b>${rek.data?' ('+fmt(rek.data)+')':''} · <a href="${esc(rek.url)}" target="_blank" rel="noopener">dokument</a>`:'Rekomendacja Prezesa: jeszcze brak'}</p>
-    ${zal}
+    ${pow}${zal}
     <h3>Przebieg procesu</h3>
-    <ul class="tlist">${p.zdarzenia.map(e=>`<li><span class="dot ${e.plan?'plan':''}" style="background:${COL[e.etap]}"></span><time>${fmt(e.data)}</time><div><b>${esc(ETAP[e.etap])}</b>${e.szac?' <span class="pw szacunek">szac.</span>':''}${e.plan?' <span class="pw">plan</span>':''}<div>${e.url?`<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.opis)}</a>`:esc(e.opis)}</div>${e.fragment?`<div class="frag">„…${esc(e.fragment)}…”</div>`:''}</div></li>`).join('')}</ul>
+    <ul class="tlist">${p.zdarzenia.map(e=>`<li><span class="dot ${e.plan?'plan':''}" style="background:${COL[e.etap]}"></span><time>${fmt(e.data)}</time><div><b>${esc(e.label||ETAP[e.etap])}</b>${e.szac?' <span class="pw szacunek">szac.</span>':''}${e.plan?' <span class="pw">plan</span>':''}<div>${e.url?`<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.opis)}</a>`:esc(e.opis)}</div>${e.fragment?`<div class="frag">„…${esc(e.fragment)}…”</div>`:''}</div></li>`).join('')}</ul>
     <h3>Dokumenty AOTMiT (${p.dokumenty.length})</h3>${docs}
     ${p.zglaszajacy_uwagi.length?`<h3>Uwagi do analizy zgłosili</h3><p class="note">${p.zglaszajacy_uwagi.map(esc).join(' · ')}</p>`:''}
     <h3>Produkt</h3><p class="note">${esc(p.produkt)}</p><p class="note">Podstawa: ${esc(p.podstawa||'—')} · Znak: ${esc(p.znak||'—')} · Zlecenie dotyczy: ${esc(p.dotyczy||'—')}</p>`;

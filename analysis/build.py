@@ -161,7 +161,7 @@ def _wsk_from(t, brands, subs):
 
 def wskazanie(rec, brands, subs, texts, rp_hits, obw_subst):
     pole = norm(rec["pola"].get("wskazanie", ""))
-    if pole and not re.match(r"wynikając", pole, re.I):
+    if pole and not re.search(r"wynikaj", pole, re.I):
         return {"tekst": pole, "kod": _match_prog(pole), "pewnosc": "potwierdzone", "zrodlo": "karta zlecenia (BIP AOTMiT)"}
     title = rec.get("awa_tytul") or ""
     if title and any(b.lower() in title.lower() for b in brands + subs):
@@ -172,9 +172,10 @@ def wskazanie(rec, brands, subs, texts, rp_hits, obw_subst):
         w = _wsk_from(t[:6000], brands, subs) if t else None
         if w:
             return {**w, "pewnosc": "potwierdzone", "zrodlo": src}
-    for h in rp_hits:
-        if h.get("program") or "wskazaniu" in h["tekst"]:
-            w = _wsk_from(h["tekst"], brands, subs) or {"tekst": h["tekst"], "kod": h.get("program")}
+    for h in sorted(rp_hits, key=lambda h: h["data"], reverse=True):
+        w = _wsk_from(h["tekst"], brands, subs)
+        if w or h.get("program"):
+            w = w or {"tekst": h["tekst"], "kod": h.get("program")}
             w["kod"] = w.get("kod") or h.get("program")
             return {**w, "pewnosc": "potwierdzone", "zrodlo": f"plan pracy Rady Przejrzystości ({h['data']})"}
     progs = sorted({p for s in subs for p in obw_subst.get(s.lower(), [])})
@@ -277,13 +278,13 @@ def main():
         for d, t in srp_t:
             w = Z.wynik(t, "SRP")
             dd = parse_date(Z.data_dokumentu(t, unquote(d["url"].rsplit("/", 1)[-1])) or "")
-            srp = {"wynik": w, "data": iso(dd), "url": d["url"], "nazwa": d["nazwa"], "zalecenia": Z.zalecenia(t)}
+            srp = {"wynik": w, "data": iso(dd), "url": d["url"], "nazwa": d["nazwa"], "zalecenia": Z.zalecenia(t), "powody": Z.powody(t)}
             ev.append({"etap": "srp", "data": iso(dd) or d.get("pierwsze_wykrycie", "")[:10], "opis": f"Stanowisko RP: {w or 'treść w dokumencie'}", "url": d["url"], "wynik": w})
         rek = None
         for d, t in rek_t:
             w = Z.wynik(t, "REK")
             dd = parse_date(Z.data_dokumentu(t, unquote(d["url"].rsplit("/", 1)[-1])) or "")
-            rek = {"wynik": w, "data": iso(dd), "url": d["url"], "nazwa": d["nazwa"], "zalecenia": Z.zalecenia(t)}
+            rek = {"wynik": w, "data": iso(dd), "url": d["url"], "nazwa": d["nazwa"], "zalecenia": Z.zalecenia(t), "powody": Z.powody(t)}
             ev.append({"etap": "rek", "data": iso(dd) or d.get("pierwsze_wykrycie", "")[:10], "opis": f"Rekomendacja Prezesa AOTMiT: {w or 'treść w dokumencie'}", "url": d["url"], "wynik": w})
         # dokumenty bez tekstu (np. skan) – sam fakt publikacji
         if not srp and any(d["typ"] == "SRP" for d in docs):
@@ -322,12 +323,21 @@ def main():
         elif wsk.get("pewnosc") != "potwierdzone" and ke_e:
             wsk = {"tekst": ke_e[0]["wskazanie"], "kod": _match_prog(ke_e[0]["wskazanie"]), "pewnosc": "potwierdzone", "zrodlo": "Komisja Ekonomiczna (harmonogram/raport)"}
             prog = wsk["kod"]
+        wwords = set(re.findall(r"[a-ząćęłńóśźż]{6,}", ((wsk.get("tekst") or "") + " " + (PROG_BY_CODE.get(prog, {}).get("name", "") if prog else "")).lower()))
         for it in rp_hits:
             if prog and it.get("program") and it["program"] != prog:
                 continue
+            if prog and not it.get("program") and wwords and not (wwords & set(re.findall(r"[a-ząćęłńóśźż]{6,}", it["tekst"].lower()))):
+                continue
+            awa_d = next((e["data"] for e in ev if e["etap"] == "awa"), None)
+            if awa_d and it["data"] < awa_d:
+                continue  # posiedzenie przed publikacją AWA – inne wskazanie tego samego leku
             past = it["data"] <= iso(TODAY)
-            ev.append({"etap": "rp_plan", "data": it["data"], "opis": ("Omawiane" if past else "Zaplanowane") + f" na posiedzeniu Rady Przejrzystości – {it['tekst'][:220]}",
-                       "url": "https://www.aotm.gov.pl/plany-pracy-rady-przejrzystosci/", "plan": not past})
+            war = bool(re.match(r"\d+\.\s*WARUNKOWO", it["tekst"]))
+            t_ = re.sub(r"^\d+\.\s*(WARUNKOWO\s*)?", "", it["tekst"])
+            ev.append({"etap": "rp_plan", "data": it["data"], "opis": f"{'Omawiane' if past else 'Zaplanowane' + (' warunkowo' if war else '')} na posiedzeniu RP – {t_[:220]}",
+                       "url": "https://www.aotm.gov.pl/plany-pracy-rady-przejrzystosci/", "plan": not past,
+                       "label": "Posiedzenie Rady Przejrzystości" if past else "Zaplanowane na Radzie Przejrzystości"})
         if rx:
             for p in rp_prot:
                 if wpl and p["data"] < iso(wpl):
@@ -339,7 +349,7 @@ def main():
                         alt = [x for x in rx.finditer(p["_t"]) if prog in p["_t"][x.end(): x.end() + 250]]
                         m = alt[0] if alt else None
                 if m:
-                    ev.append({"etap": "rp_plan", "data": p["data"], "opis": f"Protokół z posiedzenia RP nr {p['nr']}", "url": p["url"],
+                    ev.append({"etap": "rp_plan", "data": p["data"], "opis": f"Protokół z posiedzenia RP nr {p['nr']}", "url": p["url"], "label": "Protokół Rady Przejrzystości",
                                "fragment": window(p["_t"], m), "protokol": True})
         # obwieszczenia: po GTIN, a w projekcie także po nazwie w „podsumowaniu i nowościach”
         before = None  # obwieszczenie obowiązujące w chwili zlecenia – co już było refundowane
@@ -393,18 +403,24 @@ def main():
             for z in (src or {}).get("zalecenia", []):
                 if z["kod"] not in {x["kod"] for x in zal}:
                     zal.append({**z, "zrodlo": "REK" if src is rek else "SRP"})
+        pow_ = []
+        for src in (rek, srp):
+            for z in (src or {}).get("powody", []):
+                if z["kod"] not in {x["kod"] for x in pow_}:
+                    pow_.append({**z, "zrodlo": "REK" if src is rek else "SRP"})
         elapsed = (TODAY - wniosek).days if wniosek else None
         procesy.append({
             "id": rec["nr"], "rok": rec["rok"], "lp": rec["lp"], "url": rec["url"], "typ": typ,
             "produkt": rec["pola"].get("produkt") or rec.get("produkt_lista"), "marka": brands[0] if brands else None, "marki": brands,
             "substancje": subs, "gtin": gtins, "podstawa": rec["pola"].get("podstawa"), "dotyczy": rec["pola"].get("dotyczy"),
-            "znak": rec["pola"].get("znak"), "awa_nr": rec.get("awa_nr"), "awa_tytul": rec.get("awa_tytul"),
+            "znak": rec["pola"].get("znak"), "awa_nr": rec.get("awa_nr"),
+            "awa_tytul": rec.get("awa_tytul") if rec.get("awa_tytul") and any(b.lower() in rec["awa_tytul"].lower() for b in brands + subs) else None,
             "wnioskodawca": wnio, "wskazanie": wsk, "program": prog, "program_nazwa": PROG_BY_CODE.get(prog, {}).get("name") if prog else None,
             "obszar": PROG_BY_CODE.get(prog, {}).get("cat") if prog else None,
             "data_wplyniecia": iso(wpl), "data_wniosku": iso(wniosek), "termin_12m": iso(termin),
             "dni_od_wniosku": elapsed, "po_terminie": bool(termin and TODAY > termin and status != "obwieszczenie"),
             "status": status, "status_opis": dict(ETAPY)[status], "nastepny": nxt, "flagi": flags,
-            "rekomendacja": rek, "stanowisko_rp": srp, "zalecenia": zal, "zdarzenia": ev,
+            "rekomendacja": rek, "stanowisko_rp": srp, "zalecenia": zal, "powody": pow_, "zdarzenia": ev,
             "dokumenty": [{"typ": d["typ"], "nazwa": d["nazwa"], "url": d["url"], "archiwum": d.get("archiwum"), "rozmiar": d.get("rozmiar"),
                            "wykryto": (d.get("pierwsze_wykrycie") or "")[:10]} for d in docs],
             "zglaszajacy_uwagi": rec.get("zglaszajacy", []),
@@ -414,6 +430,7 @@ def main():
     old = {p["id"]: p for p in (load(DATA / "procesy.json", {}) or {}).get("procesy", [])}
     changes = diff(old, procesy)
     out = {"wygenerowano": NOW.isoformat(timespec="minutes"), "etapy": ETAPY, "slownik_zalecen": [{"kod": k, "etykieta": l, "grupa": g} for k, l, g, _ in Z.SLOWNIK],
+           "slownik_powodow": [{"kod": k, "etykieta": l, "znak": g} for k, l, g, _ in Z.POWODY],
            "procesy": procesy, "zrodla": {"rp_plan": len(rp_plan), "rp_protokoly": len(rp_prot), "ke": len(ke), "obwieszczenia": len(obw)}}
     save(DATA / "procesy.json", out)
     if changes and old:  # pierwszy przebieg nie generuje „zmian”
