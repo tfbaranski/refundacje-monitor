@@ -1,5 +1,5 @@
 {
- "wygenerowano": "2026-12-10T15:29+00:00",
+ "wygenerowano": "2026-12-10T15:44+00:00",
  "etapy": [
   [
    "wniosek",
@@ -131,9 +131,9 @@
  ],
  "procesy": [],
  "zrodla": {
-  "rp_plan": 0,
-  "rp_protokoly": 0,
-  "ke": 0,
-  "obwieszczenia": 0
+  "rp_plan": 1523,
+  "rp_protokoly": 48,
+  "ke": 132,
+  "obwieszczenia": 9
  }
 }

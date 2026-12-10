@@ -1,0 +1,47 @@
+{
+ "zrodla": {
+  "rp_protokoly": {
+   "ostatnia_proba": "2026-12-10T15:39:49+00:00",
+   "ok": "2026-12-10T15:39:49+00:00",
+   "blad": null,
+   "info": {
+    "protokoly": 48
+   }
+  },
+  "rp_plan": {
+   "ostatnia_proba": "2026-12-10T15:39:49+00:00",
+   "ok": "2026-12-10T15:39:49+00:00",
+   "blad": null,
+   "info": {
+    "pozycje": 1523
+   }
+  },
+  "rp_posiedzenia": {
+   "ostatnia_proba": "2026-12-10T15:39:49+00:00",
+   "ok": "2026-12-10T15:39:49+00:00",
+   "blad": null,
+   "info": {
+    "komunikaty": 3
+   }
+  },
+  "ke": {
+   "ostatnia_proba": "2026-12-10T15:39:49+00:00",
+   "ok": "2026-12-10T15:39:49+00:00",
+   "blad": null,
+   "info": {
+    "dokumenty": 132
+   }
+  },
+  "obwieszczenia": {
+   "ostatnia_proba": "2026-12-10T15:39:49+00:00",
+   "ok": "2026-12-10T15:39:49+00:00",
+   "blad": null,
+   "info": {
+    "obwieszczenia": 5,
+    "projekty": 4
+   }
+  }
+ },
+ "ostatni_przebieg": "2026-12-10T15:39:49+00:00",
+ "czas_s": 268
+}

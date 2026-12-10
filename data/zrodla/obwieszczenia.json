@@ -1,0 +1,452 @@
+[
+ {
+  "rodzaj": "obwieszczenie",
+  "tytul": "Obwieszczenie Ministra Zdrowia z dnia 16 września 2026 r. w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych na 1 października 2026 r.",
+  "url": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-16-wrzesnia-2026-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-pazdziernika-2026-r",
+  "wejscie": "2026-10-01",
+  "publikacja": "2026-09-16",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "84W - podsumowanie i nowości",
+    "plik": "84W_-_podsumowanie_i_nowości.docx",
+    "url": "https://www.gov.pl/attachment/5de6d6e5-f576-4993-81fd-40222d461746"
+   },
+   {
+    "nazwa": "84W podstawa limitu apteka",
+    "plik": "84W_podstawa_limitu_apteka.xlsx",
+    "url": "https://www.gov.pl/attachment/3bae1082-94ae-40eb-aa06-15269d2e0a97"
+   },
+   {
+    "nazwa": "84W podstawy programy i chemia",
+    "plik": "84W_podstawy_programy_i_chemia.xlsx",
+    "url": "https://www.gov.pl/attachment/8e914314-9fa0-4746-b998-bfa66ceadb35"
+   },
+   {
+    "nazwa": "84W zalacznik do obwieszczenia",
+    "plik": "84W_zalacznik_do_obwieszczenia.pdf",
+    "url": "https://www.gov.pl/attachment/b7c23415-6775-4c9f-84d9-24c6a2380387"
+   },
+   {
+    "nazwa": "84W zalacznik do obwieszczenia",
+    "plik": "84W_zalacznik_do_obwieszczenia.xlsx",
+    "url": "https://www.gov.pl/attachment/b199bf14-e4b8-49cc-99cf-d446c5e0a9d1"
+   },
+   {
+    "nazwa": "84W zmiany cen detalicznych i doplat pacjenta",
+    "plik": "84W_zmiany_cen_detalicznych_i_doplat_pacjenta.xlsx",
+    "url": "https://www.gov.pl/attachment/81c10ae6-4895-460a-a7e6-c7cf24255d40"
+   },
+   {
+    "nazwa": "84W zmiany cen zbytu netto nowe produkty",
+    "plik": "84W_zmiany_cen_zbytu_netto_nowe_produkty.xlsx",
+    "url": "https://www.gov.pl/attachment/208c9f27-54bd-4d40-a366-7545c1ac2d3e"
+   },
+   {
+    "nazwa": "Chemioterapia 2026-10",
+    "plik": "Chemioterapia_2026-10.7z",
+    "url": "https://www.gov.pl/attachment/5dde4cde-a5da-48a2-af96-57fb6bc6e2a9"
+   },
+   {
+    "nazwa": "Programy lekowe 2026-10",
+    "plik": "Programy_lekowe_2026-10.7z",
+    "url": "https://www.gov.pl/attachment/90e9d77e-cc4a-4fc2-bc65-3ccb29581260"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-10T15:39:49+00:00",
+  "klucz": "obwieszczenie_2026-10-01",
+  "tekst": "teksty/obwieszczenia/obwieszczenie_2026-10-01_podsumowanie.txt",
+  "gtin_plik": "obwieszczenia/obwieszczenie_2026-10-01.json"
+ },
+ {
+  "rodzaj": "obwieszczenie",
+  "tytul": "Obwieszczenie Ministra Zdrowia zmieniające Obwieszczenie z dnia 17 czerwca 2026 r. w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych na 1 lipca 2026 r.",
+  "url": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-zmieniajace-obwieszczenie-z-dnia-17-czerwca-2026-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-lipca-2026-r",
+  "wejscie": "2026-07-01",
+  "publikacja": "2026-08-13",
+  "zmieniajace": true,
+  "zalaczniki": [
+   {
+    "nazwa": "83W aktualizacja",
+    "plik": "83W_aktualizacja.pdf",
+    "url": "https://www.gov.pl/attachment/d9fcf266-1ef4-4991-b81f-f765588aaea7"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-10T15:39:49+00:00",
+  "klucz": "obwieszczenie_2026-07-01_zm",
+  "gtin_plik": null
+ },
+ {
+  "rodzaj": "obwieszczenie",
+  "tytul": "Obwieszczenie Ministra Zdrowia z dnia 17 czerwca 2026 r. w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych na 1 lipca 2026 r.",
+  "url": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-17-czerwca-2026-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-lipca-2026-r",
+  "wejscie": "2026-07-01",
+  "publikacja": "2026-06-17",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "83W - podsumowanie i nowości",
+    "plik": "83W_-_podsumowanie_i_nowości.docx",
+    "url": "https://www.gov.pl/attachment/36856df6-f472-4bd3-ae77-5a66f14f4a50"
+   },
+   {
+    "nazwa": "83 podstawa limitu apteka",
+    "plik": "83_podstawa_limitu_apteka.xlsx",
+    "url": "https://www.gov.pl/attachment/83e44b95-30ca-49dc-a64f-2df5578af783"
+   },
+   {
+    "nazwa": "83 podstawy programy i chemia",
+    "plik": "83_podstawy_programy_i_chemia.xlsx",
+    "url": "https://www.gov.pl/attachment/653e18e7-e865-4354-920f-e334febebe18"
+   },
+   {
+    "nazwa": "83 zalacznik do obwieszczenia",
+    "plik": "83_zalacznik_do_obwieszczenia.pdf",
+    "url": "https://www.gov.pl/attachment/98acccc7-9224-49c6-a251-5111292a15f7"
+   },
+   {
+    "nazwa": "83 zalacznik do obwieszczenia",
+    "plik": "83_zalacznik_do_obwieszczenia.xlsx",
+    "url": "https://www.gov.pl/attachment/fbe74697-134e-4ccf-baee-70915cd03427"
+   },
+   {
+    "nazwa": "83 zmiany cen detalicznych i doplat pacjenta",
+    "plik": "83_zmiany_cen_detalicznych_i_doplat_pacjenta.xlsx",
+    "url": "https://www.gov.pl/attachment/7bd319c8-9351-45c9-8fc7-7cd57e765e44"
+   },
+   {
+    "nazwa": "83 zmiany cen zbytu netto nowe produkty",
+    "plik": "83_zmiany_cen_zbytu_netto_nowe_produkty.xlsx",
+    "url": "https://www.gov.pl/attachment/b3519188-602c-4e80-a585-6150baf7b52d"
+   },
+   {
+    "nazwa": "Chemioterapia 2026-07",
+    "plik": "Chemioterapia_2026-07.zip",
+    "url": "https://www.gov.pl/attachment/ab7b3981-59c6-4a7f-8a62-1c7e9d844736"
+   },
+   {
+    "nazwa": "Programy lekowe 2026-07",
+    "plik": "Programy_lekowe_2026-07.zip",
+    "url": "https://www.gov.pl/attachment/3ed2367c-3434-4ff3-af89-aa7c4a8c5204"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-10T15:39:49+00:00",
+  "klucz": "obwieszczenie_2026-07-01",
+  "tekst": "teksty/obwieszczenia/obwieszczenie_2026-07-01_podsumowanie.txt",
+  "gtin_plik": "obwieszczenia/obwieszczenie_2026-07-01.json"
+ },
+ {
+  "rodzaj": "obwieszczenie",
+  "tytul": "Obwieszczenie Ministra Zdrowia z dnia 17 marca 2026 r. w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych na 1 kwietnia 2026 r.",
+  "url": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-17-marca-2026-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-kwietnia-2026-r",
+  "wejscie": "2026-04-01",
+  "publikacja": "2026-03-17",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "82W - podsumowanie i nowości final",
+    "plik": "82W_-_podsumowanie_i_nowości_final.docx",
+    "url": "https://www.gov.pl/attachment/ef51172c-7ccf-4714-841a-9b1eacb2a056"
+   },
+   {
+    "nazwa": "82W podstawa limitu apteka",
+    "plik": "82W_podstawa_limitu_apteka.xlsx",
+    "url": "https://www.gov.pl/attachment/ae0d93af-0863-4c1f-b351-eebf8d73ab4d"
+   },
+   {
+    "nazwa": "82W podstawy programy i chemia",
+    "plik": "82W_podstawy_programy_i_chemia.xlsx",
+    "url": "https://www.gov.pl/attachment/e9ac921f-b5de-453a-990a-dec271a6ab4f"
+   },
+   {
+    "nazwa": "82W zalacznik do obwieszczenia",
+    "plik": "82W_zalacznik_do_obwieszczenia.pdf",
+    "url": "https://www.gov.pl/attachment/1e22f731-7978-4128-89f5-bf8dafe5b0e0"
+   },
+   {
+    "nazwa": "82W zalacznik do obwieszczenia",
+    "plik": "82W_zalacznik_do_obwieszczenia.xlsx",
+    "url": "https://www.gov.pl/attachment/baa46a75-286f-4671-a68d-8646f242a3ff"
+   },
+   {
+    "nazwa": "82W zmiany cen detalicznych i doplat pacjenta",
+    "plik": "82W_zmiany_cen_detalicznych_i_doplat_pacjenta.xlsx",
+    "url": "https://www.gov.pl/attachment/b49ee038-12ca-4962-8a86-825adfd77ddc"
+   },
+   {
+    "nazwa": "82W zmiany cen zbytu netto nowe produkty",
+    "plik": "82W_zmiany_cen_zbytu_netto_nowe_produkty.xlsx",
+    "url": "https://www.gov.pl/attachment/0ace6480-7d06-4c6e-860a-7233b74ebd7b"
+   },
+   {
+    "nazwa": "Chemioterapia 2026-04",
+    "plik": "Chemioterapia_2026-04.zip",
+    "url": "https://www.gov.pl/attachment/33b8a0e0-9fbd-4943-9b90-275f66c7656a"
+   },
+   {
+    "nazwa": "Programy lekowe 2026-04",
+    "plik": "Programy_lekowe_2026-04.zip",
+    "url": "https://www.gov.pl/attachment/382d85ec-a771-4971-ad01-7932e7977c88"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-10T15:39:49+00:00",
+  "klucz": "obwieszczenie_2026-04-01",
+  "tekst": "teksty/obwieszczenia/obwieszczenie_2026-04-01_podsumowanie.txt",
+  "gtin_plik": "obwieszczenia/obwieszczenie_2026-04-01.json"
+ },
+ {
+  "rodzaj": "obwieszczenie",
+  "tytul": "Obwieszczenie Ministra Zdrowia z dnia 18 grudnia 2025 r. w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych na 1 stycznia 2026 r.",
+  "url": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-18-grudnia-2025-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-stycznia-2026-r",
+  "wejscie": "2026-01-01",
+  "publikacja": "2025-12-18",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "81W - podsumowanie i nowości",
+    "plik": "81W_-_podsumowanie_i_nowości.docx",
+    "url": "https://www.gov.pl/attachment/ca6aa61d-3fd3-4ae3-97ce-917f669f531b"
+   },
+   {
+    "nazwa": "81W podstawa limitu apteka",
+    "plik": "81W_podstawa_limitu_apteka.xlsx",
+    "url": "https://www.gov.pl/attachment/2ea44c37-7cba-4827-a003-78199b3ded08"
+   },
+   {
+    "nazwa": "81W podstawy programy i chemia",
+    "plik": "81W_podstawy_programy_i_chemia.xlsx",
+    "url": "https://www.gov.pl/attachment/a2b7f7ba-746f-4a7a-a01f-2bb5155f7926"
+   },
+   {
+    "nazwa": "81W zalacznik do obwieszczenia",
+    "plik": "81W_zalacznik_do_obwieszczenia.pdf",
+    "url": "https://www.gov.pl/attachment/7a0e9a8f-b956-4500-a4fa-c8b0ca769c75"
+   },
+   {
+    "nazwa": "81W zalacznik do obwieszczenia",
+    "plik": "81W_zalacznik_do_obwieszczenia.xlsx",
+    "url": "https://www.gov.pl/attachment/fc9d2b83-6c8b-4242-8b62-7b3c23d8349c"
+   },
+   {
+    "nazwa": "81W zmiany cen detalicznych i doplat pacjenta",
+    "plik": "81W_zmiany_cen_detalicznych_i_doplat_pacjenta.xlsx",
+    "url": "https://www.gov.pl/attachment/fdddd3ec-5523-4e89-b955-eda11ed83e85"
+   },
+   {
+    "nazwa": "81W zmiany cen zbytu netto nowe produkty",
+    "plik": "81W_zmiany_cen_zbytu_netto_nowe_produkty.xlsx",
+    "url": "https://www.gov.pl/attachment/788a4a4a-6e6d-4eaf-9d21-77fbc5c947ee"
+   },
+   {
+    "nazwa": "Chemioterapia 2026-01",
+    "plik": "Chemioterapia_2026-01_(1).zip",
+    "url": "https://www.gov.pl/attachment/1ac7f4de-0113-400b-85ef-880a952c19d7"
+   },
+   {
+    "nazwa": "Programy lekowe 2026-01",
+    "plik": "Programy_lekowe_2026-01.zip",
+    "url": "https://www.gov.pl/attachment/af3ac669-45c2-4875-9822-e89e9f6612ce"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-10T15:39:49+00:00",
+  "klucz": "obwieszczenie_2026-01-01",
+  "tekst": "teksty/obwieszczenia/obwieszczenie_2026-01-01_podsumowanie.txt",
+  "gtin_plik": "obwieszczenia/obwieszczenie_2026-01-01.json"
+ },
+ {
+  "rodzaj": "projekt",
+  "tytul": "Projekt obwieszczenia Ministra Zdrowia w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych, który wejdzie w życie 1 października 2026 r.",
+  "url": "https://www.gov.pl/web/zdrowie/projekt-obwieszczenia-ministra-zdrowia-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-ktory-wejdzie-w-zycie-1-pazdziernika-2026-r",
+  "wejscie": "2026-10-01",
+  "publikacja": "2026-09-15",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "84W projekt - podsumowanie i nowości",
+    "plik": "84W projekt - podsumowanie i nowości.docx",
+    "url": "https://www.gov.pl/attachment/e4e9bba1-9678-4a5e-9e88-3a8fb85dae16"
+   },
+   {
+    "nazwa": "84W projekt podstawa limitu apteka",
+    "plik": "84W projekt podstawa limitu apteka.xlsx",
+    "url": "https://www.gov.pl/attachment/a8930fbd-b75a-4f57-88c0-e97d91776781"
+   },
+   {
+    "nazwa": "84W projekt podstawy programy i chemia",
+    "plik": "84W projekt podstawy programy i chemia.xlsx",
+    "url": "https://www.gov.pl/attachment/ec39a884-f95c-4bbd-9bd2-ae7bbe55dd07"
+   },
+   {
+    "nazwa": "84W projekt zalacznik do obwieszczenia",
+    "plik": "84W projekt zalacznik do obwieszczenia.pdf",
+    "url": "https://www.gov.pl/attachment/598b437e-f060-4759-be09-8936e9912de9"
+   },
+   {
+    "nazwa": "84W projekt zalacznik do obwieszczenia",
+    "plik": "84W projekt zalacznik do obwieszczenia.xlsx",
+    "url": "https://www.gov.pl/attachment/815bb134-37f0-4fc1-947e-03478d2df840"
+   },
+   {
+    "nazwa": "84W projekt zmiany cen detalicznych i doplat pacjenta",
+    "plik": "84W projekt zmiany cen detalicznych i doplat pacjenta.xlsx",
+    "url": "https://www.gov.pl/attachment/597ad656-b186-471d-b18a-58948767c7f7"
+   },
+   {
+    "nazwa": "84W projekt zmiany cen zbytu netto nowe produkty",
+    "plik": "84W projekt zmiany cen zbytu netto nowe produkty.xlsx",
+    "url": "https://www.gov.pl/attachment/38c25c80-a859-4127-adfe-2d3a17e45e83"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-10T15:39:49+00:00",
+  "klucz": "projekt_2026-10-01",
+  "tekst": "teksty/obwieszczenia/projekt_2026-10-01_podsumowanie.txt",
+  "gtin_plik": "obwieszczenia/projekt_2026-10-01.json"
+ },
+ {
+  "rodzaj": "projekt",
+  "tytul": "Projekt obwieszczenia Ministra Zdrowia w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych, który wejdzie w życie 1 lipca 2026 r.",
+  "url": "https://www.gov.pl/web/zdrowie/projekt-obwieszczenia-ministra-zdrowia-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-ktory-wejdzie-w-zycie-1-lipca-2026-r",
+  "wejscie": "2026-07-01",
+  "publikacja": "2026-06-11",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "83W projekt - podsumowanie i nowości",
+    "plik": "83W_projekt_-_podsumowanie_i_nowości.docx",
+    "url": "https://www.gov.pl/attachment/3ed9926f-57de-497f-a5b3-192e2f9fee48"
+   },
+   {
+    "nazwa": "83W podstawa limitu apteka",
+    "plik": "83W_podstawa_limitu_apteka.xlsx",
+    "url": "https://www.gov.pl/attachment/844dca28-4891-48c6-9a72-d180777a8f22"
+   },
+   {
+    "nazwa": "83W podstawy programy i chemia",
+    "plik": "83W_podstawy_programy_i_chemia.xlsx",
+    "url": "https://www.gov.pl/attachment/c15a1d8e-8b3b-4f31-b369-05573a99eee2"
+   },
+   {
+    "nazwa": "83W zalacznik do obwieszczenia",
+    "plik": "83W_zalacznik_do_obwieszczenia.pdf",
+    "url": "https://www.gov.pl/attachment/73c984e1-4caa-4091-a785-87af4098d8a1"
+   },
+   {
+    "nazwa": "83W zalacznik do obwieszczenia",
+    "plik": "83W_zalacznik_do_obwieszczenia.xlsx",
+    "url": "https://www.gov.pl/attachment/66ea2de3-e08c-4a3f-a4de-78f45c57fd17"
+   },
+   {
+    "nazwa": "83W zmiany cen detalicznych i doplat pacjenta",
+    "plik": "83W_zmiany_cen_detalicznych_i_doplat_pacjenta.xlsx",
+    "url": "https://www.gov.pl/attachment/2fdada68-5085-4894-9a63-82097be58a52"
+   },
+   {
+    "nazwa": "83W zmiany cen zbytu netto nowe produkty",
+    "plik": "83W_zmiany_cen_zbytu_netto_nowe_produkty.xlsx",
+    "url": "https://www.gov.pl/attachment/13cf0cc4-9690-44e9-b025-a2361bc0a44d"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-10T15:39:49+00:00",
+  "klucz": "projekt_2026-07-01",
+  "tekst": "teksty/obwieszczenia/projekt_2026-07-01_podsumowanie.txt",
+  "gtin_plik": "obwieszczenia/projekt_2026-07-01.json"
+ },
+ {
+  "rodzaj": "projekt",
+  "tytul": "Projekt obwieszczenia Ministra Zdrowia w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych, który wejdzie w życie 1 kwietnia 2026 r.",
+  "url": "https://www.gov.pl/web/zdrowie/projekt-obwieszczenia-ministra-zdrowia-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-ktory-wejdzie-w-zycie-1-kwietnia-2026-r",
+  "wejscie": "2026-04-01",
+  "publikacja": "2026-03-11",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "82W projekt - podsumowanie i nowości",
+    "plik": "82W_projekt_-_podsumowanie_i_nowości.docx",
+    "url": "https://www.gov.pl/attachment/594c063f-459c-46d0-8ea3-2a6b5b3104da"
+   },
+   {
+    "nazwa": "82W podstawa limitu apteka",
+    "plik": "82W podstawa limitu apteka.xlsx",
+    "url": "https://www.gov.pl/attachment/06522393-f190-4a8a-babc-8ba8be659586"
+   },
+   {
+    "nazwa": "82W projekt podstawy programy i chemia",
+    "plik": "82W projekt podstawy programy i chemia.xlsx",
+    "url": "https://www.gov.pl/attachment/47b6258d-f9b1-413c-9773-734b72c66b26"
+   },
+   {
+    "nazwa": "82W projekt zalacznik do obwieszczenia",
+    "plik": "82W projekt zalacznik do obwieszczenia.pdf",
+    "url": "https://www.gov.pl/attachment/e8aaf302-2fae-4ad2-9553-7dda6c55ccd6"
+   },
+   {
+    "nazwa": "82W projekt zalacznik do obwieszczenia",
+    "plik": "82W projekt zalacznik do obwieszczenia.xlsx",
+    "url": "https://www.gov.pl/attachment/298ec2d7-16b2-48be-82c7-459466f73a05"
+   },
+   {
+    "nazwa": "82W projekt zmiany cen detalicznych i doplat pacjenta",
+    "plik": "82W projekt zmiany cen detalicznych i doplat pacjenta.xlsx",
+    "url": "https://www.gov.pl/attachment/f0fb62bd-53a3-4077-922e-46a816788dae"
+   },
+   {
+    "nazwa": "82W projekt zmiany cen zbytu netto nowe produkty",
+    "plik": "82W projekt zmiany cen zbytu netto nowe produkty.xlsx",
+    "url": "https://www.gov.pl/attachment/e2e22f18-78de-408d-8e29-7f7a42975889"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-10T15:39:49+00:00",
+  "klucz": "projekt_2026-04-01",
+  "tekst": "teksty/obwieszczenia/projekt_2026-04-01_podsumowanie.txt",
+  "gtin_plik": "obwieszczenia/projekt_2026-04-01.json"
+ },
+ {
+  "rodzaj": "projekt",
+  "tytul": "Projekt obwieszczenia Ministra Zdrowia w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych, który wejdzie w życie 1 stycznia 2026 r.",
+  "url": "https://www.gov.pl/web/zdrowie/projekt-obwieszczenia-ministra-zdrowia-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-ktory-wejdzie-w-zycie-1-stycznia-2026-r2",
+  "wejscie": "2026-01-01",
+  "publikacja": "2025-12-15",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "81W projekt - podsumowanie i nowości",
+    "plik": "81W_projekt_-_podsumowanie_i_nowości.docx",
+    "url": "https://www.gov.pl/attachment/a8193e4e-06ce-4d84-8a74-31eecab77d96"
+   },
+   {
+    "nazwa": "81W projekt podstawa limitu apteka",
+    "plik": "81W_projekt_podstawa_limitu_apteka.xlsx",
+    "url": "https://www.gov.pl/attachment/91ef4a4a-2ac3-46d6-a5c2-903643b1bccd"
+   },
+   {
+    "nazwa": "81W projekt podstawy programy i chemia",
+    "plik": "81W_projekt_podstawy_programy_i_chemia.xlsx",
+    "url": "https://www.gov.pl/attachment/60fde35a-dfbb-4776-95ed-b50a45a9c1e4"
+   },
+   {
+    "nazwa": "81W projekt zalacznik do obwieszczenia",
+    "plik": "81W_projekt_zalacznik_do_obwieszczenia.pdf",
+    "url": "https://www.gov.pl/attachment/0bb77629-6c3a-4d71-b595-2047a038c340"
+   },
+   {
+    "nazwa": "81W projekt zalacznik do obwieszczenia",
+    "plik": "81W_projekt_zalacznik_do_obwieszczenia.xlsx",
+    "url": "https://www.gov.pl/attachment/9b4ad23a-34fc-412c-b36c-c6b10bf30f67"
+   },
+   {
+    "nazwa": "81W projekt zmiany cen detalicznych i doplat pacjenta",
+    "plik": "81W_projekt_zmiany_cen_detalicznych_i_doplat_pacjenta.xlsx",
+    "url": "https://www.gov.pl/attachment/efd2f42a-bbb8-4900-8841-e063f0628a03"
+   },
+   {
+    "nazwa": "81W projekt zmiany cen zbytu netto nowe produkty",
+    "plik": "81W_projekt_zmiany_cen_zbytu_netto_nowe_produkty.xlsx",
+    "url": "https://www.gov.pl/attachment/31c4d7ba-11e2-4623-bdd1-264e02391d39"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-10T15:39:49+00:00",
+  "klucz": "projekt_2026-01-01",
+  "tekst": "teksty/obwieszczenia/projekt_2026-01-01_podsumowanie.txt",
+  "gtin_plik": "obwieszczenia/projekt_2026-01-01.json"
+ }
+]
