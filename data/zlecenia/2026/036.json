@@ -1,0 +1,49 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9503-36-2026-zlc",
+ "pola": {
+  "produkt": "Kwalifikacja świadczenia „Badanie dna oka za pomocą funduskamery z oceną przesiewową przez diabetologa lub okulistę lub przy pomocy oprogramowania sztucznej inteligencji (AI)” jako świadczenia gwarantowanego z zakresu ambulatoryjnej opieki specjalistycznej",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "ASG.741.1.2026.AK; 19.02.2026",
+  "dotyczy": "Przygotowania rekomendacji Prezesa Agencji"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/036/RPT/Raport%20analityczny%20Badanie%20dna%20oka%20z%20zastosowaniem%20fundukamery%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "8322a3506ad7726a5847e1ae34df94213c735164dbffc2ff822a88de1f721b13",
+   "rozmiar": 9490852,
+   "tekst": "teksty/aotmit/2026/036/RPT_8322a3506a.txt"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 36/2026 do zlecenia: 36/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/036/SRP/260323.073.36%20Badanie%20dna%20oka%20artykuł%2031c.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "d2d0f1ddf226f65ecb23e94dc6ad4362e4fb3809f9d54b8643af43fc5035ff13",
+   "rozmiar": 292151,
+   "tekst": "teksty/aotmit/2026/036/SRP_d2d0f1ddf2.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 40/2026 do zlecenia 36/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/036/REK/Rekomendacja%2040%202026%20badanie%20dna%20oka%20za%20pomocą%20funduskamery.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "8163e0448b5e5b357c56140793f17de4c142b617492d98615371dc1b695dd93e",
+   "rozmiar": 176358,
+   "tekst": "teksty/aotmit/2026/036/REK_8163e0448b.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-02-26 16:36:58",
+ "poprawiono": "2026-03-31 14:02:56",
+ "data_wplyniecia": "2026-02-19",
+ "nr": "36/2026",
+ "lp": 36,
+ "rok": 2026,
+ "produkt_lista": "Kwalifikacja świadczenia „Badanie dna oka za pomocą funduskamery z oceną przesiewową przez diabetologa lub okulistę lub przy pomocy oprogramowania sztucznej inteligencji (AI)” jako świadczenia gwarantowanego z zakresu ambulatoryjnej opieki specjalistycznej",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

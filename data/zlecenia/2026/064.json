@@ -1,0 +1,100 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9581-64-2026-zlc",
+ "pola": {
+  "produkt": "Miofree, Atropini sulfas, Krople do oczu, roztwór, 100 mcg/ml, 1 butelka, GTIN: 05903060631496",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.172.2026.2.EBI; 17.04.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "30.06.2026r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 64/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/064/AW/64_AW_Miofree_OTAD.4130.2.2026_APD_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "d29c46caf30c333f41948818c8809efd7221875b8b9acee5663a03bb13f9c214",
+   "rozmiar": 1185231,
+   "tekst": "teksty/aotmit/2026/064/AW_d29c46caf3.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 64/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/064/AW/64_AW_Miofree_OTAD.4130.2.2026_AKL_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "a285bff0c1312cac134bbf96f53907b3b6ae17e50a79686d81b6eb2a03f06e95",
+   "rozmiar": 1283593
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 64/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/064/AW/64_AW_Miofree_OTAD.4130.2.2026_AE_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "32fecbd1d30269c5b40a8c195ea81e08888f563ab3f3a95976713a72d75b5ea3",
+   "rozmiar": 1679672
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 64/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/064/AW/64_AW_Miofree_OTAD.4130.2.2026_BIA_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "99b8db23892c2777de8718d3f4b79436390033aefcd5c57422b50a920b65a74d",
+   "rozmiar": 788177
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 64/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/064/AW/64_AW_Miofree_OTAD.4130.2.2026_odpowiedz_wym_min_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "40a6c636458641a3da60023759ee5d22cf4aa437c7fee1acf929566b7c101a0b",
+   "rozmiar": 360415
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 64/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/064/AWA/64_AW_Miofree_OTAD.4130.2.2026_AWA_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "1d892834e6433eb0a03b83bb219821cd0d06b6a55c8ca57e566b69545dd221bb",
+   "rozmiar": 1012894,
+   "tekst": "teksty/aotmit/2026/064/AWA_1d892834e6.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 64/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/064/UW/64_UW_FORM_%20OTAD.4130.2.2026_Miofree.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "05891b0c3b4bab3c0c126e4e27b08f4971ed56fd047250ad8108c2542787be4e",
+   "rozmiar": 47341
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 85/2026 do zlecenia: 64/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/064/SRP/260706.181.85%20Miofree%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "ad1b54fc160713e90fde164373fb3004af712cd14d4a3b580a8d499e5067e79d",
+   "rozmiar": 474933,
+   "tekst": "teksty/aotmit/2026/064/SRP_ad1b54fc16.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 91/2026 do zlecenia 64/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/064/REK/Rekomendacja%20nr%2091_2026%20do%20zlecenia%20MZ%20nr%2064_2026_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "0e1e587b9574ea712d2be49002e16ba26286a0bbf4f9c552ab1ae9ebd210a1bb",
+   "rozmiar": 664133,
+   "tekst": "teksty/aotmit/2026/064/REK_0e1e587b95.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-04-30 08:05:07",
+ "poprawiono": "2026-07-22 10:58:00",
+ "data_wplyniecia": "2026-04-17",
+ "nr": "64/2026",
+ "lp": 64,
+ "rok": 2026,
+ "produkt_lista": "Miofree, Atropini sulfas, Krople do oczu, roztwór, 100 mcg/ml, 1 butelka, GTIN: 05903060631496",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

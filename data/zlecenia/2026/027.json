@@ -1,0 +1,103 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9480-27-2026-zlc",
+ "pola": {
+  "produkt": "Omvoh, Mirikizumabum, Roztwór do wstrzykiwań we wstrzykiwaczu, 100 mg/ml, 1 wstrzykiwacz, GTIN: 05907677973321, Omvoh, Mirikizumabum, Koncentrat do sporządzania roztworu do infuzji, 300 mg/15 ml, 1 fiol., GTIN: 05999885490202",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2449.2025.17.DWI PLR.4500.2450.2025.18.DWI; 09.02.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, tanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "14.05.2026r. OTAD.4131.6.2026 Wniosek o objęcie refundacją leku Omvoh (mirikizumab) w ramach programu lekowego B. 32. „Leczenie pacjentów z chorobą Leśniowskiego – Crohna (ICD-10: K50)” Edyta Zagórowicz Uwaga rozpatrzona. Uwaga ogólna Uwaga dotyczy zasadności refundacji wnioskowanej interwencji w przedmiotowym wskazaniu Uwaga nie wpływa na wnioskowanie. Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 27/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/027/AW/27_AW_Omvoh_OTAD.4131.6.2026_APD_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "26a5793cd664fd410235de42e123ab8e27f71a1f7b0c81c6815a1881f4f4dcae",
+   "rozmiar": 1287089,
+   "tekst": "teksty/aotmit/2026/027/AW_26a5793cd6.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 27/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/027/AW/27_AW_Omvoh_OTAD.4131.6.2026_AKL_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "a44c1edec5d1a70a77065a389c90fc14357908a0fc0b020ab83a8e366c34f0c6",
+   "rozmiar": 9297717
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 27/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/027/AW/27_AW_Omvoh_OTAD.4131.6.2026_AE_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "8e7b4afa5b5f859d47af1dc278d98e6749ee15710c3729a0c3fe20337e1bdeb1",
+   "rozmiar": 2000693
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 27/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/027/AW/27_AW_Omvoh_OTAD.4131.6.2026_BIA_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "090790b1a555ba49aeac4183a3ffcccbd543778cd856c45ae477c26a3fe224cd",
+   "rozmiar": 869840
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 27/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/027/AW/27_AW_Omvoh%20_%20OTAD.4131.6.2026_odpowiedz_wym_min_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "41a36bffea7de7437c2565488e34658ed5328bedc79055cad59c7c6c34b0dc6c",
+   "rozmiar": 239385
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 27/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/027/AWA/027_AW%20Omvoh%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "c1e621277ff5c71d84b6e9883fc5794e887bc36cb878ac3858b21e3add662745",
+   "rozmiar": 983033,
+   "tekst": "teksty/aotmit/2026/027/AWA_c1e621277f.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 27/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/027/UW/027_UW_FORM_%20Omvoh.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "6c54dae91f9d7b5cfc648dcaf5d53072352e00af2985c6b08735fb935267896f",
+   "rozmiar": 43992
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 66/2026 do zlecenia: 27/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/027/SRP/260518.149.66%20Omvoh%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "c393c09d8e4264d921b9ea2a1719251f488720e54f4a62bdd2c5cc3e3ff199bb",
+   "rozmiar": 547678,
+   "tekst": "teksty/aotmit/2026/027/SRP_c393c09d8e.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 71/2026 do zlecenia 27/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/027/REK/2026%2005%2020%20Rekomendacja%2071_2026%20Omvoh%20publikacja_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "f851fec065e20036d22c052efc4a0f1a675e2245e7b2d4b25bd42b3a23753449",
+   "rozmiar": 501332,
+   "tekst": "teksty/aotmit/2026/027/REK_f851fec065.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "LP",
+  "1"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Omvoh (mirikizumab) w ramach programu lekowego B. 32. „Leczenie pacjentów z chorobą Leśniowskiego – Crohna (ICD-10: K50)”",
+ "awa_nr": "OTAD.4131.6.2026",
+ "utworzono": "2026-02-23 14:17:17",
+ "poprawiono": "2026-05-25 14:43:07",
+ "data_wplyniecia": "2026-02-09",
+ "nr": "27/2026",
+ "lp": 27,
+ "rok": 2026,
+ "produkt_lista": "Omvoh, Mirikizumabum, Roztwór do wstrzykiwań we wstrzykiwaczu, 100 mg/ml, 1 wstrzykiwacz, GTIN: 05907677973321, Omvoh, Mirikizumabum, Koncentrat do sporządzania roztworu do infuzji, 300 mg/15 ml, 1 fiol., GTIN: 05999885490202",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

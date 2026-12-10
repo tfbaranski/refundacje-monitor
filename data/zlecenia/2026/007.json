@@ -1,0 +1,92 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9423-7-2026-zlc",
+ "pola": {
+  "produkt": "Vaxigrip, Trójwalentna szczepionka przeciw grypie (rozszczepiony wirion), inaktywowana, Zawiesina do wstrzykiwań w ampułko-strzykawce, 1 dawka (0,5 ml), 1 amp.-strzyk., GTIN: 05909991561505",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2285.2025.6.RBO; 09.01.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "17.04.2026r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 7/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/007/AW/007_OTOW.4130.3.2026_Vaxigrip_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "38b761d2807373081abb156064a3812a0cebb7cb6c8528bef8774f847ff2bc89",
+   "rozmiar": 1390755,
+   "tekst": "teksty/aotmit/2026/007/AW_38b761d280.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 7/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/007/AW/007_OTOW.4130.3.2026_Vaxigrip_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "cd97f38364a97be754275c856deddd4b8ed815c69aa745ddfee281ae0a0cce22",
+   "rozmiar": 3474160
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 7/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/007/AW/007_OTOW.4130.3.2026_Vaxigrip_AE%20BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "8a123ecce0f75bfa39ae796a3892024af222eda8929409cfaab755e497897e5c",
+   "rozmiar": 1089476
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 7/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/007/AW/007_OTOW.4130.3.2026_Vaxigrip_ODP.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "9d07b701d3a5857bfd222338ad8f0f081de803f645fd2aa7faffcf61d9ae928e",
+   "rozmiar": 704963
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 7/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/007/AWA/007_OTOW.4130.3.2026_Vaxigrip_AWA_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "46f2509f527878b3ce1169a14b0e85224cad46982b3129ec3cd97f9d272fbcc8",
+   "rozmiar": 1603987,
+   "tekst": "teksty/aotmit/2026/007/AWA_46f2509f52.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 7/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/007/UW/007%20formularz%20uwag%20OTOW.4130.3.2026%20Vaxigrip.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "a2aba455004e8ee9d57c5a2bee6cec2300d101faac0f8f60b2a1c25123ddb058",
+   "rozmiar": 45254
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 48/2026 do zlecenia: 7/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/007/SRP/260420.117.48%20Vaxigrip%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "efa4688fad132e58278f2dfd6821a5fbb291266911fb1eaa4b850e08e081b202",
+   "rozmiar": 406780,
+   "tekst": "teksty/aotmit/2026/007/SRP_efa4688fad.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 52/2026 do zlecenia 7/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/007/REK/Rekomendacja%20nr%2052_2026%20do%20zlecenia%20MZ%20nr%207_2026_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "d5d5c6dd5e96633eb9132d5a5f69a5393fb2f9502fa5c70f1368fce0e6716d56",
+   "rozmiar": 394175,
+   "tekst": "teksty/aotmit/2026/007/REK_d5d5c6dd5e.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-01-16 13:32:52",
+ "poprawiono": "2026-04-28 14:53:15",
+ "data_wplyniecia": "2026-01-09",
+ "nr": "7/2026",
+ "lp": 7,
+ "rok": 2026,
+ "produkt_lista": "Vaxigrip, Trójwalentna szczepionka przeciw grypie (rozszczepiony wirion), inaktywowana, Zawiesina do wstrzykiwań w ampułko-strzykawce, 1 dawka (0,5 ml), 1 amp.-strzyk., GTIN: 05909991561505",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

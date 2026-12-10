@@ -1,0 +1,50 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9658-100-2026-zlc",
+ "pola": {
+  "produkt": "Basecal 200, proszek",
+  "wskazanie": "acyduria metylomalonowa, acyduria izowalerianowa, acyduria propionowa, acyduria glutarowa, deficyt beta – ketotiolazy, choroba syropu klonowego",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45341.632.2026.1.KSz; 26.05.2026",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację środka spożywczego specjalnego przeznaczenia żywieniowego:"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/100/RPT/OTOW.414.4.2026%20Basecal%20200.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "e49e33be07ef0c5392cb3cb65f472eec5eeabc7a6dd8560d1083854af67a6cf0",
+   "rozmiar": 1085231,
+   "tekst": "teksty/aotmit/2026/100/RPT_e49e33be07.txt"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 150/2026 do zlecenia: 100/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/100/SRP/261012.288.150%20Basecal%20200%20artykuł%2039%20zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "5ff322dc23ac57fa0a5b90110cf04c78d5aaa6c7945196640d981b92e39b5ef4",
+   "rozmiar": 412015,
+   "tekst": "teksty/aotmit/2026/100/SRP_5ff322dc23.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 156/2026 do zlecenia 100/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/100/REK/2026%2010%2014%20%20Rekomendacja%20156_2026%20Basecal%20Biuletyn.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "720b68a4e2aeac08c22e1ad370eb8c29360f6caf5a92da738611b4e44bd7b060",
+   "rozmiar": 692275,
+   "tekst": "teksty/aotmit/2026/100/REK_720b68a4e2.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-05-29 12:20:17",
+ "poprawiono": "2026-10-20 12:05:41",
+ "data_wplyniecia": "2026-05-26",
+ "nr": "100/2026",
+ "lp": 100,
+ "rok": 2026,
+ "produkt_lista": "Basecal 200, proszek",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

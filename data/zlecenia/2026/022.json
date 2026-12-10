@@ -1,0 +1,103 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9468-22-2026-zlc",
+ "pola": {
+  "produkt": "Jaypirca, Pirtobrutinibum, tabl. powl., 100 mg, 28 szt., GTIN: 5999885490226",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2436.2025.18.PRU; 26.01.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "17.04.2026r. OTAD.4131.4.2026 Iwona Hus Uwagi mają charakter ogólny i odnoszą się do istotności badania BRUIN CLL 321 dla wykazania skuteczności i bezpieczeństwa stosowania pirtobrutynibu w populacji pacjentów leczonych uprzednio inhibitorami BTK. Uwaga nie wpływa na wnioskowanie z AWA. Aleksandra Agata Staniak Eli Lilly Polska sp. z o.o. Uwaga 1 Przedstawiono argumentację dotyczącą wyboru BR i IR jako komparatorów oraz odwołano się do znaczenia danych klinicznych pochodzących z badania BRUIN CLL 321. Komentarz AOTMiT: Analitycy Agencji potwierdzają, że wykazanie w badaniu BRUIN CLL 321 przewagi PIRTO nad komparatorem IR/BR jest wystarczające aby stwierdzić, że nie zachodzą okoliczności art. 13 ust. 3 ustawy o refundacji. Natomiast w ramach AWA podkreślono, że nie wykazano przewagi PIRTO względem komparatorów aktualnie refundowanych w ramach programu lekowego B.79. tj. VEN oraz VENR. Uwaga nie wpływa na wnioskowanie. Uwaga 2 Odniesiono się do oceny jakości przeglądu systematycznego opublikowanego przez Al-Sawaf 2024. Wskazano, że w ramach analiz HTA przeprowadzono własny przegląd systematycznym oraz własną oceną heterogeniczności badań pod kątem możliwości przeprowadzenia porównania pośredniego. Ponadto zasadnie wskazano, że przytoczone w ramach AWA różnice w medianie liczby wcześniejszych linii leczenia pomiędzy badaniem BRUIN 1/2 a M14-032 (3 vs. 4) zostały skorygowane na etapie analizy MAIC. Uwaga nie wpływa na wnioskowanie. Uwaga 3 Odniesiono się do faktu nieprzedstawienia porównania PIRTO vs VENR. Dostarczono niepublikowane dane, które nie były przedmiotem oceny w ramach AWA. Uwaga nie wpływa na wnioskowanie. Uwaga 4 Wskazano na podjęte działania korygujące mające na celu minimalizację niepewności we wnioskowaniu w zakresie przeżycia całkowitego (OS) Komentarz AOTMiT: Ograniczenie wskazane przez Agencję jest zasadne w stosunku do konsekwencji wynikających z przyjętego projektu badania klinicznego, niemniej jednak, Wnioskodawca zasadnie wskazuje na podjęte działania celem minimalizacji niepewności we wnioskowaniu. Uwaga nie wpływa na wnioskowanie. Uwaga 5 Wskazano na dostępność pełnych wyników oceny jakości życia pacjentów w ramach badania BRUIN 1/2. Komentarz AOTMiT: Ograniczenie wskazane przez Agencję odnosiło się do braku publikacji w formie pełno tekstowej, wyników dotyczących jakości życia pacjentów w innym badaniu – BRUIN CLL 321. Uwaga nie wpływa na wnioskowanie. Uwaga 6 oraz Uwaga 7 Wskazano na zgodność szacunków ekspertów ankietowanych przez Agencję z szacunkami przedstawionymi w AWB wnioskodawcy. Uwaga nie wpływa na wnioskowanie. Uwaga 8 Odniesiono się do wskazania w ramach AWA braku analizy wrażliwości. Komentarz AOTMiT: W ramach AWB przedstawiono warianty minimalny i maksymalny analizy dotyczący wielkości populacji docelowej, natomiast nie testowano w ramach analizy wrażliwości innych niepewnych parametrów. Uwaga nie wpływa na wnioskowanie. Uwaga 9: Przedstawiono argumentację dotyczącą istotności porównania PIRTO vs BR/IR powołując się na opinię eksperta ankietowanego przez Agencję. Uwaga nie wpływa na wnioskowanie. Pozostałe uwagi Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 22/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/022/AW/22_AW_Jaypirca_OTAD.4131.4.2026_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "3748270c1bb85df2764c9069b6f2fd12bc5c1d68f826161cdf02b73a54a1ade4",
+   "rozmiar": 6854817
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 22/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/022/AW/22_AW_Jaypirca_OTAD.4131.4.2026_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "45abf76dec4199581949eae74634fd114ded23505dd27ecd1a9faf2c52d0b4fb",
+   "rozmiar": 11624344
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 22/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/022/AW/22_AW_Jaypirca_OTAD.4131.4.2026_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "578319f8ca061310442a508c923c21486a8ef2e3c8c01c481680a0229882a8f1",
+   "rozmiar": 5530718
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 22/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/022/AW/22_AW_Jaypirca_OTAD.4131.4.2026_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "91848fc860f13add0459eed9fe220142ec97e672edaf2478c4397c2018c811e4",
+   "rozmiar": 5707015
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 22/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/022/AW/22_AW_Jaypirca_OTAD.4131.4.2026_odpowiedz_wym_min.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "5dc9a2bfa471218cf1e1ceb584693751f5e830e7013b6b636133569c2e67fa96",
+   "rozmiar": 6417311
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 22/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/022/AWA/22_OTAD.4131.4.2026_AWA_Jaypirca_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "bc8d81ebfda6431fe9b838caf2b7b46da323f192b6d6186c2000c97257b8c42e",
+   "rozmiar": 1283818,
+   "tekst": "teksty/aotmit/2026/022/AWA_bc8d81ebfd.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 22/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/022/UW/22_Formularz%20uwag_OTAD.4131.4.2026_Jaypirca.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "70b998ad38c6745d4e5d3e32336b9633cef969c28c2511209112bb2a1097edf6",
+   "rozmiar": 44457
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 46/2026 do zlecenia: 22/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/022/SRP/260420.115.46%20Jaypirca%20białaczka%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "fa093afc11b58f1dac6c0180024ec950832cfdce2816ef4877b34d6284a2b324",
+   "rozmiar": 460649,
+   "tekst": "teksty/aotmit/2026/022/SRP_fa093afc11.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 50/2026 do zlecenia 22/2026.",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/022/REK/2026%2004%2030%20Rekomendacja%2050_2026%20Jaypirca_Publikacja%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "64b1f32894ac147069c174fe8b1ddf67e6eb406c3570ad0dc7fa25f2539aa6fd",
+   "rozmiar": 489200,
+   "tekst": "teksty/aotmit/2026/022/REK_64b1f32894.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "Iwona Hus",
+  "Aleksandra Agata Staniak Eli Lilly Polska sp. z o.o.",
+  "Pozostałe uwagi"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Jaypirca (pirtobrutynib) w ramach programu lekowego B.79. „Leczenie chorych na przewlekłą białaczkę limfocytową (ICD-10: C91.1)”",
+ "awa_nr": "OTAD.4131.4.2026",
+ "utworzono": "2026-02-10 15:36:52",
+ "poprawiono": "2026-05-06 07:39:59",
+ "data_wplyniecia": "2026-01-26",
+ "nr": "22/2026",
+ "lp": 22,
+ "rok": 2026,
+ "produkt_lista": "Jaypirca, Pirtobrutinibum, tabl. powl., 100 mg, 28 szt., GTIN: 5999885490226",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

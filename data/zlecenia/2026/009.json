@@ -1,0 +1,104 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9427-9-2026-zlc",
+ "pola": {
+  "produkt": "Skyrizi, Risankizumabum, Koncentrat do sporządzania roztworu do infuzji, 600 mg, 1 fiolka, GTIN: 08054083025179, Skyrizi, Risankizumabum, Roztwór do wstrzykiwań we wkładzie, 360 mg, 1 wkład, GTIN: 08054083025186, Skyrizi, Risankizumabum, Roztwór do wstrzykiwań, 180 mg, 1 wkład, GTIN: 08054083029955",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2208.2025.12.DWI PLR.4500.2209.2025.11.DWI PLR.4500.2210.2025.11.DWI; 09.01.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "27.03.2026r. OTAD.4131.2.2026 Wniosek o objęcie refundacją leku Skyrizi (ryzankizumab) w ramach programu lekowego B.55. Leczenie pacjentów z wrzodziejącym zapaleniem jelita grubego (WZJG) (ICD-10: K51) Roman Markowski",
+  "inne": "Uwaga 1: Uwaga dotyczy zidentyfikowania i wykluczenia z analizy wnioskodawcy jednego z badań (przegląd systematyczny z metaanalizą) wskazanego przez analityków Agencji jako odnalezione w wyniku wyszukiwań własnych. Analitycy w analizie weryfikacyjnej podkreślają, że badanie nie wpływa na wnioskowanie. Uwaga 2: Uwaga odnosi się do danych dotyczących produktu leczniczego Skyrizi 360 mg. Wskazano, że wnioskowanie przeprowadzono w oparciu o najlepsze dostępne obecnie dane. Agencja podtrzymuje swoje stanowisko. Uwaga nie wpływa na wnioskowanie. Uwaga 3: Dotyczy oszacowanych wartości progowych. Uwaga nie wpływa na wnioskowanie. Uwaga 4: Uwaga dotyczy wykorzystanych użyteczności stanów zdrowia Uwaga nie wpływa na wnioskowanie."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 9/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/009/AW/9_AW_OTAD.4131.2.2026_Skyrizi_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "6d1158589e6d647d661b03d06e7a8a8ef81d71bcbed68425a0da0434e54618c9",
+   "rozmiar": 1572863,
+   "tekst": "teksty/aotmit/2026/009/AW_6d1158589e.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 9/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/009/AW/9_AW_OTAD.4131.2.2026_Skyrizi_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "72ddb8edb328c4a236338322cf3ef5a5d4c26edab60dbfcb1d02dac3eae7b8f5",
+   "rozmiar": 3697589
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 9/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/009/AW/9_AW_OTAD.4131.2.2026_Skyrizi_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "d8afbcd04388afa6449bbdf2fd268b9dfcc82c7981e54e20ae7bcc6c918c0ce2",
+   "rozmiar": 3436487
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 9/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/009/AW/9_AW_OTAD.4131.2.2026_Skyrizi_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "cdc44811b720b681fd43e4131901ce258d354a0b52da8602d43844092bd84bda",
+   "rozmiar": 981962
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Aneks do zlecenia 9/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/009/AW/9_AW_OTAD.4131.2.2026_Skyrizi_ODP.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "869493a65d0d21d9d27f2b0bf9d4f620bd661a07ec02d6b05d9fb25fad000e32",
+   "rozmiar": 309159
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 9/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/009/AWA/9_AWA_OTAD.4131.2.2026_Skyrizi_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "b081a4d30a5c687e7cacb3b3264a4de954615c8fe9859e9fed85485e46fbc83d",
+   "rozmiar": 1138116,
+   "tekst": "teksty/aotmit/2026/009/AWA_b081a4d30a.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 9/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/009/UW/9_UW_FORM_OTAD.4131.2.2026_Skyrizi.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "1b09915770bdea3d7432b9ccd67934e9ae3f3ad2cc5452afbb406cfef82fca40",
+   "rozmiar": 43906
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 38/2026 do zlecenia: 9/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/009/SRP/260330.077.38%20Skyrizi%20zapalenie%20jelita%20artykuł%2035_zacz%20(2)_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "5976a498d44a37f3645cfd8e195d6bba796049f6fab59027e5396a8ee64ff78e",
+   "rozmiar": 396960,
+   "tekst": "teksty/aotmit/2026/009/SRP_5976a498d4.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 42/2026 do zlecenia 9/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/009/REK/2026%2004%2002%20Rekomendacja%2042_2026%20Skyrizi%20publikacja_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "5294148aab61ba7357a6afe038acb6e467154062d3635a36fcc968fb7feaa6cc",
+   "rozmiar": 399132,
+   "tekst": "teksty/aotmit/2026/009/REK_5294148aab.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "LP",
+  "1"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Skyrizi (ryzankizumab) w ramach programu lekowego B.55. Leczenie pacjentów z wrzodziejącym zapaleniem jelita grubego (WZJG) (ICD-10: K51)",
+ "awa_nr": "OTAD.4131.2.2026",
+ "utworzono": "2026-01-16 13:33:14",
+ "poprawiono": "2026-04-10 15:22:48",
+ "data_wplyniecia": "2026-01-09",
+ "nr": "9/2026",
+ "lp": 9,
+ "rok": 2026,
+ "produkt_lista": "Skyrizi, Risankizumabum, Koncentrat do sporządzania roztworu do infuzji, 600 mg, 1 fiolka, GTIN: 08054083025179, Skyrizi, Risankizumabum, Roztwór do wstrzykiwań we wkładzie, 360 mg, 1 wkład, GTIN: 08054083025186, Skyrizi, Risankizumabum, Roztwór do wstrzykiwań, 180 mg, 1 wkład, GTIN: 08054083029955",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

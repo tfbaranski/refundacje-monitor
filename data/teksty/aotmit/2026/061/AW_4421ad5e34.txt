@@ -1,0 +1,215 @@
+
+Suliqua (produkt złożony z insuliny glargine i liksysenatydu) w leczeniu dorosłych pacjentów z cukrzycą typu 2 
+ HTA Consulting 2026 (www.hta.pl) Strona 2 
+HTA Consulting Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa 
+ul. Starowiślna 17/3 
+31-038 Kraków 
+Tel.: +48 (0) 12 421-88-32; 
+Faks: +48 (0) 12 395-38-32 
+www.hta.pl 
+ 
+Projekt zakończono:  30.03.2026 r. (v1.0) 
+W dniu 22.06.2026 analiza została uzupełniona zgodnie z pismem OTAP.4130.8.2026.13.AM 
+dotyczącym minimalnych wymagań, jakie muszą spełniać analizy HTA dołączone do wniosku 
+refundacyjnego (v2.0). 
+ 
+ 
+ 
+Kierownik projektu:   
+Autorzy: 
+  opis wytycznych praktyki klinicznej, rekomendacje finansowe, aktualna 
+praktyka kliniczna, niezaspokojone potrzeby pacjentów, definiowanie 
+problemu decyzyjnego 
+  opis wytycznych praktyki klinicznej, finansowanie poszczególnych opcji 
+terapeutycznych, charakterystyka interwencji i komparatorów 
+ 
+ 
+ 
+Zgodnie z procedurami firmy HTA Consulting analizę poddano wewnętrznej kontroli jakości 
+w następujących obszarach: 
+ 
+Kontrola merytoryczna:   
+ 
+ 
+Powielanie tego dokumentu w całości, w częściach, jak również wykorzystywanie całości tekstu lub jego 
+fragmentów wymaga zgody właściciela praw majątkowych oraz podania źródła. 
+ 
+ 
+ 
+Analiza została sfinansowana i przeprowadzona na zlecenie: 
+Sanofi 
+ul. Bonifraterska 17 
+00-203 Warszawa 
+ 
+Zamawiającego reprezentowała: 
+  
+Suliqua (produkt złożony z insuliny glargine i liksysenatydu) w leczeniu dorosłych pacjentów z cukrzycą typu 2 
+ HTA Consulting 2026 (www.hta.pl) Strona 3 
+Spis treści 
+1. WSTĘP ............................................................................................................................. 9 
+1.1. Cel analizy problemu decyzyjnego ........................................................................................................ 9 
+2. PROBLEM ZDROWOTNY ................................................................................................. 11 
+2.1. Definicja ................................................................................................................................................11 
+2.2. Klasyfikacja...........................................................................................................................................11 
+2.3. Epidemiologia .......................................................................................................................................12 
+2.3.1. Świat ....................................................................................................................................... 12 
+2.3.2. Polska ..................................................................................................................................... 13 
+2.3.3. Wielkość populacji docelowej .................................................................................................. 14 
+2.4. Etiologia i patogeneza ..........................................................................................................................15 
+2.5. Diagnostyka ..........................................................................................................................................15 
+2.6. Obraz kliniczny, przebieg naturalny choroby oraz powikłania ..............................................................18 
+2.6.1. Powikłania ostre ...................................................................................................................... 18 
+2.6.2. Powikłania przewlekłe ............................................................................................................. 20 
+2.7. Rokowanie ............................................................................................................................................22 
+2.8. Leczenie i monitorowanie .....................................................................................................................23 
+2.8.1. Leczenie .................................................................................................................................. 23 
+2.8.2. Monitorowanie leczenia ........................................................................................................... 29 
+3. WYTYCZNE POSTĘPOWANIA TERAPEUTYCZNEGO W LECZENIU T2DM.......................... 31 
+3.1.1. Cel terapeutyczny ................................................................................................................... 31 
+3.1.2. Zalecenia dotyczące farmakoterapii T2DM ............................................................................. 32 
+3.1.3. Podsumowanie zaleceń klinicznych ........................................................................................ 37 
+4. FINANSOWANIE POSZCZEGÓLNYCH OPCJI TERAPEUTYCZNYCH .................................. 39 
+4.1. Aktualny status refundacyjny ................................................................................................................39 
+4.2. Rekomendacje finansowe agencji HTA ................................................................................................42 
+5. AKTUALNA PRAKTYKA KLINICZNA ................................................................................ 45 
+6. NIEZASPOKOJONE POTRZEBY PACJENTÓW ................................................................. 48 
+7. DEFINIOWANIE PROBLEMU DECYZYJNEGO ................................................................... 50 
+7.1. Populacja docelowa ..............................................................................................................................50 
+7.2. Interwencja ...........................................................................................................................................50 
+7.3. Komparatory .........................................................................................................................................50 
+7.4. Punkty końcowe ...................................................................................................................................52 
+8. CHARAKTERYSTYKA INTERWENCJI I TECHNOLOGII OPCJONALNYCH .......................... 53 
+8.1. iGlarLixi (produkt Suliqua) ....................................................................................................................53 
+Suliqua (produkt złożony z insuliny glargine i liksysenatydu) w leczeniu dorosłych pacjentów z cukrzycą typu 2 
+ HTA Consulting 2026 (www.hta.pl) Strona 4 
+8.2. Insuliny ludzkie .....................................................................................................................................61 
+8.3. Analogi insulin ......................................................................................................................................71 
+8.3.1. Szybko działające analogi insulin (RAA) ................................................................................. 71 
+8.3.2. Długo działające analogi insulin (LAA) .................................................................................... 80 
+8.3.3. Mieszanki analogowe .............................................................................................................. 85 
+9. BIBLIOGRAFIA ............................................................................................................. 104 
+10. SPIS TABEL.................................................................................................................. 109 
+11. SPIS RYSUNKÓW ......................................................................................................... 110 
+ANEKS A. LEKI FINANSOWANE W TERAPII T2DM ...................................................... 111 
+ 
+Suliqua (produkt złożony z insuliny glargine i liksysenatydu) w leczeniu dorosłych pacjentów z cukrzycą typu 2 
+ HTA Consulting 2026 (www.hta.pl) Strona 5 
+Indeks skrótów 
+ADA Amerykańskie Stowarzyszenie Diabetologiczne 
+(American Diabetes Association) 
+AE Działania niepożądane 
+(Adverse events) 
+AOTMiT Agencja Oceny Technologii Medycznej i Taryfikacji 
+BHI Dwufazowe insuliny ludzkie 
+(Biosynthetic human insulin) 
+BI Insulina bazalna 
+(Basal Insulin)  
+BMI Wskaźnik masy ciała 
+(Body Mass Index) 
+CADTH Kanadyjska agencja HTA 
+(Canadian Agency for Drugs and Technologies in Health) 
+CGM System ciągłego monitorowania glikemii 
+(Continuous glucose monitor) 
+DPP-4 Dipeptydylo-peptydaza-4 
+(Dipeptidyl peptidase-4) 
+EASD Europejskie Stowarzyszenie Badań and Cukrzycą 
+(European Association for the Study of Diabetes) 
+eGFR Szacunkowy wskaźnik filtracji kłębuszkowej 
+(Estimated Glomerular Filtration Rate) 
+ESC Europejskie Towarzystwo Kardiologiczne 
+(European Society of Cardiology) 
+FRC Stałe połączenia dawkowe 
+(Fixed-ratio combinations) 
+GBD Global Burden of Disease Study 
+GLP-1 RA Agonista receptora glukagonopodobnego peptydu-1 
+(Glucagon-like peptide-1 Agonist Receptor) 
+GUS Główny Urząd Statystyczny 
+HAS Francuska agencja HTA 
+(Haute Autorité de Santé) 
+Suliqua (produkt złożony z insuliny glargine i liksysenatydu) w leczeniu dorosłych pacjentów z cukrzycą typu 2 
+ HTA Consulting 2026 (www.hta.pl) Strona 6 
+HbA1c Hemoglobina glikowana 
+(Glycated hemoglobin) 
+ICD-10/11 Międzynarodowa Statystyczna Klasyfikacja Chorób i Problemów Zdrowotnych wersja 
+10./11. 
+(International Statistical Classification of Diseases and Health Related Problems version 
+10/11) 
+IDegLira Trwałe połączenie zawierające insulinę degludec i liraglutyd 
+IDF Międzynarodowa Federacja Diabetologiczna 
+(International Diabetes Federation) 
+IFG Nieprawidłowa glikemia na czczo 
+(Impaired glucose tolerance) 
+iGlar Insulina glargine 
+iGlarLixi Trwałe połączenie zawierające insulinę glargine i liksysenatyd 
+IGT Nieprawidłowa tolerancja glukozy 
+(Impaired glucose tolerance) 
+IQWIG Niemiecka agencja HTA 
+(Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen) 
+LAA Długodziałające analogi insulin 
+(Long‐acting insulin analogues) 
+LDD Liczba dawek dobowych 
+Lira Liraglutyd 
+Lixi Liksysenatyd 
+MDI Wielokrotne wstrzyknięcia insuliny 
+(Multiple daily injections) 
+MET Metformina 
+MIX Mieszanki insulinowe 
+(Premixed insulin) 
+MZ Ministerstwo Zdrowia 
+NFG Prawidłowa glikemia na czczo 
+(Normal fasting glucose) 
+NFZ Narodowy Fundusz Zdrowia 
+NGSP Narodowy Program Standaryzacji Glikohemoglobiny 
+(National Glycohemoglobin Standardization Program) 
+Suliqua (produkt złożony z insuliny glargine i liksysenatydu) w leczeniu dorosłych pacjentów z cukrzycą typu 2 
+ HTA Consulting 2026 (www.hta.pl) Strona 7 
+NHMRC Australijska Rada ds. Zdrowia i Badań Medycznych 
+(National Health and Medical Research Council) 
+NICE Agencja Oceny Technologii Medycznych w Anglii i Walii 
+(National Institute for Clinical Excellence) 
+NPH Insulina ludzka o pośrednim czasie działania 
+(Neutral Protamin Hagedorn) 
+OAD Doustny lek przeciwcukrzycowy 
+(Oral Antidiabetic Drug) 
+OGTT Doustny test obciążenia glukozą 
+(Oral Glucose Tolerance Test) 
+PBAC Australijska agencja HTA 
+(Pharmaceutical Benefits Advisory Committee) 
+PRO Punkty końcowe raportowane przez pacjenta 
+(Patient-reported outcomes) 
+PTD Polskie Towarzystwo Diabetologiczne 
+RHI Zwykła insulina ludzka 
+(Regular human insulin) 
+SAE Poważne działania niepożądane 
+(Serious adverse events) 
+SGLT-2 Kotransporter sodowo-glukozowy 2 
+(Sodium-glucose co-transporter-2) 
+SMC Szkocka agencja HTA 
+(Scottish Medicine Consortium) 
+SU Pochodne sulfonylomocznika 
+T1DM Cukrzyca typu 1 
+(Type 1 Diabetes Mellitus) 
+T2DM Cukrzyca typu 2 
+(Type 2 Diabetes Mellitus) 
+TAR Czas powyżej zakresu docelowego 
+(Time above range) 
+TBR Czas poniżej zakresu docelowego 
+(Time belowe range) 
+TIR Czas w zakresie docelowym 
+(Time in range) 
+Suliqua (produkt złożony z insuliny glargine i liksysenatydu) w leczeniu dorosłych pacjentów z cukrzycą typu 2 
+ HTA Consulting 2026 (www.hta.pl) Strona 8 
+TLV Szwedzka agencja HTA 
+(Tandvårds- och läkemedelsförmånsverket) 
+WHO Światowa Organizacja Zdrowia 
+(World Health Organization) 
+WHR Stosunek obwodu talii i bioder 
+(Waist-hip ratio) 
+ZHH Zespół hiperglikemiczno-hipersomalny 
+(Hyperglycemic-hyperosmolar syndrome) 
+
+Suliqua (produkt złożony z insuliny glargine i liksysenatydu) w leczeniu dorosłych pacjentów z cukrzycą typu 2 
+ HTA Consulting 2026 (www.hta.pl) Strona 10 
+7. wybór komparatorów dla terapii iGlarLixi w analizach oceny technologii medycznych wraz 
+z uzasadnieniem. 
+

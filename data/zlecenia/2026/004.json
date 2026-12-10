@@ -1,0 +1,110 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9418-4-2026-zlc",
+ "pola": {
+  "produkt": "Apixaban Adamed, Apixabanum, tabl. powl., 2,5 mg, 60 szt., GTIN: 05900411014888; Apixaban Adamed, Apixabanum, tabl. powl., 5 mg, 60 szt., GTIN: 05900411014901",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 45 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2644.2025.2.DGO PLR.4500.2644.2025.2.DGO; 08.01.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "20.03.2026r. BIP – 004/2026, analiza OTOW.4130.2.2026 Justyna Rogowska - Adamed Wnioskodawca odniósł się do uwagi Agencji dotyczącego przejmowania udziałów innych opcji terapeutycznych. Wnioskodawca zwrócił uwagę, że uwzględnił w analizie wrażliwości alternatywne scenariusze przejmowania udziałów innych leków. Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 4/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/004/AW/004_AW_OTOW.4130.2.2026_Apixaban_Adamed_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "7f4813a1eaf2476b644c70945d8603d2ef75ffd47f7f5c196af2053f2a3f147b",
+   "rozmiar": 1718929,
+   "tekst": "teksty/aotmit/2026/004/AW_7f4813a1ea.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 4/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/004/AW/004_AW_OTOW.4130.2.2026_Apixaban_Adamed_AK.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "6de6a0e77cf8edb0913006021b3f08c5fb581ca3878e25a66f9b965b2c689edb",
+   "rozmiar": 4113941
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 4/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/004/AW/004_AW_OTOW.4130.2.2026_Apixaban_Adamed_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "cc6b49ea49999431c7924b72608751406de7a5dd9ac3c5073b1960a63f1dd9b1",
+   "rozmiar": 2376045
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 4/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/004/AW/004_AW_OTOW.4130.2.2026_Apixaban_Adamed_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "a4f6c11ca82307955c4960bacb5f39ebbec57822c225a8d0985a8d19544e630f",
+   "rozmiar": 1256531
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Odpowiedź do zlecenia 4/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/004/AW/004_AW_OTOW.4130.2.2026_Apixaban_Adamed_ODP.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "5b10a9ad735c0b84e716e5e5654b878c241dd22fb8671fde0f44e974c07e5820",
+   "rozmiar": 354600
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 4/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/004/AW/004_AW_OTOW.4130.2.2026_Apixaban_Adamed_UZUP.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "0cb7a9e44c8f0a43965f6c492896e13dc0fed3c54d225ca80eb59307d2f89144",
+   "rozmiar": 1577562
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 4/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/004/AWA/004_OTOW.4130.2.2026_Apixaban_Adamed_AWA_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "49903546e824e135c16bbc708c0cbb0129756ca1c66dece2d61c0669f92bdd5d",
+   "rozmiar": 949588,
+   "tekst": "teksty/aotmit/2026/004/AWA_49903546e8.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 4/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/004/UW/004%20uwagi%20do%20analizy%20OTOW.4130.2.2026%20Apixaban%20Adamed.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "2fe754d22d35beec820636f76417efceb91af0a1fc0f059642458cc61d14b1ac",
+   "rozmiar": 44701
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 35/2026 do zlecenia: 4/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/004/SRP/260323.072.35%20Apixaban%20Adamed%20artykuł%2035_zacz_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "1bc60b82efce4a6871bf97487623343801eac4df1ba92a13b15bf0896af67a42",
+   "rozmiar": 399791,
+   "tekst": "teksty/aotmit/2026/004/SRP_1bc60b82ef.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 39/2026 do zlecenia 4/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/004/REK/2026%2003%2024%20Rekomendacja%20nr%2039%20Apixaban%20Adamed%20Publikacja_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "fceffc7192ca888a1d1868099e7a31bdaaedd06535d3cc44ec348b85c90f1962",
+   "rozmiar": 442749,
+   "tekst": "teksty/aotmit/2026/004/REK_fceffc7192.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "Justyna Rogowska - Adamed"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Apixaban Adamed (apiksaban) we wskazaniu: zapobieganie udarom mózgu i zatorowości systemowej u dorosłych pacjentów z niezastawkowym migotaniem przedsionków (ang. Non-Valvular Atrial Fibrillation, NVAF) z co najmniej jednym czynnikiem ryzyka, takim jak przebyty udar mózgu lub przemijający napad niedokrwienny (ang. transient ischaemic attack, TIA); wiek ≥75 lat; nadciśnienie tętnicze; cukrzyca; objawowa niewydolność serca (klasa wg NYHA ≥II)",
+ "awa_nr": "BIP – 004/2026, analiza OTOW.4130.2.2026",
+ "utworzono": "2026-01-16 13:14:51",
+ "poprawiono": "2026-04-16 16:07:55",
+ "data_wplyniecia": "2026-01-08",
+ "nr": "4/2026",
+ "lp": 4,
+ "rok": 2026,
+ "produkt_lista": "Apixaban Adamed, Apixabanum, tabl. powl., 2,5 mg, 60 szt., GTIN: 05900411013888; Apixaban Adamed, Apixabanum, tabl. powl., 5 mg, 60 szt., GTIN: 05900411013901",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

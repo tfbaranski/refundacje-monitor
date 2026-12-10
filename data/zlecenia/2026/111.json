@@ -1,0 +1,110 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9684-111-2026-zlc",
+ "pola": {
+  "produkt": "Akeega, Niraparibum + Abirateroni acetas, tabl. powl., 100+500 mg, 56 szt., kod GTIN: 05413868122459,Akeega, Niraparibum + Abirateroni acetas, tabl. powl., 50+500 mg, 56 szt., kod GTIN: 05413868122442",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.416.2026.15.SGÓ PLR.4500.417.2026.15.MKA; 12.06.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "24.09.2026r. OTOW.4131.6.2026 Katarzyna Martys Uwaga 1: Uwaga odnosi się do ograniczeń analizy klinicznej, wskazanych przez analityków w AWA w zakresie porównania pośredniego i braku aktualizacji przeglądu systematycznego badań pierwotnych i wtórnych. Wnioskodawca wyjaśnia, iż „brak możliwości przeprowadzenia wiarygodnego porównania pośredniego ściśle w populacji chorych z mutacją BRCA1/2 nie wynika z założeń metodycznych Wnioskodawcy, lecz stanowi odzwierciedlenie obiektywnego stanu wiedzy medycznej” oraz „(…) przeprowadzone porównanie pośrednie ma z definicji charakter konserwatywny dla ocenianej interwencji NIR+AAP+ADT (Akeega)”. Analitycy Agencji przyjmują wyjaśnienia wnioskodawcy w zakresie braku aktualizacji przeglądu systematycznego. Uwaga nie wpływa na wnioskowanie. DPB"
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 111/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/111/AW/111_AW_OTOW.4131.6.2026_APD_Akeega.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "6ba1a96b5598d0fe79fc7753ce92549704fef157258953578c0e4203a1f13c99",
+   "rozmiar": 2449275,
+   "tekst": "teksty/aotmit/2026/111/AW_6ba1a96b55.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 111/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/111/AW/111_AW_OTOW.4131.6.2026_AKL_Akeega.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "ef6dec5c8b1fbcc6dbac4df41a7d84777736ab6a1d9f9319a62b6e0ca9fd5dda",
+   "rozmiar": 3676061
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 111/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/111/AW/111_AW_OTOW.4131.6.2026_AE_Akeega.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "705e844d83069e46e62b04a8936c1147e5253502c48c7f2162aeb08ae221fdb2",
+   "rozmiar": 2766646
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 111/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/111/AW/111_AW_OTOW.4131.6.2026_BIA_Akeega.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "295694cdc8161804d9e679eb24ad05a0274bfdc2bb497bdff2259f809de522e0",
+   "rozmiar": 1209452
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie nr 1 do zlecenia 111/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/111/AW/111_AW_OTOW.4131.6.2026_ODP1_Akeega.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "7296a63eb747e0fd4dc72acc7401ecd59c754e2323ff373451c7a1439caf9181",
+   "rozmiar": 1133164
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie nr 2 do zlecenia 111/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/111/AW/111_AW_OTOW.4131.6.2026_ODP2_Akeega.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "901b5dbbc809d5c4a86ee1e31cbb8648d7b872dd2b1323c74c7ca30eaba1a19f",
+   "rozmiar": 757033
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 111/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/111/AWA/111_OTOW.4131.6.2026_Akeega_AWA_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "b054700ac1dab7ae72a4efd55a92aeec3deab6de907c361ebdd14cdfb805ce1a",
+   "rozmiar": 1285839,
+   "tekst": "teksty/aotmit/2026/111/AWA_b054700ac1.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 111/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/111/UW/111_UW_FORM_OTOW.4131.6.2026_Akeega.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "16c9327290f93f25d3b26cb943607f5118c5e4fdb73100a0773df026af8469d4",
+   "rozmiar": 44241
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 139/2026 do zlecenia: 111/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/111/SRP/260928.277.139%20Akeega%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "a6cf47364308b285eb5efe224d0cab3c6a14cc56011a44bf32de7cd61cd138ad",
+   "rozmiar": 533943,
+   "tekst": "teksty/aotmit/2026/111/SRP_a6cf473643.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 145/2026 do zlecenia MZ nr 111/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/111/REK/Rekomendacja%20145_2026%20Akeega%20Publikacja_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "9e751cedb8e85c8c835e8cf29816eafe30d92130dbeaad4d27d3d601e6c35d20",
+   "rozmiar": 686518,
+   "tekst": "teksty/aotmit/2026/111/REK_9e751cedb8.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "Katarzyna Martys"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Akeega (niraparyb + abirateron) w ramach programu lekowego B.56. „Leczenie chorych na raka gruczołu krokowego (ICD-10: C61)”, we wskazaniu: w skojarzeniu z prednizonem lub prednizolonem i terapią deprywacji androgenowej (ADT), w leczeniu dorosłych chorych na hormonowrażliwego raka gruczołu krokowego z przerzutami (mHSPC/ mCSPC) i mutacjami genów BRCA 1/2 (germinalną i (lub) somatyczną).",
+ "awa_nr": "OTOW.4131.6.2026",
+ "utworzono": "2026-06-17 15:19:52",
+ "poprawiono": "2026-10-01 13:06:45",
+ "data_wplyniecia": "2026-06-12",
+ "nr": "111/2026",
+ "lp": 111,
+ "rok": 2026,
+ "produkt_lista": "Akeega, Niraparibum + Abirateroni acetas, tabl. powl., 100+500 mg, 56 szt., kod GTIN: 05413868122459,Akeega, Niraparibum + Abirateroni acetas, tabl. powl., 50+500 mg, 56 szt., kod GTIN: 05413868122442",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

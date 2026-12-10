@@ -1,0 +1,100 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9613-78-2026-zlc",
+ "pola": {
+  "produkt": "Triplixam, Perindoprilum argininum + Indapamidum + Amlodipinum, Tabletki powlekane, 5 mg + 1,25 mg + 5 mg, 30 tabl, GTIN: 05901571320038, Triplixam, Perindoprilum argininum + Indapamidum + Amlodipinum, Tabletki powlekane, 5 mg + 1,25 mg + 10 mg, 30 tabl., GTIN: 05901571320069, Triplixam, Perindoprilum argininum + Indapamidum + Amlodipinum, Tabletki powlekane, 10 mg + 2,5 mg + 5 mg, 30 tabl., GTIN: 05901571320090, Triplixam, Perindoprilum argininum + Indapamidum + Amlodipinum, Tabletki powlekane, 10 mg + 2,5 mg + 10 mg, 30 tabl., GTIN: 05901571320120",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.494.2026.3.AKA PLR.4500.495.2026.3.AKA PLR.4500.496.2026.3.AKA PLR.4500.497.2026.3.AKA; 08.05.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "19.08.2026r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 78/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/078/AW/078_AW_OTAP.4130.9_Triplixam_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "cc50b2228a74de015919ce20f78437d175ca6d70d9789179253b2728f598de22",
+   "rozmiar": 26719118,
+   "tekst": "teksty/aotmit/2026/078/AW_cc50b2228a.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 78/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/078/AW/078_AW_OTAP.4130.9_Triplixam_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "439c4b3572aa000fb7aa10c2514d72a4dd3de10709beaa16229a6d3abaa0d95b",
+   "rozmiar": 27611643
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 78/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/078/AW/078_AW_OTAP.4130.9_Triplixam_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "79cede4987a37ed9280543e3dcd842e88772d2740f47110531fc2088ecd85054",
+   "rozmiar": 11465631
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 78/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/078/AW/078_AW_OTAP.4130.9_Triplixam_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "6917cdfb6fc4c1cde8683a60a68c92f2d9bf76217e5853add0e4b1f6f23ca7f5",
+   "rozmiar": 6336479
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 78/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/078/AW/078_AW_OTAP.4130.9_Triplixam_ODP.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "81643ef01e8cb500b442445545504fa6df943193f13c369df3f129da3b4c0fb9",
+   "rozmiar": 199174
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 78/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/078/AWA/OTAP.4130.9.2026%20Triplixam_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "596832684af5e79cdb642743fcfe82a0c39ab14b0940706a84b28489d60f1adc",
+   "rozmiar": 681021,
+   "tekst": "teksty/aotmit/2026/078/AWA_596832684a.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 78/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/078/UW/078_UW_FORM_OTAP.4130.9.2026_Triplixam.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "7261ddf914a5fc5990c763883649c698fd820193cd509ea3f5b3f6a7b07d048f",
+   "rozmiar": 44524
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 121/2026 do zlecenia: 78/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/078/SRP/260824.242.121%20Triplixam%20artykuł%2035_zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "8f2f8ab69629977e2a883ca8f4c41aa0ee3ed86b400c5082c3e62e9b62a053ac",
+   "rozmiar": 489699,
+   "tekst": "teksty/aotmit/2026/078/SRP_8f2f8ab696.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 127/2026 do zlecenia MZ nr 78/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/078/REK/Rekomendacja%20127_2026%20Triplixam_do%20zlecenia%20MZ%20nr%2078_2026_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "99a99bac1b03ce5095db7ca9197c7bace354e383b532fd7d34bb2c5844aa40a7",
+   "rozmiar": 636490,
+   "tekst": "teksty/aotmit/2026/078/REK_99a99bac1b.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-05-25 16:02:56",
+ "poprawiono": "2026-09-02 15:53:36",
+ "data_wplyniecia": "2026-05-08",
+ "nr": "78/2026",
+ "lp": 78,
+ "rok": 2026,
+ "produkt_lista": "Triplixam, Perindoprilum argininum + Indapamidum + Amlodipinum, Tabletki powlekane, 5 mg + 1,25 mg + 5 mg, 30 tabl, GTIN: 05901571320038, Triplixam, Perindoprilum argininum + Indapamidum + Amlodipinum, Tabletki powlekane, 5 mg + 1,25 mg + 10 mg, 30 tabl., GTIN: 05901571320069, Triplixam, Perindoprilum argininum + Indapamidum + Amlodipinum, Tabletki powlekane, 10 mg + 2,5 mg + 5 mg, 30 tabl., GTIN: 05901571320090, Triplixam, Perindoprilum argininum + Indapamidum + Amlodipinum, Tabletki powlekane, 10 mg + 2,5 mg + 10 mg, 30 tabl., GTIN: 05901571320120",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

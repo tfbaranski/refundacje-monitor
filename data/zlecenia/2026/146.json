@@ -1,0 +1,49 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9762-146-2026-zlc",
+ "pola": {
+  "produkt": "Porada pielęgniarska – leczenie ran trudno gojących się i przewlekłych",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "ASG.741.65.2026.MK; 03.07.2026",
+  "dotyczy": "Przygotowania rekomendacji w sprawie zasadności zakwalifikowania świadczenia"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/146/RPT/2026%2009%2022%20Raport%20Porada%20pielęgniarska%20leczenia%20ran%20w%20AOS.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "cfda615b69c3124a73992213ae2030b9f23aea7f4cfdd7a6ac2670dac2dd6a9d",
+   "rozmiar": 1903740,
+   "tekst": "teksty/aotmit/2026/146/RPT_cfda615b69.txt"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 141/2026 do zlecenia: 146/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/146/SRP/260928.279.141%20Porada%20pielegniarska%20-%20rany%20artykuł%2031c%20zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "fc72b30fe8001a56691f38a0776f4c5649525687418e1fc56d485b7fee9bd50c",
+   "rozmiar": 378474,
+   "tekst": "teksty/aotmit/2026/146/SRP_fc72b30fe8.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 147/2026 do zlecenia MZ nr 146/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/146/REK/Rekomendacja%20147%202026%20Porada%20pielęgniarska%20leczenie%20ran%20przewlekłych.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "64a797996a3820f91f2e21de9469ed3732d6f02e7f5c17abcf6d02318e9052da",
+   "rozmiar": 171790,
+   "tekst": "teksty/aotmit/2026/146/REK_64a797996a.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-07-16 15:14:08",
+ "poprawiono": "2026-10-05 12:38:41",
+ "data_wplyniecia": "2026-07-03",
+ "nr": "146/2026",
+ "lp": 146,
+ "rok": 2026,
+ "produkt_lista": "Porada pielęgniarska – leczenie ran trudno gojących się i przewlekłych",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

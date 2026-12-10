@@ -1,0 +1,49 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9911-213-2026-zlc",
+ "pola": {
+  "produkt": "Endoskopowa dyssekcja podśluzówkowa",
+  "podstawa": "art. 31 e ust o św.",
+  "znak": "ASG.742.48.2026.AK; 14.10.2026",
+  "dotyczy": "Przygotowania rekomendacji Prezesa Agencji"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/213/RPT/DRiSSOZ.4103.1.2026%20RAPORT%20Endoskopowa%20Dyssekcja%20Podśluzówkowa%20BIP_REOPTR_Zredagowany.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "f557ea24959a0e6c8dca03be32d084f380b58d20d9ff71bbf7382f8b39525f94",
+   "rozmiar": 13708686,
+   "tekst": "teksty/aotmit/2026/213/RPT_f557ea2495.txt"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 181/2026 do zlecenia: 213/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/213/SRP/261130.330.181%20Endoskopowa%20dyssekcja%20artykuł%2031h%20zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "080f7158aa4aeb23606d9e43a97d5cdaa2b4926c38d3cba56e40781fd3bdd8f4",
+   "rozmiar": 370233,
+   "tekst": "teksty/aotmit/2026/213/SRP_080f7158aa.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 188/2026 do zlecenia 213/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/213/REK/Rekomendacja%20188%202026%20Endoskopowa%20dyssekcja%20podśluzówkowa.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "09698c6328f28a717e2f73e2f00cf1d2b08951ebf6b048c90976359abfee06ae",
+   "rozmiar": 153555,
+   "tekst": "teksty/aotmit/2026/213/REK_09698c6328.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-11-18 17:18:34",
+ "poprawiono": "2026-12-04 08:35:55",
+ "data_wplyniecia": "2026-10-14",
+ "nr": "213/2026",
+ "lp": 213,
+ "rok": 2026,
+ "produkt_lista": "Endoskopowa dyssekcja podśluzówkowa",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

@@ -1,0 +1,49 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9665-103-2026-zlc",
+ "pola": {
+  "produkt": "Oznaczenie UACR (wskaźnik albumina/kreatynina) w próbce moczu",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "ASG.741.12.2026.AK; 03.06.2026",
+  "dotyczy": "Przygotowania rekomendacji w sprawie zasadności zakwalifikowania świadczenia"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/103/RPT/RAPORT%20Wskaźnik%20albumina%20do%20kreatyniny%20w%20próbce%20moczu.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "d35c0e888dfc997fcc19a31cd82a253934df4508bdd4b5db03f0c2454e6832a8",
+   "rozmiar": 2305902,
+   "tekst": "teksty/aotmit/2026/103/RPT_d35c0e888d.txt"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 133/2026 do zlecenia: 103/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/103/SRP/260914.265.133%20Wskaźnik%20albumina-kreatynina%20artykuł%2031h%20zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "26edca5a039a5d0965d18a6db63a452a7cab0fe00048f9176510c1aa21541b8e",
+   "rozmiar": 418376,
+   "tekst": "teksty/aotmit/2026/103/SRP_26edca5a03.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 139/2026 do zlecenia MZ nr 103/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/103/REK/Rekomendacja%20139%202026%20Wskaźnik%20albumina_kreatynina.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "f7d49adf5a9464f3441bfe8b4cc312fd836b16f167182b77c1d318dd896b55ce",
+   "rozmiar": 162176,
+   "tekst": "teksty/aotmit/2026/103/REK_f7d49adf5a.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-06-09 10:46:04",
+ "poprawiono": "2026-09-18 14:53:33",
+ "data_wplyniecia": "2026-06-03",
+ "nr": "103/2026",
+ "lp": 103,
+ "rok": 2026,
+ "produkt_lista": "Oznaczenie UACR (wskaźnik albumina/kreatynina) w próbce moczu",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

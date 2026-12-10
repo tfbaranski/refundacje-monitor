@@ -1,0 +1,49 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9591-68-2026-zlc",
+ "pola": {
+  "produkt": "Powiatowe Centrum Zdrowia",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "DLG.72.5.2025.OK; 24.04.2026",
+  "dotyczy": "Przygotowania rekomendacji w sprawie zasadności zakwalifikowania świadczenia"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/068/RPT/Raport%20analityczny%20Powiatowe%20Centrum%20Zdrowia_BIP_2_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "5f1ba22fa2489b6d3448c748809f070126bb8751e40677f374417a940a239d5f",
+   "rozmiar": 1607463,
+   "tekst": "teksty/aotmit/2026/068/RPT_5f1ba22fa2.txt"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 67/2026 do zlecenia: 68/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/068/SRP/260525.151.67%20Powiatowe%20Centrum%20Zdrowia%20artykuł%2031c%20zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "09df028b5e7662cd346ac2b715b6394b4774752e8d6ce58496244385da51c65c",
+   "rozmiar": 391590,
+   "tekst": "teksty/aotmit/2026/068/SRP_09df028b5e.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 72/2026 do zlecenia 68/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/068/REK/Rekomendacja%2072%202026%20Powiatowe%20Centrum%20Zdrowia.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "b9bee99ec137a39c755bf1eb5280a40a4dd50324e499001ae21c5b92be728458",
+   "rozmiar": 712316,
+   "tekst": "teksty/aotmit/2026/068/REK_b9bee99ec1.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-05-18 16:24:42",
+ "poprawiono": "2026-06-02 11:16:58",
+ "data_wplyniecia": "2026-04-24",
+ "nr": "68/2026",
+ "lp": 68,
+ "rok": 2026,
+ "produkt_lista": "Powiatowe Centrum Zdrowia",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

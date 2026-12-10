@@ -1,0 +1,31 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9680-109-2026-zlc",
+ "pola": {
+  "produkt": "Zasadność wprowadzenia zmian w programie lekowym B.160 Leczenie pacjentek z ciężką postacią osteoporozy pomenopauzalnej (ICD-10: M80.0)",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4504.145.2026.PT; 10.06.2026",
+  "dotyczy": "Przygotowania materiałów analitycznych"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/109/RPT/OTAP.4121.2.2026%20zmiany%20PL%20B.160%20opracowanie_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "75ec4799e76c010f6391799219ccdc9580c8b6aa43161efac31496d07ede2086",
+   "rozmiar": 463574,
+   "tekst": "teksty/aotmit/2026/109/RPT_75ec4799e7.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-06-17 15:19:23",
+ "poprawiono": "2026-07-30 12:39:43",
+ "data_wplyniecia": "2026-06-10",
+ "nr": "109/2026",
+ "lp": 109,
+ "rok": 2026,
+ "produkt_lista": "Zasadność wprowadzenia zmian w programie lekowym B.160 Leczenie pacjentek z ciężką postacią osteoporozy pomenopauzalnej (ICD-10: M80.0)",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

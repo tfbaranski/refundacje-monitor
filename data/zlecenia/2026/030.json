@@ -1,0 +1,104 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9486-30-2026-zlc",
+ "pola": {
+  "produkt": "Cabometyx, Cabozantinibum, tab. powl., 60 mg, 30 szt., GTIN: 03582186003961, Cabometyx, Cabozantinibum, tabl. powl., 40 mg, 30 szt., GTIN: 03582186003954, Cabometyx, Cabozantinibum, tabl. powl., 20 mg, 30 szt., GTIN: 03582186003947",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2746.2025.8.KKL PLR.4500.2748.2025.7.KKL PLR.4500.2747.2025.7.KKL; 04.02.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "29.04.2026r. OTAD.4132.1.2026 Wniosek o objęcie refundacją leku Cabometyx (kabozantynib) we wskazaniu: w ramach chemioterapii, w leczeniu guzów neuroendokrynnych pozatrzustkowych i trzustkowych. Maja Żak – przedstawiciel podmiotu odpowiedzialnego Uwaga rozpatrzona. Uwaga dotyczy oceny wyboru komparatorów. Wskazano, że terapia 177 Lu-DOTATATE stosowana jest na wcześniejszych etapach leczenia, z kolei chemioterapia ma znaczenie marginalne i niereprezentatywne dla rzeczywistej praktyki klinicznej. Agencja podtrzymuje swoje stanowisko. Uwaga nie wpływa na wnioskowanie."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 30/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/030/AW/30_AW_OTAD.4132.1.2026_Cabometyx_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "10653d706791efda8c50d1cf04d106801e634a90c4a7073c0c4f045d885dca18",
+   "rozmiar": 11534426,
+   "tekst": "teksty/aotmit/2026/030/AW_10653d7067.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 30/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/030/AW/30_AW_OTAD.4132.1.2026_Cabometyx_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "8b88a20398ce6f7f23fee2028f6c1d5efb59de78d362708f1291c30bb39b0f8a",
+   "rozmiar": 9252544,
+   "tekst": "teksty/aotmit/2026/030/AW_8b88a20398.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 30/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/030/AW/30_AW_OTAD.4132.1.2026_Cabometyx_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "1bfd9eac26c22f83677f09eee1c1638a5fc5ab23f097dae05f4fde238cb57475",
+   "rozmiar": 11797086
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 30/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/030/AW/30_AW_OTAD.4132.1.2026_Cabometyx_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "cac345e44af84cc0fb07c86d391736e699bb6c65eb0a2d0565250cc19d9ff1b6",
+   "rozmiar": 5956519
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 30/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/030/AW/30_AW_OTAD.4132.1.2026_Cabometyx_ODP.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "d8cb50088be8d71804eb74804ab94e68f57329dbc83f43a5da68b4f483ec1f41",
+   "rozmiar": 264338
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 30/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/030/AWA/30_AW_OTAD.4132.1.2026_Cabometyx_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "7d0f62872bc65d3955a7e0424986b60f7bd7cd3032c6b111dbd7ef4021168fc0",
+   "rozmiar": 839148,
+   "tekst": "teksty/aotmit/2026/030/AWA_7d0f62872b.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 30/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/030/UW/30_UW_FORM_OTAD.4132.1.2026_Cabometyx.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "4d27783092a3ba2b153dd9b86acfd5da313b6f34d1d9d893bf24c10cf02d49bb",
+   "rozmiar": 44326
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 71/2026 do zlecenia: 30/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/030/SRP/260601.158.71%20Cabometyx%20artykuł%2035_zacz_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "53c5e839f2c16b7617a07c929179d57504d23cf681d2a9fd89b0055bb75ab808",
+   "rozmiar": 474252,
+   "tekst": "teksty/aotmit/2026/030/SRP_53c5e839f2.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 76/2026 Prezesa Agencji z dnia 2 czerwca 2026 r.",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/030/REK/2026%2006%2002%20Rekomendacja%2076_2026%20Cabometyx%20Publikacja_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "6dd1185455d5cf3c84d7d6679a9972a075c6989a285f4e1590e0d18e24e1478f",
+   "rozmiar": 412798,
+   "tekst": "teksty/aotmit/2026/030/REK_6dd1185455.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "LP",
+  "1"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Cabometyx (kabozantynib) we wskazaniu: w ramach chemioterapii, w leczeniu guzów neuroendokrynnych pozatrzustkowych i trzustkowych.",
+ "awa_nr": "OTAD.4132.1.2026",
+ "utworzono": "2026-02-23 14:19:34",
+ "poprawiono": "2026-06-05 11:53:42",
+ "data_wplyniecia": "2026-02-04",
+ "nr": "30/2026",
+ "lp": 30,
+ "rok": 2026,
+ "produkt_lista": "Cabometyx, Cabozantinibum, tab. powl., 60 mg, 30 szt., GTIN: 03582186003961, Cabometyx, Cabozantinibum, tabl. powl., 40 mg, 30 szt., GTIN: 03582186003954, Cabometyx, Cabozantinibum, tabl. powl., 20 mg, 30 szt., GTIN: 03582186003947",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

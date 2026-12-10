@@ -1,0 +1,103 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9689-113-2026-zlc",
+ "pola": {
+  "produkt": "Myalepta, Metreleptinum, Proszek do sporządzania roztworu do wstrzykiwań, 3 mg, 30 fiol., GTIN: 05397203001428, Myalepta, Metreleptinum, Proszek do sporządzania roztworu do wstrzykiwań, 5,8 mg, 30 fiol., GTIN: 05397203001404, Myalepta, Metreleptinum, Proszek do sporządzania roztworu do wstrzykiwań, 11,3 mg, 30 fiol., GTIN: 05397203001398",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.328.2026.17.DGO PLR.4500.329.2026.17.DGO PLR.4500.330.2026.17.DGO; 18.06.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji, stanowiska Rady Przejrzystości, rekomendacji Prezesa",
+  "termin_uwag": "16.10.2026r. Uwaga nr 1 dotyczyła przedstawionych w AWA ograniczeń związanych z parametrami skuteczności metreleptyny zaimplementowanymi w modelu ekonomicznym. Agencja podtrzymuje swoje stanowisko, iż przyjęte w modelu korzystniejsze parametry redukcji poziomu HbA1c oraz stężenia triglicerydów mogą prowadzić do przeszacowania uzyskanych efektów zdrowotnych metreleptyny. Dostępne wyniki badań skuteczności metreleptyny różniły się w zależności od typu lipodystrofii, analizowanej podgrupy oraz przyjętej populacji analitycznej, co nie zostało ujęte w modelu (np. w analizie wrażliwości). Agencja podziela stanowisko Wnioskodawcy, zgodnie z którym populacja FAS (ang. full analysis set ) stanowi standardową populację analityczną wykorzystywaną do oceny skuteczności leczenia w badaniach klinicznych. Niemniej jednak, jeżeli w wyodrębnionych subpopulacjach obserwowano niższą skuteczność, prowadzącą nawet do zmiany wnioskowania, tj. braku statystycznie istotnych różnic między grupami, wyniki te wymagają pogłębionej analizy i odpowiedniego uwzględnienia w modelu, a nie ich pominięcia. Podsumowując, uwagę nr 1 do AWA należy uznać za niezasadną . Uwaga nie wpływa na wnioskowanie z AWA. Uwaga nr 2 dotyczyła modelowania długoterminowych efektów klinicznych metreleptyny. Agencja zgadza się z Wnioskodawcą, że modelowanie długoterminowych następstw klinicznych na podstawie parametrów pośrednich stanowi standardowe podejście stosowane w analizach ekonomicznych technologii przeznaczonych dla populacji z chorobami rzadkimi i ultrarzadkimi, niemniej to nie ten fakt stanowił podstawę do wątpliwości Agencji. Główne wątpliwości Agencji dotyczyły niespójnych wyników w zakresie ryzyka zgonu oraz czasu do zgonu, stanowiących najbardziej bezpośrednie mierniki długoterminowej skuteczności terapii. W analizie czasu do zgonu metodą Kaplana-Meiera (publikacja Cook 2021a) – nie wykazano istotnej statystycznie różnicy pomiędzy chorymi leczonymi metreleptyną a grupą otrzymującą wyłącznie BSC. Dodatkowo w podgrupie chorych z GLD czas do wystąpienia zgonu był numerycznie krótszy w grupie leczonej metreleptyną niż w grupie kontrolnej, również bez osiągnięcia istotności statystycznej (p=0,6). Również w analizie pośredniej, która była wykorzystywana przez Wnioskodawcę do porównania MET z BSC - nie wykazano spójnych wyników przewagi metreleptyny względem BSC w zakresie śmiertelności. Podsumowując, uwagę nr 2 do AWA należy uznać za niezasadną. Uwaga nie wpływa na wnioskowanie z AWA. W uwadze nr 3 Wnioskodawca wnosi o uwzględnienie w ocenie ograniczeń dowodów klinicznych kontekstu rejestracyjnego metreleptyny, wskazując, że EMA zaakceptowała dane pochodzące z badań bez równoległej grupy kontrolnej oraz uznała bilans korzyści i ryzyka za korzystny w zarejestrowanych wskazaniach. Brak badań randomizowanych ogranicza pewność oceny względnej skuteczności, dlatego Wnioskodawca postuluje łączną ocenę badań jednoramiennych, porównań z kohortami historycznymi i danych z praktyki klinicznej, z uwzględnieniem ograniczeń poszczególnych źródeł. Uwaga nie wpływa na wnioskowanie z AWA. W uwadze nr 4 wniesiono o „wyraźne rozróżnienie, w ocenie niejednorodności wyników klinicznych, populacji z częściową lipodystrofią (PLD) ogółem i podgrupy 1 PLD”. Agencja zaznacza, że tabela nr 10 w AWA nie odnosi się do propozycji zmiany kryteriów we wnioskowanym programie lekowym, ale do definicji podgrup PLD uwzględnionych w publikacji Oral 2019. Pozostała część uwagi nr 4 stanowi dodatkowe wyjaśnienie Wnioskodawcy dotyczące sposobu interpretacji niejednorodnych wyników u pacjentów z PLD w populacjach FAS i CFAS w zakresie poprawy kontroli glikemii."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 113/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/113/AW/113_AW_OTAP.4131.9.2026_Myalepta_APD_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "a87edcba33df0b92679b8e1d3492db75f8fb7927b3a78b70c0b8cb8485a9479b",
+   "rozmiar": 1151205,
+   "tekst": "teksty/aotmit/2026/113/AW_a87edcba33.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 113/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/113/AW/113_AW_OTAP4131.9.2026_Myalepta_AKL_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "5431e79e0d685475de6b4ff445d0bb5de4d0a2b93ae9e2d5036adce61709673d",
+   "rozmiar": 3696163
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 113/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/113/AW/113_AW_OTAP4131.9.2026_Myalepta_AE_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "589496a3266d615aa588f968c0904a03a12e548c40b8c94748cedb2efc935c5f",
+   "rozmiar": 2435243
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 113/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/113/AW/113_AW_OTAP.4131.9.2026_Myalepta_BIA_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "d746898c9f5d008b74e7c1a61a546aa6d652d01e5f76605a222771a485440018",
+   "rozmiar": 772778
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 113/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/113/AW/113_AW_OTAP.4131.9.2026_Myalepta_odp_wym_min_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "a6029b00d37d805bfe5695bab781e043cd186bc3938b75a65fd80eea038047fd",
+   "rozmiar": 225434
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 113/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/113/AWA/OTAP.4131.9.2026%20Myalepta_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "def306541524410cad59c86f57ca72bbe75f99380ebe5f2193ad4e2cac69af0e",
+   "rozmiar": 1089397,
+   "tekst": "teksty/aotmit/2026/113/AWA_def3065415.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 113/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/113/UW/113%20formularz%20uwag%20OTAP.4131.9.2026%20Myalepta.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "451ec2e4080e6e3673f98c8c156800550ba1ddfabb7f47c885ce6d0a6eac7191",
+   "rozmiar": 44026
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 152/2026 do zlecenia: 113/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/113/SRP/20261019.294.152%20Myalepta%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "15ed9d7eafc03b5ed5712ab312d74603e64b20c16ae36ef44c21842c6f18cac4",
+   "rozmiar": 552302,
+   "tekst": "teksty/aotmit/2026/113/SRP_15ed9d7eaf.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 158/2026 do zlecenia 113/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/113/REK/2026%2010%2023%20Rekomendacja%20158_2026%20Myalepta%20publikacja%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "846273b39239ece69aa7de57d5d1a18398c72cbba9809a17f8adba5633909dee",
+   "rozmiar": 717257,
+   "tekst": "teksty/aotmit/2026/113/REK_846273b392.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "LP",
+  "1"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu Myalepta (metreleptyna) w ramach programu lekowego: „Leczenie pacjentów z lipodystrofią (ICD-10: E88.1)”",
+ "awa_nr": "OTAP.4131.9.2026",
+ "utworzono": "2026-07-01 12:24:21",
+ "poprawiono": "2026-10-26 13:46:56",
+ "data_wplyniecia": "2026-06-18",
+ "nr": "113/2026",
+ "lp": 113,
+ "rok": 2026,
+ "produkt_lista": "Myalepta, Metreleptinum, Proszek do sporządzania roztworu do wstrzykiwań, 3 mg, 30 fiol., GTIN: 05397203001428, Myalepta, Metreleptinum, Proszek do sporządzania roztworu do wstrzykiwań, 5,8 mg, 30 fiol., GTIN: 05397203001404, Myalepta, Metreleptinum, Proszek do sporządzania roztworu do wstrzykiwań, 11,3 mg, 30 fiol., GTIN: 05397203001398",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

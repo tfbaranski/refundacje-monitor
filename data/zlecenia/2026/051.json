@@ -1,0 +1,102 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9543-51-2026-zlc",
+ "pola": {
+  "produkt": "Imaavy, Nipokalimab, Koncentrat do sporządzania roztworu do infuzji, 185 mg, 1 fiol., kod GTIN: 05413868126792,Imaavy, Nipokalimab, Koncentrat do sporządzania roztworu do infuzji, 185 mg/ml, 1 fiol. 1,62 ml, kod GTIN: 05413868126808",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2745.2025.11.JWI PLR.4500.241.2026.10.JWI; 20.03.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "17.07.2026r. DOWM.4131.6.2026 Paweł Trelski Janssen-Cilag Polska Sp. z o.o."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 51/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/051/AW/51_Imaavy_DOWM.4131.6.2026_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "6374ca2f7f51a9b3031cb91bdbf9487b683aba418cc8d83ed2f628704d99c50e",
+   "rozmiar": 1522489,
+   "tekst": "teksty/aotmit/2026/051/AW_6374ca2f7f.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 51/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/051/AW/51_Imaavy_DOWM.4131.6.2026_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "d5657cf3f89eb393d516c7cfc75818cc8f55826381a58d2efd362a9deea496ea",
+   "rozmiar": 3911102
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 51/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/051/AW/51_Imaavy_DOWM.4131.6.2026_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "8208cb6860a0367cf2c378dbb7c885a88321a16a9be07772a5dc6728dfb2140b",
+   "rozmiar": 1347153
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 51/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/051/AW/51_Imaavy_DOWM.4131.6.2026_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "537fa9974caa1f013c3e660012241638e57d206873e22ef6835c238946ed9cc7",
+   "rozmiar": 894281
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 51/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/051/AW/51_Imaavy_DOWM.4131.6.2026_odp_wym_min.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "f497bf8bd7223e58030957ea3a32c3516052d0327249ca71aac9ef8ba7557b70",
+   "rozmiar": 340366
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 51/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/051/AWA/51_Imaavy_DOWM.4131.6.2026_AWA_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "f1100e81717a4cb964b595afb7b62bad4c52f2fdc5c459bfa20a991986635143",
+   "rozmiar": 1528733,
+   "tekst": "teksty/aotmit/2026/051/AWA_f1100e8171.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 51/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/051/UW/51%20formularz%20uwag%20DOWM.4131.6.2026%20Imaavy.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "ff03f0412a0b7d96ca411c4db216519f9e03111148717aece9a90c6d9a555685",
+   "rozmiar": 44279
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 103/2026 dozlecenia 51/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/051/REK/2026%2007%2022%20Rekomendacja%20103_2026%20Imaavy%20Biuletyn_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "afb110f9c7ce7c50e63354fa2593b04978688e86ba396c832fc52b0a4998e50f",
+   "rozmiar": 533300,
+   "tekst": "teksty/aotmit/2026/051/REK_afb110f9c7.txt"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 97/2026 do zlecenia: 189/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/051/SRP/260720.198.97%20Imaavy%20artykuł%2035%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "3ffe5c3000cc7892b4d1528247a48403cb84770b9f458cfa7dd6fb3913413d9f",
+   "rozmiar": 548715,
+   "tekst": "teksty/aotmit/2026/051/SRP_3ffe5c3000.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "Paweł Trelski Janssen-Cilag Polska Sp. z o.o."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Imaavy (nipokalimab) w ramach programu lekowego B.157 „Leczenie chorych z uogólnioną postacią miastenii (G.70.0)”",
+ "awa_nr": "DOWM.4131.6.2026",
+ "utworzono": "2026-04-01 09:01:07",
+ "poprawiono": "2026-07-27 14:39:06",
+ "data_wplyniecia": "2026-03-20",
+ "nr": "51/2026",
+ "lp": 51,
+ "rok": 2026,
+ "produkt_lista": "Imaavy, Nipokalimab, Koncentrat do sporządzania roztworu do infuzji, 185 mg, 1 fiol., kod GTIN: 05413868126792,Imaavy, Nipokalimab, Koncentrat do sporządzania roztworu do infuzji, 185 mg/ml, 1 fiol. 1,62 ml, kod GTIN: 05413868126808",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

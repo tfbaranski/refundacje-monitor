@@ -1,0 +1,229 @@
+NA IZ  ROB U Y NE ONA IZ  ROB U Y NE OANALIZA PROBLEMU DECYZYJNEGOANALIZA PROBLEMU DECYZYJNEGO 
+Iwosydenib (Tibsovo®) w leczeniu 
+ostrej białaczki szpikowej 
+WERSJA 1.0,  
+KRAKÓW 2026 
+  
+  
+  
+  
+Iwosydenib (Tibsovo®) w leczeniu ostrej białaczki szpikowej 
+ HTA Consulting 2026 (www.hta.pl) Strona 2 
+HTA Consulting  
+ul. Starowiślna 17/3, 31-038 Kraków 
+tel.: +48 (0) 12 421-88-32 
+www.hta.pl 
+ 
+Projekt zakończono:  7 maja 2026 r.  
+Dokument zaktualizowano 19.06.2026 r. w zakresie statusu rejestracyjnego i refundacyjnego. 
+ 
+ 
+Kierownik projektu:   
+Autorzy: 
+      
+        
+      
+      
+    
+     
+ 
+ 
+Nazwiska ekspertów biorących udział w opracowaniu analizy do wiadomości AOTMiT i ewentualnych 
+innych zainteresowanych urzędów dostępne u wykonawcy. Konflikt interesów ekspertów 
+zewnętrznych nieznany. 
+ 
+Zgodnie z procedurami firmy HTA Consulting analizę poddano wewnętrznej kontroli jakości 
+w następujących obszarach: 
+ 
+Kontrola merytoryczna i językowa:    
+ 
+ 
+Powielanie tego dokumentu w całości, w częściach, jak również wykorzystywanie całości tekstu lub 
+jego fragmentów wymaga zgody właściciela praw majątkowych oraz podania źródła. 
+ 
+ 
+Analiza została sfinansowana i przeprowadzona na zlecenie: 
+ 
+Servier Polska sp. z o. o. 
+Burakowska 14 
+01-066 Warszawa 
+ 
+Zamawiającego reprezentowali: 
+   
+   
+Iwosydenib (Tibsovo®) w leczeniu ostrej białaczki szpikowej 
+ HTA Consulting 2026 (www.hta.pl) Strona 3 
+Spis treści 
+Indeks skrótów ......................................................................................................................................................... 4 
+1. Cel analizy problemu decyzyjnego.................................................................................................................. 7 
+2. Problem zdrowotny ......................................................................................................................................... 8 
+2.1. Definicja i klasyfikacja ........................................................................................................................... 8 
+2.2. Epidemiologia ....................................................................................................................................... 9 
+2.2.1. Dane światowe ................................................................................................................................ 9 
+2.2.2. Dane polskie .................................................................................................................................. 11 
+2.2.3. Liczebność populacji docelowej ..................................................................................................... 12 
+2.3. Etiopatogeneza ................................................................................................................................... 12 
+2.4. Obraz kliniczny i rozpoznanie ............................................................................................................. 13 
+2.5. Rokowanie .......................................................................................................................................... 15 
+2.5.1. Ocena rokownicza i czynniki prognostyczne.................................................................................. 15 
+2.5.2. Rokowanie u pacjentów niekwalifikujących się do chemioterapii ................................................... 18 
+2.6. Leczenie ............................................................................................................................................. 19 
+2.6.1. Postępowanie terapeutyczne ......................................................................................................... 19 
+2.6.2. Ocena skuteczności i bezpieczeństwa leczenia ............................................................................ 21 
+2.7. Obciążenie społeczno-ekonomiczne .................................................................................................. 22 
+3. Wytyczne praktyki klinicznej ......................................................................................................................... 25 
+4. Finansowanie poszczególnych opcji terapeutycznych .................................................................................. 29 
+4.1. Status rejestracyjny i refundacyjny w Polsce ...................................................................................... 29 
+4.2. Rekomendacje finansowe .................................................................................................................. 29 
+5. Aktualna praktyka kliniczna ........................................................................................................................... 32 
+6. Uzasadnienie wyboru komparatorów ............................................................................................................ 34 
+7. Definiowanie problemu decyzyjnego............................................................................................................. 35 
+8. Charakterystyka ocenianych interwencji i komparatorów .............................................................................. 36 
+8.1. Iwosydenib.......................................................................................................................................... 36 
+8.2. Wenetoklaks ....................................................................................................................................... 39 
+8.3. Azacytydyna ....................................................................................................................................... 42 
+9. Bibliografia .................................................................................................................................................... 46 
+10. Spis tabel, rysunków i wykresów ............................................................................................................. 50 
+Aneks A. Dodatkowe informacje ........................................................................................................................ 51 
+A.1. Szczegółowy status rejestracyjny i refundacyjny ................................................................................ 51 
+ 
+ 
+Iwosydenib (Tibsovo®) w leczeniu ostrej białaczki szpikowej 
+ HTA Consulting 2026 (www.hta.pl) Strona 4 
+Indeks skrótów 
+2-HG 2-hydroksyglutaran 
+Allo-HCT Allogeniczne przeszczepienie komórek krwiotwórczych Allogeneic Hematopoietic Cell Transplantation 
+AML Ostra białaczka szpikowa Acute Myeloid Leukemia 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+ASH Amerykańskie Towarzystwo Hematologiczne American Society of Hematology 
+AZA Azacytydyna 
+BSC Najlepsza terapia wspomagająca Best supportive care 
+CADTH Kanadyjska agencja HTA Canadian Agency for Drugs and Technologies in Health 
+ChPL Charakterystyka produktu leczniczego 
+CRh Całkowita remisja z częściową regeneracją szpiku kostnego Complete remission with partial hematologic recovery 
+CRi Całkowita remisja z niekompletną regeneracją szpiku kostnego Complete remission with incomplete hematologic recovery 
+ECHO Echokardiografia 
+ECOG Skala sprawności chorego wg ECOG Eastern Cooperative Oncology Group 
+EFS Przeżycie wolne od zdarzeń Event-frees survival 
+ELN Europejska Sieć ds. Białaczek European Leukemia Network 
+EMA Europejska Agencja Leków European Medicines Agency 
+ESMO Europejskie Towarzystwo Onkologii Klinicznej European Society of Clinical Oncology 
+FDA Agencja ds. Żywności i Leków Food and Drug Administration 
+HAS Francuska agencja HTA Haute Autorité de Santé 
+HMA Związek hipometylujący Hypomethylating agent 
+HRQoL Jakość życia związana ze zdrowiem Health-related quality of life 
+HTA Ocena technologii medycznych Health Technology Assessment 
+Iwosydenib (Tibsovo®) w leczeniu ostrej białaczki szpikowej 
+ HTA Consulting 2026 (www.hta.pl) Strona 5 
+IDH1 Dehydrogenaza izocytrynianu 1 
+IQWIG Niemiecka agencja HTA Institute for Quality and Efficiency in Health Care 
+IVO Iwosydenib Ivosidenib 
+KRN Krajowy Rejestr Nowotworów 
+LDAC Cytarabina w niskich dawkach / niskodawkowy arabinozyd cytozyny Low-dose Ara-C 
+NCCN Amerykański panel ekspertów National Comprehensive Cancer Network 
+NFZ Narodowy Fundusz Zdrowia 
+NGS Sekwencjonowanie nowej generacji Next Generation Sequencing 
+NICE Brytyjska agencja HTA National Institute for Health and Clinical Excellence 
+OS Przeżycie całkowite Overall Survival 
+OUN Ośrodkowy układ nerwowy 
+PALG Polską Grupę ds. Leczenia Białaczek u dorosłych Polish Adult Leukemia Group 
+PBAC Australijska agencja HTA Pharmaceutical Benefits Advisory Committee 
+PCR Reakcja łańcuchowa polimerazy Polymerase Chain Reaction 
+PTOK Polskie Towarzystwo Onkologii Klinicznej 
+RTG Zdjęcie rentgenowskie 
+SEER Surveillance, Epidemiology, and End Results Program 
+SMC Szkocka agencja HTA Scottish Medicines Consortium 
+TI Niezależność od transfuzji Transfusion independence 
+TLI Technologie lekowe o wysokim poziomie innowacyjności 
+TLS Zespół lizy guza 
+USG Ultrasonografia 
+VEN Wenetoklaks Venetoclax 
+WHO Światowa Organizacja Zdrowia World Health Organization 
+ZUS Zakład Ubezpieczeń Społecznych 
+α-KG Alfa-ketoglutaran 
+Iwosydenib (Tibsovo®) w leczeniu ostrej białaczki szpikowej 
+ HTA Consulting 2026 (www.hta.pl) Strona 6 
+NAJWAŻNIEJSZE INFORMACJE 
+ Ostra białaczka szpikowa (AML) u pacjentów niekwalifikujących się do intensywnej 
+chemioterapii pozostaje chorobą o bardzo złym rokowaniu. Nieleczona prowadzi do szybkiej 
+progresji choroby i zgonu. 
+ Populację docelową stanowią pacjenci z AML i mutacją R132 w genie kodującym 
+dehydrogenazę izocytrynianową 1 (IDH1). Mutacja IDH1 odgrywa istotną rolę w patogenezie 
+choroby, prowadząc do zaburzenia różnicowania komórek krwiotwórczych oraz utrzymywania 
+fenotypu nowotworowego, co uzasadnia stosowanie terapii ukierunkowanych na molekularny 
+mechanizm rozwoju choroby. 
+ Iwosydenib (IVO) jest selektywnym inhibitorem zmutowanego enzymu IDH1, który przywraca 
+prawidłowy proces różnicowania komórek i oddziałuje bezpośrednio na przyczynowy 
+mechanizm choroby. W skojarzeniu z azacytydyną, lekiem hipometylującym, zapewnia 
+komplementarny mechanizm działania, przekładający się na poprawę wyników terapeutycznych. 
+ Analiza aktualnych wytycznych praktyki klinicznej wskazuje, że preferowanymi opcjami 
+terapeutycznymi u pacjentów z AML i mutacją IDH1 są IVO+AZA lub VEN+AZA. Należy jednak 
+podkreślić, że wyłącznie IVO+AZA zostało przebadane oraz zarejestrowane specyficznie 
+w populacji pacjentów z mutacją IDH1. 
+ Wyniki przeprowadzonej analizy wskazują, że jedynym właściwym komparatorem dla 
+IVO+AZA jest VEN+AZA, co zostało dodatkowo potwierdzone przez analityków Agencji w ramach 
+oceny przeprowadzonej na potrzeby raportu TLI. 
+ Wszystkie analizowane zagraniczne agencje HTA, które oceniały tę technologię, wydały 
+pozytywne rekomendacje dotyczące finansowania IVO+AZA w leczeniu dorosłych pacjentów 
+z AML i mutacją IDH1 niekwalifikujących się do intensywnej chemioterapii. 
+ IVO+AZA zostało uznane w Polsce za technologię o wysokim poziomie innowacyjności 
+i objęte finansowaniem ze środków publicznych. Przedmiotowy wniosek ma na celu spełnienie 
+wymogów formalnych wynikających z obowiązujących przepisów oraz zapewnienie ciągłości 
+dostępu pacjentów do skutecznej terapii w ramach systemu ochrony zdrowia. 
+Iwosydenib (Tibsovo®) w leczeniu ostrej białaczki szpikowej 
+ HTA Consulting 2026 (www.hta.pl) Strona 7 
+1. Cel analizy problemu decyzyjnego 
+Celem niniejszej analizy problemu decyzyjnego jest zaplanowanie procesu zmierzającego do 
+przygotowania analiz oceny technologii medycznych, które będą częścią wniosku o finansowanie 
+iwosydenibu (Tibsovo®, IVO) w skojarzeniu z azacytydyną (AZA), w porównaniu do zdefiniowanego 
+komparatora, w leczeniu dorosłych pacjentów z nowo rozpoznaną ostrą białaczką szpikową (AML, acute 
+myeloid leukemia) z mutacją R132 w genie kodującym dehydrogenazę izocytrynianu 1 (IDH1), którzy 
+nie kwalifikują się do standardowej chemioterapii indukującej i spełniają kryteria włączenia do programu 
+lekowego (aktualna populacja programu lekowego B.114.). 
+Od 1 stycznia 2025 roku iwosydenib (Tibsovo®) w terapii dodanej do azacytydyny jest 
+refundowany w Polsce w wyżej wymienionym wskazaniu w ramach Funduszu Medycznego 
+w programie lekowym B.114. W związku ze zbliżającą się datą wygaśnięcia decyzji refundacyjnej 
+zgodnie z wymaganiami ustawy refundacyjnej z dnia z dnia 12 maja 2011 roku z późn. zm. 
+przygotowano raport HTA. 
+W ramach analizy problemu decyzyjnego uwzględniono: 
+ opis problemu zdrowotnego, 
+ wytyczne postępowania diagnostyczno-terapeutycznego w Polsce i na świecie, 
+ aktualną praktykę kliniczną w Polsce, 
+ aktualny status refundacyjny i rejestracyjny poszczególnych opcji terapeutycznych w Polsce, 
+ analizę rekomendacji dotyczących finansowania terapii złożonej IVO+AZA wydanych przez agencje 
+HTA w Polsce i na świecie, 
+ wybór opcji terapeutycznych z uzasadnieniem, z którymi należy porównać terapię IVO+AZA 
+w analizach oceny technologii medycznych. 
+
+Iwosydenib (Tibsovo®) w leczeniu ostrej białaczki szpikowej 
+ HTA Consulting 2026 (www.hta.pl) Strona 9 
+2.2. Epidemiologia 
+W dostępnych materiałach źródłowych brak jest wskaźników epidemiologicznych dla analizowanej 
+populacji, dlatego w niniejszym podrozdziale przedstawiono najlepsze dostępne informacje dotyczące 
+chorobowości, zapadalności i umieralności w AML. Wykorzystano dane z amerykańskiego programu 
+SEER (Surveillance, Epidemiology, and End Results Program), polskiego Krajowego Rejestru 
+Nowotworów (KRN) oraz badań epidemiologicznych prowadzonych przez Polską Grupę ds. Leczenia 
+Białaczek u Dorosłych (PALG). Warto zaznaczyć, że dane KRN nie uwzględniają podziału ostrych 
+i przewlekłych białaczek, co pozwala jedynie na przedstawienie ogólnych danych dotyczących białaczki 
+szpikowej (ICD-10: C92). 
+2.2.1. Dane światowe 
+CHOROBOWOŚĆ 
+Według dostępnych szacunków ostre białaczki odpowiadają za około 40% wszystkich zachorowań 
+na białaczki u dorosłych, a AML stanowi 70–80% w grupie białaczek ostrych [1, 4]. Według danych 
+zgormadzonych w ramach programu SEER, w 2022 r. w Stanach Zjednoczonych zarejestrowanych było 
+79 317 osób chorujących na AML [5]. 
+W populacji chorych na AML, średnia częstość występowania mutacji IDH1 określona na podstawie 
+badań przeprowadzonych w Europie wynosi 8,39% [6].  
+ZAPADALNOŚĆ 
+Dane pochodzące z programu SEER wskazują, że w latach 2018–2022 standaryzowany względem 
+wieku współczynnik zapadalności na AML w populacji ogólnej USA wynosił 4,3 na 100 tys., 
+co klasyfikuje tę chorobę jako rzadką (zapadalność <5 na 100 000). Ponad 60% zachorowań na AML 
+dotyczy osób powyżej 65 r.ż., a mediana wieku w chwili rozpoznania wynosi 69 lat (Wykres 1) [5]. Dane 
+SEER wskazują również na nieco wyższą częstość zachorowań u mężczyzn niż u kobiet. W 2022 r. 
+standaryzowane wiekiem współczynniki zapadalności wynosiły odpowiednio 5,1 na 100 tys. mężczyzn 
+oraz 3,7 na 100 tys. kobiet [5, 7]. W ostatnich latach obserwowany jest wzrost liczby zachorowań 
+na AML, co wiąże się prawdopodobnie ze starzeniem się populacji. Szacuje się, że liczba nowych 
+zachorowań na AML w 2025 r. w USA wyniosła 22 010 osób, co stanowi 1,1% wszystkich nowych 
+przypadków zachorowań na nowotwory [5]. 
+
+

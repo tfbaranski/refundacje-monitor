@@ -1,0 +1,100 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9497-33-2026-zlc",
+ "pola": {
+  "produkt": "Ramizek Plus, Ramiprilum + Bisoprololi fumaras, kaps. twarde, 2,5 + 1,25 mg, 30 szt., GTIN: 05900411008815",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.115.2026.5.DGO; 23.02.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "16.04.2026r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 33/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/033/AW/033_AW_OTAP.4130.5.2026_Ramizek_Plus_2,5_1,25_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "9efcfd5bcd6ddfe09f1aa2730507088abedcd209253e68e0b3d57cdfa9211a2c",
+   "rozmiar": 1624678,
+   "tekst": "teksty/aotmit/2026/033/AW_9efcfd5bcd.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 33/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/033/AW/033_AW_OTAP.4130.5.2026_Ramizek_Plus_2,5_1,25_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "5866ba56ac53e5baa9e33c6cb7f569748ffb7a3997a4557116b4817e91c52ef4",
+   "rozmiar": 1812686
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 33/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/033/AW/033_AW_OTAP.4130.5.2026_Ramizek_Plus_2,5_1,25_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "8705bc2d70bff35593f8e96be6111e04f0279e563c6b40b90dde3397362dceae",
+   "rozmiar": 1063053
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 33/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/033/AW/033_AW_OTAP.4130.5.2026_Ramizek_Plus_2,5_1,25_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "70142db5f3aab58093b1e5a980e0ce7053cf58da79ff01bacfafbed4b804edc9",
+   "rozmiar": 982140
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 33/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/033/AW/033_AW_OTAP.4130.5.2026_Ramizek_Plus_2,5_1,25_ODP.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "cc6c7fe30a1d7952c10644b4aa51b03b794301e91da9176993a95a78657759b4",
+   "rozmiar": 178318
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 33/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/033/AWA/033_OTAP.4130.5.2026_Ramizek_Plus_2,5+1,25_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "9152247bf4019b04499b9a7ee1050c073db2543b4b065282f0442d435efdb51f",
+   "rozmiar": 661965,
+   "tekst": "teksty/aotmit/2026/033/AWA_9152247bf4.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 33/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/033/UW/033_formularz_uwag_OTAP.4130.5.2026_Ramizek_Plus_2,5+1,25.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "42e73e5aacbbd4e31c54798236894193c6abc7e89ae60b7cd5e8b3f003cff98f",
+   "rozmiar": 44115
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 54/2026 do zlecenia: 33/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/033/SRP/260421.124.54%20Ramizek%20Plus%20choroba%20wieńcowa%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "f366a44a0033ee768e138115601eeb1dcb0a59b673ba70327ea305f3a4a3e348",
+   "rozmiar": 394380,
+   "tekst": "teksty/aotmit/2026/033/SRP_f366a44a00.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 58/2026 do zlecenia 33/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/033/REK/2026%2004%2023%20Rekomendacja%2058_2026%20Ramizek%20Plus%20Biuletyn_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "e7873f2b6a527c5236ce33160a82b17109c933b1260bd504a787bafdf3010694",
+   "rozmiar": 521112,
+   "tekst": "teksty/aotmit/2026/033/REK_e7873f2b6a.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-02-26 16:35:20",
+ "poprawiono": "2026-04-27 15:07:20",
+ "data_wplyniecia": "2026-02-23",
+ "nr": "33/2026",
+ "lp": 33,
+ "rok": 2026,
+ "produkt_lista": "Ramizek Plus, Ramiprilum + Bisoprololi fumaras, kaps. twarde, 2,5 + 1,25 mg, 30 szt., GTIN: 05900411008815",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

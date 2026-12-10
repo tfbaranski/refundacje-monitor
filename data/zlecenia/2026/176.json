@@ -1,0 +1,32 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9827-176-2026-zlc",
+ "pola": {
+  "produkt": "Zastosowanie produktów leczniczych z grupy limitowej 258.0 Doustne leki przeciwcukrzycowe – inhibitory DPP-4",
+  "wskazanie": "cukrzyca typu 2 u dorosłych w przypadkach innych niż wskazane w ChPL",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4504.255.2026.3.EB; 12.08.2026",
+  "dotyczy": "Przygotowania materiałów analitycznych"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/176/RPT/DRTM.415.6.2026%20off-label%20258.0%20gliptyny%20Biuletyn.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "6eb44e5b6f234adf404134c51b3493806d33c2873ee554fa71035ae59a4e579a",
+   "rozmiar": 1518873,
+   "tekst": "teksty/aotmit/2026/176/RPT_6eb44e5b6f.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-09-04 17:04:23",
+ "poprawiono": "2026-10-29 16:05:51",
+ "data_wplyniecia": "2026-08-12",
+ "nr": "176/2026",
+ "lp": 176,
+ "rok": 2026,
+ "produkt_lista": "Zastosowanie produktów leczniczych z grupy limitowej 258.0 Doustne leki przeciwcukrzycowe – inhibitory DPP-4",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

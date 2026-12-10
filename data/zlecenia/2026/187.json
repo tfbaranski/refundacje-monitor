@@ -1,0 +1,50 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9852-187-2026-zlc",
+ "pola": {
+  "produkt": "Raxone, Idebenonum, tabletki powlekane 150 mg",
+  "wskazanie": "dziedziczna neuropatia nerwów wzrokowych Lebera w populacji pacjentów pediatrycznych",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.1873.2026.2.KSz; 18.09.2026",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/187/RPT/OTOW.414.8.2026_Raxone.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "9bac73ba9fd023ebf3b98670555a81b970f3ac18cc48ae089765967b029d3864",
+   "rozmiar": 784352,
+   "tekst": "teksty/aotmit/2026/187/RPT_9bac73ba9f.txt"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 179/2026 do zlecenia: 187/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/187/SRP/261116.326.179%20Raxone%20pediatria%20artykuł%2039%20zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "0d2732429510fe534ddf6d68f74153bae26978641e37b9c7c1c0ac7d3104a0ea",
+   "rozmiar": 380248,
+   "tekst": "teksty/aotmit/2026/187/SRP_0d27324295.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 186/2026 do zlecenia MZ 187/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/187/REK/Rekomendacja%20nr%20186_2026%20do%20zlecenia%20MZ%20nr%20187_2026_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "cc09913edd9b44b71e87a7bfdb29640e976f7a171d614e8276bcd45be3fa0d29",
+   "rozmiar": 678782,
+   "tekst": "teksty/aotmit/2026/187/REK_cc09913edd.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-09-28 15:42:57",
+ "poprawiono": "2026-11-26 12:05:53",
+ "data_wplyniecia": "2026-09-18",
+ "nr": "187/2026",
+ "lp": 187,
+ "rok": 2026,
+ "produkt_lista": "Raxone, Idebenonum, tabletki powlekane 150 mg",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

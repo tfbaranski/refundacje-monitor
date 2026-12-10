@@ -1,0 +1,106 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9795-161-2026-zlc",
+ "pola": {
+  "produkt": "Dawnzera, donidalorsen, roztwór do wstrzykiwań we wstrzykiwaczu, 80 mg, 1 wstrzykiwacz, GTIN: 05038256003587",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.512.2026.16.KKL; 24.07.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "23.10.2026r. Ekspert zgłosił uwagi do zasad zmiany terapii w programie lekowym, wskazując na niespójność pomiędzy kryteriami zakończenia leczenia a wymogiem potwierdzenia nieskuteczności podczas dwóch kolejnych wizyt monitorujących. Zwrócono również uwagę na zasadność zachowania możliwości zmiany leczenia ze wskazań klinicznych, w tym u pacjentów osiągających częściową odpowiedź na terapię, u których nadal występują napady istotnie wpływające na funkcjonowanie lub zagrażające życiu. Uwaga nie wpływa na wnioskowanie z AWA. Ekspert podkreślił zasadność poszerzenia dostępnych opcji długoterminowej profilaktyki HAE w ramach programu lekowego B.122., wskazując na potencjalne korzyści kliniczne i poprawę jakości życia pacjentów. Uwaga nie wpływa na wnioskowanie z AWA. Ekspert zgłosił uwagę do kryteriów kwalifikacji do programu lekowego, wskazując na niezasadność wyłączenia z programu pacjentów uprzednio leczonych w ramach badań klinicznych, którzy przed rozpoczęciem takiego leczenia spełniali kryteria kwalifikacji do programu lekowego i uzyskali korzyść z terapii. Zdaniem eksperta takie ograniczenie może prowadzić do nierównego traktowania pacjentów o porównywalnych potrzebach zdrowotnych i ograniczać możliwość kontynuacji skutecznego leczenia. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga 1 dotyczy wskazanego w AWA ograniczenia badania OASIS-HAE związanego z krótkim okresem randomizowanego porównania donidalorsenu z placebo. Wskazano, że dostępne dane długoterminowe oraz względy etyczne przemawiają za uznaniem 25-tygodniowej fazy randomizowanej za wystarczającą do oceny skuteczności leczenia. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga 2 dotyczy nieuwzględnienia w analizie podstawowej danych dotyczących użyteczności stanów zdrowia z publikacji O’Connor 2025. Przegląd użyteczności stanów zdrowia przeprowadzono w czerwcu 2024 r. i zaktualizowano 22 kwietnia 2025 r., natomiast publikacja O’Connor 2025 ukazała się 28 lipca 2025 r., dlatego nie została odnaleziona w procesie wyszukiwania. Wnioskodawca przeprowadził scenariusz analizy wrażliwości z wykorzystaniem wskazanych wartości użyteczności, a otrzymane wyniki nie zmieniły wniosków z analizy podstawowej ani oszacowanych cen progowych. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga 3 dotyczy zasad zmiany terapii w programie lekowym. Uwaga nie wpływa na wnioskowanie z AWA. Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 161/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/161/AW/161_AW_OTLI.4313.4.2026_Dawnzera_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "de37835fb4612bd3d6b4a808324af023d1f27d30b28e801c8309270210629321",
+   "rozmiar": 3618333,
+   "tekst": "teksty/aotmit/2026/161/AW_de37835fb4.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 161/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/161/AW/161_AW_OTLI.4313.4.2026_Dawnzera_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "64e776863ec7833fe1bb127adc168e70edd700f5acd607f88ea96a5496b0a59f",
+   "rozmiar": 9503109
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 161/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/161/AW/161_AW_OTLI.4313.4.2026_Dawnzera_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "1574514369a367bb32e4b44709127ef74a6d8465d9724fd68b36178f1370af17",
+   "rozmiar": 5283900
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 161/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/161/AW/161_AW_OTLI.4313.4.2026_Dawnzera_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "96369ec9d774f4b6bbba2201f38d189d9fcea7d2b0d2310a66c99492181c27ee",
+   "rozmiar": 3209574
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 161/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/161/AW/161_AW_OTLI.4131.4.2026_Dawnzera_odp_wym_min.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "59cd40b0496eb60fae9b403596e1fbfb609dfe5ed529f22ba7d3c2a977af695a",
+   "rozmiar": 880234
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 161/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/161/AWA/161_AW_OTLI.4131.4.2026_Dawnzera%20_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "bceeb4e6ce97ef8b754f796ff3836021a936dfc0e9e541df5b4fffcf72924133",
+   "rozmiar": 1098971,
+   "tekst": "teksty/aotmit/2026/161/AWA_bceeb4e6ce.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej do zlecenia 161/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/161/UW/161_UW_FORM_OTLI.4131.4.2026_Dawnzera.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "c58c6789a9ef7055dbdde7efc3770f15b7d2d4fadae90866df3686fb0d9b3448",
+   "rozmiar": 42235
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 158/2026 do zlecenia: 161/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/161/SRP/261026.300.158%20Dawnzera%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "585d77b8c0698565c7da6098a1438f7a242dd28ca4a79530ef39ad67f4236ed9",
+   "rozmiar": 493711,
+   "tekst": "teksty/aotmit/2026/161/SRP_585d77b8c0.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 164/2026 do zlecenia 161/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/161/REK/2026%2010%2029%20Rekomendacja%20164_2026%20Dawnzera%20Biuletyn_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "92c9e2b938c76e26f06a504a8d46eb5e90924e5351ba8afac39114f3eae28fd3",
+   "rozmiar": 683115,
+   "tekst": "teksty/aotmit/2026/161/REK_92c9e2b938.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "LP",
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Dawnzera (donidalorsen) w ramach programu lekowego B.122. „Leczenie zapobiegawcze chorych z nawracającymi napadami dziedzicznego obrzęku naczynioruchowego o ciężkim przebiegu (ICD-10: D84.1)”",
+ "awa_nr": "OTLI.4131.4.2026",
+ "utworzono": "2026-07-30 08:24:54",
+ "poprawiono": "2026-11-02 23:39:58",
+ "data_wplyniecia": "2026-07-24",
+ "nr": "161/2026",
+ "lp": 161,
+ "rok": 2026,
+ "produkt_lista": "Dawnzera, donidalorsen, roztwór do wstrzykiwań we wstrzykiwaczu, 80 mg, 1 wstrzykiwacz, GTIN: 05038256003587",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

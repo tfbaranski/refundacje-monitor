@@ -1,0 +1,31 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9758-144-2026-zlc",
+ "pola": {
+  "produkt": "Zastosowanie leków zawierających w składzie cenobamat",
+  "podstawa": "art. 40 ust. 1 ust. ref.",
+  "znak": "PLR2.4506.16.2025.3.JW; 13.07.2026",
+  "dotyczy": "Przygotowania opinii Rady Przejrzystości"
+ },
+ "dokumenty": [
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 115/2026 do zlecenia: 144/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/144/ORP/260810.230.115%20cenobamat%20artykuł%2040%20zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "9d26e20a63ba0c6997d7425c5af70eaec0dcbbddcbe15815372bcdd9589fce3d",
+   "rozmiar": 371931,
+   "tekst": "teksty/aotmit/2026/144/ORP_9d26e20a63.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-07-16 13:19:46",
+ "poprawiono": "2026-08-18 15:29:08",
+ "data_wplyniecia": "2026-07-13",
+ "nr": "144/2026",
+ "lp": 144,
+ "rok": 2026,
+ "produkt_lista": "Zastosowanie leków zawierających w składzie cenobamat",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

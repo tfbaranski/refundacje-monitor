@@ -1,0 +1,67 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9631-87-2026-zlc",
+ "pola": {
+  "produkt": "Porada edukacyjno-dietetyczna dla pacjentów z cukrzycą i otyłością, porada edukacyjna dotycząca insulinoterapii i technologii monitorowania glikemii",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "ASG.72.3.2026.AJ; 28.04.2026",
+  "dotyczy": "Przygotowania rekomendacji w sprawie zakwalifikowania świadczeń"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/087/RPT/Raport_analityczny.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "69efa98f3f7797827b929cb6218f0e81e2c9cf95c81ae2047d2dfa4097943416",
+   "rozmiar": 1073545,
+   "tekst": "teksty/aotmit/2026/087/RPT_69efa98f3f.txt"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 92/2026 do zlecenia: 87/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/087/SRP/260720.193.92%20Porada%20edukacyjna%20cukrzyca%20i%20otyłość%20artykuł%2031c%20zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "298a81535a297af8dd62aee29a5e0a7294b82bad2b6906b4fc12a9a21ab7a213",
+   "rozmiar": 399440,
+   "tekst": "teksty/aotmit/2026/087/SRP_298a81535a.txt"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 93/2026 do zlecenia: 87/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/087/SRP/260720.194.93%20Porada%20edukacyjna%20insulinoterapia%20artykuł%2031c%20zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "c015e3fe17edceb1c7c75a272cf5b8cd000114615fc80c9b79ffba709d5bd3c6",
+   "rozmiar": 397357,
+   "tekst": "teksty/aotmit/2026/087/SRP_c015e3fe17.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 98/2026 do zlecenia MZ nr 87/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/087/REK/Rekomendacja%2098%202026%20Porada%20edukacyjno-dietetyczna%20dla%20pacjentów%20z%20cukrzycą%20i%20otyłością.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "87866161941cfbb0cca25af56081d4bccbacb147f35a7642e7e2985193fc2d67",
+   "rozmiar": 684000,
+   "tekst": "teksty/aotmit/2026/087/REK_8786616194.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 99/2026 do zlecenia MZ nr 87/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/087/REK/Rekomendacja%2099%202026%20Porada%20edukacyjna%20dotycząca%20insulinoterapii%20i%20technologii%20monitorowania%20glikemii.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "9fd8a336f55a76717e9e0d0cd19de18eb868120e58ada950d89f360066fa6148",
+   "rozmiar": 669099,
+   "tekst": "teksty/aotmit/2026/087/REK_9fd8a336f5.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-05-27 10:15:08",
+ "poprawiono": "2026-07-29 17:31:16",
+ "data_wplyniecia": "2026-04-28",
+ "nr": "87/2026",
+ "lp": 87,
+ "rok": 2026,
+ "produkt_lista": "Porada edukacyjno-dietetyczna dla pacjentów z cukrzycą i otyłością, porada edukacyjna dotycząca insulinoterapii i technologii monitorowania glikemii",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

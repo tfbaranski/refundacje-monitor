@@ -1,0 +1,101 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9464-20-2026-zlc",
+ "pola": {
+  "produkt": "Influvac, Szczepionka przeciw grypie (antygen powierzchniowy), inaktywowana, Zawiesina do wstrzykiwań w ampułko-strzykawce, 1 dawka (0,5 ml), 1 amp.-strzyk., GTIN: 05901797711283",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1978.2025.7.RBO; 26.01.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "24.04.2026r. BIP – 020/2025, analiza OTOW.4130.5.2026 Wniosek o objęcie refundacją leku Influvac, Szczepionka przeciw grypie (antygen powierzchniowy), inaktywowana, Zawiesina do wstrzykiwań w ampułko-strzykawce, 1 dawka (0,5 ml), 1 amp.-strzyk., GTIN: 05901797711283 we wskazaniu: Profilaktyka grypy, zwłaszcza u osób o zwiększonym ryzyku wystąpienia powikłań pogrypowych. Influvac jest wskazany dla osób dorosłych i dzieci od ukończenia 6 miesiąca życia. Krzysztof Neumann - Viatris Healthcare Sp. z o.o. Uwaga 1 Uwaga uzasadniająca nieuwzględnienie jako komparatora szczepionki Efluelda Tetra. Komentarz Agencji: Z danych Centrum e-Zdrowia wynika, że pacjenci w wieku powyżej 60 lat preferują szczepionki w standardowej dawce (prawdopodobnie ze względu na niższą cenę), stąd preparat Efluelda Tetra mógłby być zastępowany w tej grupie wiekowej przez Influvac. Reasumując wybór komparatorów można uznać za poprawne, ale niekompletny, ponieważ pominięcie szczepionek wysokodawkowych nie oddaje w pełni sytuacji na rynku szczepionek przeciw grypie w Polsce. Agencja podtrzymuje swoje stanowisko. Brak wpływu na zmianę wnioskowania z AWA. Uwaga 2 Uwaga dotycząca braku oceny skuteczności praktycznej Influvacu. Wnioskodawca zamieścił jedynie wyniki dla szczepionek czterowalentnych, natomiast Influvac jest szczepionką trójwalentną, stąd Agencja odstąpił od zamieszczania tych wyników w AWA. Agencja podtrzymuje swoje stanowisko. Brak wpływu na zmianę wnioskowania z AWA. Uwaga 3 Uwaga dotyczy nieuwzględnienia w analizie ekonomicznej Wnioskodawcy szczepionki trójwalentnej Vaxigrip ze względu na brak danych dotyczących ceny. Wnioskodawca powtórzył uzasadnienie przedstawione w analizie. Brak wpływu na wnioskowania z AWA. Uwaga 4 Uwaga dotyczy do wskazania Agencji, iż nie analizowano alternatywnego scenariusza dot. alternatywnego udziału w rynku preparatów szczepionek. Agencja podtrzymuje swoje stanowisko, że wskazane zagadnienie, stanowi ograniczenie analizy. Brak wpływu na wnioskowania z AWA. Uwaga 5 Uwaga dotyczy wskazanego ograniczenia dot. założeń poziomu wyszczepienia populacji. Agencja podtrzymuje swoje stanowisko, że wskazane zagadnienie, stanowi ograniczenie analizy. Brak wpływu na wnioskowania z AWA. Uwaga 6 Uwaga uzasadniająca odstąpienie od implementacji w analizie podawania 2 dawek szczepionki u dzieci poniżej 9 rż. Agencja podtrzymuje swoje stanowisko, iż należy uwzględnić ww. schemat dawkowania w obliczeniach w BIA. Brak wpływu na zmianę wnioskowania z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego i analiza kliniczna do zlecenia 20/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/020/AW/020_AW_OTOW.4130.5.2026_Influvac_APD_AK.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "8a0193281bf0ccf273325b781e51ee14e55c1f84e245b35334adb695e9b7d01a",
+   "rozmiar": 12067640,
+   "tekst": "teksty/aotmit/2026/020/AW_8a0193281b.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 20/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/020/AW/020_AW_OTOW.4130.5.2026_Influvac_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "c7c087c9656972b15256b6c3dc3a72a7573a0ad23978a362daeb253a84132752",
+   "rozmiar": 3477301
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 20/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/020/AW/020_AW_OTOW.4130.5.2026_Influvac_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "1661c528134bdeb9e60caa81c62f169268609e5bbf97af883c6101fffa4d4e22",
+   "rozmiar": 2426739
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 20/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/020/AW/.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 20/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/020/AW/020_AW_OTOW.4130.5.2026_Influvac_UZUP.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "b4a1f7c68cba98edc15d9bca5485955dd79b999d196b04ed2262adc0573ba4ed",
+   "rozmiar": 250523
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 20/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/020/AWA/020_OTOW.4130.5.2026_Influvac_AWA_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "537d753e06d0c6eb89715c0c5a68c1817fd85dae350abd75e239315d8290ea13",
+   "rozmiar": 940355,
+   "tekst": "teksty/aotmit/2026/020/AWA_537d753e06.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 20/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/020/UW/020%20uwagi%20do%20analizy%20OTOW.4130.5.2026%20Influvac.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "d917318a530256801a90d84afd402f79e0d4bf67a252b9c959d6012ffd97fc69",
+   "rozmiar": 44477
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 56/2026 do zlecenia: 20/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/020/SRP/260427.130.56%20Influvac%20grypa%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "f6d345982ec466237b05e5674180ed07faafb8ace1e708afc0ebd64d874e12a9",
+   "rozmiar": 424047,
+   "tekst": "teksty/aotmit/2026/020/SRP_f6d345982e.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 62/2026 Prezesa AOTMiT do zlecenia 20/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/020/REK/Rekomendacja%20nr%2062_2026%20do%20zlecenia%20MZ%20nr%2020_2026_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "1ae30883b7220bc7926877dd9ee4fe94c0fcd0ab28ade4c7c6aaf5de5e4fd0aa",
+   "rozmiar": 464846,
+   "tekst": "teksty/aotmit/2026/020/REK_1ae30883b7.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "LP",
+  "1"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Influvac, Szczepionka przeciw grypie (antygen powierzchniowy), inaktywowana, Zawiesina do wstrzykiwań w ampułko-strzykawce, 1 dawka (0,5 ml), 1 amp.-strzyk., GTIN: 05901797711283 we wskazaniu: Profilaktyka grypy, zwłaszcza u osób o zwiększonym ryzyku wystąpienia powikłań pogrypowych. Influvac jest wskazany dla osób dorosłych i dzieci od ukończenia 6 miesiąca życia.",
+ "awa_nr": "BIP – 020/2025, analiza OTOW.4130.5.2026",
+ "utworzono": "2026-02-10 15:35:37",
+ "poprawiono": "2026-05-08 17:16:47",
+ "data_wplyniecia": "2026-01-26",
+ "nr": "20/2026",
+ "lp": 20,
+ "rok": 2026,
+ "produkt_lista": "Influvac, Szczepionka przeciw grypie (antygen powierzchniowy), inaktywowana, Zawiesina do wstrzykiwań w ampułko-strzykawce, 1 dawka (0,5 ml), 1 amp.-strzyk., GTIN: 05901797711283",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

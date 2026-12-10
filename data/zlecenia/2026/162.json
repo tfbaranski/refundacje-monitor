@@ -1,0 +1,49 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9797-162-2026-zlc",
+ "pola": {
+  "produkt": "Porada infekcyjna pielęgniarki",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "DLG.740.24.2026.OK; 20.07.2026",
+  "dotyczy": "Przygotowania rekomendacji Prezesa Agencji"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/162/RPT/Raport.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "0ddda17d1e643eef72535e618c92541855a4feb546fe6de981fb52af09676c4d",
+   "rozmiar": 1424557,
+   "tekst": "teksty/aotmit/2026/162/RPT_0ddda17d1e.txt"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 124/2026 do zlecenia: 162/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/162/SRP/260831.250.124%20Porada%20infekcyjna%20artykuł%2031c%20zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "ceedf1bf3c5c764865f4e80ca86cefb02a1ed8754a58a0beb38f9175c17dab78",
+   "rozmiar": 417012,
+   "tekst": "teksty/aotmit/2026/162/SRP_ceedf1bf3c.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 130/2026 do zlecenia MZ nr 162/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/162/REK/Rekomendacja%20130%202026%20Porada%20infekcyjna%20pielęgniarki.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "3045e9f09ffb9893f17689e4b35d5e206bd6cfa3ae5dea9bcec01c015d5e4067",
+   "rozmiar": 653623,
+   "tekst": "teksty/aotmit/2026/162/REK_3045e9f09f.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-07-30 11:27:56",
+ "poprawiono": "2026-09-09 09:28:24",
+ "data_wplyniecia": "2026-07-20",
+ "nr": "162/2026",
+ "lp": 162,
+ "rok": 2026,
+ "produkt_lista": "Porada infekcyjna pielęgniarki",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

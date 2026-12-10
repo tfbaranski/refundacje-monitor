@@ -1,0 +1,104 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9836-178-2026-zlc",
+ "pola": {
+  "produkt": "Imfinzi, Durvalumabum, Koncentrat do sporządzania roztworu do infuzji, 50 mg/ml, 1 fiol., GTIN: 05000456031493",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.720.2026.20.DWI; 04.09.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "29.10.2026r. Uwaga rozpatrzona. Uwaga 1: Uwaga dotyczy uwzględnienia dostępu do nowoczesnego leczenia pacjentów na wcześniejszym, operacyjnym etapie raka żołądka, gdy możliwe jest jeszcze leczenie, którego celem jest wyleczenie. Uwaga rozpatrzona. Uwaga 1: Uwaga dotyczy uwzględnienia najnowszych rekomendacji zastosowania immunoterapii w ocenie wartości klinicznej terapii i jej miejsca w praktyce klinicznej. Uwaga nie wpływa na wnioskowanie."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 178/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/178/AW/178_AW_OTAD.4131.26.2026_Imfinzi_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "d5879f2166dcd2ddbce0c832ce3b2e7e1e05848570a8e7a24cd2e10db7c2f153",
+   "rozmiar": 1715758,
+   "tekst": "teksty/aotmit/2026/178/AW_d5879f2166.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 178/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/178/AW/178_AW_OTAD.4131.26.2026_Imfinzi_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "71863fb28c62febe857ba41333478c5eef4a5df8b296d47f63395baa72cdfd18",
+   "rozmiar": 18155882
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 178/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/178/AW/178_AW_OTAD.4131.26.2026_Imfinzi_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "b992370a31b26b3f406420adc50ddb621bc7370693ca501a2042b957e19bfc55",
+   "rozmiar": 28335824
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 178/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/178/AW/178_AW_OTAD.4131.26.2026_Imfinzi_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "20eacebea2cedf87feb39fa22f14f3de33f7bd21496c57b5973912fefacebee6",
+   "rozmiar": 17282740
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 178/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/178/AW/178_AW_OTAD.4131.26.2026_Imfinzi_odpowiedz.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "3f110b2416587a9b398e28d392b0f157f8d41a66f500f110e49361f547ed4a91",
+   "rozmiar": 2645215
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 178/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/178/AWA/178_AWA_OTAD.4131.26.2026%20Imfinzi%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "21437c4dc92be184debab9b62758e6eed0ba70a2aa0ad5f9319973527183338e",
+   "rozmiar": 935705,
+   "tekst": "teksty/aotmit/2026/178/AWA_21437c4dc9.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej do zlecenia 178/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/178/UW/178_UW_FORM_%20OTAD.4131.26.2026_Imfinzi.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "7ea654d32cf11363a2b5012437e9e671424d5f367794596b796dbc853d21fa6a",
+   "rozmiar": 44595
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 175/2026 do zlecenia: 178/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/178/SRP/261102.319.175%20Imfinzi%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "ee82525ee006b0d717ba3b1b61c62762ba5b10a761f3735965c528ba22151c0b",
+   "rozmiar": 532379,
+   "tekst": "teksty/aotmit/2026/178/SRP_ee82525ee0.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 181/2026 do zlecenia 178/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/178/REK/2026%2011%2006%20Rekomendacja%20181_2026%20Infinzi%20Biuletyn_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "a226102b9f258736398bfd721c1baf8568d549a66ed59ccf17269c439b6daa9c",
+   "rozmiar": 603164,
+   "tekst": "teksty/aotmit/2026/178/REK_a226102b9f.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "LP",
+  "1",
+  "2"
+ ],
+ "awa_tytul": "OTAD.4131.26.2026 Wniosek o objęcie refundacją i ustalenie urzędowej ceny zbytu produktu leczniczego Imfinzi (durwalumab), koncentrat do sporządzania roztworu do infuzji, 50 mg/ml, 1 fiol., GTIN: 05000456031493, w ramach programu lekowego: B.58. „Leczenie chorych na raka przełyku, połączenia żołądkowo-przełykowego i żołądka (ICD-10: C15-C16)”.",
+ "awa_nr": "OTAD.4131.26.2026",
+ "utworzono": "2026-09-09 15:54:18",
+ "poprawiono": "2026-11-16 09:32:17",
+ "data_wplyniecia": "2026-09-04",
+ "nr": "178/2026",
+ "lp": 178,
+ "rok": 2026,
+ "produkt_lista": "Imfinzi, Durvalumabum, Koncentrat do sporządzania roztworu do infuzji, 50 mg/ml, 1 fiol., GTIN: 05000456031493",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

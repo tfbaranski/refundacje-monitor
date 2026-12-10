@@ -1,0 +1,111 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9433-13-2026-zlc",
+ "pola": {
+  "produkt": "VORAXAZE, Glucarpidasum, Proszek do sporządzania roztworu do wstrzykiwań, 1000 jednostek, 1 szt., GTIN: 05060311320223",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1834.2025.24.ZLE; 09.01.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "30.04.2026r. BIP – 13/2026 analiza DOWM.4131.4.2026 prof. dr hab. n. med. Jan Styczyński Konsultant Krajowy w dziedzinie onkologii i hematologii dziecięcej Uwagi 1 i 2 Uwagi odnoszą się do kategorii dostępności refundacyjnej wnioskowanej technologii. Ekspert wskazał, że obecnie uważa, że program lekowy wydaje się najbardziej adekwatnym rozwiązaniem dla glukarpidazy. Uwagi nie wpływają na wnioskowanie z analizy. Marcin Stopa SERB SAS Uwagi 1, 2 i 3 Odniesiono się do uwag analityków Agencji do programu lekowego i zaproponowano modyfikacje zapisów programu lekowego. Uwagi 4, 5 i 6 Uwagi stanowią komentarz i dodatkowe wyjaśnienia do wskazanych przez analityków Agencji ograniczeń badań włączonych do analizy klinicznej. Uwagi nie wpływają na wnioskowanie z analizy. Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 13/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/013/AW/13_Voraxaze_DOWM.4131.4.2026_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "0bf3ffdbb6debb3b9c6dff09447112e9bda2dbd5cd7e8044dd00bd9afcb4474e",
+   "rozmiar": 1201873,
+   "tekst": "teksty/aotmit/2026/013/AW_0bf3ffdbb6.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wykonalności programu lekowego do zlecenia 13/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/013/AW/13_Voraxaze_DOWM.4131.4.2026_%20analiza%20wykonalności%20programu%20lekowego_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "3570b7c8ea6ae4c3f0a53796ec99d9c4786ff21cd4b52bb9c49573fec1215e52",
+   "rozmiar": 471996
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 13/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/013/AW/13_Voraxaze_DOWM.4131.4.2026_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "ef25415347e541cf8fa4a5317295b9968d110de5e4c854489bdbed71c826cd22",
+   "rozmiar": 3783417
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 13/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/013/AW/13_Voraxaze_DOWM.4131.4.2026_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "4136b7ac3b673123d82caf2e41b2519cd147fd8764485dfd169b25f245ccf627",
+   "rozmiar": 3751530
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 13/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/013/AW/13_Voraxaze_DOWM.4131.4.2026_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "71a277121cd7a6f79b6913a085dc125f3f418a7fed1df11b884da42a7ae730d9",
+   "rozmiar": 1192597
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 13/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/013/AW/13_Voraxaze_DOWM.4131.4.2026_odp_wym_min.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "5d4aa37b53b6d8ba6fe2db7f252de75d163da1b677b4ebe9fd8f35f8b2ccca9b",
+   "rozmiar": 221002
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 13/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/013/AWA/13_Voraxaze_DOWM.4131.4.2026_AWA_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "ba044d0934cac42da9e009eed15c29e2ed0ebc8f1660b5e8d38c2a3e615ae62a",
+   "rozmiar": 1053113,
+   "tekst": "teksty/aotmit/2026/013/AWA_ba044d0934.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 13/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/013/UW/13%20formularz%20uwag%20DOWM.4131.4.2026%20Voraxaze.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "3ef1f78a48cb836e72f52a9a76117d2d6289362e3de502b0fcf90c5b7e3bd772",
+   "rozmiar": 44552
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 60/2026 do zlecenia: 13/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/013/SRP/260504.136.60%20Voraxaze%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "6fc000ed2c991af24c199a689817306523b8e6ced646a76f97543bc3e47ce89e",
+   "rozmiar": 498387,
+   "tekst": "teksty/aotmit/2026/013/SRP_6fc000ed2c.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 65/2026 do zlecenia MZ nr 13/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/013/REK/Rekomendacja%20nr%2065_2026%20do%20zlecenia%20MZ%20nr%2013_2026_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "36aebcaf114323744586ecf0870ced765223b378c567b8058ac1ffe85b6d0043",
+   "rozmiar": 516327,
+   "tekst": "teksty/aotmit/2026/013/REK_36aebcaf11.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "prof. dr hab. n. med. Jan Styczyński Konsultant Krajowy w dziedzinie onkologii i hematologii dziecięcej",
+  "Marcin Stopa SERB SAS"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Voraxaze (glukarpidaza) w ramach nowego programu lekowego „Eliminacja toksycznego stężenia metotreksatu w osoczu u dorosłych i dzieci (ICD-10: T45.1)”.",
+ "awa_nr": "BIP – 13/2026 analiza DOWM.4131.4.2026",
+ "utworzono": "2026-01-16 13:34:00",
+ "poprawiono": "2026-05-06 17:45:58",
+ "data_wplyniecia": "2026-01-09",
+ "nr": "13/2026",
+ "lp": 13,
+ "rok": 2026,
+ "produkt_lista": "VORAXAZE, Glucarpidasum, Proszek do sporządzania roztworu do wstrzykiwań, 1000 jednostek, 1 szt., GTIN: 05060311320223",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

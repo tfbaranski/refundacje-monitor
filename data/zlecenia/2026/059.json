@@ -1,0 +1,50 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9572-59-2026-zlc",
+ "pola": {
+  "produkt": "Renastart, proszek",
+  "wskazanie": "przewlekła niewydolność nerek u pacjentów pediatrycznych",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45341.243.2026.1.AB; 15.04.2026",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację środka spożywczego specjalnego przeznaczenia żywieniowego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/059/RPT/Raport_Renastart_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "07a506628e7f2f6cc223d5478a37cfaa0d594702bb350d6035f82d8b8dd264b6",
+   "rozmiar": 1020986,
+   "tekst": "teksty/aotmit/2026/059/RPT_07a506628e.txt"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 79/2026 do zlecenia: 59/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/059/SRP/260615.171.79%20Renastart%20artykuł%2039%20zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "f9d81528099fdc34ee5799401b9c6c81e98ad2902c47778f22cc377417946d76",
+   "rozmiar": 373028,
+   "tekst": "teksty/aotmit/2026/059/SRP_f9d8152809.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 85/2026 do zlecenia MZ nr 59/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/059/REK/Rekomendacja%20nr%2085_2026%20Renastart_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "f89d2656c69e4daa8a8d6fdd80f2cb4757975b243ae22a5845f630f59d3491c1",
+   "rozmiar": 387536,
+   "tekst": "teksty/aotmit/2026/059/REK_f89d2656c6.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-04-21 15:53:50",
+ "poprawiono": "2026-06-19 13:25:12",
+ "data_wplyniecia": "2026-04-15",
+ "nr": "59/2026",
+ "lp": 59,
+ "rok": 2026,
+ "produkt_lista": "Renastart, proszek",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

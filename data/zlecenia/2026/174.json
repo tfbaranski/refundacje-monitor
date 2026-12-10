@@ -1,0 +1,106 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9822-174-2026-zlc",
+ "pola": {
+  "produkt": "Scemblix, Asciminibum, tabl. powl., 20 mg, 60 szt., GTIN: 07613421131616, Scemblix, Asciminibum, tabl. powl., 40 mg, 60 szt., GTIN: 07613421131623",
+  "wskazanie": "wynikające ze złożonego wniosku i treści ustalonego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.866.2026.21.PRU, PLR.4500.867.2026.21.PRU; 28.08.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości,, rekomendacji Prezesa Agencji.",
+  "termin_uwag": "12.11.2026r.",
+  "UW": "Uwaga 1: Dotyczy braku RCTs bezpośrednio porównujących stosowanie asciminibu z refundowanymi komparatorami w II linii leczenia CML-CP. Wnioskodawca podkreśla, że struktura dowodów w zakresie stosowania asciminibu w II leczenia przewlekłej białaczki szpikowej wynika z zaakceptowanej przez regulatorów strategii rozwoju leków sierocych, do których należy także wnioskowany lek, a nie z braku dowodów naukowych (dostępne dane z randomizowanego badania II fazy ASC4MORE, prospektywne ASC2ESCALATE oraz publikacji Sy 2026). Zwrócono także uwagę na wcześniejsze pozytywne stanowiska AOTMiT, w których skuteczności i bezpieczeństwa leku dowodzono na podstawie innych niż RCT źródeł. Analitycy Agencji przyjmują wyjaśnienia wnioskodawcy i podtrzymują stanowisko co do braku porównań bezpośrednich w II linii leczenia. Uwaga 2: Dotyczy interpretacji porównania asciminibu z inhibitorami kinazy tyrozynowej II generacji. Analitycy Agencji przyjmują wyjaśnienia wnioskodawcy. Uwaga 3: Dotyczy okoliczności opisanych w art. 13 ust. 3 Ustawy o refundacji oraz sposobu wyznaczenia i prezentacji cen progowych. Wnioskodawca podtrzymał zaprezentowane w analizach oraz ich uzupełnieniu stanowisko o niezachodzeniu warunków wskazanych w powyższym przepisie. Analitycy Agencji podtrzymują stanowisko przedstawione w analizie weryfikacyjnej. Uwaga 4: Dotyczy oszacowania liczebności populacji docelowej, udziałów rynkowych i obliczeń własnych Agencji w zakresie wpływu na budżet. Analitycy Agencji przyjmują uwagę wnioskodawcy, podtrzymując jednocześnie stanowisko co do metody oszacowań wnioskodawcy przedstawione w analizie weryfikacyjnej. Uwagi ostatecznie nie wpływają na wnioskowanie w AWA. Uwaga Dotyczy wskazania przez analityków Agencji braku randomizowanych badań klinicznych (RCT) dotyczących stosowania asciminibu w II linii leczenia CML-CP jako istotnego ograniczenia przedłożonych analiz oraz wpływu braku ww. badań na zasadność ewentualnej decyzji refundacyjnej. Ekspert przytacza dostępne wyniki randomizowanych badań klinicznych ASC4FIRST (I linia leczenia) i ASCEMBL (III linia leczenia) oraz badań prospektywnych ASC2ESCALATE i ASC4MORE, obejmujących pacjentów stosujących II linię terapii. Według eksperta dane te stanowią przekonywujące uzasadnienie kliniczne dla refundacji asciminibu zarówno w I, jak i II linii leczenia, a brak RCT dla II linii nie jest równoznaczny z brakiem dowodów na skuteczność leku. Wydanie negatywnego stanowiska opartego wyłącznie na powyższym argumencie w opinii eksperta będzie niezgodne z dostępnymi dowodami naukowymi oraz wskazaną w zaleceniach ELN 2025 potrzebą indywidualizacji terapii. Uwaga ostatecznie nie wpływa na wnioskowanie w AWA. Uwagi ogólne , popierające refundację asciminibu we wnioskowanym wskazaniu, podkreślające przewagę leku pod względem bezpieczeństwa i skuteczności terapii oraz znaczenie dostępu do szerokiego wachlarza opcji terapeutycznych, pozwalającego na dopasowanie leczenia do stanu zdrowia i trybu życia pacjenta. Uwagi ostatecznie nie wpływają na wnioskowanie w AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 174/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/174/AW/174_AW_APD_Scemblix%20zaczernione.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "1c7d2f922c7662db171b2ded781812db953a3282793426475ae315371c07fa62",
+   "rozmiar": 12521340,
+   "tekst": "teksty/aotmit/2026/174/AW_1c7d2f922c.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 174/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/174/AW/174_AW_AKL_Scemblix%20zaczernione.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "51a35f7a62ea77b1f3637d2121130c640958a2bfeb83c8af2dd100fb8f6454bb",
+   "rozmiar": 36211728
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 174/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/174/AW/174_AW_AE_Scemblix%20zaczernione.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "72acd4297d708ae86618809c8675d7d1431086972fa703b33dcfa29200887075",
+   "rozmiar": 8113406
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 174/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/174/AW/174_AW_BIA_Scemblix%20zaczernione.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "d3f3b68c70e6cdabf6fb290d5837a90d3107af9ed547d07ed47a95f39704c3a5",
+   "rozmiar": 6373515
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 174/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/174/AW/174_AW_Uzupełnienie_danych_klinicznych_Scemblix%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "82c8713a8408105ee06c92177e453a9213b243d622aa86ef8a5a747b30cbb0bc",
+   "rozmiar": 1359504
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 174/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/174/AW/174_AW_Odpowiedzi_na_minimalne_wymogi_Scemblix%20zaczernione.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "9c3ae4ec00c2276e83fd56d83f1d4b8aef93a1181d382d2cce96129cc2b860bc",
+   "rozmiar": 692238
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 174/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/174/AWA/174_AWA_Scemblix_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "13d1d4df154b746f4d6e0dfa938413772914867588b2b51e232dd8b53d645e22",
+   "rozmiar": 7835852,
+   "tekst": "teksty/aotmit/2026/174/AWA_13d1d4df15.txt"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 177/2026 do zlecenia: 174/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/174/SRP/261116.324.177%20Scemblix%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "176fbc6c0c73901cf35cc081bc3466d0d53883a4ccea410e2e829aea8d1b7917",
+   "rozmiar": 532483,
+   "tekst": "teksty/aotmit/2026/174/SRP_176fbc6c0c.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 184/2026 do zlecenia 174/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/174/REK/Rekomendacja%20184_2026%20Scemblix%20Publikacja_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "8506ec62c643fb39b0d2582927dc771683aeb59157ae00c3c6994a41abb8ad36",
+   "rozmiar": 690767,
+   "tekst": "teksty/aotmit/2026/174/REK_8506ec62c6.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "LP",
+  "1",
+  "2",
+  "3"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Scemblix (asciminib) we wskazaniu: leczenie dorosłych pacjentów z przewlekłą białaczką szpikową z chromosomem Philadelphia w fazie przewlekłej (Ph+ CML-CP) i bez mutacji T315I, kwalifikujących się do leczenia I i II linii, w ramach programu lekowego B.14 „Leczenie chorych na przewlekłą białaczkę szpikową (ICD-10 C92.1)”",
+ "awa_nr": "BIP – 174/2026, analiza nr OTAP.4131.11.2026",
+ "utworzono": "2026-08-31 11:01:43",
+ "poprawiono": "2026-11-25 15:26:04",
+ "data_wplyniecia": "2026-08-28",
+ "nr": "174/2026",
+ "lp": 174,
+ "rok": 2026,
+ "produkt_lista": "Scemblix, Asciminibum, tabl. powl., 20 mg, 60 szt., GTIN: 07613421131616, Scemblix, Asciminibum, tabl. powl., 40 mg, 60 szt., GTIN: 07613421131623",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

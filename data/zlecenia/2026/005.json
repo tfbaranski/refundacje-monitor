@@ -1,0 +1,102 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9439-5-2026-zlc",
+ "pola": {
+  "produkt": "Ayvakyt, Avapritinibum, tabl. powl., 25 mg, 30 szt., GTIN: 08720165565214",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1930.2025.30.PRU",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "23.04.2026r. BIP – 005/2026, analiza nr DOWM.4131.1.2026 Michał Opuchlik Swixx Biopharma Sp. z o.o. Uwagi ogólne odnoszące się do analizy klinicznej w zakresie jakości zidentyfikowanych badań, oceny syntezy wyników oraz dotyczące źródła udziałów w rynku technologii wnioskowanej i BSC w poszczególnych scenariuszach analiz. Analitycy Agencji podtrzymują określone stanowisko. Uwagi nie wpływają na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 5/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/005/AW/Ayvakyt%20(awaprytynib)_APD_1.1_czarne_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "3e285f5283b8262554030fe1da7c8aa15c352d6759d5c96ec5470a89f6df82fa",
+   "rozmiar": 1003018,
+   "tekst": "teksty/aotmit/2026/005/AW_3e285f5283.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 5/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/005/AW/Ayvakyt%20(awaprytynib)_AKL_1.1_czarne_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "ef14929e6c1be402030c9853e5d7af2b0c9a6e5791ec953f4d827fd80697b18c",
+   "rozmiar": 4278851
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 5/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/005/AW/Ayvakyt%20(awaprytynib)_AE_1.1_czarne_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "146a131a4b869983df5cd691f19e321b5e3a092f98d7719a5ad430cd31fba953",
+   "rozmiar": 2338814
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 5/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/005/AW/Ayvakyt%20(awaprytynib)_BIA_1.1_czarne_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "55ba50c3ae74952490b679a023e7faab1bbad6049d504d6a9a7d1c77e623071b",
+   "rozmiar": 963430
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 5/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/005/AW/Odpowiedzi%20na%20Minimalne%20wymagania_Ayvakyt_czarne_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "dbbc9e3e41edcbb83322b42bba934cc337dae6bdac4d9aa009633f9aede9539e",
+   "rozmiar": 122873
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 5/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/005/AWA/Analiza%20Ayvakyt%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "332ad3883bfb198627bc7cf0d4bbae67b268f38337c5ee8408ec66de6cd79006",
+   "rozmiar": 1018130,
+   "tekst": "teksty/aotmit/2026/005/AWA_332ad3883b.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 5/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/005/UW/005_UW_FORM_DOWM.4131.1.2026_Ayvakyt.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "a62fc436d9b8019df0a815f835ac6feb5eb89d001642a07d77cae0245b1d3765",
+   "rozmiar": 44639
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 57/2026 do zlecenia: 5/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/005/SRP/260427.133.57%20Ayvakyt%20mastocytozy%20układowe%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "996acc21197d16fb96913f0a240ba9c6f6dc729e1f4b1c40af9942963791d637",
+   "rozmiar": 465639,
+   "tekst": "teksty/aotmit/2026/005/SRP_996acc2119.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 61/2026 Prezesa AOTMiT do zlecenia 5/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/005/REK/2026%2005%2006%20Rekomendacja%2061_2026%20Ayvakyt%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "cb96b03a34ec0d3eca185bd6019c68f10b89243d0c8f4959c14ea3624c0102dc",
+   "rozmiar": 415912,
+   "tekst": "teksty/aotmit/2026/005/REK_cb96b03a34.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "Michał Opuchlik Swixx Biopharma Sp. z o.o."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Ayvakyt (Avapritinibum) w ramach programu lekowego B.115. „Leczenie chorych na mastocytozy układowe (ICD-10: C96.2, C94.3, D47.0)” we wskazaniu: leczenie chorych na indolentną mastocytozę układową",
+ "awa_nr": "BIP – 005/2026, analiza nr DOWM.4131.1.2026",
+ "utworzono": "2026-01-16 13:14:52",
+ "poprawiono": "2026-05-08 17:14:19",
+ "data_wplyniecia": null,
+ "nr": "5/2026",
+ "lp": 5,
+ "rok": 2026,
+ "produkt_lista": "Ayvakyt, Avapritinibum, tabl. powl., 25 mg, 30 szt., GTIN: 08720165565214",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

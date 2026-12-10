@@ -1,0 +1,101 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9619-81-2026-zlc",
+ "pola": {
+  "produkt": "Filspari, Sparsentanum, tabl. powl., 200 mg, 30 szt., GTIN: 04150188291991, Filspari, Sparsentanum, tabl. powl., 400 mg, 30 szt., GTIN: 04150188292073",
+  "wskazanie": "wynikające ze żłożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.112.2026.14.ZLE PLR.4500.113.2026.11.ZLE; 15.05.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji, stanowiska Rady Przejrzystości, rekomendacji Prezesa",
+  "termin_uwag": "27.08.2026r. BIP – 81/2026, analiza nr OTAP.4131.6.2026 Marek Janusz Skotnicki CSL Behring sp. z o. o. Uwaga 1: Dotyczy doprecyzowania kontekstu ograniczenia związanego z brakiem istotności statystycznej punktu końcowego total eGFR slope Analitycy Agencji przyjmują przedstawione wyjaśnienia, jednak podtrzymują uwagę dotyczącą ograniczeń interpretacyjnych wynikających z braku istotności statystycznej dla punktu końcowego total eGFR slope, co zgodnie z hierarchicznym planem analizy uniemożliwiło formalne testowanie kolejnych punktów końcowych. Jednocześnie należy zauważyć, że wyniki dotyczące chronic eGFR slope oraz bezwzględnej zmiany eGFR pozostawały spójne i wskazywały na korzyść sparsentanu względem irbesartanu. Ocena wpływu terapii na funkcję nerek powinna zatem uwzględniać całość dostępnych wyników, przy zachowaniu ostrożności związanej z metodologicznymi ograniczeniami badania. Uwaga 2: Dotyczy sformułowania „nieuprawnione” w ramach oceny analizy ekonomicznej Analitycy Agencji przyjmują uwagę Wnioskodawcy. Przedmiotowa uwaga odnosiła się do niepewności związanej z brakiem bezpośredniego porównania sparsentanu i losartanu, a nie do braku dowodów skuteczności sparsentanu względem aktywnego leczenia. Badanie PROTECT potwierdza skuteczność sparsentanu względem irbesartanu, jednak przeniesienie tych wyników na porównanie z losartanem wymaga dodatkowych założeń. W związku z tym zasadnym jest wskazanie, że przyjęte założenie obarczone jest niepewnością wynikającą z braku bezpośrednich danych porównawczych. Uwagi ostatecznie nie wpływają na wnioskowanie w AWA. Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 81/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/081/AW/81_AW_Filspari_APD_2026_01_23_czarne_bezpieczne.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "956df82e55d0b29a4f683fd9b146829c474533a7cb502138b68cec64bcf596a1",
+   "rozmiar": 8872803
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 81/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/081/AW/81_AW_Filspari_AK_2026_01_23_czarne_bezpieczne.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "0884fa9e51fc3306b524022e092ecbe63dd2caf7edc1803619f1fdd9c7e09db8",
+   "rozmiar": 21694588
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 81/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/081/AW/81_AW_Filspari_AE_2026_01_23_czarne_bezpieczne.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "e5ce82a00dcc2e5dab7b081ba5236589168bcfef0ebec75dfa756f39b4738542",
+   "rozmiar": 8970795
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 81/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/081/AW/81_AW_Filspari_BIA_2026_01_23_czarne_bezpieczne.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "260c101c1499049b7e80f6489fffdcd1e58bf547a91348688a4607607d3e4f7f",
+   "rozmiar": 7970543
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 81/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/081/AW/81_AW_Filspari_odpowiedzi_minimalne_czarne_bezpieczne.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "f0fa567cb768eb2d0cfe506a2eb30982f6021dc3dc1b1adadf335a1ca247fe30",
+   "rozmiar": 11974244
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 81/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/081/AWA/81_AWA%20Filspari%20BIP%20do%20zabezpieczenia_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "72435bce41c0c0a9a5e587c9abd35eab3bc262750cb06e2c2771c37e58ef6916",
+   "rozmiar": 1341679,
+   "tekst": "teksty/aotmit/2026/081/AWA_72435bce41.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 81/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/081/UW/81_UW_FORM_OTAP.4131.6.2026_Filspari.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "0b5d88f11dc4b86c88f341ec7ba9f38ba1945a2bb4a42ae0a3b1bd311aad7505",
+   "rozmiar": 47075
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 125/2026 do zlecenia: 81/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/081/SRP/260831.251.125%20Filspari%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "dd44fbce297269fa03de6efd731d758baad36a434c9b362ae73e6903e3043277",
+   "rozmiar": 575407,
+   "tekst": "teksty/aotmit/2026/081/SRP_dd44fbce29.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja Prezesa nr 131/2026 do zlecenia 81/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/081/REK/2026%2009%2002%20Rekomendacja%20131_2026%20Filspari%20Publikacja_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "a3aceaa739432e5bd11fe43a80452ec855ac19f7c3dca162aaf6d18e02e9dadf",
+   "rozmiar": 645189,
+   "tekst": "teksty/aotmit/2026/081/REK_a3aceaa739.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "Marek Janusz Skotnicki CSL Behring sp. z o. o."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Filspari (sparsentan) w ramach programu lekowego B.171 „Leczenie pacjentów z pierwotną nefropatią IgA (ICD-10 N02.8)”.",
+ "awa_nr": "BIP – 81/2026, analiza nr OTAP.4131.6.2026",
+ "utworzono": "2026-05-25 16:03:31",
+ "poprawiono": "2026-09-08 15:48:21",
+ "data_wplyniecia": "2026-05-15",
+ "nr": "81/2026",
+ "lp": 81,
+ "rok": 2026,
+ "produkt_lista": "Filspari, Sparsentanum, tabl. powl., 200 mg, 30 szt., GTIN: 04150188291991, Filspari, Sparsentanum, tabl. powl., 400 mg, 30 szt., GTIN: 04150188292073",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

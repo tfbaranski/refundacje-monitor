@@ -1,0 +1,50 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9611-77-2026-zlc",
+ "pola": {
+  "produkt": "Lorenzo's Oil, płyn, butelka 500 ml",
+  "wskazanie": "adrenoleukodystrofia u Pacjenta leczonego leriglitazonem",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45341.211.2026.8.KSz; 14.05.2026",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację środka spożywczego specjalnego przeznaczenia żywieniowego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/077/RPT/DWOK.414.3.2026_Lorenzo_Oil_raport.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "3228696e75624d8edaf46ffcfca3588e0332b6229a6f5b80582feac7cf29eba0",
+   "rozmiar": 517465,
+   "tekst": "teksty/aotmit/2026/077/RPT_3228696e75.txt"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 113/2026 do zlecenia: 77/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/077/SRP/260803.223.113%20Lorenzo's%20Oil%20artykuł%2039%20zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "dc5a6a12e3ceb3b23c9e1a4aea25cd4550ce123ad09fdc0c51b5c0d2651caae9",
+   "rozmiar": 382879,
+   "tekst": "teksty/aotmit/2026/077/SRP_dc5a6a12e3.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 119/2026 do zlecenia 77/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/077/REK/2026%2008%2007%20Rekomendacja%20119_2026%20Lorenzo`s%20Oil%20Biuletyn.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "b401eaa43366a5520e29b0b560ec14f10a3c8d0824d5ca1b8c9a3aabdbbd37a6",
+   "rozmiar": 579648,
+   "tekst": "teksty/aotmit/2026/077/REK_b401eaa433.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-05-25 16:02:24",
+ "poprawiono": "2026-08-10 20:48:17",
+ "data_wplyniecia": "2026-05-14",
+ "nr": "77/2026",
+ "lp": 77,
+ "rok": 2026,
+ "produkt_lista": "Lorenzo's Oil, płyn, butelka 500 ml",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

@@ -1,0 +1,103 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9816-171-2026-zlc",
+ "pola": {
+  "produkt": "Tibsovo, Ivosidenibum, tabl. powl., 250 mg, 60 szt., GTIN: 03664898120737",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1256.2026.2.PRU; 10.08.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "16.10.2026r. Uwaga 1 dotyczy komparatorów, które w opinii analityków Agencji mogą być stosowane w populacji docelowej. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga 2 dotyczy ograniczenia wskazanego przez analityków Agencji, wynikającego z wysokiego stopnia selekcji pacjentów włączonych do badania AGILE pod względem stanu sprawności i chorób współistniejących. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga 3 dotyczy wyników porównania pośredniego. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga 4 dotyczy informacji dodatkowych oraz efektywności leku Tibsovo w polskiej rzeczywistej praktyce klinicznej. Uwaga nie wpływa na wnioskowanie z AWA. Rozpatrzono"
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 171/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/171/AW/171_AW_OTLI.4313.6.2026_Tibsovo_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "d7c03e3eb573c5fa86ed437f6709933b99ffb178ffabd993648f5d8558f793d9",
+   "rozmiar": 4303007,
+   "tekst": "teksty/aotmit/2026/171/AW_d7c03e3eb5.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 171/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/171/AW/171_AW_OTLI.4313.6.2026_Tibsovo_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "59be41b2c7d722c63199f0b0db963a4e83da9155635ea5b3203b483c9bbe61d0",
+   "rozmiar": 10386577
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 171/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/171/AW/171_AW_OTLI.4313.6.2026_Tibsovo_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "638745d0032df12f8b6dc1305520b822eebe7a893a8126a04d6a06c3f7027dd6",
+   "rozmiar": 6522410
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 171/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/171/AW/171_AW_OTLI.4313.6.2026_Tibsovo_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "0411a8661fd03e0a1f066c7058f93912915bce0d5a496f812b4408ee77004ae6",
+   "rozmiar": 4850164
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Odpowiedź do zlecenia 171/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/171/AW/171_AW_OTLI.4131.6.2026_Tibsovo_odp_wym_min.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "fbf01e351fba986373c052d149b0cd3c124a9420fb8b0fc6fc852f6bf9adc292",
+   "rozmiar": 874754
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 171/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/171/AWA/171_AWA_OTLI.4131.6.2026_Tibsovo_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "8e71d6e122eac77c675275f2d5445135498afd9e7d3f4f1ac4750720fcd458ca",
+   "rozmiar": 1031503,
+   "tekst": "teksty/aotmit/2026/171/AWA_8e71d6e122.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej do zlecenia 171/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/171/UW/171_UW_FORM_OTLI.4131.6.2026_Tibsovo.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "423648e6cf79e23f44d70b2608547a35d94541a2951b7922d659fbb7e828e7d2",
+   "rozmiar": 41993
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 151/2026 do zlecenia: 171/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/171/SRP/20261019.293.151%20Tibsovo%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "f4d99304c27a2e84046ae1e938f30c278de8bec2cf62dacee4b41f24b68b21c0",
+   "rozmiar": 559629,
+   "tekst": "teksty/aotmit/2026/171/SRP_f4d99304c2.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 157/2026 do zlecenia 171/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/171/REK/Rekomendacja%20157_2026%20Tibsovo%20publikacja%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "fc7e83775cc7efbf4eb158ed47944ffcf31fa72eb6d5bd6ac8296552b1ffd638",
+   "rozmiar": 712576,
+   "tekst": "teksty/aotmit/2026/171/REK_fc7e83775c.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "LP",
+  "1"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Tibsovo (iwosydenib) w ramach programu lekowego B.114. „Leczenie chorych na ostrą białaczkę szpikową (ICD-10: C.92.0)”.",
+ "awa_nr": "OTLI.4131.6.2026",
+ "utworzono": "2026-08-12 17:37:46",
+ "poprawiono": "2026-10-23 14:53:37",
+ "data_wplyniecia": "2026-08-10",
+ "nr": "171/2026",
+ "lp": 171,
+ "rok": 2026,
+ "produkt_lista": "Tibsovo, Ivosidenibum, tabl. powl., 250 mg, 60 szt., GTIN: 03664898120737",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

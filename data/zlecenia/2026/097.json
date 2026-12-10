@@ -1,0 +1,31 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9654-97-2026-zlc",
+ "pola": {
+  "produkt": "Ponowne zastosowanie immunoterapii po zastosowaniu immunoterapii jako element radykalnego leczenia (immunoterapia lub immunochemioterapia skojarzona z leczeniem chirurgicznym, leczenie lub immunoterapia konsolidująca po radiochemioterapii)",
+  "podstawa": "art. 40 ust. 1 ust. ref.",
+  "znak": "PLR2.4504.131.2026.DG; 08.05.2026",
+  "dotyczy": "Przygotowania opinii Rady Przejrzystości"
+ },
+ "dokumenty": [
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 91/2026 do zlecenia: 97/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/097/ORP/260601.166.91%20Substancje%20czynne%20w%20programie%20lekowym%20B.6.%20artykuł%2040_zacz_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "e6ae4552bf1103c3d95206e32a693df2c2f4d16f1f5a2c85a691f58bc8719c57",
+   "rozmiar": 513869,
+   "tekst": "teksty/aotmit/2026/097/ORP_e6ae4552bf.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-05-29 12:18:17",
+ "poprawiono": "2026-06-05 12:19:41",
+ "data_wplyniecia": "2026-05-08",
+ "nr": "97/2026",
+ "lp": 97,
+ "rok": 2026,
+ "produkt_lista": "Ponowne zastosowanie immunoterapii po zastosowaniu immunoterapii jako element radykalnego leczenia (immunoterapia lub immunochemioterapia skojarzona z leczeniem chirurgicznym, leczenie lub immunoterapia konsolidująca po radiochemioterapii)",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

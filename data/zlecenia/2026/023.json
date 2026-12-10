@@ -1,0 +1,103 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9470-23-2026-zlc",
+ "pola": {
+  "produkt": "Paxneury, Guanfacinum, tabl. o przedłużonym uwalnianiu, 7 mg, 28 szt., GTIN: 08436027473633, Paxneury, Guanfacinum, tabl. o przedłużonym uwalnianiu, 6 mg, 28 szt., GTIN: 08436027473626, Paxneury, Guanfacinum, tabl. o przedłużonym uwalnianiu, 5 mg, 28 szt., GTIN: 08436027473619, Paxneury, Guanfacinum, tabl. o przedłużonym uwalnianiu, 4 mg, 28 szt., GTIN: 08436027473602, Paxneury, Guanfacinum, tabl. o przedłużonym uwalnianiu, 3 mg, 28 szt., GTIN: 08436027473596, Paxneury, Guanfacinum, tabl. o przedłużonym uwalnianiu, 2 mg, 28 szt., GTIN: 08436027473589, Paxneury, Guanfacinum, tabl. o przedłużonym uwalnianiu, 1 mg, 28 szt., GTIN:08436027473572",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2782.2025.7.KKL PLR.4500.2781.2025.7.KKL PLR.4500.2780.2025.7.KKL PLR.4500.2779.2025.7.KKL PLR.4500.2778.2025.7.KKL PLR.4500.2777.2025.7.KKL PLR.4500.2776.2025.8.KKL; 27.01.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "10.07.2026r. BIP – 023/2026, analiza OTOW.4130.7.2026 Wojciech Tylski (Fundacja ADHD) Uwagi przedstawiciela Fundacji ADHD dotyczące potrzeby objęcia refundacją ocenianego leku. Uwagi mają charakter ogólny i nie odnoszą się wprost do konkretnych treści w AWA. Aleksandra M. Lewandowska (Konsultant krajowa w dziedzinie psychiatrii dzieci i młodzieży) Uwaga dotycząca uwzględnienia atomoksetyny jako komparatora w analizach wnioskodawcy. Uwaga pozostaje bez wpływu na przedstawioną AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 23/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/023/AW/023_OTOW.4130.7.2026_Paxneury_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "326486e0a6d2b3007c5b7481ddefd0c4e0676f8c30f5dbd55abaf43e620e001c",
+   "rozmiar": 8922927,
+   "tekst": "teksty/aotmit/2026/023/AW_326486e0a6.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 23/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/023/AW/023_OTOW.4130.7.2026_Paxneury_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "728e1e70bafc0ff4ef74a7e53650764398e7f7abe7801ece0dddac549e6d8f73",
+   "rozmiar": 7067221
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 23/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/023/AW/023_OTOW.4130.7.2026_Paxneury_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "4325dce768f43e766735098830e91b42c7d1243275bd93a57b1da73566c15666",
+   "rozmiar": 4067550
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 23/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/023/AW/023_OTOW.4130.7.2026_Paxneury_AK.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "2f3ea27a0785494af583bc3de7af797b62eded6d144375d5a8654e1d98174d23",
+   "rozmiar": 16434171
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 23/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/023/AW/023_OTOW.4130.7.2026_Paxneury_UZUP.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "b34a9fe2ce351e4ea822f10d99b946764aa551235402a42ca6e9b4823a50cff3",
+   "rozmiar": 3922677
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 23/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/023/AWA/023_OTOW.4130.7.2026_Paxneury_AWA_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "48bedebb814308a6b098c21097a23701f2d6bdbe754affe79fed6d0e5617c70b",
+   "rozmiar": 1285596,
+   "tekst": "teksty/aotmit/2026/023/AWA_48bedebb81.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 23/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/023/UW/023%20uwagi%20do%20analizy%20OTOW.4130.7.2026%20Paxneury.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "2c0c70f31a67e454316196ae8656198371bd039fbeffcd35cebc3362ffba2f99",
+   "rozmiar": 44485
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 91/2026 do zlecenia: 23/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/023/SRP/260713.189.91%20Paxneury%20artykuł%2035%20zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "d0e28de979cbd64cd9c39134b0b11fb661e2c4636465a64d3dd4cb12afe7cd35",
+   "rozmiar": 418793,
+   "tekst": "teksty/aotmit/2026/023/SRP_d0e28de979.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 97/2026 do zlecenia MZ nr 23/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/023/REK/Rekomendacja%20nr%2097_2026%20do%20zlecenia%20MZ%20nr%2023_2026_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "58d493dcbf8075592ebd6796f99c15d20137fefbe561a1b606a513971862c402",
+   "rozmiar": 710762,
+   "tekst": "teksty/aotmit/2026/023/REK_58d493dcbf.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "Wojciech Tylski (Fundacja ADHD)",
+  "Aleksandra M. Lewandowska (Konsultant krajowa w dziedzinie psychiatrii dzieci i młodzieży)"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Paxneury (guanfacinum) we wskazaniu: leczenie zespołu nadpobudliwości psychoruchowej z deficytem uwagi (ADHD) u dzieci i młodzieży w wieku od 6 do 17 lat, dla których leki stymulujące nie są odpowiednie, nie są tolerowane lub okazały się nieskuteczne, w terapii dodanej do kompleksowego programu leczenia ADHD",
+ "awa_nr": "BIP – 023/2026, analiza OTOW.4130.7.2026",
+ "utworzono": "2026-02-10 15:37:19",
+ "poprawiono": "2026-07-17 12:54:43",
+ "data_wplyniecia": "2026-01-27",
+ "nr": "23/2026",
+ "lp": 23,
+ "rok": 2026,
+ "produkt_lista": "Paxneury, Guanfacinum, tabl. o przedłużonym uwalnianiu, 7 mg, 28 szt., GTIN: 08436027473633, Paxneury, Guanfacinum, tabl. o przedłużonym uwalnianiu, 6 mg, 28 szt., GTIN: 08436027473626, Paxneury, Guanfacinum, tabl. o przedłużonym uwalnianiu, 5 mg, 28 szt., GTIN: 08436027473619, Paxneury, Guanfacinum, tabl. o przedłużonym uwalnianiu, 4 mg, 28 szt., GTIN: 08436027473602, Paxneury, Guanfacinum, tabl. o przedłużonym uwalnianiu, 3 mg, 28 szt., GTIN: 08436027473596, Paxneury, Guanfacinum, tabl. o przedłużonym uwalnianiu, 2 mg, 28 szt., GTIN: 08436027473589, Paxneury, Guanfacinum, tabl. o przedłużonym uwalnianiu, 1 mg, 28 szt., GTIN:08436027473572",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

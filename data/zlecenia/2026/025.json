@@ -1,0 +1,103 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9474-25-2026-zlc",
+ "pola": {
+  "produkt": "Amvuttra, Vutrisiran, roztwór do wstrzykiwań w ampułko-strzykawce, 25 mg/0,5 ml, ml, GTIN: 04150181110077",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2427.2025.10.DGO; 29.01.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "03.06.2026r. OTAP.4131.1.2026 Amvuttra Wniosek o objęcie refundacją leku Amvuttra (wutrisyran) we wskazaniu: leczenie dorosłych z kardiomiopatią w przebiegu amyloidozy transtyretynowej z niewydolnością serca w klasach czynnościowych I-III NYHA, w ramach programu lekowego B.162 „Leczenie pacjentów z kardiomiopatią (ICD-10: E85, I42.1)” Tomasz Barański Medison Pharma sp. z o.o. Uwagi do analizy ekonomicznej Uwaga 1: Dotyczy kwestii uwzględnienia jako potencjalnego komparatora – akoramidisu Analitycy Agencji podtrzymują stanowisko dot. ww. komparatora. Uwaga ostatecznie nie wpływa na wnioskowanie w AWA. Uwaga 2: Dotyczy macierzy przejść Analitycy Agencji podtrzymują stanowisko przedstawione w AWA. Uwaga ostatecznie nie wpływa na wnioskowanie w AWA. Uwaga 3: Dotyczy użyteczności uwzględnionych w analizie wnioskodawcy Wnioskodawca podkreśla, że w ramach analizy ekonomicznej przeprowadzono przegląd wartości użyteczności, ale nie odnaleziono publikacji zawierającej wyniki dla polskiej populacji, które mogłyby zostać zaimplementowane w modelu. Analitycy Agencji przyjmują ww. uwagę, natomiast nie wpływa ona istotnie na ostateczne wnioskowanie w AWA. Uwagi do analizy wpływu na budżet Uwaga 4: xxxxxxx xxxxxxx x xxxxxxxx xxxxxxxxxxx xxxxxxxxx (xxxxxxxxxxx xxxxxxxxx x xxxxxx xxxxxxxxxxxxx x xxxxxxx xxxxxxxxxxxxxx, xxxxxxxx xxxxxxxxx xxxxxxxxxx xxxx xxxxxxxxxxxx xxxxxxx xxxxx) xxxxxxxxx xxxxxxx xxxxxxxxx xxxxxxxxxxx xxxxxxxxxxxxxx x xxxxxx, xx xxxx xxxx xxxxxxxxxxxxxxx xxxxxxxxxxx xxxxxxxxxxx xxxxxxxx xx xxxxxx xxxxxxxxxxx, xx xxxxx xxxxx xxxxxxx xx xxxxxxxxx xxxxxxxxxxxxxx. Uwaga 5: Dotyczy braku właściwej analizy wrażliwości Analitycy Agencji podtrzymują stanowisko opisane w AWA. dr n. med. Katarzyna Holcman, członek Europejskiego Towarzystwa Kardiologicznego Ekspert zgłasza poparcie dla refundacji wutrisyranu sygnalizując odmienny i jednocześnie komplementarny mechanizm działania w stosunku do tafamidisu, udowodnioną skuteczność kliniczną (HELIOS-B) i uwzględnienie grupy NYHA III. Podkreśla też, że zasadne jest usunięcie kryterium dot. wykluczenia pacjentów po przeszczepach z programu i tym samym pozostawienie decyzji zespołowi prowadzącemu leczenie (po przeszczepie nadal może dochodzić do odkładania amyloidu). Wskazuje też, że wymóg stosowania wutrisyranu wyłącznie w monoterapii nie znajduje uzasadnienia naukowego i ostateczne pozostawiłaby decyzję terapeutyczną zespołowi prowadzącemu leczenie i zespołowi ośrodka referencyjnego, z uwzględnieniem indywidualnej sytuacji klinicznej pacjenta. Zbigniew Pawłowski Prezes Stowarzyszenia Rodzin z Amyloidozą TTR Prezes w imieniu organizacji reprezentującej pacjentów z amyloidozą transtyretynową (ATTR) wyraża poparcie dla objęcia refundacją wnioskowanego leku. Podkreśla, że szczególnie ważne jest zapewnienie dostępu do leczenia również tym pacjentom, którzy nie kwalifikują się do aktualnie dostępnych terapii lub u których przebieg choroby wymaga indywidualnego podejścia terapeutycznego. Prezes zaznacza też, że ATTR‑CM jest chorobą niedodiagnozowaną, a poprawa diagnostyki jest kluczowa dla zapewnienia dostępu do skutecznego leczenia. W ocenie terapii należy uwzględniać korzyści systemowe – ograniczenie hospitalizacji i utrzymanie sprawności pacjentów. W kontekście kryteriów do programu lekowego, zwraca uwagę, że powinny być one przejrzyste i proste dla pacjentów złożonych klinicznie, uwzględniające możliwość indywidualnej decyzji terapeutycznej lekarza."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 25/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/025/AW/025_APD_AMVUTTRA.PDF",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "d5e761720ee886aea0701a40b7f42a0310857fe268d7c9ae63dad5f7369db25b",
+   "rozmiar": 10475940
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 25/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/025/AW/025_AKL_AMVUTTRA.PDF",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "bd7a6b6ae797565116eca4e5a530645e8503026011a0a942842c7cbcf08b058a",
+   "rozmiar": 34131293
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 25/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/025/AW/025_AE_AMVUTTRA.PDF",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "e1b23e8d43bf86f5f935d15b5ce6ddcf2dd3481cce874d668d5726c33961b7fa",
+   "rozmiar": 13377014
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 25/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/025/AW/025_BIA_AMVUTTRA.PDF",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "41530ec5b516c5eb127a2acc330007c7e4e89288edb72cd34e87c941a3a47812",
+   "rozmiar": 8132686
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 25/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/025/AW/025_Odpowiedz%20na%20wym%20min%20AMVUTTRA.PDF",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "881ffefb5fe2eef1c656ea383901b677214fe2bcab6ee784f3e877104e4bf9da",
+   "rozmiar": 1199510
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 25/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/025/AWA/Analiza%20weryfikacyjna%20Amvuttra%20BIP%2025%202026_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "6f68899eb8b74d51a3a86ff4e0b72e96848ce80676e6db62a89815861feb568f",
+   "rozmiar": 1193487,
+   "tekst": "teksty/aotmit/2026/025/AWA_6f68899eb8.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 25/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/025/UW/25_UW_FORM_OTAP.4131.1.2026_Amvuttra.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "9b8b564aaa9ef649643f950322fb2b86bcecb69d34fb170ec86a870e449ea44c",
+   "rozmiar": 47429
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 75/2026 do zlecenia: 25/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/025/SRP/260608.167.75%20Amvuttra%20artykuł%2035%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "04ad566cd69bce8d8e1acec73f3808e9a5e4ceb1de710941889e73db2635f586",
+   "rozmiar": 549789,
+   "tekst": "teksty/aotmit/2026/025/SRP_04ad566cd6.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 80/2026 do zlecenia 25/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/025/REK/2026%2006%2015%20Rekomendacja%2080_2026%20Amvuttra%20Publikacja%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "885281fa6c8f948a1155fe77bf02d8429a2f1dcf350a33bef7b6de4fb1b22e41",
+   "rozmiar": 681613,
+   "tekst": "teksty/aotmit/2026/025/REK_885281fa6c.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "Tomasz Barański Medison Pharma sp. z o.o.",
+  "dr n. med. Katarzyna Holcman, członek Europejskiego Towarzystwa Kardiologicznego",
+  "Zbigniew Pawłowski Prezes Stowarzyszenia Rodzin z Amyloidozą TTR"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Amvuttra (wutrisyran) we wskazaniu: leczenie dorosłych z kardiomiopatią w przebiegu amyloidozy transtyretynowej z niewydolnością serca w klasach czynnościowych I-III NYHA, w ramach programu lekowego B.162 „Leczenie pacjentów z kardiomiopatią (ICD-10: E85, I42.1)”",
+ "awa_nr": "OTAP.4131.1.2026 Amvuttra",
+ "utworzono": "2026-02-10 15:39:40",
+ "poprawiono": "2026-06-16 16:43:48",
+ "data_wplyniecia": "2026-01-29",
+ "nr": "25/2026",
+ "lp": 25,
+ "rok": 2026,
+ "produkt_lista": "Amvuttra, Vutrisiran, roztwór do wstrzykiwań w ampułko-strzykawce, 25 mg/0,5 ml, ml, GTIN: 04150181110077",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

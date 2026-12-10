@@ -1,0 +1,418 @@
+Analiza problemu decyzyjnego dla produktu leczniczego Miofree® (siarczan atropiny) w celu zahamowania progresji krótkowzroczności  
+u dzieci i młodzieży w wieku od 6 do 18 lat 
+1 
+EconMed Europe Sp. z o.o. www.econmed.eu 
+ 
+ 
+Analiza problemu decyzyjnego           
+dla produktu leczniczego Miofree® 
+(siarczan atropiny) w celu 
+zahamowania progresji 
+krótkowzroczności u dzieci i młodzieży 
+w wieku od 6 do 18 lat  
+ 
+Grudzień 2025 
+Wersja 1.0 
+ 
+ 
+ 
+
+Analiza problemu decyzyjnego dla produktu leczniczego Miofree® (siarczan atropiny) w celu zahamowania progresji krótkowzroczności  
+u dzieci i młodzieży w wieku od 6 do 18 lat 
+2 
+EconMed Europe Sp. z o.o. www.econmed.eu 
+ 
+ 
+Analizę przeprowadzono na zlecenie: 
+Zakłady Farmaceutyczne POLPHARMA S.A. 
+ul. Pelplińska 19, 
+83-200 Starogard Gdański 
+Wykonawca opracowania: 
+EconMed Europe Sp. z o.o. 
+ul. Królewska 21 
+32-087 Wola Zachariaszowska 
+ 
+ 
+Autorzy: 
+ 
+ 
+ 
+ 
+Data zakończenia opracowania: 
+Grudzień, 2025 
+ 
+Konflikt interesów: 
+Autorzy raportu deklarują brak konfliktu interesów. 
+ 
+  
+Analiza problemu decyzyjnego dla produktu leczniczego Miofree® (siarczan atropiny) w celu zahamowania progresji krótkowzroczności  
+u dzieci i młodzieży w wieku od 6 do 18 lat 
+3 
+EconMed Europe Sp. z o.o. www.econmed.eu 
+ 
+SPIS TREŚCI 
+1. Streszczenie................................................................................................................ 8 
+2. Cel analizy ................................................................................................................. 12 
+3. Populacja .................................................................................................................. 13 
+3.1. Wnioskowane wskazanie ........................................................................................... 13 
+3.2. Definicje i klasyfikacja jednostki chorobowej ............................................................. 13 
+3.3. Etiologia i patogeneza ................................................................................................ 16 
+3.4. Obraz kliniczny, przebieg naturalny, powikłania, rokowanie ..................................... 19 
+3.5. Epidemiologia ............................................................................................................. 22 
+3.5.1. Chorobowość.................................................................................................... 23 
+3.5.2. Śmiertelność ..................................................................................................... 26 
+3.5.3. Wykrywalność................................................................................................... 27 
+3.5.4. Liczba chorych na krótkowzroczność w Polsce............................................... 27 
+3.6. Jakość życia ............................................................................................................... 28 
+3.7. Konsekwencje społeczno-ekonomiczne .................................................................... 30 
+3.8. Diagnostyka................................................................................................................ 33 
+3.9. Leczenie ..................................................................................................................... 37 
+3.9.1. Profilaktyka ....................................................................................................... 37 
+3.9.2. Metody kontroli krótkowzroczności .................................................................. 38 
+3.9.3. Programy polityki zdrowotnej ........................................................................... 42 
+3.10. Niezaspokojone potrzeby medyczne ......................................................................... 43 
+4. Interwencja................................................................................................................ 46 
+4.1. Charakterystyka interwencji ....................................................................................... 46 
+4.1.1. Podstawowe informacje ................................................................................... 46 
+4.1.2. Zarejestrowane wskazania............................................................................... 47 
+4.1.3. Substancja czynna i mechanizm działania ...................................................... 47 
+4.1.4. Dawkowanie i sposób podawania .................................................................... 48 
+4.1.5. Przeciwwskazania ............................................................................................ 49 
+4.1.6. Ostrzeżenia, środki ostrożności i monitorowanie ............................................ 50 
+4.1.7. Działania niepożądane ..................................................................................... 51 
+4.1.8. Bezpieczeństwo stosowania ............................................................................ 54 
+4.2. Rekomendacje i decyzje refundacyjne dotyczące ocenianej interwencji.................. 56 
+5. Komparatory ............................................................................................................. 58 
+5.1. Interwencje zalecane w wytycznych praktyki klinicznej ............................................ 58 
+Analiza problemu decyzyjnego dla produktu leczniczego Miofree® (siarczan atropiny) w celu zahamowania progresji krótkowzroczności  
+u dzieci i młodzieży w wieku od 6 do 18 lat 
+4 
+EconMed Europe Sp. z o.o. www.econmed.eu 
+ 
+5.2. Interwencje finansowane ze środków publicznych w Polsce .................................... 65 
+5.3. Aktualna praktyka kliniczna........................................................................................ 67 
+5.4. Wybór komparatora do analizy HTA .......................................................................... 68 
+6. Punkty końcowe ....................................................................................................... 73 
+7. Typ badania .............................................................................................................. 75 
+8. Podsumowanie – PICOS i zakres analiz ................................................................ 76 
+8.1. Zakres analizy klinicznej oraz schemat PICOS ......................................................... 76 
+8.2. Zakres analizy ekonomicznej ..................................................................................... 77 
+8.3. Zakres analizy wpływu na system ochrony zdrowia .................................................. 78 
+9. Załączniki .................................................................................................................. 79 
+9.1. Gradacja rekomendacji wytycznych .......................................................................... 79 
+10. Bibliografia................................................................................................................ 81 
+11. Spis tabel i rysunków .............................................................................................. 86 
+  
+ 
+Analiza problemu decyzyjnego dla produktu leczniczego Miofree® (siarczan atropiny) w celu zahamowania progresji krótkowzroczności  
+u dzieci i młodzieży w wieku od 6 do 18 lat 
+5 
+EconMed Europe Sp. z o.o. www.econmed.eu 
+ 
+Indeks skrótów 
+AMD Zwyrodnienie plamki żółtej związane z wiekiem (ang. Age-related Macular Degeneration) 
+AOA Amerykańskie Towarzystwo Optometryczne (ang. American Optometric Association) 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+AOS Ambulatoryjna Opieka Specjalistyczna 
+APD Analiza problemu decyzyjnego 
+ATC  Klasyfikacja anatomiczno-terapeutyczno-chemiczna (ang. Anatomical Therapeutic Chemical code) 
+ATOM 1  
+ATOM 2  
+Badanie terapii atropinowej ograniczającej krótkowzroczność (ang. Atropine for the 
+Treatment of Myopia) 
+AWMSG Walijska Agencja ds. Leków (ang. All Wales Medicines Strategy Group) 
+CADTH Kanadyjska Agencja Leków (ang. Canadian Agency for Drugs and Technologies in Health)  
+CHAMP Badanie Atropiny w Kontroli Progresji Krótkowzroczności u Dzieci (ang. Childhood Atropine for Myopia Progression) 
+ChPL Charakterystyka Produktu Leczniczego 
+CI Przedzial ufności (ang. confidence interval) 
+CNV Neowaskularyzacja naczyniówkowa (ang. Choroidal neovascularisation) 
+D / dpt Dioptria, jednostka miary mocy refrakcyjnej oka 
+DIMS Wielosegmentowe rozogniskowanie (ang. Defocus Incorporated Multiple Segments) 
+DOT Dyfuzyjna optyka (ang. Diffusion Optics Technology) 
+EMA Europejska Agencja Leków (ang. European Medicines Agency) 
+EQ-5D-Y Kwestionariusz pięciu wymiarów EuroQol dla młodzieży (ang. EuroQol five-dimension questionnaire for youth) 
+ES Ekwiwalent sferyczny 
+ESO Europejskie Towarzystwo Okulistyczne (ang. European Society of Ophthalmology) 
+FA Angiografia fluoresceinowa (ang. Fluorescein Angiography) 
+FDA Amerykańska Agencja Żywności i Leków (ang. Food and Drug Administration) 
+Fs Plamy Fuchsa (ang. Fuchs spot) 
+GTIN Globalny Numer Jednostki Handlowej (ang. Global Trade Item Number) 
+GUS Główny Urząd Statystyczny 
+GWAS Badania asocjacji genomu (ang. Genome-Wide Association Study) 
+HAL Soczewki asferyczne (ang. Highly Aspherical Lenslet) 
+HAS Francuska agencja rządowa ds. zdrowia (ang. Haute Autorité de Santé) 
+HDPE Polietylen wysokiej gęstości (ang. High Density Polyethylene) 
+HRQoL Jakość życia związana ze zdrowiem (ang. Health-Related Quality of Life) 
+HTA Ocena technologii medycznych (ang. Health Technology Assessment) 
+ICD Międzynarodowa statystyczna klasyfikacja chorób i problemów zdrowotnych (ang. International Statistical Classification of Diseases and Related Health Problems) 
+ICG Angiografia indocyjaninowa (ang. Indocyanine Green Angiography) 
+Analiza problemu decyzyjnego dla produktu leczniczego Miofree® (siarczan atropiny) w celu zahamowania progresji krótkowzroczności  
+u dzieci i młodzieży w wieku od 6 do 18 lat 
+6 
+EconMed Europe Sp. z o.o. www.econmed.eu 
+ 
+IMI Międzynarodowy Instytut Krótkowzroczności (ang. International Myopia Institute) 
+IOP Ciśnienie Wewnątrzgałkowe (ang. Intraocular Pressure) 
+IQWIG Niemiecka Agencja Rządowa ds. Zdrowia (niem. Institute für Qualität und Wirtschaftlichkeit im Gesundheitswesen) 
+LAMP Badanie atropiny o niskim stężeniu w kontroli progresji krótkowzroczności (ang. Low- Concentration Atropine for Myopia Progression Study) 
+LASEK Keratomileusis podnabłonkowa wspomagana laserem (ang. Laser Subepithelial Keratomileusis) 
+LASIK Laserowa korekcja wzroku in situ (ang. Laser-Assisted in Situ Keratomileusis) 
+Lc Pęknięcia w błonie Brucha (ang. Lacquer cracks) 
+LDPE Polietylen niskiej gęstości (ang. Low Density Polyethylene) 
+LED Dioda elektroluminescencyjna (ang. Light-Emitting Diode) 
+LSZ Leczenie szpitalne 
+lx Luks (ang. Lux), jednostka miary natężenia oświetlenia 
+MFSCL Miękkie soczewki kontaktowe wieloogniskowe (ang. Multifocal Soft Contact Lenses) 
+mm Milimetr, jednostka miary długości 
+NAR Procedura narodowa 
+NEI-RQL-42 Narzędzie do pomiaru jakości życia w wadach refrakcji Narodowego Instytutu Oka (ang. National Eye Institute Refractive Error Quality of Life Instrument, 42-item) 
+NEI-VFQ-25 Kwestionariusz funkcji wzrokowych Narodowego Instytutu Oka (ang. National Eye Institute Visual Function Questionnaire, 25-item) 
+NCPE Irlandzkie Centrum Farmakoekonomiczne (ang. National Centre for Pharmacoeconomics)  
+NFZ Narodowy Fundusz Zdrowia 
+NICE Brytyjski Instytut Zdrowia (ang. National Institute for Health and Clinical Excellence) 
+NO Tlenek azotu (ang. Nitric Oxide) 
+OCL-QoL Kwestionariusz jakości życia w ortokorekcji i użytkowaniu soczewek kontaktowych (ang. Orthokeratology and Contact Lens Quality of Life Questionnaire) 
+OCT Optyczna koherentna tomografia (ang. Optical Coherence Tomography) 
+PBAC Australijski Komitet Doradczy ds. Farmaceutycznych (ang. Pharmaceutical Benefits Advisory Committee) 
+PedsQL Narzędzie do pomiaru jakości życia w populacji pediatrycznej (ang. Pediatric Quality of Life Inventory) 
+PedEyeQ Narzędzie do oceny stanu oczu w populacji pediatrycznej (ang. Pediatric Eye Questionnaire) 
+PICOS Schemat oceny badań klinicznych: Populacja, Interwencja, Komparatory, Punkty końcowe, Typ badań (ang. Population, Intervention, Comparator, Outcomes, Study)  
+PLN Polski Złoty 
+POZ Podstawowa Opieka Zdrowotna 
+PP Polipropylen (ang. Polypropylene) 
+PREP2 Kwestionariusz do oceny wpływu wad refrakcji i ich korekcji na jakość życia dzieci (ang. Pediatric Refractive Error Profile 2) 
+PRK Keratektomia fotorefrakcyjna (ang. Photorefractive Keratectomy) 
+PTAC Nowozelandzki Komitet Doradczy ds. Lecznictwa (ang. Pharmacology and Therapeutics Advisory Committee) 
+Analiza problemu decyzyjnego dla produktu leczniczego Miofree® (siarczan atropiny) w celu zahamowania progresji krótkowzroczności  
+u dzieci i młodzieży w wieku od 6 do 18 lat 
+7 
+EconMed Europe Sp. z o.o. www.econmed.eu 
+ 
+PTO Polskie Towarzystwo Okulistyczne 
+PTO 
+SODiLZ Polskie Towarzystwo Okulistyczne. Sekcja Okulistyki Dziecięcej i Leczenia Zeza 
+PPZ Programy polityki zdrowotnej 
+QoL Jakość życia (ang. Quality of Life) 
+QALY Lata życia skorygowane o jakość (ang. quality-adjusted life years) 
+RANZCO Królewskie Australijskie i Nowozelandzkie Kolegium Okulistów (ang. The Royal Australian and New Zealand College of Ophthalmologists) 
+RCT Randomizowane badanie kliniczne (ang. Randomised controlled trial) 
+RLT Terapia światłem czerwonym (ang. Red Light Therapy) 
+Rp Lek wydawany na receptę 
+RPE Nabłonek barwnikowy siatkówki (ang. Retinal Pigment Epithelium) 
+RSVP Kwestionariusz stanu refrakcji i widzenia (ang. Refractive Status and Vision Profile) 
+r.ż. Rok życia 
+SBU Szwedzka Agencja Oceny Technologii Medycznych (szw. Statens Berenfing För Medicinsk Och Social Utvärdering) 
+SD-OCT Tomografia optyczna OCT (ang. Optical Coherence Tomography) 
+SE Ekwiwalent sferyczny (ang. Spherical Equivalent) 
+SMILE Ekstrakcja soczeweczki przez małe nacięcie (ang. Small Incision Lenticule Extraction) 
+TGA Australijska Agencja Produktów Leczniczych i Wyrobów Medycznych (ang. Therapeutic Goods Administration) 
+UI Indeks użyteczności (ang. Utility Index) 
+UK Zjednoczone Królestwo Wielkiej Brytanii i Irlandii Północnej (ang. United Kingdom of Great Britain and Northern Ireland) 
+USA Stany Zjednoczone Ameryki Północnej (ang. United States of America) 
+VAS Skala wzrokowo-analogowa (ang. Visual Analogue Scale) 
+VRQoL Jakość życia związana ze wzrokiem (ang. Vision-Related Quality of Life) 
+vs. Przeciwko (ang. Versus) 
+WHO Światowa Organizacja Zdrowia (ang. World Health Organization) 
+WHOQOL-
+BREF Skrócona wersja kwestionariusza jakości życia WHO (ang. WHO Quality of Life Brief) 
+WLR Wykaz leków refundacyjnych wydawanych w aptece na receptę 
+WSPOS Światowe Towarzystwo Okulistyki Dziecięcej i Leczenia Zeza (ang. World Society of Paediatric Ophthalmology & Strabismus) 
+ 
+Analiza problemu decyzyjnego dla produktu leczniczego Miofree® (siarczan atropiny) w celu zahamowania progresji krótkowzroczności  
+u dzieci i młodzieży w wieku od 6 do 18 lat 
+8 
+EconMed Europe Sp. z o.o. www.econmed.eu 
+ 
+1. Streszczenie 
+ 
+Cel 
+analizy 
+Celem analizy problemu decyzyjnego (APD) dla produktu leczniczego Miofree® (siarczan atropiny, Atropini sulfas) 
+stosowanego w populacji dzieci i młodzieży od 6 do 18 roku życia w celu zahamowania krótkowzroczności jest 
+wskazanie kierunków i zakresu oceny technologii medycznej w ramach analiz wchodzących w skład raportu HTA 
+(ang. health technology assessment). Dane przedstawione w niniejszym dokumencie posłużą do wykonania analizy 
+klinicznej, ekonomicznej oraz do oceny wpływu wnioskowanego produktu na budżet płatnika.  
+Rezultatem wykonanej analizy będzie określenie schematu PICOS: populacja, interwencja, komparatory, punkty 
+końcowe, typ badań (ang. Population, Intervention, Comparator, Outcomes, Study), który nakreśli ramy 
+przeprowadzenia raportu HTA dla produktu leczniczego Miofree® w docelowej populacji pediatrycznej (od 6 do 18 
+r.ż.).  
+Przedstawiona analiza decyzyjna zawiera opis problemu zdrowotnego, przegląd aktualnych wytycznych 
+postępowania terapeutycznego wraz z uwzględnieniem klasy zaleceń i poziomu ich wiarygodności, przegląd 
+rekomendacji wnioskowanego leku w wybranych agencjach oceny technologii medycznych, opis rozpatrywanego 
+leku wraz z opcjami terapeutycznymi, z którymi należy go porównać w ramach HTA oraz zestawienie danych 
+farmakologicznych dotyczących alternatywnych opcji zahamowania krótkowzroczności u dzieci i młodzieży. 
+Analiza zawiera również prezentację aktualnego statusu finansowania dostępnych obecnie opcji terapeutycznych 
+przez płatnika publicznego oraz wskazanie propozycji sposobu finansowania wnioskowanej technologii w ramach 
+wykazu leków refundacyjnych (WLR) wydawanych w aptece na receptę. 
+Populacja 
+Wnioskowane wskazanie obejmuje niepełnoletnich pacjentów od 16 r.ż. do ukończenia 18 r.ż., chorych na wadę 
+refrakcji – krótkowzroczność (miopię). 
+Wnioskowane wskazanie jest tożsame ze wskazaniem rejestracyjnym produktu Miofree®. 
+Jednostka chorobowa 
+Krótkowzroczność to powszechna wada refrakcji, charakteryzująca się upośledzeniem widzenia na odległość przy 
+zachowanej dobrej ostrości widzenia z bliska. Istnieje wiele podziałów krótkowzroczności, które uwzględniają m.in. 
+wielkość wady refrakcji, dziedziczność, moment pojawienia się wady refrakcji, stan szczegółów dna oka czy długość 
+osiową gałki ocznej. W obszernej literaturze dotyczącej tego zagadnienia krótkowzroczność jest definiowana jako 
+wada refrakcji -0,50 D odpowiednika sferycznego lub mniej. 
+Badania związane z krótkowzrocznością umożliwiły identyfikację czynników ryzyka tej choroby, takich jak: dodatni 
+wywiad rodzinny w kierunku krótkowzroczności, ograniczona ekspozycja na światło dzienne, częste czytanie i 
+korzystanie z urządzeń cyfrowych bez przerw oraz czytanie na odległość bliższą niż 25 cm. 
+Krótkowzroczność w dzieciństwie ma charakter postępujący. Wzrost wady, zwłaszcza o dużej dynamice, istotnie 
+zwiększa ryzyko poważnych powikłań ocznych w życiu dorosłym. Wśród najgroźniejszych następstw wymienia się 
+zmiany zwyrodnieniowe siatkówki, uszkodzenie plamki, jaskrę wtórną oraz odwarstwienie siatkówki, które mogą 
+prowadzić do trwałego i nieodwracalnego upośledzenia widzenia, a nawet do ślepoty. 
+Epidemiologia 
+Krótkowzroczność (miopia) stanowi jedno z najpowszechniejszych zaburzeń refrakcji na świecie, dotykając obecnie 
+około 30% populacji globalnej, z prognozowanym wzrostem do 50% (około 5 miliardów osób) do 2050 roku. Szacuje 
+się, że wysoka krótkowzroczność, definiowana jako wada powyżej -6,0 dioptrii, wystąpi w 2050 r. u około 10% 
+populacji, tj. u ponad 900 mln osób (niemal 3-krotny wzrost). 
+Krótkowzroczność jest globalnym problemem zdrowia publicznego oraz główną przyczyną zaburzeń widzenia, 
+będąc najczęstszą wadą refrakcji u dzieci przed 6. r.ż., nastolatków i młodych dorosłych. 
+Analiza problemu decyzyjnego dla produktu leczniczego Miofree® (siarczan atropiny) w celu zahamowania progresji krótkowzroczności  
+u dzieci i młodzieży w wieku od 6 do 18 lat 
+9 
+EconMed Europe Sp. z o.o. www.econmed.eu 
+ 
+Szczególnie niepokojący jest wzrost częstości u dzieci i młodzieży, gdzie w 2023 roku odsetek wynosił około 36%, 
+a przewiduje się wzrost do 40% do 2050 roku. Wczesny początek krótkowzroczności, zwłaszcza przed 7. rokiem 
+życia, wiąże się z szybszą progresją i wyższym ryzykiem powikłań, takich jak zwyrodnienie plamki żółtej (wzrost 
+ryzyka o 58% na każdą dioptrię), jaskra pierwotna otwartego kąta (20%), zaćma podtorebkowa tylna (21%) oraz 
+odwarstwienie siatkówki (30%).  
+Jakość życia 
+Miopia jest globalnym problemem zdrowia publicznego będąc drugą wiodącą przyczyną upośledzenia wzroku na 
+świecie. Nieprawidłowo skorygowana krótkowzroczność znacząco obniża jakość życia związaną ze wzrokiem 
+(VRQoL) u dzieci i młodzieży. Obniżenie to manifestuje się szczególnie w kluczowych domenach funkcjonowania, 
+tj. aktywności szkolnej (prowadzi do trudności w nauce, zwłaszcza w zadaniach wymagających widzenia na 
+odległość np. odczytywanie tekstu z tablicy), aktywności fizycznej (powoduje ograniczenia w aktywnościach i 
+sporcie) oraz w funkcjonowaniu psychospołecznym (przekłada się na niższą samoocenę, wyższy poziom lęku, 
+poczucie wykluczenia a w niektórych przypadkach, nawet na zwiększone ryzyko objawów depresyjnych).  
+Stopień wady refrakcji jest ściśle powiązany z nasileniem problemów emocjonalnych i społecznych, przy czym 
+negatywny wpływ na QoL stwierdza się nawet w przypadku niskiej, nieskorygowanej miopii. Z uwagi na to, że dzieci 
+często nie mają punktu odniesienia do oceny własnej ostrości wzroku, kluczowe znaczenie ma wczesne 
+wykrywanie schorzenia (poprzez monitorowanie sygnałów alarmowych, takich jak mrużenie oczu) oraz niezwłoczne 
+wdrożenie interwencji, co ma bezpośredni wpływ na poprawę ich ogólnej jakości życia. 
+Konsekwencje społeczno-ekonomiczne 
+Krótkowzroczność (miopia) to globalny i narastający problem zdrowia publicznego generujący znaczne obciążenie 
+ekonomiczne, mierzone w miliardach dolarów rocznie z powodu utraty produktywności oraz kosztów leczenia 
+powikłań związanych z wysoką miopią. W Polsce, mimo że NFZ refundował w 2024 r. ponad 200 tys. wyrobów 
+optycznych dla dzieci na kwotę 7 mln PLN, wartość refundacji za okulary korekcyjne (np. 25 PLN za sztukę dla 
+dziecka) jest bardzo niska, co skutkuje dużymi dopłatami pacjentów (dopłaty przewyższyły refundację). Skuteczna 
+kontrola progresji miopii wymaga kompleksowej strategii skupionej na wczesnym wykrywaniu i wdrożeniu 
+interwencji mających na celu spowolnienie postępu wady, co jest kluczowe dla uniknięcia kosztownych powikłań 
+w przyszłości. 
+Diagnostyka 
+Diagnostyka obejmuje wywiad medyczny oraz kompleksowe badanie wzroku, w tym test ostrości wzroku (tablica 
+Snellena), badanie refrakcji, ocenę reakcji źrenic, ruchomości gałek ocznych, widzenia obwodowego, pomiar 
+ciśnienia wewnątrzgałkowego oraz ocenę stanu rogówki, soczewki i powiek.  
+Pomiar długości osiowej jest uważany za złoty standard w kontekście badawczym przy badaniu strategii kontroli 
+krótkowzroczności i staje się coraz ważniejszy w środowisku klinicznym, gdzie kluczowym celem jest zmniejszenie 
+wydłużania osiowego w celu zmniejszenia ryzyka dla zdrowia oczu przez całe życie. 
+Wartość graniczna pomiaru wynosi 26 mm, przy której ryzyko trwałej utraty wzroku wzrasta do 25%, a przy długości 
+>30 mm ryzyko to sięga 90%. Zaleca się regularne badania kontrolne co 6-12 miesięcy, zwłaszcza u dzieci 
+i pacjentów z wysoką lub patologiczną krótkowzrocznością. 
+Leczenie 
+Należy pamiętać, że miopii nie można wyleczyć, a wszystkie interwencje mają na celu jedynie korekcję widzenia 
+lub spowolnienie progresji wady. Rekomendowane metody terapii, również przez polskie wytyczne kliniczne (PTO), 
+obejmują tradycyjne okulary/soczewki (które tylko korygują wadę), nocną ortokeratologię (soczewki modelujące 
+rogówkę, ale z ryzykiem regresji), oraz specjalne soczewki DIMS (wykorzystujące wielosegmentowe 
+rozogniskowanie). Najbardziej ugruntowaną terapią jest atropina 0,01%, której skuteczność i minimalne zdążenia 
+niepożądane potwierdziły badania ATOM 1 i 2 oraz badanie LAMP. Laserowa chirurgia (LASIK, PRK, SMILE) jest 
+z reguły przeciwwskazana u dzieci (przed stabilizacją wady), z wyjątkiem szczególnych przypadków anizometropii . 
+Wytyczne rekomendują również możliwość stosowania terapii skojarzonych (np. korekcja optyczna w połączeniu 
+z atropiną) w celu osiągnięcia efektu synergicznego. Zaleca się również zwiększenie czasu spędzanego na 
+świeżym powietrzu, ograniczenie pracy wzrokowej z bliska oraz regularne badania wzroku.  
+Wybór metody leczenia (optycznej lub farmakologicznej) powinien opierać się na wieku dziecka, tempie progresji  
+wady, długości osi gałki ocznej, dostępności metody oraz czynnikach indywidualnych.  
+Interwencja 
+Analiza problemu decyzyjnego dla produktu leczniczego Miofree® (siarczan atropiny) w celu zahamowania progresji krótkowzroczności  
+u dzieci i młodzieży w wieku od 6 do 18 lat 
+10 
+EconMed Europe Sp. z o.o. www.econmed.eu 
+ 
+Wnioskowana interwencja obejmuje produkt leczniczy Miofree® stosowany w populacji dzieci i młodzieży od 6 do 
+18 roku życia w celu zahamowania krótkowzroczności. 
+Substancją czynną preparatu jest atropina, podawana miejscowo do worka spojówkowego w postaci kropli do oczu 
+(bezbarwnego roztworu).  
+Substancją czynną leku jest atropiny siarczan (Atropini sulfas). Atropina jest nieselektywnym antagonistą 
+receptorów muskarynowych. W oku hamuje działanie acetylocholiny, rozkurczając cholinergicznie unerwiony 
+mięsień zwieracza tęczówki. Prowadzi to do rozszerzenia źrenicy (mydriasis). Zahamowana jest również 
+cholinergiczna stymulacja akomodacyjnego mięśnia rzęskowego soczewki. Powoduje to porażenie akomodacji 
+(cykloplegia). 
+Najczęściej zgłaszanymi zdarzeniami niepożądanymi podczas stosowania zalecanych dawek są: światłowstręt 
+(25%), zmniejszona ostrość wzroku do bliży (7,5%) i alergia (2,9%). 
+Rekomendacje refundacyjne 
+Produkt leczniczy Miofree® nie jest objęty refundacją w Polsce; nie znajduje się na liście leków refundowanych. Lek 
+jest dostępny wyłącznie na receptę w 100% odpłatności. 
+Komparatory 
+Wytyczne opracowane przez polskie i kluczowe międzynarodowe organizacje są zbieżne w stanowisku, akcentując 
+potrzebę strategii terapeutycznej opartej na trzech elementach: środowiskowych modyfikacjach, korekcji optycznej 
+i interwencji farmakologicznej. 
+Polskie wytyczne PTO na rok 2024 za terapię pierwszego wyboru w zapobieganie lub spowolnienie progresji 
+krótkowzroczności u dzieci i młodzieży, uznają interwencje optyczne (okulary i soczewki) oraz farmakoterapię 
+z zastosowaniem atropiny w postaci kropli do oczu.  
+W terapii krótkowzroczności w Polsce pacjenci mają dostępne i refundowane okulary, soczewki i recepturową 
+atropiną. 
+Wybór komparatora do analizy 
+W związku z zarejestrowanym wskazaniem leku Miofree® (siarczan atropiny) do spowalniania progresji 
+krótkowzroczności u dzieci i młodzieży, opcje terapeutyczne, które stanowią jego komparatory w analizie HTA, 
+zgodne z wytycznymi klinicznymi, są następujące: 
+• korekcja optyczna – standardowe okulary jednoogniskowe, standardowe soczewki kontaktowe 
+jednoogniskowe; 
+• preparat recepturowy atropiny. 
+W praktyce oznacza to, że w ramach analizy klinicznej poszukiwane będą badania kliniczne porównujące pacjentów 
+leczonych atropiną w połączeniu z okularami, bądź soczewkami vs. pacjentów stosujących tylko standardowe 
+okulary jednoogniskowe lub standardowe soczewki kontaktowe jednoogniskowe. 
+Porównanie kliniczne preparatu Miofree® zwierającego 0,01% atropiny z kroplami recepturowymi atropiny 0,01% 
+nie jest zasadne, ponieważ w obu przypadkach stosowana jest ta sama substancja czynna w identycznym stężeniu, 
+a oczekiwany efekt kliniczny wynika z ekspozycji na atropinę 0,01% (potencjalne różnice dotyczą głównie jakości i 
+aspektów praktycznych, a nie skuteczności).  
+Analogiczne komparatory zostaną wykorzystane w pozostałych częściach niniejszego raportu HTA. 
+Punkty końcowe 
+W kwestii skuteczności, rozpatrzone zostaną: 
+• wydłużenie osiowe gałki ocznej, 
+• progresja krótkowzroczności. 
+W ocenie bezpieczeństwa przyjęto następujące punkty końcowe: 
+• długoterminowe powikłania krótkowzroczności, 
+• zdarzenia niepożądane, 
+• jakość życia. 
+Typ badania 
+Do analizy głównej (przeglądu systematycznego), zgodnie z polskimi wytycznymi, zostaną włączone w pierwszej 
+kolejności badania pierwotne o najwyższej wiarygodności, zgodnie z klasyfikacją doniesień naukowych: 
+Analiza problemu decyzyjnego dla produktu leczniczego Miofree® (siarczan atropiny) w celu zahamowania progresji krótkowzroczności  
+u dzieci i młodzieży w wieku od 6 do 18 lat 
+11 
+EconMed Europe Sp. z o.o. www.econmed.eu 
+ 
+kontrolowana próba kliniczna z randomizacją (ang. randomised controlled trial, RCT) umożliwiające ocenę 
+skuteczności i/lub bezpieczeństwa produktu leczniczego Miofree® (siarczan atropiny) w populacji pediatrycznej. 
+W przypadku nieodnalezienia badań typu RCT, do analizy włączone zostaną również badania o niższym poziomie 
+wiarygodności tj. badania z grupą kontrolną bez randomizacji oraz badania obserwacyjne.  
+Do analizy zostaną także włączone badania pozwalające na ocenę efektywności praktycznej atropiny (bez 
+ograniczenia ze względu na rodzaj badania, w tym również bez grupy kontrolnej, przeprowadzone w warunkach 
+rzeczywistej praktyki klinicznej) w populacji dzieci i młodzieży od 6 do 18 roku życia z krótkowzrocznością. 
+ Analiza problemu decyzyjnego dla produktu leczniczego Miofree (Atropini sulfas) w celu zahamowania krótkowzroczności  
+u dzieci i młodzieży w wieku od 6 do 18 lat 
+12 
+EconMed Europe Sp. z o.o. www.econmed.eu 
+ 
+2. Cel analizy 
+Przedmiotem analizy problemu decyzyjnego (APD) dla produktu leczniczego Miofree® 
+(siarczan atropiny), stosowanego w populacji dzieci i młodzieży od 6 do 18 roku życia w celu 
+zahamowania progresji krótkowzroczności, jest wskazanie kierunków i zakresu oceny 
+technologii medycznej w ramach analiz wchodzących w skład raportu HTA (ang. health 
+technology assessment). Dane przedstawione w niniejszym dokumencie posłużą do 
+wykonania analizy klinicznej, ekonomicznej oraz do oceny wpływu wnioskowanego produktu 
+na budżet płatnika. 
+Rezultatem wykonanej analizy będzie określenie schematu PICOS: populacja, interwencja, 
+komparatory, punkty końcowe, typ badań (ang. Population, Intervention, Comparator, 
+Outcomes, Study), który nakreśli ramy przeprowadzenia raportu HTA dla produktu leczniczego 
+Miofree® w docelowej populacji chorych. 
+Przedstawiona analiza decyzyjna zawiera opis problemu zdrowotnego, przegląd aktualnych 
+wytycznych postępowania terapeutycznego wraz z uwzględnieniem klasy zaleceń i poziomu 
+ich wiarygodności, przegląd rekomendacji wnioskowanego leku w wybranych agencjach oceny 
+technologii medycznych, opis rozpatrywanego leku wraz z opcjami terapeutycznymi, z którymi 
+należy go porównać w ramach HTA. 
+Analiza zawiera również prezentację aktualnego statusu finansowania dostępnych obecnie 
+opcji terapeutycznych przez płatnika publicznego oraz wskazanie propozycji sposobu 
+finansowania wnioskowanej technologii w ramach wykazu leków refundacyjnych  wydawanych 
+w aptece na receptę. 

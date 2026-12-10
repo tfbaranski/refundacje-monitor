@@ -1,0 +1,49 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9704-118-2026-zlc",
+ "pola": {
+  "produkt": "Zasadność wprowadzenia zmian w dotychczasowym opisie programu lekowego B.114. leczenie chorych na ostrą białaćzkę szpikową dotyczących zastosowania substancji czynnej wenetoklaks",
+  "podstawa": "art. 40 ust. 1 ust. ref.",
+  "znak": "PLR2.4506.7.2025.1.PR; 17.03.2026",
+  "dotyczy": "Przygotowania opinii Rady Przejrzystości"
+ },
+ "dokumenty": [
+  {
+   "typ": "SRP",
+   "nazwa": "ORP 98/2026 do zlecenia 118/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/118/SRP/260713.190.98%20Wenetoklaks%20I%20linia%20artykuł%2040%20zacz%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "8ca17f8f54e9def47d9da8abcc15928b86a1d646b431ae1b180e743c534c2193",
+   "rozmiar": 411822,
+   "tekst": "teksty/aotmit/2026/118/SRP_8ca17f8f54.txt"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "ORP 99/2026 do zlecenia 118/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/118/SRP/260713.191.99%20Wenetoklaks%20II%20linia%20artykuł%2040%20zacz%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "e870714ff0cb03dcd37a14f9f22fe1e8e309ef834255c21be26d6d1461c0f80b",
+   "rozmiar": 410400,
+   "tekst": "teksty/aotmit/2026/118/SRP_e870714ff0.txt"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "ORP 100/2026 do zlecenia 118/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/118/SRP/260713.192.100%20Wenetoklaks%20HSCT%20artykuł%2040%20zacz%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "7e5ee1396c50956e1fef5a38b98d964eae401597c6a6e936c71987062f3c72f1",
+   "rozmiar": 427479,
+   "tekst": "teksty/aotmit/2026/118/SRP_7e5ee1396c.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-07-03 00:15:19",
+ "poprawiono": "2026-07-16 13:57:11",
+ "data_wplyniecia": "2026-03-17",
+ "nr": "118/2026",
+ "lp": 118,
+ "rok": 2026,
+ "produkt_lista": "Zasadność wprowadzenia zmian w dotychczasowym opisie programu lekowego B.114. leczenie chorych na ostrą białaćzkę szpikową dotyczących zastosowania substancji czynnej wenetoklaks",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

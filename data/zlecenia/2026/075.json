@@ -1,0 +1,41 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9607-75-2026-zlc",
+ "pola": {
+  "produkt": "Plenadren, hydrocortisonum, tabletki o zmodyfikowanym uwalnianiu 20 mg",
+  "wskazanie": "autoimmunizacyjny zespół niedoczynności wielogruczołowej u indywidualnego pacjenta",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.850.2026.1.AB; 14.05.2026",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/075/RPT/DOWM.414.4.2026_Plenadren.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "db6bddf3b1c2d4dd0bd969090aafa0cdf953f5c51ce23bcd1ad5b23bdaa11c7d",
+   "rozmiar": 1000380,
+   "tekst": "teksty/aotmit/2026/075/RPT_db6bddf3b1.txt"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 185/2026 do zlecenia: 75/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/075/SRP/261130.334.185%20Plenadren%20artykuł%2039%20zacz%20.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "039f2a45ab0c0bd01744345377bc30c545cb173a06801f6e18ac30616309d57a",
+   "rozmiar": 378308,
+   "tekst": "teksty/aotmit/2026/075/SRP_039f2a45ab.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-05-25 16:02:12",
+ "poprawiono": "2026-12-02 15:22:36",
+ "data_wplyniecia": "2026-05-14",
+ "nr": "75/2026",
+ "lp": 75,
+ "rok": 2026,
+ "produkt_lista": "Plenadren, hydrocortisonum, tabletki o zmodyfikowanym uwalnianiu 20 mg",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

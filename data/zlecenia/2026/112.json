@@ -1,0 +1,50 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9686-112-2026-zlc",
+ "pola": {
+  "produkt": "Mytelase, Ambenonii chloridum, tabletki",
+  "wskazanie": "miastenia ciężka rzekomoporaźna w przypadku nietolerancji pirydostygminy",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.1269.2026.1.KSz; 12.06.2026",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/112/RPT/DOWM.414.3.2026%20Mytelase.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "ee9e71c793c15776d783659e541cacc08d8b79dc121cfd92a038ddd0ead7e3c1",
+   "rozmiar": 890220,
+   "tekst": "teksty/aotmit/2026/112/RPT_ee9e71c793.txt"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 143/2026 do zlecenia: 112/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/112/SRP/260928.281.143%20Mytelase%20artykuł%2039%20zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "18864c03a0ad84456c716fce44aae11cf192c08f0e8aae7b19ef72c216806e5f",
+   "rozmiar": 369155,
+   "tekst": "teksty/aotmit/2026/112/SRP_18864c03a0.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 149/2026 do zlecenia MZ nr 112/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/112/REK/2026%2010%2001%20Rekomendacja%20149_2026%20Mytelase_Biuletyn.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "3320ff4c2915a9f248bf275264c559b3d6d08d9f2365effbd5b0be302e3d83ce",
+   "rozmiar": 631110,
+   "tekst": "teksty/aotmit/2026/112/REK_3320ff4c29.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-06-17 15:20:07",
+ "poprawiono": "2026-10-05 12:31:07",
+ "data_wplyniecia": "2026-06-12",
+ "nr": "112/2026",
+ "lp": 112,
+ "rok": 2026,
+ "produkt_lista": "Mytelase, Ambenonii chloridum, tabletki",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

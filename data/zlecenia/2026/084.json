@@ -1,0 +1,41 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9625-84-2026-zlc",
+ "pola": {
+  "produkt": "Zasadność wprowadzenia zmian w ramach programu lekowego: B.6. LECZENIE CHORYCH NA RAKA PŁUCA (ICD-10: C34) ORAZ MIĘDZYBŁONIAKA OPŁUCNEJ (ICD-10: C45)",
+  "podstawa": "art. 16a ust 5 ust. ref.",
+  "znak": "PLR2.4504.130.2026.DG",
+  "dotyczy": "Przygotowania opinii Prezesa Agencji",
+  "ORP": "Opinia Prezesa"
+ },
+ "dokumenty": [
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 90/2026 do zlecenia: 84/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/084/ORP/260601.165.90%20Zmiany%20w%20programie%20lekowym%20B.6.%20artykuł%2031s_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "68ed522c57d4f97e0d9985d369ec69c13aa0489790a80514b9a4c56fcf4becd9",
+   "rozmiar": 454273,
+   "tekst": "teksty/aotmit/2026/084/ORP_68ed522c57.txt"
+  },
+  {
+   "typ": "OPZ",
+   "nazwa": "Opinia nr 43/2026 do zlecenia MZ nr 84/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/084/OPZ/Opinia%20nr%2043_2026%20do%20zlecenia%20MZ%20nr%2084_2026_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "62ec1d5762199b7d7ceae268e22fd3c8ed4350a4695023f258f28ba8f0b72969",
+   "rozmiar": 268967,
+   "tekst": "teksty/aotmit/2026/084/OPZ_62ec1d5762.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-05-27 10:13:55",
+ "poprawiono": "2026-08-03 16:57:31",
+ "data_wplyniecia": null,
+ "nr": "84/2026",
+ "lp": 84,
+ "rok": 2026,
+ "produkt_lista": "Zasadność wprowadzenia zmian w ramach programu lekowego: B.6. LECZENIE CHORYCH NA RAKA PŁUCA (ICD-10: C34) ORAZ MIĘDZYBŁONIAKA OPŁUCNEJ (ICD-10: C45)",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

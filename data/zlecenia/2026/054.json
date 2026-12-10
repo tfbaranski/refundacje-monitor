@@ -1,0 +1,103 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9557-54-2026-zlc",
+ "pola": {
+  "produkt": "Mounjaro KwikPen, Tirzepatydum, Roztwór do wstrzykiwań we wstrzykiwaczu, 15 mg, 1 wstrzyk., GTIN: 05907677973253, Mounjaro KwikPen, Tirzepatydum, Roztwór do wstrzykiwań we wstrzykiwaczu, 12,5 mg, 1 wstrzyk., GTIN: 05907677973246, Mounjaro KwikPen, Tirzepatydum, Roztwór do wstrzykiwań we wstrzykiwaczu, 10 mg, 1 wstrzyk., GTIN: 05907677973239, Mounjaro KwikPen, Tirzepatydum, Roztwór do wstrzykiwań we wstrzykiwaczu, 7,5 mg, 1 wstrzyk., GTIN: 05907677973222, Mounjaro KwikPen, Tirzepatydum, Roztwór do wstrzykiwań we wstrzykiwaczu, 5 mg, 1 wstrzyk., GTIN: 05907677973215, Mounjaro KwikPen, Tirzepatydum, Roztwór do wstrzykiwań we wstrzykiwaczu, 2,5mg, 1 wstrzyk., GTIN: 05907677973208",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2320.2025.19.KKL PLR.4500.2321.2025.20.KKL PLR.4500.2322.2025.20.KKL PLR.4500.2323.2025.20.KKL PLR.4500.2324.2025.19.KKL PLR.4500.2325.2025.21.KKL; 03.04.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "26.06.2026r. BIP – 054/2026, analiza OTOW.4131.4.2026 Marek Kustosz Uwaga 1. Uwagi ogólne wskazujące na istnienie niezaspokojonej potrzeby medycznej i konieczność zapewnienia dostępu do leczenia. Uwaga 2. Uwagi ogólne wskazujące na potrzebę zapewnienia spójnej, interdyscyplinarnej ścieżki leczenia. Uwaga 3. Uwaga dotyczy kryteriów kwalifikacji do części A. Programu Lekowego (subpopulacji młodych dorosłych). Uwagi mają charakter ogólny i nie odnoszą się wprost do konkretnych treści w AWA. Anna Kuryłowicz Uwaga ogólna dotycząca leczenia otyłości, niezaspokojonej potrzeby zdrowotnej, farmakoterapii tirzepatydem oraz potrzeby modyfikacji niektórych zapisów programu lekowego. Uwagi mają charakter ogólny i nie odnoszą się wprost do konkretnych treści w AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 54/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/054/AW/054_OTOW.4131.4.2026_Mounjaro_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "2f3f64aa49feffaf44d9b2c35334b01003d09e8365bf1e5cc08b2ad16db32221",
+   "rozmiar": 5833742,
+   "tekst": "teksty/aotmit/2026/054/AW_2f3f64aa49.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 54/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/054/AW/054_OTOW.4131.4.2026_Mounjaro_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "730388d8eb9e8c9f19cda9a7a444403d4e85a85d522e7df592e854ea56bda186",
+   "rozmiar": 13098946
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 54/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/054/AW/054_OTOW.4131.4.2026_Mounjaro_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "b62c8454ae43fe37168514791bc8b77e8f5bbbfa708ffeabb9be9afebc10287e",
+   "rozmiar": 8438284
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 54/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/054/AW/054_OTOW.4131.4.2026_Mounjaro_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "4b85f52e54c673e646a27343e5536241bbb1cc2e84b76258f4073d8c5c3df89e",
+   "rozmiar": 7423260
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 54/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/054/AW/054_OTOW.4131.4.2026_Mounjaro_UZUP.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "f136b6833495b248a7fa4d2f5eec15009a03f75aadb357084cdf0adf0e3cb6fa",
+   "rozmiar": 167000
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 54/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/054/AWA/054_OTOW.4131.4.2026_Mounjaro_AWA_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "8938875ef67312fd3495a0615aad0f517a9c2d501ac4656cf50dde9f6e274f89",
+   "rozmiar": 2193737,
+   "tekst": "teksty/aotmit/2026/054/AWA_8938875ef6.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 54/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/054/UW/054%20uwagi%20do%20analizy%20OTOW.4131.4.2026%20Mounjaro.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "e55ae08f50ba609194e6b2246e6d4dd71e2d0014951cc751ced79bda7e0a6dc7",
+   "rozmiar": 44206
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 81/2026 do zlecenia: 54/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/054/SRP/260629.175.81%20Mounjaro%20KwikPen%20artykuł%2035%20zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "cf8bf9fff4bf3c20be62b16269167250cc1e2e741ec197c64f35dfad8d24cecd",
+   "rozmiar": 406819,
+   "tekst": "teksty/aotmit/2026/054/SRP_cf8bf9fff4.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 87/2026 do zlecenia MZ nr 54/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/054/REK/Rekomendacja%20nr%2087_2026%20do%20zlecenia%20MZ%20nr%2054_2026_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "ecdbad09bd7ea25f18d2a925448c6bf865b15e5cc46e0f02c4c293870d9d06bf",
+   "rozmiar": 690909,
+   "tekst": "teksty/aotmit/2026/054/REK_ecdbad09bd.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "Marek Kustosz",
+  "Anna Kuryłowicz"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Mounjaro KwikPen (tirzepatyd) we wskazaniu: Leczenie choroby otyłościowej (ICD10: E.66))",
+ "awa_nr": "BIP – 054/2026, analiza OTOW.4131.4.2026",
+ "utworzono": "2026-04-07 15:51:21",
+ "poprawiono": "2026-06-30 16:48:29",
+ "data_wplyniecia": "2026-04-03",
+ "nr": "54/2026",
+ "lp": 54,
+ "rok": 2026,
+ "produkt_lista": "Mounjaro KwikPen, Tirzepatydum, Roztwór do wstrzykiwań we wstrzykiwaczu, 15 mg, 1 wstrzyk., GTIN: 05907677973253, Mounjaro KwikPen, Tirzepatydum, Roztwór do wstrzykiwań we wstrzykiwaczu, 12,5 mg, 1 wstrzyk., GTIN: 05907677973246, Mounjaro KwikPen, Tirzepatydum, Roztwór do wstrzykiwań we wstrzykiwaczu, 10 mg, 1 wstrzyk., GTIN: 05907677973239, Mounjaro KwikPen, Tirzepatydum, Roztwór do wstrzykiwań we wstrzykiwaczu, 7,5 mg, 1 wstrzyk., GTIN: 05907677973222, Mounjaro KwikPen, Tirzepatydum, Roztwór do wstrzykiwań we wstrzykiwaczu, 5 mg, 1 wstrzyk., GTIN: 05907677973215, Mounjaro KwikPen, Tirzepatydum, Roztwór do wstrzykiwań we wstrzykiwaczu, 2,5mg, 1 wstrzyk., GTIN: 05907677973208",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

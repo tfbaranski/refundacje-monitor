@@ -1,0 +1,41 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9507-38-2026-zlc",
+ "pola": {
+  "produkt": "Zasadność wprowadzenia zmian w programie lekowym B.38 Leczenie niskorosłych dzieci z przewlekłą niewydolnością nerek (ICD-10 N18)",
+  "podstawa": "art. 16 a ust. 5 ust. ref.",
+  "znak": "PLR2.4504.39.2026.EL; 03.03.2026",
+  "dotyczy": "Przygotowania opinii Prezesa Agencji",
+  "ORP": "Opinia Prezesa"
+ },
+ "dokumenty": [
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 80/2026 do zlecenia: 38/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/038/ORP/260511.141.80%20Zmiany%20w%20B.38%20Niskorosłość%20B.38%20artykuł%2031s_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "713513f72e7c65da54ee5af679c0570298e5978695356b39c6c736ca4cc69f36",
+   "rozmiar": 382141,
+   "tekst": "teksty/aotmit/2026/038/ORP_713513f72e.txt"
+  },
+  {
+   "typ": "OPZ",
+   "nazwa": "Opinia nr 35/2026 do zlecenia MZ nr 38/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/038/OPZ/2026%2005%2012%20Opina%20zmiany%20program%20lekowy%20B.38%20Biuletyn.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "ce6ef9fdb68ced77e0e6f9930f1843889d33fd9e1d9118f425abc029914b05e3",
+   "rozmiar": 278493,
+   "tekst": "teksty/aotmit/2026/038/OPZ_ce6ef9fdb6.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-03-04 14:42:19",
+ "poprawiono": "2026-05-18 15:48:45",
+ "data_wplyniecia": "2026-03-03",
+ "nr": "38/2026",
+ "lp": 38,
+ "rok": 2026,
+ "produkt_lista": "Zasadność wprowadzenia zmian w programie lekowym B.38 Leczenie niskorosłych dzieci z przewlekłą niewydolnością nerek (ICD-10 N18)",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

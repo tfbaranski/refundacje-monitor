@@ -1,0 +1,88 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9838-179-2026-zlc",
+ "pola": {
+  "produkt": "Keytruda, Pembrolizumabum, Koncentrat do sporządzania roztworu do infuzji, 25 mg/ml, 1 fiol., GTIN: 05901549325126 (postać dożylna)",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1120.2026.10.WMO",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "04.12.2026r. Uwaga ogólna podkreślająca znaczenie immunoterapii w leczeniu raka jajnika. W uwadze zawarto apel o refundację pembrolizumabu we wnioskowanym wskazaniu. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga ogólna wskazująca na problem zdrowotny jakim jest raka jajnika. W uwadze zawarto również rekomendację refundacji pembrolizumabu we wnioskowanym wskazaniu. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga ogólna wskazująca na wyzwania w obszarze ginekologii onkologicznej oraz sytuację pacjentek chorujących na platynoopornego raka jajnika. W uwadze wyrażono również poparcie dla refundacji pembrolizumabu we wnioskowanym wskazaniu. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga ogólna wskazująca na problem zdrowotny oraz sytuację pacjentek chorujących na platynoopornego raka jajnika. W uwadze wyrażono również poparcie dla refundacji pembrolizumabu we wnioskowanym wskazaniu. Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 179/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/179/AW/179_AW_OTOW.4131.12.2026_Keytruda_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "1bb844cced3f435e4202ba44d6f0fcbd707d880944598b9de7f014b55b5681ab",
+   "rozmiar": 7694898,
+   "tekst": "teksty/aotmit/2026/179/AW_1bb844cced.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 179/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/179/AW/179_AW_OTOW.4131.12.2026_Keytruda_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "2e30a9e62422c92fb5d4c8a0397909abdc3bff64f8aadb4e13c726248fb28159",
+   "rozmiar": 6412473
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 179/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/179/AW/179_AW_OTOW.4131.12.2026_Keytruda_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "aeeebc4e140e920f72497c42e0ddac3856f548e663485a1ba0a1f4fb8f304508",
+   "rozmiar": 6709344
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 179/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/179/AW/179_AW_OTOW.4131.12.2026_Keytruda_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "befc0b54de5d493780cf44de55f24e20a0377f97eb1c7e557efce73be618b10d",
+   "rozmiar": 5421277
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 179/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/179/AW/179_AW_OTOW.4131.12.2026_Keytruda_Aneks.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "3a939c48633baa1c886a8eb1959f3b7fd9faaf4d63b9b4275803ed041d098f9d",
+   "rozmiar": 1245442
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 179/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/179/AWA/179_AWA_OTOW.4131.12.2026_Keytruda_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "b6ebfebfcbc6a1ee7dd53ed6d2d256c7af32842b80f04d6074ae61ac1997085b",
+   "rozmiar": 1336548,
+   "tekst": "teksty/aotmit/2026/179/AWA_b6ebfebfcb.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej do zlecenia 179/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/179/UW/179_UW_FORM_OTOW.4131.12.2026_Keytruda.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "b55ffc2328c7a814bba3fda6ed6a4d3472b8306d539c34944038e538333355af",
+   "rozmiar": 44498
+  }
+ ],
+ "zglaszajacy": [
+  "LP",
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Keytruda (pembrolizumab i.v.) w ramach programu lekowego B.50. „Leczenie chorych na raka jajnika, raka jajowodu lub raka otrzewnej (ICD-10: C56, C57, C48)”, w połączeniu z paklitakselem z lub bez bewacyzumabu w leczeniu dorosłych pacjentek z opornym na platynę rakiem jajnika, rakiem jajowodu lub pierwotnym rakiem otrzewnej z ekspresją PD-L1 z CPS ≥ 1, po niepowodzeniu od jednej do dwóch linii leczenia systemowego.",
+ "awa_nr": "OTOW.4131.12.2026",
+ "utworzono": "2026-09-09 15:54:38",
+ "poprawiono": "2026-12-07 15:35:16",
+ "data_wplyniecia": null,
+ "nr": "179/2026",
+ "lp": 179,
+ "rok": 2026,
+ "produkt_lista": "Keytruda, Pembrolizumabum, Koncentrat do sporządzania roztworu do infuzji, 25 mg/ml, 1 fiol., GTIN: 05901549325126 (postać dożylna)",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

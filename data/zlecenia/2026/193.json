@@ -1,0 +1,31 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9868-193-2026-zlc",
+ "pola": {
+  "produkt": "Zasadność wprowadzenia zmian ramach programu lekowego B.125. LECZENIE PACJENTÓW CHORYCH NA KOLCZYSTOKOMÓRKOWEGO RAKA SKÓRY (ICD-10: C44.12, C44.22, C44.32, C44.42, C44.52, C44.62, C44.72, C44.82, C44.92)",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4504.291.2026.1.EB; 17.09.2026",
+  "dotyczy": "Przygotowania materiałów analitycznych"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/193/RPT/193_DRTM.4121.2.2026_Zmiany%20w%20programie%20B.125._BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "096d7499acfc1c456ee292fce1d0ba053a16a4a303271dac9983a73bd0c0cc96",
+   "rozmiar": 1352529,
+   "tekst": "teksty/aotmit/2026/193/RPT_096d7499ac.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-09-30 13:46:30",
+ "poprawiono": "2026-11-02 23:57:45",
+ "data_wplyniecia": "2026-09-17",
+ "nr": "193/2026",
+ "lp": 193,
+ "rok": 2026,
+ "produkt_lista": "Zasadność wprowadzenia zmian ramach programu lekowego B.125. LECZENIE PACJENTÓW CHORYCH NA KOLCZYSTOKOMÓRKOWEGO RAKA SKÓRY (ICD-10: C44.12, C44.22, C44.32, C44.42, C44.52, C44.62, C44.72, C44.82, C44.92)",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

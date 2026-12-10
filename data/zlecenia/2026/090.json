@@ -1,0 +1,40 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9637-90-2026-zlc",
+ "pola": {
+  "produkt": "Porada specjalistyczna - leczenie zeza",
+  "podstawa": "art. 31 n pkt. 5",
+  "znak": "ASG.741.16.2026.MK; 10.06.2026",
+  "dotyczy": "Przygotowanie oceny i opinii dotyczącej zasadności proponowanych zmian warunków realizacji świadczenia gwarantowanego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/090/RPT/Raport%20analityczny%20Porada%20leczenia%20zeza.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "ebb31cc7ea1b6cc49ae4e8880fc832cb1bbfe9e9a3b0afb407b41a08ac69b545",
+   "rozmiar": 1075971,
+   "tekst": "teksty/aotmit/2026/090/RPT_ebb31cc7ea.txt"
+  },
+  {
+   "typ": "OPZ",
+   "nazwa": "Opinia 57/2026 do zlecenia 90/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/090/OPZ/OPINIA%2057%202026%20w%20sprawie%20zmiany%20warunków%20porady%20leczenie%20zeza.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "5082a1614d3f2acc8b01bb441d4a45a02a52ec29a1fb96e1d6ecd4f3248d6e4d",
+   "rozmiar": 168681,
+   "tekst": "teksty/aotmit/2026/090/OPZ_5082a1614d.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-05-27 10:25:57",
+ "poprawiono": "2026-08-10 21:24:21",
+ "data_wplyniecia": "2026-06-10",
+ "nr": "90/2026",
+ "lp": 90,
+ "rok": 2026,
+ "produkt_lista": "Porada specjalistyczna - leczenie zeza",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

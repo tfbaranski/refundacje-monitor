@@ -1,0 +1,50 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9829-177-2026-zlc",
+ "pola": {
+  "produkt": "Xiaflex, collagenasum clostridium histolyticum, proszek i rozpuszczalnik do sporządzania roztworu do wstrzykiwań",
+  "wskazanie": "choroba Peyroniego po nieskutecznym leczeniu zabiegami ESWT, niesterydowymi lekami przeciwzapalnymi, tadalafilem, interferonem alfa, witaminą E i terapią trakcyjną bez możliwości leczenia chirurgicznego",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.1759.2026.1.AB; 03.09.2026",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/177/RPT/Raport_Xiaflex_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "25e832937a8595ee366c179125881327efd584a2a8ecf6ba0ee87e9b66933d5a",
+   "rozmiar": 461756,
+   "tekst": "teksty/aotmit/2026/177/RPT_25e832937a.txt"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 149/2026 do zlecenia: 177/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/177/SRP/261012.287.149%20Xiaflex%20artykuł%2039%20zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "efdd99ee763d40dac58952def6fcdd87e01ce16dd96db2ba8a2e8ee3dc0174aa",
+   "rozmiar": 378045,
+   "tekst": "teksty/aotmit/2026/177/SRP_efdd99ee76.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 155/2026 do zlecenia 177/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/177/REK/2026%2010%2014%20Rekomendacja%20155_2026%20Xiaflex%20_publikacja%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "3302dcd201ac94827f3661e6fe5c616c933b0e2172e890cf12edee88df509e96",
+   "rozmiar": 615365,
+   "tekst": "teksty/aotmit/2026/177/REK_3302dcd201.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-09-04 17:04:39",
+ "poprawiono": "2026-10-19 15:53:10",
+ "data_wplyniecia": "2026-09-03",
+ "nr": "177/2026",
+ "lp": 177,
+ "rok": 2026,
+ "produkt_lista": "Xiaflex, collagenasum clostridium histolyticum, proszek i rozpuszczalnik do sporządzania roztworu do wstrzykiwań",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

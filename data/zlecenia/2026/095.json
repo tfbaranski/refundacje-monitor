@@ -1,0 +1,31 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9647-95-2026-zlc",
+ "pola": {
+  "produkt": "Leczenie pacjentów z rakiem nerki (ICD-10: C64)",
+  "podstawa": "art. 16 a ust. 5 ust. ref.",
+  "znak": "PLR2.4503.5.2.2025.KK; 11.03.2026",
+  "dotyczy": "Przygotowania opinii Prezesa"
+ },
+ "dokumenty": [
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 87/2026 do zlecenia: 95/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/095/ORP/260601.162.87%20Zmiany%20w%20programie%20lekowym%20B.10.%20artykuł%2031s_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "90ed61610b5649a1ba7ab2edbead25480138bae6c5942d479dacb16d357ea927",
+   "rozmiar": 394733,
+   "tekst": "teksty/aotmit/2026/095/ORP_90ed61610b.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-05-27 10:40:05",
+ "poprawiono": "2026-06-05 12:13:57",
+ "data_wplyniecia": "2026-03-11",
+ "nr": "95/2026",
+ "lp": 95,
+ "rok": 2026,
+ "produkt_lista": "Leczenie pacjentów z rakiem nerki (ICD-10: C64)",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

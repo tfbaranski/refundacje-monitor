@@ -1,0 +1,49 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9585-66-2026-zlc",
+ "pola": {
+  "produkt": "Centrum Zdrowia Psychicznego",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "DLGT.0210.5.2025.AM; 22.04.2026",
+  "dotyczy": "Przygotowania rekomendacji dla zakwalifikowania świadczenia opieki zdrowotnej"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/066/RPT/Raport%20analityczny%20(1).pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "9f380276e407ccc3482720ad49dfa9f4c88809138a132b707cb1d22f75df2231",
+   "rozmiar": 638069,
+   "tekst": "teksty/aotmit/2026/066/RPT_9f380276e4.txt"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 63/2026 do zlecenia: 66/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/066/SRP/260518.146.63%20Centrum%20Zdrowia%20Psychicznego%20artykuł%2031c%20zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "1e8ddd76b5ddf6bba2647bf410c2b4114ba3eea387a174b8ae7799377a7d0724",
+   "rozmiar": 370329,
+   "tekst": "teksty/aotmit/2026/066/SRP_1e8ddd76b5.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/066/REK/Rekomendacja%2068%202026%20Centrum%20Zdrowia%20Psychicznego.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "f82168106ade8162ba3e0e5e0617ff4cbbc483fcbce3d263342ec489ff03df12",
+   "rozmiar": 170278,
+   "tekst": "teksty/aotmit/2026/066/REK_f82168106a.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-04-30 08:05:22",
+ "poprawiono": "2026-05-25 15:52:39",
+ "data_wplyniecia": "2026-04-22",
+ "nr": "66/2026",
+ "lp": 66,
+ "rok": 2026,
+ "produkt_lista": "Centrum Zdrowia Psychicznego",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

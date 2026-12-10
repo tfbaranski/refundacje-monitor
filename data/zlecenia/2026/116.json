@@ -1,0 +1,59 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9695-116-2026-zlc",
+ "pola": {
+  "produkt": "Dokonanie analizy oraz przygotowanie raportu w sprawie zmiany sposobu lub poziomu finansowania świadczeń opieki zdrowotnej i wydanie rekomendacji, w związku z nadzwyczajnym wzrostem kosztów udzielania tych świadczeń, w szczególności w związku ze wzrostem najniższego wynagrodzenia zasadniczego określanego przepisami ustawy z dnia 8 czerwca 2017 r. o sposobie ustalania najniższego wynagrodzenia zasadniczego niektórych pracowników zatrudnionych w podmiotach leczniczych",
+  "podstawa": "art. 31n pkt 2c w związku z art. 31ha ustawy o świad.",
+  "znak": "ASG.7801.2.2026.MK; 23.03.2026",
+  "dotyczy": "Dokonania analizy oraz przygotowania raportu w sprawie zmiany sposobu lub poziomu finansowania świadczeń opieki zdrowotnej i wydanie rekomendacji, w związku z nadzwyczajnym wzrostem kosztów udzielania tych świadczeń, w szczególności w związku ze wzrostem najniższego wynagrodzenia zasadniczego określanego przepisami ustawy z dnia 8 czerwca 2017 r. o sposobie ustalania najniższego wynagrodzenia zasadniczego niektórych pracowników zatrudnionych w podmiotach leczniczych",
+  "REK": "(Dodano: 02.07.2026 r.) (Dodano: 02.07.2026 r.) (Dodano: 02.07.2026 r.) (Dodano: 02.07.2026 r.)"
+ },
+ "dokumenty": [
+  {
+   "typ": "REK",
+   "nazwa": "Obwieszczenie dot. Rekomendacji nr 84/2026 w sprawie zmiany sposobu lub poziomu finansowania świadczeń opieki zdrowotnej",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/116/REK/2025%2007%2002%20Obwieszczenie%20Rekomendacja%2084%202026-sig.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "7879de39b482f7fd393040bcc7d43bfbfe1328335ee0343c0c71bc47322e375a",
+   "rozmiar": 1782305,
+   "tekst": "teksty/aotmit/2026/116/REK_7879de39b4.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Akceptacja MZ rekomendacji",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/116/REK/Akceptacja%20MZ.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "058c7c225461dea187ba38d7ed2784ff557743f44a96fc9d3dad8357568ea4a7",
+   "rozmiar": 86113,
+   "tekst": "teksty/aotmit/2026/116/REK_058c7c2254.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Raport DMiAS.53.1.2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/116/REK/Raport%20DMiAS.53.1.2026.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "e509ca137f710050f8bcdafd18c88bf58a7d10e72a8fba8cf2e21f0b9ea489db",
+   "rozmiar": 477886,
+   "tekst": "teksty/aotmit/2026/116/REK_e509ca137f.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Załącznik 1 do raportu",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/116/REK/Załącznik%201%20do%20raportu.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "d72e744cc6239b71cd4a54fc8a179fdd715f93fe3b66200428a3bf1c6d1bf83c",
+   "rozmiar": 196832,
+   "tekst": "teksty/aotmit/2026/116/REK_d72e744cc6.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-07-02 10:09:39",
+ "poprawiono": "2026-07-02 12:09:15",
+ "data_wplyniecia": "2026-03-23",
+ "nr": "116/2026",
+ "lp": 116,
+ "rok": 2026,
+ "produkt_lista": "Dokonanie analizy oraz przygotowanie raportu w sprawie zmiany sposobu lub poziomu finansowania świadczeń opieki zdrowotnej i wydanie rekomendacji, w związku z nadzwyczajnym wzrostem kosztów udzielania tych świadczeń, w szczególności w związku ze wzrostem najniższego wynagrodzenia zasadniczego określanego przepisami ustawy z dnia 8 czerwca 2017 r. o sposobie ustalania najniższego wynagrodzenia zasadniczego niektórych pracowników zatrudnionych w podmiotach leczniczych",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

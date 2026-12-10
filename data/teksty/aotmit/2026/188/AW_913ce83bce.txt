@@ -1,0 +1,259 @@
+NA IZ  ROB U Y NE ONA IZ  ROB U Y NE OANALIZA PROBLEMU DECYZYJNEGOANALIZA PROBLEMU DECYZYJNEGO 
+Elacestrant (Orserdu®) w leczeniu 
+zawansowanego, hormonowrażliwego, 
+HER2-ujemnego raka piersi z aktywującą 
+mutacją w genie ESR1 
+WERSJA 1.0 
+MAJ 2026, KRAKÓW 
+  
+  
+  
+ 
+Elacestrant (Orserdu®) w leczeniu zawansowanego, hormonowrażliwego, HER2-ujemnego raka piersi z aktywującą mutacją w genie ESR1 
+ HTA Consulting 2026 (www.hta.pl) Strona 2 
+HTA Consulting  
+ul. Starowiślna 17/3, 31-038 Kraków 
+tel.: +48 (0) 12 421-88-32 
+www.hta.pl 
+ 
+Projekt zakończono:  14 maja 2026 roku  
+ 
+ 
+    
+ 
+        
+     
+      
+         
+   
+ 
+ 
+ 
+           
+   
+ 
+      
+ 
+ 
+Powielanie tego dokumentu w całości, w częściach, jak również wykorzystywanie całości tekstu lub 
+jego fragmentów wymaga zgody właściciela praw majątkowych oraz podania źródła. 
+ 
+ 
+Analiza została sfinansowana i przeprowadzona na zlecenie: 
+ 
+Berlin-Chemie/Menarini Polska Sp. z o.o  
+Ul. Słomińskiego 4 
+00-204 Warszawa  
+ 
+  
+  
+Elacestrant (Orserdu®) w leczeniu zawansowanego, hormonowrażliwego, HER2-ujemnego raka piersi z aktywującą mutacją w genie ESR1 
+ HTA Consulting 2026 (www.hta.pl) Strona 3 
+Spis treści 
+Indeks skrótów ......................................................................................................................................................... 5 
+1. Wstęp .............................................................................................................................................................. 7 
+1.1. Cel analizy problemu decyzyjnego ....................................................................................................... 7 
+2. Problem zdrowotny ......................................................................................................................................... 8 
+2.1. Definicja i klasyfikacja ........................................................................................................................... 8 
+2.1.1. Hormonowrażliwość raka piersi ....................................................................................................... 9 
+2.1.2. Status genu HER2 ........................................................................................................................... 9 
+2.1.3. Mutacja w genie ESR1 .................................................................................................................... 9 
+2.2. Etiologia i patogeneza ........................................................................................................................ 10 
+2.3. Epidemiologia ..................................................................................................................................... 11 
+2.3.1. Świat i Europa ................................................................................................................................ 11 
+2.3.2. Polska ............................................................................................................................................ 14 
+2.4. Rozpoznanie i proces diagostyczny ................................................................................................... 19 
+2.4.1. Diagnostyka podstawowa .............................................................................................................. 19 
+2.4.2. Diagnostyka molekularna, w tym diagnostyka obecności mutacji w genie ESR1 .......................... 20 
+2.4.3. Stan sprawności pacjenta i ocena zaawansowania choroby ......................................................... 24 
+2.5. Przebieg choroby ................................................................................................................................ 24 
+2.6. Rokowanie .......................................................................................................................................... 25 
+2.7. Obciążenie społeczno-ekonomiczne .................................................................................................. 31 
+2.8. Metody leczenia .................................................................................................................................. 35 
+2.8.1. Metody postępowania terapeutycznego ........................................................................................ 35 
+2.8.2. Terapia ukierunkowana molekularnie na obecność mutacji ESR1 ................................................ 37 
+2.9. Cele terapeutyczne i oceniane punkty końcowe ................................................................................. 43 
+3. Wytyczne praktyki klinicznej ......................................................................................................................... 46 
+4. Finansowanie poszczególnych opcji terapeutycznych .................................................................................. 51 
+4.1. Status refundacyjny w Polsce ............................................................................................................. 51 
+4.2. Rekomendacje agencji HTA ............................................................................................................... 55 
+5. Aktualna praktyka kliniczna ........................................................................................................................... 57 
+6. Definiowanie problemu decyzyjnego (PICOS) .............................................................................................. 60 
+6.1. Populacja ............................................................................................................................................ 60 
+6.2. Interwencja ......................................................................................................................................... 61 
+6.3. Komparatory ....................................................................................................................................... 62 
+6.4. Punkty końcowe ................................................................................................................................. 63 
+6.5. Metodyka ............................................................................................................................................ 63 
+7. Charakterystyka interwencji oraz komparatorów .......................................................................................... 64 
+7.1. Elacestrant.......................................................................................................................................... 64 
+7.2. Fulwestrant ......................................................................................................................................... 67 
+7.3. Letrozol ............................................................................................................................................... 70 
+Elacestrant (Orserdu®) w leczeniu zawansowanego, hormonowrażliwego, HER2-ujemnego raka piersi z aktywującą mutacją w genie ESR1 
+ HTA Consulting 2026 (www.hta.pl) Strona 4 
+7.4. Anastrozol........................................................................................................................................... 73 
+7.5. Eksemestan ........................................................................................................................................ 75 
+7.6. Tamoksyfen ........................................................................................................................................ 79 
+7.7. Chemioterapia .................................................................................................................................... 81 
+7.8. Sacytuzumab gowitekan ..................................................................................................................... 83 
+Bibliografia ............................................................................................................................................................. 87 
+Spis tabel, rysunków i wykresów ........................................................................................................................... 95 
+Aneks A. Stan sprawności pacjenta ................................................................................................................... 98 
+Aneks B. Ocena zaawansowania choroby ......................................................................................................... 99 
+ 
+Elacestrant (Orserdu®) w leczeniu zawansowanego, hormonowrażliwego, HER2-ujemnego raka piersi z aktywującą mutacją w genie ESR1 
+ HTA Consulting 2026 (www.hta.pl) Strona 5 
+Indeks skrótów 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+CDA-AMC/CADTH Kanadyjska Agencja HTA 
+(ang. Canadian Agency for Drugs and Technologies in Health) 
+CDK 4/6 Kinazy zależne od cyklin 4/6 
+(ang. Cyclin-dependent kinases 4/6) 
+ctDNA Wolnokrążące DNA nowotworowe 
+(ang. Circulating tumour DNA) 
+CTH Chemioterapia 
+ELA Elacestrant 
+ER+/- Obecność/brak receptorów estrogenowych 
+ER Receptory estrogenowe 
+ERα Receptor estrogenowy alfa, kodowany przez gen ESR1 
+ESMO Europejskie Towarzystwo Onkologii Klinicznej 
+(ang. European Society of Clinical Oncology) 
+ESR1 Mutacja genu receptora estrogenowego 
+(ang. Estrogen receptor 1) 
+HAS Francuska agencja HTA 
+(fr. Haute Autorité de Santé) 
+HER2 Receptor ludzkiego naskórkowego czynnika wzrostu typu 2 
+(ang. Human Epidermal Growth Factor Type 2) 
+HR Hazard względny 
+(ang. Hazard ratio) 
+HR+ Obecność receptorów hormonalnych 
+(ang. Hormone receptor positive) 
+HTA Ocena technologii medycznych 
+(ang. Health Technology Assessment) 
+HTH Hormonoterapia, leczenie endokrynne 
+(ang. Hormone Therapy, Endocrine Therapy) 
+IA Inhibitor aromatazy 
+ICD-10 Międzynarodowa Statystyczna Klasyfikacja Chorób i Problemów Zdrowotnych 
+(ang. International Statistical Classification of Diseases and Related Health Problems) 
+IHC Badanie immunohistochemiczne 
+IQWiG Niemiecki Instytut Jakości i Efektywności w Ochronie Zdrowia 
+(niem. Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen) 
+ISH Badanie metodą hybrydyzacji in situ 
+(ang. In situ hybridization) 
+KRN Krajowy Rejestr Nowotworów 
+NFZ Narodowy Fundusz Zdrowia 
+Elacestrant (Orserdu®) w leczeniu zawansowanego, hormonowrażliwego, HER2-ujemnego raka piersi z aktywującą mutacją w genie ESR1 
+ HTA Consulting 2026 (www.hta.pl) Strona 6 
+NICE Brytyjska agencja HTA 
+(ang. National Institute for Health and Clinical Excellence) 
+ORR Ogólna odpowiedź na leczenie 
+(ang. Overall response rate) 
+OS Przeżycie całkowite 
+(ang. Overall Survival) 
+PBAC Australijska agencja HTA 
+(ang. Pharmaceutical Benefits Advisory Committee) 
+PFS Przeżycie wolne od progresji 
+(ang. Progression free survival) 
+PICOS Populacja, interwencja, komparatory, punkty końcowe, metodyka badań 
+(ang. Population, intervention, comparators, outcomes, studies) 
+PR +/- Obecność/brak receptorów progesteronowych 
+PR Receptory progesteronowe 
+SMC Szkocka agencja HTA 
+(ang. Scottish Medicine Consortium) 
+ZUS Zakład Ubezpieczeń Społecznych 
+ 
+Elacestrant (Orserdu®) w leczeniu zawansowanego, hormonowrażliwego, HER2-ujemnego raka piersi z aktywującą mutacją w genie ESR1 
+ HTA Consulting 2026 (www.hta.pl) Strona 7 
+1. Wstęp 
+1.1. Cel analizy problemu decyzyjnego 
+Celem analizy problemu decyzyjnego jest zaplanowanie procesu zmierzającego do przygotowania 
+analiz oceny technologii medycznych, które będą częścią wniosku o finansowanie monoterapii 
+elacestrantem (ELA, produkt leczniczy Orserdu®) w leczeniu przerzutowego lub miejscowo 
+zawansowanego, hormonowrażliwego, HER2-ujemnego raka piersi u pacjentów z obecną aktywującą 
+mutacją w genie ESR1. 
+Raport HTA obejmuje populacje pacjentów z przerzutowym lub miejscowo zawansowanym (gdy 
+radykalne leczenie miejscowe jest nieskuteczne lub niemożliwe do zastosowania), hormonowrażliwym, 
+HER-2 ujemnym rakiem piersi z aktywującą mutacją w genie ESR1, uprzednio leczonych co najmniej 
+jedną linią hormonoterapii, łącznie z terapią z zastosowaniem inhibitora CDK 4/6 albo łącznie z terapią 
+z zastosowaniem inhibitora CDK 4/6 trwającą co najmniej 12 miesięcy (subpopulacja ww. populacji). 
+W ramach analizy problemu decyzyjnego (APD) uwzględniono następujące aspekty: 
+ opis problemu zdrowotnego, 
+ przedstawienie aktualnych standardów postępowania terapeutycznego we wskazaniu 
+zaawansowany rak piersi w Polsce i na świecie, 
+ przedstawienie aktualnego statusu refundacyjnego poszczególnych opcji terapeutycznych 
+w Polsce, 
+ analizę rekomendacji dotyczących finansowania terapii elacestrantem wydanych przez agencje 
+HTA w Polsce i na świecie, 
+ definicję PICOS i wybór opcji terapeutycznych z uzasadnieniem, z którymi należy porównać terapię 
+elacestrantem w analizach oceny technologii medycznych. 
+
+Elacestrant (Orserdu®) w leczeniu zawansowanego, hormonowrażliwego, HER2-ujemnego raka piersi z aktywującą mutacją w genie ESR1 
+ HTA Consulting 2026 (www.hta.pl) Strona 9 
+2.1.1. Hormonowrażliwość raka piersi 
+Estrogen oraz progesteron są hormonami steroidowymi, które pełnią między innymi istotną rolę 
+w prawidłowym rozwoju gruczołu piersiowego. Kompleksy tworzone przez hormony (estrogen lub 
+progesteron) ze swoimi receptorami doprowadzają do zapoczątkowania szlaku sygnałowego, którego 
+efektem jest podział komórek. W przypadku procesu nowotworowego dochodzi do nadekspresji 
+receptorów dla hormonów steroidowych, co w konsekwencji prowadzi do niepohamowanego podziału 
+komórek oraz powstawania guzów w piersi. Hormonowrażliwy rak piersi (HR+, ) jest nowotworem 
+reagującym na sygnał indukowany poprzez powstawanie kompleksu hormon–receptor hormonalny [6–
+9].  
+2.1.2. Status genu HER2 
+Ocena ekspresji białka receptorowego HER2 jest ważnym elementem w klasyfikowaniu i definiowaniu 
+raka piersi. Obecność nadekspresji tego receptora ma istotne znaczenie rokownicze, a także wpływa 
+na ścieżkę leczenia raka piersi. HER2 jest transbłonowym receptorem o właściwości kinazy 
+tyrozynowej. Nadmierne powielenie (amplifikacja) genu HER2, prowadzi zazwyczaj do 10–100 krotnego 
+zwiększenia liczby białek HER2 w komórce, przekładając się na zwiększenie nadekspresji receptora – 
+taki nowotwór określa się wówczas jako HER2+. Zwiększona liczba receptorów HER2 doprowadza do 
+szybszego wzrostu guza oraz agresywnego przebiegu nowotworu [10, 11].  
+2.1.3. Mutacja w genie ESR1 
+Pacjenci z rakiem piersi mogą również być sklasyfikowani w zależności od obecności zmian 
+genetycznych, w tym m.in. w zależności od obecności lub braku mutacji w genie ESR1 (ang. estrogen 
+receptor 1). Obecność mutacji aktywującej w genie ESR1 prowadzi do konstytutywnej tj. niezależnej od 
+estrogenów aktywności transkrypcyjnej. U pacjentów z rakiem piersi mutacja w genie ESR1 jest 
+jednym z głównych czynników oporności na hormonoterapię (HTH, ang. hormone therapy) [12–
+14]. 
+Mutacja w genie ESR1 kodującym receptor estrogenowy alfa (ERα) stanowi jeden z kluczowych 
+mechanizmów nabytej oporności na HTH u pacjentów z rakiem piersi. Presja selekcyjna wywierana 
+przez leki stosowane w ramach standardowej HTH, a zwłaszcza inhibitory aromatazy (IA), prowadzi do 
+mutacji w domenie wiążącej ligand ERα. Obecność mutacji ESR1 diametralnie zmienia biologię komórki 
+nowotworowej. Aktywująca mutacja ESR1 może prowadzić do stałej aktywacji ERα, pomimo braku 
+obecności liganda, którym jest estrogen, a także przyczynić się do zmian w szlaku sygnałowym 
+stymulowanym za pośrednictwem ERα. Obecność nabytej w trakcie leczenia mutacji ESR1 prowadzi 
+do niepohamowanego podziału komórek i wzrostu guza oraz przyczynia się do jego oporności na 
+stosowane leczenie [14, 15]. 
+Elacestrant (Orserdu®) w leczeniu zawansowanego, hormonowrażliwego, HER2-ujemnego raka piersi z aktywującą mutacją w genie ESR1 
+ HTA Consulting 2026 (www.hta.pl) Strona 10 
+Mutacja ESR1 ma niemal wyłącznie charakter nabyty [15, 16]. Obecność mutacji ESR1 jest rzadka 
+u pacjentów z pierwotnym rakiem piersi (ok. 5%), natomiast odnotowuje się jej wysoką częstość 
+występowania u chorych z przerzutowym rakiem piersi, którzy wcześniej stosowali HTH. Częstość 
+występowania mutacji ESR1 wzrasta wraz z kolejnymi cyklami leczenia raka piersi. Szacuje się, że 
+mutacja ta występuje nawet u połowy pacjentów z przerzutowym lub miejscowo zaawansowanym 
+rakiem piersi, u których wystąpiła progresja po leczeniu endokrynnym. Tym samym, dłuższa 
+ekspozycja na HTH zwiększa prawdopodobieństwo wystąpienia mutacji ESR1 u chorych z 
+rakiem piersi [12, 17–19]. 
+Pacjenci z przerzutowym lub miejscowo zaawansowanym HR+ HER2- rakiem piersi z aktywującą 
+mutacją ESR1 mają gorsze rokowanie w porównaniu z chorymi bez tej mutacji tj. z ESR1 typu 
+dzikiego [20]. Długotrwała ekspozycja na HTH u pacjentów z HR+ HER2- rakiem piersi zwiększa ryzyko 
+wystąpienia oporności na leczenie hormonalne [21, 22], co może prowadzić do szybszego postępu 
+choroby oraz skrócenia czasu trwania leczenia [20, 23]. W metaanalizie Zhang 2024 wykazano, że 
+u pacjentów z rakiem piersi obecność mutacji ESR1 w porównaniu z jej brakiem była związana z istotnie 
+statystycznie wyższym (o 59%) ryzykiem zgonu (OS) oraz z istotnie statystycznie wyższym (o 34%) 
+ryzykiem wystąpienia zgonu lub progresji choroby (PFS) [20]. 
+Biopsja płynna, czyli analiza wolnokrążącego DNA nowotworowego (ctDNA, ang. circulating 
+tumour DNA) jest zalecana jako metoda wykrywania obecności mutacji w genie ESR1 [24–26]. 
+Biopsja płynna jest nieinwazyjną, łatwą oraz nieobciążającą pacjenta metodą, dzięki której możliwe jest 
+wykrycie mutacji nieobecnych w pierwotnej biopsji tkanki [12, 15, 16]. Badanie w kierunku obecności 
+mutacji ESR1 należy przeprowadzać po wystąpieniu każdej kolejnej progresji choroby, jeśli nie została 
+ona wykryta wcześniej [23, 26]. Analiza ctDNA może posłużyć do podejmowania decyzji terapeutycznej, 
+dotyczącej wdrożenia leczenia elacestrantem – terapią ukierunkowaną molekularnie na obecność tej 
+mutacji [12, 24, 25].  
+2.2. E tiologia i patogeneza 
+Rak piersi (sutka) jest nowotworem złośliwym, wywodzącym się z nabłonka przewodów lub zrazików 
+gruczołu sutkowego. Zaburzenia rozrostowe mogą obejmować zmiany typu łagodnej lub atypowej 
+hiperplazji, raka in situ, czy też raka naciekającego. Etiologia raka piersi w większości przypadków 
+pozostaje niewyjaśniona. Znanych jest wiele czynników wpływających na jego rozwój, do których należą 
+m.in. czynniki genetyczne i hormonalne, wiek, styl życia (Rysunek 1). U ¾ kobiet nie stwierdza się 
+jednak obecności żadnego z czynników zwiększających ryzyko wystąpienia raka piersi. Przyczyny 
+powstawania raka piersi u mężczyzn również nie są znane, natomiast zidentyfikowane czynniki ryzyka 
+wystąpienia raka piersi są takie same jak u kobiet [1, 4, 12, 27]. 
+

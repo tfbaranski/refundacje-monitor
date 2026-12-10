@@ -1,0 +1,50 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9846-184-2026-zlc",
+ "pola": {
+  "produkt": "Calcort, deflazakort, tabletka, 6 mg, nazwa podmiotu odpowiedzialnego: Galen Pharma",
+  "wskazanie": "autoimmunologiczne zapalenie wątroby – kontynuacja leczenia, w którym pacjent odniósł korzyść terapeutyczną",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.1723.2026.3.AD; 17.09.2026",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/184/RPT/184_OTOW.414.7.2026_Calcort%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "fdc8e1757f35028f85a11777e85e1dfa98ec589864558a9b1341d922824808ba",
+   "rozmiar": 486221,
+   "tekst": "teksty/aotmit/2026/184/RPT_fdc8e1757f.txt"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 180/2026 do zlecenia: 184/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/184/SRP/261116.327.180%20Calcort%20artykuł%2039%20zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "eb3c4d22c1c4f8deddcb37e6e454b329f6f4ae47fbaec5774901483a78d5581f",
+   "rozmiar": 364958,
+   "tekst": "teksty/aotmit/2026/184/SRP_eb3c4d22c1.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 187/2026 do zlecenia 184/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/184/REK/Rekomendacja%20nr%20187_2026%20Calcort%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "3408fcd2845601cd28b88d4165bd6a01abf188e4e730c4289fbf6be00068fb8b",
+   "rozmiar": 652133,
+   "tekst": "teksty/aotmit/2026/184/REK_3408fcd284.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-09-28 15:42:40",
+ "poprawiono": "2026-11-26 12:30:11",
+ "data_wplyniecia": "2026-09-17",
+ "nr": "184/2026",
+ "lp": 184,
+ "rok": 2026,
+ "produkt_lista": "Calcort, deflazakort, tabletka, 6 mg, nazwa podmiotu odpowiedzialnego: Galen Pharma",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

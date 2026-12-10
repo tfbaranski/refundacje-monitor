@@ -1,0 +1,41 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9645-94-2026-zlc",
+ "pola": {
+  "produkt": "Leczenie pacjentów z rakiem nerki (ICD-10: C64)",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4503.5.2.2025.KK; 11.03.2026",
+  "dotyczy": "Przygotowania materiałów analitycznych",
+  "RPT": "Opinia Prezesa"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/094/RPT/Materiały%20analityczne%20zmiany%20w%20programie%20lekowym%20B.10%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "add7a5fe659d1d92057b9dbb338c7953b35f244a8525b1c4e9de839e14ca635a",
+   "rozmiar": 3538188,
+   "tekst": "teksty/aotmit/2026/094/RPT_add7a5fe65.txt"
+  },
+  {
+   "typ": "OPZ",
+   "nazwa": "Opinia nr 40/2026 do zlecenia MZ nr 94/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/094/OPZ/2026%2006%2003%20Opinia%2040_2026%20zmiany%20B10%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "4560d7f3d785aff153f71d413a43e2a0f49c8639c1dacd45d8d398376dbdf0d1",
+   "rozmiar": 257749,
+   "tekst": "teksty/aotmit/2026/094/OPZ_4560d7f3d7.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-05-27 10:39:38",
+ "poprawiono": "2026-06-09 11:31:38",
+ "data_wplyniecia": "2026-03-11",
+ "nr": "94/2026",
+ "lp": 94,
+ "rok": 2026,
+ "produkt_lista": "Leczenie pacjentów z rakiem nerki (ICD-10: C64)",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

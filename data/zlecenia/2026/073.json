@@ -1,0 +1,103 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9603-73-2026-zlc",
+ "pola": {
+  "produkt": "Minjuvi, Tafasitamabum, proszek do sporządzania koncentratu roztworu do infuzji, 200 mg, 1 fiol. proszku, GTIN: 09088885500694",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.428.2026.16.PRU; 15.05.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji, stanowiska Rady Przejrzystości, rekomendacji Prezesa",
+  "termin_uwag": "03.09.2026r. OTOW.4131.5.2026 Michał Opuchlik Uwaga dotyczy opisu wyników związanych z PFS po przeprowadzonej analizie w podgrupach. Wnioskodawca zaznacza, iż wyniki należy interpretować z ostrożnością (m.in. mniejsza moc statystyczna) oraz brak statystycznie istotnego wyniku w pojedynczej podgrupie nie stanowi potwierdzenia braku efektu leczenia. Należy jednak podkreślić, iż analitycy Agencji w opisie wskazali jedynie na brak potwierdzenia istotnych statystycznie różnic między ramionami badania inMIND w części analizowanych podgrup. W AWA nie przedstawiono wniosku, iż analiza w podgrupach wskazuje na brak korzyści wynikających z dodania tafasytmabu do terapii rutyksymabem w skojarzeniu lenalidomidem. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga odnosi się do głównych ograniczeń analizy klinicznej wskazanych w AWA. Wnioskodawca w odpowiedzi przedstawia wyjaśnienie w zakresie wskazanych ograniczeń, w tym argumentację dotyczącą ich występowania. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga dotyczy omyłki pisarskiej zawartej w AWA dotyczącej analizy progowej, w której w miejscu „ceny zbytu netto” (CZN) powinien znaleźć się zapis „ceny hurtowej brutto” (CHB). Uwaga nie wpływa na wnioskowanie z AWA. Uwaga dotyczy obliczeń scenariusza analizy wrażliwości uwzględniającego krótszy czas leczenia mosunetuzumabem, które wg wnioskodawcy są błędne. Analitycy AOTMiT zwracają uwagę, że wyniki tego scenariusza pochodzą z analizy wrażliwości i modelu udostępnionych przez wnioskodawcę (tabela nr 94 Analizy Ekonomicznej). Ponadto prośbę o stosowne obliczenia ww. scenariusza, które analitycy mogliby przedstawić w AWA, wystosowano w piśmie o niespełnieniu wymagań minimalnych i wówczas wnioskodawca nie zdecydował się na przedstawienie alternatywnych wyników. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga dotyczy uzasadnienia przeprowadzenia analizy minimalizacji kosztów. Agencja przyjmuje wyjaśnienie wnioskodawcy. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga dotyczy oszacowania populacji docelowej. W uwadze wnioskodawca wskazał, że pojęcie pacjentów nowo diagnozowanych odnosi się także do pacjentów obecnie leczonych. Analitycy Agencji przyjmują wyjaśnienie wnioskodawcy, jednocześnie wskazując, że nieprecyzyjne nazewnictwo powinno zostać wyjaśnione wcześniej, tj. w odpowiedzi na analogiczną uwagę zawartą w piśmie o niespełnieniu wymagań minimalnych. Uwaga nie wpływa na wnioskowanie z AWA. Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 73/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/073/AW/73_AW_OTOW.4131.5.2026_APD_Minjuvi.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "2fba4ff67eb0831eed59c2a3d26406190f97039869e0ad003618fe2c9cd0d94c",
+   "rozmiar": 1078484,
+   "tekst": "teksty/aotmit/2026/073/AW_2fba4ff67e.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 73/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/073/AW/73_AW_OTOW.4131.5.2026_AKL_Minjuvi.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "fb06775dff1a09f2e7aa7f2ed0778f675f1349ee973d7cb19421b260998add12",
+   "rozmiar": 3440013
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 73/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/073/AW/73_AW_OTOW.4131.5.2026_AE_Minjuvi.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "f1c2b794502028b0a9f3d0e91739ab25317792509ec6978014a5da09e1f8d92b",
+   "rozmiar": 2933382
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 73/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/073/AW/73_AW_OTOW.4131.5.2026_BIA_Minjuvi.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "688fb5f9206756265ebe32d1335c67e3281a05a1171b2939de00a513812846b0",
+   "rozmiar": 848857
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 73/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/073/AW/73_AW_OTOW.4131.5.2026_ODP_Minjuvi.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "6845c0fbd1751bad868dbad968391b26a18fb666a76d57867873973a37217d8d",
+   "rozmiar": 156065
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 73/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/073/AWA/73_OTOW.4131.5.2026_Minjuvi_AWA_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "e546d7a3a4a32ab4a49d10033b5e0dd4fd296bbbbbf90b7218485ec60b8e5019",
+   "rozmiar": 1314567,
+   "tekst": "teksty/aotmit/2026/073/AWA_e546d7a3a4.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 73/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/073/UW/73_UW_FORM_OTOW.4131.5.2026_Minjuvi.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "145cb94dc857d85bfa86cd8d87ebe5311f83e6481893f2a3fe1c96657843e185",
+   "rozmiar": 43779
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 128/2026 do zlecenia: 73/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/073/SRP/260907.256.128%20Minjuvi%20artykuł%2035%20zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "08c50df1a518ee8095a4f67d32ee90568b2486bc6e26ecd6649b6f0b3ff37655",
+   "rozmiar": 364282,
+   "tekst": "teksty/aotmit/2026/073/SRP_08c50df1a5.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 134/2026 do zlecenia 73/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/073/REK/2026%2009%2010%20Rekomendacja%20134_2026%20Minjuvi%20Publikacja%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "2fe218a2cf7359abf89bac4263d5c54c55a42815e201d58f6accabc0ab63faaa",
+   "rozmiar": 708119,
+   "tekst": "teksty/aotmit/2026/073/REK_2fe218a2cf.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "Michał Opuchlik",
+  "Nie rozpatrzono"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Minjuvi (tafasytamab) w ramach programu lekowego B.12.FM „Leczenie chorych na chłoniaki B-komórkowe (ICD 10: C82, C83, C85)” w skojarzeniu z lenalidomidem i rytuksymabem w leczeniu dorosłych z nawrotowym albo opornym na leczenie chłoniakiem grudkowym (stopnia 1–3a) po co najmniej jednej linii leczenia ogólnoustrojowego.",
+ "awa_nr": "OTOW.4131.5.2026",
+ "utworzono": "2026-05-25 16:01:59",
+ "poprawiono": "2026-09-14 14:20:49",
+ "data_wplyniecia": "2026-05-15",
+ "nr": "73/2026",
+ "lp": 73,
+ "rok": 2026,
+ "produkt_lista": "Minjuvi, Tafasitamabum, proszek do sporządzania koncentratu roztworu do infuzji, 200 mg, 1 fiol. proszku, GTIN: 09088885500694",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

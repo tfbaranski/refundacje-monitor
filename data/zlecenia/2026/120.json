@@ -1,0 +1,105 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9710-120-2026-zlc",
+ "pola": {
+  "produkt": "Gazyvaro, Obinutuzumabum, Koncentrat do sporządzania roztworu do infuzji, 1000 mg, 1 fiol., GTIN: 05902768001105",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.203.2026.16.RBO; 03.07.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "16.10.2026r. Uwaga odnosi się do doboru komparatorów (rozdz. 3.3., str. 23-25/67). Wnioskodawca wskazuje, że zgodnie z wytycznymi HTA komparatorem powinna być technologia odzwierciedlająca rzeczywistą praktykę kliniczną i mogąca zostać zastąpiona przez ocenianą interwencję. Zdaniem Wnioskodawcy takim komparatorem dla obinutuzumabu jest przede wszystkim woklosporyna stosowana w skojarzeniu z MMF, gdyż jest ona refundowaną i rutynowo wykorzystywaną opcją terapeutyczną na analogicznym etapie leczenia. W odniesieniu do belimumabu Wnioskodawca argumentuje, że lek ten jest dostępny wyłącznie w ramach RDTL, a zatem nie stanowi elementu standardowej praktyki klinicznej. W konsekwencji nie powinien być uznawany za właściwy komparator kliniczny, podobnie jak rytuksymab, który został wyłączony z grona komparatorów z uwagi na jego ratunkowy charakter. Ponadto Wnioskodawca podkreśla, że porównanie obinutuzumabu wyłącznie z terapią standardową (SoC) nie odzwierciedla rzeczywistych decyzji klinicznych, ponieważ u pacjentów wymagających eskalacji leczenia stosowane są dodatkowe opcje terapeutyczne, w szczególności woklosporyna. Wobec braku badań bezpośrednich zastosowano porównanie pośrednie z wykorzystaniem SoC jako wspólnego komparatora. W zakresie inhibitorów kalcyneuryny Wnioskodawca wskazuje, że refundacja woklosporyny zmieniła praktykę kliniczną, a lek ten stał się referencyjnym przedstawicielem tej klasy w aktualnych wytycznych. W związku z tym porównanie z woklosporyną uznano za wystarczające, natomiast uwzględnianie takrolimusu i cyklosporyny było zasadne jedynie przed objęciem woklosporyny refundacją. Analitycy Agencji podtrzymują stanowisko zaprezentowane w AWA dotyczące konieczności uwzględnienia szerszego zakresu komparatorów właściwych dla ocenianego problemu decyzyjnego. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga dotyczy uwag do programu lekowego (rozdz. 7.). Wnioskodawca wskazuje, że bardziej zasadne jest pozostawienie obecnego zapisu odwołującego się do adekwatnej wydolności narządowej zgodnie z ChPL oraz indywidualnej oceny pacjenta przez Zespół Koordynacyjny. Podkreśla, że farmakokinetyka obinutuzumabu nie zależy od czynności nerek ani dializoterapii, a w ChPL produktu nie wprowadzono ograniczeń stosowania związanych z wartościami eGFR lub klirensu kreatyniny. Jednocześnie ciężkie zaburzenia czynności nerek nie stanowią przeciwwskazania do leczenia. Wnioskodawca zaznacza, że brak danych dotyczących pacjentów z eGFR <30 ml/min/1,73 m² wynika z kryteriów wykluczenia zastosowanych w badaniu REGENCY i nie powinien być bezpośrednio przenoszony do zapisów programu lekowego. Dodatkowo wskazuje, że eksperci kliniczni uczestniczący w procesie oceny podkreślali potrzebę zachowania możliwości stosowania obinutuzumabu u pacjentów z ciężkim uszkodzeniem nerek, którzy stanowią grupę o najwyższym niezaspokojonym zapotrzebowaniu zdrowotnym. Na poparcie swojego stanowiska Wnioskodawca przywołuje dane z rzeczywistej praktyki klinicznej oraz opisy przypadków, sugerujące możliwość skutecznego i bezpiecznego stosowania obinutuzumabu także u chorych z ciężkimi zaburzeniami czynności nerek, w tym wymagających dializoterapii. W ocenie Wnioskodawcy wprowadzenie sztywnego progu eGFR mogłoby ograniczyć dostęp do leczenia pacjentom znajdującym się w najcięższym stanie klinicznym, przy jednoczesnym niewielkim wpływie na liczebność populacji objętej programem lekowym. Analitycy Agencji podtrzymują stanowisko przedstawione w AWA. Uwaga nie wpływa na wnioskowanie z AWA. Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 120/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/120/AW/120_AW_OTOW.4131.9.2026_Gazyvaro_APD_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "1e5acf2d06d8f8e93d7754350818f44a29a90ae22d56b725c4ef7be3954f0709",
+   "rozmiar": 1968463,
+   "tekst": "teksty/aotmit/2026/120/AW_1e5acf2d06.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 120/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/120/AW/120_AW_OTOW.4131.9.2026_Gazyvaro_AKL_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "8a1b50510ca831c2ab0a9ce725a282df431f824edf7bd3d02cb8a637b7b6dfe0",
+   "rozmiar": 4012056
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 120/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/120/AW/120_AW_OTOW.4131.9.2026_Gazyvaro_AE_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "2dd4782974f4597ec771fbe5406a5bc73ae1a465a8807470b52beeb494779a90",
+   "rozmiar": 1176699
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 120/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/120/AW/120_AW_OTOW.4131.9.2026_Gazyvaro_BIA_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "813f7acdf71b525e8fb3f77adee3d41da256ef9ea53390c0fc82de8f3698879e",
+   "rozmiar": 1282938
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Odpowiedź do zlecenia 120/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/120/AW/120_AW_OTOW.4131.9.2026_Gazyvaro_Aneks_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "38db3a6b2ccb1f52db030549e7d36980658294746fd8d7903452f3eebf76e3a3",
+   "rozmiar": 990378
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 120/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/120/AWA/120_AWA_OTOW.4131.9.2026_Gazyvaro_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "3e9633b369c201a7d19c3a95b669846326784633ed0831bc2296fe7824c76aeb",
+   "rozmiar": 1117474,
+   "tekst": "teksty/aotmit/2026/120/AWA_3e9633b369.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej do zlecenia 120/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/120/UW/120_UW_FORM_OTOW.4131.9.2026_Gazyvaro.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "0f0170e7db012c5e723e2a9c954c628e5cd339a7076e6e52bd6874ffaa54f207",
+   "rozmiar": 44373
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 154/2026 do zlecenia: 120/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/120/SRP/20261019.296.154%20Gazywaro%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "477093f89db44d99af4b29a6a65b3817b2c6512a3926fcb49ae582720a3f7f88",
+   "rozmiar": 530901,
+   "tekst": "teksty/aotmit/2026/120/SRP_477093f89d.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 160/2026 do zlecenia 120/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/120/REK/Rekomendacja%20160_2026%20Gazyvaro%20Publikacja_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "3d2bad67c7ca0c5bb05c830fa0ca86700ab880dddcd623713ddb00cb184f2fab",
+   "rozmiar": 654645,
+   "tekst": "teksty/aotmit/2026/120/REK_3d2bad67c7.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "LP",
+  "1",
+  "2",
+  "3"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Gazyvaro (obinutuzumab) w ramach programu lekowego B.150. „Leczenie chorych z toczniem rumieniowatym układowym (TRU, SLE) (ICD-10: M32)” w skojarzeniu z mykofenolanem mofetylu (MMF) w leczeniu dorosłych pacjentów z aktywną postacią toczniowego zapalenia nerek (TZN) klasy III lub IV, w tym ze współistniejącą klasą V.",
+ "awa_nr": "OTOW.4131.9.2026",
+ "utworzono": "2026-07-15 13:59:56",
+ "poprawiono": "2026-10-23 15:24:08",
+ "data_wplyniecia": "2026-07-03",
+ "nr": "120/2026",
+ "lp": 120,
+ "rok": 2026,
+ "produkt_lista": "Gazyvaro, Obinutuzumabum, Koncentrat do sporządzania roztworu do infuzji, 1000 mg, 1 fiol., GTIN: 05902768001105",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

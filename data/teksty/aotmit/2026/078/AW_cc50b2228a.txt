@@ -1,0 +1,362 @@
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Peryndopryl/indapamid/amlodypina 
+(Triplixam®) w leczeniu nadciśnienia 
+tętniczego samoistnego 
+Analiza problemu decyzyjnego 
+ 
+ 
+Warszawa, lipiec 2026 
+healthquest.pl 
+
+ 
+ 
+ 
+Autorzy 
+  
+  
+Konsultanci 
+  
+  
+Dane kontaktowe 
+HealthQuest spółka z ograniczoną odpowiedzialnością  
+ul. Mickiewicza 12 lok. 2A 
+01-517 Warszawa 
+tel/fax +48 22 468 05 34  
+kontakt@healthquest.pl 
+http://www.healthquest.pl  
+Zamawiający 
+Servier Polska Sp. z o.o.  
+ul. Burakowska 14 
+01-066 Warszawa   
+Informacje dodatkowe 
+Opracowanie przygotowane na zlecenie i finansowane przez Servier Polska Sp. z o.o. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+2 
+Wykaz skrótów i akronimów 
+AANP  Amerykańskie Stowarzyszenie Pielęgniarek Praktyków (ang. American 
+Association of Nurse Practitioners) 
+AAPA  Amerykańska Akademia Asystentów Lekarzy (ang. American Academy of 
+Physician Associates) 
+ABC  Stowarzyszenie Czarnych Kardiologów (ang. Association of Black 
+Cardiologists) 
+ACC  Amerykańskie Kolegium Kardiologii (ang. American College of Cardiology) 
+ACCP  Amerykańskie Kolegium Lekarzy Klatki Piersiowej (ang. American College of 
+Chest Physicians) 
+ACEI / ACE  Inhibitor konwertazy angiotensyny (ang. Angiotensin-Converting Enzyme 
+Inhibitor) 
+AGS  Amerykańskie Towarzystwo Geriatryczne (ang. American Geriatrics Society) 
+AHA  Amerykańskie Towarzystwo Kardiologiczne (ang. American Heart 
+Association) 
+AML amlodypina 
+ARB  Bloker receptora angiotensyny II (ang. Angiotensin II Receptor Blocker) 
+ARNI  Inhibitor neprylizyny i antagonista receptora angiotensyny (ang. Angiotensin 
+Receptor) 
+ATI  Receptor angiotensyny typu I (ang. Angiotensin Type I Receptor) 
+AUC_%Extrap procent pola pod krzywą wyekstrapolowany (ang. Area Under the Curve – % 
+Extrapolated) 
+AUC0–∞ pole pod krzywą od 0 do nieskończoności (ang. Area Under the Curve from 
+time zero to infinity) 
+AUC0–t pole pod krzywą od 0 do ostatniego punktu pomiarowego (ang. Area Under 
+the Curve from time zero to last measurable concentration) 
+AUC72 pole pod krzywą stężenie–czas, liczone do 72 godzin od podania leku (ang. 
+Area Under the Curve to 72 hours) 
+AUCinf pole pod krzywą od 0 do nieskończoności (ang. Area Under the Curve 
+extrapolated to infinity) 
+AUClast pole pod krzywą do ostatniego mierzalnego punktu (ang. Area Under the 
+Curve to last measurable concentration) 
+BMI  Wskaźnik masy ciała (ang. Body Mass Index) 
+B-NR Nierandomizowane badania (ang. Non-Randomized Evidence) 
+BP  Ciśnienie tętnicze (ang. Blood Pressure) 
+B-R Randomizowane badania (ang. Randomized Evidence) 
+CAC  Wapniowy wskaźnik wieńcowy (ang. Coronary Artery Calcium) 
+CCB  Bloker kanału wapniowego (ang. Calcium Channel Blocker) 
+CKD  Przewlekła choroba nerek (ang. Chronic Kidney Disease) 
+Cmax maksymalne stężenie w osoczu (ang. Maximum plasma concentration) 
+CT  Ciśnienie tętnicze (ang. Blood Pressure) 
+CVD  Choroba układu sercowo-naczyniowego (ang. Cardiovascular Disease) 
+DALY  Lata życia skorygowane niepełnosprawnością (ang. Disability Adjusted Life 
+Years) 
+DBP  Ciśnienie rozkurczowe (ang. Diastolic Blood Pressure) 
+ 
+ 
+ 
+3 
+eGFR  Szacowany współczynnik filtracji kłębuszkowej (ang. Estimated Glomerular 
+Filtration Rate) 
+EKG  Elektrokardiografia (ang. Electrocardiography) 
+EO  Opinia ekspertów (ang. Expert Opinion) 
+ESC  Europejskie Towarzystwo Kardiologiczne (ang. European Society of 
+Cardiology) 
+ESH  Europejskie Towarzystwo Nadciśnienia Tętniczego (ang. European Society 
+of Hypertension) 
+HbA1C  Hemoglobina glikowana (ang. Glycated Hemoglobin) 
+HBPM  Domowy pomiar ciśnienia tętniczego (ang. Home Blood Pressure 
+Monitoring) 
+HCG  Kanadyjskie wytyczne nadciśnienia (ang. Hypertension Canada Guidelines) 
+HDL  Lipoproteina wysokiej gęstości (ang. High-Density Lipoprotein) 
+HF  Niewydolność serca (ang. Heart Failure) 
+HMOD  Powikłania narządowe związane z nadciśnieniem tętniczym (ang. 
+Hypertension-Mediated Organ Damage) 
+HTA  Ocena technologii medycznych (ang. Health Technology Assessment) 
+IND indapamid 
+Intra‑CV współczynnik zmienności wewnątrzosobniczej (ang. Intra‑subject 
+coefficient of variation) 
+ISH  Międzynarodowe Towarzystwo Nadciśnienia Tętniczego (ang. International 
+Society of Hypertension) 
+LD  Niska jakość danych (ang. Low Data Quality) 
+LDL  Lipoproteina niskiej gęstości (ang. Low-Density Lipoprotein) 
+Lp(a)  Lipoproteina(a) (ang. Lipoprotein(a)) 
+mmHg  Milimetry słupa rtęci (ang. Millimeters of Mercury) 
+MRA  Antagonista receptora mineralokortykoidowego (ang. Mineralocorticoid 
+Receptor Antagonist) 
+MZ  Ministerstwo Zdrowia (ang. Ministry of Health) 
+NFZ  Narodowy Fundusz Zdrowia (ang. National Health Fund) 
+NICE  Narodowy Instytut Zdrowia i Doskonałości Klinicznej (ang. National Institute 
+for Health and Care Excellence) 
+NT  Nadciśnienie tętnicze (ang. Hypertension) 
+PER peryndopryl 
+POChP  Przewlekła obturacyjna choroba płuc (ang. Chronic Obstructive Pulmonary 
+Disease) 
+PREVENT  Kalkulator ryzyka sercowo-naczyniowego PREVENT (ang. Pooled Cohort Risk 
+Equations for Preventive Cardiovascular Risk Assessment) 
+PTNT  Polskie Towarzystwo Nadciśnienia Tętniczego (ang. Polish Society of 
+Hypertension) 
+RCT  Randomizowane badanie kliniczne (ang. Randomized Controlled Trial) 
+SBP  Ciśnienie skurczowe (ang. Systolic Blood Pressure) 
+SCORE2 / SCORE2 Skale ryzyka sercowo-naczyniowego SCORE2 / SCORE2-Older Persons (ang. 
+Systematic COronary Risk Evaluation 2) 
+SGLT2i  Inhibitor kotransportera sodowo-glukozowego typu 2 (ang. Sodium-Glucose 
+Cotransporter-2 Inhibitor) 
+ 
+ 
+ 
+4 
+SPC  Preparat złożony w jednej tabletce (ang. Single Pill Combination) 
+T1/2 okres półtrwania eliminacji (ang. Terminal half‑life) 
+TIA  Przemijający napad niedokrwienny (ang. Transient Ischemic Attack) 
+Tlag czas opóźnienia wchłaniania (ang. Lag time) 
+Tmax czas do osiągnięcia stężenia maksymalnego (ang. Time to maximum 
+concentration) 
+TSH  Hormon tyreotropowy (ang. Thyroid-Stimulating Hormone) 
+UACR  Wskaźnik albumina/kreatynina w moczu (ang. Urinary Albumin-to-
+Creatinine Ratio) 
+URPL  Urząd Rejestracji Produktów Leczniczych, Wyrobów Medycznych 
+i Produktów Biobójczych 
+USG  Ultrasonografia (ang. Ultrasonography) 
+WHO  Światowa Organizacja Zdrowia (ang. World Health Organization) 
+YLD  Lata przeżyte w niepełnosprawności (ang. Years Lived with Disability) 
+YLL  Lata utracone życia (ang. Years of Life Lost) 
+ 
+ 
+ 
+ 
+5 
+Spis treści 
+Wykaz skrótów i akronimów .................................................................................... 2 
+Streszczenie ....................................................................................................... 7 
+1 Cel analizy .................................................................................................. 10 
+2 Problem zdrowotny ....................................................................................... 11 
+2.1 Definicja problemu zdrowotnego ................................................................... 11 
+2.2 Etiologia i patogeneza ................................................................................ 11 
+2.3 Rozpoznawanie ........................................................................................ 12 
+2.4 Obraz kliniczny, przebieg naturalny, powikłania i rokowanie .................................. 14 
+2.5 Epidemiologia i obciążenie chorobą ................................................................ 16 
+2.6 Aktualne postępowanie medyczne .................................................................. 20 
+2.7 Rekomendacje i wytyczne kliniczne ................................................................ 23 
+2.8 Wybór populacji docelowej .......................................................................... 36 
+3 Interwencja ................................................................................................ 37 
+3.1 Charakterystyka interwencji ......................................................................... 37 
+3.1.1 Status rejestracyjny wnioskowanej technologii .......................................................... 38 
+3.1.2 Zarejestrowane wskazania .................................................................................. 38 
+3.1.3 Dawkowanie i sposób podania .............................................................................. 38 
+3.1.4 Mechanizm działania ......................................................................................... 39 
+3.1.5 Przeciwwskazania ............................................................................................ 40 
+3.1.6 Przedawkowanie .............................................................................................. 41 
+3.1.7 Działania niepożądane ....................................................................................... 42 
+3.1.8 Kompetencje personelu medycznego ...................................................................... 48 
+3.1.9 Biorównoważność............................................................................................. 48 
+3.2 Status refundacyjny w Polsce ....................................................................... 55 
+3.3 Wnioskowane warunki refundacji dla preparatu Triplixam® .................................... 55 
+3.4 Uzasadnienie grupy limitowej i ceny dla preparatu Triplixam® ................................ 58 
+3.5 Rekomendacje refundacyjne ........................................................................ 59 
+3.5.1 Wcześniejsze oceny przez AOTMiT ......................................................................... 59 
+3.5.2 Przegląd rekomendacji refundacyjnych ................................................................... 59 
+4 Technologie opcjonalne .................................................................................. 61 
+4.1 Wybór technologii opcjonalnych dla wnioskowanego wskazania ............................... 61 
+4.2 Charakterystyka wybranych komparatorów ....................................................... 63 
+4.2.1 Peryndopryl/indapamid ..................................................................................... 63 
+5 Efekty zdrowotne ......................................................................................... 77 
+6 Rodzaj i jakość dowodów ................................................................................ 79 
+7 Podsumowanie ............................................................................................. 80 
+ 
+ 
+ 
+6 
+Aneks 1. Technologie opcjonalne refundowane w Polsce ............................................... 82 
+Spis rysunków .................................................................................................... 95 
+Spis tabel ......................................................................................................... 96 
+Bibliografia ....................................................................................................... 98 
+ 
+ 
+ 
+ 
+7 
+Streszczenie 
+Cel 
+Celem analizy jest określenie problemu decyzyjnego związanego z finansowaniem w ramach środków 
+publicznych preparatu Triplixam® (peryndopryl/indapamid/amlodypina), jako terapia substytucyjna 
+w leczeniu nadciśnienia tętniczego samoistnego, u dorosłych pacjentów, u których uzyskano kontrolę 
+ciśnienia podczas stosowania peryndoprylu i indapamidu w produkcie złożonym oraz amlodypiny 
+w oddzielnym preparacie, w takich samych dawkach tj. zgodnie z zarejestrowanym wskazaniem. 
+Problem zdrowotny 
+Nadciśnienie tętnicze to choroba charakteryzująca się podwyższonym ciśnieniem krwi, czyli 
+ciśnieniem tętniczym o wartości 140/90 mm Hg lub więcej. Patofizjologia nadciśnienia obejmuje 
+złożone interakcje między czynnikami środowiskowymi i behawioralnymi, genami, sieciami 
+hormonalnymi i wieloma układami narządów (nerkowym, sercowo-naczyniowym i ośrodkowym 
+układem nerwowym. Ponadto zaangażowane są mechanizmy naczyniowe i immunologiczne. 
+Nadciśnienie tętnicze w większości przypadków przez wiele lat przebiega bezobjawowo. 
+Charakterystyczne objawy przedmiotowe i podmiotowe pojawiają się dopiero w momencie 
+występowania powikłań narządowych, będących następstwem wysokich wartości ciśnienia. 
+Nadciśnieniu tętniczemu najczęściej towarzyszą inne czynniki ryzyka sercowo-naczyniowego, które 
+występując łącznie potęgują swój wpływ na poziom ryzyka sercowo-naczyniowego. Nadciśnienie 
+tętnicze wiąże się również z podwyższonym ryzykiem zgonu z przyczyn sercowo-naczyniowych.  
+Epidemiologia 
+W 2024 roku na świecie szacowano, że 1,4 miliarda dorosłych w wieku od 30 do 79 lat cierpiało na 
+nadciśnienie tętnicze, co stanowi około 33% populacji w tej grupie wiekowej. Nadciśnienie tętnicze 
+stanowi jedną z głównych przyczyn przedwczesnych zgonów na całym świecie. Polska należy do krajów 
+o stosunkowo wysokim odsetku chorych na nadciśnienie tętnicze. Według wybranych polskich badań 
+epidemiologicznych, przeprowadzonych w latach 1997–2017, nadciśnienie tętnicze występuje u od 
+29% (NATPOL PLUS) do 45% (WOBASZ II) dorosłej populacji oraz nawet u 76% osób w wieku 65 r.ż. 
+i powyżej (PolSenior). 
+W 2023 roku w Polsce zarejestrowano 10,37 mln chorych na nadciśnienie tętnicze oraz 1 282,40 tys. 
+nowych chorych. 
+Metody leczenia 
+Leczenie nadciśnienia tętniczego obejmuje leczenie niefarmakologiczne (zmianę stylu życia) oraz 
+leczenie farmakologiczne.  
+Grupy leków hipotensyjnych, które są skuteczne w zmniejszaniu częstości zdarzeń sercowo-
+naczyniowych to: 
+• inhibitory konwertazy angiotensyny/antagoniści receptora ATI dla angiotensyny 11 
+(inaczej sartany); 
+• antagoniści wapnia; 
+• diuretyki tiazydopodobne/tiazydowe; 
+• beta adrenolityki. 
+Trzy pierwsze grupy (tzw. podstawowa trójka) są zalecane jako leki pierwszego wyboru w terapii 
+nadciśnienia tętniczego ze względu na ich najwyższą skuteczność w zmniejszaniu ryzyka sercowo-
+naczyniowego.  
+ 
+ 
+ 
+8 
+Połączenie inhibitora konwertazy angiotensyny (peryndopryl) i antagonisty wapnia (amlodypina) z 
+diuretykiem tiazydopodobnym (indapamid) stanowi optymalną kombinację terapeutyczną u 
+pacjentów z nadciśnieniem tętniczym, ponieważ wszystkie trzy leki należą do tzw. podstawowej 
+trójki leków stosowanych w leczeniu nadciśnienia tętniczego. Takie skojarzenie wykazuje wysoką 
+skuteczność w obniżeniu ciśnienia tętniczego a dzięki lepszej kontroli ciśnienia oraz poprawie 
+adherencji pacjentów przy stosowaniu preparatu w postaci SPC (ang. Single Pill Combination), 
+przyczynia się do zmniejszenia ryzyka zdarzeń sercowo-naczyniowych.   
+Sytuacja refundacyjna 
+Preparat Triplixam® (peryndopryl/indapamid/amlodypina) nie był dotąd i nie jest obecnie 
+refundowany w Polsce. Zgodnie z informacjami przedstawionymi w aktualnym Obwieszczenia MZ 
+(z dnia 17.06.2026), w chwili obecnej, w Polsce refundowane są preparaty zawierające samą 
+amlodypinę oraz preparaty skojarzone zawierające połączenie peryndoprylu i indapamidu.  
+Schemat PICO(S)  
+Określony w ramach niniejszej analizy problemu decyzyjnego schemat PICO (ang. population, 
+intervention, comparison, outcome, study) obejmuje: 
+• (P) populację docelową, którą stanowią dorośli pacjenci z samoistnym nadciśnieniem 
+tętniczym, u których uzyskano kontrolę ciśnienia podczas stosowania peryndoprylu 
+i indapamidu w produkcie złożonym oraz amlodypiny w oddzielnym preparacie, w takich 
+samych dawkach, tj. zgodnie z ChPL; 
+• (I) wnioskowaną interwencję, którą stanowi preparat złożony z trzech substancji (jedna 
+tabletka) o składzie identycznym, jak preparat Triplixam®: 
+o peryndopryl/indapamid/amlodypina, 5 mg/1,25 mg/5 mg,  
+o peryndopryl/indapamid/amlodypina, 5 mg/1,25 mg/10 mg,  
+o peryndopryl/indapamid/amlodypina, 10 mg/2,5 mg/5 mg,  
+o peryndopryl/indapamid/amlodypina, 10 mg/2,5 mg/10 mg. 
+• (C) komparatory, do których należy: terapia prowadzona jednocześnie w dwóch tabletkach, 
+z których jedna zawiera dwie substancje czynne, a druga pozostałą substancję czynną 
+z uwzględnieniem następujących substancji i dawek: 
+o peryndopryl 5 mg/indapamid 1,25 mg + amlodypina 5 mg, 
+o peryndopryl 5 mg/indapamid 1,25 mg + amlodypina 10 mg,  
+o peryndopryl 10 mg/indapamid 2,5 mg + amlodypina 5 mg,  
+o peryndopryl 10 mg/indapamid 2,5 mg + amlodypina 10 mg. 
+•  (O) wyniki zdrowotne, które obejmują:  
+o z zakresu skuteczności klinicznej: 
+▪ zmianę wartości ciśnienia tętniczego (skurczowego oraz rozkurczowego); 
+▪ odpowiedź na leczenie; 
+▪ kontrola ciśnienia krwi; 
+o jakość życia;  
+o z zakresu analizy bezpieczeństwa: zdarzenia niepożądane. 
+• (S) typ badań, tj.: 
+o badania pierwotne: prospektywne, randomizowane, kontrolowane; 
+ 
+ 
+ 
+9 
+o efektywność praktyczna: badania (prospektywne, retrospektywne, obserwacyjne, 
+wielo- lub jednoramienne) lub rejestry przeprowadzone w warunkach rzeczywistej 
+praktyki medycznej; 
+o opracowania wtórne noszące znamiona przeglądów systematycznych literatury. 
+ 
+ 
+ 
+10 
+1 Cel analizy 
+Celem analizy jest określenie problemu decyzyjnego związanego z finansowaniem w ramach 
+środków publicznych preparatu Triplixam® (peryndopryl/indapamid/amlodypina), jako 
+terapia substytucyjna w leczeniu nadciśnienia tętniczego samoistnego, u dorosłych 
+pacjentów, u których uzyskano kontrolę ciśnienia podczas stosowania peryndoprylu 
+i indapamidu w produkcie złożonym oraz amlodypiny w oddzielnym preparacie, w takich 
+samych dawkach. 
+Celem analizy problemu decyzyjnego jest opis zagadnień kontekstu klinicznego według 
+schematu PICO(S) (ang. population, intervention, comparison, outcomes, study) 
+w odniesieniu do zastosowania połączenia peryndopryl/indapamid/amlodypina w docelowej 
+populacji chorych: 
+• populacja, w której dana interwencja ma być stosowana (P); 
+• interwencja (I); 
+• komparatory (C); 
+• punkty końcowe (O) 
+• rodzaj badań klinicznych (S).  
+W niniejszej analizie problemu decyzyjnego (APD) uwzględniono następujące aspekty:  
+• opis problemu zdrowotnego; 
+• przegląd aktualnych standardów postępowania terapeutycznego (ang. practice 
+guidelines) wraz z uwzględnieniem klasy zaleceń oraz poziomu wiarygodności zgodnie 
+z gradacją dowodów naukowych, a także uwzględnieniem pozycji analizowanego 
+preparatu w wyżej wymienionych wytycznych klinicznych; 
+• przegląd rekomendacji wybranych agencji oceny technologii medycznych; 
+• prezentacja analizowanego produktu leczniczego; 
+• wybór opcji terapeutycznych, z którymi należy porównać analizowany produkt 
+w ramach oceny technologii medycznych, a także zestawienie danych 
+farmakologicznych dla alternatywnych opcji terapeutycznych; 
+• prezentacja efektów zdrowotnych związanych z leczeniem danej jednostki 
+chorobowej i jej przebiegu oraz istotnych z perspektywy chorego; 
+• prezentacja aktualnego statusu finansowania ze środków publicznych analizowanych 
+substancji leczniczych; 
+• wskazanie propozycji sposobu finansowania analizowanej technologii w ramach 
+środków publicznych; 
+• schematyczny opis zagadnień kontekstu klinicznego według schematu PICO(S). 

@@ -1,0 +1,32 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9488-31-2026-zlc",
+ "pola": {
+  "produkt": "Zastosowanie leków zawierających w składzie Ramiprilum + Indapamidum",
+  "wskazanie": "nadciśnienie tętnicze u osób dorosłych, w przypadkach innych niż określono w ChPL",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4504.9.2026.DG; 16.02.2026",
+  "dotyczy": "Przygotowania materiałów analitycznych"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/031/RPT/OTAD.415.2.2026_Ramiprilum-Indapamidum_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "3785df81cecba388da835becf206e9709aa68fc8f08ffdadbb29bc8a51b01319",
+   "rozmiar": 1023386,
+   "tekst": "teksty/aotmit/2026/031/RPT_3785df81ce.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-02-23 14:20:02",
+ "poprawiono": "2026-05-27 10:12:44",
+ "data_wplyniecia": "2026-02-16",
+ "nr": "31/2026",
+ "lp": 31,
+ "rok": 2026,
+ "produkt_lista": "Zastosowanie leków zawierających w składzie Ramiprilum + Indapamidum",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

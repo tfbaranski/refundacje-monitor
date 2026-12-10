@@ -1,0 +1,50 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9820-173-2026-zlc",
+ "pola": {
+  "produkt": "Fungizone 10%, amphoterycine B, zawiesina doustna",
+  "wskazanie": "we wskazaniu kandydoza przewodu pokarmowego",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.1724.2026.1.AB; 18.08.2026",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/173/RPT/DWOK.414.7.2026_Fungizone%20v%201.0%202026-10-14%20.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "bd664686226e22f096d8f05ea8b682928610207e85544352e8d79948dfed6da1",
+   "rozmiar": 736711,
+   "tekst": "teksty/aotmit/2026/173/RPT_bd66468622.txt"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 155/2026 do zlecenia: 173/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/173/SRP/20261026.297.155%20Fungizone%20artykuł%2039%20zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "20f478ec027bbeb73de14c7fcf50bf2f9850f5770b0ae4f1b2dbb7aced903bc9",
+   "rozmiar": 380668,
+   "tekst": "teksty/aotmit/2026/173/SRP_20f478ec02.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 161/2026 do zlecenia 173/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/173/REK/2026%2010%2023%20%20Rekomendacja%20161_2026%20Fungizone%20Biuletyn.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "48938210a2e3de2bb25562cbd10c8ef1b5a0c29bb7775518d80539b9e25c3a91",
+   "rozmiar": 612908,
+   "tekst": "teksty/aotmit/2026/173/REK_48938210a2.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-08-20 12:03:51",
+ "poprawiono": "2026-10-29 16:04:07",
+ "data_wplyniecia": "2026-08-18",
+ "nr": "173/2026",
+ "lp": 173,
+ "rok": 2026,
+ "produkt_lista": "Fungizone 10%, amphoterycine B, zawiesina doustna",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

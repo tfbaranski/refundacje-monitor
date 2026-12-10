@@ -1,0 +1,100 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9435-11-2026-zlc",
+ "pola": {
+  "produkt": "Ramizek Plus, Ramiprilum + Bisoprololi fumaras, kaps.twarde, 2,5 mg + 2,5 mg, 30 kaps., GTIN: 05900411108853, Ramizek Plus, Ramiprilum + Bisoprololi fumaras, kaps. twarde, 5 mg + 2,5 mg, 30 kaps., GTIN: 05900411108891, Ramizek Plus, Ramiprilum + Bisoprololi fumaras, kaps. twarde, 5 mg + 5 mg, 30 kaps., GTIN: 05900411108938, Ramizek Plus, Ramiprilum + Bisoprololi fumaras, kaps. twarde, 11 mg + 5 mg, 30 kaps., GTIN: 05900411108976, Ramizek Plus, Ramiprilum + Bisoprololi fumaras, kaps. twarde, 11 mg + 11 mg, 30 kaps., GTIN: 05900411109011",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2836.2025.3.DGO PLR.4500.2837.2025.3.DGO PLR.4500.2838.2025.3.DGO PLR.4500.2839.2025.3.DGO PLR.4500.2840.2025.3.DGO; 09.01.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "16.04.2026r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 11/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/011/AW/011_AW_OTAP.4130.3.2026_Ramizek_Plus_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "3d2451752b38a2b7674b3e9d6968458212f3aeb90aca1f7933b10eb408cdf01c",
+   "rozmiar": 2120855,
+   "tekst": "teksty/aotmit/2026/011/AW_3d2451752b.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 11/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/011/AW/011_AW_OTAP.4130.3.2026_Ramizek_Plus_AK.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "72ce41d6cd24448855dd87f91f99416e1d4752ad5cdec270a65848bb1981efce",
+   "rozmiar": 3221935
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 11/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/011/AW/011_AW_OTAP.4130.3.2026_Ramizek_Plus_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "b8998919c531f971ae5645c072e5a33242435a00033c4e9bd8f164ad6ba7cb7c",
+   "rozmiar": 1109600
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 11/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/011/AW/011_AW_OTAP.4130.3.2026_Ramizek_Plus_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "e0a70d391254c3edffe17a1c8944f9ba02f190c130712a44a09a547a876fd74d",
+   "rozmiar": 958012
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 11/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/011/AW/011_AW_OTAP.4130.3.2026_Ramizek_Plus_ODP.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "076ac8e728e2232ee53b4d659e02821f37f7241d6c55a15690b6b48ca2c187aa",
+   "rozmiar": 274677
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 11/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/011/AWA/OTAP.4130.3.2026%20Ramizek%20Plus_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "b740565b46b6ddca338dec7a10329f887aba64a6358bab6dbd3853402a86c644",
+   "rozmiar": 650527,
+   "tekst": "teksty/aotmit/2026/011/AWA_b740565b46.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 11/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/011/UW/11%20formularz%20uwag%20OTAP.430.3.2026%20Ramizek%20Plus.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "00696aef3feca36b536890ab64ef25e23a5c3c56b04723adba3702d10d812988",
+   "rozmiar": 45332
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 53/2026 do zlecenia: 11/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/011/SRP/260421.123.53%20Ramizek%20Plus%20nadciśnienie%20tętnicze%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "a9d48048ab26b7294835cecca8dd9318b686a2f8db40708d3420fed6878c3072",
+   "rozmiar": 413861,
+   "tekst": "teksty/aotmit/2026/011/SRP_a9d48048ab.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 57/2026 do zlecenia 11/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/011/REK/2026%2004%2023%20Rekomendacja%2057_2026%20Ramizek%20Plus%20Biuletyn_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "07d1173f283de0461fb3240a10846670373a10c66ce734df353f47029cc21643",
+   "rozmiar": 509082,
+   "tekst": "teksty/aotmit/2026/011/REK_07d1173f28.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-01-16 13:33:26",
+ "poprawiono": "2026-04-27 15:24:51",
+ "data_wplyniecia": "2026-01-09",
+ "nr": "11/2026",
+ "lp": 11,
+ "rok": 2026,
+ "produkt_lista": "Ramizek Plus, Ramiprilum + Bisoprololi fumaras, kaps. twarde, 2,5 mg + 2,5 mg, 30 kaps., GTIN: 05900411008853, Ramizek Plus, Ramiprilum + Bisoprololi fumaras, kaps. twarde, 5 mg + 2,5 mg, 30 kaps., GTIN: 05900411008891, Ramizek Plus, Ramiprilum + Bisoprololi fumaras, kaps. twarde, 5 mg + 5 mg, 30 kaps., GTIN: 05900411008938, Ramizek Plus, Ramiprilum + Bisoprololi fumaras, kaps. twarde, 10 mg + 5 mg, 30 kaps., GTIN: 05900411008976, Ramizek Plus, Ramiprilum + Bisoprololi fumaras, kaps. twarde, 10 mg + 10 mg, 30 kaps., GTIN: 05900411009010",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

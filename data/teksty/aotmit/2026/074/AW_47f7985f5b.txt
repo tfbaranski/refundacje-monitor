@@ -1,0 +1,427 @@
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+Vyvgart® (efgartigimod alfa) w leczeniu 
+miastenii 
+Analiza problemu decyzyjnego 
+Warszawa, lipiec 2026 
+healthquest.pl 
+
+ 
+ 
+Autorzy 
+  
+  
+Konsultacje 
+  
+  
+Dane kontaktowe 
+HealthQuest spółka z ograniczoną odpowiedzialnością 
+ul. Mickiewicza 12 lokal 2a 
+01-517 Warszawa 
+tel/fax +48 22 468 05 34  
+kontakt@healthquest.pl 
+http://www.healthquest.pl  
+Zamawiający 
+Medison Pharma Sp. z o.o  
+ul. Hrubieszowska 2 
+01-209 Warszawa 
+Informacje dodatkowe 
+Opracowanie przygotowane na zlecenie i finansowane przez Medison Pharma Sp. z o.o. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+2 
+Spis treści 
+Wykaz skrótów i akronimów .................................................................................... 4 
+Streszczenie ....................................................................................................... 7 
+1 Cel analizy ................................................................................................... 10 
+2 Problem zdrowotny ........................................................................................ 11 
+2.1 Definicja problemu zdrowotnego ..................................................................... 11 
+2.2 Etiologia i patogeneza ............................................................................... 11 
+2.3 Rozpoznawanie ....................................................................................... 12 
+2.4 Klasyfikacja ........................................................................................... 12 
+2.5 Obraz kliniczny, przebieg naturalny, powikłania i rokowanie ................................. 13 
+2.6 Epidemiologia i obciążenie chorobą ............................................................... 14 
+2.7 Niezaspokojone potrzeby medyczne .............................................................. 15 
+2.8 Aktualne postępowanie medyczne ................................................................. 16 
+2.8.1 Leczenie objawowe .......................................................................................... 16 
+2.8.2 Leczenie immunosupresyjne ................................................................................ 17 
+2.8.3 Leczenie immunomodulujące ............................................................................... 19 
+2.8.4 Zabiegi chirurgiczne ......................................................................................... 19 
+2.8.5 Leczenie biologiczne ......................................................................................... 19 
+2.9 Rekomendacje i wytyczne kliniczne ............................................................... 21 
+2.10 Wybór populacji docelowej ......................................................................... 37 
+3 Interwencja ................................................................................................ 39 
+3.1 Charakterystyka interwencji ........................................................................... 39 
+3.1.1 Status rejestracyjny wnioskowanej technologii .......................................................... 40 
+3.1.2 Zarejestrowane wskazania .................................................................................. 40 
+3.1.3 Dawkowanie i sposób podania .............................................................................. 40 
+3.1.4 Przeciwwskazania ............................................................................................ 42 
+3.1.5 Przedawkowanie .............................................................................................. 42 
+3.1.6 Działania niepożądane ....................................................................................... 43 
+3.1.7 Kompetencje personelu ..................................................................................... 44 
+3.2 Status refundacyjny w Polsce ...................................................................... 44 
+3.3 Wnioskowane warunki refundacji dla efgartigimodu alfa ...................................... 45 
+3.4 Uzasadnienie grupy limitowej i ceny dla efgartigimodu alfa .................................. 46 
+3.5 Rekomendacje refundacyjne ....................................................................... 47 
+3.5.1 Wcześniejsze oceny przez AOTMiT ......................................................................... 47 
+3.5.2 Przegląd rekomendacji refundacyjnych ................................................................... 47 
+4 Technologie opcjonalne .................................................................................. 52 
+4.1 Wybór technologii opcjonalnych dla wnioskowanego wskazania ................................. 52 
+ 
+ 
+ 
+3 
+4.2 Technologie opcjonalne refundowane w Polsce ................................................. 56 
+4.3 Charakterystyka wybranych komparatorów ...................................................... 59 
+4.3.1 Efgartigimod alfa – postać dożylna ........................................................................ 59 
+4.3.2 Rawulizumab .................................................................................................. 63 
+4.3.3 Rozanoliksyzumab ............................................................................................ 69 
+5 Efekty zdrowotne ......................................................................................... 75 
+5.1 Skale używane do oceny miastenii i kwestionariusze oceny efektywności terapii ............. 76 
+5.1.1 Kwestionariusz MG-ADL ...................................................................................... 76 
+5.1.2 Kwestionariusz QMG ......................................................................................... 77 
+5.1.3 Kwestionariusz MGC .......................................................................................... 77 
+5.1.4 Kwestionariusz jakości życia MG-QoL-15r ................................................................. 79 
+6 Rodzaj i jakość dowodów ................................................................................ 80 
+7 Podsumowanie .............................................................................................. 81 
+Aneks 1. Program lekowy ...................................................................................... 83 
+Spis rysunków .................................................................................................... 87 
+Spis tabel ......................................................................................................... 88 
+Bibliografia ....................................................................................................... 90 
+ 
+ 
+ 
+ 
+4 
+Wykaz skrótów i akronimów 
+AChE acetylocholinoesteraza (ang. acetylcholinesterase) 
+AChE-I inhibitor acetylocholinoesterazy (ang. acetylcholinesterase Inhibitor) 
+AChR receptor acetylocholiny (ang. acetylcholine receptor) 
+AChR-Ab przeciwciała przeciwko receptorowi acetylocholiny (ang. acetylcholine receptor 
+antibodies) 
+AHSCT autologiczny przeszczep komórek krwiotwórczych (ang. autologous hematopoietic 
+stem cell transplantation) 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+APD Analiza Problemu Decyzyjnego 
+ASE niepożądane skutki uboczne (ang. adverse side effects) 
+AWMSG Walijska agencja HTA (ang. All Wales Medicines Strategy Group) 
+AZA azatiopryna 
+b.d. brak danych 
+CDA-AMC Kandadyjska agencja HTA (ang./fr. Canada’s Drug Agency/l’Agence des 
+médicaments du Canada) 
+ChPL charakterystyka produktu leczniczego 
+CI przedział ufności (ang. confidence interval) 
+CSA cyklosporyna A 
+EFG efgartigimod alfa 
+EMA Europejska Agencja ds. Leków (ang. European Medicines Agency) 
+EOMG miastenia gravis o wczesnym początku (ang. early-onset Myasthenia Gravis) 
+FcRn receptor noworodkowy typu Fc (ang. neonatal Fc receptor) 
+G-BA Niemiecka agencja HTA (ger. Gemeinsamer Bundesausschuss) 
+GKS glikokortykosteroidy 
+gMG uogólniona postać miastenii (ang. generalized Myasthenia Gravis) 
+GRADE System oceny dowodów i zaleceń (ang. Grading of Recommendations Assessment, 
+Development and Evaluation) 
+HAS Francuska agencja HTA (fr. Haute Authorite de Sante) 
+HNS Hellenic Neurological Society 
+HTA ocena technologii medycznych (ang. health technology assessment) 
+IA immunoadsorpcja 
+INFARMED portugalski urząd ds. leków i produktów zdrowotnych –; 
+IQWIG Niemiecka agencja HTA (niem. Institut für Qualität und Wirtschaftlichkeit im 
+Gesundheitswesen) 
+IV dożylny (ang. intravenous) 
+IVIG immunoglobulina podawana dożylnie (ang. intravenous immunoglobulin) 
+jMG młodzieńcza postać miastenii (ang. juvenile Myasthenia Gravis) 
+LOMG miastenia gravis o późnym początku (ang. late-onset Myasthenia Gravis) 
+LRP4 białko 4 związane z receptorem lipoprotein o małej gęstości (ang. low-density 
+lipoprotein receptor-related protein 4) 
+MG Miastenia Gravis 
+ 
+ 
+ 
+5 
+MG-ADL Miastenia Gravis – Aktywności Życia Codziennego (ang. Myasthenia Gravis 
+Activities of Daily Living) 
+MGC Kompleks Miastenia Gravis (ang. Myasthenia Gravis Composite) 
+MG-QoL-15r Zrewidowana 15-punktowa Skala jakości Życia w Miastenii Gravis (ang. revised 15-
+item Myasthenia Gravis Quality of Life Scale) 
+MMF mykofenolan mofetylu 
+MRI rezonans magnetyczny (ang. Magnetic Resonance Imaging) 
+MTX metotreksat 
+MuSK-Ab przeciwciała przeciwko kinazie specyficznej dla mięśni (ang. muscle-specific 
+kinase antibodies) 
+MuSK-MG miastenia gravis związana z przeciwciałami przeciwko kinazie specyficznej dla 
+mięśni (ang. Muscle-Specific Kinase Myasthenia Gravis) 
+MZ Ministerstwo Zdrowia 
+n.d. nie dotyczy 
+n.r. nie raportowano 
+NCPE Irlandzka agencja HTA (ang. National Centre for Pharmacoeconomics) 
+NFZ Narodowy Fundusz Zdrowia 
+NICE Brytyjska agencja HTA (ang. National Institute for health and Care Excellence) 
+NIHR Brytyjski narodowy instytut badawczy (ang. National Institute for Health 
+Research) 
+NSIST  niesteroidowe leczenie immunosupresyjne (ang. non-steroidal immune-
+suppressive treatment) 
+NT‑rådet Rada ds. Nowych Terapii, szwedzki organ ekspercki regionów wydający 
+rekomendacje (szw. Rådet för nya terapier) 
+oMG oczna postać miastenii (ang. ocular Myasthenia Gravis) 
+P istotność statystyczna 
+PBS Australijska agencja HTA (ang. Pharmaceutical Benefits Scheme) 
+PE plazmafereza 
+PFS ampułkostrzykawka (ang. pre-filled syringe) 
+PICOS populacja, interwencja, komparator, wyniki zdrowotne i typ badań 
+(ang. population, intervention, comparison, outcomes, study) 
+QALY rok życia skorygowany o jakość (ang. quality‑adjusted life year). 
+QMG Ilościowa Miastenia Gravis (ang. Quantitative Myasthenia Gravis) 
+QoL jakość życia (ang. Quality of Life) 
+RCT randomizowane badanie kliniczne z grupą kontrolną (ang. randomised controlled 
+trial) 
+RNS elektrostymulacyjna próba nużliwości (ang. repetitive nerve stimulation) 
+RSA porozumienie dotyczące podziału ryzyka, (ang. Risk Sharing Arrangement) 
+RSS schemat podziału ryzyka (ang. risk sharing scheme) 
+SC podskórny (ang. subcutaneous) 
+SFEMG elektromiografia pojedynczego włókna mięśniowego (ang. single-fibre 
+electromyography) 
+SNS portugalski publiczny system ochrony zdrowia (port. Serviço Nacional de Saúde) 
+SSN Spanish Society of Neurology 
+TGA Therapeutic Goods Administration 
+ 
+ 
+ 
+6 
+TK tomografia komputerowa 
+TLV Szwedzka Agencja Oceny Technologii Medycznych i Świadczeń Farmaceutycznych 
+(szw. Tandvårds‑ och läkemedelsförmånsverket) 
+UK Zjednoczone Królestwo, Wielka Brytania 
+ 
+ 
+ 
+ 
+7 
+Streszczenie 
+Cel 
+Celem analizy jest zdefiniowanie problemu decyzyjnego dla raportu oceny technologii medycznej 
+przygotowywanego w związku z wnioskiem o finansowanie w ramach środków publicznych 
+efgartigimodu alfa (Vyvgart®) w postaci roztworu do wstrzykiwań w ampułkostrzykawce stosowanego 
+w leczeniu dorosłych pacjentów z uogólnioną postacią miastenii z obecnością przeciwciał przeciwko 
+receptorowi dla acetylocholiny (AChR-Ab+), stosujących standardową terapię zgodnie z zapisami 
+programu lekowego B.157. Leczenie chorych z uogólnioną postacią miastenii (G.70.0). 
+Problem zdrowotny 
+Miastenia gravis (MG) jest nabytą chorobą autoimmunologiczną należącą do grupy chorób nerwowo-
+mięśniowych. U większości pacjentów w wyniku nadmiernej aktywacji układu immunologicznego 
+przeciwciała kierowane są przeciwko receptorom acetylocholiny (AChR-Ab). Autoprzeciwciała IgG 
+stanowią podstawowy czynnik w patogenezie MG. Zaburzają przekaźnictwo nerwowo-mięśniowe 
+poprzez wiązanie się z receptorami acetylocholiny (AChR), kinazą tyrozynową swoistą dla mięśni 
+(MuSK) lub białkiem 4 związanym z receptorem lipoprotein o małej gęstości (LRP4). 
+Epidemiologia 
+Miastenia jest chorobą rzadką, zgodnie z definicją UE (częstość <1/2000). W Polsce zapadalność na 
+miastenię wynosi 2,36/100 000 osób rocznie (częściej u kobiet: 2,54/100 000 vs. 2,16/100 000 
+u mężczyzn). Rozpowszechnienie choroby w populacji ogólnej oceniono na 22,65/100 000, wyższe 
+u kobiet (27,3/100 000) niż u mężczyzn (17,69/100 000). Średni wiek zachorowania jest niższy u kobiet 
+niż u mężczyzn (59,2 vs. 64,1 roku). 
+Metody leczenia 
+Aktualne leczenie gMG opiera się na czterech głównych strategiach terapeutycznych: 
+Leczenie objawowe 
+• Podstawowym postępowaniem w przypadku łagodnych objawów jest stosowanie inhibitorów 
+cholinoesterazy, które zwiększają stężenie acetylocholiny w obrębie złącza nerwowo-
+mięśniowego. 
+• Leczenie to umożliwia czasową poprawę stanu klinicznego, jednak jego skuteczność jest 
+ograniczona i najczęściej ma charakter przejściowy. 
+Leczenie immunosupresyjne 
+• W przypadku braku odpowiedzi na inhibitory cholinoesterazy stosuje się leczenie 
+immunosupresyjne. 
+• Najczęściej używane są glikokortykosteroidy (np. prednizon) oraz azatiopryna. W przypadku 
+ich nieskuteczności mogą być stosowane inne leki immunosupresyjne, m.in. cyklofosfamid, 
+cyklosporyna A, metotreksat, czy mykofenolan mofetylu. 
+• Kortykosteroidy i inne leki immunosupresyjne charakteryzują się istotnym ryzykiem działań 
+niepożądanych, zależnych od dawki i czasu terapii (m.in. powikłania metaboliczne, 
+hepatotoksyczność, mielotoksyczność, zwiększona podatność na zakażenia oraz ryzyko 
+nowotworów). 
+Leczenie immunomodulujące 
+• Stosowane w szczególnych sytuacjach klinicznych: przełomie miastenicznym, 
+w przygotowaniu do tymektomii lub jako terapia pomostowa. 
+• Obejmuje plazmaferezę oraz dożylne wlewy immunoglobulin (IVIG). 
+ 
+ 
+ 
+8 
+Leczenie biologiczne 
+Leczenie biologiczne gMG jest obecnie jednym z najdynamiczniej rozwijających się obszarów terapii 
+tej choroby. Biologiczne leki celowane są stosowane u pacjentów z ciężką, uogólnioną postacią 
+miastenii, którzy nie odpowiadają na standardowe leczenie. 
+W Polsce od kwietnia 2024 uruchomiony został program lekowy B.157, który obejmuje leczenie 
+chorych z uogólnioną postacią miastenii. W ramach tego programu refundowane są następujące leki:  
+• efgartigimod alfa — postać dożylna; 
+• rytuksymab (w wytycznych dotyczących leczenia miastenii uogólnionej często klasyfikowany 
+jako terapia immunosupresyjna); 
+• rawulizumab; 
+• rozanoliksyzumab. 
+Leczenie miastenii, szczególnie hospitalizacje i procedury specjalistyczne (plazmafereza, IVIG), 
+generuje znaczne koszty systemu ochrony zdrowia. Nowoczesne leki biologiczne mają potencjał 
+zmniejszenia kosztów powikłań, hospitalizacji oraz poprawy jakości życia pacjentów.  
+Sytuacja refundacyjna 
+Zgodnie z Obwieszczeniem Ministra Zdrowia w sprawie wykazu leków refundowanych w Polsce na 
+dzień 1 lipca 2026 r. wymieniony jest efgartigimod alfa (Vyvgart®) w postaci koncentratu do 
+sporządzania roztworu do infuzji dożylnej. Wnioskowana postać leku — roztwór do wstrzykiwań 
+w ampułkostrzykawce nie jest refundowany.  
+Do potencjalnych korzyści wynikających z refundacji postaci podskórnej (ampułkostrzykawki) można 
+zaliczyć: 
+• Łatwiejsze podanie — możliwość samodzielnego podawania leku przez pacjenta lub opiekuna, 
+co ogranicza konieczność wizyt w ośrodku szpitalnym czy ambulatorium. 
+• Oszczędność czasu i zasobów — brak konieczności przygotowania infuzji i obecności personelu 
+medycznego przez kilka godzin, co zmniejsza obciążenie systemu ochrony zdrowia. 
+• Większa wygoda dla pacjenta — krótszy czas podania (20-30 sekund zamiast 1-godzinnej 
+infuzji), większa mobilność i komfort w codziennym życiu. 
+• Poprawa jakości życia — redukcja częstych hospitalizacji i związanych z nimi kosztów 
+pośrednich (dojazdy, absencja w pracy, obciążenie opiekunów). 
+• Potencjalne zwiększenie adherencji — prostszy schemat leczenia zwiększa szanse na 
+systematyczne przyjmowanie leku. 
+• Bezpieczeństwo — ograniczenie ryzyka powikłań związanych z dostępem dożylnym (np. 
+infekcje wkłucia, powikłania naczyniowe). 
+Refundacja podskórnej postaci efgartigimodu alfa mogłaby zatem przełożyć się zarówno na korzyści 
+kliniczne i jakościowe dla pacjentów, jak i na optymalizację wykorzystania zasobów systemu ochrony 
+zdrowia. 
+Schemat PICOS  
+Określony w ramach niniejszej analizy problemu decyzyjnego schemat PICOS (ang. population, 
+intervention, comparison, outcome, study type) obejmuje: 
+• (P) populację docelową, którą stanowią dorośli pacjenci z uogólnioną postacią miastenii 
+z obecnością przeciwciał przeciwko receptorowi dla acetylocholiny (AChR-Ab+), stosujących 
+standardową terapię zgodnie z zapisami programu lekowego B.157; 
+• (I) wnioskowaną interwencję, którą stanowi Vyvgart® (efgartigimod alfa) w postaci roztworu 
+do wstrzykiwań w ampułkostrzykawce, jako leczenie dodane do standardowego postępowania 
+leczniczego; 
+ 
+ 
+ 
+9 
+• (C) komparatory, do których należą: 
+o efgartigimod alfa (Vyvgart®) w postaci koncentratu do sporządzenia roztworu do 
+infuzji dożylnej; 
+o rawulizumab (Ultomiris®); 
+o rozanoliksyzumab (Rystiggo®); 
+• (O) wyniki zdrowotne, które obejmują:  
+o wyniki z zakresu skuteczności klinicznej: 
+▪ zmiana wartości pod względem wyników ciężkości choroby wg MG-ADL; 
+▪ zmiana wartości pod względem wyników ciężkości choroby wg QMG; 
+▪ odsetek pacjentów, którzy wykazali odpowiedź pod względem MG-ADL; 
+▪ odsetek pacjentów, którzy wykazali odpowiedź pod względem QMG; 
+▪ odsetek pacjentów, którzy osiągnęli minimalny poziom objawów (MSE, ang. 
+minimal symptom expression); 
+o parametry farmakodynamiczne: 
+▪ zmiana całkowitego poziomu IgG względem wartości wyjściowej; 
+▪ zmiana poziomu przeciwciał przeciwko receptorowi acetylocholiny; 
+o wyniki z zakresu jakości życia; 
+o zdarzenia niepożądane; 
+• (S) typ badań, tj.: 
+o opracowania pierwotne:  
+▪ randomizowane badania kliniczne z grupą kontrolną lub w przypadku ich 
+braku — badania obserwacyjne; 
+o opracowania wtórne: 
+▪ przeglądy systematyczne lub metaanalizy spełniające kryteria przeglądu 
+systematycznego; 
+o badania efektywności praktycznej: 
+▪ jakiekolwiek opracowania oceniające efektywność leku w warunkach 
+rzeczywistej praktyki klinicznej.  
+ 
+ 
+ 
+10 
+1 Cel analizy 
+Celem analizy jest zdefiniowanie problemu decyzyjnego dla raportu oceny technologii 
+medycznej przygotowywanego w związku z wnioskiem o finansowaniem w ramach środków 
+publicznych efgartigimodu alfa (Vyvgart®) w postaci roztworu do wstrzykiwań podskórnych 
+w ampułkostrzykawce. Wskazanie terapeutyczne dotyczy leczenia dorosłych pacjentów 
+z uogólnioną postacią miastenii z obecnością przeciwciał przeciwko receptorowi dla 
+acetylocholiny (AChR-Ab+), stosujących standardową terapię zgodnie z zapisami programu 
+lekowego B.157. 
+Celem analizy problemu decyzyjnego jest opis zagadnień kontekstu klinicznego według 
+schematu PICOS (ang. population, intervention, comparison, outcomes, study type) 
+w odniesieniu do zastosowania efgartigimodu alfa w docelowej populacji chorych: 
+• populacja, w której dana interwencja ma być stosowana (P), 
+• interwencja (I), 
+• komparatory (C), 
+• rodzaj badań klinicznych (S).  
+W niniejszej analizie problemu decyzyjnego (APD) uwzględniono następujące aspekty:  
+• opis problemu zdrowotnego; 
+• przegląd aktualnych standardów postępowania terapeutycznego (ang. practice 
+guidelines) wraz z uwzględnieniem klasy zaleceń oraz poziomu wiarygodności zgodnie 
+z gradacją dowodów naukowych, a także uwzględnieniem pozycji analizowanego 
+preparatu w wyżej wymienionych wytycznych klinicznych; 
+• przegląd rekomendacji wybranych agencji oceny technologii medycznych 
+(ang. health technology assessment, HTA); 
+• prezentację analizowanego produktu leczniczego; 
+• wybór opcji terapeutycznych, z którymi należy porównać analizowany produkt 
+w ramach oceny technologii medycznych, a także zestawienie danych 
+farmakologicznych dla alternatywnych opcji terapeutycznych; 
+• prezentację efektów zdrowotnych związanych z leczeniem danej jednostki 
+chorobowej i jej przebiegu oraz istotnych z perspektywy chorego; 
+• prezentację aktualnego statusu finansowania ze środków publicznych analizowanych 
+substancji leczniczych; 
+• wskazanie propozycji sposobu finansowania analizowanej technologii w ramach 
+środków publicznych; 
+• schematyczny opis zagadnień kontekstu klinicznego według schematu PICOS. 
+ 
+ 
+ 
+11 
+2 Problem zdrowotny 
+2.1 Definicja problemu zdrowotnego 
+Miastenia gravis (MG) jest nabytą chorobą autoimmunologiczną należącą do grupy chorób 
+nerwowo-mięśniowych. U większości pacjentów z MG (ok. 85%) w wyniku nadmiernej 
+aktywacji układu immunologicznego przeciwciała pacjentów kierowane są przeciwko 
+receptorom acetylocholiny (AChR-Ab), a reszta pacjentów określana jest jako 
+seronegatywna. U znacznej części tych pacjentów wykrywa się przeciwciała przeciwko 
+mięśniowo-specyficznej kinazie tyrozynowej (MuSK-Ab, ang. muscle specific tyrosine 
+kinase). Czynniki te prowadzą do zaburzenia przekaźnictwa nerwowo-mięśniowego, 
+skutkiem czego jest osłabienie mięśni różnych części ciała, co ma bezpośredni wpływ na 
+motorykę oczu, przełykanie, mowę oraz czynności oddechowe [Sobieszczuk 2021, 
+Howard 2021, Stelmasiak-Kozłowska 2016]. 
+Znaczna część pacjentów przed 50. rokiem życia ma przetrwałą grasicę, a u niektórych 
+diagnozowany jest grasiczak. Jest to najprawdopodobniej spowodowane produkcją 
+przeciwciał anty-AChR przez limfocyty grasicy i limfocyty obwodowe stymulowane przez 
+komórki grasicy [Kostera-Pruszczyk 2013, Stelmasiak-Kozłowska 2016]. 
+Jeżeli objawy ograniczają się do oczu, tj. opadających powiek (ptoza), nawracającego lub 
+stałego podwójnego widzenia (diplopia), to mówi się o postaci ocznej miastenii. U większości 
+pacjentów z miastenią pierwotnie ograniczoną do postaci ocznej, w ciągu 2 lat dochodzi do 
+uogólnienia objawów, rozszerzających osłabienie mięśni na mięśnie opuszkowe, mięśnie 
+kończyn górnych i dolnych lub mięśnie osiowe (karku) i oddechowe [Kostera-Pruszczyk 2013]. 
+Miastenia często współwystępuje z innymi chorobami autoimmunologicznymi i częściej 
+dotyka młodych kobiet. Przebiega z okresami zaostrzeń i poprawy objawów [Stelmasiak-
+Kozłowska 2016]. 
+2.2 Etiologia i patogeneza 
+W miastenii dochodzi do degradacji AChR, w czym pośrednicze wiązanie 2 sąsiednich 
+cząsteczek receptora przez przeciwciała dimerowe. U ok. 75% chorych stwierdza się 
+przetrwałą grasicę lub jej przerost, u ok. 10% – grasiczaka. W rdzeniu grasicy wykryto AChR 
+na komórkach podobnych do komórek mięśniowych, a w ośrodkach rozrodczych stwierdza 
+się pobudzone limfocyty B. Miastenia często współistnieje z innymi chorobami 
+autoimmunologicznymi, takimi jak choroba Gravesa i Basedowa, reumatoidalne zapalenie 
+stawów, toczeń rumieniowaty układowy, zapalenie wielomięśniowe [Szczeklik 2022]. 
+Miastenia gravis jest chorobą wieloczynnikową i jej początek najprawdopodobniej związany 
+jest z kombinacją czynników genetycznych i środowiskowych [Berrih-Aknin 2014]. 
+Predyspozycje genetyczne powiązane są z regionem MHC klas I. i II., podjednostką AChR-α, 
+łańcuchem ciężkim i łańcuchem lekkim IgG, FccRII oraz genami TCR. Mimo postulatów, 
+że infekcje mogą powodować inicjację większości chorób autoimmunologicznych poprzez 
+uszkodzenie tkanek, ekspozycję autoantygenu i aktywację autoreaktywnych limfocytów T, 
+rozpoznających homologiczne sekwencje drobnoustrojów za pomocą mimikry molekularnej, 
+nie ma jednoznacznych dowodów na to, że infekcje bakteryjne mogą powodować przewlekłą 

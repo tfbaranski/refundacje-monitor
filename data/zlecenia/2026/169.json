@@ -1,0 +1,50 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9811-169-2026-zlc",
+ "pola": {
+  "produkt": "Opzelura, Ruksolitynib, krem 15 mg/g",
+  "wskazanie": "bielactwo nabyte, na potrzeby indywidualnego pacjenta w oparciu o załączoną informację z dokumentacji medyczne pacjenta",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.1609.2024.AK; 23.07.2026",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/169/RPT/DWOK.414.6.2026_Opzelura_raport.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "ac72a4adfc4cb99945de0c80c5a61dc05f95b928a99174c0f4d4f2c3dd236ab9",
+   "rozmiar": 1630157,
+   "tekst": "teksty/aotmit/2026/169/RPT_ac72a4adfc.txt"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 132/2026 do zlecenia: 169/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/169/SRP/260907.260.132%20Opzelura%20artykuł%2039%20zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "8c3baf26aca4d19d1008de5da1678fd75413f7d88251104714afb1321ff5b24c",
+   "rozmiar": 363756,
+   "tekst": "teksty/aotmit/2026/169/SRP_8c3baf26ac.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 138/2026 do zlecenia MZ nr 169/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/169/REK/2026%2009%2010%20Rekomendacja%20138_2026%20Opzelura%20Biuletyn.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "f924f25828a2a1354578f69deb0ae96c789e1807474fa0201e8ef8f9b1db01b7",
+   "rozmiar": 646651,
+   "tekst": "teksty/aotmit/2026/169/REK_f924f25828.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-08-04 15:45:27",
+ "poprawiono": "2026-09-11 15:01:55",
+ "data_wplyniecia": "2026-07-23",
+ "nr": "169/2026",
+ "lp": 169,
+ "rok": 2026,
+ "produkt_lista": "Opzelura, Ruksolitynib, krem 15 mg/g",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

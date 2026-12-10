@@ -1,0 +1,32 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9782-156-2026-zlc",
+ "pola": {
+  "produkt": "Pemetreksed w skojarzeniu z karboplatyną",
+  "wskazanie": "u chorych na radjojodoopornego raka zróżnicowanego tarczycy w stadium zaawansowanym po wyczerpaniu możliwości leczenia inhibitorami kinaz tyrozynowych",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4504.235.2.2026.KK; 13.07.2026",
+  "dotyczy": "Przygotowania materiałów analitycznych"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/156/RPT/159_DRTM.415.3.2026_Pemetreksed_2026%2008%2019_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "ef6c9c057a5488c3e36bfa61718f43d4f1554bff897ebcb333617851287f7407",
+   "rozmiar": 846570,
+   "tekst": "teksty/aotmit/2026/156/RPT_ef6c9c057a.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-07-17 16:14:13",
+ "poprawiono": "2026-09-08 10:08:42",
+ "data_wplyniecia": "2026-07-13",
+ "nr": "156/2026",
+ "lp": 156,
+ "rok": 2026,
+ "produkt_lista": "Pemetreksed w skojarzeniu z karboplatyną",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

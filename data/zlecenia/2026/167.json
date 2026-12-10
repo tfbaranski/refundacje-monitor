@@ -1,0 +1,104 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9807-167-2026-zlc",
+ "pola": {
+  "produkt": "Tevimbra, Tislelizumabum, Koncentrat do sporządzania roztworu do infuzji, 10 mg/ml, 1 fiol., GTIN: 08720598340280",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.467.2026.11.DGO; 29.06.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "29.10.2026r.",
+  "UW": "Uwaga 1 Uwaga odnosi się do wyboru komparatorów w analizach Wnioskodawcy. Analitycy Agencji podtrzymują stanowisko, że w procesie oceny zasadnym jest uwzględnienie wszystkich istotnych technologii opcjonalnych stosowanych w ocenianym wskazaniu, szczególnie tych, które dostępne są w aktualnej praktyce klinicznej. Analitycy Agencji podtrzymują, iż brak porównania z neoadjuwantowym niwolumabem stanowi pewne ograniczenia analizy. Uwaga 2: Uwaga odnosi się do wykorzystania nowszych danych dla pembrolizumabu z badania KEYNOTE-671. Analitycy Agencji potwierdzają, że przedstawione wyniki nie prowadzą do zasadniczej zmiany wniosków dotyczących skuteczności ocenianych technologii. Wyniki nadal wskazują na brak jednoznacznej przewagi którejkolwiek z analizowanych terapii. Uwaga 3: Uwaga odnosi się do wyboru źródła danych do oszacowania populacji na kilku etapach obliczeń (m.in. Mapy Potrzeb Zdrowotnych vs Krajowy Resjestr Nowotworów). Warto zwrócić uwagę na fakt, że część parametrów wykorzystanych w analizie opiera się na wypowiedziach ekspertów cytowanych w źródłach o charakterze informacyjnym. Chociaż dane te mogą odzwierciedlać aktualną praktykę kliniczną, ich wartość dowodowa jest ograniczona w porównaniu z danymi pochodzącymi z badań epidemiologicznych lub recenzowanych publikacji naukowych. Okoliczność ta zwiększa niepewność oszacowań liczebności populacji kwalifikującej się do leczenia, a tym samym niepewność wyników analizy wpływu na budżet. Uwaga 4: Uwaga odnosi się do wyboru techniki analitycznej w analizie ekonomicznej. Analitycy Agencji podtrzymują, że przyjęcie techniki minimalizacji kosztów nie jest zasadne. Uwaga 5: Uwaga odnosi się do określenia składu chemioterapii opartej o związki platyny stosowanej w leczeniu neoadjuwantowym, który został przyjęty w analizie ekonomicznej oraz wpływu na budżet. Analitycy Agencji zgadzają się, że wpływ kosztów chemioterapii na całkowite koszty terapii jest ograniczony. Niemniej przyjęte założenia mogą nie w pełni odzwierciedlać praktykę kliniczną w Polsce, co stanowi dodatkowe źródło niepewności w w.w. analizach. Uwagi nie wpływają na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 167/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/167/AW/167_AW_Tevimbra_OTAP.4131.10.2026_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "e8df32a1a600f2eb9e56f145fd6a665c074b5e537bff702bfb39fb3a1e266210",
+   "rozmiar": 4739121,
+   "tekst": "teksty/aotmit/2026/167/AW_e8df32a1a6.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 167/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/167/AW/167_AW_Tevimbra_OTAP.4131.10.2026_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "5a240aad4fc7bbc602b6da58b825eec1cf42563bb623d97d3b0214ffdcce90e5",
+   "rozmiar": 5699653
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 167/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/167/AW/167_AW_Tevimbra_OTAP.4131.10.2026_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "f5b09dc72db41ab9e067d22e908e1d2fa81c697d16df67c275266e8fc0643059",
+   "rozmiar": 2492574
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 167/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/167/AW/167_AW_Tevimbra_OTAP.4131.10.2026_AWB.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "cb98374e938c554577ec836683e876ff97b9bf1dcc46abee8578d3187da0cbf6",
+   "rozmiar": 4104905
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 167/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/167/AW/167_AW_Tevimbra_OTAP.4131.10.2026_minimalne.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "bdd9d73aedb715b368977443e57b18401a3673405c8b0d7d799f2de425174ada",
+   "rozmiar": 276427
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 167/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/167/AWA/OTAP.4131.10.2026%20Tevimbra_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "2ed192f2f19be5cb93b18a231a1000c050632f674513154ff9296bd1205ac0e2",
+   "rozmiar": 804554,
+   "tekst": "teksty/aotmit/2026/167/AWA_2ed192f2f1.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej do zlecenia 167/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/167/UW/167_formularz%20uwag_Tevimbra_OTAP.4131.10.2026.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "8f1e5225916ccb21f3da423f55f755b9450ec90af64342128055e5ea304bdcd9",
+   "rozmiar": 44245
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 174/2026 do zlecenia: 167/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/167/SRP/261102.318.174%20Tevimbra%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "5c4a8ff944206148be462b4d84e33ec2fa5c60a9799ba8d935d124bfac90f806",
+   "rozmiar": 562532,
+   "tekst": "teksty/aotmit/2026/167/SRP_5c4a8ff944.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 180/2026 do zlecenia 167/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/167/REK/Rekomendacja%20nr%20180_2026%20do%20zlecenia%20167_2026_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "1d1316df03e610977e150204e515987159756ba00be38cc4899ec6185d6b0c2e",
+   "rozmiar": 674512,
+   "tekst": "teksty/aotmit/2026/167/REK_1d1316df03.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "LP",
+  "1"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Tevimbra (tislelizumab) w ramach programu lekowego: B.6. „Leczenie chorych na raka płuca (ICD-10: C34) i międzybłoniaka opłucnej (ICD-10: C45)”",
+ "awa_nr": "OTAP.4131.10.2026",
+ "utworzono": "2026-08-04 15:44:54",
+ "poprawiono": "2026-11-16 13:37:08",
+ "data_wplyniecia": "2026-06-29",
+ "nr": "167/2026",
+ "lp": 167,
+ "rok": 2026,
+ "produkt_lista": "Tevimbra, Tislelizumabum, Koncentrat do sporządzania roztworu do infuzji, 10 mg/ml, 1 fiol., GTIN: 08720598340280",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

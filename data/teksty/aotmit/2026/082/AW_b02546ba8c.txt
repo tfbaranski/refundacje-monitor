@@ -1,0 +1,535 @@
+ Analiza problemu decyzyjnego dla produktu leczniczego Andembry (garadacymab) w rutynowej profilaktyce nawracających napadów 
+dziedzicznego obrzęku naczynioruchowego u dorosłych i młodzieży w wieku 12 lat i starszych 
+1 
+EconMed Europe Sp. z o.o. www.econmed.eu 
+ 
+ 
+      
+ 
+ 
+ 
+Marzec 2026 
+Wersja 1.0 
+  
+ 
+Analiza problemu decyzyjnego dla 
+produktu leczniczego Andembry 
+(garadacymab) w rutynowej 
+profilaktyce nawracających napadów 
+dziedzicznego obrzęku 
+naczynioruchowego u dorosłych 
+i młodzieży w wieku 12 lat i starszych  
+
+ Analiza problemu decyzyjnego dla produktu leczniczego Andembry (garadacymab) w rutynowej profilaktyce nawracających napadów 
+dziedzicznego obrzęku naczynioruchowego u dorosłych i młodzieży w wieku 12 lat i starszych 
+2 
+EconMed Europe Sp. z o.o. www.econmed.eu 
+ 
+ 
+Analizę przeprowadzono na zlecenie: 
+CSL Behring Sp. z o.o. 
+ul. A. Branickiego 17 
+02-972 Warszawa 
+ 
+Wykonawca opracowania: 
+EconMed Europe Sp. z o.o. 
+ul. Królewska 21 
+32-087 Wola Zachariaszowska 
+www.econmed.eu 
+ 
+Autorzy: 
+ 
+ 
+ 
+ 
+Data zakończenia opracowania: 
+Marzec 2026 
+ 
+Konflikt interesów: 
+Autorzy raportu deklarują brak konfliktu interesów 
+  
+ Analiza problemu decyzyjnego dla produktu leczniczego Andembry (garadacymab) w rutynowej profilaktyce nawracających napadów 
+dziedzicznego obrzęku naczynioruchowego u dorosłych i młodzieży w wieku 12 lat i starszych 
+3 
+EconMed Europe Sp. z o.o. www.econmed.eu 
+ 
+Spis treści 
+Streszczenie ........................................................................................................................ 7 
+1. Cel analizy .............................................................................................................. 9 
+2. Problem zdrowotny ..............................................................................................10 
+2.1. Populacja ................................................................................................................ 10 
+2.2. Opis choroby .......................................................................................................... 10 
+2.2.1. Etiologia i patogeneza ............................................................................................ 10 
+2.2.2. Przebieg kliniczny ................................................................................................... 13 
+2.2.3. Czynniki ryzyka ....................................................................................................... 16 
+2.2.4. Diagnostyka ............................................................................................................ 16 
+2.2.5. Rokowanie .............................................................................................................. 19 
+2.2.6. Epidemiologia ......................................................................................................... 19 
+2.3. Leczenie ................................................................................................................. 23 
+3. Konsekwencje społeczno-ekonomiczne .............................................................26 
+4. Jakość życia ..........................................................................................................30 
+5. Niezaspokojone potrzeby (unmet need) ..............................................................33 
+6. Interwencja ............................................................................................................35 
+6.1. Charakterystyka interwencji .................................................................................... 35 
+6.2. Rekomendacje refundacyjne .................................................................................. 38 
+7. Komparator ...........................................................................................................42 
+7.1. Interwencje zalecane w wytycznych praktyki klinicznej ........................................... 42 
+7.2. Aktualna praktyka w Polsce .................................................................................... 49 
+7.2.1. Interwencje finansowane ze środków publicznych w Polsce ................................... 50 
+7.3. Wybór komparatora wraz z uzasadnieniem ............................................................ 52 
+8. Punkty końcowe ...................................................................................................56 
+9. Typ badania ...........................................................................................................58 
+10. Podsumowanie – PICOS i zakres analiz ..............................................................59 
+10.1. Zakres analizy klinicznej oraz schemat PICOS ....................................................... 59 
+10.2. Zakres analizy ekonomicznej .................................................................................. 60 
+10.3. Zakres analizy wpływu na system ochrony zdrowia ................................................ 61 
+11. Aneks – gradacja rekomendacji w wytycznych ..................................................63 
+12. Bibliografia ............................................................................................................65 
+13. Spis tabel i rysunków ...........................................................................................73 
+ Analiza problemu decyzyjnego dla produktu leczniczego Andembry (garadacymab) w rutynowej profilaktyce nawracających napadów 
+dziedzicznego obrzęku naczynioruchowego u dorosłych i młodzieży w wieku 12 lat i starszych 
+4 
+EconMed Europe Sp. z o.o. www.econmed.eu 
+ 
+ 
+Indeks skrótów 
+AAE Nabyty obrzęk naczynioruchowy (ang. Acquired Angioedema) 
+AAE-ACE-I Nabyty obrzęk naczynioruchowy indukowany przez inhibitory konwertazy angiotensyny (ang. Acquired Angioedema induced by Angiotensin-Converting Enzyme Inhibitors) 
+AAE-IH Nabyty obrzęk naczynioruchowy o idiopatycznym, histaminergicznym mechanizmie (ang. Acquired Angioedema with Idiopathic Histaminergic mechanism) 
+AAE-InH Nabyty obrzęk naczynioruchowy o idiopatycznym, niehistaminergicznym mechanizmie (ang. Acquired Angioedema with Idiopathic non-Histaminergic mechanism) 
+ACE Konwertaza angiotensyny (ang. Angiotensin Converting Enzyme) 
+AE Obrzęk naczynioruchowy (ang. Angioedema) 
+AIDS Zespół nabytego niedoboru odporności (ang. Acquired Immunodeficiency Syndrome) 
+AIFA Włoska Agencja Leków (ita. Agenzia Italiana del Farmaco) 
+ANG Angiopoetyna 
+ANSM Krajowa Agencja Bezpieczeństwa Leków i Produktów Ochrony Zdrowia (fr. Agence nationale de sécurité du médicament et des produits de santé) 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+aPTT Czas częściowej tromboplastyny po aktywacji (ang. activated partial thromboplastin time) 
+ATC Anatomiczno-Terapeutyczno-Chemiczny System Klasyfikacji Leków (ang. Anatomical Therapeutic Chemical Classification System) 
+AWMSG Walijska Grupa ds. Strategii Lekowych (ang. All Wales Medicines Strategy Group) 
+BAG Federalny Urząd Zdrowia Publicznego w Szwajcarii (niem. Bundesamt für Gesundheit) 
+BVHNO Niemiecki Związek Zawodowy Lekarzy Otorynolaryngologów (niem. Deutschen Berufsverbands der Hals-Nasen-Ohren Ärzte) 
+C1-INH Inhibitor C1-esterazy (ang. C1-esterase inhibitor) 
+C1q Składnik dopełniacza 1q (ang. complement component 1q) 
+C4 Czwarty składnik dopełniacza (ang. complement component 4) 
+CDA-AMC Kanadyjska Agencja ds. Leków (ang./fr.Canada’s Drug Agency – Agence des médicaments du Canada) 
+CHAN  Kanadyjska Sieć ds. Dziedzicznego Obrzęku Naczynioruchowego (ang. Canadian Hereditary Angioedema Network) 
+ChPL Charakterystyka produktu leczniczego 
+CI Przedział ufności (ang. confidence interval) 
+COVID-19 Choroba koronawirusowa 2019 (ang. Coronavirus Disease 2019) 
+DDG Niemieckie Towarzystwo Dermatologiczne (niem. Deutschen Dermatologischen Gesellschaft) 
+DGA Niemieckie Towarzystwo Obrzęków Naczynioruchowych (niem. Deutschen Gesellschaft für Angioödeme) 
+DGAKI Niemieckie Towarzystwo Alergologii i Immunologii Klinicznej (niem. Deutschen Gesellschaft für Allergologie und klinische Immunologie) 
+DGHNO Niemieckie Towarzystwo Otorynolaryngologii, Chirurgii Głowy i Szyi (niem. Deutschen Gesellschaft für Hals-Nasen-Ohren-Heilkunde) 
+DGIM Niemieckie Towarzystwo Medycyny Wewnętrznej (niem. Gesellschaft für Innere Medizin) 
+DGKJ Niemieckie Towarzystwo Pediatrii i Medycyny Młodzieżowej (niem. Deutschen Gesellschaft für Kinder- und Jugendmedizin) 
+ Analiza problemu decyzyjnego dla produktu leczniczego Andembry (garadacymab) w rutynowej profilaktyce nawracających napadów 
+dziedzicznego obrzęku naczynioruchowego u dorosłych i młodzieży w wieku 12 lat i starszych 
+5 
+EconMed Europe Sp. z o.o. www.econmed.eu 
+ 
+DNA Kwas deoksyrybonukleinowy (ang. Deoxyribonucleic Acid) 
+EAACI Europejska Akademia Alergologii i Immunologii Klinicznej (ang. European Academy of Allergy and Clinical Immunology) 
+EMA Europejska Agencja Leków (ang. European Medicines Agency) 
+EQ-5D Kwestionariusz obejmujący pięć podstawowych wymiarów funkcjonowania (ang. EuroQol-5 Dimensions) 
+FXII Czynnik XII układu krzepnięcia (ang. coagulation factor XII, FXII) 
+G-BA Wspólny Federalny Komitet w Niemczech (ger. Gemeinsamer Bundesausschuss) 
+GPA Towarzystwo Pediatrycznej Alergologii i Medycyny Środowiskowej (niem. Gesellschaft für Pädiatrische Allergologie und Umweltmedizin) 
+h Godzina 
+HADS Szpitalna Skala Lęku i Depresji (ang. Hospital Anxiety and Depression Scale) 
+HAE Dziedziczny obrzęk naczynioruchowy (ang. hereditary angioedema) 
+HAE-SHG Stowarzyszenie Samopomocy Pacjentów z Dziedzicznym Obrzękiem Naczynioruchowym (niem. Hereditäres Angioödem – Selbsthilfegruppe) 
+HAS Wysoka Rada ds. Zdrowia (franc. Haute Autorité de Santé) 
+HIV Ludzki wirus niedoboru odporności (ang. Human Immunodeficiency Virus) 
+HRQoL Jakość życia związana ze zdrowiem (ang. health-related quality of life) 
+HS3ST6 3-O-sulfotransferaza 6 siarczanu heparanu 
+HTA Ocena technologii medycznych (ang. health technology assessment) 
+ICD Międzynarodowa klasyfikacja statystyczna chorób i powiązanych z nimi problemów zdrowotnych (ang. International statistical classification of diseases and related health problems) 
+IQWIG Instytut Jakości i Efektywności w Ochronie Zdrowia w Niemczech (ger. Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen) 
+i.v. dożylnie (ang. intravenous) 
+j.  Jednostka leku 
+j.m. Jednostka masy 
+KELA The Social Insurance Institution of Finland 
+kg Kilogram 
+KNG Kininogen 
+LANA Lanadelumab 
+LTP Profilaktyka długoterminowa (ang. long-term prophylaxis) 
+mc. Masa ciała 
+mg Miligram 
+mL Mililitr 
+MYOF Mioferlina 
+n Liczba zdarzeń 
+NCPE Krajowe Centrum Farmakoekonomiki w Irlandii (ang. National Centre for Pharmacoeconomics) 
+NFZ Narodowy Fundusz Zdrowia  
+NICE Krajowy Instytut Zdrowia i Doskonałości Opieki w Wielkiej Brytanii (ang. National Institute for Health and Care Excellence) 
+NoMA Norway’s New Methods system 
+PBAC Komitet Doradczy ds. Świadczeń Farmaceutycznych w Australii (ang. Pharmaceutical Benefits Advisory Committee) 
+ Analiza problemu decyzyjnego dla produktu leczniczego Andembry (garadacymab) w rutynowej profilaktyce nawracających napadów 
+dziedzicznego obrzęku naczynioruchowego u dorosłych i młodzieży w wieku 12 lat i starszych 
+6 
+EconMed Europe Sp. z o.o. www.econmed.eu 
+ 
+PHARMAC Agencja Zarządzania Lekami w Nowej Zelandii (ang. Pharmaceutical Management Agency) 
+PICOS Schemat oceny badań klinicznych: populacja, interwencja, komparatory, punkty końcowe, typ badań (ang. population, intervention, comparison, outcome, study) 
+PLG Plazminogen 
+p.o. doustnie (łac. per os) 
+PTA  Polskie Towarzystwo Alergologiczne 
+PTAC Komitet Doradczy ds. Farmakologii i Terapii (ang. Pharmacology and Therapeutics Advisory Committee) 
+PTD  Polskie Towarzystwo Dermatologiczne 
+QoL Jakość życia (ang. quality of life) 
+RCT Randomizowane, kontrolowane badanie (ang. randomised controlled trial) 
+RG Rozpoznanie główne  
+rhC1-INH Rekombinowany ludzki inhibitor esterazy C1 (ang. recombinant human C1 esterase inhibitor) 
+RW Rozpoznanie współistniejące 
+r.ż. Rok życia 
+s.c. Podskórnie (ang. subcutaneous) 
+SD Odchylenie standardowe (ang. standard deviation) 
+SGART Globalna Ocena Odpowiedzi na Leczenie dokonana przez pacjenta (ang. Subject Global Assessment of Response to Therapy) 
+TLV Dental and Pharmaceutical Benefits Agency of Sweden 
+UE Unia Europejska 
+UJ Uniwersytet Jagielloński 
+UNK Nieznany (ang. unknown) 
+US HAEA Amerykańskie Stowarzyszenie ds. Dziedzicznego Obrzęku Naczynioruchowego (ang. United States Hereditary Angioedema Association) 
+WAO Światowa Organizacja ds. Alergii (ang. World Allergy Organization) 
+WHO Światowa Organizacja Zdrowia (ang. World Health Organisation) 
+ZIN Holenderski Instytut Opieki Zdrowotnej (nid. Zorginstituut Nederland) 
+ZUS Zakład Ubezpieczeń Społecznych 
+ 
+ 
+ 
+ Analiza problemu decyzyjnego dla produktu leczniczego Andembry (garadacymab) w rutynowej profilaktyce nawracających napadów 
+dziedzicznego obrzęku naczynioruchowego u dorosłych i młodzieży w wieku 12 lat i starszych 
+7 
+EconMed Europe Sp. z o.o. www.econmed.eu 
+ 
+Streszczenie 
+Cel analizy 
+Celem analizy jest przygotowanie pełnej dokumentacji HTA 
+dla leku Andembry® (garadacymab) stosowanego 
+w rutynowej profilaktyce nawracających napadów 
+dziedzicznego obrzęku naczynioruchowego u dorosłych 
+i młodzieży w wieku 12 lat i starszych. 
+Analiza została przeprowadzona na zlecenie firmy CSL 
+Behring Sp. z o.o. 
+Populacja 
+Wnioskowane wskazanie obejmuje zastosowanie 
+garadacymabu w rutynowej profilaktyce u dorosłych 
+i młodzieży w wieku 12 lat i starszych, z nawracającymi, 
+ciężkimi napadami wrodzonego obrzęku 
+naczynioruchowego związanego z niskim poziomem 
+inhibitora C1-esterazy lub jego obniżoną funkcjonalnością 
+(co najmniej 6 ataków, które wymagały użycia leku 
+ratunkowego w ciągu ostatnich 6 miesięcy). 
+Dziedziczny obrzęk naczynioruchowy (ang. hereditary 
+angioedema, HAE), to rzadka choroba genetyczna, która 
+powoduje nieprzewidywalne obrzęki tkanki podskórnej 
+i podśluzówkowej. Obrzęki te wynikają z rozszerzenia 
+naczyń krwionośnych i wzrostu ich przepuszczalności, 
+a najczęściej występują w tkankach miękkich. Pierwsze 
+epizody HAE pojawiają się w dzieciństwie lub wieku 
+nastoletnim a ich przebieg jest bolesny. 
+Dziedziczny obrzęk naczynioruchowy w Polsce występuje 
+z  częstością ok. 1/50 tys. osób (ok. 760 chorych), z czego 
+dotychczas zdiagnozowano ok. 460 pacjentów, a ok. 
+300 pozostaje niezdiagnozowanych; dane NFZ pokazują 
+jednocześnie wyraźny wzrost liczby pacjentów z kodem 
+rozpoznania głównego D84.1 otrzymujących świadczenia – 
+do 758 osób w 2024 r. Eksperci szacują, że ok. 
+450 pacjentów >12 r.ż. ma nawracające, klinicznie istotne 
+napady HAE typu I/II, a liczba nowych zachorowań wynosi 
+rocznie kilka przypadków. 
+Postępowanie w HAE opiera się na szybkim leczeniu 
+napadów, edukacji pacjenta oraz indywidualnie dobranej 
+profilaktyce krótko i długoterminowej, zgodnie z wytycznymi 
+Światowej Organizacji Alergologicznej / Europejskiej 
+Akademii Alergologii i Immunologii Klinicznej, przy czym 
+lekami z wyboru są koncentraty C1-INH oraz inhibitory 
+kalikreiny. Dostęp do nowoczesnych terapii jest 
+zróżnicowany geograficznie i zależy głównie od sytuacji 
+ekonomicznej oraz polityki refundacyjnej danego kraju, co 
+powoduje, że w części regionów nadal stosuje się starsze 
+metody leczenia. W Polsce, mimo istnienia programu 
+lekowego oferującego częściowy dostęp do tych terapii, 
+obowiązują ograniczenia wskazań. 
+Konsekwencje społeczno-ekonomiczne 
+HAE generuje wysokie koszty bezpośrednie, zdominowane 
+przez farmakoterapię, które w USA i krajach Europy 
+Zachodniej sięgają kilkunastu–kilkudziesięciu tysięcy 
+euro/dolarów rocznie na pacjenta, przy czym koszty 
+hospitalizacji i interwencji ratunkowych mają mniejsze, choć 
+istotne znaczenie. Choroba powoduje także znaczne koszty 
+pośrednie związane z absencją i obniżoną produktywnością 
+pracy, co potwierdzają dane europejskie oraz rosnąca 
+liczba zwolnień lekarskich w Polsce. 
+Jakość życia 
+Jakość życia pacjentów z HAE jest istotnie obniżona 
+zarówno podczas napadów, jak i w okresach 
+bezobjawowych, na co wpływają ból, ograniczenia 
+funkcjonalne oraz przewlekły lęk wynikający 
+z nieprzewidywalności choroby. Badania wykazują wysoką 
+częstość objawów lęku i depresji oraz znaczne obniżenie 
+użyteczności zdrowotnej (EQ-5D), porównywalne z innymi 
+ciężkimi chorobami przewlekłymi, a w czasie ciężkich 
+ataków spadające do skrajnie niskich wartości. 
+Niezaspokojone potrzeby 
+Pomimo postępu terapeutycznego w HAE nadal istnieją 
+istotne niezaspokojone potrzeby, z których najważniejsze to 
+wysokie koszty leczenia oraz niedostateczna wiedza 
+lekarzy pierwszego kontaktu i ratunkowych, co potwierdziło 
+międzynarodowe badanie MENTALIST. Pacjenci 
+szczególnie odczuwają obciążenie psychiczne choroby 
+oraz obawy o bezpieczeństwo opieki, a dalszy rozwój 
+i dostępność nowoczesnych, preferowanych przez chorych 
+terapii – zwłaszcza skutecznej i wygodnej profilaktyki 
+długoterminowej, w tym podskórnego C1-INH – pozostają 
+kluczowe dla poprawy kontroli choroby i jakości życia. 
+Interwencja 
+Ocenianą interwencję wnioskowaną stanowi garadacymab 
+(produkt leczniczy Andembry®) a jego zarejestrowane 
+wskazanie obejmuje rutynową profilaktykę nawracających 
+napadów dziedzicznego obrzęku naczynioruchowego 
+u dorosłych i młodzieży w wieku 12 lat i starszych. 
+Skuteczność garadacymabu w profilaktyce napadów HAE 
+typu I i II była oceniana w randomizowanym, kontrolowanym 
+badaniu klinicznym III fazy , w którym uczestniczyło 
+64 pacjentów w wieku ≥12 lat (58 dorosłych, 6 pacjentów 
+pediatrycznych). Pierwszorzędowym punktem końcowym 
+była znormalizowana w czasie liczba napadów w okresie 
+leczenia, a drugorzędowymi m.in. odsetek pacjentów 
+wolnych od napadów w ciągu pierwszych 3 miesięcy oraz 
+odsetek z dobrą lub doskonałą odpowiedzią według 
+Globalnej Oceny Odpowiedzi na Leczenie dokonanej przez 
+pacjenta 
+Pacjenci, którzy ukończyli badanie VANGUARD (n=57) 
+oraz pacjenci z badania fazy 2 (n=35) zostali włączeni do 
+otwartego rozszerzenia badania VANGUARD 
+(NCT04739059), do którego włączono również 69 nowych 
+pacjentów. Od rozpoczęcia leczenia przez 16,7 miesięcy 
+(mediana czasu trwania ekspozycji 9,49 miesiąca) 96/161 
+(59,6%) pacjentów nie miało ataków. Profil bezpieczeństwa 
+i skuteczności u młodocianych pacjentów w wieku 12 lat 
+i starszych (n=10) był zgodny z profilem ogólnej populacji. 
+Komparator  
+Wybór komparatora w analizie HTA oparto na 
+obowiązujących w Polsce regulacjach prawnych oraz 
+wytycznych Agencji Oceny Technologii Medycznych 
+i Taryfikacji. Analiza kliniczna i ekonomiczna zostały 
+przeprowadzone poprzez porównanie ocenianej technologii 
+z aktualną praktyką kliniczną, finansowaną ze środków 
+publicznych i zgodną z wytycznymi leczenia HAE. 
+ Analiza problemu decyzyjnego dla produktu leczniczego Andembry (garadacymab) w rutynowej profilaktyce nawracających napadów 
+dziedzicznego obrzęku naczynioruchowego u dorosłych i młodzieży w wieku 12 lat i starszych 
+8 
+EconMed Europe Sp. z o.o. www.econmed.eu 
+ 
+Rozpatrywano technologie rekomendowane w profilaktyce 
+długoterminowej HAE, w tym osoczopochodne inhibitory 
+C1-esterazy, lanadelumab, berotralstat, androgeny oraz 
+leki antyfibrynolityczne. Zgodnie z wytycznymi klinicznymi, 
+leczeniem pierwszego wyboru są C1-INH, lanadelumab 
+oraz berotralstat, natomiast androgeny i kwas 
+traneksamowy stanowią opcje dalszego rzutu. 
+W warunkach polskich jedynym C1-INH finansowanym ze 
+środków publicznych jest Berinert 500/1500, który nie 
+posiada wskazania refundacyjnego ani rejestracyjnego w 
+długoterminowej profilaktyce HAE i nie stanowi aktualnej 
+praktyki klinicznej. Cinryze nie jest refundowany i pozostaje 
+niedostępny. Androgeny oraz leki antyfibrynolityczne są 
+stosowane off-label, nie są refundowane i cechują się 
+gorszym profilem skuteczności i bezpieczeństwa. 
+Lanadelumab (Takhzyro) jest jedyną technologią medyczną 
+refundowaną i realnie stosowaną w Polsce 
+w długoterminowej profilaktyce HAE od 1 września 2021 r., 
+stanowiąc aktualną praktykę kliniczną. Berotralstat 
+(Orladeyo), mimo formalnego objęcia refundacją od 
+stycznia 2026 r., na moment przygotowania analizy nie jest 
+jeszcze faktycznie dostępny w praktyce klinicznej z uwagi 
+na brak wdrożonych warunków realizacji programu 
+lekowego. 
+W związku z powyższym, jako komparator w analizie HTA 
+przyjęto lanadelumab (Takhzyro), jako jedyną technologię 
+medyczną spełniającą kryteria aktualnej, finansowanej ze 
+środków publicznych i realnie stosowanej praktyki klinicznej 
+w Polsce w analizowanym wskazaniu. 
+Punkty końcowe 
+Zgodnie z wytycznymi AOTMiT oraz Europejskiej Agencji 
+Leków, ocena korzyści zdrowotnych w profilaktyce HAE 
+powinna opierać się na istotnych klinicznie punktach 
+końcowych, obejmujących przebieg i nasilenie choroby, 
+przeżycie oraz jakość życia pacjentów. W chorobach 
+rzadkich kluczowe znaczenie mają punkty końcowe 
+związane z liczbą, nasileniem i częstością ataków HAE, 
+stosowaniem leczenia ratunkowego, odpowiedzią na 
+leczenie oraz okresem wolnym od ataków. 
+Zgodnie z opinią ekspertów klinicznych, najważniejszymi 
+punktami końcowymi w długoterminowej profilaktyce HAE 
+są liczba i nasilenie ataków, w szczególności ciężkich 
+epizodów zagrażających życiu. Każde zmniejszenie liczby 
+ataków, a zwłaszcza uniknięcie pojedynczego ciężkiego 
+napadu, stanowi klinicznie istotną korzyść dla pacjenta. 
+Ponieważ napady HAE istotnie obniżają jakość życia, jej 
+ocena stanowi kluczowy element analiz skuteczności 
+leczenia. Dodatkowo, w analizie porównawczej 
+uwzględniona zostanie ocena bezpieczeństwa terapii 
+Andembry (garadacymab), w tym zgony, zdarzenia 
+niepożądane oraz odsetek wycofań z badań, w celu oceny 
+bilansu korzyści i ryzyka. 
+Typ badania 
+Zgodnie z polskimi wytycznymi HTA, do analizy głównej 
+w pierwszej kolejności włączone zostaną badania 
+pierwotne o najwyższej wiarygodności, tj. randomizowane 
+badania kliniczne (RCT), umożliwiające ocenę skuteczności 
+i/lub bezpieczeństwa długoterminowej profilaktyki HAE 
+z zastosowaniem produktu leczniczego Andembry 
+(garadacymab) u pacjentów w wieku 12 lat i starszych. 
+W przypadku braku dostępnych badań RCT, co może 
+wynikać z rzadkiego charakteru choroby, dopuszcza się 
+uwzględnienie badań o niższym poziomie wiarygodności, 
+w tym badań z grupą kontrolną bez randomizacji oraz 
+badań obserwacyjnych. 
+Podsumowanie PICOS 
+Populacja: pacjenci ≥12 roku życia z nawracającymi, 
+ciężkimi napadami wrodzonego obrzęku 
+naczynioruchowego związanego z niedoborem inhibitora 
+C1-esterazy (co najmniej 6 ataków, które wymagały użycia 
+leku ratunkowego w ciągu ostatnich 6 miesięcy); 
+Interwencja: Andembry® (garadacymab) w zapobieganiu 
+napadom HAE w dawkowaniu zgodnym z ChPL; 
+Komparator: Takhzyro® (lanadelumab) w dawkowaniu 
+zgodnym z programem lekowym B.122; 
+Punkty końcowe: skuteczność: przeżycie; liczba 
+i nasilenie ataków HAE, stosowanie leczenia ratunkowego; 
+odpowiedź na leczenie; brak występowania ataków HAE 
+(np. liczba pacjentów bez ataku HAE, liczba dni bez ataku, 
+czas do pierwszego ataku); jakość życia; bezpieczeństwo: 
+zgony; zdarzenia niepożądane (np. ciężkie zdarzenia 
+niepożądane), wycofanie/utrata z badania; 
+Typ badań: badania kliniczne z randomizacją (RCT), 
+w przypadku ich braku badania bez randomizacji z grupą 
+kontrolną oraz badania obserwacyjne; 
+Typ publikacji: brak ograniczeń – publikacje 
+pełnotekstowe i doniesienia konferencyjne
+ Analiza problemu decyzyjnego dla produktu leczniczego Andembry (garadacymab) w rutynowej profilaktyce nawracających napadów 
+dziedzicznego obrzęku naczynioruchowego u dorosłych i młodzieży w wieku 12 lat i starszych 
+9 
+EconMed Europe Sp. z o.o. www.econmed.eu 
+ 
+1. Cel analizy 
+Celem analizy było przygotowanie pełnej dokumentacji HTA (ang. Health Technology 
+Assessment) dla leku Andembry® (garadacymab) stosowanego w rutynowej profilaktyce 
+nawracających napadów dziedzicznego obrzęku naczynioruchowego u dorosłych i młodzieży 
+w wieku 12 lat i starszych. 
+Analiza problemu decyzyjnego pozwoliła na określenie schematu PICOS: populacja, 
+interwencja, komparatory, punkty końcowe, typ badań (ang. Population, Intervention, 
+Comparator, Outcomes, Study), który nakreślił ramy przeprowadzenia raportu HTA dla 
+rozpatrywanej interwencji.  
+W ramach przedstawionej analizy zobrazowany został problem zdrowotny, tj. podstawowe 
+informacje dotyczące dziedzicznego obrzęku naczynioruchowego (klasyfikacja, etiologia, 
+obraz kliniczny, przebieg naturalny, rokowanie, rozpoznawanie i leczenie). Przedstawiono 
+dane dotyczące obciążenia chorobą – epidemiologię, konsekwencje społeczno-ekonomiczne 
+oraz jakość życia; wskazane zostały również niezaspokojone potrzeby pacjentów w kontekście 
+profilaktyki choroby. W celu sprecyzowania komparatora dla wnioskowanej interwencji 
+przeanalizowano aktualne wytyczne praktyki klinicznej, technologie zarejestrowane w Polsce 
+w profilaktyce dziedzicznego obrzęku naczynioruchowego a także opcje terapeutyczne 
+finansowane z budżetu płatnika publicznego w tym wskazaniu. 
+ Analiza problemu decyzyjnego dla produktu leczniczego Andembry (garadacymab) w rutynowej profilaktyce nawracających napadów 
+dziedzicznego obrzęku naczynioruchowego u dorosłych i młodzieży w wieku 12 lat i starszych 
+10 
+EconMed Europe Sp. z o.o. www.econmed.eu 
+ 
+2. Problem zdrowotny 
+2.1. Populacja 
+Wnioskowane wskazanie obejmuje zastosowanie garadacymabu w rutynowej profilaktyce 
+u dorosłych i młodzieży w wieku 12 lat i starszych, z nawracającymi, ciężkimi napadami 
+wrodzonego obrzęku naczynioruchowego związanego z niskim poziomem inhibitora C1-
+esterazy lub jego obniżoną funkcjonalnością (co najmniej 6 ataków, które wymagały użycia 
+leku ratunkowego w ciągu ostatnich 6 miesięcy). 
+Wskazanie będące przedmiotem analizy zawiera się we wskazaniu rejestracyjnym produktu 
+Andembry® [1].  
+2.2. Opis choroby 
+Dziedziczny obrzęk naczynioruchowy (ang. hereditary angioedema, HAE), to rzadka choroba 
+genetyczna, w której dochodzi do powstawania obrzęków tkanki podskórnej i podśluzówkowej. 
+Obrzęki te są nieprzewidywalne i rozwijają się w wyniku rozszerzenia naczyń krwionośnych 
+i zwiększenia ich przepuszczalności. Mają zwykle wyraźnie odgraniczony charakter, 
+występują asymetrycznie i lokalizują się najczęściej w obrębie tkanek miękkich [2]. Pierwsze 
+epizody HAE pojawiają się w dzieciństwie lub wieku nastoletnim a ich przebieg jest bolesny. 
+W zależności od lokalizacji i nasilenia (epizody obrzęku w obrębie dróg oddechowych są 
+potencjalnie zagrażające życiu) choroba powoduje silny stres zarówno u pacjentów, jak 
+i opiekunów [3]. 
+W międzynarodowej klasyfikacji chorób, opracowanej przez Światową Organizację Zdrowia 
+(ang. World Health Organisation, WHO), wrodzony obrzęk naczynioruchowy został 
+zakodowany następująco (Tabela 1): 
+Tabela 1. Klasyfikacja HAE wg WHO [4,5] 
+Wersja klasyfikacji Kod i opis 
+ICD-10 D84.1 – zaburzenia układu dopełniacza związane z niedoborem inhibitora esterazy C1 
+ICD-11 4A00.14 – dziedziczny obrzęk naczynioruchowy 
+HAE - Dziedziczny obrzęk naczynioruchowy (ang. hereditary angioedema); ICD-10, ICD-11 Międzynarodowa klasyfikacja 
+statystyczna chorób i powiązanych z nimi problemów zdrowotnych, wersja 10, wersja 11 (ang. International statistical 
+classification of diseases and related health problems: 10th revision, 11th revision); WHO - Światowa Organizacja Zdrowia (ang. 
+World Health Organisation). 
+2.2.1. Etiologia i patogeneza 
+Dziedziczny obrzęk naczynioruchowy jest rzadką chorobą o podłożu genetycznym. 
+W większości przypadków spowodowany jest mutacjami w genie SERPING1, kodującym 
+ Analiza problemu decyzyjnego dla produktu leczniczego Andembry (garadacymab) w rutynowej profilaktyce nawracających napadów 
+dziedzicznego obrzęku naczynioruchowego u dorosłych i młodzieży w wieku 12 lat i starszych 
+11 
+EconMed Europe Sp. z o.o. www.econmed.eu 
+ 
+inhibitor C1- esterazy (ang. C1 esterase inhibitor, C1-INH). Konsekwencją tej mutacji u około 
+85% pacjentów jest obniżenie stężenia tego inhibitora (typ HAE-1), natomiast u pozostałych 
+około 15% występuje jego nieprawidłowa, niefunkcjonalna postać (typ HAE-2) [6]. 
+Upośledzenie ilościowe lub jakościowe białka inhibitora jest cechą dziedziczoną autosomalnie 
+dominująco, dlatego większość przypadków HAE występuje rodzinnie [2]. Zdarzają się jednak 
+mutacje powstające de novo (dotyczą około 20-25% pacjentów z HAE), co oznacza, że chory 
+nie odziedziczył wadliwego genu od przodków i choroba nie była do tej pory obecna w rodzinie 
+[7]. Rzadziej choroba wiąże się z mutacjami w genie F12, kodującym czynnik XII układu 
+krzepnięcia (ang. coagulation factor XII, FXII), bądź innych genach regulujących szlak 
+kininowy – są to postacie określane jako HAE z prawidłowym stężeniem C1-INH [2,6]. Odsetek 
+przypadków tego wariantu oscyluje wokół 5-10% [6]. 
+Wspólną cechą wszystkich wariantów choroby, niezależnie od etiologii, jest uwarunkowana 
+genetycznie niezdolność do prawidłowej kontroli procesów związanych z układem dopełniacza 
+i kinin. Wszystkie trzy typy wywołują też takie same objawy kliniczne w postaci miejscowych 
+obrzęków [1].   
+Etiologię poszczególnych typów choroby przedstawia Tabela 2.  
+Tabela 2. Etiologia poszczególnych typów HAE [2,6] 
+Typ HAE Etiologia 
+Typ I (HAE-1) Zmniejszone stężenie C1-INH  
+Typ II (HAE-2) Obniżona aktywność C1-INH  
+Typ III 
+(HAE-FXII) Mutacja genu czynnika XII układu krzepnięcia, stężenie i aktywność C1-INH są prawidłowe 
+(HAE-PLG) Mutacja genu plazminogenu, stężenie i aktywność C1-INH są prawidłowe 
+(HAE-ANG) Mutacja genu angiopoetyny 1, stężenie i aktywność C1-INH są prawidłowe 
+(HAE-KNG1) Mutacja genu kininogenu 1  
+(HAE-MYOF) Wynika z mutacji genu mioferliny 
+(HAE-HS3ST6) Mutacja genu 3-O-sulfotransferazy 6 siarczanu heparanu 
+(HAE-UNK) Przyczyna nieznana  
+ANG – angiopoetyna; C1-INH - Inhibitor C1-esterazy (ang. C1-esterase inhibitor); FXII - Czynnik XII układu krzepnięcia (ang. 
+coagulation factor XII); HAE - Dziedziczny obrzęk naczynioruchowy (ang. hereditary angioedema); HS3ST6 - 3-O-
+sulfotransferaza 6 siarczanu heparanu; KNG – kininogen; MYOF – mioferlina; PLG - plazminogen; UNK - nieznany (ang. 
+unknown). 
+ 
+Częstość występowania poszczególnych typów choroby ilustruje Rysunek 1. Widać na nim 
+wyraźnie, że dominują mutacje w genie SERPING1, kodującym inhibitor C1- esterazy. 
+ 
+ Analiza problemu decyzyjnego dla produktu leczniczego Andembry (garadacymab) w rutynowej profilaktyce nawracających napadów 
+dziedzicznego obrzęku naczynioruchowego u dorosłych i młodzieży w wieku 12 lat i starszych 
+12 
+EconMed Europe Sp. z o.o. www.econmed.eu 
+ 
+ 
+Rysunek 1.  Częstość występowania poszczególnych typów HAE [2,6] 
+ANGPT – angiopoetyna; C1-INH - Inhibitor C1-esterazy (ang. C1-esterase inhibitor); F12 - czynnik XII układu krzepnięcia (ang. 
+coagulation factor XII); HAE - Dziedziczny obrzęk naczynioruchowy (ang. hereditary angioedema); 
+HS3ST6 – 3 O sulfotransferaza 6 siarczanu heparanu; KNG – kininogen; MYOF – mioferlina; PLG – plazminogen. 
+ 
+Elementem zapoczątkowującym reakcję prowadzącą do powstania obrzęku jest lokalna 
+aktywacja proteazy czynnika XII i prekalikreiny, zarówno w osoczu, jak i na powierzchni 
+komórek śródbłonka. Aktywowany czynnik XII (FXIIa) oraz kalikreina katalizują rozszczepienie 
+kininogenu wielkocząsteczkowego, prowadząc do uwolnienia bradykininy, która jest jednym 
+z najsilniejszych mediatorów zwiększających przepuszczalność naczyń [8]. Kluczową rolę 
+w ograniczaniu produkcji tego czynnika rozszerzającego naczynia pełni C1-INH, który hamuje 
+zarówno aktywność kalikreiny, jak i czynnika XIIa. W przypadku niedoboru inhibitora (HAE 
+typu I) lub jego dysfunkcji (HAE typu II) dochodzi do nadmiernej i niekontrolowanej generacji 
+bradykininy, co ostatecznie skutkuje powstaniem miejscowego obrzęku [8]. Kaskadę zdarzeń 
+metabolicznych, prowadzących do nagromadzenia płynów w tkankach w przebiegu dwóch 
+pierwszych typów HAE, przedstawia Rysunek 2. 

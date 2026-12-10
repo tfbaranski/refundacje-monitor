@@ -1,0 +1,41 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9568-58-2026-zlc",
+ "pola": {
+  "produkt": "Zastosowanie karboplatyny w skojarzeniu z gemcytabiną oraz niwolumabem",
+  "wskazanie": "w leczeniu pierwszej linii raka urotelialnego w stadium miejscowego zaawansowania poza możliwościami miejscowego leczenia o charakterze radykalnym lub w stadium uogólnienia",
+  "podstawa": "art. 40 ust. 1 ust. ref.",
+  "znak": "PLR2.4504.55.2026.EL; 19.02.2026",
+  "dotyczy": "Przygotowania opinii Rady Przejrzystości"
+ },
+ "dokumenty": [
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 65/2026 do zlecenia: 58/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/058/ORP/260413.109.65%20Karboplatyna%20w%20skojarzeniu%20artykuł%2040_zacz_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "bec7f00f7c2bc87097bd8dbd2f7f08903b3556245c7e991b8c9a9c68abfade69",
+   "rozmiar": 400898,
+   "tekst": "teksty/aotmit/2026/058/ORP_bec7f00f7c.txt"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/058/RPT/DWOK.415.1.2026%20offlabel%20kabroplatyna%20skojarzenie%20B141FM_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "236e9610e2587afb7877e09c79c9bd948f35d0f073aa4f0880a3aad3e0a85b72",
+   "rozmiar": 649934,
+   "tekst": "teksty/aotmit/2026/058/RPT_236e9610e2.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-04-16 16:05:04",
+ "poprawiono": "2026-05-06 17:36:27",
+ "data_wplyniecia": "2026-02-19",
+ "nr": "58/2026",
+ "lp": 58,
+ "rok": 2026,
+ "produkt_lista": "Zastosowanie karboplatyny w skojarzeniu z gemcytabiną oraz niwolumabem",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

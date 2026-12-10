@@ -1,0 +1,260 @@
+ANALIZA PROBLEMU DECYZYJNEGO 
+Pembrolizumab w terapii skojarzonej 
+z paklitakselem z lub bez bewacyzumabu 
+w leczeniu dorosłych pacjentek z opornym 
+na platynę rakiem jajnika, rakiem jajowodu 
+lub pierwotnym rakiem otrzewnej z 
+ekspresją PD-L1 
+WERSJA 2.0,  
+KRAKOW, 28.10.2026 
+  
+  
+   
+  
+Pembrolizumab w terapii skojarzonej z paklitakselem z lub bez bewacyzumabu w leczeniu dorosłych pacjentek z opornym na platynę rakiem jajnika, rakiem jajowodu lub 
+pierwotnym rakiem otrzewnej z ekspresją PD-L1 
+ HTA Consulting 2026 (www.hta.pl) Strona 2 
+HTA Consulting  
+ul. Starowiślna 17/3, 31-038 Kraków 
+tel.: +48 (0) 12 421-88-32 
+hta.pl 
+ 
+Projekt zakończono:  08.06.2026 
+W dniu 28.10.2026 roku analiza została uzupełniona zgodnie z pismem nr OTOW.4131.12.2026 
+dotyczącym minimalnych wymagań, jakie muszą spełniać analizy HTA dołączone do wniosku 
+refundacyjnego (v2.0).   
+ 
+ 
+Kierownik projektu:   
+Autorzy: 
+    Opis problemu zdrowotnego, definiowanie problemu zdrowotnego 
+  Wytyczne praktyki klinicznej, finansowanie poszczególnych opcji 
+terapeutycznych, rekomendacje finansowe, aktualna praktyka 
+kliniczna 
+ 
+ 
+ 
+Nazwiska ekspertów biorących udział w opracowaniu analizy do wiadomości AOTM i ewentualnych 
+innych zainteresowanych urzędów dostępne u wykonawcy. Konflikt interesów ekspertów 
+zewnętrznych nieznany. 
+ 
+Zgodnie z procedurami firmy HTA Consulting analizę poddano wewnętrznej kontroli jakości 
+w następujących obszarach: 
+ 
+Kontrola merytoryczna:   
+ 
+ 
+Powielanie tego dokumentu w całości, w częściach, jak również wykorzystywanie całości tekstu lub 
+jego fragmentów wymaga zgody właściciela praw majątkowych oraz podania źródła. 
+ 
+ 
+ 
+Analiza została sfinansowana i przeprowadzona na zlecenie: 
+ 
+MSD Sp. z o.o. 
+Ul. Chłodna 51 
+00-867 Warszawa 
+ 
+Zamawiającego reprezentowała: 
+  
+Pembrolizumab w terapii skojarzonej z paklitakselem z lub bez bewacyzumabu w leczeniu dorosłych pacjentek z opornym na platynę rakiem jajnika, rakiem jajowodu lub 
+pierwotnym rakiem otrzewnej z ekspresją PD-L1 
+ HTA Consulting 2026 (www.hta.pl) Strona 3 
+Spis treści 
+Indeks skrótów ......................................................................................................................................................... 5 
+1. Wstęp .............................................................................................................................................................. 9 
+1.1. Cel analizy problemu decyzyjnego ....................................................................................................... 9 
+2. Problem zdrowotny ....................................................................................................................................... 10 
+2.1. Definicje .............................................................................................................................................. 10 
+2.2. Patofizjologia i czynniki ryzyka ........................................................................................................... 12 
+2.3. Rozpoznanie i klasyfikacja ................................................................................................................. 14 
+2.3.1. Diagnostyka ................................................................................................................................... 14 
+2.3.2. Klasyfikacja histopatologiczna ....................................................................................................... 15 
+2.3.3. Stopień zaawansowania klinicznego ............................................................................................. 17 
+2.4. Rokowanie .......................................................................................................................................... 18 
+2.5. Epidemiologia ..................................................................................................................................... 20 
+2.5.1. Świat .............................................................................................................................................. 20 
+2.5.2. Polska ............................................................................................................................................ 23 
+2.6. Obciążenie chorobą ............................................................................................................................ 24 
+2.7. Leczenie ............................................................................................................................................. 26 
+2.7.1. Opcje terapeutyczne ...................................................................................................................... 26 
+2.7.2. Ocena i monitorowanie wyników leczenia...................................................................................... 30 
+3. Wytyczne praktyki klinicznej ......................................................................................................................... 32 
+4. Finansowanie poszczególnych opcji terapeutycznych .................................................................................. 39 
+4.1. Status refundacyjny w Polsce ............................................................................................................. 39 
+4.2. Rekomendacje finansowe .................................................................................................................. 43 
+5. Aktualna praktyka kliniczna ........................................................................................................................... 44 
+6. Definiowanie problemu decyzyjnego............................................................................................................. 46 
+6.1. Populacja ............................................................................................................................................ 46 
+6.2. Interwencja ......................................................................................................................................... 46 
+6.3. Komparatory ....................................................................................................................................... 46 
+6.4. Punkty końcowe ................................................................................................................................. 48 
+7. Charakterystyka ocenianych interwencji i komparatorów .............................................................................. 49 
+7.1. Pembrolizumab (Keytruda) ................................................................................................................. 49 
+7.1.1. Pembrolizumab w postaci roztworu do infuzji (podanie dożylne) ................................................... 54 
+7.1.2. Pembrolizumab w postaci roztworu do wstrzykiwań (podanie podskórne) .................................... 60 
+7.2. Mirwetuksymab sorawtanzyna (Elahere) ............................................................................................ 63 
+7.3. Bewacyzumab (Alymsys, Oyavas, Vegzelma, Abevmy) ..................................................................... 68 
+7.4. Paklitaksel (Paklitaxel Kabi, Paclitaxel-Ebewe, Paclitaxel Accord) ..................................................... 79 
+7.5. Pegylowana liposomalna doksorubicyna (Caelyx pegylated liposomal, Zolsketil pegylated liposomal)
+ 86 
+7.6. Topotekan (Topotecanum Accord) ..................................................................................................... 94 
+Pembrolizumab w terapii skojarzonej z paklitakselem z lub bez bewacyzumabu w leczeniu dorosłych pacjentek z opornym na platynę rakiem jajnika, rakiem jajowodu lub 
+pierwotnym rakiem otrzewnej z ekspresją PD-L1 
+ HTA Consulting 2026 (www.hta.pl) Strona 4 
+7.7. Gemcytabina (Gemsol, Gemcitabinum Accord)................................................................................ 100 
+Bibliografia ........................................................................................................................................................... 108 
+Spis elementów ................................................................................................................................................... 113 
+Aneks A. Podskórna i dożylna forma podania pembrolizumabu ...................................................................... 115 
+A.1. Charakterystyka terapii ..................................................................................................................... 115 
+A.2. Preferencje i satysfakcja pacjentek ze stosowania podskórnej formy podania pembrolizumabu ..... 116 
+A.3. Wpływ stosowania pembrolizumabu w formie podskórnej na koszty i zasoby ochrony zdrowia ...... 119 
+Aneks B. Chemioterapia +/- bewacyzumab – porównanie skuteczności ......................................................... 123 
+B.1. Charakterystyka przeglądów ............................................................................................................ 125 
+B.2. Proces selekcji dowodów naukowych ............................................................................................... 126 
+ 
+Pembrolizumab w terapii skojarzonej z paklitakselem z lub bez bewacyzumabu w leczeniu dorosłych pacjentek z opornym na platynę rakiem jajnika, rakiem jajowodu lub 
+pierwotnym rakiem otrzewnej z ekspresją PD-L1 
+ HTA Consulting 2026 (www.hta.pl) Strona 5 
+Indeks skrótów 
+5-FU 5-fluorouracyl 
+ADC Koniugat przeciwciało–lek  Antibody–drug conjugate 
+AE Zdarzenia niepożądane  Adverse events 
+AIDS Zespół nabytego niedoboru odporności  Acquired immunodeficiency syndrome 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+ASCO Amerykańskie Towarzystwo Onkologii Klinicznej American Society of Clinical Oncology 
+ASCT Autologiczne przeszczepienie komórek macierzystych  Autologous stem cell transplant 
+ASMR Standaryzowany współczynnik umieralności  Age-standardized mortality rate 
+ASR Standaryzowany współczynnik zapadalności Age-standardized rate 
+ASW Standaryzowany współczynnik zachorowalności (populacja światowa)  Age-standardized rate (world standard population) 
+BGCS Brytyjskie Towarzystwo Ginekologii Onkologicznej British Gynaecological Cancer Society 
+CA-125 Antygen nowotworowy CA-125  Cancer antigen 125 
+CDA Kanadyjska Agencja Lekowa  Canada’s Drug Agency 
+CEA Antygen karcynoembrionalny  Carcinoembryonic antigen 
+ChPL Charakterystyka Produktu Leczniczego 
+CPS Łączny wynik pozytywny  Combined Positive Score 
+CR Odpowiedź całkowita  Complete response 
+CTR1 Transporter miedzi 1  Copper transporter 1 
+DM4 Cytotoksyczny inhibitor mikrotubul DM4 
+DNA Kwas deoksyrybonukleinowy  Deoxyribonucleic acid 
+DOR Czas trwania odpowiedzi Duration of response 
+dMMR Deficyt naprawy niedopasowanych zasad Mismatch repair deficient 
+Pembrolizumab w terapii skojarzonej z paklitakselem z lub bez bewacyzumabu w leczeniu dorosłych pacjentek z opornym na platynę rakiem jajnika, rakiem jajowodu lub 
+pierwotnym rakiem otrzewnej z ekspresją PD-L1 
+ HTA Consulting 2026 (www.hta.pl) Strona 6 
+ECOG Skala sprawności ECOG Eastern Cooperative Oncology Group 
+EKG Elektrokardiografia  Electrocardiography 
+ECHO Echokardiografia  Echocardiography 
+EGFR Receptor naskórkowego czynnika wzrostu  Epidermal growth factor receptor 
+ESMO Europejskie Towarzystwo Onkologii Klinicznej European Society for Medical Oncology 
+ESGO Europejskie Towarzystwo Ginekologii Onkologicznej European Society of Gynaecological Oncology 
+ESP Europejskie Towarzystwo Patologii  European Society of Pathology 
+FDA Agencja Żywności i Leków (USA)  Food and Drug Administration 
+FDG-PET Pozytonowa tomografia emisyjna z FDG Fluorodeoxyglucose positron emission tomography 
+FIGO Międzynarodowa Federacja Ginekologii i Położnictwa International Federation of Gynecology and Obstetrics 
+FRα Receptor folianowy alfa  Folate receptor alpha 
+HAS Wysoki Urząd ds. Zdrowia (Francja)  Haute Autorité de Santé 
+HER2 Receptor ludzkiego naskórkowego czynnika wzrostu 2 Human epidermal growth factor receptor 2 
+HNSCC Rak płaskonabłonkowy głowy i szyi  Head and neck squamous cell carcinoma 
+HRD Deficyt rekombinacji homologicznej  Homologous recombination deficiency 
+HTA Ocena technologii medycznych  Health technology assessment 
+ICD-10 Międzynarodowa Klasyfikacja Chorób  International Classification of Diseases 10th Revision 
+IQWiG Niemiecka agencja HTA Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen 
+KRN Krajowy Rejestr Nowotworów 
+MSI-H Wysoka niestabilność mikrosatelitarna Microsatellite instability high 
+NCCN Narodowa Sieć Kompleksowej Opieki Onkologicznej National Comprehensive Cancer Network 
+NCPE Irlandzka agencja HTA National Centre for Pharmacoeconomics 
+NFZ Narodowy Fundusz Zdrowia 
+NICE Brytyjska agencja HTA National Institute for Health and Care Excellence 
+Pembrolizumab w terapii skojarzonej z paklitakselem z lub bez bewacyzumabu w leczeniu dorosłych pacjentek z opornym na platynę rakiem jajnika, rakiem jajowodu lub 
+pierwotnym rakiem otrzewnej z ekspresją PD-L1 
+ HTA Consulting 2026 (www.hta.pl) Strona 7 
+NTRK Receptor kinazy tyrozynowej neurotrofin Neurotrophic tyrosine receptor kinase 
+ORR Odsetek odpowiedzi obiektywnych  Objective response rate 
+OS Przeżycie całkowite  Overall survival 
+PARP Polimeraza poli(ADP-rybozy)  Poly (ADP-ribose) polymerase 
+PBAC Australijska agencja HTA Pharmaceutical Benefits Advisory Committee 
+PD Progresja choroby  Progressive disease 
+PD-L1 Ligand receptora programowanej śmierci 1 Programmed death-ligand 1 
+PFS Przeżycie wolne od progresji  Progression-free survival 
+PR Odpowiedź częściowa  Partial response 
+PRES Zespół tylnej odwracalnej encefalopatii  Posterior reversible encephalopathy syndrome 
+PTGO Polskie Towarzystwo Ginekologii Onkologicznej 
+RCC Rak nerkowokomórkowy  Renal cell carcinoma 
+RCT Randomizowane badanie kliniczne  Randomized controlled trial 
+RECIST Kryteria oceny odpowiedzi w guzach litych  Response Evaluation Criteria in Solid Tumors 
+SAE Ciężkie zdarzenia niepożądane  Serious adverse events 
+SD Stabilizacja choroby  Stable disease 
+SEOM-GEICO Hiszpańskie Towarzystwo Onkologii Medycznej / grupa GEICO  Sociedad Española de Oncología Médica / Grupo Español de Investigación en Cáncer Ginecológico 
+SMC Szkocka agencja HTA Scottish Medicines Consortium 
+TK Tomografia komputerowa  Computed tomography 
+TFI Czas wolny od leczenia  Treatment-free interval 
+TMB-H Wysokie obciążenie mutacyjne  Tumor mutational burden high 
+TNBC Potrójnie ujemny rak piersi  Triple-negative breast cancer 
+TNM Klasyfikacja TNM  Tumor-node-metastasis 
+TP53 Gen TP53 
+Pembrolizumab w terapii skojarzonej z paklitakselem z lub bez bewacyzumabu w leczeniu dorosłych pacjentek z opornym na platynę rakiem jajnika, rakiem jajowodu lub 
+pierwotnym rakiem otrzewnej z ekspresją PD-L1 
+ HTA Consulting 2026 (www.hta.pl) Strona 8 
+VEGF Czynnik wzrostu śródbłonka naczyniowego  Vascular endothelial growth factor 
+WHO Światowa Organizacja Zdrowia  World Health Organization 
+ZUS Zakład Ubezpieczeń Społecznych 
+ 
+Pembrolizumab w terapii skojarzonej z paklitakselem z lub bez bewacyzumabu w leczeniu dorosłych pacjentek z opornym na platynę rakiem jajnika, rakiem jajowodu lub 
+pierwotnym rakiem otrzewnej z ekspresją PD-L1 
+ HTA Consulting 2026 (www.hta.pl) Strona 9 
+1. Wstęp 
+1.1. Cel analizy problemu decyzyjnego 
+Celem analizy problemu decyzyjnego było zaplanowanie procesu zmierzającego do przygotowania 
+analiz oceny technologii medycznych, które będą częścią wniosku o finansowanie pembrolizumabu 
+(Keytruda®) stosowanego w połączeniu z paklitakselem z lub bez bewacyzumabu w leczeniu dorosłych 
+pacjentek z opornym na platynę rakiem jajnika, rakiem jajowodu lub pierwotnym rakiem otrzewnej 
+z ekspresją PD-L1 z CPS ≥ 1, którzy otrzymali 1 lub 2 wcześniejsze ogólnoustrojowe schematy 
+leczenia. Wniosek dotyczy finansowania w ramach programu lekowego. 
+ 
+W ramach analizy problemu decyzyjnego uwzględniono: 
+ opis problemu zdrowotnego, 
+ wytyczne postępowania diagnostyczno-terapeutycznego w Polsce i na świecie, 
+ opcje terapeutyczne dostępne w Polsce, 
+ aktualny status rejestracyjny i refundacyjny poszczególnych opcji terapeutycznych w Polsce, 
+ analizę rekomendacji dotyczących finansowania wnioskowanej interwencji wydanych przez agencje 
+oceny technologii medycznych (HTA, ang. health technology assessment) w Polsce i na świecie, 
+ wybór opcji terapeutycznych, z którymi należy porównać wnioskowaną interwencję w analizach 
+oceny technologii medycznych wraz z uzasadnieniem. 
+Pembrolizumab w terapii skojarzonej z paklitakselem z lub bez bewacyzumabu w leczeniu dorosłych pacjentek z opornym na platynę rakiem jajnika, rakiem jajowodu lub 
+pierwotnym rakiem otrzewnej z ekspresją PD-L1 
+ HTA Consulting 2026 (www.hta.pl) Strona 10 
+2. Problem zdrowotny 
+2.1. Definicje 
+Rak jajnika stanowi grupę nowotworów złośliwych wywodzących się z tkanek jajnika lub obejmujących 
+jajnik w przebiegu choroby. W świetle aktualnej wiedzy biologicznej oraz obowiązujących klasyfikacji 
+termin ten stosowany jest szerzej i obejmuje również nabłonkowego raka jajowodu oraz pierwotnego 
+raka otrzewnej. Wynika to z faktu, że nowotwory te – zwłaszcza raki surowicze o wysokim stopniu 
+złośliwości – wykazują wspólne pochodzenie, a w wielu przypadkach wywodzą się z nabłonka 
+strzępków jajowodu. Z tego względu współczesne systemy klasyfikacyjne traktują raka jajnika, jajowodu 
+i pierwotnego raka otrzewnej jako jedno spektrum choroby. Jednostki te cechują się zbliżonym profilem 
+histopatologicznym i molekularnym oraz podobnym przebiegiem klinicznym, a w stadium 
+zaawansowanym często nie jest możliwe jednoznaczne ustalenie pierwotnej lokalizacji nowotworu [1–
+3].  
+Większość (ok. 90%) pierwotnych nowotworów złośliwych jajnika stanowią nowotwory nabłonkowe, 
+które determinują obraz kliniczny i rokowanie w tej grupie chorób. Wśród nich najczęściej rozpoznawany 
+jest rak surowiczy, odpowiadający za około 70–75% przypadków raka jajnika. Do pozostałych, rzadziej 
+występujących podtypów należą m.in. rak endometrioidalny, jasnokomórkowy oraz śluzowy, różniące 
+się profilem molekularnym, wrażliwością na leczenie oraz przebiegiem klinicznym. Większość 
+nowotworów jajnika ma charakter sporadyczny, natomiast około 5–15% przypadków związanych jest 
+z predyspozycją genetyczną, najczęściej z obecnością patogennych wariantów genów 
+zaangażowanych w mechanizmy naprawy DNA [1]. 
+Rak jajnika charakteryzuje się wysoką śmiertelnością i należy do głównych przyczyn zgonów z powodu 
+nowotworów ginekologicznych. Wysoka śmiertelność związana jest przede wszystkim 
+z rozpoznawaniem choroby w stadium zaawansowanym. Choroba ma charakter nawrotowy, a u 
+znacznego odsetka pacjentek po uzyskaniu odpowiedzi na leczenie dochodzi do progresji [2, 4].  
+Klasyfikacja przebiegu choroby w nawrocie opiera się na odpowiedzi na leczenie schematami 
+zawierającymi pochodne platyny, które stanowią podstawę terapii systemowej, oraz czasie do progresji. 
+Pacjentki, u których nawrót następuje w czasie krótszym niż 6 miesięcy, klasyfikuje się jako 
+oporne na platynę (rak platynooporny), natomiast progresja w trakcie leczenia lub w ciągu miesiąca 
+od jego zakończenia pozwala na rozpoznanie raka platynoopornego (refrakcyjnego). Jeżeli nawrót 
+występuje po ≥6 miesiącach od zakończenia terapii platyną chorobę uznaje się za platynowrażliwą [5]. 
+Granica 6 miesięcy jest obecnie przedmiotem dyskusji ze względu na stosowanie terapii podtrzymującej 
+(np. bewacyzumabu lub inhibitorów PARP), które zmieniają przebieg choroby i utrudniają ocenę 
+wrażliwości na platynę [6]. 
+

@@ -1,0 +1,31 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9780-155-2026-zlc",
+ "pola": {
+  "produkt": "Zmiana wskazania pozarejestracyjnego dla leków zawierających substancję czynną itraconazolum",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4504.188.2026.2.WM; 24.06.2026",
+  "dotyczy": "Przygotowania materiałów analitycznych"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/155/RPT/Raport_Itrakonazol_off-label%20Biuletyn.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "5bf656cbc258da82d3af2b893f733bc5d11f27b155b841a832b135138fcbd44c",
+   "rozmiar": 1014281,
+   "tekst": "teksty/aotmit/2026/155/RPT_5bf656cbc2.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-07-17 15:12:48",
+ "poprawiono": "2026-09-02 13:28:55",
+ "data_wplyniecia": "2026-06-24",
+ "nr": "155/2026",
+ "lp": 155,
+ "rok": 2026,
+ "produkt_lista": "Zmiana wskazania pozarejestracyjnego dla leków zawierających substancję czynną itraconazolum",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

@@ -1,0 +1,104 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9615-79-2026-zlc",
+ "pola": {
+  "produkt": "Ultomiris, Ravulizumabum, Koncentrat do sporządzania roztworu do infuzji, 1100 mg, 1 fiol. 11 ml, GTIN: 05391527740162, Ultomiris, Ravulizumabum, Koncentrat do sporządzania roztworu do infuzji, 300 mg/ml, 1 fiol. 3 ml, GTIN: 05391527740179",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.187.2026.12.JWI PLR.4500.188.2026.12.JWI; 08.05.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji, stanowiska Rady Przejrzystości, rekomendacji Prezesa",
+  "termin_uwag": "03.09.2026r. DOWM.4131.8.2026 Krzysztof Kornas AstraZeneca Pharma Poland Sp. z o.o. Uwaga 1: Uwaga odnosi się do nieuwzględnienia RTX jako komparatora. W uwadze wnioskodawca podtrzymał swoje stanowisko o nieuwzględnieniu RTX jako komparatora. W swojej argumentacji wskazał na brak rejestracji RTX w leczeniu NMOSD oraz jego finansowanie w ramach RDTL. Wskazał również na bariery metodyczne w przypadku włączenia RTX do analizy klinicznej. Niezależnie od powyższego wnioskodawca wskazuje, że uwzględnienie RTX nie zmieniłoby kierunku wniosków analizy klinicznej, ponieważ dostępne dowody naukowe (metaanaliza sieciowa John 2025, metaanaliza sieciowa Barzegar 2026, retrospektywna analiza danych z praktyki klinicznej Bilodeau 2026) wskazują na wyższość RAW. Analitycy podtrzymują swoje stanowisko wyrażone w AWA. Uwaga 2: Uwaga odnosi się do ograniczenia badania CHAMPION-NMOSD, w którym wskazano, że 27,7% pacjentów z grupy kontrolnej otrzymywało placebo (bez IST). W uwadze wnioskodawca zwrócił uwagę na analizę w podgrupach i porównanie RAW + IST vs IST. Analitycy podtrzymują swoje stanowisko wyrażone w AWA i wskazują na brak porównania RAW w monoterapii względem IST. Uwaga 3: Uwaga odnosi się do informacji o nieuwzględnieniu publikacji Pittock 2026 w analizie klinicznej wnioskodawcy. W uwadze wnioskodawca wskazał, że przyczyna nieodnalezienia publikacji wynikała z daty przeszukania oraz indeksacji publikacji w przeszukiwanych bazach. Jednocześnie wskazał na brak rozbieżności pomiędzy wynikami przedstawionymi w publikacji Pittock 2026 i doniesieniu konferencyjnym Pittock 2025, którego wyniki zostały uwzględnione w AKL. Uwaga nie wpływa na wnioskowanie z analizy. Uwaga 4: Uwaga odnosi się do ograniczeń analizy ekonomicznej dotyczących komparatorów, braku możliwości stosowania RAW w leczeniu skojarzonym z IST, przyjętej charakterystyki wyjściowej pacjentów, stanów zdrowia uwzględnionych w modelu, braku możliwości powrotu do zdrowia po rzucie choroby oraz braku wyników dla wariantu analizy wrażliwości zakładającego rozliczanie podania RAW w warunkach hospitalizacji. Wnioskodawca przedstawił argumentację dla nieuwzględnienia RTX i immunoglobulin jako komparatorów. Analitycy podtrzymują swoje stanowisko wyrażone w AWA. Wnioskodawca wskazał, że w AE uwzględniono możliwość zastosowania RAW w skojarzeniu z leczeniem immunosupresyjnym. Analitycy przyjmują wyjaśnienia wnioskodawcy. Wnioskodawca przedstawił uzasadnienia dla przyjętych założeń i struktury modelu, wskazał m.in. na przeprowadzenie analizy z perspektywy uśrednionego pacjenta i przyjęcie uproszczeń metodologicznych. Analitycy podtrzymują swoje stanowisko wyrażone w AWA. Wnioskodawca przedstawił wyniki oszacowania uwzględniającego podanie RAW w warunkach hospitalizacji i wskazał na wzrost ICUR o 0,5% względem analizy podstawowej w wariancie 1 i 2. Analitycy przyjmują wyjaśnienia wnioskodawcy. Dominika Jolanta Czarnota-Szałkowska Polskie Towarzystwo Stwardnienia Rozsianego Monika Aleksandra Łada Fundacja StwardnienieRozsiane.Info"
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 79/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/079/AW/79_Ultomiris_DOWM.4131.8.2026_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "401920a6eeb959588cd52b8ed41f25508e6be6bcae7da003790cd89a59a2b8f5",
+   "rozmiar": 1765928,
+   "tekst": "teksty/aotmit/2026/079/AW_401920a6ee.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 79/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/079/AW/79_Ultomiris_DOWM.4131.8.2026_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "7395450675428963a0686f8050dbcd5cfea74b04a09069f73865f590c8fb3677",
+   "rozmiar": 1652005
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 79/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/079/AW/79_Ultomiris_DOWM.4131.8.2026_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "917feb2dceebb556208337df1f68f0ef03ec8487bfc1ad900809ae198262291c",
+   "rozmiar": 1714243
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 79/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/079/AW/79_Ultomiris_DOWM.4131.8.2026_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "54567ff90f767ff324e795a7ae181524bb5f5b64cd4ee657f5e8f274277d37da",
+   "rozmiar": 1068782
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 79/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/079/AW/79_Ultomiris_DOWM.4131.8.2026_odp_wym_min.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "4f38b631e25444f5df507b2a5ded715687f1b0a2fe1fb856ee7fc7ea2ef0fcd1",
+   "rozmiar": 984006
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 79/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/079/AWA/79_Ultomiris_DOWM.4131.8.2026_AWA_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "4a3fa6d1d0e78c7bbc64ee7c9bb549d40fad6e848b0da6a929e487a9ba6b2bd2",
+   "rozmiar": 1189720,
+   "tekst": "teksty/aotmit/2026/079/AWA_4a3fa6d1d0.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 79/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/079/UW/79%20formularz%20uwag%20DOWM.4131.8.2026%20Ultomiris.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "1f064d8f28eec4fe66f1bc43299ee27e75c0d9150cdcfbbe4808d49e54ac58fb",
+   "rozmiar": 44677
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 129/2026 do zlecenia: 79/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/079/SRP/260907.257.129%20Ultomiris%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "bf37077100fd11c504981c9a32041cd5c0b8a60e72acc2edc9cfbecb985089ed",
+   "rozmiar": 556064,
+   "tekst": "teksty/aotmit/2026/079/SRP_bf37077100.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 135/2026 do zlecenia MZ 79/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/079/REK/2026%2009%2011%20Rekomendacja%20135_2026%20Ultomiris%20Biuletyn_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "0402a1e20d806650725ba3dd08197bc0963340ff8c777e3baf7765517cacb73e",
+   "rozmiar": 687133,
+   "tekst": "teksty/aotmit/2026/079/REK_0402a1e20d.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "Krzysztof Kornas AstraZeneca Pharma Poland Sp. z o.o.",
+  "Dominika Jolanta Czarnota-Szałkowska Polskie Towarzystwo Stwardnienia Rozsianego",
+  "Monika Aleksandra Łada Fundacja StwardnienieRozsiane.Info"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Aspaveli (pegcetakoplan) w ramach nowego programu lekowego „Leczenie pacjentów z glomerulopatią C3 lub pierwotnym błoniasto-rozplemowym kłębuszkowym zapaleniem nerek związanym z dysregulacją (ICD-10: N03.5, N05.5)”.",
+ "awa_nr": "DOWM.4131.8.2026",
+ "utworzono": "2026-05-25 16:03:06",
+ "poprawiono": "2026-09-14 15:03:59",
+ "data_wplyniecia": "2026-05-08",
+ "nr": "79/2026",
+ "lp": 79,
+ "rok": 2026,
+ "produkt_lista": "Ultomiris, Ravulizumabum, Koncentrat do sporządzania roztworu do infuzji, 1100 mg, 1 fiol. 11 ml, GTIN: 05391527740162, Ultomiris, Ravulizumabum, Koncentrat do sporządzania roztworu do infuzji, 300 mg/ml, 1 fiol. 3 ml, GTIN: 05391527740179",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

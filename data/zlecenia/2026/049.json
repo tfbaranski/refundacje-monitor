@@ -1,0 +1,102 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9539-49-2026-zlc",
+ "pola": {
+  "produkt": "Izamby, Denosumabum, roztwór do wstrzykiwań, 60 mg/ml, 1 amp.-strz. po 1 ml., GTIN: 08436596260207",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.331.2026.3.ZLE; 20.03.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "26.06.2026r. OTAD.4130.1.2026 Marcin Klejman (Egis Polska sp. z o.o.) Uwaga 1 Wnioskodawca uzasadnił brak wyodrębnienia w analizach subpopulacji pacjentów poniżej i powyżej 60. roku życia, jako spowodowany ograniczonym dostępem dowodów naukowych. Odnosząc się do ograniczonych danych dla populacji <60 roku życia w 2. linii leczenia oraz subpopulacji mężczyzn wnioskodawca przytoczył dane epidemiologiczne wskazujące na niewielki odsetek takich pacjentów w populacji ogólnej, co w konsekwencji uniemożliwia przeprowadzenie obszernej analizy skuteczności w tych podgrupach. Analitycy Agencji podtrzymują stanowisko zawarte w AWA. Uwaga nie wpływa na wnioskowanie Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 49/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/049/AW/49_AW_Izamby_OTAD.4130.1.2026_APD_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "b5ca919302a19a6badccc86ed2ce77df8814d02180e37321d3f50d4cc34533e7",
+   "rozmiar": 1857032,
+   "tekst": "teksty/aotmit/2026/049/AW_b5ca919302.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 49/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/049/AW/_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "f7e117e2c613db1ebc65ea7246d6ee2ac0309aff154e00bd18ad0637d7cfe2f7",
+   "rozmiar": 3736514
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 49/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/049/AW/49_AW_Izamby_OTAD.4130.1.2026_AE_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "cabc1cd3ad531c0f61b4078ce371e7008acb0bcb08d912c6ceefd87aa4181595",
+   "rozmiar": 6747366
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 49/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/049/AW/49_AW_Izamby_OTAD.4130.1.2026_BIA_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "cb9e903f59b05676a7f45ae34ca8eaee61f809357e7d7f5420468922002d5224",
+   "rozmiar": 1071269
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 49/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/049/AW/49_AW_Izamby_OTAD.4130.1.2026_odpowiedz_wym_min_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "c803c338a72dca26655e73d3f5ad13b40904867184c52378e83d73a141ff3712",
+   "rozmiar": 582378
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 49/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/049/AWA/49_OTAD.4130.1.2026_AWA_Izamby_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "a9d26062e9bdf0860d81e839f0e167a6c75f4776df9cf502e6beb62588d40b92",
+   "rozmiar": 1093859,
+   "tekst": "teksty/aotmit/2026/049/AWA_a9d26062e9.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 49/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/049/UW/49_Formularz%20uwag_OTAD.4130.1.2026_Izamby.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "f04273e0db218ba4d5bed7fa14443da3b1ec0a01b72cc41a81ea4e9dd5c2c3e5",
+   "rozmiar": 44707
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 83/2026 do zlecenia: 49/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/049/SRP/260629.177.83%20Izamby%20artykuł%2035%20zacz%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "1abe4bab0dfdf1c7be66fbbe823056aa359299a26943da36748db810ce1c65b5",
+   "rozmiar": 501583,
+   "tekst": "teksty/aotmit/2026/049/SRP_1abe4bab0d.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 89/2026 do zlecenia 49/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/049/REK/2026%2007%2003%20Rekomendacja%2089_2026%20Izamby%20Publikacja%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "dc19f9415ab770d4799725a2eef7a40627df0e0f701309c30cc6c0857df32048",
+   "rozmiar": 698518,
+   "tekst": "teksty/aotmit/2026/049/REK_dc19f9415a.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "Marcin Klejman (Egis Polska sp. z o.o.)"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Izamby (denosumab) we wskazaniu: leczenie osteoporozy u kobiet po menopauzie oraz u mężczyzn, u których występuje zwiększone ryzyko złamań (definiowane jako T-score mniejsze lub równe -2,5 lub wystąpienie złamania osteoporotycznego)",
+ "awa_nr": "OTAD.4130.1.2026",
+ "utworzono": "2026-04-01 08:59:13",
+ "poprawiono": "2026-07-06 12:44:25",
+ "data_wplyniecia": "2026-03-20",
+ "nr": "49/2026",
+ "lp": 49,
+ "rok": 2026,
+ "produkt_lista": "Izamby, Denosumabum, roztwór do wstrzykiwań, 60 mg/ml, 1 amp.-strz. po 1 ml., GTIN: 08436596260207",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

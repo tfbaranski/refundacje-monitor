@@ -1,0 +1,40 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9772-151-2026-zlc",
+ "pola": {
+  "produkt": "Zastosowanie leków zawierających w składzie mycophenolas mofetil",
+  "podstawa": "art. 40 ust. 1 ust. ref.",
+  "znak": "PLR2.4504.63.2026.ZL; 15.06.2026",
+  "dotyczy": "Przygotowania opinii Rady Przejrzystości"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/151/RPT/Raport_Mykofenolan_off-label_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "8a76bd54584cdf938fcd417bc30a69e37557cf9691ed7b5eb50393769fd07574",
+   "rozmiar": 514299,
+   "tekst": "teksty/aotmit/2026/151/RPT_8a76bd5458.txt"
+  },
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 134/2026 do zlecenia: 151/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/151/ORP/260914.272.134%20Mycophenolas%20mofetil%20artykuł%2040%20zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "55d9781f68fd9f6c4db92839aaf6a497040be82eff6e5f0831b332cdf1523da6",
+   "rozmiar": 373020,
+   "tekst": "teksty/aotmit/2026/151/ORP_55d9781f68.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-07-16 15:14:41",
+ "poprawiono": "2026-09-18 15:04:25",
+ "data_wplyniecia": "2026-06-15",
+ "nr": "151/2026",
+ "lp": 151,
+ "rok": 2026,
+ "produkt_lista": "Zastosowanie leków zawierających w składzie mycophenolas mofetil",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

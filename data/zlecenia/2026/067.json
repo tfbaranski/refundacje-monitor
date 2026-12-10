@@ -1,0 +1,50 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9587-67-2026-zlc",
+ "pola": {
+  "produkt": "Xuriden, Uridine triacetate, granulat do sporządzania zawiesiny doustnej, saszetki 2 g",
+  "wskazanie": "encefalopatia padaczkowa typu 50 zależna od urydyny dla indywidualnego pacjenta",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.1927.2025.8.KSz; 24.04.2026",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/067/RPT/OTAP.414.1.2026%20Xuriden.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "4c987bc6c65afd6be72fc2f1752eef38d184016643220e8b2862ad4bd6b993e8",
+   "rozmiar": 590311,
+   "tekst": "teksty/aotmit/2026/067/RPT_4c987bc6c6.txt"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 144/2026 do zlecenia: 67/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/067/SRP/260928.282.144%20Xuriden%20artykuł%2039%20zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "9976483771e313ea6d9b3ccd1451307910b452bbe293bdb2120dc3d00bcadf75",
+   "rozmiar": 375799,
+   "tekst": "teksty/aotmit/2026/067/SRP_9976483771.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 150/2026 do zlecenia MZ nr 67/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/067/REK/2026%2009%2030%20Rekomendacja%20150_2026%20Xuriden%20Biuletyn.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "baa36445189446f05efc122fbfdeaa9f86e32f9a5f71a992b836b201cd8f37ae",
+   "rozmiar": 373075,
+   "tekst": "teksty/aotmit/2026/067/REK_baa3644518.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-04-30 08:05:29",
+ "poprawiono": "2026-10-05 12:25:54",
+ "data_wplyniecia": "2026-04-24",
+ "nr": "67/2026",
+ "lp": 67,
+ "rok": 2026,
+ "produkt_lista": "Xuriden, Uridine triacetate, granulat do sporządzania zawiesiny doustnej, saszetki 2 g",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

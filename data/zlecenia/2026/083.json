@@ -1,0 +1,31 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9623-83-2026-zlc",
+ "pola": {
+  "produkt": "Zasadność wprowadzenia zmian w ramach programu lekowego: B.6. LECZENIE CHORYCH NA RAKA PŁUCA (ICD-10: C34) ORAZ MIĘDZYBŁONIAKA OPŁUCNEJ (ICD-10: C45)",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4504.130.2026.DG; 08.05.2026",
+  "dotyczy": "Przygotowania materiałów analitycznych"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/083/RPT/084_OTLI.4121.1.2026_PL_B6_Rak%20pluc%20i%20miedzybloniak%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "4c9d9897346b61c79eb5911386466576ff958c08d375afe3636a360be5c05e10",
+   "rozmiar": 1201293,
+   "tekst": "teksty/aotmit/2026/083/RPT_4c9d989734.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-05-27 10:13:25",
+ "poprawiono": "2026-08-03 17:00:44",
+ "data_wplyniecia": "2026-05-08",
+ "nr": "83/2026",
+ "lp": 83,
+ "rok": 2026,
+ "produkt_lista": "Zasadność wprowadzenia zmian w ramach programu lekowego: B.6. LECZENIE CHORYCH NA RAKA PŁUCA (ICD-10: C34) ORAZ MIĘDZYBŁONIAKA OPŁUCNEJ (ICD-10: C45)",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

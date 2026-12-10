@@ -1,0 +1,446 @@
+ 
+VORAXAZE® (GLUKARPIDAZA) 
+W ZMNIEJSZANIU TOKSYCZNYCH STĘŻEŃ 
+METOTREKSATU W OSOCZU U DOROSŁYCH I DZIECI 
+(W WIEKU 28 DNI I STARSZYCH) Z OPÓŹNIONĄ 
+ELIMINACJĄ METOTREKSATU LUB ZAGROŻONYCH 
+TOKSYCZNOŚCIĄ METOTREKSATU 
+ANALIZA PROBLEMU DECYZYJNEGO 
+Wersja 4.0 
+Poznań, marzec 2026 
+Voraxaze® (glukarpidaza) 
+w zmniejszaniu toksycznych stężeń metotreksatu w osoczu u dorosłych i dzieci (w wieku 28 dni 
+i starszych) z opóźnioną eliminacją metotreksatu lub zagrożonych toksycznością metotreksatu 
+ 
+ 
+1 
+ 
+ 
+WYKONAWCA 
+HTA FORMEDIS Sp. z o. o.  
+ul. Matejki 6/4 
+60-770 Poznań 
+NIP / VAT 783-178-09-84 
+tel. + 48 799 048 842 
+biuro@formedis.pl 
+ 
+AUTORZY 
+                
+  
+          
+      
+    
+        
+         
+        
+ 
+ZAMAWIAJĄCY 
+SERB SAS, spółka utworzona i działająca zgodnie z prawem francuskim 
+KONFLIKT INTERESÓW  
+Opracowanie przygotowane na zlecenie i sfinansowane przez SERB SAS. 
+Brak innego konfliktu interesów u wszystkich autorów.  
+OŚWIADCZENIA 
+Wykonawca przy sporządzeniu niniejszego Opracowania: 
++ Dołożył należytej staranności zawodowej wymaganej przy opracowywaniu tego typu 
+dokumentów. 
++ Współpracował z osobami, które dołożyły należytej staranności zawodowej wymaganej przy 
+opracowywaniu tego typu dokumentów. 
++ Przedmiot Umowy został wykonany zgodnie z ustaleniami, przepisami prawa oraz jest 
+kompletny z punktu widzenia celu, któremu ma służyć. 
+Voraxaze® (glukarpidaza) 
+w zmniejszaniu toksycznych stężeń metotreksatu w osoczu u dorosłych i dzieci (w wieku 28 dni 
+i starszych) z opóźnioną eliminacją metotreksatu lub zagrożonych toksycznością metotreksatu 
+ 
+ 
+2 
+ 
+Spis treści 
+WYKAZ SKRÓTÓW, DEFINICJI I AKTÓW PRAWNYCH ......................................................................................... 3 
+STRESZCZENIE .................................................................................................................................................. 5 
+1. CEL ANALIZY ............................................................................................................................................... 9 
+2. PROBLEM ZDROWOTNY ........................................................................................................................... 10 
+2.1 DEFINICJA POPULACJI DOCELOWEJ .......................................................................................................................................................... 10 
+2.2 ETIOLOGIA I PATOGENEZA ........................................................................................................................................................................ 10 
+2.3 KLASYFIKACJA ........................................................................................................................................................................................... 13 
+2.4 ROZPOZNANIE .......................................................................................................................................................................................... 15 
+2.5 OBRAZ KLINICZNY, PRZEBIEG NATURALNY, POWIKŁANIA I ROKOWANIA ................................................................................................. 15 
+2.6 EPIDEMIOLOGIA ....................................................................................................................................................................................... 19 
+2.7 AKTUALNE POSTĘPOWANIE MEDYCZNE / WYTYCZNE KLINICZNE ............................................................................................................ 21 
+2.7.1 Podsumowanie odnalezionych wytycznych klinicznych ....................................................................................................... 22 
+3. INTERWENCJA – VORAXAZE ..................................................................................................................... 29 
+3.1 DAWKOWANIE ......................................................................................................................................................................................... 30 
+3.2 REKOMENDACJE REFUNDACYJNE DLA PRODUKTU LECZNICZEGO VORAXAZE ........................................................................................... 31 
+3.2.1 Rekomendacje Prezesa AOTMiT .......................................................................................................................................... 31 
+3.2.2 Rekomendacje refundacyjne organizacji zagranicznych ...................................................................................................... 31 
+3.2.3 Status refundacji .................................................................................................................................................................. 34 
+3.3 UZASADNIENIE GRUPY LIMITOWEJ DLA LEKU VORAXAZE ........................................................................................................................ 36 
+4. DOBÓR KOMPARATORA ........................................................................................................................... 37 
+5. EFEKTY ZDROWOTNE ................................................................................................................................ 38 
+6. RODZAJ I JAKOŚĆ DOWODÓW .................................................................................................................. 40 
+7. PODEJŚCIE EGALITARNE – IMPLIKACJE STATUSU LEKU SIEROCEGO .......................................................... 42 
+8. KIERUNEK ANALIZY EKONOMICZNEJ ......................................................................................................... 43 
+9. PODSUMOWANIE ..................................................................................................................................... 44 
+10. SPIS TABEL ................................................................................................................................................ 45 
+11. SPIS ILUSTRACJI ........................................................................................................................................ 46 
+12. BIBLIOGRAFIA ........................................................................................................................................... 47 
+Voraxaze® (glukarpidaza) 
+w zmniejszaniu toksycznych stężeń metotreksatu w osoczu u dorosłych i dzieci (w wieku 28 dni 
+i starszych) z opóźnioną eliminacją metotreksatu lub zagrożonych toksycznością metotreksatu 
+ 
+ 
+3 
+ 
+Wykaz skrótów, definicji i aktów prawnych 
+Wykaz skrótów metodycznych 
+AOTMiT Agencja Oceny Technologii 
+Medycznych i Taryfikacji 
+ 
+APD Analiza Problemu Decyzyjnego Scoping 
+BAS  badanie przed i po before-after study 
+CEA analiza efektywności kosztów Cost Effectiveness Acceptability 
+ChPL Charakterystyka Produktu 
+Leczniczego 
+Summary of Product Characteristics 
+CMA analiza minimalizacji kosztów Cost-Minimization Analysis 
+CUA analiza użyteczności kosztów Cost-Utility Analysis 
+GDP/PKB Produkt Krajowy Brutto Gross Domestic Product 
+ICUR inkrementalny współczynnik 
+kosztów-użyteczności 
+Incremental Cost-Utility Ratio 
+NFZ Narodowy Fundusz Zdrowia National Health Fund 
+QALY rok życia skorygowany o jego jakość Quality-Adjusted Life Year 
+ULN  górna granica normy Upper Limit Of The Norm 
+ 
+Wykaz skrótów dziedzinowych 
+AKI  ostre uszkodzenie nerek Acute Kidney Injury 
+ALL  ostra białaczka limfoblastyczna Acute Lymphocytic Leukemia 
+ATU   Autorisation Temporaire D'utilisation 
+BSA  powierzchnia ciała pacjenta Body Surface Area 
+BSC  najlepszy standard opieki Best Standard Care 
+CBC  morfologia krwi Cell Blood Count 
+CIR klinicznie istotna redukcja Clinically Important Reduction 
+CPDG2  karboksypeptydaza g2 Carboxypeptidase G2 
+Cr kreatynina creatinine 
+CRD    Centre For Reviews And Dissemination 
+DAMPA  kwas 4-deoksy-4-amino-n10-metylo-
+pteroilowy 
+4-(N-(2,4-Diamino-6-Pteridinylmethyl)-N-
+Methylamino)Benzoic Acid 
+DHFR  reduktaza dihydrofolianowa  Dihydrofolate Reductase 
+DMARDs  immunosupresyjne leki modyfikujące 
+przebieg choroby 
+Disease-Modifying Antirheumatic Drugs 
+DME  opóźniona eliminacja mtx Delayed Methotrexate Elimination 
+G-BA  Gemeinsame Bundesausschuss 
+GFR  współczynnik przesączania 
+kłębuszkowego  
+Glomerular Filtration Rate 
+HAS  Haute Autorité de Santé 
+HDMTX  wysokie dawki metotreksatu High-dose Methotrexate 
+ICU oddział intensywnej opieki 
+medycznej 
+Intensive Care Unit 
+Ig  immunoglobuliny Immunoglobulins 
+LDH  dehydrogenaza mleczanowa Lactate Dehydrogenase 
+LOS  długość pobytu w szpitalu Length Of Stay 
+Voraxaze® (glukarpidaza) 
+w zmniejszaniu toksycznych stężeń metotreksatu w osoczu u dorosłych i dzieci (w wieku 28 dni 
+i starszych) z opóźnioną eliminacją metotreksatu lub zagrożonych toksycznością metotreksatu 
+ 
+ 
+4 
+ 
+LV leukoworyna leucovorin 
+MTX metotreksat  methotrexate 
+NCCN   National Comprehensive Cancer Network 
+NHL  chłoniak nieziarniczy Non-Hodgkin Lymphoma 
+NICE  National Institute for Health and Care 
+Excellence 
+NLPZ  niesteroidowe leki przeciwzapalne Nonsteroidal Anti-Inflammatory Drugs 
+OUN  ośrodkowy układ nerwowy Central Nervous System 
+PCNSL pierwotny chłoniak ośrodkowego 
+układu   nerwowego 
+Primary central nervous system lymphoma 
+ROS  reaktywne formy tlenu  Reactive Oxygen Species 
+RZS  reumatoidalne zapalenie stawów Rheumatoid Arthritis 
+SrCr  stężenie kreatyniny w surowicy Serum Creatinine Concentration 
+TVCA   Thames Valley Cancer Alliance 
+μΜ/ μmol mikromol micromole 
+Wykaz aktów prawnych przywołanych w dokumencie 
+Obwieszczenie 
+refundacyjne 
+Obwieszczenie Ministra Zdrowia z dnia 18 grudnia 2025 r. w sprawie wykazu 
+refundowanych leków, środków spożywczych specjalnego przeznaczenia 
+żywieniowego oraz wyrobów medycznych na 1 stycznia 2026 r. (Dziennik 
+Urzędowy Ministra Zdrowia z 2025 r. poz. 99). 
+Rozporządzenie w 
+sprawie minimalnych 
+wymagań 
+Rozporządzenie Ministra Zdrowia z dnia 24 października 2023 r. w sprawie 
+minimalnych wymagań, jakie muszą spełniać analizy uwzględnione we 
+wnioskach o objęcie refundacją i ustalenie ceny zbytu netto, o objęcie 
+refundacją i ustalenie ceny zbytu netto technologii lekowej o wysokiej wartości 
+klinicznej oraz o podwyższenie ceny zbytu netto leku, środka spożywczego 
+specjalnego przeznaczenia żywieniowego i wyrobu medycznego, które nie mają 
+odpowiednika refundowanego w danym wskazaniu (Dz.U. z 2023 r. poz. 2345). 
+Ustawa o refundacji Ustawa z dnia 12 maja 2011 r. o refundacji leków, środków spożywczych 
+specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych (Dz.U. z 
+2026 r. poz. 253). 
+Ustawa o świadczeniach Ustawa z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej 
+finansowanych ze środków publicznych (Dz.U. z 2025 r. poz. 1461). 
+Wytyczne HTA Wytyczne oceny technologii medycznych, wersja 3.0. Agencja Oceny Technologii 
+Medycznych i Taryfikacji, Warszawa, sierpień 2016. 
+ 
+Voraxaze® (glukarpidaza) 
+w zmniejszaniu toksycznych stężeń metotreksatu w osoczu u dorosłych i dzieci (w wieku 28 dni 
+i starszych) z opóźnioną eliminacją metotreksatu lub zagrożonych toksycznością metotreksatu 
+ 
+ 
+5 
+ 
+Streszczenie 
+Celem analizy problemu decyzyjnego (APD) jest określenie schematu PICOS, który obejmuje populację, 
+interwencję, komparator, oceniane efekty zdrowotne oraz metodykę badań. W ramach tej analizy 
+zaprezentowane zostaną aktualne wytyczne postępowania polskich i międzynarodowych 
+stowarzyszeń. Ponadto, przedstawione zostaną kierunki analityczne oraz zakres analizy klinicznej, 
+ekonomicznej i wpływu na system ochrony zdrowia, związane z oceną zasadności finansowania 
+produktu leczniczego Voraxaze (glukarpidaza). 
+APD oraz dalsze analizy dotyczą stosowania glukarpidazy w połączeniu z najlepszym standardem opieki 
+(BSC) u pacjentów, u których zdiagnozowano opóźnioną eliminację metotreksatu (DME) pomimo 
+zastosowania standardowej terapii ratunkowej opartej na leukoworynie, stosowanej samodzielnie lub 
+w połączeniu z metodami mechanicznymi (hemodializa, dializa otrzewnowa, hemoperfuzja z węglem 
+aktywnym, przy jednoczesnym intensywnym nawodnieniu oraz alkalizacji moczu). Populację docelową 
+doprecyzowują szczegółowo kryteria włączenia do programu lekowego, w ramach którego ma być 
+dostępna wnioskowana technologia.  
+W opracowaniu przedstawiono również wyniki przeglądu aktualnych zaleceń klinicznych dotyczących 
+analizowanego stanu zdrowotnego. 
+Problem zdrowotny  
+Opóźniona eliminacja metotreksatu (DME) wywołana przez metotreksat w dużych dawkach (HDMTX) 
+stanowi rzadkie, lecz potencjalnie zagrażające życiu powikłanie leczenia onkologicznego 
+z zastosowaniem wysokodawkowego metotreksatu. Według Orphanet jest to rzadkie zatrucie 
+o częstości występowania 1-9 na 100 000 osób. W warunkach polskich zasadne wydaje się przyjęcie, 
+że DME i AKI po HDMTX stanowią powikłania rzadkie, lecz obciążone ryzykiem ciężkiej toksyczności 
+ogólnoustrojowej i istotnych konsekwencji klinicznych. Przy braku polskich badań epidemiologicznych 
+dotyczących DME i AKI po HDMTX, najbardziej praktycznym sposobem oszacowania populacji w Polsce 
+jest odniesienie odsetków raportowanych w publikacjach zagranicznych do liczby pacjentów 
+otrzymujących HDMTX według danych NFZ. Więcej szczegółów oraz wskaźniki epidemiologiczne 
+znajdują się w rozdziale 2.6 Epidemiologia. 
+HDMTX, definiowany jako dawka leku wyższa niż 500 mg/m², jest stosowany w protokołach 
+terapeutycznych wielu nowotworów zarówno u dorosłych, jak i u dzieci. Jednym z kluczowych zagrożeń 
+związanych z jego podawaniem jest nefrotoksyczność, czyli uszkodzenie nerek, wynikające 
+z podwyższonego stężenia metotreksatu w krążeniu. Stan ten ma charakter nagłego zagrożenia 
+zdrowotnego i wiąże się z uszkodzeniem cewek nerkowych oraz obniżeniem współczynnika 
+przesączania kłębuszkowego (GFR). Nefrotoksyczność może istotnie opóźniać eliminację metotreksatu 
+z organizmu, prowadząc do przedłużonej ekspozycji na toksyczne stężenia leku, co z kolei może 
+skutkować ciężką, a niekiedy śmiertelną toksycznością ogólnoustrojową.  
+Monitorowanie terapeutyczne stężenia metotreksatu (MTX, ang.: methotrexate) stanowi kluczowy 
+element strategii zapobiegania toksyczności leczenia, w szczególności ostremu uszkodzeniu nerek (AKI, 
+ang. acute kidney injury), którego ryzyko znacząco wzrasta wraz ze wzrostem stężenia MTX w surowicy. 
+Zaleca się oznaczanie stężenia MTX w surowicy po 24, 36, 48 i 72 godzinach od rozpoczęcia infuzji 
+HDMTX. Ponadto, rekomenduje się codzienne monitorowanie czynności nerek oraz poziomów 
+elektrolitów w celu wczesnego wykrycia i skutecznego leczenia ewentualnych powikłań. 
+Voraxaze® (glukarpidaza) 
+w zmniejszaniu toksycznych stężeń metotreksatu w osoczu u dorosłych i dzieci (w wieku 28 dni 
+i starszych) z opóźnioną eliminacją metotreksatu lub zagrożonych toksycznością metotreksatu 
+ 
+ 
+6 
+ 
+Stężenia MTX przekraczające 2 odchylenia standardowe względem oczekiwanej krzywej eliminacji 
+uznaje się za wskazujące na opóźnioną eliminację i zwiększone ryzyko toksyczności ogólnoustrojowej. 
+Większość ośrodków monitoruje stężenie MTX w osoczu do momentu jego spadku do poziomu 
+≤0,1-0,2 µmol/L.  
+Aktualne postępowanie medyczne 
+Zgodnie z wytycznymi klinicznymi glukarpidazę zaleca się stosować, gdy najlepszy standard leczenia 
+nie pozwala na obniżenie poziomu MTX do określonych wartości progowych w odpowiednim czasie. 
+Obecne opcje terapeutyczne uważane za najlepszy standard leczenia obejmują leczenie ratunkowe z 
+zastosowaniem leukoworyny, która może być stosowana samodzielnie lub w połączeniu z metodami 
+mechanicznymi (hemodializa, dializa otrzewnowa, hemoperfuzja z węglem aktywnym). Jednoczesnie 
+zaleca się intensywne nawodnienie oraz alkalizację moczu co może wspomóc eliminację MTX. Podanie 
+glukarpidazy jest uzasadnione, gdy stężenie MTX przekracza o dwa odchylenia standardowe średnie 
+poziomy referencyjne (MTXPK.org) lub gdy poziomy MTX wynoszą >30 µM po 36 godzinach, >10 µM 
+po 42 godzinach, >5 µM po 48 godzinach. Optymalny czas podania mieści się w przedziale 48-60 godzin 
+od rozpoczęcia infuzji. Podkreśla się konieczność unikania interakcji glukarpidazy z leukoworyną. 
+Rekomenduje się kontynuację terapii leukoworyną przez co najmniej 48 godzin po podaniu 
+glukarpidazy. 
+Interwencja 
+Glukarpidaza, znana również jako CPDG2 – karboksypeptydaza G2, to rekombinowana bakteryjna 
+enzymatyczna karboksypeptydaza, która szybko obniża stężenie metotreksatu w osoczu poprzez jego 
+przekształcenie do nieaktywnych metabolitów wydalanych głównie z żółcią przez wątrobę. 
+Preparat jest wskazany do stosowania u pacjentów z toksycznymi stężeniami metotreksatu w osoczu, 
+wynikającymi z opóźnionego klirensu tego leku w przebiegu niewydolności nerek. Glukarpidaza nie jest 
+zalecana u pacjentów z prawidłowym klirensem metotreksatu i oczekiwanymi stężeniami 
+terapeutycznymi, ponieważ jej zastosowanie może prowadzić do obniżenia stężenia metotreksatu 
+poniżej poziomu terapeutycznego, co potencjalnie osłabia skuteczność leczenia. 
+Komparator 
+Zgodnie z wytycznymi klinicznymi, glukarpidaza jest zalecana jako jedyny lek przeciwdziałający 
+toksyczności, wskazany do obniżania toksycznych stężeń metotreksatu w osoczu u dorosłych i dzieci 
+(w wieku od 28 dni) z opóźnioną eliminacją metotreksatu lub zagrożonych toksycznością metotreksatu. 
+Glukarpidaza jest zalecana do stosowania w określonej grupie pacjentów w połączeniu z najlepszym 
+standardem opieki (glukarpidaza „on top” = glukarpidaza + najlepszy standard leczenia) i nie zastępuje 
+obecnie stosowanej terapii standardowej. Komparatorem dla glukarpidazy jest zatem najlepszy 
+standard leczenia bez glukarpidazy. 
+Biorąc pod uwagę wnioskowane wskazanie, wytyczne praktyki klinicznej, obecną praktykę kliniczną 
+i terapie refundowane w Polsce, jasno wynika, że analiza kliniczna oraz analiza ekonomiczna i wpływu 
+na budżet muszą uwzględniać porównanie glukarpidazy „on top”, czyli z BSC w porównaniu do BSC, 
+opartym na farmakoterapii i metodach mechanicznych refundowanych w Polsce.  
+Voraxaze® (glukarpidaza) 
+w zmniejszaniu toksycznych stężeń metotreksatu w osoczu u dorosłych i dzieci (w wieku 28 dni 
+i starszych) z opóźnioną eliminacją metotreksatu lub zagrożonych toksycznością metotreksatu 
+ 
+ 
+7 
+ 
+Efekty zdrowotne 
+Punkty końcowe brane pod uwagę w niniejszej analizie:  
++ Redukcja stężenia MTX w osoczu i czas eliminacji MTX, w tym procentowa redukcja stężenia 
+MTX i szybkość usuwania MTX – podwyższony poziom MTX jest jednym z najważniejszych 
+parametrów pozwalającymi na identyfikację nefrotoksyczności wywołanej przez HDMTX 
+w ciągu pierwszych 24-48 godzin po infuzji HDMTX. Zmniejszenie stężenia MTX w osoczu 
+po podaniu glukarpidazy w porównaniu do wartości wyjściowej poziomu MTX mierzonej 
+przed podaniem ocenianego leku stanowi więc bezpośredni wskaźnik skuteczności 
+glukarpidazy w leczeniu pacjentów z opóźnioną eliminacją metotreksatu lub zagrożonych jego 
+toksycznym działaniem. 
++ Klinicznie istotna redukcja (CIR) stężenia MTX w osoczu, w tym odsetek pacjentów z CIR – 
+zdefiniowana jako osiągnięcie stężenia MTX w osoczu we wszystkich próbkach pobranych 
+po pierwszej dawce glukarpidazy ≤1 μmol/L, pozwala na ocenę skuteczności leczenia 
+w zakresie redukcji stężenia MTX do bezpiecznych poziomów.  
++ Ponowny wzrost stężenia (rebound) MTX, w tym odsetek pacjentów z ponownym wzrostem 
+stężenia MTX – wystąpienie ponownego wzrostu stężenia MTX, tj. zjawiska odbicia 
+(ang. rebound) w wyniku wyrównania stężeń między przestrzenią wewnątrz- 
+i zewnątrzkomórkową pozwala ocenić konieczności optymalizacji terapii glukarpidazą poprzez 
+dodatkowe podanie glukarpidazy, aby zapobiec ponownemu wzrostowi stężenia MTX. 
++ Kontynuacja leczenia HDMTX, w tym odsetek pacjentów kontynuujących schemat HDMTX 
+po epizodzie toksyczności oraz czas do wznowienia leczenia HDMTX –  kontynuacja leczenia 
+HDMTX po epizodzie toksyczności jest kluczowa dla możliwości dalszego leczenia 
+przeciwnowotworowego. Pacjenci, którzy mogą kontynuować leczenie, mają większe szanse 
+na skuteczne zwalczanie nowotworu. 
++ Poprawa funkcji nerek, w tym spadek stężenia kreatyniny w surowicy i wzrost szacunkowego 
+eGFR oraz szybkość i czas odzyskania funkcji nerek – podwyższony poziom kreatyniny jest 
+jednym z najważniejszych parametrów pozwalającymi na identyfikację nefrotoksyczności 
+wywołanej przez HDMTX w ciągu pierwszych 24-48 godzin po infuzji HDMTX. 
+Zmniejszenie stężenia kreatyniny po podaniu glukarpidazy w porównaniu do wartości 
+wyjściowej mierzonej przed podaniem ocenianego leku bądź wzrost eGFR po podaniu 
+glukarpidazy stanowią więc bezpośrednie wskaźniki skuteczności glukarpidazy w leczeniu 
+pacjentów z opóźnioną eliminacją metotreksatu lub zagrożonych jego toksycznym działaniem. 
++ Wpływ na przebieg i długość hospitalizacji, w tym długość pobytu w szpitalu (LOS) i pobytu 
+na oddziale intensywnej terapii (ICU) – skuteczne obniżenie toksycznych poziomów 
+metotreksatu w osoczu przez glukarpidazę może prowadzić również do skrócenia czasu 
+hospitalizacji. Szybsze usunięcie metotreksatu w wyniku działania glukarpidazy zmniejsza tym 
+samym ryzyko poważnych powikłań, takich jak uszkodzenie nerek, co może ograniczyć 
+potrzebę intensywnego monitorowania i leczenia oraz przyspieszyć wypisanie pacjenta 
+ze szpitala. Długość hospitalizacji należy w tym przypadku uznać jako wskaźnik wystąpienia 
+istotnych klinicznie powikłań terapii wysokimi dawkami MTX.  
++ Śmiertelność, w tym śmiertelność z jakiejkolwiek przyczyny i związana z toksycznością MTX – 
+istotny klinicznie punk końcowy, z uwagi na rokowanie pacjentów z opóźnioną eliminacją 
+metotreksatu, która może skutkować ciężką, a niekiedy śmiertelną toksycznością 
+ogólnoustrojową. 
+Voraxaze® (glukarpidaza) 
+w zmniejszaniu toksycznych stężeń metotreksatu w osoczu u dorosłych i dzieci (w wieku 28 dni 
+i starszych) z opóźnioną eliminacją metotreksatu lub zagrożonych toksycznością metotreksatu 
+ 
+ 
+8 
+ 
+Bezpieczeństwo: 
++ Częstość i nasilenie zdarzeń / działań niepożądanych związanych z leczeniem glukarpidazą – 
+punkt końcowy pozwalający na ocenę ryzyka związanego z terapią. 
+Typy badań włączane do analizy klinicznej 
+Przedmiotem wyszukiwania były dowody naukowe najwyższej jakości, których metodyka umożliwia 
+uzyskanie najbardziej wiarygodnych danych w zakresie efektywności eksperymentalnej ocenianej 
+interwencji, jednocześnie uwzględniających ocenę we wskazanych punktach końcowych. 
+Voraxaze® (glukarpidaza) 
+w zmniejszaniu toksycznych stężeń metotreksatu w osoczu u dorosłych i dzieci (w wieku 28 dni 
+i starszych) z opóźnioną eliminacją metotreksatu lub zagrożonych toksycznością metotreksatu 
+ 
+ 
+9 
+ 
+1. Cel analizy 
+Celem analizy problemu decyzyjnego (APD, ang.: scoping) jest określenie  schematu PICOS (populacja, 
+interwencja, komparator, oceniane efekty zdrowotne, metodyka badań), zaprezentowanie obecnych 
+aktualnych wytycznych postępowania (practice guidelines) zaleceń polskich i międzynarodowych 
+stowarzyszeń dotyczących praktyki medycznej oraz przedstawienie kierunków analitycznych 
+oraz zakresu analizy klinicznej, ekonomicznej oraz wpływu na system ochrony zdrowia, związanych 
+z oceną zasadności finansowania produktu leczniczego Voraxaze (glukarpidaza). 
+APD i dalsze analizy dotyczą stosowania glukarpidazy „on top” z najlepszym standardem opieki (BSC, 
+best standard care) w porównaniu z samym BSC (bez glukarpidazy) u pacjentów dorosłych i dzieci (w 
+wieku 28 dni i starszych), u których zdiagnozowano opóźnioną eliminację metotreksatu (DME) pomimo 
+zastosowania BSC. 
+Voraxaze® (glukarpidaza) 
+w zmniejszaniu toksycznych stężeń metotreksatu w osoczu u dorosłych i dzieci (w wieku 28 dni 
+i starszych) z opóźnioną eliminacją metotreksatu lub zagrożonych toksycznością metotreksatu 
+ 
+ 
+10 
+ 
+2. Problem zdrowotny 
+2.1  Definicja populacji docelowej 
+Populację docelową stanowią dorośli i dzieci (w wieku od 28 dni) leczeni wysokimi dawkami 
+metotreksatu (HDMTX), u których zdiagnozowano opóźnioną eliminację metotreksatu (DME) pomimo 
+zastosowania standardowej terapii ratunkowej opartej na leukoworynie, stosowanej samodzielnie lub 
+w połączeniu z metodami mechanicznymi (hemodializa, dializa otrzewnowa, hemoperfuzja z węglem 
+aktywnym, przy jednoczesnym intensywnym nawodnieniu oraz alkalizacji moczu). Populację docelową 
+doprecyzowują szczegółowo kryteria włączenia do programu lekowego, w ramach którego ma być 
+dostępna wnioskowana technologia. 
+Populacja docelowa jest zgodna ze wskazaniem rejestracyjnym, opisanym w Charakterystyce Produktu 
+Leczniczego (ChPL) Voraxaze. 
+2.2  Etiologia i patogeneza 
+Opóźniona eliminacja metotreksatu (DME) wywołana przez metotreksat w dużych dawkach (HDMTX) 
+stanowi rzadkie, lecz potencjalnie zagrażające życiu powikłanie leczenia onkologicznego 
+z zastosowaniem wysokodawkowego metotreksatu. HDMTX jest lekiem cytotoksycznym stosowanym 
+w protokołach terapeutycznych wielu nowotworów zarówno u dorosłych, jak i u dzieci (najczęściej 
+stosowany w leczeniu następujących chorób: chłoniak nieziarniczy o utkaniu rozlanym, inne 
+i nieokreślone postacie chłoniaka nieziarniczego, ostra białaczka limfoblastyczna 
+oraz kostniakomięsak). Kluczowym czynnikiem prowadzącym do DME jest nefrotoksyczność 
+metotreksatu, manifestująca się jako ostre uszkodzenie nerek (AKI, ang. acute kidney injury), które 
+skutkuje zmniejszeniem przesączania kłębuszkowego (GFR) i upośledzeniem eliminacji leku [1] [2] [3] 
+[4]. 
+Mechanizm nefrotoksyczności HDMTX jest wieloczynnikowy. Podstawową rolę odgrywa nefropatia 
+krystaliczna wynikająca z wytrącania się metotreksatu i jego metabolitów w świetle kanalików 
+nerkowych, szczególnie przy niskim pH moczu i wysokim stężeniu leku. Prowadzi to do obturacji cewek, 
+uszkodzenia nabłonka kanalikowego oraz spadku GFR. Dodatkowo MTX wywiera bezpośrednie 
+działanie cytotoksyczne poprzez generowanie reaktywnych form tlenu (ROS) w obrębie cewek 
+nerkowych. W efekcie dochodzi do rozwoju AKI, które jest najczęściej nieoliguryczne i objawia się 
+wzrostem stężenia kreatyniny w surowicy [4] [5]. 
+Upośledzenie funkcji nerek prowadzi do zmniejszenia klirensu metotreksatu, który w warunkach 
+prawidłowych jest w 70-90% eliminowany drogą nerkową. W konsekwencji dochodzi do przedłużonej 
+ekspozycji na wysokie stężenia MTX w osoczu, czyli DME. Powstaje wówczas błędne koło: pogorszenie 
+funkcji nerek nasila retencję MTX, a utrzymujące się wysokie stężenia leku dodatkowo uszkadzają nerki 
+i nasilają toksyczność ogólnoustrojową [4] [6] [7].  
+Toksyczność metotreksatu ma charakter zarówno nerkowy, jak i ogólnoustrojowy. Nefrotoksyczność 
+(AKI) stanowi kluczowy element patofizjologii DME, natomiast działania ogólnoustrojowe wynikają 
+głównie z hamowania reduktazy dihydrofolianowej (DHFR), co prowadzi do zaburzenia syntezy DNA 
+i metabolizmu komórkowego. W warunkach przedłużonej ekspozycji na MTX mogą wystąpić ciężkie 
+powikłania, takie jak mielosupresja, zapalenie błon śluzowych, hepatotoksyczność, neurotoksyczność 
+oraz w ciężkich przypadkach niewydolność wielonarządowa [4] [7] [8]. 
+Voraxaze® (glukarpidaza) 
+w zmniejszaniu toksycznych stężeń metotreksatu w osoczu u dorosłych i dzieci (w wieku 28 dni 
+i starszych) z opóźnioną eliminacją metotreksatu lub zagrożonych toksycznością metotreksatu 
+ 
+ 
+11 
+ 
+Rozpoznanie DME opiera się przede wszystkim na monitorowaniu stężeń MTX w osoczu w określonych 
+punktach czasowych po podaniu leku, zgodnie z protokołem terapeutycznym. Wzrost stężenia 
+kreatyniny może wskazywać na rozwijające się AKI, jednak jest markerem opóźnionym (wzrost może 
+znacząco opóźniać się względem początku uszkodzenia nerek) i o ograniczonej czułości, dlatego nie 
+powinien być stosowany jako jedyne kryterium diagnostyczne. Istotna jest również duża zmienność 
+międzyosobnicza w zakresie farmakokinetyki MTX, co uzasadnia konieczność indywidualnego 
+monitorowania stężeń leku. Z tego względu, stężenie MTX w surowicy jest monitorowane 
+w określonych odstępach czasu (np. po 12, 24, 42, 48, 60, 72 i 96 godzinach), zależnie od protokołu 
+terapeutycznego. Stężenia MTX przekraczające 2 odchylenia standardowe względem oczekiwanej 
+krzywej eliminacji uznaje się za wskazujące na opóźnioną eliminację i zwiększone ryzyko toksyczności 
+ogólnoustrojowej. Większość ośrodków monitoruje stężenie MTX w osoczu do momentu jego spadku 
+do poziomu ≤0,1-0,2 µmol/L [7] [9] [10]. 
+Choć AKI indukowane HDMTX jest zwykle odwracalne, a funkcja nerek u większości pacjentów powraca 
+do wartości wyjściowych, proces ten może trwać kilka tygodni, a potencjalne długoterminowe 
+konsekwencje, takie jak rozwój przewlekłej choroby nerek, nie zostały w pełni poznane [4]. 
+Poniżej na rysunku przedstawiono schemat mechanizmów toksyczności MTX, uwzględniający 
+toksyczność wewnątrzkomórkową oraz nefrotoksyczność indukowaną HDMTX, prowadzącą do AKI, 
+opóźnionej eliminacji MTX i wtórnego nasilenia toksyczności ogólnoustrojowej [11]. 
+ 
+ 
+  1             
+      
+ 

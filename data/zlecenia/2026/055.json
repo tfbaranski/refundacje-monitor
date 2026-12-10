@@ -1,0 +1,99 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9559-55-2026-zlc",
+ "pola": {
+  "produkt": "Anzupgo, delgocitinib, krem, 20 mg/g, 1 tuba 15 g., GTIN: 05909991584474",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.277.2026.5.ZLE; 03.04.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "27.07.2026r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 55/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/055/AW/55_OTOW.4130.6.2026_Anzupgo_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "ebb150d30a1c3ae9db78e9b8d96dc4f603fa7726e2d123648f223b64f0be2b5d",
+   "rozmiar": 15211187
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 55/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/055/AW/55_OTOW.4130.6.2026_Anzupgo_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "a056d7570b825619fb9095dac0ebfc6b4a99a14fb03a7e8a0ea2e7febb2df513",
+   "rozmiar": 28135844
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 55/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/055/AW/55_OTOW.4130.6.2026_Anzupgo_CUA.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "9e24bd901a1f79375e25061673816c600d2598f9bf3af1d85f7dcdb017751964",
+   "rozmiar": 11194484
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 55/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/055/AW/55_OTOW.4130.6.2026_Anzupgo_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "d51f64672ad76dd41b2b0cf396abb5389af8dd09b20d7f2f6661149fd78e78e3",
+   "rozmiar": 6986849
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 55/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/055/AW/55_OTOW.4130.6.2026_Anzupgo_Uzupelnienia.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "382c5d83f7c93e4a5cf7f3c92f8ca343261fd261e4a10b3a9cb7ea28b3245569",
+   "rozmiar": 14267342
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 55/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/055/AWA/055_OTOW.4130.6.2026_Anzupgo_AWA_BIP%20v2_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "bf16ad0e5d61ebb184c1efd002d631d87f11fdafb1cb450fe4e1286b7dd6175d",
+   "rozmiar": 1459128,
+   "tekst": "teksty/aotmit/2026/055/AWA_bf16ad0e5d.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 55/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/055/UW/055%20formularz%20uwag%20OTOW.4130.6.2026%20Anzupgo.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "26bb18ff7dcc926a50c7937413d95e972bac08372dd36b866ba3e328aa9189c1",
+   "rozmiar": 45267
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 107/2026 do zlecenia: 55/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/055/SRP/260728.216.107%20Anzupgo%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "439154f7138364585bfc75649066d62944c359aedf37c59f5ae3220f70b1dbf3",
+   "rozmiar": 515078,
+   "tekst": "teksty/aotmit/2026/055/SRP_439154f713.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 113/2026 do zlecenia MZ nr 55/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/055/REK/Rekomendacja%20113_2026%20Anzupgo%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "2da5ef3555731b0fa5f774f07dde072cb683974152d1072dd997acea9c6cd490",
+   "rozmiar": 662655,
+   "tekst": "teksty/aotmit/2026/055/REK_2da5ef3555.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-04-07 15:51:38",
+ "poprawiono": "2026-08-07 15:25:49",
+ "data_wplyniecia": "2026-04-03",
+ "nr": "55/2026",
+ "lp": 55,
+ "rok": 2026,
+ "produkt_lista": "Anzupgo, delgocitinib, krem, 20 mg/g, 1 tuba 15 g., GTIN: 05909991584474",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

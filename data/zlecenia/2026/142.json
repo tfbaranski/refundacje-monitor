@@ -1,0 +1,100 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9754-142-2026-zlc",
+ "pola": {
+  "produkt": "PKU GMPro Delight Berry, Dieta eliminacyjna w fenyloketonurii, proszek, 15 g białka, 30 saszetek po 30g, GTIN: 4016922002530; PKU GMPro Delight Berry, Dieta eliminacyjna w fenyloketonurii, proszek, 20 g białka, 30 saszetek po 40g, GTIN: 4008976440536; PKU GMPro Delight Tropical, Dieta eliminacyjna w fenyloketonurii, proszek, 15 g białka, 30 saszetek po 30g, GTIN: 4016922002523; PKU GMPro Delight Tropical, Dieta eliminacyjna w fenyloketonurii, proszek, 20 g białka, 30 saszetek po 40g, GTIN: 4008976440512",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.914.2026.2.DGO PLR.4500.915.2026.2.DGO PLR.4500.916.2026.2.DGO PLR.4500.917.2026.2.DGO; 29.07.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "03.09.2026r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 142/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/142/AW/142_AW_PKU_GMPro_Delight_OTLI.4130.2.2026_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "cddfa287cc40f1726c3bcd54bde77d9108540d4579dc459b220afa6db96cc3f8",
+   "rozmiar": 6934274,
+   "tekst": "teksty/aotmit/2026/142/AW_cddfa287cc.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 142/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/142/AW/142_AW_PKU_GMPro_Delight_OTLI.4130.2.2026_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "afcd4885dae12ac5281308f91720e8c414e247daff9c6471a2b39df40b2b606e",
+   "rozmiar": 12525378
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 142/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/142/AW/142_AW_PKU_GMPro_Delight_OTLI.4130.2.2026_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "04fc77f88240f066acf6ae357aff15829515629d043f7c09675aaeda724409d4",
+   "rozmiar": 5376969
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 142/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/142/AW/142_AW_PKU_GMPro_Delight_OTLI.4130.2.2026_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "e749f70ed6756f59637d3504d6c8442773038a0525cf4361ab1e344e79c66f82",
+   "rozmiar": 7251381
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 142/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/142/AW/142_AW_PKU_GMPro_Delight_OTLI.4130.2.2026_odpowiedz_wym_min.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "e5b1669ea3918d21d4f796e9ca9bf90368d0ea570343407f19091bf8af9aa115",
+   "rozmiar": 250212
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 142/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/142/AWA/142_AWA_PKU_GMPro_Delight_OTLI.4130.2.2026_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "63134a9f72290a762015aa556fb5a50414ca18969492e563547ec0ad1f2d4ffa",
+   "rozmiar": 707901,
+   "tekst": "teksty/aotmit/2026/142/AWA_63134a9f72.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 142/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/142/UW/142_UW_FORM_OTLI.4130.2.2026_PKU_GMPro_Delight.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "aed0e06d30f693cd4740d04787f677f2334ca77db72b10081a7f75127fa99a3a",
+   "rozmiar": 42666
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 130/2026 do zlecenia: 142/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/142/SRP/260907.258.130%20PKU%20GMPro%20DelightBerry,%20Delight%20Tropical%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "cb89aba2217a99eef0f8237675aabd2ee931229a83c6d5568d03593f644f7b41",
+   "rozmiar": 535849,
+   "tekst": "teksty/aotmit/2026/142/SRP_cb89aba221.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 136/2026 do zlecenia MZ nr 142/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/142/REK/Rekomendacja%20136_2026%20PKU%20GMPro%20Delight%20publikacja_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "ce7e1c424785bd40acc6b1d40a7e666b9c05872b380b50ecff21ed8be1438d3b",
+   "rozmiar": 649144,
+   "tekst": "teksty/aotmit/2026/142/REK_ce7e1c4247.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-07-15 14:09:50",
+ "poprawiono": "2026-09-17 15:28:28",
+ "data_wplyniecia": "2026-07-29",
+ "nr": "142/2026",
+ "lp": 142,
+ "rok": 2026,
+ "produkt_lista": "PKU GMPro Delight Berry, Dieta eliminacyjna w fenyloketonurii, proszek, 15 g białka, 30 saszetek po 30g, GTIN: 4016922002530; PKU GMPro Delight Berry, Dieta eliminacyjna w fenyloketonurii, proszek, 20 g białka, 30 saszetek po 40g, GTIN: 4008976440536; PKU GMPro Delight Tropical, Dieta eliminacyjna w fenyloketonurii, proszek, 15 g białka, 30 saszetek po 30g, GTIN: 4016922002523; PKU GMPro Delight Tropical, Dieta eliminacyjna w fenyloketonurii, proszek, 20 g białka, 30 saszetek po 40g, GTIN: 4008976440512",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

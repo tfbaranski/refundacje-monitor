@@ -1,0 +1,103 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9617-80-2026-zlc",
+ "pola": {
+  "produkt": "Prolutex, Progesteronum, Roztwór do wstrzykiwań w ampułko-strzykawce, 25 mg, 7 amp.-strzyk., GTIN: 08053689862294",
+  "wskazanie": "wynikające ze żłożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.611.2026.4.WMO; 30.04.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji, stanowiska Rady Przejrzystości, rekomendacji Prezesa",
+  "termin_uwag": "14.08.2026r. OTAP.4130.7.2026 Marcin Pieklak Wskazano na błąd edytorski dotyczący dostępności oraz refundacji leku w państwach członkowskich UE/EFTA. W AWA powinna znaleźć się informacja, że lek Prolutex dostępny jest w XXXXXXXXXXXXXXXXX oraz refundowany w XXXXXX. W związku z tym liczba krajów w jakiej jest on refundowany wynosi X. Uwaga nie wpływa na wnioskowanie z AWA. Robert Spaczyński Uwaga 1 Wskazano, iż dydrogesteron nie stanowi komparatora dla leku Prolutex, ponieważ jest on leczeniem komplementarnym, natomiast odsetek klinicystów stosujących dydrogesteron w monoterapii jest niewielki. Uwaga 2 Ponownie wskazano, iż dydrogesteron nie jest komparatorem oraz podkreślono, iż prawdopodobnie nie będzie przepływu pacjentek pomiędzy interwencjami. Uwaga 3 Podkreślono, iż zapłodnieniu pozaustrojowym, coraz częściej stosuje się indywidualizację leczenia w oparciu o stężenie progesteronu w surowicy. Podkreślono, iż dołączenie progesteronu podskórnego pomaga uzyskać stężenia progesteronu dla poziomu docelowego. Uwagi nie wpływają na wnioskowanie z AWA. Witold Wrona Wskazano, iż dydrogesteron nie jest komparatorem, ze względu na potencjalnie niewielkie przejęcie udziałów rynku przez progesteron podawany podskórnie. Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 80/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/080/AW/080_AW_OTAP.4130.7_Prolutex_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "6fe048478630cebdec2eef392baa1e3597c1a3168eab0d1670e88d50a2804a06",
+   "rozmiar": 7820869
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 80/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/080/AW/080_AW_OTAP.4130.7_Prolutex_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "c177ecbfbe06521ba794a30c62fc2da53d73d5fe0cc1e9d0ea9235ab49e06913",
+   "rozmiar": 17619850
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 80/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/080/AW/080_AW_OTAP.4130.7_Prolutex_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "67882f0a43e858f6bfbb88b502f2fc07fd59623bc10e373b9c24cc373aed12c7",
+   "rozmiar": 5945911
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 80/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/080/AW/080_AW_OTAP.4130.7_Prolutex_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "88e768255cf4e5ab882faebccf622e7b5ea8dd7766046c45bca92d3f47fe6df1",
+   "rozmiar": 5537423
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 80/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/080/AW/080_AW_OTAP.4130.7_Prolutex_ODP.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "f0a9ec4e8edad4eadf21c33cde3be1cc5a6d8ce80a734551542eb787bcc7248a",
+   "rozmiar": 762645
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 80/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/080/AWA/080_OTAP.4130.7.2026%20Prolutex_BIP_dodatkowe_zaczernienia_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "f3025df346491d36fb0a93e07569953faa7dd422c6bed66efd87653f09e4aee7",
+   "rozmiar": 632082,
+   "tekst": "teksty/aotmit/2026/080/AWA_f3025df346.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 80/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/080/UW/080_UW_FORM_OTAP.4130.7.2026_Prolutex.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "90894abc657e5b288732b32651d5655adfeb5cb34c9f7a7cffde55eb055dad90",
+   "rozmiar": 40699
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 117/2026 do zlecenia: 80/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/080/SRP/260817.233.117%20Prolutex%20artykuł%2035%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "37a7212f2b3855ef26933cac8e47ad3cca28a71454d63a4c566d321104835252",
+   "rozmiar": 535648,
+   "tekst": "teksty/aotmit/2026/080/SRP_37a7212f2b.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacji nr 123/2026 do zlecenia MZ nr 80/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/080/REK/2026%2008%2021%20Rekomendacja%20123_2026%20Prolutex%20Publikacja_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "5dc608c767c2e2636c134218d87730002341bd9d06b0043c1e8b6d687c78586a",
+   "rozmiar": 635625,
+   "tekst": "teksty/aotmit/2026/080/REK_5dc608c767.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "Marcin Pieklak",
+  "Robert Spaczyński",
+  "Witold Wrona"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Prolutex (progesteronum) we wskazaniu: we wszystkich zarejestrowanych wskazaniach na dzień wydania decyzji",
+ "awa_nr": "OTAP.4130.7.2026",
+ "utworzono": "2026-05-25 16:03:25",
+ "poprawiono": "2026-08-25 11:36:35",
+ "data_wplyniecia": "2026-04-30",
+ "nr": "80/2026",
+ "lp": 80,
+ "rok": 2026,
+ "produkt_lista": "Prolutex, Progesteronum, Roztwór do wstrzykiwań w ampułko-strzykawce, 25 mg, 7 amp.-strzyk., GTIN: 08053689862294",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

@@ -1,0 +1,110 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9706-119-2026-zlc",
+ "pola": {
+  "produkt": "Aspaveli, Pegcetacoplanum, Roztwór do infuzji, 54 mg/ml, 1 fiol., GTIN: 07350031443950, Aspaveli, Pegcetacoplanum, Roztwór do infuzji, 54 mg/ml, 8 fiol., GTIN: 07350031443967",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.285.2026.16.ZLE PLR.4500.286.2026.14.ZLE; 29.06.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "03.09.2026r. BIP – 119/2026, analiza nr OTAP.4131.8.2026 Sara Scheller-Kabicz Swedish Orphan Biovitrum Polska sp. z o. o. Uwaga 1: Wyjaśnienie pozornej niespójności pomiędzy wynikami uzyskanymi w RCT VALIANT dla populacji ITT i wskazanymi w rekomendacji G-Ba, w której przedstawiono dane dla odrębnie analizowanych populacji. Analitycy Agencji przyjmują przedstawione wyjaśnienia. Uwaga 2: Dotyczy uwzględnienia przez wnioskodawcę niepewności związanych z brakiem długoterminowych wyników dla pegcetakoplanu w populacji docelowej. Analitycy Agencji przyjmują uwagę wnioskodawcy – w AWA nie zawarto stwierdzenia o braku dowodów na skuteczność kliniczną pegcetakoplanu oraz odniesiono się do dostępnych danych wskazanych w dostarczonych analizach. Uwaga 3: Dotyczy możliwości niewłaściwej interpretacji przytaczanego stanowiska NICE wynikającej z niedostatecznie jasnego wskazania na wstępny charakter dokumentu. Analitycy Agencji przyjmują uwagę, podkreślając jednocześnie, że informacje o wykorzystaniu wstępnej wersji dokumentu oraz o planowanej dacie wersji obowiązującej znajdują się przed nagłówkiem „Rekomendacja negatywna”. Analitycy wskazali w omawianym fragmencie AWA, iż dostępne dane wskazują na przewagę pegcetakoplanu nad placebo. Negatywny charakter wstępnej rekomendacji NICE nie wynika ze stwierdzenia nieskuteczności leku, a z zastrzeżeń dot. efektywności kosztowej terapii. Uwaga 4: Dotyczy dostosowania modelu ekonomicznego do warunków polskiej praktyki klinicznej oraz źródeł informacji uwzględnionych w obliczeniach własnych Agencji. Analitycy Agencji przyjmują wyjaśnienia wnioskodawcy, podtrzymują jednak swoje stanowisko w zakresie dostosowania charakterystyki populacyjnej. Uwaga 5: Dotyczy znikomego wpływu przyjętych przez Agencję założeń na wyniki analizy ekonomicznej. Analitycy Agencji przyjmują stanowisko wnioskodawcy – w AWA wskazano, że uzyskane różnice były zaniedbywalne; znikomy wpływ zmian wynika z braku ingerencji w strukturę modelu, która nie wzbudziła zastrzeżeń Agencji. Uwaga 6: Dotyczy efektów zdrowotnych stanów uwzględnionych w modelu ekonomicznym. Analitycy Agencji podtrzymują stanowisko przedstawione w AWA. Uwaga 7: Wyjaśnienie dotyczące dwóch wariantów graficznego przedstawienia struktury modelu ekonomicznego jako obrazujących ten sam mechanizm na różnych poziomach szczegółowości. Analitycy Agencji przyjmują wyjaśnienia wnioskodawcy. Uwaga 8: Dotyczy uzyskiwania skumulowanych ujemnych wydatków... Analitycy Agencji podtrzymują stanowisko. Uwagi nie wpływają na wnioskowanie z AWA. Uwaga 9: Dotyczy implementacji proponowanego RSS w modelu ekonomicznym. Analitycy Agencji przyjmują wyjaśnienia wnioskodawcy i równocześnie podtrzymują stanowisko przedstawione w AWA – informacji zawartych w uwagach wnioskodawcy nie przedstawiono w analizie ekonomicznej. Uwaga 10: Dotyczy oszczędności świadczeniobiorcy wynikających z zastosowania RSS w modelu ekonomicznym. Analitycy Agencji podtrzymują zaprezentowane w AWA stanowisko. Uwaga 11: Dotyczy konserwatywnego przyjęcia przez wnioskodawcę w analizie ekonomicznej średniego kosztu fiolki pochodzącej z opakowania jednostkowego. Analitycy Agencji przyjmują wyjaśnienie wnioskodawcy; w obliczeniach własnych nie zmieniano powyższego parametru. Uwagi ostatecznie nie wpływają na wnioskowanie w AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 119/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/119/AW/119_AW_APD_Aspaveli%20C3G%20zaczernione.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "d7d17f931abe22e2ed60acd76666a5acab8fb301fcb11a3aefbdf4f962583684",
+   "rozmiar": 1198566,
+   "tekst": "teksty/aotmit/2026/119/AW_d7d17f931a.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 119/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/119/AW/119_AW_AKL_Aspaveli%20C3G%20zaczernione.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "81b591987b175afa1006cb0e2dff769dac3861a23f84169b7c75be0864260dce",
+   "rozmiar": 2646930
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 119/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/119/AW/119_AW_AE_Aspaveli%20C3G%20zaczernione.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "2c75042bcb4decece6c0fb47485d8ca46afef82ba059f3103739ac646a6c84ca",
+   "rozmiar": 1703373
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 119/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/119/AW/119_AW_BIA_Aspaveli%20C3G%20zaczernione.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "feff59bc353b76e44c49f75d5e8aa8789cd7b75d0a21d29aea95914af05a907d",
+   "rozmiar": 1130062
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 119/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/119/AW/119_AW_Odpowiedzi%20na%20minimalne_Aspaveli%20%20zaczernione.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "439c6aed20adb1d11c4e103bb331337fe85001bf33d7a6969f7529f25ff69348",
+   "rozmiar": 389311
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie danych klinicznych do zlecenia 119/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/119/AW/119_AW_Uzupełnienie%20danych%20klinicznych%20Aspaveli%20zaczernione.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "280208b83a21bbf0db08a833d6ad69d0d0f9e2a492dc7b4c145dbbe4115e19e0",
+   "rozmiar": 706246
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 119/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/119/AWA/119_AWA%20Aspaveli%20BIP%20do%20zabezpieczenia_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "ae6d0c40e5986187c568c4208198ff59fdab31393ea43dc170e1c70e01c6fbac",
+   "rozmiar": 1300300,
+   "tekst": "teksty/aotmit/2026/119/AWA_ae6d0c40e5.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 119/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/119/UW/119_UW_FORM_OTAP.4131.8.2026_Aspaveli.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "bf3f14f2a5093aa984ecab2b4b35a2e4730a1002048f53cd90cd0e0e8684562a",
+   "rozmiar": 46861
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 131/2026 do zlecenia: 119/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/119/SRP/260907.259.131%20Aspaveli%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "8ff1100da4b4dfaea0f6d21ffaae5a7574ddceb77d353e4a0ab19e1e8fb27fef",
+   "rozmiar": 581282,
+   "tekst": "teksty/aotmit/2026/119/SRP_8ff1100da4.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 137/2026 do zlecenia 119/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/119/REK/Rekomendacja%20137_2026%20Aspaveli%20Biuletyn_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "43f5ef3476b6790648fe80293d8bfcbbc83a391f3f480acb3eceb0281536c34a",
+   "rozmiar": 637521,
+   "tekst": "teksty/aotmit/2026/119/REK_43f5ef3476.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "Sara Scheller-Kabicz Swedish Orphan Biovitrum Polska sp. z o. o."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Aspaveli (pegcetakoplan) w ramach nowego programu lekowego „Leczenie pacjentów z glomerulopatią C3 lub pierwotnym błoniasto-rozplemowym kłębuszkowym zapaleniem nerek związanym z dysregulacją (ICD-10: N03.5, N05.5)”.",
+ "awa_nr": "BIP – 119/2026, analiza nr OTAP.4131.8.2026",
+ "utworzono": "2026-07-03 00:15:46",
+ "poprawiono": "2026-09-14 15:22:39",
+ "data_wplyniecia": "2026-06-29",
+ "nr": "119/2026",
+ "lp": 119,
+ "rok": 2026,
+ "produkt_lista": "Aspaveli, Pegcetacoplanum, Roztwór do infuzji, 54 mg/ml, 1 fiol., GTIN: 07350031443950, Aspaveli, Pegcetacoplanum, Roztwór do infuzji, 54 mg/ml, 8 fiol., GTIN: 07350031443967",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

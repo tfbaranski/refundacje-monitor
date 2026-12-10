@@ -1,0 +1,50 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9583-65-2026-zlc",
+ "pola": {
+  "produkt": "Ogsiveo, nirogacestat, tabletka",
+  "wskazanie": "w leczeniu pacjentów pediatrycznych z postępującymi guzami desmoidalnymi opornymi na leczenie innych linii i niekwalifikującymi się do leczenia operacyjnego",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.776.2026.2.AD; 20.04.2026",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/065/RPT/DWOK.414.2.2026_Ogsiveo%20v%201.0.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "db42feccbe4d570b12dc419d2fcd231b07b6136e5c5e1ed0de46708afb16afed",
+   "rozmiar": 847256,
+   "tekst": "teksty/aotmit/2026/065/RPT_db42feccbe.txt"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 74/2026 do zlecenia: 65/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/065/SRP/260601.161.74%20Ogsiveo%20artykuł%2039_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "78e491eff348c5712feaba7fce27e0af4ecd5d967e246f3a58d4875764275722",
+   "rozmiar": 373683,
+   "tekst": "teksty/aotmit/2026/065/SRP_78e491eff3.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 79/2026 do zlecenia 65/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/065/REK/2026%2006%2010%20Rekomendacja%2079_2026%20Ogsiveo%20Biuletyn.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "d9a4343afc8b1d6a49c8d63254be1437f158a41f1adf53a4e19df92864d2f368",
+   "rozmiar": 469055,
+   "tekst": "teksty/aotmit/2026/065/REK_d9a4343afc.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-04-30 08:05:15",
+ "poprawiono": "2026-06-11 13:08:05",
+ "data_wplyniecia": "2026-04-20",
+ "nr": "65/2026",
+ "lp": 65,
+ "rok": 2026,
+ "produkt_lista": "Ogsiveo, nirogacestat, tabletka",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

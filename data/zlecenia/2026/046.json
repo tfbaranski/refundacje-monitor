@@ -1,0 +1,99 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9533-46-2026-zlc",
+ "pola": {
+  "produkt": "Kimmtrak, Tebentafuspum, koncentrat do sporządzania roztworu do infuzji, 100 mcg/0,5 ml, 1 fiol., GTIN: 05056416800036",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.317.2026.2.EBI; 10.03.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "30.04.2026r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 46/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/046/AW/46_AW_OTLI.4131.2.2026_Kimmtrak_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "a7961ad263b0da4508a026c27e5106a3ec84ee4fbd3ab619953e8690e160e580",
+   "rozmiar": 19252193
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 46/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/046/AW/46_AW_OTLI.4131.2.2026_Kimmtrak_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "e63139e686c548ea6c50f8ad779790d8667d45c1f1f9dcf4980f19d72c13a980",
+   "rozmiar": 28212913
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna 46/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/046/AW/46_AW_OTLI.4131.2.2026_Kimmtrak_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "a736f93fcd85c6cac59f17a99e569db0990ab57b3055fd38c17e9c2e88d8ec0b",
+   "rozmiar": 17434472
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 46/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/046/AW/46_AW_OTLI.4131.2.2026_Kimmtrak_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "12b5692691131a9149aa863ade63fea902f0847d9b94657d4ba83988ebe416bc",
+   "rozmiar": 13341808
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 46/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/046/AW/46_AW_OTLI.4131.2.2026_Kimmtrak_odp_wym_min.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "3715383592dcaf28d7275a5d9663889c24901e1302ad9935b05bfdeca48caeee",
+   "rozmiar": 3802587
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 46/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/046/AWA/46_OTLI.4131.2.2026_Kimmtrak_AWA_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "c25c82479955028fbb146b549b373d1463bb2fea8dae0ff01107c1e943fc124d",
+   "rozmiar": 1033321,
+   "tekst": "teksty/aotmit/2026/046/AWA_c25c824799.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 46/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/046/UW/46_UW_FORM_OTLI.4131.2.2026_Kimmtrak.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "e27d6cb60db6e021844e745ce9b44bd3043ce07b41c8e6ac729fd430b09360e2",
+   "rozmiar": 41462
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 59/2026 do zlecenia: 46/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/046/SRP/260504.135.59%20Kimmtrak%20artykuł%2035%20zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "b8f892f164a6022c52d57750daef2fe570f6a1dc301a78c8c0000cd354afc202",
+   "rozmiar": 365535,
+   "tekst": "teksty/aotmit/2026/046/SRP_b8f892f164.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 64/2026 do zlecenia 46/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/046/REK/2026%2005%2007%20Rekomendacja%2064_2026%20Kimmtrak%20%20Publikacja_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "dd5838148fee86074f123a8f0faaa3b56fad1a74f655f7b90981033174f9641f",
+   "rozmiar": 416139,
+   "tekst": "teksty/aotmit/2026/046/REK_dd5838148f.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-04-01 08:58:00",
+ "poprawiono": "2026-05-11 14:51:04",
+ "data_wplyniecia": "2026-03-10",
+ "nr": "46/2026",
+ "lp": 46,
+ "rok": 2026,
+ "produkt_lista": "Kimmtrak, Tebentafuspum, koncentrat do sporządzania roztworu do infuzji, 100 mcg/0,5 ml, 1 fiol., GTIN: 05056416800036",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

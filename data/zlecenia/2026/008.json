@@ -1,0 +1,97 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9425-8-2026-zlc",
+ "pola": {
+  "produkt": "Efluelda, Trójwalentna szczepionka przeciw grypie (rozszczepiony wirion), inaktywowana, Zawiesina do wstrzykiwań w ampułko-strzykawce, 60 mcg HA/szczep, 1 dawka (0,5 ml), 1 amp.-strzyk., GTIN: 05909991560225",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2122.2025.4.RBO; 09.01.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "16.04.2026r. 16.04.2026r. OTOW.4130.4.2026 Ernest Kuchar Uwaga ogólna dotycząca zasadności refundacji szczepionki trójwalentnej Efluelda. W uwadze wskazano, iż zasadność refundacji technologii TIV-HD wynika bezpośrednio z wytycznych WHO i EMA, wskazujących na brak krążenia linii B/Yamagata od marca 2020 r., a powrót do szczepionek trójwalentnych eliminuje zbędne obciążenie antygenowe pacjentów geriatrycznych, przy jednoczesnym zachowaniu pełnej skuteczności klinicznej. Dodatkowo podkreślono, że wiek 60+ stanowi samodzielny, najważniejszy czynnik ryzyka ciężkiej grypy oraz hospitalizacji i zgonu z jej powodu, a starzenie się układu odporności (Immunosenescencja) uzasadnia preferencję dla szczepionek o podwyższonej immunogenności w populacji docelowej, w tym szczepionek wysokodawkowych. Uwaga nie wpływa na wnioskowanie z AWA. Pozostałe uwagi pozostawiono bez rozparzenia, ze względu na to, że odnoszą się do treści analiz wnioskodawcy przedstawionych w AWA. Artur Mamcarz Uwaga ogólna odnosząca się do znaczenia profilaktyki grypy wśród pacjentów w wieku 60+, w szczególności pacjentów chorujących kardiologicznie, a także zasadności refundacji szczepionki Efluelda w tej populacji. W uwadze podkreślono, że szczepienie przeciw grypie jest elementem prewencji wtórnej chorób sercowo-naczyniowych. Uwaga nie wpływa na wnioskowanie z AWA. Magdalena Citko Uwaga ogólna dotycząca zasadności refundacji ocenianej technologii. W uwadze wskazano, że szczepionka wyskokodawkowa Efluelda stanowi najlepszą dostępną opcję profilaktyki grypy u osób starszych. Dodatkowo podkreślono, iż obecnie cena szczepionki stanowi barierę dla wielu pacjentów. W związku z tym, objęcie refundacją ocenianej technologii pozwoliłoby na zwiększenie wyszczepialności wśród pacjentów w wieku 60+ i co za tym idzie poprawę ochrony pacjentów narażonych na powikłania pogrypowe. Uwaga nie wpływa na wnioskowanie z AWA. Ilona Małecka Uwaga ogólna dotycząca znaczenia profilaktyki grypy i zasadności refundacji szczepionki wysokodawkowej Efluelda. W uwadze przedstawiono przykłady krajów europejskich (Francja, Niemcy, Czechy, Rumunia), które rekomendują i finansują szczepionki wysokodawkowe w populacji osób starszych. Dodatkowo przytoczono przedstawione w AWA stanowisko eksperta. Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 8/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/008/AW/08_AW_OTOW.4130.4.2026_Efluelda_APD_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "a32251ca9e86915b2ee9c5ac39e562120c32d2cb52d9d3e4ad9325db470b09e6",
+   "rozmiar": 1339209,
+   "tekst": "teksty/aotmit/2026/008/AW_a32251ca9e.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 8/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/008/AW/08_AW_OTOW.4130.4.2026_Efluelda_AKL_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "a4a57c1ef01f949bae8cd8142c4aa4fd88cabf3d8b378a6ce3981c13cab25c3e",
+   "rozmiar": 1900717
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 8/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/008/AW/08_AW_OTOW.4130.4.2026_Efluelda_AE%20BIA_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "74c0a801a58e81da50a01e354018ab7a49ed509c51a30e68acc3a2ddaf14d3a3",
+   "rozmiar": 1024862
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 8/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/008/AW/08_AW_OTOW.4130.4.2026_Efluelda_ODP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "07ba9f9a0bc00ce41e9be0dc1b573c5057bdbd2742abf5693162b1bf20c8d186",
+   "rozmiar": 778925
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 8/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/008/AWA/08_OTOW.4130.4.2026_Efluelda_AWA_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "c0a1abd21b9d3ac8788d8f52a57b201eec0d0aac1a2fbda009e42865bae62fd4",
+   "rozmiar": 991039,
+   "tekst": "teksty/aotmit/2026/008/AWA_c0a1abd21b.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 8/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/008/UW/08_UW_FORM_OTOW.4130.4.2026_Efluelda.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "995b8ad0b3154ec123afad0ad13ba97dd204236344b93b3878fe3ba69c79b674",
+   "rozmiar": 44187
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 49/2026 do zlecenia: 8/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/008/SRP/260420.118.49%20Efluelda%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "fe059203bca4df46135a799c965183ca85a85e0d25fdf44d59999e1cc8a59668",
+   "rozmiar": 399429,
+   "tekst": "teksty/aotmit/2026/008/SRP_fe059203bc.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 53/2026 do zlecenia MZ nr 8/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/008/REK/Rekomendacja%20nr%2053_2026%20do%20zlecenia%20MZ%20nr%208_2026_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "3cb4401823cda58231e2b25443ada5ecf5540912b2de228c558a02d516bc6a7f",
+   "rozmiar": 393115,
+   "tekst": "teksty/aotmit/2026/008/REK_3cb4401823.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "Ernest Kuchar",
+  "Artur Mamcarz",
+  "Magdalena Citko",
+  "Ilona Małecka"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Efluelda (trójwalentna szczepionka przeciw grypie (rozszczepiony wirion), inaktywowana), we wszystkich zarejestrowanych wskazaniach na dzień wydania decyzji, tj. czynne uodpornienie osób dorosłych w wieku 60 lat i starszych w celu zapobiegania grypie.",
+ "awa_nr": "OTOW.4130.4.2026",
+ "utworzono": "2026-01-16 13:33:01",
+ "poprawiono": "2026-04-23 16:36:44",
+ "data_wplyniecia": "2026-01-09",
+ "nr": "8/2026",
+ "lp": 8,
+ "rok": 2026,
+ "produkt_lista": "Efluelda, Trójwalentna szczepionka przeciw grypie (rozszczepiony wirion), inaktywowana, Zawiesina do wstrzykiwań w ampułko-strzykawce, 60 mcg HA/szczep, 1 dawka (0,5 ml), 1 amp.-strzyk., GTIN: 05909991560225",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

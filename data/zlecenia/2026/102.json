@@ -1,0 +1,49 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9662-102-2026-zlc",
+ "pola": {
+  "produkt": "Kompleksowa opieka specjalistyczna nad świadczeniobiorcami leczonymi z powodu otyłości olbrzymiej",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "DLG.0210.22.2025(3); 28.04.2026",
+  "dotyczy": "Przygotowania rekomendacji Prezesa Agencji"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/102/RPT/Raport%20Kompleksowa%20opieka%20specjalistyczna%20bariatryczna%20-%20kwalifikacja%20.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "8eeadd391699d88dfebf09d9d2fd0842ecb3f8c439a16dc57504c71aae45bbad",
+   "rozmiar": 2939247,
+   "tekst": "teksty/aotmit/2026/102/RPT_8eeadd3916.txt"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 89/2026 do zlecenia: 102/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/102/SRP/Stanowisko%20Rady%20Przejrzystości%20(KOS_BAR).pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "3f7c80e1f8144df810bc27a17dc8ac28c3523ce573b0403ce13b1e84926f478c",
+   "rozmiar": 473177,
+   "tekst": "teksty/aotmit/2026/102/SRP_3f7c80e1f8.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 93/2026 do zlecenia 102/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/102/REK/Rekomendacja%2093%202026%20.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "97889caa326055c8dcb5b09c05e933eb6c5aff2dd95e4ca3614fdf5f8a345332",
+   "rozmiar": 702831,
+   "tekst": "teksty/aotmit/2026/102/REK_97889caa32.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-06-02 13:13:34",
+ "poprawiono": "2026-07-16 14:25:37",
+ "data_wplyniecia": "2026-04-28",
+ "nr": "102/2026",
+ "lp": 102,
+ "rok": 2026,
+ "produkt_lista": "Kompleksowa opieka specjalistyczna nad świadczeniobiorcami leczonymi z powodu otyłości olbrzymiej",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

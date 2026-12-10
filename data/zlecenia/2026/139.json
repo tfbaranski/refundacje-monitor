@@ -1,0 +1,102 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9748-139-2026-zlc",
+ "pola": {
+  "produkt": "Polpril Nebi, Ramiprilum + Nebivololi hydrochloridum, Kapsułki twarde, 2,5 mg + 5 mg, 30 kaps., GTIN: 05909991593933 Polpril Nebi, Ramiprilum + Nebivololi hydrochloridum, Kapsułki twarde, 5 mg + 5 mg, 30 kaps., GTIN: 05909991593964, Polpril Nebi, Ramiprilum + Nebivololi hydrochloridum, Kapsułki twarde, 10 mg + 5 mg, 30 kaps., GTIN: 05909991593995",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1332.2026.3.AKA PLR.4500.1333.2026.3.AKA PLR.4500.1334.2026.3.AKA; 13.07.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "24.09.2026r. OTAP.4130.11.2026 Dominik Dziurda Uwaga 1 Wskazano, że w modelu znajduje się błąd opisany w AWA przez Analityków Agencji. Potwierdzono poprawność przedstawionych w AWA wyników analizy w przypadku braku uwzględnienia Polpril Nebi na wykazie D2. Przedstawiono również ceny progowe Polpril Nebi, w przypadku jego nieuwzględnienia na wykazie D2. Uwaga 2 Przedstawiono dodatkową dyskusję nt. zasadności przedstawienia dodatkowych wariantów oszacowań w przypadku kwalifikacji leku Polpril Nebi do grupy limitowej 40.0 oraz nowej grupy limitowej. Uwaga 3 Przedstawiono dodatkowe wyjaśnienia dotyczącego oszacowania liczebności populacji, które zostało oparte na danych dotyczących jednoczesnego stosowania obu substancji czynnych. Uwaga 4 Wskazano miejsce w dokumencie BIA, w którym znajdują się koszty ramiprylu i nebiwololu stosowanych w skojarzeniu, które były uznane za brakujące w AWA. W komentarzu zaznaczono jednocześnie, iż sposób przedstawienia wyników nie był wystarczająco przejrzysty. Uwagi nie wpływają na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 139/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/139/AW/139_AW_OTAP.4130.11_Polpril_Nebi_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "8fce740e5c5f49dbc150a27a1c250148739358bc39c87cb0d931cce7dc73702b",
+   "rozmiar": 9925736,
+   "tekst": "teksty/aotmit/2026/139/AW_8fce740e5c.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 139/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/139/AW/139_AW_OTAP.4130.11_Polpril_Nebi_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "9514cde7299136f31aee8b564aa279f0a7b1fc3dd76ca340392db007b02a5995",
+   "rozmiar": 4163806
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 139/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/139/AW/139_AW_OTAP.4130.11_Polpril_Nebi_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "df12f420ff704c72a35a47e2f768df18ea393174bd1858e2c6a80c309f72a859",
+   "rozmiar": 3155346
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 139/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/139/AW/139_AW_OTAP.4130.11_Polpril_Nebi_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "e1f3692023295cec86369671bc1d4bd373545c9c2e5cd4d0163c880a13cb71de",
+   "rozmiar": 3275957
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 139/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/139/AW/139_AW_OTAP.4130.11_Polpril_Nebi_ODP.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "958208da22b13000835095e771723b68f96dd107df522ed3fe5df023399b152e",
+   "rozmiar": 769191
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 139/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/139/AWA/OTAP.4130.11.2026%20Polpril%20Nebi_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "786b1f613dd232ce02d88907dc54df84a2bdc528652dba04690cd40a5206ef65",
+   "rozmiar": 619174,
+   "tekst": "teksty/aotmit/2026/139/AWA_786b1f613d.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 139/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/139/UW/139_UW_FORM_OTAP.4130.11.2026_Polpril%20Nebi.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "35b4f8262c2b6fb4d6b28de53216c5b070789471682349dfd6b3757ce4d8dc34",
+   "rozmiar": 44822
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 140/2026 do zlecenia: 139/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/139/SRP/260928.278.140%20Polpril%20Nebi%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "a67ae0b473c4d7b881cc67a1280f13724facc64b763d506ccc8786c31c764ad6",
+   "rozmiar": 497577,
+   "tekst": "teksty/aotmit/2026/139/SRP_a67ae0b473.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 146/2026 do zlecenia MZ nr 139/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/139/REK/2026%2010%2001%20Rekomendacja%20146_2026%20Polpril%20Nebi_Biuletyn_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "a49dd30dae791dbebd7a171510cc3993a81f15b0c2921365e2634e43653dc2c3",
+   "rozmiar": 747660,
+   "tekst": "teksty/aotmit/2026/139/REK_a49dd30dae.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "Dominik Dziurda"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Polpril Nebi (ramipryl+nebiwolol) we wskazaniu: leczenie nadciśnienia tętniczego samoistnego, przewlekłej niewydolności serca, choroby wieńcowej, nadciśnienia tętniczego samoistnego z towarzyszącą przewlekłą niewydolnością serca, nadciśnienia tętniczego samoistnego z towarzyszącą chorobą wieńcową, u dorosłych pacjentów, u których uzyskano odpowiednią kontrolę choroby podczas jednoczesnego stosowania nebiwololu i ramiprylu w oddzielnych produktach leczniczych, w dawkach odpowiadających produktowi złożonemu.",
+ "awa_nr": "OTAP.4130.11.2026",
+ "utworzono": "2026-07-15 14:08:56",
+ "poprawiono": "2026-10-05 12:55:59",
+ "data_wplyniecia": "2026-07-13",
+ "nr": "139/2026",
+ "lp": 139,
+ "rok": 2026,
+ "produkt_lista": "Polpril Nebi, Ramiprilum + Nebivololi hydrochloridum, Kapsułki twarde, 2,5 mg + 5 mg, 30 kaps., GTIN: 05909991593933 Polpril Nebi, Ramiprilum + Nebivololi hydrochloridum, Kapsułki twarde, 5 mg + 5 mg, 30 kaps., GTIN: 05909991593964, Polpril Nebi, Ramiprilum + Nebivololi hydrochloridum, Kapsułki twarde, 10 mg + 5 mg, 30 kaps., GTIN: 05909991593995",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

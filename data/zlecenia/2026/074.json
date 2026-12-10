@@ -1,0 +1,102 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9605-74-2026-zlc",
+ "pola": {
+  "produkt": "Vyvgart, efgartigimod alfa, roztwór do wstrzykiwań w ampułko-strzykawce, 1000 mg, 1 amp.-strzyk., GTIN: 04150197302503",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.490.2026.14.JWI; 15.05.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji, stanowiska Rady Przejrzystości, rekomendacji Prezesa",
+  "termin_uwag": "11.09.2026r. DOWM.4131.7.2026 Tomasz Fortunat Barański Medison Pharma Sp. z o.o Uwaga 1 Uwaga odnosi się do nieuwzględnienia rytuksymabu i zilukoplanu jako komparatorów. W uwadze wnioskodawca podtrzymał swoje stanowisko o nieuwzględnieniu RTX i ZILU jako komparatorów. W swojej argumentacji wskazał na odmienne pozycjonowanie kliniczne RTX względem EFG, tj. na wcześniejszym etapie leczenia. Wskazał także, że RCT BEAT-MG jest nieporównywalne z badaniem ADAPT, zarówno konstrukcyjnie, jak i pod względem wyjściowego nasilenia choroby, a wartość dowodowa dla RTX w leczeniu miastenii jest bardzo niska. Ponadto wskazuje, że przyjęcie RTX za komparator nie doprowadziłoby do oszacowania efektu względnego o jakiejkolwiek wartości decyzyjnej. W odniesieniu do zasadności porównania z ZILU wnioskodawca wskazał, że nie jest to jedyna cząsteczka będąca w trakcie negocjacji i ze względu na dynamiczny okres w zakresie cząsteczek proces oceny technologii medycznych w miastenii jest procesem o stosunkowo krótkim czasie aktualności. Dodatkowo podkreśla, że w trakcie przygotowywania aktualizacji analiz zilukoplan i nipokalimab nie były refundowane i nie jest znana ich cena co wyklucza jakąkolwiek analizę ekonomiczną. Analitycy podtrzymują swoje stanowisko wyrażone w AWA. Uwaga 2 Uwaga dotyczy ograniczenia analizy wpływu na budżet"
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 74/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/074/AW/74_Vyvgart_DOWM.4131.7.2026_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "47f7985f5bc1bd0c80147f5b187a3070b57b6148937e9851867d4428cf12bc6d",
+   "rozmiar": 10333508,
+   "tekst": "teksty/aotmit/2026/074/AW_47f7985f5b.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 74/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/074/AW/74_Vyvgart_DOWM.4131.7.2026_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "75e86c7ebd381069d46589a732131c4ac06bfac2deed8872c1769ec62c273fca",
+   "rozmiar": 25648712
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 74/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/074/AW/74_Vyvgart_DOWM.4131.7.2026_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "a653233c3fa42140c6a919d4bf20cad3633effec2f45f8ad55231c6f7e5f23a9",
+   "rozmiar": 9574907
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 74/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/074/AW/74_Vyvgart_DOWM.4131.7.2026_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "2f11b6bcf83ded78ef7a99f13aa96e9eea7e54686a60c537840d4cf72d4ae3d0",
+   "rozmiar": 7757058
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 74/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/074/AW/74_Vyvgart_DOWM.4131.7.2026_dop_wym_min.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "c67de5dbde76b8a60ab85baa4f5d88661c37236e51388326be76cbbd4551134b",
+   "rozmiar": 412058
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 74/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/074/AWA/74_Vyvgart_DOWM.4131.7.2026_AWA_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "07cc2560560cbb0e1176dc384ec6c6f3e70c8bd31b40b859c0c614e4b1468ecd",
+   "rozmiar": 1087468,
+   "tekst": "teksty/aotmit/2026/074/AWA_07cc256056.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 74/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/074/UW/74%20formularz%20uwag%20DOWM.4131.7.2026%20Vyvgart.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "b10946e59158f69e0896039887c17040cfa18216ea51cafd685d27aa38ec16f7",
+   "rozmiar": 44680
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 136/2026 do zlecenia: 74/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/074/SRP/260914.268.136%20Vyvgart%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "6c3b6e7d28483a52a68dd4b47319097aaeb8097ceb13b2e2315812a86f459727",
+   "rozmiar": 533701,
+   "tekst": "teksty/aotmit/2026/074/SRP_6c3b6e7d28.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 142/2026 do zlecenia MZ nr 74/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/074/REK/2026%2009%2018%20Rekomendacja%20142_2026%20Vyvgart%20Biuletyn_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "4c6f58c026bd45778bfd119c571100f3ce7655e112991230a2af6f5ffd4126da",
+   "rozmiar": 716714,
+   "tekst": "teksty/aotmit/2026/074/REK_4c6f58c026.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "Tomasz Fortunat Barański Medison Pharma Sp. z o.o"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Vyvgart (efgartigimod alfa) w ramach programu lekowego B.157 „Leczenie chorych z uogólnioną postacią miastenii (ICD-10: G70.0)”.",
+ "awa_nr": "DOWM.4131.7.2026",
+ "utworzono": "2026-05-25 16:02:06",
+ "poprawiono": "2026-09-21 15:52:24",
+ "data_wplyniecia": "2026-05-15",
+ "nr": "74/2026",
+ "lp": 74,
+ "rok": 2026,
+ "produkt_lista": "Vyvgart, efgartigimod alfa, roztwór do wstrzykiwań w ampułko-strzykawce, 1000 mg, 1 amp.-strzyk., GTIN: 04150197302503",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

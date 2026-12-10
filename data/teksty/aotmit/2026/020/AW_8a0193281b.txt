@@ -1,0 +1,375 @@
+
+Influvac® - trójwalentna inaktywowana szczepionka przeciw grypie w populacji dorosłych, młodzieży oraz dzieci w wieku od szóstego miesiąca 
+ HTA Consulting 2026 (www.hta.pl) Strona 2 
+HTA Consulting  
+ul. Starowiślna 17/3 
+31-038 Kraków 
+Tel.: +48 (0) 12 421-88-32; 
+www.hta.pl 
+ 
+Projekt zakończono:   16.01.2026 (v.1.0) 
+W dniu 31.03.2026 analiza została uzupełniona zgodnie z pismem OTOW.4130.5.2025.3.TG 
+dotyczącym minimalnych wymagań, jakie muszą spełniać analizy HTA dołączone do wniosku 
+refundacyjnego (v2.0). 
+ 
+Kierownik projektu:   
+Autorzy: 
+   nadzór nad postępem prac, problem zdrowotny, aktualna 
+praktyka kliniczna, podsumowanie niezaspokojonych potrzeb, 
+opracowanie metodyki przeglądu systematycznego, 
+formułowanie wniosków, ograniczenia, dyskusja 
+  epidemiologia, wytyczne praktyki klinicznej, charakterystyka 
+interwencji i komparatorów, opracowanie metodyki przeglądu 
+systematycznego, kwalifikacja badań, ekstrakcja danych, 
+poszerzona analiza bezpieczeństwa 
+ 
+ 
+ 
+ 
+Kontrola merytoryczna:   
+ 
+Powielanie tego dokumentu w całości, w częściach, jak również wykorzystywanie całości tekstu lub jego 
+fragmentów wymaga zgody właściciela praw majątkowych oraz podania źródła. 
+ 
+ 
+ 
+Analiza została sfinansowana i przeprowadzona na zlecenie: 
+Viatris Poland 
+Mylan Healthcare Sp. z o.o. 
+ul. Postępu 21B 
+02-676 Warszawa 
+ 
+Zamawiającego reprezentował: 
+  
+Influvac® - trójwalentna inaktywowana szczepionka przeciw grypie w populacji dorosłych, młodzieży oraz dzieci w wieku od szóstego miesiąca 
+ HTA Consulting 2026 (www.hta.pl) Strona 3 
+Spis treści 
+INDEKS SKRÓTÓW .................................................................................................................... 6 
+STRESZCZENIE ........................................................................................................................ 9 
+1. WSTĘP ............................................................................................................................ 13 
+1.1. Cel analizy ............................................................................................................................. 13 
+2. OPIS PROBLEMU ZDROWOTNEGO...................................................................................... 14 
+2.1. Opis jednostki chorobowej .................................................................................................... 14 
+2.1.1. Definicja .................................................................................................................................. 14 
+2.1.2. Etiologia i patogeneza ............................................................................................................. 14 
+2.2. Rozpoznanie i przebieg......................................................................................................... 16 
+2.3. Profilaktyka ............................................................................................................................ 18 
+2.3.1. Szczepienia ochronne ............................................................................................................. 18 
+2.3.2. Profilaktyka farmakologiczna .................................................................................................. 19 
+2.4. Leczenie ................................................................................................................................ 20 
+2.5. Rokowanie ............................................................................................................................ 20 
+2.6. Wskaźniki epidemiologiczne ................................................................................................. 21 
+3. WYTYCZNE PRAKTYKI KLINICZNEJ .................................................................................... 27 
+3.1. Podsumowanie zaleceń ........................................................................................................ 27 
+3.2. Analiza zidentyfikowanych wytycznych ................................................................................. 28 
+4. AKTUALNE FINANSOWANIE ŚWIADCZEŃ W DANYM WSKAZANIU ........................................... 33 
+4.1. Szczepienia ochronne ........................................................................................................... 33 
+4.2. Profilaktyka farmakologiczna ................................................................................................ 35 
+5. REKOMENDACJE FINANSOWE ........................................................................................... 36 
+6. PLAN I ZAKRES ANALIZY KLINICZNEJ ................................................................................. 37 
+6.1. Definicja problemu zdrowotnego ........................................................................................... 37 
+6.2. Uzasadnienie wyboru komparatora ...................................................................................... 37 
+6.3. Zakres analizy klinicznej ....................................................................................................... 38 
+7. WYNIKI ANALIZY KLINICZNEJ ............................................................................................ 40 
+7.1. Etap I – Influvac®  vs komparatory (badania RCT) ............................................................... 40 
+7.1.1. Wyniki przeszukania ............................................................................................................... 40 
+7.1.2. Charakterystyka badań ........................................................................................................... 40 
+7.1.3. Wyniki badań klinicznych ........................................................................................................ 41 
+Influvac® - trójwalentna inaktywowana szczepionka przeciw grypie w populacji dorosłych, młodzieży oraz dzieci w wieku od szóstego miesiąca 
+ HTA Consulting 2026 (www.hta.pl) Strona 4 
+7.1.4. Podsumowanie ....................................................................................................................... 52 
+7.2. Etap II – TIV ogółem vs QIV ogółem (przegląd parasolowy) ................................................ 52 
+7.2.1. Wyniki przeszukania ............................................................................................................... 52 
+7.2.2. Charakterystyka i wyniki zidentyfikowanych przeglądów ........................................................ 53 
+7.3. Etap III – skuteczność szczepionek przeciw grypie w zależności od preparatu ................... 58 
+7.3.1. Wyniki przeszukania ............................................................................................................... 58 
+7.3.2. Charakterystyka badań ........................................................................................................... 59 
+7.3.3. Wyniki badań .......................................................................................................................... 60 
+8. POSZERZONA ANALIZA BEZPIECZEŃSTWA ......................................................................... 64 
+9. WNIOSKI ......................................................................................................................... 66 
+10. OGRANICZENIA ................................................................................................................ 67 
+11. DYSKUSJA ...................................................................................................................... 69 
+BIBLIOGRAFIA ....................................................................................................................... 71 
+SPIS TABEL ........................................................................................................................... 75 
+SPIS RYSUNKÓW .................................................................................................................... 77 
+SPIS WYKRESÓW ................................................................................................................... 78 
+ANEKS A. CHARAKTERYSTYKA INTERWENCJI I KOMPARATORÓW .................................... 79 
+A.1. Influvac, szczepionka przeciw grypie, (antygeny powierzchniowe: hemaglutynina i 
+neuraminidaza), inaktywowana ............................................................................................. 79 
+A.2. Influvac Tetra, szczepionka przeciw grypie (antygeny powierzchniowe: hemaglutynina i 
+neuraminidaza), inaktywowana ............................................................................................. 81 
+A.3. Vaxigrip, szczepionka przeciw grypie (rozszczepiony wirion), inaktywowana ...................... 84 
+A.4. Vaxigrip Tetra, szczepionka przeciw grypie (rozszczepiony wirion), inaktywowana ............ 87 
+ANEKS B. METODYKA .................................................................................................. 90 
+B.1. Wyszukiwanie dowodów naukowych .................................................................................... 90 
+B.1.1. Etap I ....................................................................................................................................... 90 
+B.1.2. Etap II ...................................................................................................................................... 90 
+B.1.3. Etap III ..................................................................................................................................... 91 
+B.2. Kryteria włączenia i wykluczenia ........................................................................................... 91 
+B.2.1. Etap I ....................................................................................................................................... 91 
+B.2.2. Etap II ...................................................................................................................................... 92 
+B.2.3. Etap III ..................................................................................................................................... 92 
+B.3. Strategia wyszukiwania ......................................................................................................... 93 
+Influvac® - trójwalentna inaktywowana szczepionka przeciw grypie w populacji dorosłych, młodzieży oraz dzieci w wieku od szóstego miesiąca 
+ HTA Consulting 2026 (www.hta.pl) Strona 5 
+B.4. Przeszukane elektroniczne bazy informacji medycznej ........................................................ 93 
+B.5. Selekcja badań klinicznych ................................................................................................... 94 
+B.6. Ocena wiarygodności dowodów naukowych ........................................................................ 94 
+B.6.1. Badania pierwotne .................................................................................................................. 94 
+B.6.2. Opracowania wtórne ............................................................................................................... 95 
+B.7. Ekstrakcja danych ................................................................................................................. 96 
+B.8. Analiza statystyczna .............................................................................................................. 96 
+ANEKS C. STRATEGIA WYSZUKIWANIA .......................................................................... 98 
+C.1. Strategia wyszukiwania - etap I ............................................................................................ 98 
+C.2. Strategia wyszukiwania - etap II ........................................................................................... 99 
+C.3. Strategia wyszukiwania – etap III ........................................................................................ 100 
+ANEKS D. WYNIKI WYSZUKIWANIA .............................................................................. 101 
+D.1. Wyniki przeszukiwania ........................................................................................................ 101 
+ANEKS E. LISTA BADAŃ WYKLUCZONYCH .................................................................... 105 
+E.1. Badania wykluczone – etap I .............................................................................................. 105 
+E.2. Badania wykluczone – etap II ............................................................................................. 106 
+E.3. Badania wykluczone – etap III ............................................................................................ 107 
+ANEKS F. CHARAKTERYSTYKA I OCENA WIARYGODNOŚCI BADAŃ ................................. 109 
+F.1. Badania RCT ....................................................................................................................... 109 
+F.2. Badania RWD ..................................................................................................................... 117 
+ANEKS G. SZCZEGÓŁOWA OCENA WIARYGODNOŚCI WŁĄCZONYCH OPRACOWAŃ WTÓRNYCH
+ 120 
+ANEKS H. FORMULARZE WYKORZYSTANE W ANALIZIE .................................................. 121 
+H.1. Formularze do charakterystyk badan .................................................................................. 121 
+H.2. Formularze do ekstrakcji wyników ...................................................................................... 123 
+H.3. Formularze do charakterystyki i wyników przeglądów systematycznych ........................... 123 
+H.4. Formularze do oceny wiarygodności dowodów naukowych ............................................... 124 
+H.4.1. Badania kliniczne RCT (narzędzie Cochrane) ...................................................................... 124 
+H.4.2. Przeglądy systematyczne (narzędzie AMSTAR2) ................................................................. 127 
+H.4.3. Formularz do oceny wiarygodności badań kohortowych w skali Newcastle-Ottawa (NOS) .. 130 
+ 
+Influvac® - trójwalentna inaktywowana szczepionka przeciw grypie w populacji dorosłych, młodzieży oraz dzieci w wieku od szóstego miesiąca 
+ HTA Consulting 2026 (www.hta.pl) Strona 6 
+Indeks skrótów 
+AAFP Amerykańska Akademia Lekarzy Rodzinnych 
+(American Academy of Family Physicians) 
+AAP Amerykańska Akademia Psychiatrii 
+(American Academy of Pediatrics) 
+ACIP Komitet doradczy ds. praktyk szczepień 
+(Advisory Committee on Immunization Practices) 
+AE Zdarzenia niepożądane 
+(Adverse events) 
+AGDoH Australijski Rządowy Departament Zdrowia 
+(Australian Government Department of Health) 
+aIIV Szczepionka przeciwko grypie adjuwantowa 
+(Adjuvanted inactivated influenza vaccine) 
+AIDS Zespół nabytego niedoboru odporności 
+(Acquired immunodeficiency syndrome) 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+ARI Ostra infekcja układu oddechowego 
+(Acute Respiratory Infection) 
+Bd Brak danych 
+BMI Wskaźnik masy ciała 
+(Body Mass Index) 
+ccIIV Szczepionki produkowane na hodowlach komórkowych 
+Trivalent cell culture-based inactivated influenza vaccine 
+ChPL Charakterystyka Produktu Leczniczego 
+CI Przedział ufności 
+(Confidence Interval) 
+COVID-19 Choroba zakaźna układu oddechowego wywołana zakażeniem wirusem SARS-CoV-2 
+Coronavirus disease 2019 
+EMA Europejska Agencja Leków 
+(European Medicines Agency) 
+ESRD Schyłkowa niewydolność nerek 
+(End Stage Renal Disease) 
+FDA Amerykańska Agencja Żywności i Leków 
+(U.S. Food and Drug Administration) 
+GBS Syndrom Guillain-Barre 
+(Guillain-Barre Syndrome) 
+GIS Główny Inspektorat Sanitarny / Główny Inspektor Sanitarny 
+GMFI Średnia geometryczna wzrostu miana 
+(Geometric Mean Fold Increase) 
+GMR Iloraz średnich geometrycznych miana przeciwciał 
+(Geometric Mean Titre Ratio) 
+GMT Średnia geometryczna miana przeciwciał 
+(Geometric Mean Titre) 
+HD-IIV Szczepionka przeciwko grypie inaktywowana wysokodawkowa 
+(High-dose inactivated influenza vaccine) 
+HI Hamujące hemaglutynacje 
+(Hemagglutination Inhibition) 
+HIV Ludzki wirus niedoboru odporności 
+Influvac® - trójwalentna inaktywowana szczepionka przeciw grypie w populacji dorosłych, młodzieży oraz dzieci w wieku od szóstego miesiąca 
+ HTA Consulting 2026 (www.hta.pl) Strona 7 
+(Human immunodeficiency virus) 
+HTA Ocena Technologii Medycznych 
+(Health Technology Assessment) 
+HR Ryzyko względne 
+(Hazard Ratio) 
+ICD-10/11 Międzynarodowa Klasyfikacja Chorób wersja 10/11 
+(International Classification of Diseases version 10/11) 
+IIV Szczepionka przeciwko grypie inaktywowana 
+(Iinactivated influenza vaccine) 
+IRR Iloraz współczynników zapadalności 
+(Incidence Rate Ratio) 
+JCVI Wspólny Komitet ds. Szczepień i Uodpornienia (Joint Committee on Vaccination and Immunisation) 
+KLR Kolegium Lekarzy Rodzinnych 
+LAIV Szczepionki żywe, atenuowane 
+(Live attenuated vaccine) 
+MACE Główne zdarzenia sercowo-naczyniowe 
+(Major Adverse Cardiac Events) 
+MHRA Brytyjska Agencja Regulacyjna ds. Leków i Produktów Medycznych 
+(Medicines and Healthcare Products Regulatory Agency) 
+NACI Krajowy Komitet Doradczy ds. Szczepień 
+(National Advisory Committee on Immunization) 
+NCI Nowe choroby przewlekłe 
+(New chronic illness) 
+Nd Nie dotyczy 
+NIZP-PZH Narodowy Instytut Zdrowia Publicznego – Państwowy Zakład Higieny 
+NMA Metaanaliza sieciowa 
+(Network metaanalysis) 
+NNH Liczba osób, które należałoby leczyć, aby wystąpiło działanie niepożądane u jednej 
+(Number needed to harm) 
+NNT Liczba osób, jaką trzeba leczyć w celu wyleczenia 
+(Number needed to treat) 
+NNV Liczba osób, która musi być zaszczepiona by uniknąć jednego zachorowania  
+(Number Needed to Vaccinate) 
+NS Nieistotne statystycznie 
+PLC Placebo 
+POZ Podstawowa Opieka Zdrowotna 
+PTMR Polskie Towarzystwo Medycyny Rodzinnej 
+OPZCI Ogólnopolski Program Zwalczania Chorób Infekcyjnych 
+OR Iloraz szans 
+(Odds Ratio) 
+QIV Czterowalentna szczepionka przeciw grypie 
+(Quadrivalent Influenza Vaccine) 
+RCT Randomizowane kontrolowane badania kliniczne 
+(Randomized Controlled Trial) 
+RI Choroby układu oddechowego 
+(Respiratory Infection) 
+RIV Szczepionka rekombinowana 
+Recombinant influenza vaccine 
+RNA Kwas rybonukleinowy 
+(Ribonucleic acid) 
+Influvac® - trójwalentna inaktywowana szczepionka przeciw grypie w populacji dorosłych, młodzieży oraz dzieci w wieku od szóstego miesiąca 
+ HTA Consulting 2026 (www.hta.pl) Strona 8 
+RR Ryzyko względne 
+(Relative Risk) 
+RSV Syncytialny wirus oddechowy 
+(Respiratory syncytial virus) 
+SAE Poważne zdarzenia niepożądane 
+(Serious adverse events) 
+SARS-
+CoV-2 
+Koronawirus ciężkiego ostrego zespołu oddechowego 2 
+(Severe acute respiratory syndrome coronavirus 2) 
+TEAE Zdarzenia niepożądane związane z leczeniem 
+(Treatment-emergent adverse events) 
+TIV Trójwalentna szczepionka przeciw grypie 
+(Trivalent Influenza Vaccine) 
+UE Unia Europejska 
+URPL Urząd Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych 
+VE Skuteczność szczepionki / Efektywność rzeczywista szczepionki 
+(Vaccine Efficacy / Vaccine Effectiveness) 
+VN Neutralizujące wirusa 
+(Virus neutralization) 
+WHO Światowa Organizacja Zdrowia 
+(World Health Organization) 
+ 
+Influvac® - trójwalentna inaktywowana szczepionka przeciw grypie w populacji dorosłych, młodzieży oraz dzieci w wieku od szóstego miesiąca 
+ HTA Consulting 2026 (www.hta.pl) Strona 9 
+Streszczenie 
+ Cel 
+Celem niniejszej analizy klinicznej z elementami problemu decyzyjnego jest ocena skuteczności oraz 
+bezpieczeństwa produktu leczniczego Influvac® – trójwalentnej inaktywowanej szczepionki przeciw grypie (TIV; 
+ang. trivalent influenza vaccine) w populacji zgodnej ze wskazaniami rejestracyjnymi tj. osób dorosłych, młodzieży 
+i dzieci w wieku od szóstego miesiąca.  
+Wniosek, którego elementem jest niniejsza analiza, stanowi odpowiedź na aktualne zalecenia Światowej 
+Organizacji Zdrowia (WHO) oraz Europejskiej Agencji Leków (EMA), zgodnie z którymi od sezonu 2025/2026 
+zasadne jest stosowanie szczepionek trójwalentnych zamiast czterowalentnych. 
+ Podsumowanie analizy problemu zdrowotnego 
+Grypa pozostaje jedną z najczęstszych infekcji wirusowych układu oddechowego, szczególnie w sezonie jesienno-
+zimowym. W wielu przypadkach przebiega łagodnie i ustępuje samoistnie, jednak u części pacjentów – zwłaszcza 
+z grup szczególnego ryzyka – może prowadzić do poważnych powikłań, pogorszenia stanu zdrowia, a nawet 
+śmierci. Co ważne z perspektywy systemu ochrony zdrowia, z uwagi na sezonowy charakter zachorowań, który 
+nakłada się na wzmożoną aktywność innych patogenów oddechowych, takich jak RSV czy SARS-CoV-2, okres 
+jesienno-zimowy wiąże się z istotnym wzrostem liczby pacjentów zgłaszających się do placówek medycznych. W 
+efekcie rośnie presja na system ochrony zdrowia – zarówno w podstawowej opiece zdrowotnej, jak i w lecznictwie 
+szpitalnym – co może skutkować m.in. przeciążeniem zasobów, wydłużonym czasem oczekiwania na pomoc czy 
+wzrostem liczby hospitalizacji. 
+Najlepszym sposobem zapobiegania grypie pozostają szczepienia, rekomendowane w szerokiej populacji 
+pacjentów powyżej 6. miesiąca życia, u których nie występują przeciwwskazania. W Polsce w ostatnich latach 
+dochodziło do zmian w refundacji szczepień ochronnych przeciw grypie i stopniowego rozszerzania zakresu 
+populacji objętej refundacją i obecnie obejmuje zarówno dzieci od 6. miesiąca życia, młodzież, jak i osoby dorosłe 
+i starsze, niezależnie od występowania czynników ryzyka. W chwili obecnej na liście refundacyjnej znajdują się trzy 
+czterowalentne szczepionki przeciw grypie – Influvac Tetra®, Vaxigrip Tetra® oraz Efluelda Tetra®, których skład 
+pozostaje w zgodzie z dotychczasowymi zaleceniami Światowej Organizacji Zdrowia (WHO). 
+Na sezony epidemiczne 2025/2026 oraz 2026/2027 WHO rekomenduje odejście od dotychczasowego składu 
+szczepionek czterowalentnych na rzecz preparatów trójwalentnych – bez komponentu B/Yamagata, którego 
+krążenie w populacji nie zostało potwierdzone od 2020 roku. Do tej rekomendacji przychyliła się również Europejska 
+Agencja Leków (EMA), wskazując na potrzebę stopniowego wycofywania szczepionek zawierających nieaktywny 
+składnik. 
+Aby dostosować praktykę kliniczną do tych wytycznych, konieczna jest zmiana w refundowanych preparatach tak, 
+by odpowiadały nowym rekomendacjom. W związku z tym wnioskujemy o objęcie refundacją trójwalentnej 
+szczepionki Influvac®, bez zmiany populacji objętej refundacją. Zakres wskazań pozostaje niezmieniony i obejmuje 
+populację dorosłych oraz dzieci od 6. miesiąca życia, zgodnie z zarejestrowanymi wskazaniami.  
+
+Influvac® - trójwalentna inaktywowana szczepionka przeciw grypie w populacji dorosłych, młodzieży oraz dzieci w wieku od szóstego miesiąca 
+ HTA Consulting 2026 (www.hta.pl) Strona 11 
+ Wyniki analizy klinicznej  
+Etap I 
+W wyniku przeszukania baz informacji medycznej zidentyfikowano dwa badania pierwotne porównujące 
+immunogenność i bezpieczeństwo przedmiotowej interwencji – szczepionki Influvac® (TIV) – z komparatorem czyli 
+czterowalentną szczepionką  Influvac Tetra® (QIV), które spełniły kryteria włączenia do niniejszej analizy: 
+ van de Witte 2008 wieloośrodkowe badanie randomizowane fazy 3., prowadzone w populacji osób dorosłych, 
+ Vesikari 2020 wieloośrodkowe badanie randomizowane fazy 3., prowadzone w populacji dzieci i młodzieży 
+w wieku 3-17 lat. 
+Nie zidentyfikowano badań zaprojektowanych w celu formalnego wykazania równoważności skuteczności klinicznej 
+szczepionek TIV (Influvac®) i QIV (Influvac Tetra®) w zapobieganiu istotnym klinicznie punktom końcowym. 
+Analiza uwzględnionych badań wykazała, że zarówno w populacji osób starszych, dorosłych, młodzieży, jak i dzieci, 
+obie szczepionki wykazują zbliżoną aktywność immunologiczną, wyrażoną jako średnie geometryczne miano 
+przeciwciał przeciwciał swoistych dla szczepów zawartych w preparatach. Analiza poziomu odpowiedzi 
+serologicznej wskazuje, że znamienna różnica immunologiczna między QIV a TIV występuje wyłącznie 
+w przypadku porównania dotyczącego dodatkowego szczepu typu B, obecnego jedynie w szczepionce 
+czterowalentnej  Jednocześnie profil bezpieczeństwa obu preparatów pozostaje zbliżony. 
+Etap II 
+Do przeglądu włączono trzy opracowania wtórne, które dostarczają wiarygodnych danych umożliwiających ocenę 
+skuteczności i bezpieczeństwa szczepionek trójwalentnych (TIV) w porównaniu do czterowalentnych (QIV) 
+w analizowanej populacji: 
+ Minozzi 2022 – przegląd meta-analizą sieciową, oceniający skuteczność i bezpieczeństwo szczepień przeciwko 
+grypie w populacji zdrowych dorosłych, dzieci i młodzieży oraz osób starszych, 
+ Veroniki 2024 – przegląd meta-analizą sieciową, oceniający skuteczność i bezpieczeństwo szczepień przeciwko 
+grypie w populacji osób starszych ≥60 roku życia, 
+ Wei 2023 – przegląd meta-analizą, oceniający skuteczność i bezpieczeństwo szczepień przeciwko grypie 
+w populacji zdrowych dzieci od 6 do 35 miesiąca życia. 
+W metaanalizach nie stwierdzono istotnych różnic pomiędzy analizowanymi szczepionkami w zakresie wpływu na 
+ryzyko wystąpienia grypy potwierdzonej laboratoryjnie, choroby grypopodobnej, hospitalizacji z dowolnej 
+przyczyny, zgonów z powodu grypy ani zgonów ogółem.  
+Ogólny profil bezpieczeństwa obu typów szczepionek oceniono jako porównywalny. Wprawdzie w jednej z analiz 
+odnotowano jednak, że w populacji dzieci w wieku od 6 do 35 miesięcy szczepionka czterowalentna wiązała się 
+z nieco wyższym ryzykiem wystąpienia reakcji miejscowych (o 12%) w porównaniu do szczepionki trójwalentnej, 
+przy jednoczesnym niższym ryzyku zgłaszanych zdarzeń niespodziewanych ogółem (o 8%). Różnice te nie zostały 
+jednak potwierdzone w metaanalizach innych autorów. 
+Influvac® - trójwalentna inaktywowana szczepionka przeciw grypie w populacji dorosłych, młodzieży oraz dzieci w wieku od szóstego miesiąca 
+ HTA Consulting 2026 (www.hta.pl) Strona 12 
+Etap III 
+Zidentyfikowano 2 badania porównujące skuteczność rzeczywistą poszczególnych preparatów szczepionek 
+przeciwko grypie, w tym Influvac Tetra (czterowalentny odpowiednik ocenianej interwencji – Influvac) oraz Vaxigrip 
+Tetra (komparator – czterowalentny odpowiednik Vaxigrip): 
+ Faksova 2025 – populacyjne badanie kohortowe oparte na rejestrach krajów nordyckich, obejmujące osoby ≥65 
+lat w sezonie 2024/2025, wykorzystujące podejście emulacji badania randomizowanego; 
+ DRIVE – europejska inicjatywa badawcza realizująca wieloośrodkowe badania obserwacyjne (głównie w 
+schemacie TND) w sezonach 2018-2022. 
+W badaniu Faksova 2025, obejmującym populację osób ≥65 lat w sezonie 2024/2025, skuteczność szczepionki 
+Influvac Tetra wyniosła 33,0% w zapobieganiu grypie typu A oraz 30,6% w zapobieganiu hospitalizacjom, natomiast 
+dla Vaxigrip Tetra odpowiednio 36,9% i 43,9%. W programie DRIVE skuteczność w sezonie 2018/2019 wynosiła 
+60% dla Influvac Tetra® oraz 41-47% dla Vaxigrip Tetra®, natomiast w kolejnych latach odnotowano zróżnicowane 
+wyniki, co mogło mieć związek z wpływem pandemii COVID-19 na epidemiologię grypy oraz funkcjonowanie 
+systemu ochrony zdrowia.  
+Analiza pośrednia metodą Buchera nie wykazała istotnych różnic pomiędzy preparatami dla większości punktów 
+końcowych.  
+Co istotne, uzyskane wyniki dla szczepionek czterowalentnych mogą stanowić podstawę do wnioskowania o ich 
+trójwalentnych odpowiednikach, co znajduje potwierdzenie w wynikach analiz etapu I i II oraz informacjach 
+zawartych w Charakterystykach Produktów Leczniczych, wskazujących na zbliżony skład, identyczny proces 
+wytwarzania oraz porównywalne właściwości preparatów w obrębie danego producenta. 
+ Wnioski końcowe 
+Zmiana polegająca na przejściu ze szczepionek czterowalentnych na trójwalentne wynika bezpośrednio z 
+aktualnych zaleceń WHO oraz EMA i ma charakter techniczny, związany z optymalizacją składu szczepionek w 
+odpowiedzi na brak wykrywalnej transmisji jednego ze szczepów wirusa grypy typu B. 
+Wyniki analizy klinicznej wskazują, że redukcja liczby antygenów nie przekłada się na pogorszenie efektywności 
+klinicznej, a proponowana zmiana umożliwi dostosowanie strategii szczepień bez pogorszenia poziomu ochrony 
+zdrowia publicznego. 

@@ -1,0 +1,428 @@
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+Cemiplimab (Libtayo®) w leczeniu 
+adjuwantowym pacjentów z cSCC 
+z wysokim ryzykiem wystąpienia 
+nawrotu choroby po zabiegu 
+chirurgicznym, a następnie radioterapii 
+Analiza problemu decyzyjnego 
+Warszawa, czerwiec 2026 
+healthquest.pl 
+
+ 
+ 
+Autorzy 
+  
+ 
+Konsultanci 
+  
+  
+Dane kontaktowe 
+HealthQuest spółka z ograniczoną odpowiedzialnością  
+ul. Mickiewicza 12 lok. 2A 
+01-517 Warszawa 
+tel/fax +48 22 468 05 34  
+kontakt@healthquest.pl 
+http://www.healthquest.pl  
+Zamawiający 
+Medison Pharma Sp. z o.o.  
+ul. Hrubieszowska 2 
+01-209 Warszawa 
+Informacje dodatkowe 
+Opracowanie przygotowane na zlecenie i finansowane przez Medison Pharma Sp. z o.o. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+2 
+Spis treści 
+Wykaz skrótów i akronimów .................................................................................... 4 
+Streszczenie ....................................................................................................... 6 
+1 Cel analizy .................................................................................................... 9 
+2 Problem zdrowotny ........................................................................................ 10 
+2.1 Definicja problemu zdrowotnego ........................................................................ 10 
+2.2 Etiologia i patogeneza .................................................................................... 10 
+2.3 Rozpoznawanie ............................................................................................ 12 
+2.3.1 Diagnostyka ................................................................................................... 12 
+2.3.2 Ocena stopnia zaawansowania ............................................................................. 14 
+2.3.3 Stratyfikacja na podstawie ryzyka nawrotu .............................................................. 16 
+2.4 Obraz kliniczny, przebieg naturalny, powikłania i rokowanie ....................................... 23 
+2.5 Epidemiologia i obciążenie chorobą .................................................................... 25 
+2.6 Aktualne postępowanie medyczne ...................................................................... 30 
+2.7 Rekomendacje i wytyczne kliniczne .................................................................... 34 
+2.8 Wybór populacji docelowej .............................................................................. 44 
+3 Interwencja ................................................................................................ 45 
+3.1 Charakterystyka interwencji ............................................................................. 45 
+3.1.1 Status rejestracyjny wnioskowanej technologii .......................................................... 46 
+3.1.2 Zarejestrowane wskazania .................................................................................. 47 
+3.1.3 Dawkowanie i sposób podania .............................................................................. 48 
+3.1.4 Mechanizm działania ......................................................................................... 53 
+3.1.5 Przeciwwskazania ............................................................................................ 54 
+3.1.6 Przedawkowanie .............................................................................................. 54 
+3.1.7 Działania niepożądane ....................................................................................... 54 
+3.1.8 Kompetencje personelu ..................................................................................... 60 
+3.2 Status refundacyjny w Polsce ............................................................................ 60 
+3.3 Wnioskowane warunki refundacji dla cemiplimabu .................................................. 60 
+3.4 Uzasadnienie grupy limitowej i ceny dla cemiplimabu .............................................. 62 
+3.5 Rekomendacje refundacyjne ............................................................................ 62 
+3.5.1 Wcześniejsze oceny przez AOTMiT ......................................................................... 62 
+3.5.2 Przegląd rekomendacji refundacyjnych ................................................................... 67 
+4 Technologie opcjonalne .................................................................................. 70 
+4.1 Wybór technologii opcjonalnych dla wnioskowanego wskazania .................................... 70 
+4.2 Technologie opcjonalne refundowane w Polsce ...................................................... 71 
+5 Efekty zdrowotne ......................................................................................... 73 
+6 Rodzaj i jakość dowodów ................................................................................ 75 
+ 
+ 
+ 
+3 
+7 Podsumowanie ............................................................................................. 76 
+Aneks 1. Program lekowy ....................................................................................... 77 
+Spis rysunków ..................................................................................................... 81 
+Spis tabel ......................................................................................................... 82 
+Bibliografia ....................................................................................................... 83 
+ 
+ 
+ 
+ 
+4 
+Wykaz skrótów i akronimów 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+APD Analiza Problemu Decyzyjnego 
+AWMSG Walijska agencja HTA – All Wales Medicines Strategy Group 
+b.d. Brak danych 
+BCC Rak podstawnokomórkowy (ang. basal cell carcinoma) 
+CDA-AMC Kandadyjska agencja HTA - Canada’s Drug Agency / L’Agence des 
+médicaments du Canada 
+ChPL Charakterystyka produktu leczniczego 
+CI Przedział ufności (ang. confidence interval) 
+cSCC Kolczystokomórkowy rak skóry (ang. cutaneous squamous cell carcinoma) 
+DALY Wskaźnik określający lata życia skorygowane niesprawnością (ang. disability 
+adjusted life-years) 
+DNA Kwas deoksyrybonukleinowy 
+DR Nawrót odległy (ang. distant recurrence) 
+ECE Pozatorebkowe naciekanie węzła chłonnego (ang. extracapsular extension) 
+EMA Europejska Agencja ds. Leków (European Medicines Agency) 
+EPAR Europejskie publiczne sprawozdanie oceniające (ang. european public 
+assessment report) 
+G-BA Niemiecka agencja HTA - Gemeinsamer Bundesausschuss 
+GBD Globalne Obciążenie Chorobami (ang. Global Burden of Disease) 
+GRADE System oceny dowodów i zaleceń - Grading of Recommendations 
+Assessment, Development and Evaluation 
+HAS Francuska agencja HTA – Haute Authorite de Sante 
+HR Ryzyko względne (ang. hazard ratio) 
+HRQoL Jakość życia związana ze zdrowiem (ang. health-related quality of life) 
+HTA Ocena technologii medycznych (ang. health technology assessment) 
+IQWIG Niemiecka agencja HTA - Institut für Qualität und Wirtschaftlichkeit im 
+Gesundheitswesen 
+ITT Populacja pacjentów leczona zgodnie z zaplanowanym leczeniem 
+(ang. intention to treat) 
+LRR Nawrót miejscowy/regionalny (ang. locoregional recurrence) 
+MZ Ministerstwo Zdrowia 
+n.d. Nie dotyczy 
+n.r. Nie raportowano 
+NCPE Irlandzka agencja HTA - National Centre for Pharmacoeconomics 
+NFZ Narodowy Fundusz Zdrowia 
+NICE Brytyjska agencja HTA - National Institute for health and Care Excellence 
+NIHR Brytyjski narodowy instytut badawczy - National Institute for Health 
+Research 
+NMSC Nieczerniakowy nowotwór skóry (ang. non-melanoma skin cancer) 
+NNTB Liczba pacjentów, których należy leczyć w celu uzyskania dodatkowego 
+korzystnego punktu końcowego (ang. number needed to treat for an 
+additional beneficial outcome) 
+ 
+ 
+ 
+5 
+NNTH Liczba pacjentów, których należy leczyć w celu uzyskania dodatkowego 
+niekorzystnego punktu końcowego (ang. number needed to treat for an 
+additional harmful outcome) 
+OR Iloraz szans (ang. odds ratio) 
+OS Przeżycie całkowite (ang. overall survival) 
+p Istotność statystyczna 
+PBS Australijska agencja HTA - Pharmaceutical Benefits Scheme 
+PICOS Populacja, interwencja, komparator, wyniki zdrowotne i typ badań (ang. 
+population, intervention, comparison, outcomes, study) 
+PNI Naciekanie okołonerwowe (ang. perineural invasion) 
+QoL Jakość życia (ang. Quality of Life) 
+RCT Randomizowane badanie kliniczne z grupą kontrolną (ang. randomised 
+controlled trial) 
+RD Różnica ryzyka (ang. risk difference) 
+RSS Schemat podziału ryzyka (ang. risk sharing scheme) 
+cSCC Rak kolczystokomórkowy skóry (ang. cutaneous squamous cell carcinoma) 
+SD Odchylenie standardowe (ang. standard deviation) 
+SIGN Scottish Intercollegiate Guidelines Network 
+SMC Szkocka agencja HTA - Scottish Medicines Consortium 
+SR Przegląd systematyczny (ang. systematic review) 
+UK Zjednoczone Królestwo, Wielka Brytania 
+USG Ultrasonografia 
+UV Promieniowanie ultrafioletowe 
+UVB Zakres promieniowania ultrafioletowego B 
+YLL Utracone lata życia (ang. years of life lost) 
+ZN Niderlandzka agencja HTA – Zorginstituut Nederland 
+ 
+ 
+ 
+ 
+6 
+Streszczenie 
+Cel 
+Celem analizy jest zdefiniowanie problemu decyzyjnego dla raportu oceny technologii medycznej 
+przygotowywanego w związku z wnioskiem o finansowanie w ramach środków publicznych 
+cemiplimabu (Libtayo®) w leczeniu adjuwantowym pacjentów z kolczystokomórkowym rakiem skóry 
+(cSCC, ang. cutaneous squamous cell carcinoma) z wysokim ryzykiem wystąpienia nawrotu choroby 
+po zabiegu chirurgicznym, a następnie radioterapii. 
+Problem zdrowotny 
+Rak kolczystokomórkowy skóry (ICD-10: C44) jest jednym z najczęstszych nowotworów złośliwych 
+u ludzi i drugim co do częstości rakiem skóry po raku podstawnokomórkowym, odpowiadając za ok. 
+20% wszystkich nowotworów nieczerniakowych skóry [Stratigos 2020]. Szacowana globalna 
+zapadalność w 2019 r. wynosiła 30,30 przypadków na 100 000 osobolat [Hu 2022, Zhang 2021]. cSCC 
+klasyfikuje się jako nowotwór niskiego, wysokiego lub bardzo wysokiego ryzyka na podstawie cech 
+klinicznych, histologicznych i radiologicznych związanych z ryzykiem wystąpienia nawrotu [Stratigos 
+2023_p1, NCCN 2026]. Około 2%-6% pacjentów z cSCC uznaje się za osoby z wysokim ryzykiem 
+wystąpienia nawrotu (tj. nawrotu miejscowego [LRR] i/lub nawrotu odległego [DR]) po operacji 
+[Ebrahimi 2020, Regeneron 2025, Petre 2022], zgodnie z oceną opartą na szeregu czynników 
+określonych w wytycznych klinicznych dotyczących cSCC. Obejmują one cechy węzłowe i niewęzłowe 
+[Stratigos 2023_p1]. 
+Nawrót miejscowy/regionalny (LRR, ang. locoregional recurrence) lub nawrót odległy (DR, ang. 
+distant recurrence) po operacji wiążą się z niekorzystnymi wynikami leczenia, dlatego też 
+identyfikacja pacjentów z wysokim ryzykiem wystąpienia nawrotu cSCC ma kluczowe znaczenie dla 
+postępowania w przypadku cSCC, aby podjąć właściwą decyzję dotyczącą leczenia [Stratigos 2023_p1, 
+NCCN 2026]. 
+Epidemiologia 
+Według danych Krajowego Rejestru Nowotworów (KRN) w 2023 roku odnotowano w Polsce 18 838 
+nowotworów złośliwych skóry innych niż czerniak (C44), a współczynnik zachorowań wynosił 49,97/100 
+000 nowych przypadków nieczerniakowych nowotworów skóry (9 170 wśród mężczyzn i 9 668 wśród 
+kobiet) [KRN 2023]. W rzeczywistości liczba ta może być znacznie wyższa, ze względu na 
+prawdopdobne znaczne niedoszacowanie, wynikające z niepełnej sprawozdawczości 
+nieczerniakowych nowotworów skóry do KRN. Tę rozbieżność dobrze obrazują dostępne dane 
+dotyczące surowego współczynnika zachorowalności — KRN wskazuje, że w 2019 roku wynosił on 38,26 
+na 100 tys. osób, a w badaniach powołujących się na dane Narodowego Funduszu Zdrowia (NFZ) liczba 
+ta wynosi nawet 180 na 100 tys. osób. Na tej podstawie eksperci szacują, że rzeczywista liczba 
+pacjentów może nawet przekraczać 50 tys. rocznie [Onkologia.gov.pl]. 
+Częstość występowania cSCC oszacowano na 30,30 przypadków na 100 000 osobolat na całym świecie 
+na podstawie analizy danych z badania GBD 2019 [Hu 2022, Zhang 2021]. Szacunki te wahają się od 
+21,84 przypadków na 100 000 osobolat u kobiet do 41,39 przypadków na 100 000 osobolat u mężczyzn 
+[Zhang 2021]. Globalny wskaźnik zachorowalności na cSCC, standaryzowany względem wieku, wzrasta 
+liniowo wraz z wiekiem, a wskaźniki są wyższe u mężczyzn niż u kobiet we wszystkich grupach 
+wiekowych [Guo 2023]. 
+W Europie i globalnie obserwuje się istotny wzrost zapadalności na nieczerniakowe raki skóry, w tym 
+cSCC, związany ze starzeniem się populacji i zmianami stylu życia skutkującymi większą ekspozycją 
+na UV. Prognozy wskazują, że obciążenie tym nowotworem będzie nadal narastać [Stratigos 2020]. 
+ 
+ 
+ 
+7 
+Metody leczenia 
+Postępowanie chirurgiczne często jest najszybszą oraz najskuteczniejszą metodą prowadzącą do 
+wyleczenia, jednak wybierając strategię działania, należy uwzględnić między innymi zaawansowany 
+wiek chorego i obciążenia internistyczne, aspekt psychologiczny oraz estetyczny [Rutkowski 2025]. 
+Leczenie pacjentów z miejscowym rakiem kolczystokomórkowym skóry (cSCC) jest podzielone na 
+grupy ryzyka (tj. niskiego, wysokiego lub bardzo wysokiego ryzyka), aby zapewnić zastosowanie 
+odpowiedniego poziomu postępowania i obserwacji [Stratigos 2023_p2]. U wszystkich pacjentów 
+z miejscowym cSCC leczeniem pierwotnym jest zabieg chirurgiczny, przy czym radioterapia radykalna 
+stanowi alternatywną opcję leczenia pierwotnego u pacjentów, którzy nie kwalifikują się do zabiegu 
+chirurgicznego [Stratigos 2023_p2]. Po zabiegu chirurgicznym (lub radioterapii radykalnej) pacjenci 
+z cSCC niskiego ryzyka nie wymagają dodatkowych procedur lecznicznych. Z kolei pacjenci z cSCC 
+wysokiego ryzyka powinni zostać poddani ocenie w celu ustalenia, czy należy rozważyć dodatkowe 
+leczenie w celu zmniejszenia ryzyka nawrotu choroby [Stratigos 2023_p2]. 
+Według interdyscyplinarnych wytycznych opartych na europejskim konsensusie stwierdzono, że można 
+rozważyć zastosowanie uzupełniającej radioterapii u pacjentów z cSCC wysokiego ryzyka, u których 
+występuje wiele czynników ryzyka [Stratigos 2023_p2]. Wytyczne NCCN wskazują, że w przypadku 
+pacjentów, u których występują cechy wskazujące na wyjątkowo wysokie ryzyko zarówno w węzłach 
+chłonnych, jak i poza nimi, zaleca się rozważenie zastosowania cemiplimabu po uzupełniającej 
+radioterapii [NCCN 2026]. 
+Sytuacja refundacyjna 
+Preparat Libtayo® (cemiplimab) nie był dotąd i nie jest obecnie refundowany w Polsce we 
+wnioskowanym wskazaniu. 
+Preparat Libtayo® (cemiplimab) jest aktualnie refundowany w Polsce w innych wskazaniach: 
+• Leczenie pacjentów z niedrobnokomórkowym rakiem płuca w ramach programu lekowego 
+B.6. “Leczenie chorych na raka płuca (ICD-10: C34)”. 
+• Leczenie pacjentów z rakiem podstawnokomórkowym (BCC) w ramach programu lekowego 
+B.88. “Leczenie pacjentów chorych na raka podstawnokomórkowego skóry (ICD-10: C44)”. 
+• Leczenie pacjentów z kolczystokomórkowym rakiem skóry w ramach programu lekowego 
+B.125. “Leczenie chorych na kolczystokomórkowego raka skóry (ICD-10: C44.12, C44.22, 
+C44.32, C44.42, C44.52, C44.62, C44.72, C44.82, C44.92)”. Jest to wskazanie inne od 
+wnioskowanego i obejmuje dorosłych pacjentów z przerzutowym lub miejscowo 
+zaawansowanym rakiem kolczystokomórkowym skóry, którzy nie kwalifikują się do 
+radykalnego leczenia chirurgicznego lub radykalnej radioterapii. 
+• Leczenie pacjentów chorych na raka szyjki macicy w ramach programu lekowego B.159. 
+“Leczenie chorych na raka szyjki macicy (ICD-10: C53)”. 
+Schemat PICOS  
+Określony w ramach niniejszej analizy problemu decyzyjnego schemat PICOS (ang. population, 
+intervention, comparison, outcome, study type) obejmuje: 
+• (P) populację docelową, którą stanowią pacjenci z kolczystokomórkowym rakiem skóry (cSCC, 
+ang. cutaneous squamous cell carcinoma) z wysokim ryzykiem wystąpienia nawrotu choroby 
+po zabiegu chirurgicznym, a następnie radioterapii; 
+• (I) wnioskowaną interwencję, którą stanowi cemiplimab (Libtayo®); 
+• (C) komparatory, do których należy: 
+o standardowe postępowanie medyczne zdefiniowane jako obserwacja pacjenta; 
+• (O) wyniki zdrowotne, które obejmują:  
+o z zakresu skuteczności klinicznej:  
+ 
+ 
+ 
+8 
+▪ przeżycie całkowite (OS, ang. overall survival); 
+▪ przeżycie wolne od nawrotu choroby (DFS, ang. disease-free survival), 
+▪ przeżycie wolne od nawrotu odległego (FFDR, ang. freedom from distant 
+recurrence) 
+▪ przeżycie wolne od nawrotu miejscowego lub regionalnego (FFLRR, ang. 
+freedom from locoregional recurrence). 
+o bezpieczeństwo, tj. zdarzenia niepożądane; 
+o jakość życia. 
+• (S) typ badań, tj.: 
+o Opracowania pierwotne: 
+▪ randomizowane badania kliniczne z grupą kontrolną lub w przypadku ich 
+braku – badania obserwacyjne. 
+o Opracowania wtórne: 
+▪ przeglądy systematyczne lub metaanalizy spełniające kryteria przeglądu 
+systematycznego. 
+o Badania efektywności praktycznej: 
+▪ jakiekolwiek opracowania oceniające efektywność leku w warunkach 
+rzeczywistej praktyki klinicznej. 
+ 
+ 
+ 
+ 
+9 
+1 Cel analizy 
+Celem analizy jest zdefiniowanie problemu decyzyjnego dla raportu oceny technologii 
+medycznej przygotowywanego w związku z wnioskiem o finansowanie w ramach środków 
+publicznych cemiplimabu (Libtayo®) stosowanego w leczeniu adjuwantowym pacjentów 
+z kolczystokomórkowym rakiem skóry (cSCC, ang. cutaneous squamous cell carcinoma) 
+z wysokim ryzykiem wystąpienia nawrotu choroby po zabiegu chirurgicznym, a następnie 
+radioterapii. 
+Celem analizy problemu decyzyjnego jest opis zagadnień kontekstu klinicznego według 
+schematu PICOS (ang. population, intervention, comparison, outcomes, study type) 
+w odniesieniu do zastosowania cemiplimabu w docelowej populacji chorych: 
+• populacja, w której dana interwencja ma być stosowana (P), 
+• interwencja (I), 
+• komparatory (C), 
+• wyniki zdrowotne (O), 
+• rodzaj badań klinicznych (S).  
+W niniejszej analizie problemu decyzyjnego (APD) uwzględniono następujące aspekty:  
+• opis problemu zdrowotnego; 
+• przegląd aktualnych standardów postępowania terapeutycznego (ang. practice 
+guidelines) wraz z uwzględnieniem klasy zaleceń oraz poziomu wiarygodności zgodnie 
+z gradacją dowodów naukowych, a także uwzględnieniem pozycji analizowanego 
+preparatu w wyżej wymienionych wytycznych klinicznych; 
+• przegląd rekomendacji wybranych agencji oceny technologii medycznych (ang. 
+health technology assessment, HTA); 
+• prezentację analizowanego produktu leczniczego; 
+• wybór opcji terapeutycznych, z którymi należy porównać analizowany produkt 
+w ramach oceny technologii medycznych, a także zestawienie danych 
+farmakologicznych dla alternatywnych opcji terapeutycznych; 
+• prezentację efektów zdrowotnych związanych z leczeniem danej jednostki 
+chorobowej i jej przebiegu oraz istotnych z perspektywy chorego; 
+• prezentację aktualnego statusu finansowania ze środków publicznych analizowanych 
+substancji leczniczych; 
+• wskazanie propozycji sposobu finansowania analizowanej technologii w ramach 
+środków publicznych; 
+• schematyczny opis zagadnień kontekstu klinicznego według schematu PICO(S). 
+ 
+ 
+ 
+10 
+2 Problem zdrowotny 
+2.1 Definicja problemu zdrowotnego 
+Rak kolczystokomórkowy skóry (ang. Cutaneous Squamous Cell Carcinoma, cSCC; ICD-10: 
+C44) jest jednym z najczęstszych nowotworów złośliwych u ludzi i drugim co do częstości 
+rakiem skóry po raku podstawnokomórkowym, odpowiadając za ok. 20% wszystkich 
+nieczerniakowych nowotworów skóry [Stratigos 2020]. Szacowana globalna zapadalność 
+w 2019 r. wynosiła 30,30 przypadków na 100 000 osobolat [Hu 2022, Zhang 2021]. cSCC 
+klasyfikuje się jako nowotwór niskiego, wysokiego lub bardzo wysokiego ryzyka na podstawie 
+cech klinicznych, histologicznych i radiologicznych związanych z ryzykiem nawrotu [Stratigos 
+2023_p1, NCCN 2026]. Około 2%-6% pacjentów z cSCC uznaje się za osoby z wysokim ryzykiem 
+wystąpienia nawrotu (tj. nawrotu miejscowego [LRR] i/lub nawrotu odległego [DR]) po 
+operacji [Ebrahimi 2020, Regeneron 2025, Petre 2022], zgodnie z oceną opartą na szeregu 
+czynników określonych w wytycznych klinicznych dotyczących cSCC*. Obejmują one cechy: 
+• węzłowe (np. choroba węzłowa z rozszerzeniem pozatorebkowym [ECE]) oraz 
+[Stratigos 2023_p1, NCCN 2026], 
+• cechy niewęzłowe (np. naciekanie okołonerwowe [PNI], przerzuty pośrednie 
+[rozprzestrzenienie się z guza pierwotnego do węzłów/tkanek między guzem 
+pierwotnym a węzłami drenującymi], guzy T4 [guzy z rozległą inwazją kości 
+korowej/szpiku kostnego, podstawy czaszki i/lub otworów podstawy czaszki†] oraz 
+nawracający cSCC) [Stratigos 2023_p1, NCCN 2026, Keohane 2021]. 
+Nawrót miejscowy/regionalny (LRR, ang. locoregional recurrence) lub nawrót odległy (DR, 
+ang. distant recurrence) po operacji wiążą się z niekorzystnymi wynikami leczenia, dlatego 
+też identyfikacja pacjentów z wysokim ryzykiem wystąpienia nawrotu cSCC ma kluczowe 
+znaczenie dla postępowania w przypadku cSCC, aby podjąć właściwą decyzję dotyczącą 
+leczenia [Stratigos 2023_p1, NCCN 2026]. 
+Większość pierwotnych cSCC to guzy o stosunkowo indolentnym przebiegu, które przy 
+wczesnym rozpoznaniu i właściwym leczeniu chirurgicznym mają bardzo dobre rokowanie, 
+z 5‑letnimi wskaźnikami wyleczeń przekraczającymi 90% i niskim odsetkiem przerzutów 
+(<4%). Istnieje jednak wyraźnie wyodrębniona podgrupa tzw. cSCC wysokiego ryzyka, 
+charakteryzująca się istotnie większą skłonnością do wznowy miejscowej, zajęcia węzłów 
+chłonnych i zgonu z powodu choroby [Pazdrowski 2024]. 
+2.2 Etiologia i patogeneza 
+Etiologia 
+Rak kolczystokomórkowy skóry (cutaneous squamous cell carcinoma, cSCC) rozwija się 
+w wyniku kumulacji uszkodzeń genetycznych w keratynocytach naskórka, prowadzących do 
+ 
+* Klasyfikacja CSCC o wysokim ryzyku LRR i/lub DR po operacji różni się w zależności od wytycznych klinicznych, 
+a do określenia CSCC wysokiego ryzyka stosuje się kilka kryteriów. 
+† Na podstawie klasyfikacji stopnia zaawansowania AJCC-8 dla CSCC głowy i szyi. 
+ 
+ 
+ 
+11 
+zaburzeń kontroli proliferacji komórkowej, różnicowania oraz mechanizmów naprawy DNA. 
+W patogenezie nowotworu kluczową rolę odgrywają czynniki środowiskowe, immunologiczne 
+i genetyczne [Que 2018, Burton 2016]. cSCC może również powstawać w miejscach, 
+w których wcześniej występowały blizny (np. po oparzeniach) lub przewlekłe owrzodzenia 
+(a zatem przewlekłe stany zapalne) [AJCC 2010]. 
+Czynniki ryzyka rozwoju raka skóry 
+Promieniowanie ultrafioletowe (UV) 
+Najważniejszym czynnikiem etiologicznym raka kolczystokomórkowego skóry jest przewlekła 
+ekspozycja na promieniowanie ultrafioletowe, szczególnie UVB. Promieniowanie UV 
+prowadzi do mutacji DNA, w tym charakterystycznych mutacji w genach supresorowych 
+nowotworów (np. TP53), co sprzyja transformacji nowotworowej keratynocytów. Z tego 
+powodu zmiany najczęściej rozwijają się na skórze eksponowanej na słońce (twarz, uszy, 
+skóra głowy, grzbiety rąk) [Que 2018, Stratigos 2020, Leiter 2008]. 
+Immunosupresja 
+Immunosupresja stanowi jeden z najważniejszych czynników związanych z rozwojem postaci 
+wysokiego ryzyka cSCC. Pacjenci po przeszczepieniach narządów, chorzy leczeni przewlekle 
+lekami immunosupresyjnymi lub z nowotworami układu chłonnego wykazują wielokrotnie 
+zwiększone ryzyko zachorowania oraz bardziej agresywny przebieg choroby, w tym większe 
+ryzyko nawrotów i przerzutów [Burton 2016, Stratigos 2020, Karia 2013]. U pacjentów 
+z immunosupresją cSCC stanowi około 80% przypadków nieczerniakowych nowotworów skóry 
+(ang. non-melanoma skin cancer, NMSC) [Al-Rohil 2016]. Ponadto cSCC u pacjentów 
+z immunosupresją częściej nawraca niż cSCC u pacjentów z prawidłową odpornością [Al-
+Rohil 2016]. 
+Przewlekłe uszkodzenie skóry i stany zapalne 
+Rak kolczystokomórkowy może rozwijać się w obrębie przewlekłych owrzodzeń, blizn 
+pooparzeniowych, przetok oraz ognisk przewlekłego zapalenia (tzw. owrzodzenia Marjolina). 
+Nowotwory powstające w takich warunkach częściej wykazują agresywny przebieg kliniczny 
+i zaliczane są do zmian wysokiego ryzyka [Stratigos 2020, Burton 2016]. 
+Czynniki chemiczne i środowiskowe 
+Do czynników etiologicznych zalicza się również ekspozycję na substancje kancerogenne, 
+takie jak arsen, wielopierścieniowe węglowodory aromatyczne oraz promieniowanie 
+jonizujące. Ekspozycja ta może prowadzić do rozwoju mnogich zmian przednowotworowych 
+i raka kolczystokomórkowego [Que 2018, Leiter 2008]. 
+Zmiany przednowotworowe 
+Rak kolczystokomórkowy skóry często rozwija się na podłożu rogowacenia słonecznego 
+(actinic keratosis) lub choroby Bowena (SCC in situ). Obecność licznych zmian 
+przednowotworowych świadczy o długotrwałej ekspozycji na promieniowanie UV i zwiększa 
+ryzyko rozwoju inwazyjnego nowotworu [Que 2018, Stratigos 2020]. 

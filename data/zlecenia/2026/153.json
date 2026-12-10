@@ -1,0 +1,40 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9776-153-2026-zlc",
+ "pola": {
+  "produkt": "Zastosowanie leków zawierających w składzie sirolimusum",
+  "podstawa": "art. 40 ust. 1 ust. ref.",
+  "znak": "PLR2.4504.64.2026.ZL; 15.06.2026",
+  "dotyczy": "Przygotowania opinii Rady Przejrzystości"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/153/RPT/Raport_Syrolimus_off-label_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "41c42454ec1be21057dd442367fd8ca9dab6278e9432f9ac09ace00a0eefef26",
+   "rozmiar": 428747,
+   "tekst": "teksty/aotmit/2026/153/RPT_41c42454ec.txt"
+  },
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 133/2026 do zlecenia: 153/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/153/ORP/260914.271.133%20Sirolimusum%20artykuł%2040%20zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "8d2f9fb84bee0c4fa74d835266ddc144412e875d4bdeb6bb3972c6acd56fb9ff",
+   "rozmiar": 389198,
+   "tekst": "teksty/aotmit/2026/153/ORP_8d2f9fb84b.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-07-16 15:14:53",
+ "poprawiono": "2026-09-18 15:02:41",
+ "data_wplyniecia": "2026-06-15",
+ "nr": "153/2026",
+ "lp": 153,
+ "rok": 2026,
+ "produkt_lista": "Zastosowanie leków zawierających w składzie sirolimusum",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

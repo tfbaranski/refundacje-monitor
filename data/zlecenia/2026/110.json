@@ -1,0 +1,40 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9682-110-2026-zlc",
+ "pola": {
+  "produkt": "Zasadność wprowadzenia zmian w programie lekowym B.160 Leczenie pacjentek z ciężką postacią osteoporozy pomenopauzalnej (ICD-10: M80.0)",
+  "podstawa": "art. 16 a ust. 5 ust. ref.",
+  "znak": "PLR2.4504.145.2026.PT; 10.06.2026",
+  "dotyczy": "Przygotowania opinii Prezesa Agencji"
+ },
+ "dokumenty": [
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 108/2026 do zlecenia: 110/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/110/ORP/260728.213.108%20Zmiany%20w%20programie%20lekowym%20B.160.%20artykuł%2031s%20zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "08399ede8b3fdc5e091b428730a9c09d9e22b6fb5abbe2381ddcec630a959d39",
+   "rozmiar": 351236,
+   "tekst": "teksty/aotmit/2026/110/ORP_08399ede8b.txt"
+  },
+  {
+   "typ": "OPZ",
+   "nazwa": "Opinia 55/2026 do zlecenia 110/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/110/OPZ/2026%2007%2028%20Opinia%2055_2026%20Zmiany%20program%20B.160.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "67c1c221204a8a4505b019a1a4ba284db53ae6c9ca3a45285cc4962603cd741a",
+   "rozmiar": 240882,
+   "tekst": "teksty/aotmit/2026/110/OPZ_67c1c22120.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-06-17 15:19:36",
+ "poprawiono": "2026-08-04 08:06:29",
+ "data_wplyniecia": "2026-06-10",
+ "nr": "110/2026",
+ "lp": 110,
+ "rok": 2026,
+ "produkt_lista": "Zasadność wprowadzenia zmian w programie lekowym B.160 Leczenie pacjentek z ciężką postacią osteoporozy pomenopauzalnej (ICD-10: M80.0)",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

@@ -1,0 +1,49 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9515-42-2026-zlc",
+ "pola": {
+  "produkt": "Zasadność zakwalifikowania świadczeń: „Endoprotezoplastyka pierwotna częściowa kolana z zastosowaniem systemu robotowego” oraz „Endoprotezoplastyka pierwotna całkowita kolana z zastosowaniem systemu robotowego” kako świadczenia gwarantowane z zakresu ambulatoryjnej opieki specjalistycznej",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "ASG.781.1.2026.PM; 27.02.2026",
+  "dotyczy": "Przygotowania rekomendacji Prezesa Agencji"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/042/RPT/DMiOSZ.4100.1.2026%20Raport%20Endoprotezoplastyka%20robotowa_zakreslenia_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "cf96278a11d1dd15af8894ea2c8bebf30ea46846823542afc335f188ddaf92c9",
+   "rozmiar": 4535032,
+   "tekst": "teksty/aotmit/2026/042/RPT_cf96278a11.txt"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 157/2026 do zlecenia: 42/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/042/SRP/261026.299.157%20endoprotezoplastyki%20kolana%20artykuł%2031c%20zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "9f03c0c894fd611695265f0509a7c671eb63f35f4484337ca2346c329e037e1c",
+   "rozmiar": 368934,
+   "tekst": "teksty/aotmit/2026/042/SRP_9f03c0c894.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 163/2026 do zlecenia 42/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/042/REK/Rekomendacja%20163%202026%20Endoprotezoplastyka%20kolana%20wspomagana%20robotowo.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "7d17b2e783461b12b448eda8c1319a4abb24efa2f3a8a1f4b9d9657bf01cd879",
+   "rozmiar": 174470,
+   "tekst": "teksty/aotmit/2026/042/REK_7d17b2e783.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-03-04 14:47:08",
+ "poprawiono": "2026-11-05 18:28:24",
+ "data_wplyniecia": "2026-02-27",
+ "nr": "42/2026",
+ "lp": 42,
+ "rok": 2026,
+ "produkt_lista": "Zasadność zakwalifikowania świadczeń: „Endoprotezoplastyka pierwotna częściowa kolana z zastosowaniem systemu robotowego” oraz „Endoprotezoplastyka pierwotna całkowita kolana z zastosowaniem systemu robotowego” kako świadczenia gwarantowane z zakresu ambulatoryjnej opieki specjalistycznej",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

@@ -1,0 +1,100 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9416-3-2026-zlc",
+ "pola": {
+  "produkt": "Embavi, Apixabanum, tabl. powl., 5 mg, 60 szt., GTIN: 05995327201337; Embavi, Apixabanum, tabl. powl., 2,5 mg, 60 szt., GTIN: 05995327201269",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2631.2025.4.DGO PLR.4500.2632.2026.4.DGO; 08.01.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "20.03.2026r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 3/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/003/AW/003_AW_OTOW.4130.1.2026_Embavi_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "41ae8dfbf39771fc9d42323bb47c251bd1c6d2ba094899dbd20e406987e7253d",
+   "rozmiar": 1083628,
+   "tekst": "teksty/aotmit/2026/003/AW_41ae8dfbf3.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 3/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/003/AW/003_AW_OTOW.4130.1.2026_Embavi_AK.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "a02d6d0bf02113991284534d4252b96e4a72cba0310e8f039ed6044f23fb4bdc",
+   "rozmiar": 1793278
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 3/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/003/AW/003_AW_OTOW.4130.1.2026_Embavi_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "e8773f4356b75b77b265e7dce7aaadde5e55ad5d41bc6653bc50afa017335b34",
+   "rozmiar": 1169962
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 3/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/003/AW/003_AW_OTOW.4130.1.2026_Embavi_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "e3a24e68f762445b8e560e8cd255dbf752c73a40dc80a0f1d63a5e1528eda5e4",
+   "rozmiar": 741576
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 3/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/003/AW/003_AW_OTOW.4130.1.2026_Embavi_UZUP.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "03df213eeb31a616a59d3010d1e025d215959953d3968e2496ba6d8ab70faa27",
+   "rozmiar": 321707
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 3/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/003/AWA/003_OTOW.4130.1.2026_Embavi_AWA_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "77a1a7d553c5e3f0f7e1e97ac9f862cfcee30b161149d5b0edf14444eeae48da",
+   "rozmiar": 974772,
+   "tekst": "teksty/aotmit/2026/003/AWA_77a1a7d553.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 3/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/003/UW/003%20uwagi%20do%20analizy%20OTOW.4130.1.2026%20Embavi.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "740ad2a553015aebbf9449e05e6246acb609101fb51ab95ffa32099ddeba64e7",
+   "rozmiar": 44378
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 34/2026 do zlecenia: 3/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/003/SRP/260323.071.34%20Embavi%20artykuł%2035_zacz_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "c8fdf1d673072f892408a16433c0257ec9880a080b97040202ed708f43f271e8",
+   "rozmiar": 399106,
+   "tekst": "teksty/aotmit/2026/003/SRP_c8fdf1d673.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 38/2026 do zlecenia 3/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/003/REK/2026%2003%2024%20Rekomendacja%2038_2026%20Embavi%20Publikacja_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "8022a0a89e8ca27ecff7ca5144dd24f4d8db914ea766168c39a8a84c432b58b4",
+   "rozmiar": 454567,
+   "tekst": "teksty/aotmit/2026/003/REK_8022a0a89e.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-01-16 13:14:42",
+ "poprawiono": "2026-03-26 16:39:57",
+ "data_wplyniecia": "2026-01-08",
+ "nr": "3/2026",
+ "lp": 3,
+ "rok": 2026,
+ "produkt_lista": "Embavi, Apixabanum, tabl. powl., 5 mg, 60 szt., GTIN: 05995327201337; Embavi, Apixabanum, tabl. powl., 2,5 mg, 60 szt., GTIN: 05995327201269",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

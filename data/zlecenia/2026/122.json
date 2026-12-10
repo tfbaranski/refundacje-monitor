@@ -1,0 +1,102 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9714-122-2026-zlc",
+ "pola": {
+  "produkt": "Vyjuvek, beremagene geperpavec, zawiesina i podłoże żelowe do sporządzania żelu, PFU/ml, 1 fiolka 1 ml zawiesiny + 1 fiol 1,5 ml żelu, GTIN: 04150197877292",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.316.2026.21.ZLE; 03.07.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "11.09.2026r. OTOW.4131.5.2026 Michał Opuchlik Uwaga 1 Dotyczy niepewności związanej z przyjętymi wartościami użyteczności oraz ich wpływem na wyniki analizy ekonomicznej. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga 2 Dotyczy niepewności związanej z zakładanym stopniem wykorzystania dzielenia fiolek w praktyce klinicznej. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga 3 Dotyczy braku wykazania efektywności kosztowej ocenianej technologii oraz niskiego prawdopodobieństwa jej opłacalności w analizie probabilistycznej. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga 4 Odniesiono się do niepewności związanej z prognozowanym udziałem rynkowym ocenianej technologii po objęciu jej refundacją. Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 122/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/122/AW/122_AW_OTLI.4313.3.2026_Vyjuvek_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "d18283a5abb2ed83a60dd68841354c2025827686407402761e94c053439e86f3",
+   "rozmiar": 1980203,
+   "tekst": "teksty/aotmit/2026/122/AW_d18283a5ab.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 122/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/122/AW/122_AW_OTLI.4313.3.2026_Vyjuvek_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "d92e434ed96107c86c7e23118fd1f58cd2a08e194add36783c64927704d60f76",
+   "rozmiar": 2514501
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 122/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/122/AW/122_AW_OTLI.4313.3.2026_Vyjuvek_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "0165f9464fab9529cfabe45ec054596af8bcc712f5764c69d5c56276b5c47676",
+   "rozmiar": 2195251
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 122/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/122/AW/122_AW_OTLI.4313.3.2026_Vyjuvek_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "415be2a3d830708dc214d092cbeaf54a11e7e3f3c3634fe62e57031317f1e30d",
+   "rozmiar": 902577
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 122/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/122/AW/122_AW_OTLI.4131.3.2026_Vyjuvek_odp_wym_min.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "d226cae70f17ba84c93906db094d7a6946e88e53bb6e085a106f55d3b698b74f",
+   "rozmiar": 253077
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 122/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/122/AWA/122_AWA_OTLI.4131.3.2026_Vyjuvek_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "d042af8f350175be0ec5649b2b1670f8c49e4f52638db39c4ea639dc647a8836",
+   "rozmiar": 940606,
+   "tekst": "teksty/aotmit/2026/122/AWA_d042af8f35.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 122/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/122/UW/122_UW_FORM_OTLI.4131.3.2026_Vyjuvek.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "e460a2f68ce6aa4ddf33e6a29d532faaeb472b423082efbad337f8590900cd82",
+   "rozmiar": 42169
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 134/2026 do zlecenia: 122/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/122/SRP/260914.266.134%20Vyjuvek%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "82bc797ff253d3037dfd6f3ade9ece1d30914963784ff986ba1930285f7c7b6e",
+   "rozmiar": 563225,
+   "tekst": "teksty/aotmit/2026/122/SRP_82bc797ff2.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 140/2026 do zlecenia MZ nr 122/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/122/REK/2026%2009%2018%20Rekomendacja%20140_2026%20Vujuvek%20Biuletyn_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "f609f555daba3a703c8b5a885dfcae13847aad6f8b9fbf5255a8d0d10f6a361e",
+   "rozmiar": 453381,
+   "tekst": "teksty/aotmit/2026/122/REK_f609f555da.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "Michał Opuchlik"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu Vyjuvek (beremagene geperpavec) w ramach programu lekowego: „Leczenie dystroficznego pęcherzowego oddzielania się naskórka (ICD 10: Q81.2)”",
+ "awa_nr": "OTOW.4131.5.2026",
+ "utworzono": "2026-07-15 14:00:13",
+ "poprawiono": "2026-09-22 09:44:50",
+ "data_wplyniecia": "2026-07-03",
+ "nr": "122/2026",
+ "lp": 122,
+ "rok": 2026,
+ "produkt_lista": "Vyjuvek, beremagene geperpavec, zawiesina i podłoże żelowe do sporządzania żelu, PFU/ml, 1 fiolka 1 ml zawiesiny + 1 fiol 1,5 ml żelu, GTIN: 04150197877292",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

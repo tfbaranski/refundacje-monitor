@@ -1,0 +1,32 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9791-159-2026-zlc",
+ "pola": {
+  "produkt": "Pemetreksed w skojarzeniu z karboplatyną",
+  "wskazanie": "w leczeniu chorych na radjojodoopornego raka zróżnicowanego tarczycy w stadium zaawansowanym po wyczerpaniu możliwości leczenia inhibitorami kinaz tyrozynowych",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4504.235.2.2026.KK; 30.07.2026",
+  "dotyczy": "Przygotowania opinii Rady Przejrzystości"
+ },
+ "dokumenty": [
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 124/2026 do zlecenia: 159/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/159/ORP/260824.248.124%20pemetreksed%20artykuł%2040%20zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "05b352b46a5b5c106005fba0ca20c041bfc40e62054e054c960e3bbb939dfeae",
+   "rozmiar": 389265,
+   "tekst": "teksty/aotmit/2026/159/ORP_05b352b46a.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-07-30 08:24:39",
+ "poprawiono": "2026-09-08 09:56:12",
+ "data_wplyniecia": "2026-07-30",
+ "nr": "159/2026",
+ "lp": 159,
+ "rok": 2026,
+ "produkt_lista": "Pemetreksed w skojarzeniu z karboplatyną",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

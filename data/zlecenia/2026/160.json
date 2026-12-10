@@ -1,0 +1,99 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9793-160-2026-zlc",
+ "pola": {
+  "produkt": "Nucala, Mepolizumabum, roztwór do wstrzykiwań w ampułko-strzykawce, 100 mg, 1 amp. -strzyk., kod GTIN: 05909991407148,Nucala, Mepolizumabum, roztwór do wstrzykiwań we wstrzykiwaczu, 100 mg, 1 wstrzykiwacz, kod GTIN: 05909991407018",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.387.2026.18.SGÓ PLR.4500.388.2026.18.SGÓ; 17.07.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "22.10.2026r. Uwaga nr 1. Przedstawiono stanowisko dotyczące znaczenia klinicznego ocenianej technologii i niezaspokojonych potrzeb zdrowotnych pacjentów z POChP. Uwaga ma charakter ogólny i nie wpływa na wnioskowanie przedstawione w AWA. Uwaga nr 2 . Dotyczy porównania warunków RSS dla produktu leczniczego Nucala we wnioskowanym wskazaniu i pozostałych programach lekowych. Wnioskodawca przedstawił wyjaśnienia dotyczące warunków refundacji obowiązujących na dzień złożenia wniosku. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga nr 3 . Dotyczy możliwości wykorzystania wyników metaanalizy badań MATINEE, METREX i METREO. Przedstawiono dodatkowe wyjaśnienia oraz wyniki metaanalizy opartej na danych opublikowanych. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga nr 4 . Odnosi się do zasadności uwzględnienia dupilumabu jako technologii alternatywnej. Przedstawiono uzasadnienie w przedmiotowym zakresie. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga nr 5 . Dotyczy zasadności zastosowania analizy minimalizacji kosztów dla porównania mepolizumabu z dupilumabem. Przedstawiono wyjaśnienia dotyczące wyboru techniki analitycznej. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga nr 6. Odnosi się do zasadności uwzględnienia wyłącznie terapii trójlekowej jako komparatora. Przedstawiono wyjaśnienia w przedmiotowym zakresie. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga dotyczy podkreślenia znaczenia klinicznego mepolizumabu u chorych na POChP z fenotypem eozynofilowym oraz interpretacji dostępnych wyników badań klinicznych. Uwaga nie wpływa na wnioskowanie z AWA Wskazano na wysoką niezaspokojoną potrzebę zdrowotną pacjentów z eozynofilową postacią POChP oraz przedstawiono opis przypadku pacjentki leczonej mepolizumabem w ramach RDTL, u której uzyskano znaczną poprawę stanu klinicznego. Uwaga nie wpływa na wnioskowanie z AWA. Podkreślono znaczenie kliniczne mepolizumabu w leczeniu eozynofilowej postaci POChP oraz przedstawiono dane z badań klinicznych i doświadczenia z praktyki klinicznej, wskazujące na możliwość ograniczenia liczby zaostrzeń u chorych z wysoką niezaspokojoną potrzebą terapeutyczną. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga dotyczy braku dostępu do leczenia biologicznego POChP w Polsce oraz potrzeby jego wprowadzenia zgodnie z międzynarodowymi wytycznymi. Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 160/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/160/AW/160_AW_Nucala_OTLI.4131.5.2026_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "6c29ab42b44e96f93f68331e4b55c620458c59bd4eee666639655c74040c6c5c",
+   "rozmiar": 8074978,
+   "tekst": "teksty/aotmit/2026/160/AW_6c29ab42b4.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 160/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/160/AW/160_AW_Nucala_OTLI.4131.5.2026_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "a1e56e3371a6269ff9ec09a0ddeb333ecc8539523f2980aca862394a6787426a",
+   "rozmiar": 27956991
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 160/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/160/AW/160_AW_Nucala_OTLI.4131.5.2026_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "d2be0f38754ca6e0b266ca4e618f6bdc36ba55c1c3bcd5c2637665f940522b2b",
+   "rozmiar": 11791516
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 160/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/160/AW/160_AW_Nucala_OTLI.4131.5.2026_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "728041561e461f2bace3e84c71fe28dbd2c347f564fc2276f72b21fdc69c1e81",
+   "rozmiar": 8447146
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 160/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/160/AWA/160_AWA_Nucala_OTLI.4131.5.2026.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "3f4f2fa65155f00ad86908ce3bdc2623b06bd50fea05ebb4043eabadfc57790f",
+   "rozmiar": 6778376,
+   "tekst": "teksty/aotmit/2026/160/AWA_3f4f2fa651.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 160/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/160/UW/160_UW_FORM_OTLI.4131.5.2026_Nucala.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "bcd6d0b8863d468bd3c4696f4a2c18e6c6602909234530e5fa50cb1bcf7d2b8c",
+   "rozmiar": 42623
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 160/2026 do zlecenia: 160/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/160/SRP/261026.302.160%20Nucala%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "fc04b179bc1f2ac910d613a9e3595c5c6ca67d1f626d460c5d8dc83e88d2195d",
+   "rozmiar": 479034,
+   "tekst": "teksty/aotmit/2026/160/SRP_fc04b179bc.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 166/2026 do zlecenia 160/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/160/REK/Rekomendacja%20nr%20166_2026%20do%20zlecenia%20160_2026_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "18d67fc2e17e130f5a7fde9f87d99ca6cc30dff0f1a3249e9a8a25a71a3234d8",
+   "rozmiar": 795840,
+   "tekst": "teksty/aotmit/2026/160/REK_18d67fc2e1.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "LP",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Nucala (mepolizumab) w ramach programu lekowego: „Leczenie przewlekłej obturacyjnej choroby płuc (POChP) (ICD-10: J44)”",
+ "awa_nr": "OTLI.4131.5.2026",
+ "utworzono": "2026-07-30 08:24:47",
+ "poprawiono": "2026-11-02 23:32:42",
+ "data_wplyniecia": "2026-07-17",
+ "nr": "160/2026",
+ "lp": 160,
+ "rok": 2026,
+ "produkt_lista": "Nucala, Mepolizumabum, roztwór do wstrzykiwań w ampułko-strzykawce, 100 mg, 1 amp. -strzyk., kod GTIN: 05909991407148,Nucala, Mepolizumabum, roztwór do wstrzykiwań we wstrzykiwaczu, 100 mg, 1 wstrzykiwacz, kod GTIN: 05909991407018",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

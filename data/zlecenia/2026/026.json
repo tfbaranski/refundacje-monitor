@@ -1,0 +1,102 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9478-26-2026-zlc",
+ "pola": {
+  "produkt": "Keytruda, pembrolizumabum, koncentrat do sporządzania roztworu do infuzji, 25 mg/ml, 1 fiol., GTIN: 05901549325126",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2702.2025.11.KKL; 12.02.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "26.06.2026r. OTAP.4131.3.2026 Elżbieta Kozik W Uwadze wskazano dolegliwości i problemy społeczne pacjentów z nowotworami głowy i szyi. Podkreślono, iż wnioskowana technologia stanowi nadzieję dla pacjentów na wydłużenie czasu do nawrotu choroby, bez pogorszenia jakości życia. Zadeklarowano, iż według Stowarzyszenia Ruch Onkologiczny PARS udostępnienie terapii pembrolizumabem w leczeniu okołooperacyjnym dla wskazanej we wniosku grupy pacjentów jest zasadne. Anna Kupiecka W ramach Uwagi przedstawiono działania Fundacji OnkoCafe, w tym na rzecz pacjentów z nowotworami głowy i szyi. Według Fundacji refundacja okołooperacyjnej terapii pembrolizumabem we wnioskowanym wskazaniu jest nową szansą dla pacjentów, zmiana paradygmatu oraz spełnienie zapowiedzi resortu zdrowia dotyczących nadania priorytetu dla terapii stosowanych na wczesnym etapie choroby. Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 26/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/026/AW/26_AW_OTAP.4131.3.2026_Keytruda_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "0468d302c903ff7111467835a8d8b1780eec94ed261dd087ffe5c43960591c7b",
+   "rozmiar": 14337438
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 26/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/026/AW/26_AW_OTAP.4131.3.2026_Keytruda_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "ec43629c6b8527639ec743776e880c9f733eda9dfacbb52627dbfc0aadf3489e",
+   "rozmiar": 14677703
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 26/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/026/AW/26_AW_OTAP.4131.3.2026_Keytruda_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "1fe45f27ae101cb2d529b73ea086f6f524ea2fb834cd9a3dc1081284dbab04b6",
+   "rozmiar": 15096427
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 26/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/026/AW/26_AW_OTAP.4131.3.2026_Keytruda_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "3455e444a157ab1e8bf351a3f94810601c2e2477ae98596ddc09e6e1ba2ac232",
+   "rozmiar": 11331909
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 26/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/026/AW/26_AW_OTAP.4131.3.2026_Keytruda_odp_wym_min.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "7d3e43c8e76a5b8a71024626c5bc7fd30079beeed595f34f119c7634736077ef",
+   "rozmiar": 2813506
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 26/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/026/AWA/26_AWA_OTAP.4131.3.2026_Keytruda_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "ebdfbd5f7e6e75e2bf50a0c51a8b3171399e446a6149be6c77de6c961155dfbe",
+   "rozmiar": 992601,
+   "tekst": "teksty/aotmit/2026/026/AWA_ebdfbd5f7e.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 26/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/026/UW/026%20formularz%20uwag%20OTAP.4131.3.2026%20Keytruda.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "3bfc3e645b510add92b9603180f9b6d4025a55287df856803d9ffaa0469af80c",
+   "rozmiar": 44142
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 82/2026 do zlecenia: 26/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/026/SRP/260629.176.82%20Keytruda%20artykuł%2035%20zacz%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "598d7954ca6a4f2d2719d2e1eaee01001c0c33a2453929535732620c0b509a2f",
+   "rozmiar": 484178,
+   "tekst": "teksty/aotmit/2026/026/SRP_598d7954ca.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 88/2026 do zlecenia MZ nr 26/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/026/REK/Rekomendacja%2088_2026%20Keytruda%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "98a24a7734e64b54ae4f60eac73e036f2ca3b226ff4e7e19833dbed8f2d63c98",
+   "rozmiar": 640684,
+   "tekst": "teksty/aotmit/2026/026/REK_98a24a7734.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "Elżbieta Kozik",
+  "Anna Kupiecka"
+ ],
+ "awa_tytul": "Tytuł analizy weryfikacyjnej Wniosek o objęcie refundacją produktu leczniczego Keytruda (pembrolizumab) w ramach programu lekowego „Leczenie chorych z płaskonabłonkowym rakiem narządów głowy i szyi (ICD-10 C01, C02, C03, C04, C05, C06, C09, C10, C12, C13, C14, C32)”",
+ "awa_nr": "OTAP.4131.3.2026",
+ "utworzono": "2026-02-23 14:16:26",
+ "poprawiono": "2026-07-03 12:08:44",
+ "data_wplyniecia": "2026-02-12",
+ "nr": "26/2026",
+ "lp": 26,
+ "rok": 2026,
+ "produkt_lista": "Keytruda, pembrolizumabum, koncentrat do sporządzania roztworu do infuzji, 25 mg/ml, 1 fiol., GTIN: 05901549325126",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

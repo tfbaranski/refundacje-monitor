@@ -1,0 +1,31 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9505-37-2026-zlc",
+ "pola": {
+  "produkt": "Zasadność wprowadzenia zmian w programie lekowym B.38 Leczenie niskorosłych dzieci z przewlekłą niewydolnością nerek (ICD-10 N18)",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4504.39.2026.EL; 03.03.2026",
+  "dotyczy": "Przygotowania materiałów analitycznych"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/037/RPT/37_OTAP.4121.1.2026%20zmiany%20PL%20B.38%20raport%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "cb6cf287d6b44feb46c8a25d5c091936d7c032462f934ce36b4b66ce9c17aa68",
+   "rozmiar": 633650,
+   "tekst": "teksty/aotmit/2026/037/RPT_cb6cf287d6.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-03-04 14:42:09",
+ "poprawiono": "2026-05-21 13:18:16",
+ "data_wplyniecia": "2026-03-03",
+ "nr": "37/2026",
+ "lp": 37,
+ "rok": 2026,
+ "produkt_lista": "Zasadność wprowadzenia zmian w programie lekowym B.38 Leczenie niskorosłych dzieci z przewlekłą niewydolnością nerek (ICD-10 N18)",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

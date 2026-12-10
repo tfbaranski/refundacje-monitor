@@ -1,0 +1,100 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9728-129-2026-zlc",
+ "pola": {
+  "produkt": "Keytruda, Pembrolizumabum, Roztwór do wstrzykiwań, 395 mg, 1 fiol., GTIN: 00191778025637, Keytruda, Pembrolizumabum, Roztwór do wstrzykiwań, 790 mg, 1 fiol., GTIN: 00191778025644",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.579.2026.14.DWI PLR.4500.580.2026.14.DWI; 09.07.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "26.10.2026r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 129/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/129/AW/AW_Keytruda_SC_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "c889802ac5b6360ffabd5d9dbdf0ab7d6a900d1d386da532a7c01b3eab5553aa",
+   "rozmiar": 11534621,
+   "tekst": "teksty/aotmit/2026/129/AW_c889802ac5.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 129/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/129/AW/AW_Keytruda_SC_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "e3102f2109311f1400b353903ed618d763e1cc387972bdac9240406acf088823",
+   "rozmiar": 7274501
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 129/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/129/AW/AW_Keytruda_SC_CMA.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "4b32757b3f6c9502edce6cdd0f81ed69fa566e04b8481227b9dd0eed2facdcbe",
+   "rozmiar": 2716104
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 129/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/129/AW/AW_Keytruda_SC_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "2acc5dc77ce8037da1a1e99eb69e2729a7b444f3c117c0d65c4bd9ab2ab688de",
+   "rozmiar": 10630642
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 129/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/129/AW/AW_Keytruda_SC_odpowiedz_wym_min.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "0814b3ebaac711907ce6d444769bda8f3604bf565cee9ae2a16c93ee7667c71b",
+   "rozmiar": 1072988
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 129/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/129/AWA/AWA_Keytruda_SC_raport_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "6adc5358ab4c5388bdb7a7f417b050f0dcd53107e5dd967e2ad9e365370d67d5",
+   "rozmiar": 1485471,
+   "tekst": "teksty/aotmit/2026/129/AWA_6adc5358ab.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej do zlecenia 129/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/129/UW/UW_FORM_Keytruda_SC.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "1ec8eb5a39e222d15028ad4626deffe8f14c0ad656f47d3822b2d7215b8504eb",
+   "rozmiar": 44383
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 163/2026 do zlecenia: 129/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/129/SRP/261028.307.163%20Keytruda%20program%20lekowy%20B.5%20artykuł%2035%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "2355885f452b5d3271c8476ed3357dd39a77ffdca14c6680ae33954e986802e4",
+   "rozmiar": 530891,
+   "tekst": "teksty/aotmit/2026/129/SRP_2355885f45.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 129/2026 do zlecenia 129/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/129/REK/2026%2010%2030%20Rekomendacja%20169_2026%20Keytruda%20B5%20Biuletyn_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "2a0631714415bb0fc10a672497eb726f805acea50719e3200a0c1d3a9b4b2b1f",
+   "rozmiar": 603294,
+   "tekst": "teksty/aotmit/2026/129/REK_2a06317144.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-07-15 14:01:01",
+ "poprawiono": "2026-11-12 14:28:03",
+ "data_wplyniecia": "2026-07-09",
+ "nr": "129/2026",
+ "lp": 129,
+ "rok": 2026,
+ "produkt_lista": "Keytruda, Pembrolizumabum, Roztwór do wstrzykiwań, 395 mg, 1 fiol., GTIN: 00191778025637, Keytruda, Pembrolizumabum, Roztwór do wstrzykiwań, 790 mg, 1 fiol., GTIN: 00191778025644",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

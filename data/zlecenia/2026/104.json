@@ -1,0 +1,50 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9667-104-2026-zlc",
+ "pola": {
+  "produkt": "Ryplazim, plasminogen, proszek do sporządzania roztworu do infuzji dożylnych 68,8 mg",
+  "wskazanie": "niedobór plazminogenu u pacjentów pediatrycznych",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.1192.2026.1.AB; 03.06.2026",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/104/RPT/Raport_Ryplazim.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "183e376870a8faf15707201386a88d5c7968b8f877deea4cf5099856299572a4",
+   "rozmiar": 266476,
+   "tekst": "teksty/aotmit/2026/104/RPT_183e376870.txt"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 112/2026 do zlecenia: 104/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/104/SRP/260803.222.112%20Ryplazim%20artykuł%2039.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "b547b3b153174b58da7052f912c3da3fcc4a5e775a736eff74cc5e63cd59c0a9",
+   "rozmiar": 372010,
+   "tekst": "teksty/aotmit/2026/104/SRP_b547b3b153.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacji nr 118/2026 do zlecenia MZ 104/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/104/REK/2026%2008%2013%20Rekomendacja%20118_2026%20Ryplazim%20Biuletyn.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "bc96f7c73132b6ce496069018cf441849d3cbf8cdadf852831388413b8b22614",
+   "rozmiar": 704558,
+   "tekst": "teksty/aotmit/2026/104/REK_bc96f7c731.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-06-09 10:47:45",
+ "poprawiono": "2026-08-17 11:36:46",
+ "data_wplyniecia": "2026-06-03",
+ "nr": "104/2026",
+ "lp": 104,
+ "rok": 2026,
+ "produkt_lista": "Ryplazim, plasminogen, proszek do sporządzania roztworu do infuzji dożylnych 68,8 mg",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

@@ -1,0 +1,102 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9541-50-2026-zlc",
+ "pola": {
+  "produkt": "Rinvoq, Upadacitinibum, tabl. o przedłużonym uwalnianiu, 15 mg, 28 szt., GTIN: 08054083020504",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2594.2025.11.DGO; 30.03.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "03.07.2026r. OTAD.4131.8.2026 Cezary Andrzej Głogowski Uwaga 1 Uwaga odnosi się do opisanego ograniczenia o braku wiarygodnych danych wykraczających poza zasadniczy okres badania oraz w związku z tym ograniczonemu wnioskowaniu o długoterminowej skuteczności leczenia. Wnioskodawca w swojej odpowiedzi zwrócił uwagę, iż pojawiła się na stronach EMA zaktualizowana wersja Charakterystyki Produktu Leczniczego dla leku Rinvoq posiadająca w swoim opisie wyniki pochodzące z okresu kontynuacyjnego badania SELECT-GCA obejmującego obserwację do 104. tygodnia. Uwaga 2 W uwadze przedstawiono odpowiedź do oceny doboru techniki analitycznej w analizie ekonomicznej wnioskodawcy zawartej w Analizie Weryfikacyjnej Agencji. Uwaga nie wpływa na wnioskowanie."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 50/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/050/AW/50_AW_Rinvoq_GCA_OTAD.4131.8.2026_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "f5de8f20e7b21f88e497285715d2ab9787c6e5d5591f3e68846bb4be097f5275",
+   "rozmiar": 1106143,
+   "tekst": "teksty/aotmit/2026/050/AW_f5de8f20e7.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 50/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/050/AW/50_AW_Rinvoq_GCA_OTAD.4131.8.2026_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "904e8166a2dfd5ddb90aa43418eda151d539beb0bea5a9a22bcda42ed308d153",
+   "rozmiar": 4455884
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 50/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/050/AW/50_AW_Rinvoq_GCA_OTAD.4131.8.2026_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "06b16cfbf3cfc12fa1380b89d28a9b9521ebecbced500506151e16117d9121d7",
+   "rozmiar": 1303776
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 50/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/050/AW/50_AW_Rinvoq_GCA_OTAD.4131.8.2026_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "377667159893663aaa5f8cb8331140ee2173ddd40296b765d3bac110aa54ebdd",
+   "rozmiar": 741405
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 50/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/050/AW/50_AW_Rinvoq_GCA_OTAD.4131.8.2026_odpowiedz_wym_min.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "107783f367c8de0c05880b6d52797b43bd5495d050f91ccce2a25a2589f323f0",
+   "rozmiar": 379747
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 50/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/050/AWA/50_OTAD.4131.8.2026_AWA_Rinvoq_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "5918ff6f3eb30d8913535e84b776d2d31c0141149bf82f58eb07bc9153197cc0",
+   "rozmiar": 870128,
+   "tekst": "teksty/aotmit/2026/050/AWA_5918ff6f3e.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 50/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/050/UW/50_Formularz%20uwag_OTAD.4131.8.2026_Rinvoq.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "fc67b72cea8d688bb6e061b5dab125b9a6ab8d17b3a700904a8f91952c42f184",
+   "rozmiar": 44176
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 84/2026 do zlecenia: 50/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/050/SRP/260706.180.84%20Rinvoq%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "fae2f06cc9c67e3ae992f09c6e059d48ad8dbac8ff1a910a1b3b2dc0046898a3",
+   "rozmiar": 500430,
+   "tekst": "teksty/aotmit/2026/050/SRP_fae2f06cc9.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 90/2026 do zlecenia 50/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/050/REK/2026%2007%2009%20Rekomendacja%2090_2026%20Rinvoq%20Publikacja_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "4850beed057a3ced1b44d3d526e725c20a976aa309014f44dde137cc9437e187",
+   "rozmiar": 761321,
+   "tekst": "teksty/aotmit/2026/050/REK_4850beed05.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "Cezary Andrzej Głogowski"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Rinvoq (upadacytynib) w ramach programu lekowego B.75. Leczenie pacjentów z olbrzymiokomórkowym zapaleniem tętnic (GCA) (ICD-10: M31.5, M31.6)”.",
+ "awa_nr": "OTAD.4131.8.2026",
+ "utworzono": "2026-04-01 09:00:10",
+ "poprawiono": "2026-07-16 08:32:12",
+ "data_wplyniecia": "2026-03-30",
+ "nr": "50/2026",
+ "lp": 50,
+ "rok": 2026,
+ "produkt_lista": "Rinvoq, Upadacitinibum, tabl. o przedłużonym uwalnianiu, 15 mg, 28 szt., GTIN: 08054083020334",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

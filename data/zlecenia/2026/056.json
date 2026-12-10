@@ -1,0 +1,50 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9561-56-2026-zlc",
+ "pola": {
+  "produkt": "Lyfnua, Gefapixantum, tabletki powlekane",
+  "wskazanie": "przewlekły kaszel w przypadku nieskuteczności i/lub nietolerancji dostępnych na polskim rynku alternatywnych technologii lekowych",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.344.2026.7.KSz; 01.04.2026",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/056/RPT/56_OTLI.414.2.2026_Lyfnua_Raport_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "8abacd798f152a028400ef88947a4a4a662eb9538db28133773e6222dc3ebea6",
+   "rozmiar": 669407,
+   "tekst": "teksty/aotmit/2026/056/RPT_8abacd798f.txt"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 123/2026 do zlecenia: 56/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/056/SRP/260824.244.123%20Lyfnua%20artykuł%2039%20zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "5924632acf9f26af3e2ac450c89162a978b22f09c6384d66380923e03bfee649",
+   "rozmiar": 536619,
+   "tekst": "teksty/aotmit/2026/056/SRP_5924632acf.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 129/2026 do zlecenia MZ nr 56/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/056/REK/2026%2008%2031%20Rekomendacja%20nr%20129_2026%20Lyfnua_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "cecfe91668b223bcdbe5420bc5ef313435ceebb2f5328cd592d131940c817596",
+   "rozmiar": 644479,
+   "tekst": "teksty/aotmit/2026/056/REK_cecfe91668.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-04-07 15:51:55",
+ "poprawiono": "2026-09-02 15:49:04",
+ "data_wplyniecia": "2026-04-01",
+ "nr": "56/2026",
+ "lp": 56,
+ "rok": 2026,
+ "produkt_lista": "Lyfnua, Gefapixantum, tabletki powlekane",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

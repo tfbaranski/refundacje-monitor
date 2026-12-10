@@ -1,0 +1,32 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9803-165-2026-zlc",
+ "pola": {
+  "produkt": "Zastosowanie leków zawierających toksynę botulinową typu A (produkt leczniczy Xeomin)",
+  "wskazanie": "\"dystonia krtaniowa” oraz „dystonia twarzy”",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4504.978.2024.2.JW; 31.07.2026",
+  "dotyczy": "Przygotowania materiałów analitycznych"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/165/RPT/165_RPT_DRTM.415.5.2026_Xeomin_off-label_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "a3e326095b65f0a89379d74ff495c615a87226fb65ae18c3092537fd11e9c049",
+   "rozmiar": 724374,
+   "tekst": "teksty/aotmit/2026/165/RPT_a3e326095b.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-08-04 15:44:16",
+ "poprawiono": "2026-09-01 15:17:42",
+ "data_wplyniecia": "2026-07-31",
+ "nr": "165/2026",
+ "lp": 165,
+ "rok": 2026,
+ "produkt_lista": "Zastosowanie leków zawierających toksynę botulinową typu A (produkt leczniczy Xeomin)",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

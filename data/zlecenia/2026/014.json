@@ -1,0 +1,49 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9442-14-2026-zlc",
+ "pola": {
+  "produkt": "Zasadność zakwalifikowania świadczenia „Test wielogenowy (eng. multigene assay; MGA) Oncotype DX® w celuoceny prognostyczne) i predykcyjnej korzyści z chemioterapii upacjentek z wczesnym rakiem piersi (ICD-10: C50), hormonozależnym (HR+), bez ekspresji receptora HER2 (HER2-), bez przerzutów do węzłów chłonnych(N0) lub z przerzutami do maksymalnie 1-3 węzłów chłonnych(N1)”, jako świadczenia gwarantowanego z zakresu ambulatoryjnej opieki specjalistycznej oraz leczenia szpitalnego",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "DLG.741.95.2025.MK; 14.01.2026",
+  "dotyczy": "Przygotowania rekomendacji Prezesa Agencji"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/014/RPT/DOZKiWJ.4100.1.2026%20raport_do%20zabezpieczenia_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "0e0472feaa4bde04a6cc0f37eadb88f51cbe572016c8529cf06f99d398b91b57",
+   "rozmiar": 2835728,
+   "tekst": "teksty/aotmit/2026/014/RPT_0e0472feaa.txt"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 40/2026 do zlecenia: 14/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/014/SRP/260407.081.40%20Test%20Oncotype%20artykuł%2031c_zacz%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "3bd09669453827bd5c435f38eaddd725313bb2786737a2d1a4c89502993b8fdb",
+   "rozmiar": 418655,
+   "tekst": "teksty/aotmit/2026/014/SRP_3bd0966945.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 44/2026 do zlecenia 14/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/014/REK/Rekomendacja%2044%202026%20test%20wielogenowy%20w%20ocenie%20prognostycznej%20raka%20piersi%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "1b6b965fd34fa0b7b7bedd990f6d26d1ec00fc2560db126f7f479862f4bea055",
+   "rozmiar": 723414,
+   "tekst": "teksty/aotmit/2026/014/REK_1b6b965fd3.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-01-19 14:59:08",
+ "poprawiono": "2026-04-16 08:59:36",
+ "data_wplyniecia": "2026-01-14",
+ "nr": "14/2026",
+ "lp": 14,
+ "rok": 2026,
+ "produkt_lista": "Zasadność zakwalifikowania świadczenia „Test wielogenowy (eng. multigene assay; MGA) Oncotype DX® w celuoceny prognostyczne) i predykcyjnej korzyści z chemioterapii upacjentek z wczesnym rakiem piersi (ICD-10: C50), hormonozależnym (HR+), bez ekspresji receptora HER2 (HER2-), bez przerzutów do węzłów chłonnych(N0) lub z przerzutami do maksymalnie 1-3 węzłów chłonnych(N1)”, jako świadczenia gwarantowanego z zakresu ambulatoryjnej opieki specjalistycznej oraz leczenia szpitalnego",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

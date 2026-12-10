@@ -1,0 +1,31 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9856-189-2026-zlc",
+ "pola": {
+  "produkt": "Zasadność wprowadzenia zmian w programie lekowym B.59 Leczenie chorych na czerniaka skóry lub błon śluzowych (ICD-10: C43)",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4504.176.2026.3.EB; 17.09.2026",
+  "dotyczy": "Przygotowania materiałów analitycznych"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Opracowanie Agencji dotyczące oceny zasadności wprowadzenia zmian w ramach programu lekowego B.59 „Leczenie chorych na czerniaka skóry lub błon śluzowych (ICD-10 C43)”",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/189/RPT/2026%2010%2028%20Zmiany%20w%20programie%20B.59%20zabezpieczony.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "a08e5bf70b5847fe571828f427b323cebdf6341169c0508e6fb718b24ad84391",
+   "rozmiar": 2711521,
+   "tekst": "teksty/aotmit/2026/189/RPT_a08e5bf70b.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-09-28 15:46:28",
+ "poprawiono": "2026-11-05 10:48:26",
+ "data_wplyniecia": "2026-09-17",
+ "nr": "189/2026",
+ "lp": 189,
+ "rok": 2026,
+ "produkt_lista": "Zasadność wprowadzenia zmian w programie lekowym B.59 Leczenie chorych na czerniaka skóry lub błon śluzowych (ICD-10: C43)",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

@@ -1,0 +1,99 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9722-126-2026-zlc",
+ "pola": {
+  "produkt": "Wegovy, Semaglutidum, Roztwór do wstrzykiwań we wstrzykiwaczu, 2,4 mg, 1 wstrzykiwacz, kod GTIN: 05712249131913, Wegovy, Semaglutidum, Roztwór do wstrzykiwań we wstrzykiwaczu, 1,7 mg, 1 wstrzykiwacz, GTIN: 05712249131920, Wegovy, Semaglutidum, Roztwór do wstrzykiwań we wstrzykiwaczu, 1 mg, 1 wstrzykiwacz, GTIN: 05712249131906 Wegovy, Semaglutidum, Roztwór do wstrzykiwań we wstrzykiwaczu, 0,5 mg, 1 wstrzykiwacz, GTIN: 05712249131975, Wegovy, Semaglutidum, Roztwór do wstrzykiwań we wstrzykiwaczu, 0,25 mg, 1 wstrzykiwacz, GTIN: 05712249131890",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2728.2025.16.KKL PLR.4500.2727.2025.16.KKL PLR.4500.2725.2025.16.KKL PLR.4500.2726.2025.16.KKL PLR.4500.2724.2025.16.KKL; 08.07.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "25.09.2026r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 126/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/126/AW/126_OTOW.4131.10.2026_Wegovy_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "ce439fe5ccfea5a704f0cc8d96eb49758247715eb5a8e3b88c62b990b58070fa",
+   "rozmiar": 17377641
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 126/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/126/AW/126_OTOW.4131.10.2026_Wegovy_AK.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "8e512b64e2b9a3d0a46980508452ce80b262db47ff380ae814b4402298e5ed54",
+   "rozmiar": 41290703
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 126/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/126/AW/126_OTOW.4131.10.2026_Wegovy_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "e93d5b8a7b63b43f4d2fe00277512fa82ba5ecbaccb6343e993417c51da20ac9",
+   "rozmiar": 19527348
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 126/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/126/AW/126_OTOW.4131.10.2026_Wegovy_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "788d4f8b590adae13a1bed306bff013c8702a012243286c4fc140cdb89d670eb",
+   "rozmiar": 18072567
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 126/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/126/AW/126_OTOW.4131.10.2026_Wegovy_UZUP.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "1a3f8d02829a5d4c65279b4f1d713c0299ddcc2d98a1e04082b9586023ca75b5",
+   "rozmiar": 29543289
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 126/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/126/AWA/126_OTOW.4131.10.2026_Wegovy_AWA_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "dd23ca80602150694422dd71eae97b19781634c7a12e4d7e586da71caebb1398",
+   "rozmiar": 2192390,
+   "tekst": "teksty/aotmit/2026/126/AWA_dd23ca8060.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 126/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/126/UW/126_uwagi_do_analizy%20OTOW.4131.10.2026_Wegovy.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "cadaaf6dc934a47babc072aaf722f631fbf7aeaecfe84373a6dd20d4c4ee3251",
+   "rozmiar": 44202
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 138/2026 do zlecenia: 126/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/126/SRP/260928.276.138%20Wegovy%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "ca9c55118aefba1d4c1cd78018f5eb333d969931e6b3f8703bf092762da8991a",
+   "rozmiar": 624103,
+   "tekst": "teksty/aotmit/2026/126/SRP_ca9c55118a.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 144/2026 do zlecenia 126/2026.",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/126/REK/Rekomendacja%20144_2026%20do%20zlecenia%20126_2026_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "cfc0c756199892183a7cfe80db83bd53f9e3018dc40ffd055134c30879602739",
+   "rozmiar": 721735,
+   "tekst": "teksty/aotmit/2026/126/REK_cfc0c75619.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-07-15 14:00:41",
+ "poprawiono": "2026-09-30 15:21:21",
+ "data_wplyniecia": "2026-07-08",
+ "nr": "126/2026",
+ "lp": 126,
+ "rok": 2026,
+ "produkt_lista": "Wegovy, Semaglutidum, Roztwór do wstrzykiwań we wstrzykiwaczu, 2,4 mg, 1 wstrzykiwacz, kod GTIN: 05712249131913, Wegovy, Semaglutidum, Roztwór do wstrzykiwań we wstrzykiwaczu, 1,7 mg, 1 wstrzykiwacz, GTIN: 05712249131920, Wegovy, Semaglutidum, Roztwór do wstrzykiwań we wstrzykiwaczu, 1 mg, 1 wstrzykiwacz, GTIN: 05712249131906 Wegovy, Semaglutidum, Roztwór do wstrzykiwań we wstrzykiwaczu, 0,5 mg, 1 wstrzykiwacz, GTIN: 05712249131975, Wegovy, Semaglutidum, Roztwór do wstrzykiwań we wstrzykiwaczu, 0,25 mg, 1 wstrzykiwacz, GTIN: 05712249131890",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

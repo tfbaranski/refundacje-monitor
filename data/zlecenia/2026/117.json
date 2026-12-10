@@ -1,0 +1,31 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9702-117-2026-zlc",
+ "pola": {
+  "produkt": "Zasadność wprowadzenia zmian w dotychczasowym opisie programu lekowego B.114. leczenie chorych na ostrą białaćzkę szpikową dotyczących zastosowania substancji czynnej wenetoklaks",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4506.7.2025.1.PR; 17.03.2026",
+  "dotyczy": "Przygotowania materiałów analitycznych"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/117/RPT/OTOW.415.1.2026%20Wenetoklaks%20PLB.114%20off-label%209.07.2026%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "06f1152d3764c738eb7478298b11e3641deb8f614185ed1438bd679e23a18f4e",
+   "rozmiar": 1384650,
+   "tekst": "teksty/aotmit/2026/117/RPT_06f1152d37.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-07-03 00:14:40",
+ "poprawiono": "2026-08-20 11:54:22",
+ "data_wplyniecia": "2026-03-17",
+ "nr": "117/2026",
+ "lp": 117,
+ "rok": 2026,
+ "produkt_lista": "Zasadność wprowadzenia zmian w dotychczasowym opisie programu lekowego B.114. leczenie chorych na ostrą białaćzkę szpikową dotyczących zastosowania substancji czynnej wenetoklaks",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

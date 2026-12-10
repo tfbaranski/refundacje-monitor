@@ -1,0 +1,111 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9718-124-2026-zlc",
+ "pola": {
+  "produkt": "Perjeta, Pertuzumabum, Koncentrat do sporządzania roztworu do infuzji, 420 mg (30 mg/ml), 1 fiol., GTIN: 05902768001006",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.507.2026.14.DWI; 07.07.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "04.09.2026r. OTAD.4131.13.2026; OTAD.4131.14.2026 Krystyna Wechmann Uwaga rozpatrzona. Uwaga 1: Uwaga dotyczy zapisów rekomendujących wnioskowaną technologię w wytycznych klinicznych ESMO oraz potrzebę jej finansowania w Polsce. Uwaga nie wpływa na wnioskowanie. Anna Maria Nowakowska Uwaga rozpatrzona. Uwaga 1: Uwaga podkreśla wartość pertuzumabu i trastuzumabu oraz podskórnej formy podania w leczeniu pacjentek z wnioskowanym wskazaniem. Uwaga nie wpływa na wnioskowanie. Pola Barbara Król Uwaga rozpatrzona. Uwaga 1:v Uwaga podkreśla wartość pertuzumabu i trastuzumabu w leczeniu pacjentek z wnioskowanym wskazaniem. Uwaga nie wpływa na wnioskowanie. Joanna-Konarzewska-Król Uwaga rozpatrzona. Uwaga 1: Uwaga podkreśla wartość pertuzumabu i trastuzumabu w leczeniu pacjentek z wnioskowanym wskazaniem. Uwaga nie wpływa na wnioskowanie. Barbara Szychulska-Woźniak Uwaga rozpatrzona. Uwaga 1: Uwaga podkreśla zasadność finansowania wnioskowanej technologii. Uwaga nie wpływa na wnioskowanie Aleksandra Ewa Wilk Uwaga rozpatrzona. Uwaga 1: Uwaga podkreśla wartość pertuzumabu i trastuzumabu oraz podskórnej formy podania w leczeniu pacjentek z wnioskowanym wskazaniem. Uwaga nie wpływa na wnioskowanie. Małgorzata Marczewska-Skrodzka Uwaga rozpatrzona. Uwaga 1: Uwaga podkreśla wartość pertuzumabu i trastuzumabu w leczeniu pacjentek z wnioskowanym wskazaniem. Uwaga nie wpływa na wnioskowanie. Ewa Maria Grabiec-Raczak Uwaga rozpatrzona. Uwaga 1: Uwaga podkreśla wartość pertuzumabu i trastuzumabu w leczeniu pacjentek z wnioskowanym wskazaniem. Uwaga nie wpływa na wnioskowanie. Magdalena Monika Kardynał Uwaga rozpatrzona. Uwaga 1: Uwaga podkreśla wartość pertuzumabu i trastuzumabu oraz podskórnej formy podania w leczeniu pacjentek z wnioskowanym wskazaniem. Uwaga nie wpływa na wnioskowanie. Anna Kupiecka c Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 124/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/124/AW/123_AW_Perjeta_Phesgo_OTAD.4131.14.2026_APD_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "4936bfe8974911fd81cf4efd7d7abe93bd57fd7c7df37e001e1c2810ba180463",
+   "rozmiar": 2559457,
+   "tekst": "teksty/aotmit/2026/124/AW_4936bfe897.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 124/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/124/AW/123_AW_Perjeta_Phesgo_OTAD.4131.14.2026_AKL_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "23dd8325507ed14dec689ed7f78f7c5cc5fc7f45fba3f737c07f6133ae151ad6",
+   "rozmiar": 6456596
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 124/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/124/AW/123_AW_Perjeta_Phesgo_OTAD.4131.14.2026_AE_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "3cf9272518f1c515ccc3a44033feb3e5fe6eb8bf72a5a80a0248d0a6e225bb37",
+   "rozmiar": 2340785
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 124/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/124/AW/123_AW_Perjeta_Phesgo_OTAD.4131.14.2026_BIA_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "db57ebe93dd10d2ab51d1de73021c5fafdf73d2f98ba345eea7d2b35fd6d9cd4",
+   "rozmiar": 1363043
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 124/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/124/AW/123_AW_Perjeta_Phesgo_OTAD.4131.14.2026_odpowiedz_wym_min_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "5e674da6bd4ede1f8436012505bb9f21e6c3a77d68dfc6fe6d4bf9bcdddf260d",
+   "rozmiar": 452083
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 124/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/124/AWA/123_124%20AWA_Phesgo%20Perjeta%20raport%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "233ff823e334c6232e10f894864f2a1441d48f389e48cc0318de94903d0795db",
+   "rozmiar": 1336254,
+   "tekst": "teksty/aotmit/2026/124/AWA_233ff823e3.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 124/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/124/UW/123_124_UW_FORM_%20Phesgo_Perjeta.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "d165eeaede6401ebfa7511465e2846d7b454e78a9ac52c87c9f678188b7f346a",
+   "rozmiar": 45033
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 127/2026 do zlecenia: 124/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/124/SRP/260907.255.127%20Perjeta%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "546e2ef564a00df77a8e52ac86103885ee681a850da8193afb4f1177e134b512",
+   "rozmiar": 573320,
+   "tekst": "teksty/aotmit/2026/124/SRP_546e2ef564.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 133/2026 do zlecenia 124/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/124/REK/2026%2009%2021%20Rekomendacja%20133_2026%20Perjeta_Publikacja_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "0d9ff865903c2810dee38a820d217617f8439f9ab38452afe085a1221660644a",
+   "rozmiar": 635017,
+   "tekst": "teksty/aotmit/2026/124/REK_0d9ff86590.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "Krystyna Wechmann",
+  "Anna Maria Nowakowska",
+  "Pola Barbara Król",
+  "Joanna-Konarzewska-Król",
+  "Barbara Szychulska-Woźniak",
+  "Aleksandra Ewa Wilk",
+  "Małgorzata Marczewska-Skrodzka",
+  "Ewa Maria Grabiec-Raczak",
+  "Magdalena Monika Kardynał",
+  "Anna Kupiecka"
+ ],
+ "awa_tytul": "Wnioski o objęcie refundacją leków Phesgo (pertuzumab + trastuzumab) i Perjeta (pertuzumab) w skojarzeniu z trastuzumabem w ramach programu lekowego: B.9.FM. „Leczenie chorych na raka piersi (ICD;10: C50)”.",
+ "awa_nr": "OTAD.4131.13.2026; OTAD.4131.14.2026",
+ "utworzono": "2026-07-15 14:00:27",
+ "poprawiono": "2026-09-24 15:03:09",
+ "data_wplyniecia": "2026-07-07",
+ "nr": "124/2026",
+ "lp": 124,
+ "rok": 2026,
+ "produkt_lista": "Perjeta, Pertuzumabum, Koncentrat do sporządzania roztworu do infuzji, 420 mg (30 mg/ml), 1 fiol., GTIN: 05902768001006",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

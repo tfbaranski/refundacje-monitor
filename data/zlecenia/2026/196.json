@@ -1,0 +1,31 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9874-196-2026-zlc",
+ "pola": {
+  "produkt": "Zasadność wprowadzenia zmian w programie lekowym B.59 Leczenie chorych na czerniaka skóry lub błon śluzowych (ICD-10: C43)",
+  "podstawa": "art. 40 ust. 1 ust. ref.",
+  "znak": "PLR2.4504.176.2026.3.EB; 15.10.2026",
+  "dotyczy": "Przygotowania opinii Rady Przejrzystości"
+ },
+ "dokumenty": [
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 144/2026 do zlecenia: 196/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/196/ORP/261102.321.144%20nivolumabum_relatlimabum%20artykuł%2040%20zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "fe11b2e3c8dc919f1a8c9ab495595ca579c687be71e444bc4bcb63999bece136",
+   "rozmiar": 544292,
+   "tekst": "teksty/aotmit/2026/196/ORP_fe11b2e3c8.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-10-15 17:53:03",
+ "poprawiono": "2026-11-16 09:35:28",
+ "data_wplyniecia": "2026-10-15",
+ "nr": "196/2026",
+ "lp": 196,
+ "rok": 2026,
+ "produkt_lista": "Zasadność wprowadzenia zmian w programie lekowym B.59 Leczenie chorych na czerniaka skóry lub błon śluzowych (ICD-10: C43)",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

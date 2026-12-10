@@ -1,0 +1,50 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9482-28-2026-zlc",
+ "pola": {
+  "produkt": "Redemplo, Plozasiran, iniekcje 25 mg/0,5 ml",
+  "wskazanie": "zespół rodzinnej chylomikronemii",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.164.2026.1.KB; 06.02.2026",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/028/RPT/OTOW.414.1.2026%20Redemplo%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "b973a2f44fe518ed5ffe5eab69b3a3b5398dbacac11ebf5b3e6e5f7d8b284771",
+   "rozmiar": 1020082,
+   "tekst": "teksty/aotmit/2026/028/RPT_b973a2f44f.txt"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 50/2026 do zlecenia: 28/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/028/SRP/260420.119.50%20Redemplo%20artykuł%2039%20zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "642cbeb349048561dcad006330991f3c238b9c34eff56d5a8d6a758927ffbf80",
+   "rozmiar": 273435,
+   "tekst": "teksty/aotmit/2026/028/SRP_642cbeb349.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 54/2026 do zlecenia MZ nr 28/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/028/REK/2026%2004%2028%20BP%20Rekomendacja%20nr%2054_2026%20Redemplo%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "dd285d90ee13a02279b651c632695dbd2526d59252d655c6b14ff926da13d588",
+   "rozmiar": 428128,
+   "tekst": "teksty/aotmit/2026/028/REK_dd285d90ee.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-02-23 14:17:44",
+ "poprawiono": "2026-05-04 11:06:05",
+ "data_wplyniecia": "2026-02-06",
+ "nr": "28/2026",
+ "lp": 28,
+ "rok": 2026,
+ "produkt_lista": "Redemplo, Plozasiran, iniekcje 25 mg/0,5 ml",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

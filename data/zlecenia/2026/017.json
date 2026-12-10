@@ -1,0 +1,99 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9454-17-2026-zlc",
+ "pola": {
+  "produkt": "Braftovi, Encorafenibum, Kapsułki twarde, 75 mg, 42 kaps., GTIN: 03573994003946",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2224.2025.16.DWI; 19.01.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "17.04.2026r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 17/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/017/AW/17_AW_4131.1.2026_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "47ee3b8e2b65357f37e2e8a88ff2b8f7bb52b705d3e91e199c6bce3d3ed6ee25",
+   "rozmiar": 57362853
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 17/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/017/AW/17_AW_4131.1.2026_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "aa212d281d573fa53a12a41b66835bb54bc0df0fe0f2e98e2e7dafc9cfe0a432",
+   "rozmiar": 39839664
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 17/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/017/AW/17_AW_4131.1.2026_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "425cf0a4a5ecb6aa80297c754dee6b935447b456fa3496f65e618206d67b0f0a",
+   "rozmiar": 13664620
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 17/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/017/AW/17_AW_4131.1.2026_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "6603294c040b014e613233cd31b930a7f13f71ae6b66b7ad2656e74b151eb09e",
+   "rozmiar": 11798534
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 17/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/017/AW/17_AW_4131.1.2026_ODP.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "5dbb660116bbb70a8af4ba479cbedd36ec68fce8b62baa44c7789c7ed467643a",
+   "rozmiar": 9085431
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 17/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/017/AWA/017_Braftovi_DWOK.4131.1.2026_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "b76b991dfb60007376c6226d55b398b0b87536471644586f093a17bc763679d9",
+   "rozmiar": 971856,
+   "tekst": "teksty/aotmit/2026/017/AWA_b76b991dfb.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 17/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/017/UW/017%20uwagi%20do%20analizy%20DWOK.4131.1.2026%20Braftovi.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "13b178c21e886ca9a8d135b566f00c49cba424e0c75793b03fab4a852030274a",
+   "rozmiar": 37198
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 47/2026 do zlecenia: 17/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/017/SRP/260420.116.47%20Braftovi%20artykuł%2035%20zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "b85012cf638be425a60deac1d3491538c282c28cc9822130364d8c39d6b303bb",
+   "rozmiar": 288171,
+   "tekst": "teksty/aotmit/2026/017/SRP_b85012cf63.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 51/2026 do zlecenia 17/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/017/REK/Rekomendacja%20nr%2051_2026%20do%20zlecenia%20MZ%20nr%2017_2026_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "4d101a92cfb997f9af2b7b3032c29715dce9b474637b823d33706d8eaa6e3140",
+   "rozmiar": 406464,
+   "tekst": "teksty/aotmit/2026/017/REK_4d101a92cf.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-01-23 14:32:34",
+ "poprawiono": "2026-04-23 16:27:19",
+ "data_wplyniecia": "2026-01-19",
+ "nr": "17/2026",
+ "lp": 17,
+ "rok": 2026,
+ "produkt_lista": "Braftovi, Encorafenibum, Kapsułki twarde, 75 mg, 42 kaps., GTIN: 03573994003946",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

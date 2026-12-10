@@ -1,0 +1,58 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9760-145-2026-zlc",
+ "pola": {
+  "produkt": "Koordynowana opieka nad świadczeniobiorcami do 18 r.ż z neurofibromatozami oraz pokrewnymi im rasopatiami (NF/RAS), Koordynowana opieka nad świadczeniobiorcami > 18 r.ż. z neurofibromatozą typu 1. (NF-1)",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "ASG.0210.1.2026.EK; 15.07.2026",
+  "dotyczy": "Przygotowania rekomendacji w sprawie zasadności zakwalifikowania świadczeń"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/145/RPT/2026%2010%2001%20Koordynowana%20opieka%20neurofibromatozy%20RAPORT_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "d4fbe35d3cc9580c9e57afbad403966fc31a645f092e3431d1bcd35b241e9468",
+   "rozmiar": 1700774,
+   "tekst": "teksty/aotmit/2026/145/RPT_d4fbe35d3c.txt"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Materiały uzupełniające do raportu",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/145/RPT/Materiały%20uzupełniające%20do%20Raportu.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "da07124d1a00631a5e6ba4f1c91a5ceaa455107dbe23f871e9f9d7b1ed499a72",
+   "rozmiar": 537297,
+   "tekst": "teksty/aotmit/2026/145/RPT_da07124d1a.txt"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP do zlecenia: 145/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/145/SRP/261005.283.145%20Neurofibromatoza%20artykuł%2031c%20(2)_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "938a8c66cfee93a72639bd10e07dc3a2c4cb2e704a21307166ba3bd87ff21fa4",
+   "rozmiar": 404813,
+   "tekst": "teksty/aotmit/2026/145/SRP_938a8c66cf.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 151/2026 do zlecenia 145/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/145/REK/Rekomendacja%20151%202026%20Opieka%20koordynowana%20w%20neurofibromatozach_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "8e217a12a1dda1f962c59d0cdbb5a336717f8512a0ab1e856890f7a942e5c9a5",
+   "rozmiar": 657040,
+   "tekst": "teksty/aotmit/2026/145/REK_8e217a12a1.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-07-16 15:13:52",
+ "poprawiono": "2026-10-13 09:16:37",
+ "data_wplyniecia": "2026-07-15",
+ "nr": "145/2026",
+ "lp": 145,
+ "rok": 2026,
+ "produkt_lista": "Koordynowana opieka nad świadczeniobiorcami do 18 r.ż z neurofibromatozami oraz pokrewnymi im rasopatiami (NF/RAS), Koordynowana opieka nad świadczeniobiorcami > 18 r.ż. z neurofibromatozą typu 1. (NF-1)",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

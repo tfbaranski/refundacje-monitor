@@ -1,0 +1,101 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9601-72-2026-zlc",
+ "pola": {
+  "produkt": "Tepmetko, Tepotinibum, tabl. powl., 225 mg, 60 szt., GTIN: 04065267923918",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.300.2026.11.DGO; 15.05.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji, stanowiska Rady Przejrzystości, rekomendacji Prezesa",
+  "termin_uwag": "23.07.2026r. OTAD.4131.9.2026 Aleksandra Wilk Uwaga ogólna dotycząca znaczenia leczenia tepotynibem jako terapii celowanej dla pacjentów z rakiem płuca z mutacją MET w ex.14. Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 72/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/072/AW/72_AW_Tepmetko_OTAD.4131.9.2026_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "2031334038f4fee550ee2052b95af8b6dd1ec8f74b803f5b6dcd9340e91d75c4",
+   "rozmiar": 16697440
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 72/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/072/AW/72_AW_Tepmetko_OTAD.4131.9.2026_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "8eed5ac3b0eade5dfd6163c5837ec234621ef4367d8520ec094414b52402a5e4",
+   "rozmiar": 29719125
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 72/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/072/AW/72_AW_Tepmetko_OTAD.4131.9.2026_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "c5e5e87b46b39e97fbb9e9bdee19153fcbc6141bb3f072bf4fb37da1b2c07dc9",
+   "rozmiar": 14071314
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 72/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/072/AW/72_AW_Tepmetko_OTAD.4131.9.2026_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "4646fd595079bf02f20ddca73cd08d0f2290b25948a1a7d8cae8106d72cefe2c",
+   "rozmiar": 10825748
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 72/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/072/AW/72_AW_Tepmetko_OTAD.4131.9.2026_odpowiedz_wym_min.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "ae9c452fc6471cc2d0b9de1a2bd2e0086f33ed558d4dc91d2d759c34326b57eb",
+   "rozmiar": 3934473
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 72/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/072/AWA/Tepmetko%20(tepotynib)%20raport%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "553baf63a37cfae14f3c95efdde9e3914c657fc0c0ae514ecf8ddff387963885",
+   "rozmiar": 971584,
+   "tekst": "teksty/aotmit/2026/072/AWA_553baf63a3.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 72/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/072/UW/72_UW_FORM_%20OTAD.4131.9.2026_Tepmetko.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "81d8bb2eaaa8d2144f17c7a96e6ef470e120272fa58d6d67e13639e50bcbb9e5",
+   "rozmiar": 44776
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 108/2026 do zlecenia: 72/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/072/SRP/260728.217.108%20Tepmetko%20artykuł%2035_zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "a32a417be49c432fb34ba53fa84b038b0ea2f9c878afa1b5009787cee8ea7cb0",
+   "rozmiar": 483468,
+   "tekst": "teksty/aotmit/2026/072/SRP_a32a417be4.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 114/2026 do zlecenia MZ nr 72/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/072/REK/Rekomendacja%20nr%20114_2026%20do%20zlecenia%20MZ%20nr%2072_2026_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "0c8640809f8a5c3c561588cd6d137efd90136001e4cb23994671d2236c2cf656",
+   "rozmiar": 687364,
+   "tekst": "teksty/aotmit/2026/072/REK_0c8640809f.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "Aleksandra Wilk"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Tepmetko w ramach programu lekowego: B.6. „Leczenie chorych na raka płuca (ICD-10: C34) oraz międzybłoniaka opłucnej (ICD-10:C45)”",
+ "awa_nr": "OTAD.4131.9.2026",
+ "utworzono": "2026-05-25 16:01:48",
+ "poprawiono": "2026-08-26 14:55:50",
+ "data_wplyniecia": "2026-05-15",
+ "nr": "72/2026",
+ "lp": 72,
+ "rok": 2026,
+ "produkt_lista": "Tepmetko, Tepotinibum, tabl. powl., 225 mg, 60 szt., GTIN: 04065267923918",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

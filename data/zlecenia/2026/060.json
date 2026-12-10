@@ -1,0 +1,50 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9574-60-2026-zlc",
+ "pola": {
+  "produkt": "Ztalmy, Ganaxolone, roztwór doustny 50 mg/ml",
+  "wskazanie": "padaczka lekooporna na podłożu mutacji w genie CDKL5 w populacji pediatrycznej",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.808.2026.1.KB; 15.04.2026",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/060/RPT/OTOW.414.3.2026%20Ztalmy%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "0679d389462ef6811e39ec43589fbb2945d47df2f261a0a142c212ce7d5a2c70",
+   "rozmiar": 812208,
+   "tekst": "teksty/aotmit/2026/060/RPT_0679d38946.txt"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 110/2026 do zlecenia: 60/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/060/SRP/260803.220.110%20Ztalmy%20artykuł%2039%20zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "afe687462f0f15f7b3b9ddade028dae688097fc05bae5e451807fc462c5db499",
+   "rozmiar": 382971,
+   "tekst": "teksty/aotmit/2026/060/SRP_afe687462f.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacji nr 116/2026 do zlecenia MZ nr 60/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/060/REK/Rekomendacja%20nr%20116_2026%20Ztalmy%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "d53cc4f154215e16426f8a874ee857b7119918d9a8e6af4d5cd7f7305ac89be3",
+   "rozmiar": 658232,
+   "tekst": "teksty/aotmit/2026/060/REK_d53cc4f154.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-04-21 15:54:14",
+ "poprawiono": "2026-08-17 11:22:40",
+ "data_wplyniecia": "2026-04-15",
+ "nr": "60/2026",
+ "lp": 60,
+ "rok": 2026,
+ "produkt_lista": "Ztalmy, Ganaxolone, roztwór doustny 50 mg/ml",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

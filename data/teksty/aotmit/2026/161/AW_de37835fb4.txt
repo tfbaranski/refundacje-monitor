@@ -1,0 +1,214 @@
+NA IZ  ROB U Y NE ONA IZ  ROB U Y NE OANALIZA PROBLEMU DECYZYJNEGOANALIZA PROBLEMU DECYZYJNEGO 
+DawnzeraTM (donidalorsen) w rutynowej 
+profilaktyce nawracających napadów 
+dziedzicznego obrzęku 
+naczynioruchowego (HAE) 
+WERSJA 1.0,  
+MARZEC 2026, KRAKÓW 
+  
+  
+  
+  
+  
+Dawnzera(donidalorsen) w rutynowej profilaktyce nawracających napadów dziedzicznego obrzęku naczynioruchowego (HAE) 
+ HTA Consulting 2026 (www.hta.pl) Strona 2 
+HTA Consulting  
+ul. Starowiślna 17/3, 31-038 Kraków 
+tel.: +48 (0) 12 421-88-32 
+www.hta.pl 
+ 
+Projekt zakończono:  30 marca 2026 roku 
+ 
+ 
+Kierownik projektu:   
+Autorzy: 
+        
+    
+         
+     
+   
+     
+ 
+ 
+Zgodnie z procedurami firmy HTA Consulting analizę poddano wewnętrznej kontroli jakości 
+w następujących obszarach: 
+ 
+       
+ 
+ 
+ 
+Powielanie tego dokumentu w całości, w częściach, jak również wykorzystywanie całości tekstu lub 
+jego fragmentów wymaga zgody właściciela praw majątkowych oraz podania źródła. 
+ 
+ 
+Analiza została sfinansowana i przeprowadzona na zlecenie: 
+ 
+Genesis Biopharma Poland Sp. z o.o.  
+Rondo I. Daszyńskiego 2B 
+00-843 Warszawa 
+ 
+  
+  
+Dawnzera(donidalorsen) w rutynowej profilaktyce nawracających napadów dziedzicznego obrzęku naczynioruchowego (HAE) 
+ HTA Consulting 2026 (www.hta.pl) Strona 3 
+Spis treści 
+Indeks skrótów ......................................................................................................................................................... 4 
+1. Wstęp .............................................................................................................................................................. 5 
+2. Problem zdrowotny ......................................................................................................................................... 6 
+2.1. Definicja ................................................................................................................................................ 6 
+2.2. Etiologia i patogeneza .......................................................................................................................... 7 
+2.3. Diagnostyka .......................................................................................................................................... 8 
+2.4. Epidemiologia ....................................................................................................................................... 9 
+2.5. Przebieg choroby, rokowanie ............................................................................................................. 11 
+2.6. Wpływ choroby na jakość życia pacjentów ......................................................................................... 14 
+2.7. Obciążenie społeczno-ekonomiczne .................................................................................................. 15 
+2.8. Metody leczenia .................................................................................................................................. 17 
+2.9. Potrzeby medyczne pacjentów ........................................................................................................... 21 
+2.9.1. Wyzwania terapeutyczne w HAE ................................................................................................... 21 
+2.9.2. Preferencje pacjentów ................................................................................................................... 22 
+2.10. Ocena efektu terapeutycznego ........................................................................................................... 24 
+3. Wytyczne praktyki klinicznej ......................................................................................................................... 26 
+4. Status refundacyjny w Polsce ....................................................................................................................... 29 
+5. Rekomendacje agencji HTA ......................................................................................................................... 34 
+6. Aktualna praktyka kliniczna ........................................................................................................................... 35 
+7. Definiowanie PICO dla analiz HTA ............................................................................................................... 36 
+7.1. Populacja ............................................................................................................................................ 36 
+7.2. Interwencja ......................................................................................................................................... 36 
+7.3. Komparatory ....................................................................................................................................... 36 
+7.4. Punkty końcowe ................................................................................................................................. 37 
+7.5. Metodyka ............................................................................................................................................ 37 
+8. Charakterystyka interwencji i komparatorów ................................................................................................. 38 
+8.1. Donidalorsen ...................................................................................................................................... 38 
+8.2. Lanadelumab ...................................................................................................................................... 40 
+8.3. Berotralstat ......................................................................................................................................... 43 
+Bibliografia ............................................................................................................................................................. 46 
+Spis tabel, wykresów i rysunków ........................................................................................................................... 50 
+Aneks A. Kwestionariusz testu kontroli obrzęku naczynioruchowego (AECT) ................................................... 52 
+Aneks B. Kwestionariusz AE-QoL ...................................................................................................................... 53 
+ 
+ 
+Dawnzera(donidalorsen) w rutynowej profilaktyce nawracających napadów dziedzicznego obrzęku naczynioruchowego (HAE) 
+ HTA Consulting 2026 (www.hta.pl) Strona 4 
+Indeks skrótów 
+AECT Test kontroli obrzęku naczynioruchowego 
+(Angioedema control test) 
+AE-QoL Kwestionariusz do oceny jakości życia pacjentów z obrzękiem naczynioruchowym 
+(Angioedema Quality of Life Questionnaire) 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+CDA-AMC/CADTH Kanadyjska Agencja HTA 
+(Canadian Agency for Drugs and Technologies in Health) 
+C1-INH Inhibitor esterazy C1 
+ChPL Charakterystyka Produktu Leczniczego 
+EMA Europejska Agencja Leków 
+(European Medicines Agency) 
+FDA Amerykańska Agencja ds. Żywności i Leków 
+(Food and Drug Administration) 
+HAE Dziedziczny obrzęk naczynioruchowy 
+Hereditary angioedema  
+HAS Francuska Agencja HTA 
+(Haute Autorité de Santé) 
+HTA Ocena technologii medycznych 
+ICD-10 ICD-10 Międzynarodowa Statystyczna Klasyfikacja Chorób i Problemów Zdrowotnych 
+International Statistical Classification of Diseases and Related Health Problems 
+IQWiG Niemiecki Instytut Jakości i Efektywności w Ochronie Zdrowia 
+(Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen) 
+NICE Brytyjska Agencja HTA 
+(National Institute for Health and Clinical Excellence) 
+PBAC Australijska Agencja HTA 
+(Pharmaceutical Benefits Advisory Committee) 
+PKK Prekalikreina 
+POZ Podstawowa opieka zdrowotna 
+PrL Program lekowy 
+SMC Szkocka agencja HTA 
+(Scottish Medicine Consortium) 
+ 
+Dawnzera(donidalorsen) w rutynowej profilaktyce nawracających napadów dziedzicznego obrzęku naczynioruchowego (HAE) 
+ HTA Consulting 2026 (www.hta.pl) Strona 5 
+1. Wstęp 
+Celem analizy problemu decyzyjnego jest zaplanowanie procesu zmierzającego do przygotowania 
+analiz oceny technologii medycznych, które będą częścią wniosku o finansowanie produktu leczniczego 
+produktu leczniczego DawnzeraTM (donidalorsen) w rutynowej profilaktyce nawracających napadów 
+dziedzicznego obrzęku naczynioruchowego (HAE, ang. hereditary angioedema) u dorosłych i młodzieży 
+w wieku 12 lat i starszych. 
+W ramach analizy problemu decyzyjnego uwzględniono następujące aspekty: 
+ opis problemu zdrowotnego, 
+ przedstawienie aktualnych standardów postępowania w rutynowej praktyce HAE, 
+ przedstawienie aktualnego statusu refundacyjnego poszczególnych opcji terapeutycznych 
+stosowanych w ramach rutynowej profilaktyki HAE, 
+ analizę rekomendacji dotyczących finansowania donidalorsenu w rutynowej profilaktyce HAE w 
+Polsce i na świecie, 
+ analizę aktualnej praktyki klinicznej w rutynowej profilaktyce HAE, 
+ definiowanie PICO i zakresu analiz, w tym opcji terapeutycznych, z którymi należy porównać 
+donidalorsen w analizach oceny technologii medycznych wraz z uzasadnieniem. 
+
+Dawnzera(donidalorsen) w rutynowej profilaktyce nawracających napadów dziedzicznego obrzęku naczynioruchowego (HAE) 
+ HTA Consulting 2026 (www.hta.pl) Strona 7 
+2.2. Etiologia i patogeneza 
+Etiologia HAE ma związek przede wszystkim z czynnikami genetycznymi. Choroba dziedziczy się 
+autosomalnie dominująco, przy czym u części chorych możliwe są mutacje de novo (około 25% 
+pacjentów). Najczęściej HAE typu I i II wynika z mutacji w genie SERPING1, prowadzących odpowiednio 
+do niedoboru ilościowego (typ I) lub zaburzeń funkcji C1-INH (typ II) [8].  
+Niemal wszyscy chorzy z HAE-C1INH są heterozygotami, co oznacza, że posiadają mutację w jednym 
+allelu genu SERPING1, zlokalizowanym na chromosomie 11. W literaturze opisano również rzadkie 
+przypadki homozygotyczne. Do tej pory u niespokrewnionych pacjentów z HAE-C1INH typu I lub typu II 
+zidentyfikowano ponad 1000 różnych mutacji. Najczęstszą zmianą genetyczną, występującą u niemal 
+80% przypadków, jest substytucja pojedynczej pary zasad. Rzadziej, bo u około 20% pacjentów, 
+obserwuje się duże zmiany strukturalne w genie, takie jak częściowe delecje lub duplikacje [8]. 
+Kluczową rolę w patogenezie powstawania napadu HAE pełni C1-INH, który jest białkiem ostrej fazy 
+należącym do inhibitorów proteaz serynowych (tzw. serpin). C1-INH pełni ważną funkcję regulacyjną w 
+kilku kaskadach proteolitycznych i reguluje proces krzepnięcia krwi, przepuszczalność naczyń 
+krwionośnych oraz reakcje zapalne w układzie dopełniacza i układzie aktywacji kontaktowej. Układ 
+aktywacji kontaktowej obejmuje regulację procesów krzepnięcia krwi oraz reakcji zapalnych [7].  
+Niedobór lub obniżona aktywność inhibitora C1-INH jaka występuje w HAE typu I i HAE typu II 
+powoduje niewystarczającą kontrolę układu kalikreina–kinina w osoczu oraz niekontrolowaną 
+produkcję bradykininy. W konsekwencji dochodzi do rozszerzenia naczyń krwionośnych i zwiększenia 
+ich przepuszczalności, co prowadzi do rozwoju napadu obrzęku naczynioruchowego [4]. 
+Powstawanie napadu HAE obejmuje kilka następujących po sobie etapów: 
+ wystąpienie czynnika inicjującego/wyzwalającego napad (np. uraz, zranienie, stan zapalny, stres) 
+co prowadzi do przekształcenia czynnika XII w XIIa, 
+ przekształcenia przez czynnik XIIa prekalikreiny w kalikreinę, 
+ przekształcenie przez kalikreine kininogenu o dużej masie cząsteczkowej (HMWK) w bradykininę, 
+ powstała bradykinina wiąże się z receptorem bradykininy B2, prowadząc do zwiększonej 
+przepuszczalności naczyń krwionośnych i w konsekwencji do powstawania obrzęku (napadu HAE) 
+[9, 10] (Rysunek 2). 
+
+
+
+
+Dawnzera(donidalorsen) w rutynowej profilaktyce nawracających napadów dziedzicznego obrzęku naczynioruchowego (HAE) 
+ HTA Consulting 2026 (www.hta.pl) Strona 12 
+Nieleczony napad HAE może trwać od 2–3 dni, sporadycznie do 5 dni [8, 25]. 
+Najgroźniejszymi przypadkami obrzęku są te obejmujące górne drogi oddechowe, w tym krtań. 
+Mogą one objawiać się chrypką, uczuciem przeszkody („guli”) w gardle, trudnościami w połykaniu, a w 
+przypadku progresji – stridorem (świstem krtaniowym) i dusznością wynikającymi ze zwężenia światła 
+dróg oddechowych [26]. Obrzęk w obrębie krtani występuje u ponad 50% pacjentów co najmniej jeden 
+raz w życiu [27]. Obrzęk górnych dróg oddechowych wiąże się z ryzykiem uduszenia, zgonu lub 
+trwałego uszkodzenia mózgu [20]. Z tego względu napady w tej lokalizacji stanowią stan nagły 
+wymagający pilnej oceny i leczenia. Częstą, bo występującą nawet w przypadku 48% napadów 
+manifestacją HAE są napady brzuszne związane z obrzękiem ściany przewodu pokarmowego, 
+przebiegające z silnym bólem brzucha, nudnościami, wymiotami i biegunką. Objawy te mogą 
+naśladować „ostry brzuch”, co w praktyce bywa przyczyną diagnostyki inwazyjnej lub nieuzasadnionych 
+interwencji chirurgicznych [28, 29].  
+Napady skórne w obrębie kończyn zazwyczaj nie są groźne dla życia, ale należą do często 
+występujących i dotyczą aż 45% napadów HAE. W przekrojowej ankiecie (badanie Adelphi Real World 
+HAE Disease Specific Programme) przeprowadzonej wśród lekarzy leczących pacjentów z HAE w 
+Europie (we Francji, Niemczech, Włoszech, Hiszpanii i Wielkiej Brytanii) wykazano, że 88,2% ostatnich 
+napadów HAE u pacjentów miało charakter obwodowy, natomiast 27,3% dotyczyło jamy brzusznej, a 
+8,8% krtani. Napady obwodowe powodują przejściowe zniekształcenie wyglądu i mogą wiązać się z 
+dyskomfortem, co często utrudnia pacjentom wykonywanie codziennych czynności [28, 29]. 
+Rokowanie u pacjentów z wrodzonym obrzękiem naczynioruchowym (HAE) zależy przede wszystkim 
+od rozpoznania choroby, dostępu do skutecznego leczenia doraźnego i profilaktycznego oraz edukacji 
+pacjenta w zakresie postępowania w razie napadu. W przypadku braku podjęcia leczenia, obrzęk 
+naczynioruchowy związany z HAE może prowadzić do potencjalnie śmiertelnych powikłań. Wyniki 
+niemieckiego badania kohortowego obejmującego 728 pacjentów z HAE wykazały, że spośród 214 
+zmarłych pacjentów aż 70 (33%) zmarło wskutek uduszenia spowodowanego napadem obejmującym 
+krtań. Co istotne, w 90% tych przypadków śmierć nastąpiła jeszcze przed rozpoznaniem HAE. 
+Przytoczone badanie wykazało również, że średni wiek zgonu z powodu uduszenia wynosił 40,6 roku, 
+co oznacza znaczące skrócenie oczekiwanej długości życia pacjentów z HAE [30]. 
+Istotnym elementem rokowania jest nieprzewidywalność przebiegu HAE. U wielu pacjentów napady 
+różnią się częstością i lokalizacją, a także mogą występować okresy względnej stabilizacji przeplatane 
+okresami zaostrzeń. Przebieg choroby jest zróżnicowany, jednak około połowa chorych doświadcza 
+ponad 6 napadów w ciągu pół roku (Wykres 1Wykres 1). U wielu pacjentów może występować ponad 
+20 napadów HAE rocznie. Zdarzają się także pacjenci, u których częstotliwość ataków przekracza 50 
+rocznie [25]. U większości pacjentów (około 90%) niezbędne jest zastosowanie leków doraźnych 
+zwalczających napad [31].  

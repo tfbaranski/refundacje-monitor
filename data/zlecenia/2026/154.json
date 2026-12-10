@@ -1,0 +1,31 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9778-154-2026-zlc",
+ "pola": {
+  "produkt": "Zmiana wskazania pozarejestracyjnego dla leków zawierających połączenie substancji czynnych sulfamethoxazolum + trimethoprimum",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4504.188.2026.2.WM; 24.06.2026",
+  "dotyczy": "Przygotowania materiałów analitycznych"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/154/RPT/Raport_kotrimoksazol_off-label%20Biuletyn.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "c69cd12a7b4a57de4d57011ea7a57f61d8427e1f52884bd2b2b96e3bb5c5106c",
+   "rozmiar": 1080177,
+   "tekst": "teksty/aotmit/2026/154/RPT_c69cd12a7b.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-07-16 15:14:59",
+ "poprawiono": "2026-09-02 13:32:47",
+ "data_wplyniecia": "2026-06-24",
+ "nr": "154/2026",
+ "lp": 154,
+ "rok": 2026,
+ "produkt_lista": "Zmiana wskazania pozarejestracyjnego dla leków zawierających połączenie substancji czynnych sulfamethoxazolum + trimethoprimum",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

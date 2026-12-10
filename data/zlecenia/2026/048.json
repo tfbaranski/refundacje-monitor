@@ -1,0 +1,102 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9537-48-2026-zlc",
+ "pola": {
+  "produkt": "Cejemly, Sugemalimabum, Koncentrat do sporządzania roztworu do infuzji, 600 mg (30 mg/ml), 2 fiolki, GTIN: 06974201630097",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2603.2025.12.DGO; 20.03.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "17.07.2026r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 48/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/048/AW/48_AW_OTOW.4131.3.2026_APD_Cejemly.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "6a6dbf1ea4ee07ff61ed8684855e34122845f0d2b4fb4229391680a00a2f4394",
+   "rozmiar": 11191713,
+   "tekst": "teksty/aotmit/2026/048/AW_6a6dbf1ea4.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 48/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/048/AW/48_AW_OTOW.4131.3.2026_AE_Cejemly.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "f185a5dddcbd7f12feadb0c080f2609fe0ccd2663ab59fd640ffe7b7458ad06e",
+   "rozmiar": 10460166
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 48/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/048/AW/48_AW_OTOW.4131.3.2026_AKL_Cejemly_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "a13eda328c2a2a6c57f719b13e022faaa247b3ec798129ff5ac9eebd8798c582",
+   "rozmiar": 64029478
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 48/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/048/AW/48_AW_OTOW.4131.3.2026_BIA_Cejemly.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "c4f16b1c22b6235e41f877c61e1563c9906be0bd4b9cb711b6869f089b1d93ce",
+   "rozmiar": 5984556
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 48/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/048/AW/48_AW_OTOW.4131.3.2026_ODP_Cejemly.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "7d825dfd67a8d641efebe00ca8db8500df545281863bc617564419c7b3592229",
+   "rozmiar": 14588869
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 48/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/048/AWA/48_OTOW.4131.3.2026_Cejemly_AWA_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "69bee352f6ead30b3927ab706d5976d0ccf982ec5184ab5e147d1ba0922596c0",
+   "rozmiar": 1283881,
+   "tekst": "teksty/aotmit/2026/048/AWA_69bee352f6.txt"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 48/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/048/UW/48_UW_FORM_OTOW.4131.3.2026_Cejemly.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "7077b11542dfd3e829a7381534e4363818f9b57557541b71c63c6557ad0d342e",
+   "rozmiar": 43882
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 98/2026 do zlecenia: 189/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/048/SRP/260720.199.98.%20Cejemly%20artykuł%2035%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "a7d644af53167ab946f399d09dd8fbf63934993f3a5b7094a793ced4512e6380",
+   "rozmiar": 562939,
+   "tekst": "teksty/aotmit/2026/048/SRP_a7d644af53.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 104/2026 do zlecenia MZ nr 48/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/048/REK/Rekomendacja%20nr%20104_2026%20do%20zlecenia%20MZ%20nr%2048_2026_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "f4dd28b39049fec1ddbc4899fc660ba4a60d7e10326b6a8b7bb3f886e2071107",
+   "rozmiar": 683370,
+   "tekst": "teksty/aotmit/2026/048/REK_f4dd28b390.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "Michał Worotyński Ewopharma AG Sp. z o.o."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Cejemly (sugemalimab) w ramach programu lekowego B.6. „Leczenie chorych na raka płuca (ICD-10: C34) oraz międzybłoniaka opłucnej (ICD-10: C45)” we wskazaniu: leczenie pierwszej linii dorosłych pacjentów z przerzutowym niedrobnokomórkowym rakiem płuca bez mutacji aktywującej EGFR lub aberracji genomowych ALK lub ROS1.",
+ "awa_nr": "OTOW.4131.3.2026",
+ "utworzono": "2026-04-01 08:58:52",
+ "poprawiono": "2026-07-27 15:21:33",
+ "data_wplyniecia": "2026-03-20",
+ "nr": "48/2026",
+ "lp": 48,
+ "rok": 2026,
+ "produkt_lista": "Cejemly, Sugemalimabum, Koncentrat do sporządzania roztworu do infuzji, 600 mg (30 mg/ml), 2 fiolki, GTIN: 06974201630097",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

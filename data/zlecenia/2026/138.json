@@ -1,0 +1,111 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9746-138-2026-zlc",
+ "pola": {
+  "produkt": "Koselugo, Selumetinibum, Kapsułki twarde, 10 mg, 60 kaps., GTIN: 05000456070058, Koselugo, Selumetinibum, Kapsułki twarde, 25 mg, 60 kaps., GTIN: 05000456070065",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.744.2026.12.WMO PLR.4500.745.2026.12.WMO; 13.07.2026",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "02.10.2026r. BIP – 138/2026, analiza nr DOWM.4131.9.2026 Krzysztof Kornas AstraZeneca AB Uwaga 1: Dotyczy klinicznie istotnej redukcji wg PAINS-pNF do ukończenia 12. cyklu. Wnioskodawca przedstawił uzasadnienie w przedmiotowym zakresie. Uwagi nie wpływają na wnioskowanie z AWA. Uwaga 2: Dotyczy dostosowania horyzontu analizy do oczekiwanej długości życia w grupie pacjentów z neurofibromatozą typu 1. Wnioskodawca uzasadnia wykorzystanie w modelu ekonomicznym standaryzowanego wskaźnika śmiertelności u pacjentów z neurofibromatozą typu 1 oraz brak wpływu długości horyzontu czasowego na wyniki. Uwagi nie wpływają na wnioskowanie z AWA. Uwaga 3: XXXXXXXXXXXXXXX XX XXXXXXX XXXXXXXXX X XXXXX XX XX XXXXXXXXX XXXXXXXXXXX XX XXXXXXX XXXXXXXXXXXXX. XXXXXXXXXXXX XXXXXXXX XXXXXX XXXXXXXX XXXXXXXXXXXXXXX XXXX XXXXXXXXXXXXX XXXXXXX XXXXXXXX XXXXXXXXXXX X X X XX XXXX XXXXXXXXXX . Uwagi nie wpływają na wnioskowanie z AWA. Dorota Korycińska Stowarzyszenie Neurofibromatozy Polska Stanowisko organizacji pacjentów przedstawia m.in. aspekty społeczne i psychologiczne, które uzupełniają analizy HTA. Prezes Stowarzyszenia opowiada się za wydaniem pozytywnej rekomendacji oraz objęciem refundacją leku Koselugo w leczeniu dorosłych pacjentów z NF1. Uwagi nie wpływają na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 138/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/138/AW/APD_Koselugo_FV_po%20MW_czarna_.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "63bd8a51e177d7f0f8d8a01cbbe6768289c19b8d5e6d9f0ca737038c4a898ef1",
+   "rozmiar": 13123992,
+   "tekst": "teksty/aotmit/2026/138/AW_63bd8a51e1.txt"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 138/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/138/AW/AKL_Koselugo_FV_po%20MW_czarna_.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "9db1b26beee2e2dd083c65c62835df83be2c79e8eb33b71e552edb49c904a1fd",
+   "rozmiar": 20745550
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 138/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/138/AW/AE_Koselugo_FV_po%20MW_czarna.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "34610ed2b3bf14d8fc51e529132f0ab52302b4459f0ddfd12855fe6f49675ddc",
+   "rozmiar": 18317468
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 138/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/138/AW/BIA_Koselugo_FV_po%20MW_czarna.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "773cc1b88fc1e7b712d61fca877b897311e6e0dc8be84ced04c24e869ee64ccc",
+   "rozmiar": 1205410
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 138/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/138/AW/Koselugo_dorośli_odpowiedź_MW_2026_FV_czarna.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "65e16412eb8876744a67cb6dd29f898f5cd1f8572f2d9019fe04abc1139f3b4d",
+   "rozmiar": 4303220
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 138/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/138/AWA/DOWM.4131.9.2026_AWA_Koselugo_selumetynib_zabezpieczony_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "8d3b014f2620fdff399e7dadfaff09dd610f6cea6d13243caee8ffe268a72cc8",
+   "rozmiar": 8357751,
+   "tekst": "teksty/aotmit/2026/138/AWA_8d3b014f26.txt"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Errata do Analizy weryfikacyjnej Agencji do zlecenia 138/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/138/AWA/ERRATA_DOWM.4131.9.2026_Koselugo_zabezpieczony.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "28d7643a0ec8d2100302c7023d02301a2b1b9594b9a2ee6bd9ad65e1533d9861",
+   "rozmiar": 273300
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 138/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/138/UW/138%20formularz%20uwag%20DOWM.4131.9.2026%20Koselugo.docx",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "1655876ed677fe2c6bb39e3559d76b8fd6b3be3fd68a557478e7489be0b9c6b3",
+   "rozmiar": 44559
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 148/2026 do zlecenia: 138/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/138/SRP/261012.286.148%20Koselugo%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "06da52530133910cd77d9217cc45c38d035626750499a9e9f10e95b954b0307d",
+   "rozmiar": 496066,
+   "tekst": "teksty/aotmit/2026/138/SRP_06da525301.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 154/2026 do zlecenia 138/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/138/REK/Rekomendacja%20154_2026%20Koselugo%20Publikacja_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "877875290a6ea8f8ecb2d1c42bf6365ba543b2b699990ffa0d2e2022c0ec8168",
+   "rozmiar": 684660,
+   "tekst": "teksty/aotmit/2026/138/REK_877875290a.txt"
+  }
+ ],
+ "zglaszajacy": [
+  "Krzysztof Kornas AstraZeneca AB",
+  "Dorota Korycińska Stowarzyszenie Neurofibromatozy Polska"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Koselugo (selumetinibum) w ramach programu lekowego: B.155 „Leczenie chorych z nerwiakowłókniakami splotowatymi w przebiegu neurofibromatozy typu 1 (NF1) (ICD-10: Q85.0)”.",
+ "awa_nr": "BIP – 138/2026, analiza nr DOWM.4131.9.2026",
+ "utworzono": "2026-07-15 14:08:42",
+ "poprawiono": "2026-10-15 11:23:59",
+ "data_wplyniecia": "2026-07-13",
+ "nr": "138/2026",
+ "lp": 138,
+ "rok": 2026,
+ "produkt_lista": "Koselugo, Selumetinibum, Kapsułki twarde, 10 mg, 60 kaps., GTIN: 05000456070058, Koselugo, Selumetinibum, Kapsułki twarde, 25 mg, 60 kaps., GTIN: 05000456070065",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}

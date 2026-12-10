@@ -1,0 +1,49 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9598-71-2026-zlc",
+ "pola": {
+  "produkt": "Na podstawie art. 30a ust. 2 ustawy z dnia 12 maja 2011 r. o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych (Dz. U. z 2023 r. poz. 826, z późn. zm.) opracowanie wykazu dotyczącego leków z zakresu gastroenterologii",
+  "podstawa": "art. 30a ust. 2 ust. ref.",
+  "znak": "PLR2.4504.373.2025.DW.4; 18.02.2026",
+  "dotyczy": "Przygotowania wykazu leków, o których mowa w art. 30a ust. 1. ustawy o refundacji -"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Zasady tworzenia wykazu",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/071/Zasady%20tworzenia%20wykazu_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "abe1f8d7ea148ab8a5fb241e63ed820e0cab6be7f71a2cff31f8716fe36cc399",
+   "rozmiar": 428651,
+   "tekst": "teksty/aotmit/2026/071/RPT_abe1f8d7ea.txt"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Materiały analityczne",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/071/Materiały%20analityczne_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "30444a975213fbd13f182791f06243f0c780ef7cea285dea62dbd7128bff38ac",
+   "rozmiar": 330070,
+   "tekst": "teksty/aotmit/2026/071/RPT_30444a9752.txt"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Wykaz z dnia 20 maja 2026 r. dot. leków z zakresu gastroenterologii",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/071/Wykaz%2030a%20gastroenterologia_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
+   "sha": "82d0f87cc27763d8eceb92e20d83e17c42def587054c93fcfc3b5c7a31df68d3",
+   "rozmiar": 170652,
+   "tekst": "teksty/aotmit/2026/071/REK_82d0f87cc2.txt"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-05-22 15:50:51",
+ "poprawiono": "2026-08-03 16:50:48",
+ "data_wplyniecia": "2026-02-18",
+ "nr": "71/2026",
+ "lp": 71,
+ "rok": 2026,
+ "produkt_lista": "Na podstawie art. 30a ust. 2 ustawy z dnia 12 maja 2011 r. o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych (Dz. U. z 2023 r. poz. 826, z późn. zm.) opracowanie wykazu dotyczącego leków z zakresu gastroenterologii",
+ "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00"
+}
