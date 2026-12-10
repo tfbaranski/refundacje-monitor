@@ -28,7 +28,7 @@ Dashboard: **programylekowe.info.pl/refundacje/** (bez kafelka na stronie głów
 - `.github/workflows/scrape.yml` – codziennie ok. 6:00: `scraper/run.py` → `analysis/build.py` → commit danych do `data/`.
   Nowe dokumenty są kopiowane do wydania (release) `archiwum-<rok>`. Gdy serwery GitHuba nie mają dostępu do stron, uruchom ręcznie z `runner=pl`.
 - `.github/workflows/email.yml` – mail po przebiegu, gdy dashboard ma już nowe dane (wt–nd: zmiany; pon: podsumowanie tygodnia).
-  Wymaga sekretów: `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASSWORD`, `MAIL_FROM`, `MAIL_TO` (jak w `nfz_przetargi`).
+  Wymaga sekretów: `RESEND_API_KEY`, `MAIL_FROM` (adres w domenie zweryfikowanej w Resend), `MAIL_TO` (po przecinku). Zamiast Resend można podać dowolny SMTP (`SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASSWORD`).
 - Stronę składa repo `przegladarka-programow-lekowych` (`scripts/build_site.sh` → `scripts/build_site.py --shared`).
 
 Lokalnie: `pip install -r requirements.txt && python scraper/run.py && python analysis/build.py && python scripts/build_site.py`.

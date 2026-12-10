@@ -4,8 +4,9 @@
   python scripts/email_report.py tydzien   – podsumowanie 7 dni (poniedziałek, wysyłane zawsze)
   --podglad [KATALOG]                      – nie wysyła, zapisuje raport.html (domyślnie _email)
 
-SMTP ze zmiennych (sekrety repozytorium): SMTP_HOST, SMTP_PORT (465 SSL / 587 STARTTLS), SMTP_USER, SMTP_PASSWORD, MAIL_FROM, MAIL_TO.
-Bez SMTP_HOST działa jak --podglad.
+Wysyłka przez Resend (SMTP smtp.resend.com, użytkownik „resend”, hasło = klucz API):
+  RESEND_API_KEY, MAIL_FROM (adres w domenie zweryfikowanej w Resend), MAIL_TO (adresy po przecinku).
+Alternatywnie dowolny SMTP: SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASSWORD. Bez klucza i SMTP_HOST działa jak --podglad.
 """
 import datetime as dt, html, json, os, smtplib, ssl, sys
 from email.message import EmailMessage
@@ -95,21 +96,29 @@ def text_version(groups, period):
     return "\n".join(out)
 
 
+def smtp_conf():
+    if os.environ.get("SMTP_HOST"):
+        return os.environ["SMTP_HOST"], int(os.environ.get("SMTP_PORT") or 465), os.environ["SMTP_USER"], os.environ["SMTP_PASSWORD"]
+    if os.environ.get("RESEND_API_KEY"):
+        return "smtp.resend.com", 465, "resend", os.environ["RESEND_API_KEY"]
+    return None
+
+
 def send(msg):
-    host, port = os.environ["SMTP_HOST"], int(os.environ.get("SMTP_PORT") or 465)
+    host, port, user, pwd = smtp_conf()
     ctx = ssl.create_default_context()
     s = smtplib.SMTP_SSL(host, port, context=ctx, timeout=60) if port == 465 else smtplib.SMTP(host, port, timeout=60)
     with s:
         if port != 465:
             s.starttls(context=ctx)
-        s.login(os.environ["SMTP_USER"], os.environ["SMTP_PASSWORD"])
+        s.login(user, pwd)
         s.send_message(msg)
 
 
 def main():
     args = sys.argv[1:]
     mode = "tydzien" if "tydzien" in args else "zmiany"
-    preview = "--podglad" in args or not os.environ.get("SMTP_HOST")
+    preview = "--podglad" in args or not smtp_conf()
     outdir = ROOT / "_email"
     now = dt.datetime.now(TZ)
     state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}

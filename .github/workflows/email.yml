@@ -1,8 +1,8 @@
 name: email
 # Mail raz dziennie po udanym porannym przebiegu scrape (z harmonogramu): czeka, aż programylekowe.info.pl/refundacje/
 # pokaże dane złożone po tym przebiegu (do ~5,5 h), dopiero wtedy wysyła. Wt–nd: zmiany od ostatniej wysyłki (tylko gdy są);
-# poniedziałek: podsumowanie tygodnia. SMTP w sekretach repozytorium: SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASSWORD, MAIL_FROM, MAIL_TO
-# (te same co w nfz_przetargi).
+# poniedziałek: podsumowanie tygodnia. Sekrety repozytorium: RESEND_API_KEY, MAIL_FROM, MAIL_TO
+# (opcjonalnie zamiast Resend dowolny SMTP: SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASSWORD).
 on:
   workflow_run:
     workflows: [scrape]
@@ -35,6 +35,7 @@ jobs:
       - name: Raport
         if: steps.czekaj.outcome != 'failure'
         env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
           SMTP_PORT: ${{ secrets.SMTP_PORT }}
           SMTP_USER: ${{ secrets.SMTP_USER }}
