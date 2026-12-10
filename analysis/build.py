@@ -253,6 +253,9 @@ def main():
         texts = [("analiza weryfikacyjna AOTMiT", t) for _, t in awa_t] + [("analiza problemu decyzyjnego (wnioskodawca)", t) for _, t in apd_t] + \
                 [("rekomendacja Prezesa AOTMiT", t) for _, t in rek_t] + [("stanowisko Rady Przejrzystości", t) for _, t in srp_t]
         wpl = parse_date(rec.get("data_wplyniecia") or "")
+        wpl_szac = False
+        if not wpl and rec.get("utworzono"):
+            wpl, wpl_szac = parse_date(rec["utworzono"]), True  # BIP nie podaje daty wpłynięcia – data publikacji karty
         wniosek = minus_workdays(wpl, 30) if wpl else None
         termin = add_months(wniosek, 12) if wniosek else None
         rx = brand_rx(brands)
@@ -260,7 +263,8 @@ def main():
         if wniosek:
             ev.append({"etap": "wniosek", "data": iso(wniosek), "opis": "Złożenie wniosku (szacunek: data wpłynięcia zlecenia − 30 dni roboczych)", "szac": True})
         if wpl:
-            ev.append({"etap": "zlecenie", "data": iso(wpl), "opis": f"Zlecenie MZ {rec['nr']} wpłynęło do AOTMiT", "url": rec["url"]})
+            ev.append({"etap": "zlecenie", "data": iso(wpl), "opis": f"Zlecenie MZ {rec['nr']} wpłynęło do AOTMiT" + (" (data publikacji na BIP – brak daty wpłynięcia)" if wpl_szac else ""),
+                       "url": rec["url"], "szac": wpl_szac})
         if any(d["typ"] == "AWA" for d in docs):
             tu = parse_date(rec["pola"].get("termin_uwag", ""))
             d0 = next(d for d in docs if d["typ"] == "AWA")
@@ -357,9 +361,16 @@ def main():
             if wpl and o["wejscie"] <= iso(wpl):
                 before = gtin_maps.get(o.get("klucz"), {})
         had = {(g, r.get("program")) for g in gtins for r in (before or {}).get(g, [])}
+        # refundacja nie może poprzedzać oceny AOTMiT (chroni przed brakiem bazowego obwieszczenia sprzed zlecenia)
+        hta_d = max((e["data"] for e in ev if e["etap"] in ("srp", "rek") and e.get("data")), default=None)
         for o in sorted(obw, key=lambda o: o["wejscie"]):
             if wpl and o["wejscie"] <= iso(wpl):
                 continue
+            if hta_d and o["wejscie"] < hta_d:
+                continue
+            ke_d = min((e["data"] for e in ev if e["etap"] in ("ke", "ke_wynik") and e.get("data")), default=None)
+            if ke_d and o["wejscie"] < ke_d:
+                continue  # decyzja refundacyjna zapada po negocjacjach z KE
             gm = gtin_maps.get(o.get("klucz"), {})
             rows = [(g, r) for g in gtins for r in gm.get(g, []) if (g, r.get("program")) not in had]
             if prog:
