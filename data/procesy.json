@@ -1,0 +1,139 @@
+{
+ "wygenerowano": "2026-12-10T15:29+00:00",
+ "etapy": [
+  [
+   "wniosek",
+   "Wniosek złożony (szac.)"
+  ],
+  [
+   "zlecenie",
+   "Zlecenie MZ do AOTMiT"
+  ],
+  [
+   "awa",
+   "Analiza weryfikacyjna AOTMiT"
+  ],
+  [
+   "rp_plan",
+   "Zaplanowane na Radzie Przejrzystości"
+  ],
+  [
+   "srp",
+   "Stanowisko Rady Przejrzystości"
+  ],
+  [
+   "rek",
+   "Rekomendacja Prezesa AOTMiT"
+  ],
+  [
+   "ke",
+   "Negocjacje z Komisją Ekonomiczną"
+  ],
+  [
+   "ke_wynik",
+   "Uchwała Komisji Ekonomicznej"
+  ],
+  [
+   "projekt",
+   "W projekcie obwieszczenia"
+  ],
+  [
+   "obwieszczenie",
+   "Refundacja (obwieszczenie)"
+  ]
+ ],
+ "slownik_zalecen": [
+  {
+   "kod": "CENA",
+   "etykieta": "Obniżenie ceny / kosztu terapii",
+   "grupa": "cena"
+  },
+  {
+   "kod": "RSS_POGLEB",
+   "etykieta": "Pogłębienie / zmiana instrumentu dzielenia ryzyka",
+   "grupa": "cena"
+  },
+  {
+   "kod": "RSS",
+   "etykieta": "Instrument dzielenia ryzyka (RSS)",
+   "grupa": "cena"
+  },
+  {
+   "kod": "EFEKT_KOSZT",
+   "etykieta": "Osiągnięcie efektywności kosztowej (ICER poniżej progu)",
+   "grupa": "cena"
+  },
+  {
+   "kod": "BUDZET",
+   "etykieta": "Ograniczenie wpływu na budżet płatnika",
+   "grupa": "cena"
+  },
+  {
+   "kod": "GRUPA_LIM",
+   "etykieta": "Grupa limitowa (wspólna / odrębna)",
+   "grupa": "cena"
+  },
+  {
+   "kod": "ODPLATNOSC",
+   "etykieta": "Poziom odpłatności / kategoria dostępności",
+   "grupa": "cena"
+  },
+  {
+   "kod": "PROGRAM_ZMIANA",
+   "etykieta": "Zmiany w zapisach programu lekowego",
+   "grupa": "program"
+  },
+  {
+   "kod": "KRYT_KWAL",
+   "etykieta": "Doprecyzowanie kryteriów kwalifikacji",
+   "grupa": "program"
+  },
+  {
+   "kod": "KRYT_ZAK",
+   "etykieta": "Kryteria wyłączenia / zakończenia leczenia",
+   "grupa": "program"
+  },
+  {
+   "kod": "POPULACJA",
+   "etykieta": "Ograniczenie populacji docelowej",
+   "grupa": "program"
+  },
+  {
+   "kod": "CZAS_TERAPII",
+   "etykieta": "Ograniczenie czasu / monitorowanie odpowiedzi na leczenie",
+   "grupa": "program"
+  },
+  {
+   "kod": "MONITOROWANIE",
+   "etykieta": "Monitorowanie / rejestr efektów leczenia",
+   "grupa": "program"
+  },
+  {
+   "kod": "OSRODKI",
+   "etykieta": "Wymagania dla ośrodków (doświadczenie, referencyjność)",
+   "grupa": "program"
+  },
+  {
+   "kod": "DAWKOWANIE",
+   "etykieta": "Dawkowanie / sposób podania",
+   "grupa": "program"
+  },
+  {
+   "kod": "DOWODY",
+   "etykieta": "Niepewność / słabe dowody, potrzeba danych",
+   "grupa": "dowody"
+  },
+  {
+   "kod": "KOMPARATOR",
+   "etykieta": "Uwagi do komparatora",
+   "grupa": "dowody"
+  }
+ ],
+ "procesy": [],
+ "zrodla": {
+  "rp_plan": 0,
+  "rp_protokoly": 0,
+  "ke": 0,
+  "obwieszczenia": 0
+ }
+}

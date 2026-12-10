@@ -1,0 +1,62 @@
+name: scrape
+# Codziennie ok. 6:00 czasu polskiego (zimą 5:00 UTC): AOTMiT (zlecenia MZ, Rada Przejrzystości),
+# MZ (Komisja Ekonomiczna, obwieszczenia i projekty). Dane trafiają do data/, dokumenty do wydania „archiwum-<rok>”.
+# Gdy serwery GitHuba nie mają dostępu do stron (blokada IP), uruchom ręcznie z runner=pl (komputer Tomasza).
+on:
+  schedule:
+    - cron: "0 5 * * *"
+  workflow_dispatch:
+    inputs:
+      runner:
+        description: "cloud albo pl (self-hosted)"
+        default: cloud
+      archiwum:
+        description: "1 = kopiuj nowe dokumenty do wydania archiwum"
+        default: "1"
+      tylko:
+        description: "aotmit,rp,ke,obw (puste = wszystko)"
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: scrape
+  cancel-in-progress: false
+jobs:
+  scrape:
+    if: github.event_name == 'schedule' || github.event.inputs.runner != 'pl'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - name: Scraper
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ARCHIWUM: ${{ github.event.inputs.archiwum || '1' }}
+        run: |
+          T="${{ github.event.inputs.tylko }}"
+          python scraper/run.py ${T:+--tylko $T}
+      - name: Analiza
+        if: always()
+        run: python analysis/build.py
+      - name: Zapis danych
+        if: always()
+        run: python scripts/commit_data.py "Dane: przebieg $(date -u +%Y-%m-%dT%H:%MZ)"
+  scrape-pl:
+    if: github.event_name == 'workflow_dispatch' && github.event.inputs.runner == 'pl'
+    runs-on: [self-hosted, pl]
+    timeout-minutes: 300
+    defaults: { run: { shell: pwsh } }
+    env: { PYTHONUTF8: "1" }
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m pip install --user --quiet -r requirements.txt
+      - name: Scraper
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ARCHIWUM: ${{ github.event.inputs.archiwum }}
+        run: python scraper/run.py
+      - run: python analysis/build.py
+      - run: python scripts/commit_data.py "Dane (pl)"
