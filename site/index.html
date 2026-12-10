@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Procesy refundacyjne 2026</title>
+<link rel="stylesheet" href="assets/theme.css">
+<style>
+/* Wygląd zgodny z programylekowe.info.pl (assets/theme.css). Kolory etapów: neutralne → miedź (AOTMiT) → zieleń (refundacja); negatywne = --bad. */
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 var(--sans);overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1320px;margin:0 auto;padding:0 20px}
+.band{padding:20px 0 8px}
+.title{font-size:clamp(22px,2.8vw,30px);font-weight:650;letter-spacing:-.01em;line-height:1.2;margin:4px 0}
+.sub{color:var(--muted);margin:0;font-size:14px;max-width:900px}
+.kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:16px}
+.kpi{all:unset;box-sizing:border-box;cursor:pointer;background:var(--panel);border:1px solid var(--line);border-radius:var(--r-card);padding:12px 14px;transition:border-color .15s,transform .15s}
+.kpi b{display:block;font-size:clamp(24px,2.6vw,32px);font-weight:650;line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi span{color:var(--muted);font-size:13px}
+.kpi:hover,.kpi.on{border-color:var(--accent);transform:translateY(-1px)}
+.kpi.on{box-shadow:inset 0 0 0 1px var(--accent)}
+@media(max-width:900px){.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.funnel{display:flex;height:30px;border-radius:6px;overflow:hidden;margin:14px 0 4px;border:1px solid var(--line)}
+.funnel button{all:unset;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:11.5px;color:#fff;white-space:nowrap;overflow:hidden;font-variant-numeric:tabular-nums}
+.funnel button:hover{filter:brightness(1.12)}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12.5px;color:var(--muted)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+/* filtry */
+.filters{position:sticky;top:0;z-index:20;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line)}
+.frow{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.search{position:relative;flex:1 1 320px}
+.search input{width:100%;font:inherit;font-size:15px;min-height:40px;padding:8px 12px 8px 36px;border:1px solid var(--line);border-radius:var(--r-ctl);background:var(--panel);color:var(--ink)}
+.search svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);width:16px;height:16px;color:var(--muted)}
+select,.fbtn{font:inherit;font-size:13.5px;min-height:40px;padding:6px 10px;border:1px solid var(--line);border-radius:var(--r-ctl);background:var(--panel);color:var(--ink);cursor:pointer;max-width:230px}
+select:focus-visible,.search input:focus-visible,.fbtn:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+.fbtn.on{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.count{font-size:13px;color:var(--muted);margin-top:8px}
+.count button{all:unset;cursor:pointer;text-decoration:underline;margin-left:8px}
+/* lista */
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:18px;margin-top:14px;align-items:start}
+@media(max-width:1100px){.layout{grid-template-columns:minmax(0,1fr)}}
+.list{display:flex;flex-direction:column;gap:8px}
+.row{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1.35fr) minmax(0,1.4fr);gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:var(--r-card);padding:12px 14px;cursor:pointer;transition:border-color .12s}
+.row:hover,.row:focus-visible{border-color:var(--accent);outline:none}
+.row.sel{box-shadow:inset 0 0 0 2px var(--accent)}
+@media(max-width:800px){.row{grid-template-columns:minmax(0,1fr)}}
+.nm{font-weight:650;font-size:16px;line-height:1.25}
+.nm small{font-weight:400;color:var(--muted);font-size:12.5px;margin-left:6px;font-family:var(--mono)}
+.meta{font-size:13px;color:var(--muted);margin-top:2px}
+.meta b{color:var(--ink2);font-weight:500}
+.wsk{font-size:13.5px;line-height:1.35}
+.bnr{display:inline-block;font:500 11.5px/1.5 var(--mono);padding:0 6px;margin-right:6px;border-radius:4px;background:var(--accent-soft);color:var(--ink2);white-space:nowrap}
+.pw{display:inline-block;font-size:11px;padding:0 6px;border-radius:99px;margin-left:4px;vertical-align:1px;border:1px solid var(--line);color:var(--muted)}
+.pw.szacunek{border-color:var(--c4);color:var(--warn)}
+.pw.brak{border-style:dashed}
+.pills{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.pill{font-size:11.5px;padding:1px 8px;border-radius:99px;background:var(--bg);border:1px solid var(--line);white-space:nowrap}
+.pill.good{background:color-mix(in srgb,var(--good) 14%,transparent);border-color:color-mix(in srgb,var(--good) 45%,transparent)}
+.pill.bad{background:color-mix(in srgb,var(--bad) 12%,transparent);border-color:color-mix(in srgb,var(--bad) 45%,transparent)}
+.pill.warn{background:var(--warn-bg);border-color:color-mix(in srgb,var(--warn) 40%,transparent)}
+.pill.cu{background:color-mix(in srgb,var(--c2) 13%,transparent);border-color:color-mix(in srgb,var(--c2) 45%,transparent)}
+.st{font-size:13px;font-weight:600;display:flex;justify-content:space-between;gap:8px}
+.st span{font-weight:400;color:var(--muted);white-space:nowrap}
+/* oś czasu 12 mies. */
+.tl{position:relative;height:30px;margin-top:6px}
+.tl .track{position:absolute;left:0;right:0;top:12px;height:6px;border-radius:3px;background:var(--bg);border:1px solid var(--line)}
+.tl .prog{position:absolute;left:0;top:12px;height:6px;border-radius:3px;background:var(--c8)}
+.tl .prog.late{background:color-mix(in srgb,var(--bad) 55%,var(--c8))}
+.tl .mk{position:absolute;top:8px;width:13px;height:13px;margin-left:-6.5px;border-radius:50%;border:2px solid var(--panel);box-shadow:0 0 0 1px var(--line)}
+.tl .mk.plan{background:var(--panel)!important;border:2px dashed var(--ink2)}
+.tl .today{position:absolute;top:2px;bottom:2px;width:2px;background:var(--ink);opacity:.55}
+.tl .axis{position:absolute;top:21px;font-size:10px;color:var(--muted);line-height:1}
+.tl .axis.r{right:0}
+.tl .over{position:absolute;right:-2px;top:9px;font-size:10px;color:var(--bad);font-weight:600}
+/* panel boczny */
+.side{display:flex;flex-direction:column;gap:14px;position:sticky;top:76px;max-height:calc(100vh - 90px);overflow:auto}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-card);padding:14px 16px}
+.panel h2{font-size:16px;margin:0 0 8px;font-weight:620}
+.ev{display:grid;grid-template-columns:64px minmax(0,1fr);gap:8px;font-size:13px;padding:6px 0;border-top:1px solid var(--line)}
+.ev:first-of-type{border-top:0}
+.ev time{font-variant-numeric:tabular-nums;color:var(--muted);font-size:12.5px}
+.ev a{text-decoration:none}
+.ev a:hover{text-decoration:underline}
+/* szczegóły */
+.det{position:fixed;inset:0 0 0 auto;width:min(860px,100%);background:var(--panel);border-left:1px solid var(--line);box-shadow:-12px 0 32px rgba(0,0,0,.14);z-index:40;overflow:auto;padding:22px 26px 40px;transform:translateX(102%);transition:transform .2s}
+.det.open{transform:none}
+.shade{position:fixed;inset:0;background:rgba(0,0,0,.25);z-index:39;display:none}
+.shade.open{display:block}
+.det h2{font-size:clamp(22px,2.6vw,28px);margin:2px 0 2px;font-weight:650;line-height:1.2}
+.det h3{font-size:15px;margin:22px 0 8px;padding-bottom:6px;border-bottom:2px solid var(--accent);font-weight:620}
+.close{position:sticky;top:0;float:right;font:inherit;font-size:13.5px;padding:6px 12px;border:1px solid var(--line);border-radius:var(--r-ctl);background:var(--panel);color:var(--ink);cursor:pointer}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:14px}
+.facts div{background:var(--bg);border-radius:8px;padding:8px 10px;font-size:12.5px;color:var(--muted)}
+.facts b{display:block;color:var(--ink);font-size:14.5px;font-weight:600;font-variant-numeric:tabular-nums}
+@media(max-width:700px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.big-tl{position:relative;height:74px;margin:10px 4px 4px}
+.big-tl .track{position:absolute;left:0;right:0;top:30px;height:8px;border-radius:4px;background:var(--bg);border:1px solid var(--line)}
+.big-tl .mk{position:absolute;top:26px;width:16px;height:16px;margin-left:-8px;border-radius:50%;border:2px solid var(--panel);box-shadow:0 0 0 1px var(--line)}
+.big-tl .mk.plan{background:var(--panel)!important;border:2px dashed var(--ink2)}
+.big-tl .lab{position:absolute;font-size:10.5px;color:var(--muted);white-space:nowrap;transform:translateX(-50%)}
+.big-tl .today{position:absolute;top:18px;height:32px;width:2px;background:var(--ink);opacity:.6}
+.tlist{list-style:none;margin:0;padding:0}
+.tlist li{display:grid;grid-template-columns:18px 92px minmax(0,1fr);gap:10px;padding:8px 0;border-top:1px solid var(--line);font-size:14px}
+.tlist li:first-child{border-top:0}
+.tlist .dot{width:12px;height:12px;border-radius:50%;margin-top:5px}
+.tlist .dot.plan{background:transparent!important;border:2px dashed var(--ink2)}
+.tlist time{color:var(--muted);font-variant-numeric:tabular-nums;font-size:13px}
+.frag{font-size:12.5px;color:var(--muted);margin-top:3px;font-style:italic;max-height:5.5em;overflow:hidden}
+.zal{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+.zal div{border:1px solid var(--line);border-left:4px solid var(--c2);border-radius:6px;padding:8px 10px;font-size:13.5px}
+.zal div.program{border-left-color:var(--c6)}.zal div.dowody{border-left-color:var(--c8)}
+.zal q{display:block;color:var(--muted);font-size:12.5px;margin-top:3px}
+.docs{list-style:none;padding:0;margin:0;font-size:13.5px}
+.docs li{display:flex;gap:10px;justify-content:space-between;padding:6px 0;border-top:1px solid var(--line)}
+.docs li:first-child{border-top:0}
+.docs .t{font:500 11px/1.6 var(--mono);color:var(--muted);min-width:38px}
+.docs a{text-decoration:none}.docs a:hover{text-decoration:underline}
+.docs .arc{font-size:12px;color:var(--muted);white-space:nowrap}
+.note{font-size:12.5px;color:var(--muted)}
+.empty{padding:30px;text-align:center;color:var(--muted)}
+.more{all:unset;cursor:pointer;display:block;text-align:center;padding:10px;border:1px dashed var(--line);border-radius:var(--r-card);color:var(--muted)}
+.src-ok{color:var(--good)}.src-bad{color:var(--bad)}
+footer{margin:30px 0;color:var(--muted);font-size:12.5px}
+</style>
+</head>
+<body>
+<header class="hubbar">
+  <a class="hb-home" href="https://programylekowe.info.pl/" title="Wróć do strony głównej serwisu">← Strona główna</a>
+  <h1>Procesy refundacyjne</h1>
+  <span class="grow"></span>
+  <span class="src" id="src"></span>
+</header>
+
+<section class="band"><div class="wrap">
+  <p class="title">Procesy refundacyjne leków – <span id="yr">2026</span></p>
+  <p class="sub">Wnioski refundacyjne od zlecenia MZ do AOTMiT do obwieszczenia: analiza weryfikacyjna, Rada Przejrzystości, rekomendacja Prezesa, negocjacje z Komisją Ekonomiczną i lista refundacyjna. Data wniosku = data wpłynięcia zlecenia do AOTMiT minus 30 dni roboczych; oś czasu obejmuje 12 miesięcy od wniosku.</p>
+  <div class="kpis" id="kpis"></div>
+  <div class="funnel" id="funnel" aria-label="Procesy według etapu"></div>
+  <div class="legend" id="legend"></div>
+</div></section>
+
+<div class="filters"><div class="wrap">
+  <div class="frow">
+    <div class="search" role="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+      <input id="q" type="search" autocomplete="off" placeholder="Szukaj: lek, substancja, wnioskodawca, program (B.50), nr zlecenia" aria-label="Szukaj procesu">
+    </div>
+    <select id="f-status" aria-label="Etap"><option value="">Etap: wszystkie</option></select>
+    <select id="f-rek" aria-label="Rekomendacja"><option value="">Rekomendacja: każda</option><option value="pozytywna">pozytywna</option><option value="warunkowa">warunkowa</option><option value="negatywna">negatywna</option><option value="-">jeszcze brak</option></select>
+    <select id="f-ke" aria-label="Komisja Ekonomiczna"><option value="">KE: wszystkie</option><option value="ke">były negocjacje</option><option value="pozytywna">uchwała pozytywna</option><option value="negatywna">uchwała negatywna</option><option value="ponowne negocjacje">skierowano do ponownych negocjacji</option><option value="odroczono">odroczono uchwałę</option><option value="-">bez KE</option></select>
+    <select id="f-prog" aria-label="Program lekowy"><option value="">Program: wszystkie</option></select>
+    <select id="f-obszar" aria-label="Obszar"><option value="">Obszar: wszystkie</option><option value="onkologiczne">onkologiczne</option><option value="nieonkologiczne">nieonkologiczne</option></select>
+    <select id="f-wsk" aria-label="Pewność wskazania"><option value="">Wskazanie: każde</option><option value="potwierdzone">potwierdzone</option><option value="szacunek">szacunek</option><option value="brak">nie da się oszacować</option></select>
+    <select id="f-zal" aria-label="Zalecenie"><option value="">Zalecenie: każde</option></select>
+    <select id="f-wn" aria-label="Wnioskodawca"><option value="">Wnioskodawca: każdy</option></select>
+    <select id="f-typ" aria-label="Rodzaj zlecenia"></select>
+    <button class="fbtn" id="f-late" aria-pressed="false" title="Ponad 12 miesięcy od wniosku i bez obwieszczenia">Po terminie 12 mies.</button>
+    <select id="sort" aria-label="Sortowanie">
+      <option value="wniosek">Sortuj: najnowsze wnioski</option><option value="wniosek_asc">najstarsze wnioski</option>
+      <option value="etap">najdalszy etap</option><option value="ruch">ostatnia zmiana</option><option value="nazwa">nazwa A–Z</option><option value="nr">nr zlecenia</option>
+    </select>
+  </div>
+  <div class="count" id="count"></div>
+</div></div>
+
+<main class="wrap">
+  <div class="layout">
+    <div><div class="list" id="list"></div></div>
+    <aside class="side">
+      <div class="panel"><h2>Najbliższe 60 dni</h2><div id="upcoming"></div></div>
+      <div class="panel"><h2>Ostatnie zmiany</h2><div id="changes"></div></div>
+      <div class="panel"><h2>Źródła</h2><div id="sources" class="note"></div></div>
+    </aside>
+  </div>
+  <footer>Źródła: BIP AOTMiT (zlecenia MZ, analizy, stanowiska RP, rekomendacje, protokoły RP), AOTMiT (plan pracy Rady Przejrzystości), Ministerstwo Zdrowia (harmonogramy i raporty Komisji Ekonomicznej, obwieszczenia refundacyjne i ich projekty). Wskazania, wnioskodawcy, wyniki i zalecenia są odczytywane automatycznie z treści dokumentów; oznaczenie „szacunek” lub „nie da się oszacować” mówi, gdzie informacja nie jest pewna. Dopasowanie dokumentów KE i RP odbywa się po nazwie handlowej.</footer>
+</main>
+
+<div class="shade" id="shade"></div>
+<section class="det" id="det" role="dialog" aria-modal="true" aria-labelledby="det-h"></section>
+
+<script>
+const $=s=>document.querySelector(s), esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const COL={wniosek:'var(--c8)',zlecenie:'var(--c5)',awa:'var(--c4)',rp_plan:'var(--c6)',srp:'var(--c7)',rek:'var(--c2)',ke:'var(--c3)',ke_wynik:'var(--c3)',projekt:'color-mix(in srgb,var(--good) 55%,var(--c8))',obwieszczenie:'var(--good)'};
+const fmt=d=>d?d.slice(8,10)+'.'+d.slice(5,7)+'.'+d.slice(0,4):'–', fmtS=d=>d?d.slice(8,10)+'.'+d.slice(5,7)+'.'+d.slice(2,4):'';
+const today=new Date().toISOString().slice(0,10);
+let D,P=[],ETAP={},IDX={},view=[],shown=60;
+const F={q:'',status:'',rek:'',ke:'',prog:'',obszar:'',wsk:'',zal:'',wn:'',typ:'Wniosek refundacyjny',late:false,kpi:''};
+
+fetch('data.json?t='+Date.now()).then(r=>r.json()).then(init).catch(e=>{$('#list').innerHTML='<p class="empty">Nie udało się wczytać danych.</p>'});
+
+function init(d){
+  D=d;P=d.procesy;d.etapy.forEach(([k,l],i)=>{ETAP[k]=l;IDX[k]=i});
+  $('#src').textContent='Dane: '+(d.ostatni_przebieg?new Date(d.ostatni_przebieg).toLocaleString('pl-PL',{dateStyle:'short',timeStyle:'short'}):'–');
+  const yrs=[...new Set(P.map(p=>p.rok))].sort();$('#yr').textContent=yrs.join('–')||'2026';
+  d.etapy.forEach(([k,l])=>$('#f-status').insertAdjacentHTML('beforeend',`<option value="${k}">${esc(l)}</option>`));
+  const progs={};P.forEach(p=>{if(p.program)progs[p.program]=p.program_nazwa||''});
+  Object.keys(progs).sort((a,b)=>parseFloat(a.slice(2))-parseFloat(b.slice(2))).forEach(c=>$('#f-prog').insertAdjacentHTML('beforeend',`<option value="${c}">${c} ${esc(progs[c].slice(0,60))}</option>`));
+  $('#f-prog').insertAdjacentHTML('beforeend','<option value="-">bez programu / nieustalony</option>');
+  d.slownik.forEach(z=>$('#f-zal').insertAdjacentHTML('beforeend',`<option value="${z.kod}">${esc(z.etykieta)}</option>`));
+  const wn={};P.forEach(p=>{const n=p.wnioskodawca?.nazwa;if(n)wn[n]=(wn[n]||0)+1});
+  Object.keys(wn).sort((a,b)=>a.localeCompare(b,'pl')).forEach(n=>$('#f-wn').insertAdjacentHTML('beforeend',`<option>${esc(n)}</option>`));
+  const typy={};P.forEach(p=>typy[p.typ]=(typy[p.typ]||0)+1);
+  $('#f-typ').innerHTML='<option value="">Rodzaj: wszystkie zlecenia</option>'+Object.keys(typy).sort().map(t=>`<option ${t===F.typ?'selected':''}>${esc(t)}</option>`).join('');
+  if(!typy[F.typ])F.typ='';
+  for(const [id,key] of [['#f-status','status'],['#f-rek','rek'],['#f-ke','ke'],['#f-prog','prog'],['#f-obszar','obszar'],['#f-wsk','wsk'],['#f-zal','zal'],['#f-wn','wn'],['#f-typ','typ']])
+    $(id).addEventListener('change',e=>{F[key]=e.target.value;F.kpi='';apply()});
+  $('#q').addEventListener('input',e=>{F.q=e.target.value.trim().toLowerCase();apply()});
+  $('#f-late').addEventListener('click',e=>{F.late=!F.late;e.target.classList.toggle('on',F.late);e.target.setAttribute('aria-pressed',F.late);apply()});
+  $('#sort').addEventListener('change',apply);
+  $('#shade').addEventListener('click',closeDet);
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDet()});
+  window.addEventListener('hashchange',fromHash);
+  legend();sidebar();apply();fromHash();
+}
+const base=()=>P.filter(p=>!F.typ||p.typ===F.typ);
+const keRes=p=>{const e=[...p.zdarzenia].reverse().find(e=>e.etap==='ke_wynik');return e?.wynik||(e?'?':null)};
+const KPIS=[
+  ['all','Procesy',p=>true],
+  ['rekpoz','Pozytywna lub warunkowa rekomendacja',p=>['pozytywna','warunkowa'].includes(p.rekomendacja?.wynik)],
+  ['rekneg','Negatywna rekomendacja',p=>p.rekomendacja?.wynik==='negatywna'],
+  ['ke','Na etapie KE lub po',p=>p.zdarzenia.some(e=>e.etap==='ke'||e.etap==='ke_wynik')],
+  ['ref','W projekcie lub obwieszczeniu',p=>IDX[p.status]>=IDX.projekt],
+  ['late','Ponad 12 mies. bez refundacji',p=>p.po_terminie],
+];
+function match(p){
+  if(F.kpi){const k=KPIS.find(k=>k[0]===F.kpi);if(k&&!k[2](p))return false}
+  if(F.status&&p.status!==F.status)return false;
+  if(F.rek){const w=p.rekomendacja?.wynik||'-';if(w!==F.rek)return false}
+  if(F.ke){const has=p.zdarzenia.some(e=>e.etap==='ke'||e.etap==='ke_wynik'),r=keRes(p);
+    if(F.ke==='ke'&&!has)return false;if(F.ke==='-'&&has)return false;if(!['ke','-'].includes(F.ke)&&r!==F.ke)return false}
+  if(F.prog){if(F.prog==='-'?p.program:p.program!==F.prog)return false}
+  if(F.obszar&&p.obszar!==F.obszar)return false;
+  if(F.wsk&&p.wskazanie?.pewnosc!==F.wsk)return false;
+  if(F.zal&&!p.zalecenia.some(z=>z.kod===F.zal))return false;
+  if(F.wn&&p.wnioskodawca?.nazwa!==F.wn)return false;
+  if(F.late&&!p.po_terminie)return false;
+  if(F.q){const h=[p.id,p.produkt,p.marki.join(' '),p.substancje.join(' '),p.wnioskodawca?.nazwa,p.program,p.program_nazwa,p.wskazanie?.tekst,p.awa_nr,p.gtin.join(' ')].join(' ').toLowerCase();
+    if(!F.q.split(/\s+/).every(w=>h.includes(w)))return false}
+  return true;
+}
+const lastMove=p=>p.zdarzenia.filter(e=>!e.plan&&e.data).map(e=>e.data).sort().pop()||'';
+function apply(){
+  const b=base();
+  $('#kpis').innerHTML=KPIS.map(([k,l,f])=>`<button class="kpi ${F.kpi===k?'on':''}" data-k="${k}"><b>${b.filter(f).length}</b><span>${l}</span></button>`).join('');
+  $('#kpis').querySelectorAll('.kpi').forEach(x=>x.onclick=()=>{F.kpi=F.kpi===x.dataset.k||x.dataset.k==='all'?'':x.dataset.k;apply()});
+  const cnt={};b.forEach(p=>cnt[p.status]=(cnt[p.status]||0)+1);
+  $('#funnel').innerHTML=D.etapy.filter(([k])=>cnt[k]).map(([k,l])=>`<button style="flex:${cnt[k]};background:${COL[k]}" title="${esc(l)}: ${cnt[k]}" data-s="${k}">${cnt[k]}</button>`).join('');
+  $('#funnel').querySelectorAll('button').forEach(x=>x.onclick=()=>{F.status=F.status===x.dataset.s?'':x.dataset.s;$('#f-status').value=F.status;apply()});
+  view=b.filter(match);
+  const s=$('#sort').value;
+  const by={wniosek:(a,b)=>(b.data_wniosku||'').localeCompare(a.data_wniosku||''),wniosek_asc:(a,b)=>(a.data_wniosku||'9').localeCompare(b.data_wniosku||'9'),
+    etap:(a,b)=>IDX[b.status]-IDX[a.status]||lastMove(b).localeCompare(lastMove(a)),ruch:(a,b)=>lastMove(b).localeCompare(lastMove(a)),
+    nazwa:(a,b)=>(a.marka||'').localeCompare(b.marka||'','pl'),nr:(a,b)=>b.rok-a.rok||b.lp-a.lp}[s];
+  view.sort(by);shown=60;
+  const act=Object.entries(F).filter(([k,v])=>v&&k!=='typ').length;
+  $('#count').innerHTML=`${view.length} z ${b.length} procesów`+(act?`<button id="clr">wyczyść filtry</button>`:'');
+  $('#clr')?.addEventListener('click',()=>{Object.assign(F,{q:'',status:'',rek:'',ke:'',prog:'',obszar:'',wsk:'',zal:'',wn:'',late:false,kpi:''});
+    ['#f-status','#f-rek','#f-ke','#f-prog','#f-obszar','#f-wsk','#f-zal','#f-wn'].forEach(i=>$(i).value='');$('#q').value='';$('#f-late').classList.remove('on');apply()});
+  render();
+}
+function pills(p){
+  const out=[];
+  const r=p.rekomendacja?.wynik, sr=p.stanowisko_rp?.wynik, k=keRes(p);
+  if(sr)out.push([sr==='negatywne'?'bad':sr==='warunkowe'?'warn':'good','RP: '+sr]);
+  if(r)out.push([r==='negatywna'?'bad':r==='warunkowa'?'warn':'good','Rekomendacja: '+r]);
+  if(p.zdarzenia.some(e=>e.etap==='ke'))out.push(['cu','Negocjacje KE']);
+  if(k&&k!=='?')out.push([k==='negatywna'?'bad':k==='pozytywna'?'good':'warn','KE: '+k]);
+  if(p.zdarzenia.some(e=>e.etap==='projekt'))out.push(['good','Projekt obwieszczenia']);
+  if(p.status==='obwieszczenie')out.push(['good','Refundowany']);
+  if(p.po_terminie)out.push(['bad','> 12 mies.']);
+  p.zalecenia.slice(0,3).forEach(z=>out.push(['',z.etykieta.split(' / ')[0]]));
+  if(p.zalecenia.length>3)out.push(['','+'+(p.zalecenia.length-3)+' zal.']);
+  return out.map(([c,t])=>`<span class="pill ${c}">${esc(t)}</span>`).join('');
+}
+function pos(d,a,b){return Math.max(0,Math.min(100,(new Date(d)-new Date(a))/(new Date(b)-new Date(a))*100))}
+function miniTL(p){
+  if(!p.data_wniosku)return '<div class="note">brak daty zlecenia</div>';
+  const a=p.data_wniosku,b=p.termin_12m,t=pos(today,a,b);
+  const mk=p.zdarzenia.filter(e=>e.data&&e.etap!=='wniosek').map(e=>`<span class="mk ${e.plan?'plan':''}" style="left:${pos(e.data,a,b)}%;background:${COL[e.etap]}" title="${fmt(e.data)} · ${esc(ETAP[e.etap])}"></span>`).join('');
+  return `<div class="tl" aria-hidden="true"><div class="track"></div><div class="prog ${p.po_terminie?'late':''}" style="width:${t}%"></div>${mk}${today<=b?`<div class="today" style="left:${t}%"></div>`:'<span class="over">▶</span>'}<span class="axis">${fmtS(a)}</span><span class="axis r">${fmtS(b)}</span></div>`;
+}
+function wskHTML(p,full){
+  const w=p.wskazanie||{},code=p.program?`<span class="bnr">${esc(p.program)}</span>`:'';
+  const lab={potwierdzone:'',szacunek:'szacunek',brak:'nie da się oszacować'}[w.pewnosc]||'';
+  const txt=w.pewnosc==='brak'?'Wskazanie nieustalone':(w.tekst||'');
+  const pn=p.program_nazwa&&!(w.tekst||'').toLowerCase().includes(p.program_nazwa.toLowerCase().slice(0,25))?`<div class="meta">${esc(p.program_nazwa)}</div>`:'';
+  return `<div class="wsk">${code}${esc(full?txt:txt.slice(0,170)+(txt.length>170?'…':''))}${lab?`<span class="pw ${w.pewnosc}">${lab}</span>`:''}</div>${pn}`;
+}
+function render(){
+  const L=$('#list');
+  if(!view.length){L.innerHTML='<p class="empty">Brak procesów dla wybranych filtrów.</p>';return}
+  L.innerHTML=view.slice(0,shown).map(p=>{
+    const days=p.dni_od_wniosku!=null?`${Math.floor(p.dni_od_wniosku/30.4)} mies.`:'';
+    return `<div class="row" tabindex="0" data-id="${esc(p.id)}">
+      <div><div class="nm">${esc(p.marka||p.produkt?.slice(0,60))}<small>${esc(p.id)}</small></div>
+        <div class="meta">${esc(p.substancje.join(', '))}</div>
+        <div class="meta"><b>${esc(p.wnioskodawca?.nazwa||'wnioskodawca nieustalony')}</b></div></div>
+      <div>${wskHTML(p)}<div class="pills">${pills(p)}</div></div>
+      <div><div class="st">${esc(p.status_opis)}<span>${days}</span></div>${miniTL(p)}
+        ${p.nastepny?`<div class="meta">Następnie: ${esc(ETAP[p.nastepny.etap])} · ${fmt(p.nastepny.data)}</div>`:''}</div>
+    </div>`}).join('')+(view.length>shown?`<button class="more" id="more">Pokaż kolejne (${view.length-shown})</button>`:'');
+  L.querySelectorAll('.row').forEach(r=>{r.onclick=()=>location.hash='id='+encodeURIComponent(r.dataset.id);r.onkeydown=e=>{if(e.key==='Enter')r.click()}});
+  $('#more')?.addEventListener('click',()=>{shown+=60;render()});
+}
+function legend(){
+  $('#legend').innerHTML=D.etapy.filter(([k])=>k!=='ke_wynik').map(([k,l])=>`<span><i style="background:${COL[k]}"></i>${esc(l)}</span>`).join('')+'<span><i style="border:2px dashed var(--ink2)"></i>zaplanowane</span>';
+}
+function sidebar(){
+  const lim=new Date(Date.now()+60*864e5).toISOString().slice(0,10),up=[];
+  P.forEach(p=>p.zdarzenia.forEach(e=>{if(e.data&&e.data>=today&&e.data<=lim&&e.etap!=='wniosek')up.push([e,p])}));
+  up.sort((a,b)=>a[0].data.localeCompare(b[0].data));
+  $('#upcoming').innerHTML=up.length?up.slice(0,40).map(([e,p])=>`<div class="ev"><time>${fmtS(e.data)}</time><div><a href="#id=${encodeURIComponent(p.id)}"><b>${esc(p.marka)}</b></a> · ${esc(ETAP[e.etap])}${p.program?` <span class="bnr">${p.program}</span>`:''}</div></div>`).join(''):'<p class="note">Brak zaplanowanych zdarzeń w planie RP, harmonogramach KE i projektach obwieszczeń.</p>';
+  const ch=D.zmiany||[];
+  $('#changes').innerHTML=ch.length?ch.slice(0,30).map(c=>`<div class="ev"><time>${fmtS(c.czas.slice(0,10))}</time><div><a href="#id=${encodeURIComponent(c.id)}"><b>${esc(c.produkt||c.id)}</b></a> · ${esc(c.opis)}</div></div>`).join(''):'<p class="note">Zmiany pojawią się po kolejnych przebiegach (porównanie z poprzednim dniem).</p>';
+  const NAMES={aotmit_zlecenia_2026:'AOTMiT – zlecenia MZ 2026',rp_protokoly:'RP – protokoły',rp_plan:'RP – plan pracy',rp_posiedzenia:'RP – komunikaty',ke:'Komisja Ekonomiczna',obwieszczenia:'Obwieszczenia i projekty'};
+  $('#sources').innerHTML=Object.entries(D.zrodla||{}).map(([k,v])=>`<div>${v.blad?'<span class="src-bad">●</span>':'<span class="src-ok">●</span>'} ${esc(NAMES[k]||k)}: ${v.ok?fmtS(v.ok.slice(0,10)):'brak'}${v.info?' · '+Object.entries(v.info).map(([a,b])=>b+' '+a).join(', '):''}${v.blad?`<br><span class="src-bad">${esc(v.blad.slice(0,120))}</span>`:''}</div>`).join('');
+}
+function fromHash(){
+  const m=location.hash.match(/id=([^&]+)/);
+  if(!m){closeDet(true);return}
+  const p=P.find(x=>x.id===decodeURIComponent(m[1]));if(p)openDet(p);
+}
+function closeDet(fromhash){$('#det').classList.remove('open');$('#shade').classList.remove('open');document.querySelectorAll('.row.sel').forEach(r=>r.classList.remove('sel'));
+  if(fromhash!==true&&location.hash)history.replaceState(null,'',location.pathname+location.search)}
+const TYP={AW:'Analizy wnioskodawcy',AWA:'Analiza weryfikacyjna AOTMiT',UW:'Uwagi',RPT:'Raport',ORP:'Opinia RP',SRP:'Stanowisko RP',REK:'Rekomendacja Prezesa',OPZ:'Opinia',ZLC:'Zlecenie'};
+function openDet(p){
+  document.querySelectorAll('.row').forEach(r=>r.classList.toggle('sel',r.dataset.id===p.id));
+  const a=p.data_wniosku,b=p.termin_12m,ev=p.zdarzenia.filter(e=>e.data);
+  const lo=a&&ev.length?[a,...ev.map(e=>e.data)].sort()[0]:a, hi=b?[b,today,...ev.map(e=>e.data)].sort().pop():null;
+  let big='';
+  if(lo&&hi){
+    const mk=ev.map(e=>`<span class="mk ${e.plan?'plan':''}" style="left:${pos(e.data,lo,hi)}%;background:${COL[e.etap]}" title="${fmt(e.data)} · ${esc(e.opis)}"></span>`).join('');
+    big=`<div class="big-tl"><div class="track"></div>${mk}<div class="today" style="left:${pos(today,lo,hi)}%" title="dziś"></div>
+      <span class="lab" style="left:${pos(a,lo,hi)}%;top:0">wniosek ${fmtS(a)}</span><span class="lab" style="left:${pos(b,lo,hi)}%;top:52px">12 mies. ${fmtS(b)}</span>
+      <span class="lab" style="left:${pos(today,lo,hi)}%;top:${Math.abs(pos(today,lo,hi)-pos(a,lo,hi))<12?52:0}px">dziś</span></div>`;
+  }
+  const w=p.wskazanie||{};
+  const rek=p.rekomendacja, srp=p.stanowisko_rp;
+  const zal=p.zalecenia.length?`<div class="zal">${p.zalecenia.map(z=>`<div class="${z.grupa}"><b>${esc(z.etykieta)}</b> <span class="note">(${z.zrodlo==='REK'?'rekomendacja Prezesa':'stanowisko RP'}${z.warunek?', warunek':''})</span><q>${esc(z.zdanie)}</q></div>`).join('')}</div>`
+    :`<p class="note">${rek||srp?'Nie rozpoznano standardowych zaleceń w treści dokumentów.':'Rekomendacja i stanowisko RP nie zostały jeszcze opublikowane.'}</p>`;
+  const docs=p.dokumenty.length?`<ul class="docs">${p.dokumenty.map(d=>`<li><span class="t">${esc(d.typ)}</span><span style="flex:1"><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.nazwa)}</a> <span class="note">${d.wykryto?'· wykryto '+fmtS(d.wykryto):''}</span></span>${d.archiwum?`<a class="arc" href="${esc(d.archiwum)}" target="_blank" rel="noopener">kopia</a>`:''}</li>`).join('')}</ul>`:'<p class="note">Brak dokumentów na karcie zlecenia.</p>';
+  $('#det').innerHTML=`<button class="close" id="cls">Zamknij ✕</button>
+    <div class="note">Zlecenie MZ ${esc(p.id)} · ${esc(p.typ)} · <a href="${esc(p.url)}" target="_blank" rel="noopener">karta w BIP AOTMiT</a></div>
+    <h2 id="det-h">${esc(p.marka||'')}</h2>
+    <div class="meta">${esc(p.substancje.join(', '))}${p.wnioskodawca?` · <b>${esc(p.wnioskodawca.nazwa)}</b> <span class="note">(${esc(p.wnioskodawca.zrodlo)})</span>`:' · wnioskodawca nieustalony'}</div>
+    <div class="pills">${pills(p)}</div>
+    <div class="facts">
+      <div>Wniosek (szac.)<b>${fmt(p.data_wniosku)}</b></div><div>Wpłynięcie do AOTMiT<b>${fmt(p.data_wplyniecia)}</b></div>
+      <div>Termin 12 mies.<b style="${p.po_terminie?'color:var(--bad)':''}">${fmt(p.termin_12m)}</b></div><div>Etap<b>${esc(p.status_opis)}</b></div>
+    </div>
+    ${big}
+    <h3>Wskazanie / program lekowy</h3>${wskHTML(p,true)}<p class="note">Źródło: ${esc(w.zrodlo||'—')}${w.nowy_program?' · nowy program lekowy':''}</p>
+    ${p.awa_tytul?`<p class="note">Tytuł AWA ${esc(p.awa_nr||'')}: ${esc(p.awa_tytul)}</p>`:''}
+    <h3>Rekomendacja i zalecenia</h3>
+    <p>${srp?`Stanowisko RP: <b>${esc(srp.wynik||'nieodczytane')}</b>${srp.data?' ('+fmt(srp.data)+')':''} · `:''}${rek?`Rekomendacja Prezesa: <b>${esc(rek.wynik||'nieodczytana')}</b>${rek.data?' ('+fmt(rek.data)+')':''} · <a href="${esc(rek.url)}" target="_blank" rel="noopener">dokument</a>`:'Rekomendacja Prezesa: jeszcze brak'}</p>
+    ${zal}
+    <h3>Przebieg procesu</h3>
+    <ul class="tlist">${p.zdarzenia.map(e=>`<li><span class="dot ${e.plan?'plan':''}" style="background:${COL[e.etap]}"></span><time>${fmt(e.data)}</time><div><b>${esc(ETAP[e.etap])}</b>${e.szac?' <span class="pw szacunek">szac.</span>':''}${e.plan?' <span class="pw">plan</span>':''}<div>${e.url?`<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.opis)}</a>`:esc(e.opis)}</div>${e.fragment?`<div class="frag">„…${esc(e.fragment)}…”</div>`:''}</div></li>`).join('')}</ul>
+    <h3>Dokumenty AOTMiT (${p.dokumenty.length})</h3>${docs}
+    ${p.zglaszajacy_uwagi.length?`<h3>Uwagi do analizy zgłosili</h3><p class="note">${p.zglaszajacy_uwagi.map(esc).join(' · ')}</p>`:''}
+    <h3>Produkt</h3><p class="note">${esc(p.produkt)}</p><p class="note">Podstawa: ${esc(p.podstawa||'—')} · Znak: ${esc(p.znak||'—')} · Zlecenie dotyczy: ${esc(p.dotyczy||'—')}</p>`;
+  $('#cls').onclick=()=>closeDet();
+  $('#det').classList.add('open');$('#shade').classList.add('open');$('#det').scrollTop=0;$('#cls').focus();
+}
+</script>
+</body>
+</html>

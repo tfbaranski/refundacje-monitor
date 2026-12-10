@@ -188,7 +188,7 @@ def run_ke():
 
 
 def xlsx_rows(b):
-    """Wiersze załącznika do obwieszczenia, które mają GTIN: {gtin: {nazwa, substancja, program, tekst}}."""
+    """Wiersze załącznika do obwieszczenia, które mają GTIN: {gtin: [{nazwa, substancja, program, zakres, ws}]} (GTIN może być w kilku programach)."""
     import openpyxl
     wb = openpyxl.load_workbook(io.BytesIO(b), read_only=True, data_only=True)
     out = {}
@@ -208,8 +208,10 @@ def xlsx_rows(b):
             g = g.zfill(14)
             col = lambda *keys: next((cells[i] for i, h in enumerate(head) if i < len(cells) and any(k in h for k in keys)), "")
             pm = re.search(r"\bB\.\d+(?:\.[A-Z]+)?\b", txt)
-            out[g] = {"nazwa": col("nazwa"), "substancja": col("substancja"), "program": pm.group(0) if pm else None,
-                      "zakres": col("zakres wskaza", "wskazani")[:300], "ws": ws.title}
+            row = {"nazwa": col("nazwa"), "substancja": col("substancja"), "program": pm.group(0) if pm else None,
+                   "zakres": col("zakres wskaza", "wskazani")[:300], "ws": ws.title}
+            if row not in out.setdefault(g, []):
+                out[g].append(row)
     return out
 
 
@@ -227,7 +229,7 @@ def run_obwieszczenia():
             if pod:
                 o["tekst"] = text_store("obwieszczenia", key + "_podsumowanie", pod["url"], ext=pod.get("plik") or ".docx")
             zal = next((a for a in o["zalaczniki"] if re.search(r"zalacznik|załącznik", a["nazwa"], re.I) and a.get("plik", "").lower().endswith(".xlsx")), None)
-            gp = gt_dir / f"{key}.json"
+            gp = gt_dir / f"{key}.v2.json"
             if zal and not gp.exists() and not NO_FILES:
                 try:
                     rows = xlsx_rows(download(zal["url"]))

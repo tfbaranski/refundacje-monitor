@@ -14,6 +14,7 @@ sys.path.insert(0, str(ROOT / "scraper"))
 sys.path.insert(0, str(ROOT / "analysis"))
 from common import DATA, load, save, norm, parse_date, minus_workdays, add_months  # noqa: E402
 import zalecenia as Z  # noqa: E402
+import ke as KE  # noqa: E402
 
 NOW = dt.datetime.now(dt.timezone.utc)
 TODAY = NOW.date()
@@ -198,6 +199,14 @@ def window(t, m, before=150, after=350):
     return norm(t[max(0, m.start() - before): m.end() + after])
 
 
+def fmt_range(k):
+    od, do = k.get("od"), k.get("do")
+    if not od:
+        return k.get("nazwa", "")
+    f = lambda d: f"{d[8:10]}.{d[5:7]}.{d[:4]}"
+    return f(od) if od == do or not do else f"{od[8:10]}–{f(do)}"
+
+
 def ke_result(snip):
     s = snip.lower()
     if re.search(r"negatywn|odrzuc|nie\s+przyj|brak\s+porozumienia|nieuzgodn", s):
@@ -214,14 +223,21 @@ def main():
     obw = load(DATA / "zrodla" / "obwieszczenia.json", []) or []
     for d in rp_prot + ke + obw:
         d["_t"] = txt(d.get("tekst"))
+    ke_by_gtin = {}
+    for k in ke:
+        k["_e"] = KE.entries(k["_t"]) if k.get("_t") and k["rodzaj"] in ("harmonogram", "raport") else []
+        for e in k["_e"]:
+            for g in e["gtin"]:
+                ke_by_gtin.setdefault(g, []).append((k, e))
     gtin_maps = {o["klucz"]: (load(DATA / o["gtin_plik"], {}) if o.get("gtin_plik") else {}) for o in obw if o.get("klucz")}
     # substancja -> programy (z najnowszego finalnego obwieszczenia)
     obw_subst = {}
     finals = sorted([o for o in obw if o["rodzaj"] == "obwieszczenie" and o.get("gtin_plik")], key=lambda o: o["wejscie"])
     if finals:
-        for g, r in gtin_maps.get(finals[-1]["klucz"], {}).items():
-            if r.get("program") and r.get("substancja"):
-                obw_subst.setdefault(r["substancja"].lower(), set()).add(r["program"])
+        for g, rows in gtin_maps.get(finals[-1]["klucz"], {}).items():
+            for r in rows:
+                if r.get("program") and r.get("substancja"):
+                    obw_subst.setdefault(r["substancja"].lower(), set()).add(r["program"])
     obw_subst = {k: sorted(v) for k, v in obw_subst.items()}
 
     procesy = []
@@ -278,6 +294,34 @@ def main():
             ev.append({"etap": "rek", "data": iso(parse_date(Z.data_dokumentu("", unquote(d["url"])) or "")) or d.get("pierwsze_wykrycie", "")[:10], "opis": "Rekomendacja Prezesa opublikowana", "url": d["url"]})
         wsk = wskazanie(rec, brands, subs, texts, rp_hits, obw_subst)
         prog = wsk.get("kod")
+        # Komisja Ekonomiczna: dopasowanie po GTIN (pewne); przy kilku wskazaniach tego samego GTIN – po programie
+        kh = [(k, e) for g in gtins for (k, e) in ke_by_gtin.get(g, []) if not wpl or (k.get("od") or "") >= iso(wpl)]
+        if prog:
+            kh = [(k, e) for k, e in kh if not e["program"] or e["program"] == prog] or ([] if any(e["program"] for _, e in kh) else kh)
+        elif len({e["program"] or e["wskazanie"][:40] for _, e in kh}) > 1:
+            # różne wskazania tego samego produktu – bierzemy te, które są najbliżej po zleceniu (pierwszy harmonogram)
+            first = min(kh, key=lambda ke_: ke_[0]["od"])[1]
+            key_ = first["program"] or first["wskazanie"][:40]
+            kh = [(k, e) for k, e in kh if (e["program"] or e["wskazanie"][:40]) == key_]
+        seen_ke = set()
+        for k, e in sorted(kh, key=lambda x: x[0]["od"] or ""):
+            if (k["url"], e["lp"] // 100) in seen_ke:
+                continue
+            seen_ke.add((k["url"], e["lp"] // 100))
+            frag = f"{e['wnioskodawca'] or ''} · {e['produkt'][:90]} · {e['wskazanie'][:160]}"
+            if k["rodzaj"] == "harmonogram":
+                ev.append({"etap": "ke", "data": k["od"], "opis": f"Negocjacje z Komisją Ekonomiczną ({fmt_range(k)})", "url": k["url"],
+                           "fragment": frag, "plan": k["od"] > iso(TODAY), "rodzaj_wniosku": e["rodzaj"]})
+            else:
+                ev.append({"etap": "ke_wynik", "data": k["od"], "opis": f"Posiedzenie KE {fmt_range(k)}: " + (e["uchwala"] or "wynik w raporcie"),
+                           "url": k["url"], "fragment": frag, "wynik": e["uchwala"]})
+        ke_e = [e for _, e in kh]
+        if not prog and ke_e and ke_e[0]["program"]:
+            prog = ke_e[0]["program"]
+            wsk = {"tekst": ke_e[0]["wskazanie"], "kod": prog, "pewnosc": "potwierdzone", "zrodlo": "Komisja Ekonomiczna (harmonogram/raport)"}
+        elif wsk.get("pewnosc") != "potwierdzone" and ke_e:
+            wsk = {"tekst": ke_e[0]["wskazanie"], "kod": _match_prog(ke_e[0]["wskazanie"]), "pewnosc": "potwierdzone", "zrodlo": "Komisja Ekonomiczna (harmonogram/raport)"}
+            prog = wsk["kod"]
         for it in rp_hits:
             if prog and it.get("program") and it["program"] != prog:
                 continue
@@ -289,50 +333,47 @@ def main():
                 if wpl and p["data"] < iso(wpl):
                     continue
                 m = rx.search(p["_t"])
+                if m and prog:
+                    pm_ = re.search(r"\bB\.\s?\d+(?:\.[A-Z]+)?", p["_t"][m.end(): m.end() + 250])
+                    if pm_ and pm_.group(0).replace(" ", "") != prog:
+                        alt = [x for x in rx.finditer(p["_t"]) if prog in p["_t"][x.end(): x.end() + 250]]
+                        m = alt[0] if alt else None
                 if m:
                     ev.append({"etap": "rp_plan", "data": p["data"], "opis": f"Protokół z posiedzenia RP nr {p['nr']}", "url": p["url"],
                                "fragment": window(p["_t"], m), "protokol": True})
-            # Komisja Ekonomiczna
-            for k in ke:
-                if not k.get("od") or (wpl and k["od"] < iso(wpl)):
-                    continue
-                m = rx.search(k["_t"])
-                if not m:
-                    continue
-                snip = window(k["_t"], m)
-                if k["rodzaj"] == "harmonogram":
-                    ev.append({"etap": "ke", "data": k["od"], "opis": f"Negocjacje z Komisją Ekonomiczną ({k['nazwa']})", "url": k["url"], "fragment": snip,
-                               "plan": k["od"] > iso(TODAY)})
-                elif k["rodzaj"] == "raport":
-                    r = ke_result(snip)
-                    ev.append({"etap": "ke_wynik", "data": k["od"], "opis": f"Komisja Ekonomiczna – {k['nazwa']}" + (f": uchwała {r}" if r else ""), "url": k["url"],
-                               "fragment": snip, "wynik": r})
-                else:
-                    ev.append({"etap": "ke_wynik", "data": k["od"], "opis": "Komisja Ekonomiczna – uchwała negatywna", "url": k["url"], "fragment": snip, "wynik": "negatywna"})
         # obwieszczenia: po GTIN, a w projekcie także po nazwie w „podsumowaniu i nowościach”
+        before = None  # obwieszczenie obowiązujące w chwili zlecenia – co już było refundowane
+        for o in sorted([o for o in obw if o["rodzaj"] == "obwieszczenie"], key=lambda o: o["wejscie"]):
+            if wpl and o["wejscie"] <= iso(wpl):
+                before = gtin_maps.get(o.get("klucz"), {})
+        had = {(g, r.get("program")) for g in gtins for r in (before or {}).get(g, [])}
         for o in sorted(obw, key=lambda o: o["wejscie"]):
-            gm = gtin_maps.get(o.get("klucz"), {})
-            hit = [g for g in gtins if g in gm]
-            m = rx.search(o["_t"]) if (rx and o.get("_t")) else None
-            if not hit and not m:
+            if wpl and o["wejscie"] <= iso(wpl):
                 continue
-            if wpl and o["wejscie"] < iso(wpl):
+            gm = gtin_maps.get(o.get("klucz"), {})
+            rows = [(g, r) for g in gtins for r in gm.get(g, []) if (g, r.get("program")) not in had]
+            if prog:
+                rows = [(g, r) for g, r in rows if r.get("program") in (prog, None)] if any(r.get("program") == prog for _, r in rows) else []
+            m = rx.search(o["_t"]) if (rx and o.get("_t")) else None
+            if not rows and not (m and not had and not gtins):
                 continue
             et = "projekt" if o["rodzaj"] == "projekt" else "obwieszczenie"
-            row = gm.get(hit[0]) if hit else None
+            row = rows[0][1] if rows else None
             ev.append({"etap": et, "data": o.get("publikacja") or o["wejscie"],
                        "opis": ("Projekt obwieszczenia" if et == "projekt" else "Obwieszczenie") + f" – refundacja od {parse_date(o['wejscie']):%d.%m.%Y}"
-                       + (f" (GTIN {len(hit)}/{len(gtins)})" if hit else " (nazwa w podsumowaniu)"), "url": o["url"], "wejscie": o["wejscie"],
-                       "program": (row or {}).get("program"), "fragment": window(o["_t"], m) if m else None})
+                       + (f" ({len({g for g, _ in rows})}/{len(gtins)} GTIN" + (f", {row['program']}" if row and row.get('program') else "") + ")" if rows else " (nazwa w podsumowaniu)"),
+                       "url": o["url"], "wejscie": o["wejscie"], "program": (row or {}).get("program"), "fragment": window(o["_t"], m) if m else None})
             if row and row.get("program") and not prog:
                 wsk = {**wsk, "kod": row["program"], "pewnosc": "potwierdzone", "zrodlo": "obwieszczenie (kod programu przy GTIN)"}
                 prog = row["program"]
+            for g, r in rows:
+                had.add((g, r.get("program")))  # kolejne obwieszczenia tego samego wpisu to już kontynuacja
         ev.sort(key=lambda e: (e["data"] or "9999", ETAP_IDX[e["etap"]]))
         done = [e for e in ev if not e.get("plan")]
         last = max(done, key=lambda e: ETAP_IDX[e["etap"]]) if done else None
         nxt = next((e for e in ev if e.get("plan") and e["data"] >= iso(TODAY)), None)
         status = last["etap"] if last else "zlecenie"
-        wnio = wnioskodawca(rec, texts)
+        wnio = next(({"nazwa": e["wnioskodawca"], "zrodlo": "Komisja Ekonomiczna"} for e in ke_e if e.get("wnioskodawca")), None) or wnioskodawca(rec, texts)
         ke_last = next((e for e in reversed(ev) if e["etap"] == "ke_wynik"), None)
         flags = []
         if rek and rek["wynik"]:
@@ -342,7 +383,7 @@ def main():
         if any(e["etap"] == "ke" for e in ev):
             flags.append("Negocjacje z KE")
         if ke_last and ke_last.get("wynik"):
-            flags.append(f"Uchwała KE {ke_last['wynik']}")
+            flags.append(f"KE: {ke_last['wynik']}")
         if any(e["etap"] == "projekt" for e in ev):
             flags.append("W projekcie obwieszczenia")
         if any(e["etap"] == "obwieszczenie" for e in ev):

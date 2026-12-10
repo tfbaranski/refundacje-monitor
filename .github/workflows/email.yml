@@ -1,0 +1,59 @@
+name: email
+# Mail raz dziennie po udanym porannym przebiegu scrape (z harmonogramu): czeka, aż programylekowe.info.pl/refundacje/
+# pokaże dane złożone po tym przebiegu (do ~5,5 h), dopiero wtedy wysyła. Wt–nd: zmiany od ostatniej wysyłki (tylko gdy są);
+# poniedziałek: podsumowanie tygodnia. SMTP w sekretach repozytorium: SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASSWORD, MAIL_FROM, MAIL_TO
+# (te same co w nfz_przetargi).
+on:
+  workflow_run:
+    workflows: [scrape]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      tryb:
+        description: "zmiany albo tydzien"
+        default: tydzien
+permissions:
+  contents: write
+concurrency:
+  group: email
+  cancel-in-progress: false
+jobs:
+  raport:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'schedule')
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Czekaj na aktualizację dashboardu
+        id: czekaj
+        if: github.event_name == 'workflow_run'
+        continue-on-error: true
+        run: python scripts/wait_for_site.py "${{ github.event.workflow_run.updated_at }}"
+      - name: Raport
+        if: steps.czekaj.outcome != 'failure'
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          MAIL_FROM: ${{ secrets.MAIL_FROM }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+        run: |
+          TRYB="${{ github.event.inputs.tryb }}"
+          if [ "${{ github.event_name }}" = "workflow_run" ]; then
+            if [ "$(date -u +%u)" = "1" ]; then TRYB=tydzien; else TRYB=zmiany; fi
+          fi
+          python scripts/email_report.py "${TRYB:-zmiany}"
+      - name: Podgląd raportu
+        if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: podglad-raportu, path: _email/, if-no-files-found: ignore }
+      - name: Zapis stanu wysyłki
+        if: steps.czekaj.outcome != 'failure'
+        run: |
+          git config user.name refundacje-monitor; git config user.email actions@github.com
+          git add data/email || true
+          git diff --cached --quiet || (git commit -qm "Stan wysyłki e-mail" && git pull -q --rebase origin main && git push -q origin HEAD:main)
