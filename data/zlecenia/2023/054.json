@@ -1,0 +1,42 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8096-54-2023-zlc",
+ "pola": {
+  "produkt": "Przygotowanie rekomendacji dotyczącej wprowadzenia do świadczeń gwarantowanych z zakresu leczenia stomatologiczego świadczenia: Wizyta adaptacyjna dziecka w 3. i 4. roku życia",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "DLG.747.16.2023.TK; 31.03.2023",
+  "dotyczy": "Przygotowania rekomendacji w zakresie wprowadzenia do świadczeń gwarantowanych z zakresu leczenia stomatologicznego świadczenia: Wizyta adaptacyjna dziecka w 3. i 4. roku życia."
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "WS.420.8.2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/054/RPT/2023.06.21_WS.420.8.2023_Wizyta_adaptacyjna_.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "49b7436e5c4e0559776f5af9aaffae4f716cbb1cca7c1be00b1afeabf207303e",
+   "rozmiar": 714344,
+   "tekst": "teksty/aotmit/2023/054/RPT_49b7436e5c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/054_RPT_49b7436e_2023.06.21_WS.420.8.2023_Wizyta_adaptacyjna_.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 71/2023 do zlecenia 54/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/054/REK/Rekomendacja%2071%202023%20wizyta%20adaptacyjna%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "8dc54f619634ae8ede902e8051b504cdda3ddc3856beb6a0e56be6bc2663853c",
+   "rozmiar": 412584,
+   "tekst": "teksty/aotmit/2023/054/REK_8dc54f6196.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/054_REK_8dc54f61_Rekomendacja_2071_202023_20wizyta_20adaptacyjna_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-06-30 09:23:40",
+ "poprawiono": "2023-07-04 14:16:34",
+ "data_wplyniecia": "2023-03-31",
+ "nr": "54/2023",
+ "lp": 54,
+ "rok": 2023,
+ "produkt_lista": "Przygotowanie rekomendacji dotyczącej wprowadzenia do świadczeń gwarantowanych z zakresu leczenia stomatologiczego świadczenia: Wizyta adaptacyjna dziecka w 3. i 4. roku życia",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

@@ -1,0 +1,393 @@
+Raport przygotowany przez PracowniaHTA 
+dla GSK Services Sp. z o.o. 
+ 
+ANALIZA PROBLEMU DECYZYJNEGO 
+  
+Szczepionka przeciw półpaścowi Shingrix® 
+w profilaktyce półpaśca oraz neuralgii półpaścowej 
+u osób w wieku 65 lat i starszych 
+  
+  
+Autorzy:  
+ 
+ 
+ 
+  
+ Wersja 2.00 
+Kraków, sierpień 2023 r. 
+ 
+ 
+ 
+ 
+ 
+  
+
+2 www.pracowniaHTA.pl 
+Pracownia HTA Magdalena Mrożek-Gąsiorowska, Marcin Gąsiorowski, Oskar Pankiewicz S.C.  
+ul. Rusznikarska 12/42 
+31-261 Kraków 
+tel.: +48 508 086 987 
+e-mail: biuro@pracowniaHTA.pl 
+www.pracowniaHTA.pl  
+ 
+ 
+Autorzy analizy i ich wkład w opracowanie analizy: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Projekt sfinansowany i zrealizowany na zlecenie firmy GSK Services Sp. z o.o.  
+Brak innego konfliktu interesów zgłoszony przez wszystkich autorów analizy 
+ 
+Projekt został sfinansowany i zrealizowany na zlecenie: 
+GSK Services Sp. z o.o. 
+ul. Rzymowskiego 53 
+02-697 Warszawa 
+ 
+ 
+ 
+ 
+Kopiowanie, powielanie lub jakiekolwiek inne wykorzystywanie tekstu w całości lub we 
+fragmentach bez zgody właściciela praw majątkowych – zabronione.  
+   
+
+Pracownia HTA 2023 3 
+Spis treści  
+1. Wstęp ........................................................................................................................................................................ 11 
+1.1. Cel analizy ..................................................................................................................................................... 11 
+1.2. Zakres i metodyka analizy ............................................................................................................................. 11 
+2. Problem zdrowotny ................................................................................................................................................... 13 
+2.1. Definicja jednostki chorobowej i rozpoznanie według klasyfikacji ICD-10 / ICD-11 ..................................... 13 
+2.2. Etiologia i czynniki ryzyka ............................................................................................................................. 14 
+2.3. Rozpoznanie oraz obraz kliniczny i naturalna historia choroby .................................................................... 19 
+2.4. Epidemiologia oraz obciążenie chorobą w Polsce i na świecie ..................................................................... 23 
+2.4.1. Półpasiec .......................................................................................................................................... 23 
+2.4.2. Neuralgia półpaścowa ...................................................................................................................... 33 
+2.5. Leczenie półpaśca i neuralgii półpaścowej w Polsce ..................................................................................... 35 
+3. Oceniana interwencja i możliwe komparatory.......................................................................................................... 39 
+4. Wytyczne i zalecenia postępowania w ocenianym wskazaniu w Polsce i na świecie ................................................ 43 
+4.1. Źródła danych i wyniki wyszukiwania ........................................................................................................... 43 
+4.2. Zalecenia dotyczące profilaktyki półpaśca i neuralgii półpaścowej .............................................................. 44 
+4.2.1. Profilaktyka półpaśca i neuralgii półpaścowej w Polsce ................................................................... 44 
+4.2.2. Profilaktyka półpaśca i neuralgii półpaścowej w innych krajach ...................................................... 47 
+4.2.3. Grupy ryzyka ..................................................................................................................................... 63 
+5. Rekomendacje oraz decyzje finansowe/refundacyjne wybranych instytucji i agencji HTA ...................................... 66 
+6. Szczepienia przeciwko półpaścowi w Polsce i w innych krajach ............................................................................... 71 
+7. Wstępna analiza kliniczna ......................................................................................................................................... 80 
+8. Podsumowanie .......................................................................................................................................................... 91 
+9. Definiowanie problemu decyzyjnego (zakres planowanych analiz HTA) wraz z uzasadnieniem wyboru  
+komparatorów .......................................................................................................................................................... 93 
+9.1. Populacja ...................................................................................................................................................... 93 
+9.2. Interwencja ................................................................................................................................................... 94 
+9.3. Komparatory i uzasadnienie ich wyboru....................................................................................................... 95 
+9.4. Punkty końcowe ........................................................................................................................................... 96 
+9.5. Rodzaj włączanych doniesień naukowych oraz metodyka analiz HTA .......................................................... 97 
+10. Bibliografia ................................................................................................................................................................ 99 
+11. Spis tabel ................................................................................................................................................................. 108 
+12. Spis rysunków.......................................................................................................................................................... 110 
+  
+4 www.pracowniaHTA.pl 
+Wykaz skrótów i akronimów 
+ACIP Amerykański Komitet Doradczy ds. Szczepień Ochronnych (Advisory Committee on Immunization Practices) 
+ACSt/NACI Advisory Committee Statement/National Advisory Committee on Immunization 
+AE Zdarzenie/zdarzenia niepożądane (Adverse Event(s)) 
+AIDS Zespół nabytego upośledzenia odporności (Acquired Immune Deficiency Syndrome) 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji (Agency for Health Technology Assessment and Tariff 
+System) 
+APD Analiza problemu decyzyjnego 
+ATAGI Australian Technical Advisory Group on Immunisation 
+AWA Analiza weryfikacyjna AOTMiT 
+BOI Ocena uciążliwości choroby (Burden-of-Illness) 
+CADTH Kanadyjska agencja HTA (Canadian Agency for Drugs and Technologies in Health) 
+CDC Centrum Zwalczania i Zapobiegania Chorobom (Centers for Disease Control and Prevention) 
+ChPL Charakterystyka Produktu Leczniczego (Summary of Product Characteristics) 
+CI95% 95% przedział ufności (95% Confidence Interval) 
+DNA Kwas deoksyrybonukleinowy (Deoxyribonucleic Acid) 
+ECDC Europejskie Centrum ds. Zapobiegania i Kontroli Chorób (European Centre for Disease Prevention and 
+Control) 
+EMA Europejska Agencja Leków (European Medicines Agency) 
+GKS Glikokortykosteroidy (Glucocorticosteroids) 
+GUS Główny Urząd Statystyczny (Statistics Poland) 
+HAS Francuska agencja HTA (Haute Autorite de Sante) 
+HHV-3 Wirus ospy wietrznej i półpaśca (Human Herpesvirus-3) 
+HIV Ludzki wirus niedoboru odporności (Human Immunodeficiency Virus) 
+HSCT Przeszczep krwiotwórczych komórek macierzystych (Hematopoietic Stem Cell Transplantation) 
+HTA Ocena technologii medycznych (Health Technology Assessment) 
+HZ Półpasiec (Herpes Zoster) 
+ICD-10 Międzynarodowa Statystyczna Klasyfikacja Chorób i Problemów Zdrowotnych (International Statistical 
+Classification of Diseases and Related Health Problems) 
+JCVI Joint Committee on Vaccination and Immunisation 
+JGP Jednorodne Grupy Pacjentów 
+LZV Szczepionka żywa przeciwko półpaścowi (Live Zoster Vaccine) 
+MZ Minister Zdrowia (Ministry of Health) 
+NFZ Narodowy Fundusz Zdrowia (National Health Fund) 
+NICE Brytyjska agencja HTA (National Institute for Health and Clinical Excellence) 
+NIZP-PZH-PIB Narodowy Instytut Zdrowia Publicznego – Państwowy Zakład Higieny – Państwowy Instytut Badawczy 
+(National Institute of Public Health - National Institute of Hygiene - National Research Institute) 
+NOP Niepożądany odczyn poszczepienny (Adverse Event Following Immunization) 
+OR Iloraz szans (Odds Ratio) 
+p Wartość p, prawdopodobieństwo testowe (p-value, Probability Value) 
+PBAC Australijska agencja HTA (Pharmaceutical Benefits Advisory Committee) 
+PHARMAC Pharmaceutical Management Agency 
+PHN Neuralgia półpaścowa (Postherpetic Neuralgia) 
+PICO Populacja, Interwencja, Komparator, Efekty zdrowotne (Population, Intervention, Comparator, Outcome) 
+PSO Program Szczepień Ochronnych (Immunization Programme) 
+PTBB Polskie Towarzystwo Badania Bólu  
+PTEILCHZ Polskie Towarzystwo Epidemiologów i Lekarzy Chorób Zakaźnych 
+PTH Polskie Towarzystwo Higieniczne 
+PTIDiK Polskie Towarzystwo Immunologii Doświadczalnej i Klinicznej 
+Pracownia HTA 2023 5 
+RCT Randomizowane badanie kliniczne (Randomized Controlled Trial) 
+RR Ryzyko względne (Relative Risk) 
+RZV Szczepionka rekombinowana przeciwko półpaścowi (Recombinant Zoster Vaccine) 
+SAE Ciężkie zdarzenie/zdarzenia niepożądane (Serious Adverse Event(s)) 
+SIGN Szkocka baza wytycznych klinicznych (Scottish Intercollegiate Guidelines Network) 
+UE Unia Europejska (The European Union) 
+VZV Wirus ospy wietrznej i półpaśca (Varicella Zoster Virus) 
+WHO Światowa Organizacja Zdrowia (World Health Organization) 
+  
+6 www.pracowniaHTA.pl 
+ 
+Streszczenie 
+Cel analizy 
+Celem niniejszej analizy była m.in. ocena skali problemu zdrowotnego, jakim jest półpasiec i jego powikłania, 
+a także wskazanie roli i miejsca szczepień przeciwko wirusowi półpaśca (w tym szczepionki Shingrix®) 
+w procesie profilaktyczno-leczniczym. Niniejsza analiza dotyczy oceny stosowania tej szczepionki w grupie 
+osób w wieku 65 lat i starszych. 
+Problem zdrowotny 
+Półpasiec (ang. shingles, herpes zoster, HZ) to reaktywacja (uczynnienie) utajonego zakażenia wirusowego 
+wywołanego przez wirus ospy wietrznej i półpaśca (ang. varicella zoster virus, VZV). Neuralgia popółpaścowa 
+(nerwoból postherpetyczny, ang. postherpetic neuralgia, PHN) to najczęstsze powikłanie półpaśca. 
+Do reaktywacji wirusa VZV może dojść w stanach o obniżonej odporności. Główne czynniki ryzyka półpaśca 
+związane są z obniżeniem odporności typu komórkowego. Wśród czynników ryzyka wymienia się m.in.: wiek 
+powyżej 65 lat, a zwłaszcza osoby w 8. i 9. dekadzie życia, nowotwory złośliwe, zakażenie HIV i inne przyczyny 
+znacznego upośledzenia odporności komórkowej. Wykazano, że ryzyko półpaśca jest wyższe u osób 
+z chorobami współistniejącymi takimi jak np. cukrzyca, choroby sercowo-naczyniowe, astma, choroby nerek, 
+reumatoidalne zapalenie stawów i szereg innych chorób o podłożu immunologicznym. 
+Znaczącym problemem związanym z półpaścem są jego powikłania, a w szczególności długo utrzymujący się 
+ból nerwowy - nerwoból poherpetyczny występujący u nawet 20-50% przypadków - częściej u osób 
+w podeszłym wieku, który może trwać wiele miesięcy a nawet lat po ustąpieniu objawów skórnych 
+i prowadzić do depresji, a nawet prób samobójczych.  
+Półpasiec oraz powikłania tej choroby, w tym neuralgia półpaścowa, to globalny problem zdrowotny. Szacuje 
+się, że u prawie co trzeciej osoby dojdzie w ciągu życia do rozwoju półpaśca. W praktyce w Polsce prawie 
+wszystkie osoby starsze są narażone na zachorowanie na półpasiec, ponieważ przechorowały kiedyś ospę 
+wietrzną. W przeglądzie systematycznym van Oorschot 2021 zapadalność na półpasiec w populacji ogólnej 
+w wieku ≥50 lat w Europie została oszacowana na poziomie od 5,23 do 10,9 nowych przypadków półpaśca 
+na 1 000 osobolat. Częstość występowania choroby wzrasta wraz z wiekiem. Wyniki odnalezionych analiz 
+potwierdzają także wzrost zapadalności na półpasiec w czasie w poszczególnych grupach wiekowych i trend 
+ten jest widoczny niezależnie od regionu geograficznego. 
+Pacjenci z półpaścem wymagają leczenia przeciwwirusowego. Często, szczególnie w przypadku wystąpienia 
+neuralgii półpaścowej, konieczne jest wdrożenie terapii skojarzonej lekami przeciwdepresyjnymi, lekami 
+przeciwdrgawkowymi, lekami działającymi powierzchniowo oraz lekami przeciwbólowymi, w tym opioidami. 
+Tylko część z tych leków jest refundowana lub częściowo refundowana w Polsce. W przypadku pozostałych 
+pacjent ponosi koszty zakupu leków. 
+Oceniana interwencja i możliwe komparatory 
+W Polsce dopuszczone do obrotu są dwie szczepionki przeciwko półpaścowi – żywa atenuowana szczepionka 
+Zostavax® oraz szczepionka rekombinowana z adiuwantem Shingrix®. Oba produkty mogą być stosowane 
+u osób dorosłych od 50 r.ż., natomiast tylko szczepionka Shingrix® może być także stosowana u osób od 
+18 r.ż. z obniżoną odpornością. Obecnie w Polsce dostępna jest wyłącznie szczepionka Shingrix®. Szczepionka 
+Zostavax® nigdy nie była dostępna na rynku polskim. 
+Pracownia HTA 2023 7 
+Wytyczne i zalecenia postępowania w Polsce i innych krajach 
+W 2023 r. opublikowane zostały polskie rekomendacje w zakresie szczepień przeciwko półpaścowi. Zalecenia 
+Polskiego Towarzystwa Wakcynologii, Polskiego Towarzystwa Medycyny Rodzinnej, Polskiego Towarzystwa 
+Dermatologicznego, Polskiego Towarzystwa Badania Bólu i Polskiego Towarzystwa Neurologicznego 
+rekomendują rutynowe szczepienie przeciwko półpaścowi u osób w wieku >50 lat, jak również zalecają 
+szczepienie u młodszych osób dorosłych (≥18 lat), u których występują czynniki ryzyka rozwoju tej choroby. 
+Wytyczne kliniczne/rekomendacje wydane przez narodowe/rządowe agencje w Europie, Stanach 
+Zjednoczonych, Australii, Nowej Zelandii i Kanadzie rekomendują prowadzenie populacyjnych szczepień 
+przeciwko półpaścowi i powikłaniom związanym z tą chorobą. Szczepionka Shingrix® jest zalecana w ramach 
+rutynowych szczepień m.in. w Stanach Zjednoczonych, Niemczech, Kanadzie i Nowej Zelandii. W Wielkiej 
+Brytanii, w celu realizacji zaleceń JCVI, od 1 września 2023 roku szczepionka Shingrix® zastąpi szczepionkę 
+Zostavax®. 
+Rekomendacje oraz decyzje refundacyjne 
+Szczepionka Shingrix® nie była do tej pory przedmiotem oceny AOTMiT. Pozytywne rekomendacje finansowe 
+dla szczepionki Shingrix® zostały wydane przez m.in. agencje: brytyjską, australijską, nowozelandzką, 
+kanadyjską, niemiecką i holenderską. 
+Szczepienia przeciwko półpaścowi w Polsce i innych krajach 
+Szczepienia przeciwko półpaścowi nie znajdują się w polskim programie szczepień ochronnych. Szczepionka 
+Shingrix® jest zalecana i stosowana w ramach rutynowych szczepień m.in. w Niemczech, Stanach 
+Zjednoczonych, Kanadzie i Nowej Zelandii, a także w innych krajach (np. Wielka Brytania). 
+Wstępna analiza kliniczna 
+W ramach wstępnego wyszukania odnaleziono łącznie 19 randomizowanych badań klinicznych dla 
+szczepionki Shingrix®. Najważniejszymi badaniami dla tego produktu w ocenianej populacji są badania 
+Zoster-006 i Zoster-022 (ZOE 50 i ZOE-70), w których skuteczność i bezpieczeństwo szczepienia względem 
+placebo oceniano u osób dorosłych odpowiednio w wieku od 50 i 70 roku życia. Dodatkowo odnaleziono 
+również wiele badań oceniających Shingrix® w populacji osób od 18 r.ż. z różnymi czynnikami ryzyka, 
+tj. chorobami nowotworowymi, po przeszczepie, czy też zakażonych HIV. Wykazano, że szczepionka Shingrix® 
+może zapobiec większości przypadków półpaśca i neuralgii półpaścowej. 
+Problem decyzyjny 
+Populacja 
+Populację docelową w analizach HTA stanowić będą osoby w wieku 65 lat i starsze, które mogą być 
+zaszczepione przeciwko półpaścowi szczepionką Shingrix®. 
+W ramach analizy klinicznej, jeśli tylko będą dostępne, zostaną przedstawione wyniki w podgrupach ze 
+względu na wiek (w tym wyniki w podgrupie osób w wieku 65 lat i starszych). Wyniki analizy ekonomicznej 
+zostaną przedstawione również w podgrupach wiekowych wyodrębnionych w modelu ekonomicznym 
+(tj. 65-69 lat, 70-79 lat oraz 80+ lat). 
+Analiza zaleceń i rekomendacji finansowych/refundacyjnych w innych krajach wskazuje, że w programach 
+szczepień przeciwko półpaścowi finansowanych ze środków publicznych uczestniczą najczęściej osoby 
+w wieku powyżej 60/65 lat. Szczepienie oferowane jest bezpłatnie dla zawężonej, względem wskazań 
+rejestracyjnych szczepionki Shingrix®, populacji w wieku od 50 lat. 
+8 www.pracowniaHTA.pl 
+Dostępne w Polsce i finansowane ze środków publicznych inne szczepionki stosowane u osób starszych, 
+tj. szczepionka przeciwko grypie oraz szczepionka przeciwko pneumokokom, mają także zawężone kryteria 
+refundacyjne (częściowo refundowane są obecnie tylko u osób w wieku 65 lat i starszych, dodatkowo 
+szzczepionka przeciwko grypie jest bezpłatna dla osób w wieku 75+ lat). 
+Interwencja 
+Ocenianą interwencją jest szczepionka Shingrix® podawana w schemacie 2-dawkowym i refundowana 
+częściowo ze środków publicznych z odpłatnością świadczeniobiorcy na poziomie 50%. Przyjęto to założenie, 
+uwzględniając proponowaną cenę zbytu netto oraz biorąc pod uwagę całkowitą długość czasu stosowania 
+szczepionki Shingrix®.  
+ 
+ 
+          
+     
+ 
+Dodatkowo przeprowadzone zostaną analizy, uwzględniające inny poziom odpłatności świadczeniobiorcy - 
+odpłatność ryczałtową lub dodanie szczepionki na listę leków bezpłatnych dla seniorów w ramach programu 
+Leki 75+.  
+Scenariusz uwzględniający odpłatność ryczałtową świadczeniobiorcy za szczepionkę Shingrix® może mieć 
+zastosowanie przy założeniu, że interwencja, zgodnie z aktualną wiedzą medyczną, wymaga stosowania 
+dłużej niż 30 dni (przyjmując w tym przypadku, że długość ocenianej interwencji wynosi 2 miesiące, tj. tyle, 
+ile wynosi minimalny zalecany okres pomiędzy podaniem dwóch dawek szczepionki Shingrix®).  
+ 
+ 
+  
+Scenariusz uwzględniający wpisanie szczepionki Shingrix® na listę leków bezpłatnych dla seniorów w ramach 
+programu Leki 75+ również może mieć zastosowanie, biorąc pod uwagę większe potrzeby zdrowotne osób 
+starszych wynikające ze wzrostu ryzyka wystąpienia półpaśca wraz z wiekiem (wiek jest głównym czynnikiem 
+ryzyka w przypadku półpaśca i jego powikłań). Zapadalność na półpasiec rośnie wraz z wiekiem i jest 
+najwyższa u osób w 8. i 9. dekadzie życia. 
+Komparator 
+Na podstawie przeprowadzonej analizy zdecydowano, że w ramach analiz HTA szczepionka Shingrix® zostanie 
+porównana względem braku szczepienia przeciwko półpaścowi/placebo niezawierające aktywnej substancji 
+jako tzw. istniejącą praktyką kliniczną w Polsce. 
+W obecnej chwili żadna ze szczepionek przeciwko półpaścowi nie jest finansowana ze środków publicznych 
+w Polsce, dlatego brak refundowanej technologii opcjonalnej, z którą można byłoby porównać szczepionkę 
+Shingrix®. 
+Jedyną potencjalną aktywną technologią opcjonalną dla szczepionki Shingrix®, czyli procedurą medyczną 
+możliwą do zastosowania w danym stanie klinicznym, mogłaby być inna zarejestrowana do stosowania 
+szczepionka przeciwko półpaścowi, tj. szczepionka Zostavax®. Nie jest ona jednak obecnie stosowana ani 
+w ramach programów polityki zdrowotnej ani na rynku prywatnym. Szczepionka ta nigdy nie była dostępna 
+w Polsce, tym samym nie stanowi technologii opcjonalnej. 
+ 
+
+Pracownia HTA 2023 9 
+Punkty końcowe 
+W ocenie skuteczności i bezpieczeństwa przeprowadzonej w analizie klinicznej uwzględnione zostaną 
+następujące punkty końcowe: 
+1. skuteczność: 
+- występowanie takich zdarzeń jak: 
+• półpasiec, 
+• neuralgia popółpaścowa, 
+• powikłania półpaśca, 
+- poziom: 
+• jakości życia, 
+• nasilenia bólu, 
+a także: 
+• czas trwania klinicznie istotnego bólu związanego z półpaścem, 
+• stosowanie leków przeciwbólowych, 
+• czas trwania leczenia przeciwbólowego związanego z półpaścem, 
+2. bezpieczeństwo: 
+• zgony, 
+• utrata z badania z powodu wystąpienia zdarzeń niepożądanych, 
+• zdarzenia niepożądane ogółem, 
+• ciężkie zdarzenia niepożądane, 
+• potencjalne choroby o podłożu autoimmunologicznym, 
+• spodziewane miejscowe niepożądane odczyny poszczepienne, 
+• spodziewane systemowe niepożądane odczyny poszczepienne, 
+• niespodziewane zdarzenia niepożądane. 
+W analizie ekonomicznej zostanie oceniona efektywność kosztowa szczepienia i oszacowane zostaną: 
+• uniknięte przypadki HZ, 
+• uniknięte przypadki PHN, 
+• uniknięte przypadki innych komplikacji u osób z półpaścem, 
+• uniknięte zgony związane z zakażeniem HZ, 
+• zyskane lata życia skorygowane jakością (QALY), 
+• koszty leczenia, 
+• koszt uzyskania dodatkowego roku życia skorygowanego jakością (ICUR). 
+W analizie wpływu na budżet oszacowane zostaną natomiast inkrementalne wydatki ponoszone przez 
+płatnika publicznego lub płatnika publicznego oraz świadczeniobiorców w przypadku decyzji o finansowaniu 
+ze środków publicznych szczepień przeciwko półpaścowi z zastosowaniem produktu Shingrix® w profilaktyce 
+półpaśca oraz neuralgii półpaścowej. 
+Rodzaj włączanych doniesień naukowych oraz metodyka analiz HTA 
+Wszystkie analizy zostaną opracowane zgodnie z Wytycznymi Oceny Technologii Medycznych Agencji Oceny 
+Technologii Medycznych i Taryfikacji (AOTMiT) oraz wymaganiami dotyczącymi analiz HTA zgodnie 
+z Rozporządzeniem Ministra Zdrowia w sprawie minimalnych wymagań, jakie muszą spełniać analizy z dnia 
+8 stycznia 2021 roku. 
+Celem analizy klinicznej będzie ocena efektywności klinicznej (skuteczności i profilu bezpieczeństwa) 
+szczepionki przeciw półpaścowi Shingrix® względem braku szczepienia w profilaktyce półpaśca oraz neuralgii 
+10 www.pracowniaHTA.pl 
+półpaścowej u osób w wieku 65 lat i starszych. W analizie uwzględnione zostaną przede wszystkim prace 
+bezpośrednio porównujące szczepionkę Shingrix® względem braku szczepienia. 
+Analiza kliniczna zostanie przeprowadzona na podstawie wyników randomizowanych badań klinicznych oraz 
+systematycznych opracowań wtórnych odnalezionych w ramach systematycznego przeglądu literatury, 
+przeprowadzonego zgodnie z wytycznymi przeprowadzania przeglądów systematycznych opracowanymi 
+przez The Cochrane Collaboration. Zostaną przeszukane m.in. bazy Medline, Embase i The Cochrane Library 
+oraz inne źródła informacji wymieniane w Wytycznych HTA AOTMiT, w tym rejestry badań klinicznych. 
+Analiza skuteczności praktycznej zostanie poszerzona o badania nierandomizowane oceniające skuteczność 
+szczepionki Shingrix® w praktyce klinicznej. Analiza profilu bezpieczeństwa szczepionki Shingrix® zostanie 
+przeprowadzona na podstawie wszystkich randomizowanych badań klinicznych i opracowań wtórnych 
+włączonych do analizy, a także zostanie poszerzona zgodnie z zaleceniami Wytycznych AOTMiT i wymogami 
+Rozporządzenia MZ.  
+Analiza ekonomiczna oraz analiza wpływu na budżet, podobnie jak analiza kliniczna, zostaną przeprowadzone 
+zgodnie ze schematem PICO określonym we wcześniejszych podrozdziałach.  
+Celem analizy ekonomicznej będzie porównanie kosztów i efektów zdrowotnych szczepionki Shingrix® 
+z kosztami i efektami zdrowotnymi braku szczepienia przeciwko półpaścowi (naturalny przebieg choroby). 
+W analizie ekonomicznej wykorzystany zostanie model wykonany dla innych krajów i dostosowany do 
+polskiej praktyki. W ramach prac nad analizą w modelu uwzględnione zostaną dane epidemiologiczne oraz 
+dotyczące zużycia zasobów i kosztów odpowiadające polskiej praktyce klinicznej. Analiza zostanie 
+przeprowadzona z perspektywy płatnika publicznego oraz z łącznej perspektywy płatnika publicznego 
+i świadczeniobiorców. 
+Celem analizy wpływu na system ochrony zdrowia, w tym analizy wpływu na budżet będzie oszacowanie 
+wydatków płatnika w przypadku podjęcia decyzji o finansowaniu ze środków publicznych szczepień przeciwko 
+półpaścowi z zastosowaniem szczepionki Shingrix® w analizowanej populacji. Analiza będzie 
+przeprowadzona, tak jak analiza ekonomiczna, z perspektywy płatnika publicznego oraz z łącznej 
+perspektywy podmiotu zobowiązanego do finansowania świadczeń ze środków publicznych 
+i świadczeniobiorców, przy uwzględnieniu współpłacenia za technologie medyczne. Liczebność populacji, 
+która będzie poddana szczepieniu, zostanie określona na podstawie polskich danych demograficznych 
+i epidemiologicznych oraz danych dotyczących zużycia innych technologii medycznych. W ramach analizy 
+porównane zostaną wydatki ponoszone aktualnie na profilaktykę i leczenie następstw zachorowania na 
+półpasiec w populacji docelowej z prognozowanymi wydatkami po podjęciu decyzji o finansowaniu 
+szczepionki Shingrix® ze środków publicznych. 
+ 
+ 
+Pracownia HTA 2023 11 
+1. Wstęp 
+1.1. Cel analizy 
+Celem analizy jest jasne sprecyzowanie badanej interwencji – Shingrix®, stosowanej w określonej sytuacji 
+klinicznej. Szczepionka Shingrix® zgodnie z ChPL jest wskazana do profilaktyki półpaśca (herpes zoster, HZ) 
+oraz neuralgii półpaścowej (post-herpetic neuralgia, PHN) u osób w wieku 50 lat i starszych lub u osób 
+w wieku 18 lat i starszych o zwiększonym ryzyku zachorowania na półpasiec [1]. Niniejsza analiza dotyczy 
+oceny stosowania tej szczepionki w grupie osób w wieku 65 lat i starszych. 
+Analiza zawiera m.in. przegląd podstawowych informacji dotyczących procesu profilaktyczno-
+terapeutycznego półpaśca i jego powikłań oraz wskazuje rolę i miejsce szczepionek przeciwko półpaścowi, 
+w tym w szczególności produktu Shingrix®, w profilaktyce półpaśca.  
+1.2. Zakres i metodyka analizy 
+Analiza problemu decyzyjnego (APD) stanowi przegląd podstawowych informacji niezbędnych 
+do poprawnego wykonania raportu HTA [2] i obejmuje m.in.: 
+1. opis problemu zdrowotnego, 
+2. przegląd najważniejszych danych epidemiologicznych dotyczących m.in. zapadalności na półpasiec 
+i neuralgię półpaścową (w szczególności dla Polski), 
+3. opis interwencji (Shingrix®) i możliwych komparatorów/technologii opcjonalnych, 
+4. przedstawienie aktualnych, polskich i zagranicznych, wytycznych praktyki klinicznej oraz odniesienie 
+zaleceń klinicznych do obecnie finansowanych ze środków publicznych w Polsce technologii medycznych 
+stosowanych w profilaktyce i leczeniu półpaśca, 
+5. przegląd rekomendacji i decyzji refundacyjnych dla szczepionek przeciwko półpaścowi, wydanych przez 
+wybrane instytucje oraz agencje HTA w Polsce i na świecie, a także schemat szczepienia i sposób 
+finansowania ze środków publicznych oraz poziom wyszczepialności, 
+6. wstępną analizę kliniczną - identyfikację kluczowych badań klinicznych dla ocenianej interwencji, 
+12 www.pracowniaHTA.pl 
+7. wybór opcji, z którymi należy porównać Shingrix® w analizach HTA wraz z uzasadnieniem (uwzględniając 
+zalecenia odnośnie do wyboru komparatorów zawarte w wytycznych AOTMiT z 2016 r. [2] oraz 
+Rozporządzeniu Ministra Zdrowia z dnia 8 stycznia 2021 roku w sprawie minimalnych wymagań, jakie 
+muszą spełniać analizy [3], zgodnie z Ustawą z dnia 12 maja 2011 r. o refundacji leków, środków 
+spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych [4]), 
+8. kierunek i zakres oraz metodykę raportu HTA dla ocenianej interwencji (Shingrix®). 

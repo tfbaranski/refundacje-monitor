@@ -1,0 +1,43 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8208-109-2023-zlc",
+ "pola": {
+  "produkt": "Phlexy-Vits Sachets, proszek doustny oraz Phlexy- Vits, tabletki",
+  "wskazanie": "glikogenoza Ib, argininobursztynuria oraz deficyt transportera glukozy GLUT- 1",
+  "podstawa": "art. 39 ust. 3g ust. ref.",
+  "znak": "PLD.45341.934.2023.1.KSz; 0 6.09.2023",
+  "dotyczy": "zbadanie zasadności wydawania zgód na refundację środka spożywczego specjalnego przeznaczenia żywieniowego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "OT.4211.15.2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/109/RPT/OT.4211.15.2023_Phlexy-Vits_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "d9ff2943fae804a4937fd552a2516a83eb566d8b2e67c1bdc7d938401d5be5bd",
+   "rozmiar": 874197,
+   "tekst": "teksty/aotmit/2023/109/RPT_d9ff2943fa.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/109_RPT_d9ff2943_OT.4211.15.2023_Phlexy-Vits_BIP.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 122/2023 do zlecenia 109/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/109/REK/RP_nr_122_2023_Phlexy-Vits_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "9237553c364e19aa2f11e5b7d1ac3c9196f9748d45bb25516ae0ddfdb11d90a7",
+   "rozmiar": 462170,
+   "tekst": "teksty/aotmit/2023/109/REK_9237553c36.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/109_REK_9237553c_RP_nr_122_2023_Phlexy-Vits_BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-09-18 12:48:03",
+ "poprawiono": "2023-12-04 15:16:56",
+ "data_wplyniecia": "2023-09-06",
+ "nr": "109/2023",
+ "lp": 109,
+ "rok": 2023,
+ "produkt_lista": "Phlexy-Vits Sachets, proszek doustny oraz Phlexy- Vits, tabletki",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

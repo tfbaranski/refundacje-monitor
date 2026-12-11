@@ -1,0 +1,170 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8120-66-2023-zlc",
+ "pola": {
+  "produkt": "Opdualag, Niwolumab Relatlimab, koncentrat do sporządzania roztworu do infuzji, 240 mg 80 mg, 1 fiol. 20 ml, GTIN: 08027950800476",
+  "wskazanie": "Leczenie chorych na czerniaka skóry lub błon śluzowych (ICD-10:C43)",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.594.2023.13.EBI; 05.07.2023",
+  "dotyczy": "przygotowania analizy weryfikacyjnej AOTMiT; stanowiska Rady Przejrzystości; rekomendacji Prezesa Agencji",
+  "termin_uwag": "22.09.2023 r. 423.1.31.2023 Wniosek o objęcie refundacją produktu leczniczego Opdualag (niwolumab + relatlimab) w ramach programu lekowego „Leczenie chorych na czerniaka skóry lub błon śluzowych” 1. Jacek Calik Uwaga ogólna wskazująca na zapotrzebowanie na lek oraz na skuteczność kliniczną stosowania niwolumabu w skojarzeniu z relatlimabem w populacji wnioskowanej. Uwaga rozpatrzona. Uwaga nie wpływa na wnioskowanie 2. Kamil Dolecki Uwaga ogólna wskazująca na zapotrzebowanie na lek oraz na skuteczność kliniczną stosowania niwolumabu w skojarzeniu z relatlimabem w populacji wnioskowanej. Przedstawiono również treść zaleceń NCCN 2023. Uwaga rozpatrzona. Uwaga nie wpływa na wnioskowanie 3. Aleksandra Rudnicka Uwaga ogólna wskazująca na zapotrzebowanie na lek oraz na skuteczność kliniczną stosowania niwolumabu w skojarzeniu z relatlimabem w populacji wnioskowanej. Przedstawiono również treść zaleceń NCCN 2023. Uwaga rozpatrzona. Uwaga nie wpływa na wnioskowanie 4. Pola Król Uwaga ogólna wskazująca na zapotrzebowanie na lek. Uwaga rozpatrzona. Uwaga nie wpływa na wnioskowanie 5. Joanna Konarzewska-Król Uwaga ogólna wskazująca na zapotrzebowanie na lek oraz na rosnącą zachorowalność na czerniaka. Przedstawiono również treść zaleceń NCCN 2023. Uwaga rozpatrzona. Uwaga nie wpływa na wnioskowanie"
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 66/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/066/AW/66_AW_OT.423.1.31.2023_Opdualag_APD_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "3d5bcfa33df28dd2bc250cf5a23304fd435914ddc912cc992fd161f724e29fb3",
+   "rozmiar": 5335431,
+   "tekst": "teksty/aotmit/2023/066/AW_3d5bcfa33d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/066_AW_3d5bcfa3_66_AW_OT.423.1.31.2023_Opdualag_APD_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 66/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/066/AW/66_AW_OT.423.1.31.2023_Opdualag_AKL_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "d7543f5f9760a8ec3f8380b244d44dcf93df7f3716dc9ce3a35f0b56ea0c46dc",
+   "rozmiar": 18449537,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/066_AW_d7543f5f_66_AW_OT.423.1.31.2023_Opdualag_AKL_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 66/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/066/AW/66_AW_OT.423.1.31.2023_Opdualag_AE_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "c035cc0c6857a4db8d2fef108fb7a044237a167a6a8d0d28a8dafbc72476bdd8",
+   "rozmiar": 7051687,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/066_AW_c035cc0c_66_AW_OT.423.1.31.2023_Opdualag_AE_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 66/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/066/AW/66_AW_OT.423.1.31.2023_Opdualag_BIA_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "9ce9d973cd9a7e423019cd6adbd8a0d73d256bf7fd7c51bdcd3b4c0004b759ca",
+   "rozmiar": 7114187,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/066_AW_9ce9d973_66_AW_OT.423.1.31.2023_Opdualag_BIA_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 66/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/066/AW/66_AW_OT.423.1.31.2023_Opdualag_AR_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "29708563a9ea8b669351da6492f82112edc6530d77e9bca2205958321ca18c42",
+   "rozmiar": 662750,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/066_AW_29708563_66_AW_OT.423.1.31.2023_Opdualag_AR_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 66/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/066/AW/66_AW_OT.423.1.31.2023_Opdualag_minimalne_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "3056cc36ae28c846c0a48653aceab7809384204eea008fea65a6bb9275866b97",
+   "rozmiar": 742712,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/066_AW_3056cc36_66_AW_OT.423.1.31.2023_Opdualag_minimalne_czarne.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 66/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/066/AWA/66_AWA_OT.432.1.31.2023_Opdualag_15.09.23_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "2eb0804a03041206fb8bc8ebd809eccbaefed8f6a5409d3345ee393b7a8d8d0f",
+   "rozmiar": 1028437,
+   "tekst": "teksty/aotmit/2023/066/AWA_2eb0804a03.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/066_AWA_2eb0804a_66_AWA_OT.432.1.31.2023_Opdualag_15.09.23_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 66/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/066/UW/66_UW_FORM_OT_423.1.31.2023_Opdualag.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "4dc463d8204aa4476f52f82984133cfa31865b6896bc31ca18c7a79c53d344a1",
+   "rozmiar": 30956,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/066_UW_4dc463d8_66_UW_FORM_OT_423.1.31.2023_Opdualag.docx"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "66_UW_1_Calik.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/066/UW/66_UW_1_Calik.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "4c0ca7c2f5a1b08e92b6c818978dbce6ca1cc07455d33105ceeacbcd253cd8f7",
+   "rozmiar": 167966,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/066_UW_4c0ca7c2_66_UW_1_Calik.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "66_UW_2_Dolecki.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/066/UW/66_UW_2_Dolecki.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "d4ecf7e4a82613e04bbd03d1974d82d336da87df38aec6bf31d9ef7b043d3472",
+   "rozmiar": 690207,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/066_UW_d4ecf7e4_66_UW_2_Dolecki.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "66_UW_3_Rudnicka.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/066/UW/66_UW_3_Rudnicka.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "a2b9685d929b6a3d845b683fd261056b842461d1bd4a0c0dd0fa48bc73322dc5",
+   "rozmiar": 2085327,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/066_UW_a2b9685d_66_UW_3_Rudnicka.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "66_UW_4_Krol.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/066/UW/66_UW_4_Krol.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "f5f5bab2342ea0d43d5a269f557bee14c20613d3dbcf0eac81273d504581190f",
+   "rozmiar": 1629404,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/066_UW_f5f5bab2_66_UW_4_Krol.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "66_UW_5_Konarzewska-Krol.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/066/UW/66_UW_5_Konarzewska-Krol.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "a516e6ff08cd74b5f2fe48a8a22cd32888d58534c9b1fc0b36d8d126c2b4f4dc",
+   "rozmiar": 1601662,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/066_UW_a516e6ff_66_UW_5_Konarzewska-Krol.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 113/2023 do zlecenia 66/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/066/SRP/U_38_272_25092023_s_113_Opdulag_w_ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "27b62d1a56bb37304570f3da09d1d9e228ff53c9048f096f470b6ed124ccd334",
+   "rozmiar": 366921,
+   "tekst": "teksty/aotmit/2023/066/SRP_27b62d1a56.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/066_SRP_27b62d1a_U_38_272_25092023_s_113_Opdulag_w_ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 114/2023 do zlecenia 66/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/066/REK/RP_nr_114_%202023_Opdualag_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "9037618b3f1b95b03772739b192db83dd2c2b5453a5da88626ee7b3e7bb1e1be",
+   "rozmiar": 492719,
+   "tekst": "teksty/aotmit/2023/066/REK_9037618b3f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/066_REK_9037618b_RP_nr_114__202023_Opdualag_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Lp.",
+  "1.",
+  "2.",
+  "3.",
+  "4.",
+  "5."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Opdualag (niwolumab + relatlimab) w ramach programu lekowego „Leczenie chorych na czerniaka skóry lub błon śluzowych”",
+ "awa_nr": "423.1.31.2023",
+ "utworzono": "2023-07-18 13:14:23",
+ "poprawiono": "2023-10-24 15:27:19",
+ "data_wplyniecia": "2023-07-05",
+ "nr": "66/2023",
+ "lp": 66,
+ "rok": 2023,
+ "produkt_lista": "Opdualag, Niwolumab Relatlimab, koncentrat do sporządzania roztworu do infuzji, 240 mg 80 mg, 1 fiol. 20 ml, GTIN: 08027950800476",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

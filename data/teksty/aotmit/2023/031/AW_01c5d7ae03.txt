@@ -1,0 +1,455 @@
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+Cabometyx® (kabozantinib) w leczeniu 
+pacjentów z rakiem tarczycy opornym 
+na leczenie jodem radioaktywnym po 
+nieskutecznym leczeniu sorafenibem  
+Analiza problemu decyzyjnego  
+Warszawa, 2023 
+healthquest.pl 
+
+ 
+ 
+Autorzy 
+ 
+ 
+ 
+  
+Dane kontaktowe 
+HealthQuest spółka z ograniczoną odpowiedzialnością  
+ul. Mickiewicza 63 
+01-625 Warszawa 
+tel/fax +48 22 468 05 34  
+kontakt@healthquest.pl 
+http://www.healthquest.pl  
+Konflikt interesów 
+Opracowanie zamówione i sfinansowane przez Ipsen Poland. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+2 
+Spis treści 
+Wykaz skrótów i akronimów .................................................................................... 3 
+Streszczenie ....................................................................................................... 5 
+1 Cel analizy .................................................................................................... 7 
+2 Problem zdrowotny ......................................................................................... 8 
+2.1 Definicja problemu zdrowotnego .................................................................... 8 
+2.2 Etiologia i patogeneza ................................................................................. 8 
+2.3 Klasyfikacja ............................................................................................. 9 
+2.4 Rozpoznanie ............................................................................................ 13 
+2.5 Obraz kliniczny, przebieg naturalny, powikłania i rokowanie .................................. 13 
+2.6 Epidemiologia i obciążenie chorobą ................................................................ 14 
+2.7 Aktualne postępowanie medyczne .................................................................. 15 
+2.7.1 Leczenie operacyjne .......................................................................................... 15 
+2.7.2 Leczenie jodem promieniotwórczym i L-tyroksyną ....................................................... 15 
+2.7.3 Leczenie substytucyjne oraz supresyjne ................................................................... 15 
+2.8 Rekomendacje i wytyczne kliniczne ................................................................ 15 
+3 Schemat PICOS ............................................................................................. 26 
+3.1 Określenie liczebności populacji docelowej ....................................................... 26 
+3.2 Interwencja ............................................................................................ 27 
+3.2.1 Charakterystyka interwencji ................................................................................. 28 
+3.2.2 Status refundacyjny w Polsce ................................................................................ 32 
+3.3 Komparator............................................................................................. 57 
+3.3.1 Uzasadnienie wyboru komparatora .......................................................................... 57 
+3.4 Efekty zdrowotne ..................................................................................... 58 
+3.5 Rodzaj i jakość dowodów ............................................................................ 59 
+4 Podsumowanie ............................................................................................. 60 
+5 Aneks 1. Klasy zaleceń oraz poziomy wiarygodności danych ...................................... 61 
+6 Aneks 2. Leki znajdujące się w wykazie leków refundowanych w leczeniu pacjentów 
+z postępującym, miejscowo zaawansowanym lub z przerzutami, zróżnicowanym rakiem 
+tarczycy, opornym na leczenie jodem radioaktywnym w programie B.119 — na dzień 1 listopada 
+2022 r. ............................................................................................................. 65 
+7 Aneks 3. Program lekowy ................................................................................ 66 
+Spis rysunków ..................................................................................................... 71 
+Spis tabel .......................................................................................................... 72 
+Bibliografia ....................................................................................................... 74 
+ 
+ 
+ 
+ 
+3 
+Wykaz skrótów i akronimów 
+AACE/ACE/AME American Association Of Clinical Endocrinologists, American College Of 
+Endocrinology, Associazione Medici Endocrinologi 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+APD analiza problemu decyzyjnego 
+ATA American Thyroid Association 
+AWA Analiza weryfikacyjna 
+BTA British Thyroid Association 
+ChPL Charakterystyka Produktu Leczniczego 
+CR całkowita odpowiedz na leczenie (ang. complete response) 
+DFS przeżycie wolne od choroby (ang. disease-free survival) 
+DOR czas trwania odpowiedzi na leczenie (ang. median duration of response) 
+DTC zróżnicowany rak tarczycy (ang. differentiated thyroid cancer) 
+EMA przez Europejską Agencję Leków (ang. European Medicines Agency) 
+ESMO European Society for Medical Oncology 
+ETA European Thyroid Association 
+FDA U.S. Food and Drug Administration 
+FTC rak pęcherzykowy (ang. follicular thyroid cancer) 
+HTA ocena technologii medycznych (ang. health technology assessment) 
+KRN Krajowy Rejest Nowotworów 
+MZ Minister Zdrowia / Ministerstwo Zdrowia 
+NCCN National Comprehensive Cancer Network 
+NFZ Narodowy Fundusz Zdrowia 
+OR obiektywna odpowiedz na leczenie (ang. objective response) 
+OS przeżycie całkowite (ang. overall survival) 
+PD progresja choroby (ang. progressive disease) 
+PFS przeżycie bez progresji choroby (ang. progression-free survival) 
+PICOS populacja, interwencja, komparator, efekt zdrowotny, badanie (ang. popu-
+lation, intervention, comparison, outcome, study) 
+PLN polski złoty 
+PR częściowa odpowiedz na leczenie (ang. partial response) 
+PROs samoocena wyników leczenia przez pacjentów (ang. patient-reported out-
+comes) 
+PTC rak brodawkowaty (ang. papillary thyroid cancer) 
+PTN Polskie Towarzystwo Naukowe 
+RCT randomizowane kontrolowane badanie kliniczne (ang. randomized control-
+led trial) 
+RDTL Ratunkowy Dostęp do Technologii Lekowych  
+RR-DTC zróżnicowany rak tarczycy oporny na leczenie jodem radioaktywnym (ang. 
+radioiodine resistant differentiated thyroid cancer) 
+RSS umowa podziału ryzyka (ang. risk sharing scheme) 
+SD stabilna choroba (ang. stable disease) 
+SEOM Spanish Society of Medical Oncology 
+ 
+ 
+ 
+4 
+TC rak tarczycy (ang. thyroid carcinoma) 
+TNM guz, węzeł chłonny, przerzuty (ang. tumor, node, metastasis) 
+TTP czas do progresji (ang. time to progression) 
+TTR czas do odpowiedzi (ang. median time to response) 
+WHO Światowa Organizacja Zdrowia (ang. World Health Organization) 
+ 
+ 
+ 
+ 
+5 
+Streszczenie 
+Celem analizy jest określenie problemu decyzyjnego związanego z finansowaniem w ramach środków 
+publicznych kabozantynibu (Cabometyx®) w leczeniu pacjentów z rakiem tarczycy opornym na 
+leczenie jodem radioaktywnym po nieskutecznym leczeniu sorafenibem. 
+Rak tarczycy (TC) jest najczęściej występującym nowotworem układu dokrewnego. Zróżnicowany rak 
+tarczycy (DTC) oporny na leczenie jodem radioaktywnym jest trudną do leczenia i zagrażającą życiu 
+postacią raka tarczycy. Chociaż stanowi niewielką (<5%) podgrupę całkowitej populacji DTC, pacjenci 
+ci są nieproporcjonalnie obciążeni.  
+Według danych KRN w 2019 roku w Polsce odnotowano 4248 nowych zachorowań (758 u mężczyzn 
+i 3490 u kobiet) na raka tarczycy oraz 251 zgonów (odpowiednio 70 i 181) spowodowanych TC. Kobiety 
+chorują 3–5 razy częściej niż mężczyźni. Najwięcej zachorowań obserwuje się między 40. a 50. rokiem 
+życia. Wielkość populacji docelowej kwalifikującej się do leczenia kabozantynibem oszacowano na  
+     . 
+Obecnie dorośli pacjenci z DTC opornym na leczenie jodem radioaktywnym w Polsce leczeni są w ra-
+mach programu lekowego B.119, pt. „Leczenie pacjentów z postępującym, miejscowo 
+zaawansowanym lub z przerzutami, zróżnicowanym (brodawkowatym/pęcherzykowym/oksyfilnym — 
+z komórek Hürthle’a) rakiem tarczycy, opornym na leczenie jodem radioaktywnym (ICD-10 C73)”. 
+W ramach wspomnianego programu stosowany jest sorafenib. 
+Najnowsze z odnalezionych wytycznych klinicznych (European Society for Medical Oncology oraz Na-
+tional Comprehensive Cancer Network) wskazują na stosowanie kabozantynibu w leczeniu pacjentów 
+z zaawansowanym/przerzutowym DTC opornym na leczenie RET, u których nastąpiła progresja cho-
+roby po leczeniu inhibitorami kinaz (lenwatynibem/sorafenibem). Obecnie w Polsce nie jest refundo-
+wany żaden preparat w II linii leczenia pacjentów z DTC opornym na leczenie jodem radioaktywnym. 
+Tym samym oceniana interwencja jest jedyną możliwą opcją terapeutyczną u pacjentów w analizo-
+wanym wskazaniu. W związku z powyższym, uznano, że właściwym komparatorem dla kabozantynibu 
+będzie placebo.  
+Aktualnie kabozantynib w Polsce refundowany jest w ramach dwóch programów lekowych:  
+• B.5 „Leczenie chorych na raka wątrobowokomórkowego (ICD-10: C22.0)”, 
+• B.10 „Leczenie pacjentów z rakiem nerki (ICD-10: C64)”. 
+Określony w ramach niniejszej analizy problemu decyzyjnego schemat PICOS (ang. population, inter-
+vention, comparison, outcomes, study) obejmuje: 
+• (P) populacje docelową, którą stanowią dorośli pacjenci z rakiem tarczycy opornym na lecze-
+nie jodem radioaktywnym po nieskutecznym leczeniu sorafenibem; 
+• (I) wnioskowaną interwencję, którą stanowi terapia kabozantynibem; 
+• (C) komparator, jaki jest placebo; 
+• (O) efekty zdrowotne, które obejmują: 
+o z zakresu skuteczności: przeżycie wolne od progresji, przeżycie całkowite, odpowiedź 
+na leczenie (obiektywna odpowiedź na leczenie, całkowita odpowiedź na leczenie, 
+częściowa odpowiedź na leczenie, stabilna postać choroby, postępująca postać cho-
+roby), czas do odpowiedzi na leczenie, czas trwania odpowiedzi na leczenie; 
+o z zakresu bezpieczeństwa: zdarzenie niepożądane, poważne zdarzenie niepożądane, 
+zgon z powodu zdarzenia niepożądanego, zgon z dowolnej przyczyny, przerwanie le-
+czenia z powodu zdarzenia niepożądanego, przerwanie leczenia z powodu poważnego 
+zdarzenia niepożądanego; 
+• (S) typ badań, tj.  
+o w zakresie analizy skuteczności eksperymentalnej — randomizowane kontrolowane 
+badania kliniczne, 
+ 
+ 
+ 
+6 
+o w zakresie analizy skuteczności praktycznej — badania pragmatyczne z randomizacją, 
+obserwacyjne badania kliniczne oraz badania opisowe, 
+o w zakresie analizy bezpieczeństwa — kontrolowane badania kliniczne, badania prag-
+matyczne z randomizacją, kliniczne badania kontrolne bez randomizacji, badania 
+jednoramienne, badania obserwacyjne lub opisowe. 
+ 
+ 
+ 
+7 
+1 Cel analizy  
+Celem analizy jest określenie problemu decyzyjnego związanego z finansowaniem w ramach 
+środków publicznych kabozantynibu (Cabometyx®) w leczeniu pacjentów z rakiem tarczycy 
+opornym na leczenie jodem radioaktywnym po nieskutecznym leczeniu sorafenibem. 
+Definiowanie problemu decyzyjnego obejmuje opis zagadnień kontekstu klinicznego zasto-
+sowania kaboznatynibu w docelowej populacji chorych według schematu PICOS (ang. popu-
+lation, intervention, comparison, outcomes, study) uwzgledniającego [AOTMiT 2016]: 
+• populację, w której dana interwencja ma być stosowana (P), 
+• interwencję (I), 
+• komparatory (C), 
+• efekty zdrowotne (O) 
+• rodzaj badań klinicznych (S). 
+W niniejszej analizie problemu decyzyjnego (APD) uwzględniono następujące aspekty:  
+• opis problemu zdrowotnego; 
+• przegląd aktualnych standardów postępowania terapeutycznego (ang. practice gui-
+delines) wraz z uwzględnieniem klasy zaleceń oraz poziomu wiarygodności zgodnie 
+z gradacją dowodów naukowych, a także uwzględnieniem pozycji analizowanej tech-
+nologii i komparatorów w wyżej wymienionych wytycznych klinicznych; 
+• przegląd rekomendacji wybranych agencji oceny technologii medycznych (HTA, ang. 
+health technology assessment); 
+• prezentacje analizowanego produktu leczniczego; 
+• wybór opcji terapeutycznych, z którymi należy porównać analizowany produkt w ra-
+mach oceny technologii medycznych, a także zestawienie danych farmakologicznych 
+dla alternatywnych opcji terapeutycznych; 
+• prezentacje efektów zdrowotnych związanych z leczeniem danej jednostki chorobo-
+wej i jej przebiegiem, istotnych z perspektywy chorego; 
+• prezentacje aktualnego statusu finansowania ze środków publicznych analizowanych 
+substancji leczniczych; 
+• wskazanie propozycji sposobu finansowania analizowanej technologii w ramach środ-
+ków publicznych (m.in. uzasadnienie grupy limitowej i ceny); 
+• schematyczny opis zagadnień kontekstu klinicznego według schematu PICOS. 
+ 
+ 
+ 
+8 
+2 Problem zdrowotny 
+2.1 Definicja problemu zdrowotnego 
+Tarczyca jest gruczołem wydzielania wewnętrznego (czyli produkującym hormony) zlokali-
+zowanym na szyi, w pobliżu jej podstawy, powyżej obojczyka. W obrębie tarczycy często 
+dochodzi do powstania zmian guzkowych, które są częste, można je znaleźć nawet u połowy 
+populacji. Na szczęście większość tych guzków ma charakter łagodny, a zaledwie 1-2% z nich 
+ma charakter złośliwy [KRN_tarczyca]. 
+Tarczyca zbudowana jest głównie z 2 typów komórek, w związku z tym rak tarczycy (TC, ang. 
+thyroid carcinoma; ICD-10: C73) to nowotwór złośliwy mogący pochodzić z [Jarząb 2021, Wy-
+socki 2017]: 
+• komórek pęcherzykowych tarczycy, w obrębie tej grupy można wyróżnić: 
+o raki zróżnicowane (DTC, ang. differentiated thyroid cancer) stanowiące po-
+nad 85% przypadków; 
+▪ rak brodawkowaty (PTC, ang. papillary thyroid cancer) - większość 
+przypadków, 
+▪ rak pęcherzykowy (FTC, ang. follicular thyroid cancer);  
+o rak brodawkowaty niskozróżnicowany; 
+o rak niezróżnicowany (anaplastyczny) stanowiący około 2–5%; 
+• lub tzw. komórek C (okołopęcherzykowych) - raka rdzeniasty, którego charaktery-
+styczną cechą jest zdolność do uwalniania kalcytoniny. 
+W tarczycy może także występować, chociaż jest to bardzo rzadkie, pierwotny chłoniak tar-
+czycy (najczęściej typu MALT). 
+Zróżnicowany rak tarczycy oporny na leczenie jodem radioaktywnym (RR-DTC, ang. ra-
+dioiodine resistant differentiated thyroid cancer) jest trudną do leczenia i zagrażającą życiu 
+postacią raka tarczycy. Chociaż stanowi niewielką (<5%) podgrupę całkowitej populacji DTC, 
+pacjenci ci są nieproporcjonalnie obciążeni [Robbins 2006, Davies 2006]. RR-DTC jest defi-
+niowany jako choroba, w której tkanki zmiany złośliwej/przerzutów nie jest w stanie przyj-
+mować jodu radioaktywnego od początku leczenia lub od pewnego momentu, po wcześniej-
+szej skutecznej terapii [Schlumberger 2012]. RR-DTC obejmuje pacjentów, którzy posiadają 
+co najmniej jedną zmianę oporną na leczenie jodem radioaktywnym, nawet jeśli mają oni 
+inne zmiany, które są podatne na terapię jodem [Schlumberger 2012]. Nie ma jak dotąd zgody 
+co do kryteriów definiujących RR-DTC, a definicje RR-DTC w literaturze są bardzo zróżnico-
+wane.  
+2.2 Etiologia i patogeneza 
+Czynniki sprzyjające zachorowaniu na raka tarczycy można podzielić na trzy główne grupy 
+[Wysocki 2017, Jarząb 2021]: 
+ 
+ 
+ 
+9 
+• mała dostępność jodu w środowisku — ma on istotny udział w rozwoju raków zróżni-
+cowanych, zwłaszcza w przypadku raka pęcherzykowego; 
+• ekspozycja na promieniowanie jonizujące — bardzo ważny czynnik ryzyka raka tar-
+czycy, zwłaszcza przebycie radioterapii w wieku dziecięcym; 
+• czynnik genetyczny — dotyczy głównie raka rdzeniastego. Szacuje się, że około 25% 
+przypadków raka rdzeniastego to nowotwory dziedziczne, spowodowane aktywującą 
+mutacją zarodkową genu RET. U chorych z mutacją w obrębie genu RET często wy-
+stępują zespoły wielononowotworowe, takie jak zespół MEN2A (obejmujący zachoro-
+wanie na raka rdzeniastego tarczycy, guza chromochłonnego, hiperplazję przytar-
+czyc) oraz zespół MEN2B (w którym występuje rak rdzeniasty tarczycy, guz chromo-
+chłonny, mnogie nerwiaki). 
+2.3 Klasyfikacja 
+W przypadkach raka tarczycy stosowana jest klasyczna klasyfikacja zaawansowania nowo-
+tworów TNM [KRN_tarczyca], gdzie: 
+•  T (ang. Tumor czyli guz) określa zaawansowanie guza pierwotnego, 
+• N (ang. Node czyli węzeł chłonny) określa obecność i rozległość przerzutów węzło-
+wych,  
+• M (ang. Metastasis czyli przerzuty). określa obecność przerzutów odległych. 
+Obowiązująca wersja klasyfikacji TNM została przedstawiona w poniższej tabeli [PTN 2018]. 
+Tab. 1. Klasyfikacja TNM AJCC/UICC 2017 (VIII edycja). 
+Cecha Charakterystyka 
+Cecha T — guz pierwotny 
+Tx  Guz pierwotny nie może być oceniony 
+T0  Brak cech guza pierwotnego 
+T1  Guz średnicy do 2 cm w największym wymiarze, ograniczony do tarczycy 
+T1a  Guz średnicy ≤ 1 cm, ograniczony do tarczycy 
+T1b  Guz średnicy > 1 cm, do ≤ 2cm w największym wymiarze, ograniczony do tarczycy 
+T2  Guz o średnicy > 2 cm, do ≤ 4 cm w największym wymiarze, ograniczony do tarczycy 
+T3  Guz o średnicy> 4 cm w największym wymiarze, ograniczony do tarczycy lub guz każ-
+dej wielkości z obecnością nacieku pozatarczycowego mięśni szkieletowych (mięśnia 
+mostkowo-gnykowego, mostkowo-tarczowego lub łopatkowo-gnykowego) 
+T3a  Guz o średnicy > 4 cm w największym wymiarze, ograniczony do tarczycy 
+T3b  Guz każdej wielkości z obecnością nacieku pozatarczycowego ograniczonego do mięśni 
+szkieletowych (mięśnia mostkowo-gnykowego, mostkowo-tarczowego lub łopatkowo-
+gnykowego) 
+T4  Guz każdej wielkości naciekający podskórną tkankę tłuszczową, krtań, tchawicę, prze-
+łyk lub nerw krtaniowy wsteczny, powięź przedkręgową, naczynia śródpiersia lub za-
+mykający tętnice szyjne 
+T4a Guz każdej wielkości naciekający podskórną tkankę tłuszczową, krtań, tchawicę, prze-
+łyk lub nerw krtaniowy wsteczny 
+ 
+ 
+ 
+10 
+Cecha Charakterystyka 
+T4b Guz każdej wielkości naciekający powięź przedkręgową, naczynia śródpiersia lub za-
+mykający tętnice szyjne 
+Uwaga cecha T dotyczy wszystkich pierwotnych raków tarczycy, w tym niezróżnicowanego (ana-
+plastycznego) raka tarczycy 
+Cecha N — regionalne węzły chłonne 
+Nx  Regionalne węzły chłonne nie mogą być ocenione 
+N0  Brak przerzutów w regionalnych węzłach chłonnych 
+N1  Obecne przerzuty w regionalnych węzłach chłonnych 
+N1a Przerzuty w węzłach chłonnych grupy VI (przedtchawicze, okołotchawicze, przedkrta-
+niowe) lub do węzłów górnego śródpiersia 
+N1b Przerzuty w innych węzłach chłonnych szyjnych bocznych jednostronnie, obustronnie, 
+po stronie przeciwnej do ogniska pierwotnego (grupa I, II, III, IV lub V) lub w węzłach 
+chłonnych zagardłowych 
+Cecha M — Pprzerzuty odległe 
+M0 Brak przerzutów odległych 
+M1 Obecne przerzuty odległe 
+AJCC — American Joint Committee on Cancer, TNM — tumour, node and metastasis, UICC — Un-
+ion for International Cancer Control. 
+Źródło: PTN 2018 
+Zdefiniowanie cech TNM umożliwia zakwalifikowanie danego nowotworu do konkretnego 
+stopnia zaawansowania klinicznego, określonego liczbami rzymskimi od I (stadium począt-
+kowe) do IV (stadium zaawansowane) (por. Tab. 2) [PTN 2018]. 
+Tab. 2. Stopnie zaawansowania klinicznego TNM raka nerkowokomórkowego.  
+Stopień T N M 
+Rak brodawkowaty, pęcherzykowy, oksyfilny i niskozróżnicowany; wiek < 55. roku życia 
+Stopień I Każde T Każde N M0 
+Stopień II Każde T Każde N M1 
+Rak brodawkowaty, pęcherzykowy, oksyfilny i niskozróżnicowany; wiek ≥ 55. roku życia 
+Stopień I T1a, T1b, T2 N0 M0 
+Stopień II T3 N0 M0 
+ T1, T2, T3 N1 M0 
+Stopień III T4a Każde N M0 
+Stopień IVa T4b Każde N M0 
+Stopień IVb Każde T Każde N M1 
+AJCC — American Joint Committee on Cancer, M — metastasis, N — node, T — tumour, UICC — 
+Union for International Cancer Control. 
+Źródło: PTN 2018 
+ 
+Światowa Organizacja Zdrowia (WHO, ang. World Health Organization) w 2017 roku opubli-
+kowała najnowszą wersję klasyfikacji guzów tarczycy, którą przedstawiono w tabeli poniżej. 
+ 
+ 
+ 
+11 
+Tab. 3. Klasyfikacja WHO guzów tarczycy. 
+Gruczolak pęcherzykowy 8330/0 
+Szkliwiejący guz beleczkowy 8336/1 
+Inne otorebkowe guzy tarczycy o budowie pęcherzykowej 
+Guz pęcherzykowy o niepewnym potencjale złośliwości 
+Dobrze zróżnicowany guz o niepewnym potencjale złośliwości 
+Nieinwazyjny nowotwór pęcherzykowy tarczycy o jądrach komór-
+kowych przypominających raka brodawkowatego 
+ 
+8335/1 
+8348/1 
+8349/1 
+Rak brodawkowaty tarczycy (RBT) 
+Rak brodawkowaty 
+Postać pęcherzykowa RBT 
+Postać otorebkowana RBT 
+Mikrorak brodawkowaty 
+Postać kolumnowokomórkowa RBT 
+Postać oksyfilna RBT 
+ 
+8260/3 
+8340/3 
+8343/3 
+8341/3 
+8344/3 
+8342/3 
+Rak pęcherzykowy tarczycy 
+Rak pęcherzykowy z minimalną inwazją 
+Rak pęcherzykowy otorebkowany z angioinwazją 
+Rak pęcherzykowy szeroko naciekający 
+8330/3 
+8335/3 
+8339/3 
+8330/3 
+Guzy z komórek Hurthla (oksyfilnych) 
+Gruczolak z komórek Hurthla 
+Rak z komórek Hurthla 
+ 
+8290/0 
+8290/3 
+Rak niskozróżnicowany tarczycy  8337/3 
+Rak anaplastyczny tarczycy  8020/3 
+Rak płaskonabłonkowy 8070/3 
+Rak rdzeniasty tarczycy 8345/3 
+Mieszany rak rdzeniasty i z komórek pęcherzykowych 8346/3 
+Rak śluzowo-płaskonabłonkowy 8430/3 
+Rak śluzowo-płaskonabłonkowy włókniejący z eozynofilią 8430/3 
+Rak śluzowy 8480/3 
+Grasiczak ektopiczny 8580/3 
+Guz wrzecionowatokomórkowy z grasiczopodobnym różnicowa-
+niem 
+8588/3 
+Wewnątrztarczycowy rak grasicy 8589/3 
+Przyzwojak i guzy mezenchymalne/podścieliskowe 
+Przyzwojak 
+Nowotwory osłonek nerwów obwodowych 
+— nerwiak osłonkowy 
+— złośliwy nowotwór osłonek nerwów obwodowych 
+Łagodne nowotwory naczyniowe 
+— naczyniak  
+— naczyniak jamisty 
+— naczyniak chłonny 
+Naczyniakomięsak 
+Nowotwory mięśni gładkich 
+— mięśniak gładkokomórkowy 
+—mięśniakomięsak gładkokomórkowy 
+Odosobniony guz włóknisty 
+Nowotwory układu chłonnego 
+Langerhans cell histiocytosis 
+ 
+8693/3 
+ 
+9560/0 
+9540/3 
+ 
+9120/0 
+9121/0 
+9170/0 
+9120/3 
+ 
+8890/0 
+8890/3 
+8815/1 
+ 
+9751/3 

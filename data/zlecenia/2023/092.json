@@ -1,0 +1,118 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8171-92-2023-zlc",
+ "pola": {
+  "produkt": "Sialanar, Bromek glikopironium, 320 μg/ml, roztwór doustny, 250 ml, GTIN: 05060506950136",
+  "wskazanie": "Leczenie objawowe ciężkiej postaci ślinotoku (przewlekłego patologicznego wydzielania śliny) u dzieci i młodzieży w wieku od 3 lat z mózgowym porażeniem dziecięcym",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1203.2023.2.JWI; 24.07.2023",
+  "dotyczy": "przygotowanie materiałów analitycznych, wydanie opinii Rady Przejrzystości",
+  "termin_uwag": "06.10.2023r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 92/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/092/AW/092_AW_OT.423.0.17.2023_Sialanar_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "203423d6b12217ed991766b80269d6b00adc9fbe3d44eab2988e981b82fbbc4a",
+   "rozmiar": 643966,
+   "tekst": "teksty/aotmit/2023/092/AW_203423d6b1.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/092_AW_203423d6_092_AW_OT.423.0.17.2023_Sialanar_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 92/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/092/AW/092_AW_OT.423.0.17.2023_Sialanar_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "f8b9eb2221ec91e82d47dbfc193fa9eef2d7ff9648be2aada64285cf5dc9b9e6",
+   "rozmiar": 1796376,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/092_AW_f8b9eb22_092_AW_OT.423.0.17.2023_Sialanar_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 92/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/092/AW/092_AW_OT.423.0.17.2023_Sialanar_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "4c723e55849bac5316754e3f5cf03373344f0221cf93cd5f1cbeebe0ea24b3fd",
+   "rozmiar": 1134245,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/092_AW_4c723e55_092_AW_OT.423.0.17.2023_Sialanar_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 92/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/092/AW/092_AW_OT.423.0.17.2023_Sialanar_AWB.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "ae2765da5118633b97b0c863d891db5bd50e9cc6bc63357c160fdeae54023a9e",
+   "rozmiar": 739845,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/092_AW_ae2765da_092_AW_OT.423.0.17.2023_Sialanar_AWB.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 92/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/092/AW/092_AW_OT.423.0.17.2023_Sialanar_AR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "8b412b6de2f7c4648754c13e721fa94d8a38ab41dab947ffa4fdb8ad6e6998b6",
+   "rozmiar": 247284,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/092_AW_8b412b6d_092_AW_OT.423.0.17.2023_Sialanar_AR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Aneks do zlecenia 92/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/092/AW/092_AW_OT.423.0.17.2023_Sialanar_Odpowiedz_minimalne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "7919da9779593abed40318c74d6e81d5a689227bdf74411cb07fca1089fef25b",
+   "rozmiar": 256376,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/092_AW_7919da97_092_AW_OT.423.0.17.2023_Sialanar_Odpowiedz_minimalne.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 92/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/092/AWA/092_AWA_OT.423.0.17.2023_Sialanar%20_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "54c5b5774018e36c89e3f02dee20e5f0d3e425a3f7f2467e4936cdba807518af",
+   "rozmiar": 1112037,
+   "tekst": "teksty/aotmit/2023/092/AWA_54c5b57740.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/092_AWA_54c5b577_092_AWA_OT.423.0.17.2023_Sialanar_20_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 92/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/092/UW/092_UW_FORM_OT.423.0.17.2023_Sialanar.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "324a82fe308903dc21d241a39d2c3a44325c78776949097702bb453862f207d4",
+   "rozmiar": 46938,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/092_UW_324a82fe_092_UW_FORM_OT.423.0.17.2023_Sialanar.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 117/2023 do zlecenia 92/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/092/SRP/U_40_286_09102023_s_117_sialanar_w_ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "aa01e95742a504fe1694e8cfc21aa6372c05107b20aa3713f3e9d24606cbe636",
+   "rozmiar": 364538,
+   "tekst": "teksty/aotmit/2023/092/SRP_aa01e95742.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/092_SRP_aa01e957_U_40_286_09102023_s_117_sialanar_w_ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 118/2023 do zlecenia 92/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/092/REK/2023_10_13_BP_RP_118_2023_Sialanar_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "0c190fd5dde3c9bff0ba12a895458861f729ad915ffb3821acb922527d7f1687",
+   "rozmiar": 447655,
+   "tekst": "teksty/aotmit/2023/092/REK_0c190fd5dd.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/092_REK_0c190fd5_2023_10_13_BP_RP_118_2023_Sialanar_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-08-07 10:03:19",
+ "poprawiono": "2023-10-30 11:54:28",
+ "data_wplyniecia": "2023-07-24",
+ "nr": "92/2023",
+ "lp": 92,
+ "rok": 2023,
+ "produkt_lista": "Sialanar, Bromek glikopironium, 320 μg/ml, roztwór doustny, 250 ml, GTIN: 05060506950136",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

@@ -1,0 +1,129 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8013-18-2023-zlc",
+ "pola": {
+  "produkt": "Tresiba, Insulinum degludecum, Roztwór do wstrzykiwań, 100 j./ml, 10 wkładów 3 ml, GTIN: 05712249124441",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku refundacyjnego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.94.2023.2.JDZ; 14.02.2023",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej AOTMiT; stanowiska Rady Przejrzystości; rekomendacji Prezesa Agencji",
+  "termin_uwag": "4.05.2023r. BIP – 18/2023, analiza OT.423.0.2.2023 Tresiba (insulina degludec) w leczeniu cukrzycy typu 1 i cukrzycy typu 2 1. Anna Białobrzeska Novo Nordisk Pharma sp. z o.o. Uwaga 1 dotyczy wyboru komparatorów Analitycy podtrzymują swoje stanowisko – refundowany Ryzodeg (mieszanka insulin aspart i degludec) stanowi komparator dla leku Tresiba (insulina degludec) w populacji pacjentów stosujących terapię basal + bolus. Uwaga 2 dotyczy porównania z lekiem Ryzodeg W aneksie do analiz wnioskodawca wskazuje, że terapia lekiem Tresiba w porównaniu z terapią lekiem Ryzodeg „to rozwiązanie mniej wygodne i wymagające większej liczby wstrzyknięć” (s. 22). Uwaga 3 dotyczy założeń obliczeń własnych Agencji Wszystkie założenia pochodzą z analizy wnioskodawcy przedstawionej w 2019 roku dla leku Ryzodeg (nr sprawy OT.4330.5.2019). Należy zaznaczyć, że w 2019 roku Ryzodeg został porównany z aktualnie refundowanymi insulinami długo działającymi. Uwaga 4 dotyczy gotowości wnioskodawcy do negocjacji"
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 18/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/018/AW/AnalizaProblemuDecyzyjnego_Tresiba_18.01.2023%20bezp.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "1bce2dfce2385389f93840edcc5d904a20ed5b98012a98cc007ab61fb100ad9e",
+   "rozmiar": 10682568,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/018_AW_1bce2dfc_AnalizaProblemuDecyzyjnego_Tresiba_18.01.2023_20bezp.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 18/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/018/AW/AnalizaKliniczna_Tresiba_18.01.2023%20bezp.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "d000ff116fea5c641cba9968209988dadacde151c134b60b4bebfb70f7b3829b",
+   "rozmiar": 15334762,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/018_AW_d000ff11_AnalizaKliniczna_Tresiba_18.01.2023_20bezp.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 18/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/018/AW/AnalizaEkonomiczna_Tresiba_19.01.2023%20bezp.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "b792fdba7a1a2574b4b5d3bf5be18ce82da4f462a8eb3747cd92a125b39cac73",
+   "rozmiar": 5977304,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/018_AW_b792fdba_AnalizaEkonomiczna_Tresiba_19.01.2023_20bezp.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 18/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/018/AW/AnalizaWplywunaBudzet_Tresiba_19.01.2023%20bezp.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "91eab85edc087def542b54582a7441045baafbe15f61325609e206a4c461d0bd",
+   "rozmiar": 3846952,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/018_AW_91eab85e_AnalizaWplywunaBudzet_Tresiba_19.01.2023_20bezp.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 18/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/018/AW/AnalizaRacjonalizacyjna_Tresiba_17.01.2023%20bezp.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "9698acb68821d14ae1261bb033cfcefc7109b468991ee81b88b827e8ac5042be",
+   "rozmiar": 891966,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/018_AW_9698acb6_AnalizaRacjonalizacyjna_Tresiba_17.01.2023_20bezp.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Aneks do zlecenia 18/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/018/AW/Aneks%20do%20analiz%20HTA_Tresiba_20.04.2023%20bezp.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "82bdddfc950f6d891c2dad3e105db1b352547871cef206073ef60fbd4dee9aae",
+   "rozmiar": 2764129,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/018_AW_82bdddfc_Aneks_20do_20analiz_20HTA_Tresiba_20.04.2023_20bezp.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 18/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/018/AWA/2023-04-26-OT-AWA_Tresiba_BIP_1029_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "45120cf687c2bbd77a82096ba76e3c7a061510a4e7895be068d75ff5e69daf39",
+   "rozmiar": 1231180,
+   "tekst": "teksty/aotmit/2023/018/AWA_45120cf687.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/018_AWA_45120cf6_2023-04-26-OT-AWA_Tresiba_BIP_1029_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 18/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/018/UW/18_UW_FORM_Tresiba_OT.423.0.2.2023.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "b156a6a70780069a38604120b11d1b38a3159fd25012fcf9a16b68aa34e9c6e3",
+   "rozmiar": 32325,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/018_UW_b156a6a7_18_UW_FORM_Tresiba_OT.423.0.2.2023.docx"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "2023%2005%2004%20NovoNordisk%20uwagi%20AWA.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/018/UW/2023%2005%2004%20NovoNordisk%20uwagi%20AWA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "d338febe3e45888d976bbc3fa00fce43e21bac5b6de8b0502d9dbd31dffe310c",
+   "rozmiar": 481525,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/018_UW_d338febe_2023_2005_2004_20NovoNordisk_20uwagi_20AWA.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 49/2023 do zlecenia 18/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/018/SRP/U_18_121_08052023_s_49_Tresiba_insulinum%20degludecum_w_ref.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "98a4f35d8f5ede3454a11637a06624018603945bc33c91cc2277a46f49614310",
+   "rozmiar": 273304,
+   "tekst": "teksty/aotmit/2023/018/SRP_98a4f35d8f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/018_SRP_98a4f35d_U_18_121_08052023_s_49_Tresiba_insulinum_20degludecum_w_ref.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 51/2023 do zlecenia 18/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/018/REK/RP_nr_51_%202023_Tresiba_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "c706f9edadf329b35591a46b81fa19d4b3431d3da3a6a6364a82e581fb254a03",
+   "rozmiar": 441001,
+   "tekst": "teksty/aotmit/2023/018/REK_c706f9edad.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/018_REK_c706f9ed_RP_nr_51__202023_Tresiba_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Lp.",
+  "1."
+ ],
+ "awa_tytul": "Tresiba (insulina degludec) w leczeniu cukrzycy typu 1 i cukrzycy typu 2",
+ "awa_nr": "BIP – 18/2023, analiza OT.423.0.2.2023",
+ "utworzono": "2023-04-04 12:42:28",
+ "poprawiono": "2023-05-11 14:29:40",
+ "data_wplyniecia": "2023-02-14",
+ "nr": "18/2023",
+ "lp": 18,
+ "rok": 2023,
+ "produkt_lista": "Tresiba, Insulinum degludecum, Roztwór do wstrzykiwań, 100 j./ml, 10 wkładów 3 ml, GTIN: 05712249124441",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

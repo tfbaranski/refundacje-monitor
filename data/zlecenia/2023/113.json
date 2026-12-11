@@ -1,0 +1,118 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8220-113-2023-zlc",
+ "pola": {
+  "produkt": "Invokana, Canagliflozinum, tabletki powlekane, 100 mg, 30 tabl., GTIN: 05909991096106",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku refundacyjnego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1606.2023.5.EBI; 13.09.2023",
+  "dotyczy": "przygotowanie materiałów analitycznych, wydanie opinii Rady Przejrzystości",
+  "termin_uwag": "23.11.2023r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 113/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/113/AW/113_AW_OT.423.0.21.2023_Invokana_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "2fb138c6667018512e5c68fdd63c0641ebb889dd2005729380535720dd10937b",
+   "rozmiar": 1813056,
+   "tekst": "teksty/aotmit/2023/113/AW_2fb138c666.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/113_AW_2fb138c6_113_AW_OT.423.0.21.2023_Invokana_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 113/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/113/AW/113_AW_OT.423.0.21.2023_Invokana_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "3d9958a4ea39676c6460618818f0a57469057df4e3decf127e1695cb1d25e977",
+   "rozmiar": 4923355,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/113_AW_3d9958a4_113_AW_OT.423.0.21.2023_Invokana_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 113/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/113/AW/113_AW_OT.423.0.21.2023_Invokana_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "3ebe8899c0690953c44c55a22ad2d5e63a9a80913e93ddcf17ed37f35ebfb6f6",
+   "rozmiar": 1072978,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/113_AW_3ebe8899_113_AW_OT.423.0.21.2023_Invokana_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 113/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/113/AW/113_AW_OT.423.0.21.2023_Invokana_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "0433250742b780287460dadf686ea782b24042062f0d9b914f2c9abbe03570d3",
+   "rozmiar": 658554,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/113_AW_04332507_113_AW_OT.423.0.21.2023_Invokana_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 113/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/113/AW/113_AW_OT.423.0.21.2023_Invokana_AR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "7f861cd15cdb36b09e4d46be2cb25317c7e5d9ae856c4d8e79b06ca4d82d770d",
+   "rozmiar": 255308,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/113_AW_7f861cd1_113_AW_OT.423.0.21.2023_Invokana_AR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 113/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/113/AW/113_AW_OT.423.0.21.2023_Invokana_odp_na_min.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "4f0b84b6917f47cdde52acfccc69ac5165dd548e3e1ea912c2e400a7e1564e9d",
+   "rozmiar": 262959,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/113_AW_4f0b84b6_113_AW_OT.423.0.21.2023_Invokana_odp_na_min.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 113/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/113/AWA/113_AWA_OT.423.0.21.2023_Invokana_15112023_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "4e7bd4537e9f34f624b732ce1b142ff6819c1a98f26f7a24d30896ddba62b867",
+   "rozmiar": 1819738,
+   "tekst": "teksty/aotmit/2023/113/AWA_4e7bd4537e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/113_AWA_4e7bd453_113_AWA_OT.423.0.21.2023_Invokana_15112023_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 113/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/113/UW/13_UW_OT.423.0.21.2023_Invokana.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "7c70616e3c24be61d2709ef3f370bd3e608e8f2e6c0483654e4f21f93e8d379f",
+   "rozmiar": 51262,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/113_UW_7c70616e_13_UW_OT.423.0.21.2023_Invokana.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 136/2023 do zlecenia 113/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/113/SRP/U_401_47_328_27112023_s_136_Invokana_w%20ref_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "46e9186cdc890f3bd48bcb94f3f83f0e00f1473dc064a3c600e24d6a87596005",
+   "rozmiar": 426742,
+   "tekst": "teksty/aotmit/2023/113/SRP_46e9186cdc.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/113_SRP_46e9186c_U_401_47_328_27112023_s_136_Invokana_w_20ref_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 137/2023 do zlecenia 113/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/113/REK/RP_nr_137_%202023_Invokana%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "ed1b6dab6e3f2bb64255895140606d62a69afd838d704385ce07f579c18254f3",
+   "rozmiar": 458867,
+   "tekst": "teksty/aotmit/2023/113/REK_ed1b6dab6e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/113_REK_ed1b6dab_RP_nr_137__202023_Invokana_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-10-04 11:55:35",
+ "poprawiono": "2026-02-24 15:57:19",
+ "data_wplyniecia": "2023-09-13",
+ "nr": "113/2023",
+ "lp": 113,
+ "rok": 2023,
+ "produkt_lista": "Invokana, Canagliflozinum, tabletki powlekane, 100 mg, 30 tabl., GTIN: 05909991096106",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

@@ -1,0 +1,126 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8023-23-2023-zlc",
+ "pola": {
+  "produkt": "Adtralza, Tralokinumabum, Roztwór do wstrzykiwań w ampułko-strzykawce, 150 mg, 4, amp.-strzyk. 1 ml (op. zbiorcze), GTIN: 03400930230268",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.68.2023.13.RBO; 17.03.2023",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej AOTMiT; stanowiska Rady Przejrzystości; rekomendacji Prezesa Agencji",
+  "termin_uwag": "25.05.2023r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 23/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/023/AW/Adtralza_mlodziez_Analiza_problemu_decyzyjnego.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "6eb538db76c5cdab5cb215fc9b4da70d604c11d321d12f12ae6212888463bed6",
+   "rozmiar": 8265732,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/023_AW_6eb538db_Adtralza_mlodziez_Analiza_problemu_decyzyjnego.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 23/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/023/AW/Adtralza_mlodziez_Analiza_kliniczna.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "efe812ccadbd0b389581e9eeb8d519e958402753d9a005ad25b0a294efe687fa",
+   "rozmiar": 14565992,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/023_AW_efe812cc_Adtralza_mlodziez_Analiza_kliniczna.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna nr 1 do zlecenia 23/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/023/AW/Adtralza_mlodziez_Analiza_ekonomiczna_1.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "51623fd0b88e41e4233be3217117350884ac41e0013d109b1118979fc15b2649",
+   "rozmiar": 8115632,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/023_AW_51623fd0_Adtralza_mlodziez_Analiza_ekonomiczna_1.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna nr 2 do zlecenia 23/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/023/AW/Adtralza_mlodziez_Analiza_ekonomicZna_2.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "3b8f4a14d68801c382f24217630bb8e0ccbcd527847c5d21e59b7582c769cc1e",
+   "rozmiar": 4847714,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/023_AW_3b8f4a14_Adtralza_mlodziez_Analiza_ekonomicZna_2.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 23/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/023/AW/Adtralza_mlodziez_Analiza_wplywu%20_na_budzet.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "c8fa1512d94fecf792a32ff7e92df5e36ee1fb18bb07920afd18c4a254e9a96c",
+   "rozmiar": 7418037,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/023_AW_c8fa1512_Adtralza_mlodziez_Analiza_wplywu_20_na_budzet.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 23/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/023/AW/Adtralza_mlodziez_Analiza_racjonalizacyjna.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "33f2ea17db20939eb2995c3926b779998227ace24c165876d3c427c338b01a83",
+   "rozmiar": 1177747,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/023_AW_33f2ea17_Adtralza_mlodziez_Analiza_racjonalizacyjna.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Aneks do zlecenia 23/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/023/AW/Aneks.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "a815da3993d32d65ef61bd54889d586b103013d602d38d4da486a565d3bf56f6",
+   "rozmiar": 3173973,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/023_AW_a815da39_Aneks.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 23/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/023/AWA/2023_05_17_OT_AWA_Adtralza_BIP_1908_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "deacff6cfcfeb8179f9d66e83bdb445fdd2a1b2622eda6430e49222e08f87172",
+   "rozmiar": 1102378,
+   "tekst": "teksty/aotmit/2023/023/AWA_deacff6cfc.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/023_AWA_deacff6c_2023_05_17_OT_AWA_Adtralza_BIP_1908_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 23/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/023/UW/023_UW_FORM_Adtralza_OT.423.1.7.2023.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "423d15a5250e69985f41e101662a5105f287d53aadf0f7d4e0cccc5e61cf8809",
+   "rozmiar": 31336,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/023_UW_423d15a5_023_UW_FORM_Adtralza_OT.423.1.7.2023.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 58/2023 do zlecenia 23/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/023/SRP/U_21_162_29052023_s_58_Adtralza_tralokinumabum_w%20ref_prop_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "05bbae96bf079529340ab51a0a2251cec2b193dde26d9687fcc8d3b9ad0c9930",
+   "rozmiar": 290049,
+   "tekst": "teksty/aotmit/2023/023/SRP_05bbae96bf.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/023_SRP_05bbae96_U_21_162_29052023_s_58_Adtralza_tralokinumabum_w_20ref_prop_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 56/2023 do zlecenia 023/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/023/REK/2023%2006%2005%20BP%20RP%2056_2023%20Adtralza%20publikacja_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "f9ad31c33fb4ff30e8eadf522063ffcd8a5d99353b2a715848e8457a02d3090f",
+   "rozmiar": 319576,
+   "tekst": "teksty/aotmit/2023/023/REK_f9ad31c33f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/023_REK_f9ad31c3_2023_2006_2005_20BP_20RP_2056_2023_20Adtralza_20publikacja_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-04-04 12:44:47",
+ "poprawiono": "2023-06-06 16:08:10",
+ "data_wplyniecia": "2023-03-17",
+ "nr": "23/2023",
+ "lp": 23,
+ "rok": 2023,
+ "produkt_lista": "Adtralza, Tralokinumabum, Roztwór do wstrzykiwań w ampułko-strzykawce, 150 mg, 4, amp.-strzyk. 1 ml (op. zbiorcze), GTIN: 03400930230268",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

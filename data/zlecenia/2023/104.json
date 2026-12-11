@@ -1,0 +1,139 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8202-104-2023-zlc",
+ "pola": {
+  "produkt": "Calquence, Acalabrutinibum, Tabletki powlekane, 100 mg, 60, tabl., kod GTIN: 05000456071116",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.935.2023.16.PRU; 18.08.2023",
+  "dotyczy": "przygotowanie materiałów analitycznych, wydanie opinii Rady Przejrzystości",
+  "termin_uwag": "26.10.2023r. BIP – 104/2023, analiza nr OT.423.1.37.2023 Calquence (akalabrutynib) w ramach programu lekowego „Leczenie chorych na przewlekłą białaczkę limfocytową (ICD-10 C91.1)” prof. Dariusz Wołowiec Uwaga przedstawia ogólne argumenty za rozszerzeniem wskazań refundacyjnych dla leku Calquence. Brak uwag do treści AWA. Uwaga nie wpływa na wnioskowanie z AWA. prof. Aleksandra Butrym Uwaga 1 przedstawia ogólne argumenty za rozszerzeniem wskazań refundacyjnych dla leku Calquence. Uwaga 2 wskazuje na brak uwzględnienia w AWA najnowszych niemieckich wytycznych klinicznych (German Onkopedia Guidelines 2023), w których wskazano akalabrutynib jako terapie preferowaną w przedmiotowym wskazaniu. Wytyczne są zbieżne z wytycznymi NCCN 2023 uwzględnionymi w AWA. Uwagi nie wpływają na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 104/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/104/AW/Calquence%20CLL%20APD%20v_1.01%20(wersja%20czarna).pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "db36734ec58fa66c35885a4ce60ac4013740adec2a760628467da632f42fb67c",
+   "rozmiar": 2356332,
+   "tekst": "teksty/aotmit/2023/104/AW_db36734ec5.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/104_AW_db36734e_Calquence_20CLL_20APD_20v_1.01_20_wersja_20czarna_.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 104/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/104/AW/Calquence%20CLL%20AKL%201.0%20(wersja%20czarna).pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "99211eb5a8d109e7a37e5bd1de1eee320bfea61051bc10412c02283548063dd5",
+   "rozmiar": 4918745,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/104_AW_99211eb5_Calquence_20CLL_20AKL_201.0_20_wersja_20czarna_.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 104/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/104/AW/Calquence%20CLL%20AE%20v_1.01%20(wersja%20czarna).pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "9ef64f4525661f8e04db44ec2b6261511ca74167177d7b7a75437c0698004b37",
+   "rozmiar": 961827,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/104_AW_9ef64f45_Calquence_20CLL_20AE_20v_1.01_20_wersja_20czarna_.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 104/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/104/AW/Calquence%20CLL%20BIA%20v_1.01%20(wersja%20czarna).pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "87d42645f090a0a5e1df40f694909212adab2e3712f9e0d316381e02160af91a",
+   "rozmiar": 1056503,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/104_AW_87d42645_Calquence_20CLL_20BIA_20v_1.01_20_wersja_20czarna_.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 104/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/104/AW/Calquence%20CLL%20AR%20v_1.01%20(wersja%20czarna).pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "33cbeb56ef32a6cb5e228154d192334f783d82bf4e71ecec630e1be884034e0a",
+   "rozmiar": 391194,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/104_AW_33cbeb56_Calquence_20CLL_20AR_20v_1.01_20_wersja_20czarna_.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 104/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/104/AW/Zal_1_Calquence_uzup_minimalne_final%20(wersja%20czarna).pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "e79755dcb345df9d0c630cd7c4a365a23ed180e9417392870f9f1077320ddecb",
+   "rozmiar": 430574,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/104_AW_e79755dc_Zal_1_Calquence_uzup_minimalne_final_20_wersja_20czarna_.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 104/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/104/AWA/2023%2010%2018%20OT%20AWA%20Calquence%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "ac3897770dd37592268027bf553376bd68acb55b764a942e7308c6c1fd7e806f",
+   "rozmiar": 966757,
+   "tekst": "teksty/aotmit/2023/104/AWA_ac3897770d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/104_AWA_ac389777_2023_2010_2018_20OT_20AWA_20Calquence_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 104/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/104/UW/104_UW_FORM_OT.423.1.37.2023_Calquence.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "9560847f15abf49ca307b2c04d32c721ae6c87e457eff3ff6564c5303486ca55",
+   "rozmiar": 39626,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/104_UW_9560847f_104_UW_FORM_OT.423.1.37.2023_Calquence.docx"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Plik",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/104/UW/2023%2010%2025%20Wolowiec%20uwagi.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "a16868f440e5441165fa73a38586543b4621172faecbc458066582acbaea220c",
+   "rozmiar": 416132,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/104_UW_a16868f4_2023_2010_2025_20Wolowiec_20uwagi.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Plik",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/104/UW/2023%2010%2026%20Butrym%20uwagi.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "37250a8124c99a9bd83437155ad8695ecc40e6da7b4b31359d6b54427402b563",
+   "rozmiar": 534633,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/104_UW_37250a81_2023_2010_2026_20Butrym_20uwagi.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 126/2023 do zlecenia 104/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/104/SRP/U_401_43_304_30102023_s_126_Calquence_w%20ref.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "9d3251925ca365328dc6dac08275c22a931cedde874dc289485e643550599062",
+   "rozmiar": 274360,
+   "tekst": "teksty/aotmit/2023/104/SRP_9d3251925c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/104_SRP_9d325192_U_401_43_304_30102023_s_126_Calquence_w_20ref.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 127/2023 do zlecenia 104/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/104/REK/RP%20nr%20127_2023%20Calquence%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "4ffc40478a6f0c4c0f301bae13e94910cd5fff720fd4bd657b090fa52bdfea30",
+   "rozmiar": 452678,
+   "tekst": "teksty/aotmit/2023/104/REK_4ffc40478a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/104_REK_4ffc4047_RP_20nr_20127_2023_20Calquence_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "prof. Dariusz Wołowiec",
+  "prof. Aleksandra Butrym"
+ ],
+ "awa_tytul": "Calquence (akalabrutynib) w ramach programu lekowego „Leczenie chorych na przewlekłą białaczkę limfocytową (ICD-10 C91.1)”",
+ "awa_nr": "BIP – 104/2023, analiza nr OT.423.1.37.2023",
+ "utworzono": "2023-09-12 10:33:26",
+ "poprawiono": "2023-11-15 16:42:12",
+ "data_wplyniecia": "2023-08-18",
+ "nr": "104/2023",
+ "lp": 104,
+ "rok": 2023,
+ "produkt_lista": "Calquence, Acalabrutinibum, Tabletki powlekane, 100 mg, 60, tabl., kod GTIN: 05000456071116",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

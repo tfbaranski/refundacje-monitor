@@ -1,0 +1,139 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8122-67-2023-zlc",
+ "pola": {
+  "produkt": "Kymriah, Tisagenlecleucelum, dyspersja do infuzji, 1,2 x 10^6 – 6 x 10^8 komórek, 1, worek, kod GTIN: 05909991384388",
+  "wskazanie": "Leczenie chorych na chłoniaki B-komórkowe (ICD-10: C82, C83, C85)",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.307.2023.19.PRU; 05.07.2023",
+  "dotyczy": "przygotowanie materiałów analitycznych, wydanie opinii Rady Przejrzystości",
+  "termin_uwag": "22.09.2023r. BIP – 67/2023 analiza OT.423.1.30.2023 Wniosek o objęcie refundacją produktu leczniczego: Kymriah (tisagenlecleucel) we wskazaniu wynikającym ze złożonego wniosku i uzgodnionej treści programu lekowego: „Leczenie chorych na chłoniaki B-komórkowe (ICD-10: C82, C83, C85)” 1. Sebastian Bojków Przedstawiciel wnioskodawcy Novartis Poland sp. z o.o. Rozdział 6.3 (tab. 39, str. 67), rozdział 6.4 (str. 70). Uwaga dotyczy komentarza Agencji w zakresie rozbieżności w obliczeniach liczebności populacji docelowej w analizach wnioskodawcy z opiniami ekspertów wnioskodawcy oraz wskazanej w raporcie Agencji nr 5/2022 i 13/2023. Wnioskodawca odniósł się do różnic w przeprowadzonych oszacowaniach. Wnioskodawca w uwadze powtórzył również argumenty przedstawione w odpowiedzi na wymagania minimalne, iż oszacowana liczebność populacji docelowej jest zbieżna z opiniami ekspertów klinicznych wnioskodawcy. Analitycy Agencji ze względu na brak dostępu do treści pytań zadanych przez wnioskodawcę ekspertom klinicznym dot. liczebności populacji docelowej, pozostają na stanowisku, iż oszacowania wielkości populacji docelowej cechują się niepewnością. Uwaga nie wpływa na wnioskowanie. 2. Prof. dr hab. Tomasz Wróbel Kierownik Katedry i Kliniki Hematologii, Nowotworów Krwi i Transplantacji Szpiku Uniwersytet Medyczny we Wrocławiu Uwaga ogólna, w uwadze odniesiono się do wykazanej w badaniu ELARA skuteczności tisagenlecleucelu oraz przewidywanej wielkości populacji po objęciu leku refundacją w ramach programu lekowego. Uwaga nie wpływa na wnioskowanie."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 67/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/067/AW/67_AW_OT.423.1.30.2023_Kymriah_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "701aabcc4fd3c504675ade818803ac31ce7b026a7f372bbeaf9a8746e84d4bc0",
+   "rozmiar": 11873629,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/067_AW_701aabcc_67_AW_OT.423.1.30.2023_Kymriah_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 67/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/067/AW/67_AW_OT.423.1.30.2023_Kymriah_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "55e085b9145e766ac11f65ba3c6f4b86ffec6aa111ab57e295d85b02996f3ade",
+   "rozmiar": 14730858,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/067_AW_55e085b9_67_AW_OT.423.1.30.2023_Kymriah_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 67/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/067/AW/67_AW_OT.423.1.30.2023_Kymriah_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "f81a086d0f809179a883e549482c31b14416dc08c2ca9b0b33550a106a2d7bef",
+   "rozmiar": 11006743,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/067_AW_f81a086d_67_AW_OT.423.1.30.2023_Kymriah_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 67/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/067/AW/67_AW_OT.432.1.30.2023_Kymriah_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "f5f3f5c1a7eba48172d13bed700801d9e6a2630d3c87c99def7800cc52f473c8",
+   "rozmiar": 8956658,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/067_AW_f5f3f5c1_67_AW_OT.432.1.30.2023_Kymriah_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 67/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/067/AW/67_AW_OT.423.1.30.2023_Kymriah_AR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "2325bb1c8b119279d0b9dc06dface3d76561a0ecdd10ee636632971b09e47dd6",
+   "rozmiar": 1195187,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/067_AW_2325bb1c_67_AW_OT.423.1.30.2023_Kymriah_AR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 67/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/067/AW/67_AW_OT.423.1.30.2023_Kymriah_Uzupelnienia.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "091012f8b9263845ff403d689c30fd8d8d135e7ebb24a3e1adf2a0e2a01ec085",
+   "rozmiar": 4285307,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/067_AW_091012f8_67_AW_OT.423.1.30.2023_Kymriah_Uzupelnienia.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 67/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/067/AWA/67_AWA_OT.423.1.30.2023_Kymriah_BIPP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "0d4dfe6516f9c53d3ce5ce5a159daa1ddf495e67cc6c55871571fb92c530ee54",
+   "rozmiar": 1419317,
+   "tekst": "teksty/aotmit/2023/067/AWA_0d4dfe6516.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/067_AWA_0d4dfe65_67_AWA_OT.423.1.30.2023_Kymriah_BIPP.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 67/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/067/UW/67_UW_FORM_OT.423.1.30.2023_Kymriah.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "50c1707980e531626ed1aa663b4b162b49e31fdef1b0d4158cb5920ca326901e",
+   "rozmiar": 39526,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/067_UW_50c17079_67_UW_FORM_OT.423.1.30.2023_Kymriah.docx"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "67_UW_1_Bojkow.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/067/UW/67_UW_1_Bojkow.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "61d8dcdff337a04aa8b2becb138ef3553f2035816f9c0548257c33bd53c01d6f",
+   "rozmiar": 740674,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/067_UW_61d8dcdf_67_UW_1_Bojkow.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "67_UW_2_Wrobel.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/067/UW/67_UW_2_Wrobel.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "b096669cb5ad2764d2833b54d780d0d908c47e3d600750d1b06dadbf84d66b34",
+   "rozmiar": 2050359,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/067_UW_b096669c_67_UW_2_Wrobel.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 114/2023 do zlecenia 67/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/067/SRP/U_38_273_25092023_s_114_Kymriah_w%20ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "1646696d93b87f666e698e9745f87303159a2f28f90c6286e4b744d913ccf1a4",
+   "rozmiar": 379968,
+   "tekst": "teksty/aotmit/2023/067/SRP_1646696d93.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/067_SRP_1646696d_U_38_273_25092023_s_114_Kymriah_w_20ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 115/2023 do zlecenia 67/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/067/REK/2023%2009%2029%20BP%20Rekomendacja%20nr%20115_2023_Kymriah_publikacja_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "6768f1b446726386dc48dc06e7b5dcdec5f9c7ff548e3768f9c51a683ea60b70",
+   "rozmiar": 417215,
+   "tekst": "teksty/aotmit/2023/067/REK_6768f1b446.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/067_REK_6768f1b4_2023_2009_2029_20BP_20Rekomendacja_20nr_20115_2023_Kymriah_publikacja_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Lp.",
+  "1.",
+  "2."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego: Kymriah (tisagenlecleucel) we wskazaniu wynikającym ze złożonego wniosku i uzgodnionej treści programu lekowego: „Leczenie chorych na chłoniaki B-komórkowe (ICD-10: C82, C83, C85)”",
+ "awa_nr": "BIP – 67/2023 analiza OT.423.1.30.2023",
+ "utworzono": "2023-07-18 13:14:55",
+ "poprawiono": "2023-10-24 16:43:03",
+ "data_wplyniecia": "2023-07-05",
+ "nr": "67/2023",
+ "lp": 67,
+ "rok": 2023,
+ "produkt_lista": "Kymriah, Tisagenlecleucelum, dyspersja do infuzji, 1,2 x 10^6 – 6 x 10^8 komórek, 1, worek, kod GTIN: 05909991384388",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

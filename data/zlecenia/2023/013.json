@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/7999-13-2023-zlc",
+ "pola": {
+  "produkt": "Mnesis , idebenon, tabletki 45 mg, podmiot odpowiedzialny: Takeda",
+  "wskazanie": "zanik nerwu wzrokowego typu 1 u pacjenta pediatrycznego (związany z mutacją w genie OPA1)",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.64.2023.7.AD; 30.01.2023",
+  "dotyczy": "zbadanie zasadności wydawania zgody na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport do zlecenia13/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/013/RPT/13_RPT_OT.4211.2.2023_Mnesis_17032023_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "f32a9529627078c25f83ebd1bbf630141b6e75c36de6bd86acf34aa9ad146ae1",
+   "rozmiar": 601154,
+   "tekst": "teksty/aotmit/2023/013/RPT_f32a952962.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/013_RPT_f32a9529_13_RPT_OT.4211.2.2023_Mnesis_17032023_BIP.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 31/2023 do zlecenia 013/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/013/SRP/U_12_67_20032023_s_31_Mnesis_import_docelowy_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "017acfa5a603b9893f4d909d96b03e9854fc42c1afa5599907ae5cc11556e6e0",
+   "rozmiar": 258353,
+   "tekst": "teksty/aotmit/2023/013/SRP_017acfa5a6.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/013_SRP_017acfa5_U_12_67_20032023_s_31_Mnesis_import_docelowy_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 31/2023 do zlecenia 13/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/013/REK/2023_03_29_BP_Rekomendacja_nr_31_2023_Mnesis_publikacja_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "ae290a0dfa870fa0fffaaac670349fd9355f3081734fa0ce26246013fc6076d4",
+   "rozmiar": 382324,
+   "tekst": "teksty/aotmit/2023/013/REK_ae290a0dfa.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/013_REK_ae290a0d_2023_03_29_BP_Rekomendacja_nr_31_2023_Mnesis_publikacja_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-03-21 10:23:10",
+ "poprawiono": "2023-06-19 14:33:13",
+ "data_wplyniecia": "2023-01-30",
+ "nr": "13/2023",
+ "lp": 13,
+ "rok": 2023,
+ "produkt_lista": "Mnesis , idebenon, tabletki 45 mg, podmiot odpowiedzialny: Takeda",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

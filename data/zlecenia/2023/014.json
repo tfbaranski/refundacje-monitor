@@ -1,0 +1,52 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8005-14-2023-zlc",
+ "pola": {
+  "produkt": "Przygotowanie rekomendacji dla zakwalifikowania świadczenia: badanie przesiewowerealizowane za pomocą kwestionariusza M-Chat, stosowanego do diagnozowanianieprawidłowości ze spektrum autyzmu, jako świadczenia gwarantowanego z zakresu podstawowej opieki zdrowotnej",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "DLG.740.54.2022.TK; 03.01.2023",
+  "dotyczy": "Przygotowanie rekomendacji dla zakwalifikowania świadczenia: badanie przesiewowe realizowane za pomocą kwestionariusza M-Chat, stosowanego do diagnozowania nieprawidłowości ze spektrum autyzmu, jako świadczenia gwarantowanego z zakresu podstawowej opieki zdrowotnej"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "WS.420.2.2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/014/RPT/2023.03.22_WS.420.2.2023_raport_M-Chat_autyzm_(aktualizacja_z_dnia_30.03.2023)_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "8ef783e10f62cf1d6eead6602f81ffa444f6ae2a51c8890f5bbbcefaa1eaea1e",
+   "rozmiar": 1264163,
+   "tekst": "teksty/aotmit/2023/014/RPT_8ef783e10f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/014_RPT_8ef783e1_2023.03.22_WS.420.2.2023_raport_M-Chat_autyzm__aktualizacja_z_dnia_30.03.2023__REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 32/2023 do zlecenia 14/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/014/SRP/U_13_72_27032023_s_32_Badania_przesiewowe_autyzm_kwalifikacja%20świadczenia_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "f71fab5e2ba075df95cfe916d1cdf9de305e5cb44cf39921cb8c154a210db140",
+   "rozmiar": 269613,
+   "tekst": "teksty/aotmit/2023/014/SRP_f71fab5e2b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/014_SRP_f71fab5e_U_13_72_27032023_s_32_Badania_przesiewowe_autyzm_kwalifikacja_20swiadczenia_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 34/2023 do zlecenia 14/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/014/REK/RP_34_2023_M-Chat_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "e21c8ebb01dfc93a0b602ef9e29a682397bfad9114f9d0a0d04e451144feec98",
+   "rozmiar": 422355,
+   "tekst": "teksty/aotmit/2023/014/REK_e21c8ebb01.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/014_REK_e21c8ebb_RP_34_2023_M-Chat_BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-03-22 15:16:10",
+ "poprawiono": "2023-04-14 10:03:28",
+ "data_wplyniecia": "2023-01-03",
+ "nr": "14/2023",
+ "lp": 14,
+ "rok": 2023,
+ "produkt_lista": "Przygotowanie rekomendacji dla zakwalifikowania świadczenia: badanie przesiewowerealizowane za pomocą kwestionariusza M-Chat, stosowanego do diagnozowanianieprawidłowości ze spektrum autyzmu, jako świadczenia gwarantowanego z zakresu podstawowej opieki zdrowotnej",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

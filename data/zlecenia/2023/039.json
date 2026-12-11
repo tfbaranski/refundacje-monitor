@@ -1,0 +1,118 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8058-39-2023-zlc",
+ "pola": {
+  "produkt": "Ryeqo, Relugolixum Estradiolum Norethisterone acetate, Tabletki powlekane, 40 mg 1 mg 0,5 mg, 28, tabl., GTIN: 05997001370742",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku refundacyjnego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.541.2023.2.MKO; 19.04.2023",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej AOTMiT; stanowiska Rady Przejrzystości; rekomendacji Prezesa Agencji",
+  "termin_uwag": "06.07.2023r. OT.423.0.10.2023 Wniosek o objęcie refundacją produktu leczniczego Ryeqo (relugoliks, estradiol i octan noretysteronu) w leczeniu umiarkowanych do ciężkich objawów mięśniaków macicy u dorosłych kobiet w wieku rozrodczym Tomasz Rechberger Uwaga 1 W uwadze przedstawiono argumentację dotyczącą zasadności doboru komparatora w analizach wnioskodawcy. W uwadze podkreśla się brak opcjonalnego leczenia farmakologicznego, a jako alternatywę wskazuje się leczenie operacyjne – przy czym jedynie dla części pacjentek. Jest to zgodne z opinią Agencji odnośnie technologii alternatywnych. Uwaga nie wpływa na wnioskowanie. Tomasz Paszkowski Uwaga 1 W uwadze przedstawiono argumentację dotyczącą zasadności doboru komparatora w analizach wnioskodawcy. Ekspert zgadza się z opinią eksperta ankietowanego przez Agencję. Podkreśla się jednak, że leczenie chirurgiczne nie jest opcją dla wszystkich chorych. Jest to zgodne z opinią Agencji odnośnie technologii alternatywnych. Ekspert podkreśla konieczność rozszerzenia wachlarzu terapii o leczenie farmakologiczne. Uwaga nie wpływa na wnioskowanie. Małgorzata Wasilewska Gedeon Richter Polska Rafał Stojko Uwaga 1 W uwadze przedstawiono argumentację dotyczącą zasadności doboru komparatora w analizach wnioskodawcy. Wskazuje się na niezaspokojoną potrzebę pacjentek w kwestii dostępności do leczenia farmakologicznego. Uwaga nie wpływa na wnioskowanie. Alina Pulcer Uwaga 1 W uwadze przedstawiono charakterystykę populacji docelowej z perspektywy organizacji pacjenckiej. W uwadze wymienia się dolegliwości związane z obecnością mięśniaków macicy. Uwaga nie wpływa na wnioskowanie. Uwaga 2 W uwadze przedstawiono argumentację dotyczącą zasadności doboru komparatora w analizach wnioskodawcy. Wskazuje się, że aktualnie finansowane leczenie chirurgiczne jest skuteczne, ale z różnych przyczyn może być skierowane do wszystkich pacjentek, skąd wynika niezaspokojona potrzeba leczenia farmakologicznego. Uwaga nie wpływa na wnioskowanie. Anna Kupiecka Fundacja OnkoCafe Uwaga 1 W uwadze przedstawiono charakterystykę populacji docelowej z perspektywy organizacji pacjenckiej oraz argumentację dotyczącą zasadności doboru komparatora w analizach wnioskodawcy. Przedstawiciel Fundacji wskazuje, że aktualnie dostępna histerektomia jest najskuteczniejszą metodą leczenia mięśniaków macicy, ale nie jest opcją właściwą dla kobiet z przeciwwskazaniami do operacji lub z chęcią zachowania funkcji rozrodczych. Uwaga nie wpływa na wnioskowanie. Katarzyna Lisowska Fundacja Per Humanus Uwaga 1 W uwadze przedstawiono argumentację dotyczącą zasadności doboru komparatora w analizach wnioskodawcy. Przedstawiciel Fundacji podkreśla konieczność umożliwienia wyboru metody leczenia pacjentkom. Uwaga nie wpływa na wnioskowanie. Elżbieta Kozik Polskie Amazonki Ruch Społeczny o Pozostawiono bez rozpatrzenia ze względu na braki formalne (brak wymaganych podpisów)."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 39/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/039/AW/39_AW_OT.423.0.10.2023_Ryeqo_APD_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "ebd0888482c2eca944a0cbc6108157c2e2b9d31544d2f2e94f08a7e054fdcc3e",
+   "rozmiar": 8298345,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/039_AW_ebd08884_39_AW_OT.423.0.10.2023_Ryeqo_APD_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 39/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/039/AW/39_AW_OT.423.0.10.2023_Ryeqo_AK_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "51e9e3daa5386d245bbdd62a02aacab51ee70079e3915ecda0490606c13d5396",
+   "rozmiar": 9981393,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/039_AW_51e9e3da_39_AW_OT.423.0.10.2023_Ryeqo_AK_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 39/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/039/AW/39_AW_OT.423.0.10.2023_Ryeqo_AE_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "6f2786c68888c3afd1d597f2a112ef4aa6d3ee8f84f2c0cd8edf197beb642ead",
+   "rozmiar": 11121158,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/039_AW_6f2786c6_39_AW_OT.423.0.10.2023_Ryeqo_AE_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 39/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/039/AW/39_AW_OT.423.0.10.2023_Ryeqo_BIA_AR_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "d0689c9e2dac592d271281829242ce92bb05a2d62fba98ddcdf9974c1f53833f",
+   "rozmiar": 4107211,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/039_AW_d0689c9e_39_AW_OT.423.0.10.2023_Ryeqo_BIA_AR_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Aneks do zlecenia 39/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/039/AW/39_AW_OT.423.0.10.2023_Ryeqo_odp_minimalne_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "b431718d98d0444864158a27d896483708ded9ba9546dfbf8bc7beb33605ea75",
+   "rozmiar": 2677797,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/039_AW_b431718d_39_AW_OT.423.0.10.2023_Ryeqo_odp_minimalne_REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 39/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/039/AWA/39_AWA_OT.423.0.10.2023_Ryeqo_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "43fa4d836e201e24a40aebfba412e75d4a833380a5c352f93cde1316fa0fff28",
+   "rozmiar": 1185123,
+   "tekst": "teksty/aotmit/2023/039/AWA_43fa4d836e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/039_AWA_43fa4d83_39_AWA_OT.423.0.10.2023_Ryeqo_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 39/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/039/UW/039_UW_FORM_OT_423.0.10.2023_Ryeqo_BIP.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "95c98a90f3148a0a0a194ed5ae1974fd71338bd76bf6dd76c064ebece897594d",
+   "rozmiar": 31124,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/039_UW_95c98a90_039_UW_FORM_OT_423.0.10.2023_Ryeqo_BIP.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 77/2023 do zlecenia 039/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/039/SRP/U_27_197_10072023_s_77_Ryeqo_w%20ref_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "d695861e5f2917c734d004230a4b80bab63040546d9afab2bc31713b1f41bede",
+   "rozmiar": 262366,
+   "tekst": "teksty/aotmit/2023/039/SRP_d695861e5f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/039_SRP_d695861e_U_27_197_10072023_s_77_Ryeqo_w_20ref_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 78/2023 do zlecenia 39/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/039/REK/BP%20RP%2078_2023%20Ryeqo%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "91c390a374b505e429511500068be419e37edae9ddecaac80399e92b98f911b5",
+   "rozmiar": 440828,
+   "tekst": "teksty/aotmit/2023/039/REK_91c390a374.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/039_REK_91c390a3_BP_20RP_2078_2023_20Ryeqo_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "LP",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Ryeqo (relugoliks, estradiol i octan noretysteronu) w leczeniu umiarkowanych do ciężkich objawów mięśniaków macicy u dorosłych kobiet w wieku rozrodczym",
+ "awa_nr": "OT.423.0.10.2023",
+ "utworzono": "2023-05-15 11:53:27",
+ "poprawiono": "2023-07-24 16:48:40",
+ "data_wplyniecia": "2023-04-19",
+ "nr": "39/2023",
+ "lp": 39,
+ "rok": 2023,
+ "produkt_lista": "Ryeqo, Relugolixum Estradiolum Norethisterone acetate, Tabletki powlekane, 40 mg 1 mg 0,5 mg, 28, tabl., GTIN: 05997001370742",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

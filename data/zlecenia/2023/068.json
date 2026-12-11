@@ -1,0 +1,112 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8124-68-2023-zlc",
+ "pola": {
+  "produkt": "Phesgo, trastuzumabum pertuzumabum, roztwór do wstrzykiwań, 600 mg 1200 mg, 1, fiol. 15 ml, GTIN: 07613326036023; Phesgo, pertuzumabum trastuzumabum, roztwór do wstrzykiwań, 600 mg 600 mg, 1, fiol. 10 ml, GTIN: 07613326036191",
+  "wskazanie": "Leczenie chorych na raka piersi",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.550.2023.APY PLR.4500.551.2023.APY; 06.07.2023",
+  "dotyczy": "przygotowanie materiałów analitycznych, wydanie opinii Rady Przejrzystości",
+  "termin_uwag": "31.08.2023 r. BIP – 68/2023, analiza nr OT.423.1.32.2023 Phesgo (pertuzumab + trastuzumab) w ramach programu lekowego „Leczenie chorych na raka piersi (ICD-10 C50)” Elżbieta Kozik Polskie Amazonki Ruch Społeczny Uwagi ogólne przedstawiające argumenty za objęciem refundacją leku Phesgo. Brak uwag do treści AWA. Uwaga nie wpływa na wnioskowanie z AWA. Elżbieta Grabiec-Raczak Stowarzyszenie „Amazonki” Warszawa-Centrum Joanna Konarzewska-Król Fundacja Onkologiczna Nadzieja Agata Przywara Halina Krężelewska Dolnośląskie Stowarzyszenie Pielęgniarstwa Onkologicznego lek. Marcin Zygała Krystyna Wechmann prof. n. med. Tadeusz Pieńkowski dr hab. n. med. Wojciech Rogowski dr n. med. Mariusz Wesecki Anna Kupiecka Fundacja OnkoCafe – Razem lepiej Krzysztof Adamcewicz Roche Polska sp. z o.o. W uwaga 1 Wnioskodawca podaje aktualny adres. Uwaga nie wpływa na wnioskowanie z AWA. W uwaga 2 Wnioskodawca odnosi się do opinii Grzegorza Bartolika i możliwości pojawienia się leków generycznych dla leku Perjeta (pertuzumab). Wnioskodawca zwraca ponadto uwagę, że leki generyczne zostają objęte refundacją z kilkuletnim opóźnieniem względem wygaśnięcia wyłączności rynkowej. Uwaga nie wpływa na wnioskowanie z AWA. W uwaga 3 Wnioskodawca informuje o aktualnej ochronie patentowej dla leku Perjeta. Uwaga nie wpływa na wnioskowanie z AWA. W uwaga 4. Uwaga dotyczy braku danych dla istotnych klinicznie punktów końcowych w badaniach RCT. Ocena miar związanych z wpływem zastosowanego leczenia na życie chorych, takich jak przeżycie bez zdarzeń związanych z chorobą lub przeżycie bez wznowy, ma istotne znaczenie w ocenie leków onkologicznych stosowanych w okresie neoadjuwantowym. Uwaga nie wpływa na wnioskowanie z AWA. W uwaga 5-7 Uwagi wnioskodawcy stanowią odniesienie się do zastrzeżeń analityków Agencji dotyczących analizy wpływu na budżet. Wnioskodawca wskazuje na trudności w szacunkach populacji docelowej. Analitycy podtrzymują uwagę, że przy podejmowaniu próby prognozowania populacji w szczególności w niejednoznacznych sytuacjach do jakiej należy problem decyzyjny analiz dla produktu Phesgo należy dołożyć większych starań w pozyskanie wiarygodnych informacji oraz ich weryfikację z gremium eksperckim. Jednocześnie należy zwrócić uwagę na dane przedstawione w rozdziale 3.3, obrazujące realną sytuację. Uwagi nie wpływają na wnioskowanie z AWA W uwaga 8 Wnioskodawca podaje aktualną informację o refundacji w innych krajach UE/EFTA. Uwaga nie wpływa na wnioskowanie z AWA"
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 68/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/068/AW/Phesgo%20APD%20v_1.01%20(2023)%20(wersja%20czarna)_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "9e4529f506b7c1ff9c760156516c3ddc265512d99ec96e733a714608341d4abf",
+   "rozmiar": 1510487,
+   "tekst": "teksty/aotmit/2023/068/AW_9e4529f506.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/068_AW_9e4529f5_Phesgo_20APD_20v_1.01_20_2023_20_wersja_20czarna__REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 68/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/068/AW/Phesgo%20AKL%20v_1.01%20(2023)%20(wersja%20czarna)_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "21405af9141b714b7bb5addbf3f95a62e9295d9c3f2a15256542bbc448cd87e2",
+   "rozmiar": 2722329,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/068_AW_21405af9_Phesgo_20AKL_20v_1.01_20_2023_20_wersja_20czarna__REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 68/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/068/AW/Phesgo%20AE%20v_1.01%20(2023)%20(wersja%20czarna)_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "1c12fc89940a0f8f14911cf8ac1d2dc96061020fbb0c99c011a2f4ceb77b0888",
+   "rozmiar": 1370876,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/068_AW_1c12fc89_Phesgo_20AE_20v_1.01_20_2023_20_wersja_20czarna__REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 68/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/068/AW/Phesgo%20BIA%20v_1.01%20(2023)%20(wersja%20czarna)_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "7c8c2136db09619c12abe381a1e98f3cbc7d582763b53dd86bfbab8d5fbbd83d",
+   "rozmiar": 1589820,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/068_AW_7c8c2136_Phesgo_20BIA_20v_1.01_20_2023_20_wersja_20czarna__REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 68/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/068/AWA/2023%2008%2023%20OT%20AWA%20Phesgo%20MZ%204666%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "d55e6f7099f50b8a0c10fac04af96f99869f2c3962b1e2e0dbfeee1491d75edc",
+   "rozmiar": 1111290,
+   "tekst": "teksty/aotmit/2023/068/AWA_d55e6f7099.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/068_AWA_d55e6f70_2023_2008_2023_20OT_20AWA_20Phesgo_20MZ_204666_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 68/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/068/UW/68_UW_FORM_OT.423.1.32.2023_Phesgo.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "c1f31e2dacd78ea54937831975a01636f34c6760931d078a85faa0e7c304fb22",
+   "rozmiar": 39791,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/068_UW_c1f31e2d_68_UW_FORM_OT.423.1.32.2023_Phesgo.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 97/2023 do zlecenia 68/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/068/SRP/U_35_248_04092023_s_97_Phesgo_trastuzumabum%20+%20pertuzumabum_w%20ref.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "de3c65e1a0ff34d96901d4a2b1cd0c4fe94d3ac897a640e47e11bc0ecb9ad7c2",
+   "rozmiar": 267018,
+   "tekst": "teksty/aotmit/2023/068/SRP_de3c65e1a0.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/068_SRP_de3c65e1_U_35_248_04092023_s_97_Phesgo_trastuzumabum_20_20pertuzumabum_w_20ref.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 98/2023 do zlecenia 68/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/068/REK/2023%2009%2008%20RP%2098_2023%20Phesgo%20egz%20do%20publikacji%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "cc6d395ac115c78fa8d6af42f43528ba97ce11ceedbb825f2ace6b8cb84aefd5",
+   "rozmiar": 416169,
+   "tekst": "teksty/aotmit/2023/068/REK_cc6d395ac1.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/068_REK_cc6d395a_2023_2009_2008_20RP_2098_2023_20Phesgo_20egz_20do_20publikacji_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Elżbieta Kozik Polskie Amazonki Ruch Społeczny",
+  "Elżbieta Grabiec-Raczak Stowarzyszenie „Amazonki” Warszawa-Centrum",
+  "Joanna Konarzewska-Król Fundacja Onkologiczna Nadzieja",
+  "Agata Przywara Halina Krężelewska Dolnośląskie Stowarzyszenie Pielęgniarstwa Onkologicznego",
+  "lek. Marcin Zygała",
+  "Krystyna Wechmann",
+  "prof. n. med. Tadeusz Pieńkowski",
+  "dr hab. n. med. Wojciech Rogowski",
+  "dr n. med. Mariusz Wesecki",
+  "Anna Kupiecka Fundacja OnkoCafe – Razem lepiej",
+  "Krzysztof Adamcewicz Roche Polska sp. z o.o."
+ ],
+ "awa_tytul": "Phesgo (pertuzumab + trastuzumab) w ramach programu lekowego „Leczenie chorych na raka piersi (ICD-10 C50)”",
+ "awa_nr": "BIP – 68/2023, analiza nr OT.423.1.32.2023",
+ "utworzono": "2023-07-21 15:25:28",
+ "poprawiono": "2023-10-03 14:29:59",
+ "data_wplyniecia": "2023-07-06",
+ "nr": "68/2023",
+ "lp": 68,
+ "rok": 2023,
+ "produkt_lista": "Phesgo, trastuzumabum pertuzumabum, roztwór do wstrzykiwań, 600 mg 1200 mg, 1, fiol. 15 ml, GTIN: 07613326036023; Phesgo, pertuzumabum trastuzumabum, roztwór do wstrzykiwań, 600 mg 600 mg, 1, fiol. 10 ml, GTIN: 07613326036191",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

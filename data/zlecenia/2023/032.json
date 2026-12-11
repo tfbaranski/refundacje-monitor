@@ -1,0 +1,124 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8044-32-2023-zlc",
+ "pola": {
+  "produkt": "Polivy, Polatuzumabum vedotinum, Proszek do sporządzania koncentratu roztworu do infuzji, 140 mg, 1, fiol. proszku, GTIN: 07613326024143,Polivy, Polatuzumabum vedotinum, Proszek do sporządzania koncentratu roztworu do infuzji, 30 mg, 1, fiol., kod GTIN: 07613326029353",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2424.2022.20.PRU, PLR.4500.2425.2022.17.PRU; 07.04.2023",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej AOTMiT; stanowiska Rady Przejrzystości; rekomendacji Prezesa Agencji",
+  "termin_uwag": "30.06.2023r. BIP – 32/2023 analiza OT.423.1.14.2023 Wniosek o objęcie refundacją produktu leczniczego: Polivy (polatuzumab wedotyny) w ramach programu lekowego: „Leczenie chorych na chłoniaki B-komórkowe (ICD-10: C82, C83, C85)” Prof. dr hab. Tomasz Wróbel Kierownik Katedry i Kliniki Hematologii, Nowotworów Krwi i Transplantacji Szpiku UM we Wrocławiu Rozdział 4, str. 36. Rozdział 11, str. 88. W uwadze podkreślono, że brak jest innych komparatorów poza schematem R-CHOP. Uwaga nie wpływa na wnioskowanie Rozdział 11, str. 88. W uwadze podkreślono, że brak jest innych komparatorów poza schematem R-CHOP. Uwaga nie wpływa na wnioskowanie. Elżbieta Kozik, Prezes Zarządu Polskie Amazonki Ruch Społeczny PARS W uwadze podkreślono, że polatuzumab + R-CHP wykazał przewagę kliniczną nad dotychczasową terapią i pozwala na znaczące zmniejszenie ryzyka progresji choroby, nawrotu lub zgonu w porównaniu do przyjętego schematu R-CHOP u wcześniej nieleczonych chorych z DLBCL. Jest też odpowiedzią na niezaspokojone w tym obszarze terapeutycznym potrzeby pacjentów w Polsce. Uwaga nie wpływa na wnioskowanie. Anna Kupiecka, Prezes Fundacji OnkoCafe – Razem Lepiej W uwadze podkreślono potrzebę wprowadzenia Polivy do refundacji. Uwaga nie wpływa na wnioskowanie. Maria Szuba, Przewodnicząca Zarządu Stowarzyszenia Przyjaciół Chorych na Chłoniaki „Przebiśnieg” W uwadze podkreślono, że Polivy jest odpowiedzią na niezaspokojone potrzeby medyczne chorych zchłoniakiem rozlanym z dużych komórek B. Uwaga nie wpływa na wnioskowanie. Krzysztof Adamcewicz, Roche Polska Sp. z o.o Rozdział 3.6., str. 31 oraz Tabela 44., s. 67. Uwaga odnosi się do komentarza analityków dot. braku spójności pomiędzy analizami w zakresie obranego komparatora. Podkreślono, że głównym komparatorem, spójnym dla trzech analiz (AKL, AE i AWB) jest schemat R-CHOP, a stosowanie pozostałych opcji jest ograniczone do szczególnych populacji. Wybór komparatora dokonany przez wnioskodawcę pokrywa się z opiniami ekspertów ankietowanych przez Agencję, pozostałe opcje terapeutyczne stosowane w tym wskazaniu powinny zostać uznane jako komparatory dodatkowe. Uwaga nie wpływa na wnioskowanie. Rozdział 5.3.1., s. 68-69. Uwaga odnosi się do komentarza analityków odnośnie do w analizie ekonomicznej. Wnioskodawca wyjaśnił Uwaga nie wpływa na wnioskowanie. Rozdział 5.3.1., s. 70. Uwaga odnosi się do komentarza analityków odnośnie do przyjętego w AE założenia, Wnioskodawca przywołał opublikowane doniesienia dotyczące DLBC i podkreślił, że chorzy, którzy nie progresują przez dwa lata od rozpoczęcia terapii, wykazują porównywalne przeżycie obserwowane w populacji generalnej. Uwaga nie wpływa na wnioskowanie. Rozdział 5.3.1., s. 70. Uwaga odnosi się do komentarza analityków dot. przyjęcia w AE założenia, że . Wnioskodawca podkreśla, że przyjęcie określonego czasu, po którym chorych można uznać za wyleczonych jest standardem w analizach modelujących leczenie chorób onkologicznych i hematologicznych. Uwaga nie wpływa na wnioskowanie. Rozdział 5.3.2., s. 71. miało na celu m.in. urealnienie faktycznego zużycia leku. Analitycy Uwaga nie wpływa na wnioskowanie. Tabela 50., s. 77-78. Uwaga odnosi się do komentarza analityków dot. Komentarz Wnioskodawcy stanowi powtórzenie informacji przedstawionych w analizie wpływu na budżet oraz AWA dot. Uwaga nie wpływa na wnioskowanie."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 32/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/032/AW/32%20AW%20OT.423.1.14.2023%20Polivy%20APD_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "3d67529cbcb7bdc269be2731c862b8cc9fa126019198f69367afe5e098bd630a",
+   "rozmiar": 970480,
+   "tekst": "teksty/aotmit/2023/032/AW_3d67529cbc.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/032_AW_3d67529c_32_20AW_20OT.423.1.14.2023_20Polivy_20APD_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 32/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/032/AW/32%20AW%20OT.423.1.14.2023%20Polivy%20AKL_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "a1d1b64e526db12f7d4112cd4335345461856e60994d8ece95dc6edae559b17c",
+   "rozmiar": 3050910,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/032_AW_a1d1b64e_32_20AW_20OT.423.1.14.2023_20Polivy_20AKL_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 32/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/032/AW/32%20AW%20OT.423.1.14.2023%20Polivy%20AE_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "04d65ba026740bd703dafb68b22aced9484703ddf3cc52038eb900a8d6966d11",
+   "rozmiar": 1383433,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/032_AW_04d65ba0_32_20AW_20OT.423.1.14.2023_20Polivy_20AE_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 32/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/032/AW/32%20AW%20OT.423.1.14.2023%20Polivy%20BIA_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "df0a7600080fd55d07848a439f198341161f1e124f448fce74f037b6b8fa99d6",
+   "rozmiar": 870308,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/032_AW_df0a7600_32_20AW_20OT.423.1.14.2023_20Polivy_20BIA_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 32/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/032/AW/32%20AW%20OT.423.1.14.2023%20Polivy%20AR_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "d0209057a804f2c0c984ec53a4069008c2c6e72c0ad55b51e536f05232800506",
+   "rozmiar": 265129,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/032_AW_d0209057_32_20AW_20OT.423.1.14.2023_20Polivy_20AR_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 32/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/032/AW/32%20AW%20OT.423.1.14.2023%20Polivy%20Uzupelnienia_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "9781eb5e89ec8537c3bed289a6d8f600fb671bf7d833a0bb3e65d487636d9095",
+   "rozmiar": 347817,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/032_AW_9781eb5e_32_20AW_20OT.423.1.14.2023_20Polivy_20Uzupelnienia_REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 32/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/032/AWA/32_AWA_OT.423.1.14.2023_Polivy_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "4535e98946adce0f4a3dff4a6f04bd171f6ba54d16b3041f7f895a74a9e9e1db",
+   "rozmiar": 1475782,
+   "tekst": "teksty/aotmit/2023/032/AWA_4535e98946.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/032_AWA_4535e989_32_AWA_OT.423.1.14.2023_Polivy_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 32/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/032/UW/32_UW_FORM_OT.4231.14.2023_Polivy.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "329b3904cf849402a48534e2b017206cbe8379f475f136551b8d53a5d5acaa40",
+   "rozmiar": 41529,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/032_UW_329b3904_32_UW_FORM_OT.4231.14.2023_Polivy.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 72/2023 do zlecenia 32/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/032/SRP/U_26_188_03072023_s_72_Polivy_polatuzumabum%20vedotinum_w%20ref_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "b32d7f814132afb20883473c23931a653305357de533ae9c66f1ff9b98fe0ac2",
+   "rozmiar": 263060,
+   "tekst": "teksty/aotmit/2023/032/SRP_b32d7f8141.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/032_SRP_b32d7f81_U_26_188_03072023_s_72_Polivy_polatuzumabum_20vedotinum_w_20ref_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 73/2023 do zlecenia 32/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/032/REK/2023_07_03%20BP%20RP%2073_2023%20Polivy%20publikacja%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "c6f3b61f0e54dade2844b9ace4dc4cd076b59e12e26dcd57a23b39357b1b1090",
+   "rozmiar": 506645,
+   "tekst": "teksty/aotmit/2023/032/REK_c6f3b61f0e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/032_REK_c6f3b61f_2023_07_03_20BP_20RP_2073_2023_20Polivy_20publikacja_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Prof. dr hab. Tomasz Wróbel Kierownik Katedry i Kliniki Hematologii, Nowotworów Krwi i Transplantacji Szpiku UM we Wrocławiu",
+  "Elżbieta Kozik, Prezes Zarządu Polskie Amazonki Ruch Społeczny PARS",
+  "Anna Kupiecka, Prezes Fundacji OnkoCafe – Razem Lepiej",
+  "Maria Szuba, Przewodnicząca Zarządu Stowarzyszenia Przyjaciół Chorych na Chłoniaki „Przebiśnieg”",
+  "Krzysztof Adamcewicz, Roche Polska Sp. z o.o"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego: Polivy (polatuzumab wedotyny) w ramach programu lekowego: „Leczenie chorych na chłoniaki B-komórkowe (ICD-10: C82, C83, C85)”",
+ "awa_nr": "BIP – 32/2023 analiza OT.423.1.14.2023",
+ "utworzono": "2023-04-14 10:26:38",
+ "poprawiono": "2023-07-13 13:47:11",
+ "data_wplyniecia": "2023-04-07",
+ "nr": "32/2023",
+ "lp": 32,
+ "rok": 2023,
+ "produkt_lista": "Polivy, Polatuzumabum vedotinum, Proszek do sporządzania koncentratu roztworu do infuzji, 140 mg, 1, fiol. proszku, GTIN: 07613326024143,Polivy, Polatuzumabum vedotinum, Proszek do sporządzania koncentratu roztworu do infuzji, 30 mg, 1, fiol., kod GTIN: 07613326029353",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

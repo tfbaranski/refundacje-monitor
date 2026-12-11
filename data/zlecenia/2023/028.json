@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8035-28-2023-zlc",
+ "pola": {
+  "produkt": "Elvanse, Lisdexamfetamini dimesilas, kapsułki twarde 30 mg",
+  "wskazanie": "zaburzenie aktywności i uwagi",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.555.2023.1.KSz; 22.03.2023",
+  "dotyczy": "zbadanie zasadności wydawania zgody na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 70/2023 do zlecenia 28/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/028/SRP/U_25_186_26062023_s_70_Elvanse_dimezylan%20lisdeksamfetamin_31h_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "cd04b0431b194b904896acab6a43d7bdc1795054634eca995e18de490160e07f",
+   "rozmiar": 268163,
+   "tekst": "teksty/aotmit/2023/028/SRP_cd04b0431b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/028_SRP_cd04b043_U_25_186_26062023_s_70_Elvanse_dimezylan_20lisdeksamfetamin_31h_zacz.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "RPT do zlecenia 51/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/028/RPT/OT.4211.6.2023_Elvanse_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "9a930c007730d028614000b07d38999e73b8e567d7dacae4612768795cb631f0",
+   "rozmiar": 823649,
+   "tekst": "teksty/aotmit/2023/028/RPT_9a930c0077.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/028_RPT_9a930c00_OT.4211.6.2023_Elvanse_BIP.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 69/2023 do zlecenia 28/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/028/REK/69_2023%20Elvanse%20egz%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "db38febec8ffd283f0a5f9fbf144be7013a838d4104bdfa76a632ef1cff53392",
+   "rozmiar": 502939,
+   "tekst": "teksty/aotmit/2023/028/REK_db38febec8.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/028_REK_db38febe_69_2023_20Elvanse_20egz_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-04-06 15:37:48",
+ "poprawiono": "2024-09-03 16:15:45",
+ "data_wplyniecia": "2023-03-22",
+ "nr": "28/2023",
+ "lp": 28,
+ "rok": 2023,
+ "produkt_lista": "Elvanse, Lisdexamfetamini dimesilas, kapsułki twarde 30 mg",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

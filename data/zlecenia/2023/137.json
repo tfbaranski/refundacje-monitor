@@ -1,0 +1,131 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8269-137-2023-zlc",
+ "pola": {
+  "produkt": "Lunsumio, Mosunetuzumabum, Koncentrat do sporządzania roztworu do infuzji, 30 mg, 1, fiol. 30 ml, kod GTIN: 07613326061087, Lunsumio, Mosunetuzumabum, Koncentrat do sporządzania roztworu do infuzji, 1 mg, 1, fiol. 1 ml, kod GTIN: 07613326061001",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1711.2023.15.PRU PLR.4500.1712.2023.15.PRU; 08.12.2023",
+  "dotyczy": "Przygotowanie analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji.",
+  "termin_uwag": "15.02.2024r. OT.423.1.47.2023 Wniosek o objęcie refundacją leku Lunsumio (mosunetuzumab) w ramach programu lekowego B.12.FM. Leczenie chorych na chłoniaki B-komórkowe (ICD-10: C82, C83, C85) 1. Krzysztof Adamcewicz Uwaga 1 W uwadze wskazano w których krajach UE i EFTA produkty Lunsumio objęte są refundacją Uwaga nie wpływa na wnioskowanie. Uwaga 2 Uwaga zasadna. Zgodnie z Charakterystyką Produktu Leczniczego produkty Lunsumio przeznaczone są wyłącznie do podaży dożylnej. Uwaga 3 W uwadze przedstawiono dodatkową argumentację dotyczącą technologii alternatywnych oraz uzasadnienie przyjętego przez wnioskodawcę podejścia. Uwaga nie wpływa na wnioskowanie. Uwaga 4 W uwadze przedstawiono wynik oceny produktów Lunsumio przeprowadzony przez Agencję AIFA. Uwaga nie wpływa na wnioskowanie. Uwaga 5 W uwadze odniesiono się do ograniczeń związanych z oszacowaniami wielkości populacji wskazanych przez Agencję. Uwaga nie wpływa na wnioskowanie. 2. Tomasz Wróbel Uwaga 1 W uwadze przedstawiono krótkie podsumowanie skuteczności mosunetuzumabu oraz metodyki badania rejestracyjnego oraz zwrócono uwagę na niezaspokojoną potrzebę kliniczną w populacji docelowej. Uwaga nie wpływa na wnioskowanie."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 137/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/137/AW/137_AW_OT.423.1.47.2023_Lunsumio_APD_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "25a0b6025cd77261ab4bd679cab99b4e2a1616e45048259e7f44f816c5671130",
+   "rozmiar": 1562444,
+   "tekst": "teksty/aotmit/2023/137/AW_25a0b6025c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/137_AW_25a0b602_137_AW_OT.423.1.47.2023_Lunsumio_APD_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 137/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/137/AW/137_AW_OT.423.1.47.2023_Lunsumio_AKL_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "1c1dd8f67f64c8b3902174c787522d03b6594dcf78b2d40fba63c37bc406ee7c",
+   "rozmiar": 1278124,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/137_AW_1c1dd8f6_137_AW_OT.423.1.47.2023_Lunsumio_AKL_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 137/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/137/AW/137_AW_OT.423.1.47.2023_Lunsumio_AE_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "b6964994841707fca7471efe83a2fd4bb03b03cc88fe05cfe56f3f61b3e8ca8b",
+   "rozmiar": 1412127,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/137_AW_b6964994_137_AW_OT.423.1.47.2023_Lunsumio_AE_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 137/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/137/AW/137_AW_OT.423.1.47.2023_Lunsumio_BIA_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "60c017d92f66912765923cc028783b3ac9169e1d03234bfbff9dd76f1481af97",
+   "rozmiar": 1256908,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/137_AW_60c017d9_137_AW_OT.423.1.47.2023_Lunsumio_BIA_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 137/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/137/AW/137_AW_OT.423.1.47.2023_Lunsumio_AR_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "888131b6035ddd53690329a5d572de72f7094cb5869e93f945cc618f590f40b1",
+   "rozmiar": 371938,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/137_AW_888131b6_137_AW_OT.423.1.47.2023_Lunsumio_AR_REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 137/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/137/AWA/137_AWA_OT.423.1.47.2023_Lunsumio_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "71edd93b6df56ae359713d40990fdc1474cf014b60a5c43ea3d6cec942582418",
+   "rozmiar": 1001051,
+   "tekst": "teksty/aotmit/2023/137/AWA_71edd93b6d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/137_AWA_71edd93b_137_AWA_OT.423.1.47.2023_Lunsumio_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 137/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/137/UW/137_UW_FORM_OT.423.1.47.2023_Lunsumio.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "91409a9075fa2f2e9ea061424fe4268d0c2e044e5480bc2dacb7c18e22ec56f7",
+   "rozmiar": 60426,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/137_UW_91409a90_137_UW_FORM_OT.423.1.47.2023_Lunsumio.docx"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "137_UW_1_Adamcewicz.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/137/UW/137_UW_1_Adamcewicz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "f5f2c78b5f033be6a2e5f585de81ed94c0f3071a3f2d7d053c0aac57fe8516d0",
+   "rozmiar": 229904,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/137_UW_f5f2c78b_137_UW_1_Adamcewicz.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "137_UW_2_Wrobel.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/137/UW/137_UW_2_Wrobel.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "1faa66d276a85891b2920b6ed7af96fa5a948e5fade2c749ff82f4a51a667708",
+   "rozmiar": 433243,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/137_UW_1faa66d2_137_UW_2_Wrobel.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 13/2024 do zlecenia 137/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/137/SRP/U_401_8_34_19022024_s_13_Lunsumio_mosunetuzumabum_w_ref_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "964e582d9047024a5011d78c402e3be73a318687660fd9001f64d7d7509f25ed",
+   "rozmiar": 265090,
+   "tekst": "teksty/aotmit/2023/137/SRP_964e582d90.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/137_SRP_964e582d_U_401_8_34_19022024_s_13_Lunsumio_mosunetuzumabum_w_ref_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 14/2024 do zlecenia 137/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/137/REK/2024%2002%2022%20BP%20RP%2014_2024%20Lunsumio_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "84ef2fb5b4e6d3c5b357db86b7e5f391a4d86a3e6ca5b5d3d49fb642b3e7352d",
+   "rozmiar": 426034,
+   "tekst": "teksty/aotmit/2023/137/REK_84ef2fb5b4.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/137_REK_84ef2fb5_2024_2002_2022_20BP_20RP_2014_2024_20Lunsumio_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Lp.",
+  "1.",
+  "2."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Lunsumio (mosunetuzumab) w ramach programu lekowego B.12.FM. Leczenie chorych na chłoniaki B-komórkowe (ICD-10: C82, C83, C85)",
+ "awa_nr": "OT.423.1.47.2023",
+ "utworzono": "2023-12-14 10:07:15",
+ "poprawiono": "2024-02-27 16:26:24",
+ "data_wplyniecia": "2023-12-08",
+ "nr": "137/2023",
+ "lp": 137,
+ "rok": 2023,
+ "produkt_lista": "Lunsumio, Mosunetuzumabum, Koncentrat do sporządzania roztworu do infuzji, 30 mg, 1, fiol. 30 ml, kod GTIN: 07613326061087, Lunsumio, Mosunetuzumabum, Koncentrat do sporządzania roztworu do infuzji, 1 mg, 1, fiol. 1 ml, kod GTIN: 07613326061001",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

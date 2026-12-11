@@ -1,0 +1,31 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8210-106-2023-zlc",
+ "pola": {
+  "produkt": "przygotowanie rekomendacji odnośnie do wprowadzenia, rekomendowanych przez Zespół ds. wdrażania opieki koordynowanej w podstawowej opieki zdrowotnej (POZ) do świadczeń gwarantowanych, związanych z realizacją świadczeń lekarza POZ, finansowanych z budżetu powierzonego poniższych badań diagnostycznych: IgE całkowite, IgE specyficzne, Świadczeń opieki koordynowanej z zakresu diagnostyka i leczenie przewlekłej choroby nerek w podstawowej opiece zdrowotnej",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "DLG.740.61.2023.TK; 02.08.2023"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/106/RPT/106%202023%20RAPORT%20budzet%20powierzony%20IgE%20PChN_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "2c4ab55931e35d73dfe88054e404fff7533ebbd2e8e6074b1369e9cf3fe1bba5",
+   "rozmiar": 1355013,
+   "tekst": "teksty/aotmit/2023/106/RPT_2c4ab55931.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/106_RPT_2c4ab559_106_202023_20RAPORT_20budzet_20powierzony_20IgE_20PChN_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-09-20 11:21:20",
+ "poprawiono": "2024-09-02 16:52:26",
+ "data_wplyniecia": "2023-08-02",
+ "nr": "106/2023",
+ "lp": 106,
+ "rok": 2023,
+ "produkt_lista": "przygotowanie rekomendacji odnośnie do wprowadzenia, rekomendowanych przez Zespół ds. wdrażania opieki koordynowanej w podstawowej opieki zdrowotnej (POZ) do świadczeń gwarantowanych, związanych z realizacją świadczeń lekarza POZ, finansowanych z budżetu powierzonego poniższych badań diagnostycznych: IgE całkowite, IgE specyficzne, Świadczeń opieki koordynowanej z zakresu diagnostyka i leczenie przewlekłej choroby nerek w podstawowej opiece zdrowotnej",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

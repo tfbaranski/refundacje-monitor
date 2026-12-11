@@ -1,0 +1,310 @@
+
+Nubeqa (darolutamid) w leczeniu dorosłych pacjentów z hormonowrażliwym nowotworem gruczołu krokowego z przerzutami 
+ HTA Consulting 2024 (www.hta.pl) Strona 2 
+HTA Consulting  
+ul. Starowiślna 17/3 
+31-038 Kraków 
+Tel.: +48 (0) 12 421-88-32; 
+www.hta.pl 
+ 
+Projekt zakończono:  26.09.2023 
+W dniu 11 stycznia 2024 roku analiza została uzupełniona zgodnie z pismem 
+nr OT.423.1.46.2023.11.PG dotyczącym minimalnych wymagań, jakie muszą 
+spełniać analizy dołączone do wniosku refundacyjnego 
+ 
+ 
+ 
+ 
+Kierownicy projektu:   
+Autorzy: 
+  nadzorowanie prac, opis problemu zdrowotnego, analiza wytycznych, 
+uzasadnienie wyboru komparatorów, formułowanie treści analizy 
+  opis problemu zdrowotnego, opis statusu refundacyjnego, definiowanie 
+problemu decyzyjnego, opis charakterystyk interwencji i komparatorów 
+  opis problemu zdrowotnego, analiza wytycznych, opis statusu 
+refundacyjnego i rekomendacji finansowych, uzasadnienie wyboru 
+komparatorów, definiowanie problemu decyzyjnego, opis charakterystyk 
+interwencji i komparatorów 
+ 
+ 
+Zgodnie z procedurami firmy HTA Consulting analizę poddano wewnętrznej kontroli jakości 
+w następujących obszarach: 
+ 
+Kontrola merytoryczna:     
+ 
+ 
+Powielanie tego dokumentu w całości, w częściach, jak również wykorzystywanie całości tekstu lub 
+jego fragmentów wymaga zgody właściciela praw majątkowych oraz podania źródła. 
+ 
+ 
+Analiza została sfinansowana i przeprowadzona na zlecenie: 
+Nazwa firmy 
+Bayer Sp. z.o.o. 
+Al. Jerozolimskie 158, 02-326 Warszawa 
+ 
+Zamawiającego reprezentował: 
+  
+Nubeqa (darolutamid) w leczeniu dorosłych pacjentów z hormonowrażliwym nowotworem gruczołu krokowego z przerzutami 
+ HTA Consulting 2024 (www.hta.pl) Strona 3 
+Spis treści 
+1. WSTĘP ............................................................................................................................. 9 
+1.1. Cel analizy problemu decyzyjnego ........................................................................................................ 9 
+1.2. Uzasadnienie celu analizy ..................................................................................................................... 9 
+2. PROBLEM ZDROWOTNY ................................................................................................. 10 
+2.1. Definicja ................................................................................................................................................10 
+2.2. Epidemiologia .......................................................................................................................................11 
+2.3. Etiopatogeneza .....................................................................................................................................13 
+2.3.1. Nowotwór pierwotny ................................................................................................................ 13 
+2.3.2. Przejście w stan przerzutowy i/lub nawrót choroby ................................................................. 14 
+2.4. Rozpoznanie.........................................................................................................................................14 
+2.5. Klasyfikacja i ocena zaawansowania ....................................................................................................15 
+2.6. Stany kliniczne raka gruczołu krokowego .............................................................................................18 
+2.7. Obraz kliniczny .....................................................................................................................................18 
+2.8. Rokowanie i przebieg naturalny............................................................................................................19 
+2.9. Leczenie ...............................................................................................................................................20 
+3. WYTYCZNE POSTĘPOWANIA TERAPEUTYCZNEGO ........................................................ 22 
+4. FINANSOWANIE POSZCZEGÓLNYCH OPCJI TERAPEUTYCZNYCH .................................. 34 
+5. REKOMENDACJE FINANSOWE ....................................................................................... 39 
+6. DEFINIOWANIE PROBLEMU DECYZYJNEGO ................................................................... 41 
+6.1. Populacja ..............................................................................................................................................41 
+6.2. Interwencja ...........................................................................................................................................41 
+6.3. Komparatory .........................................................................................................................................41 
+6.4. Punkty końcowe ...................................................................................................................................43 
+6.5. Metodyka ..............................................................................................................................................44 
+7. CHARAKTERYSTYKA INTERWENCJI I KOMPARATORÓW ............................................... 45 
+7.1. Darolutamid ..........................................................................................................................................45 
+7.2. Octan abirateronu / abirateron ..............................................................................................................47 
+7.3. Docetaksel ............................................................................................................................................50 
+7.4. Enzalutamid ..........................................................................................................................................52 
+7.5. ADT ......................................................................................................................................................55 
+7.6. BSC ......................................................................................................................................................58 
+8. BIBLIOGRAFIA ............................................................................................................... 62 
+Nubeqa (darolutamid) w leczeniu dorosłych pacjentów z hormonowrażliwym nowotworem gruczołu krokowego z przerzutami 
+ HTA Consulting 2024 (www.hta.pl) Strona 4 
+9. SPIS TABEL I RYSUNKÓW .............................................................................................. 66 
+ANEKS A. ............................................................................................................................. 67 
+A.1. Projekt programu lekowego ..................................................................................................................67 
+A.2. NCCN – kategorie poszczególnych bloków i ich definicje ....................................................................78 
+Nubeqa (darolutamid) w leczeniu dorosłych pacjentów z hormonowrażliwym nowotworem gruczołu krokowego z przerzutami 
+ HTA Consulting 2024 (www.hta.pl) Strona 5 
+Indeks skrótów 
+ABI Octan abirateronu 
+ADT Terapia deprywacji androgenów 
+(Androgen-Deprivation Therapy) 
+ALP Fosfataza alkaliczna 
+(Alkaline phosphatase) 
+ALT Aminotransferaza alaninowa 
+(Alanine transaminase) 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+APA Apalutamid 
+APCCC Konsensus w sprawie postępowania w zaawansowanym raku gruczołu krokowego  
+(Advanced Prostate Cancer Consensus Conference) 
+ASCO Amerykańskie Towarzystwo Onkologii Klinicznej 
+(American Society of Clinical Oncology) 
+ASR Współczynnik standaryzowany według wieku 
+(Age-standardized rate) 
+AST Aminotransferaza asparaginianowa 
+(Aspartate transaminase) 
+AUA Amerykańskie Towarzystwo Urologiczne 
+(American Urological Association) 
+BID Dwa razy dziennie 
+(łac. Bis in die) 
+BSC Najlepsza terapia wspomagająca 
+(Best supportive care) 
+CADTH Kanadyjska agencja HTA 
+(Canadian Agency for Drugs and Technologies in Health) 
+ChPL Charakterystyka produktu leczniczego 
+CI Przedział ufności 
+(Confidence Interval) 
+CRPC Oporny na kastrację rak gruczołu krokowego 
+(Castration-Resistant Prostate Cancer) 
+Nubeqa (darolutamid) w leczeniu dorosłych pacjentów z hormonowrażliwym nowotworem gruczołu krokowego z przerzutami 
+ HTA Consulting 2024 (www.hta.pl) Strona 6 
+CTH Chemioterapia 
+CUA-CUOG Kanadyjskie Towarzystwo Urologiczne, Kanadyjska Grupa ds. Onkologii Urologicznej 
+(Canadian Urological Association-Canadian Urologic Oncology Group) 
+DAR Darolutamid 
+DOC Docetaksel 
+EANM Europejskie Stowarzyszenie Medycyny Nuklearnej 
+(European Association of Nuclear Medicine) 
+EAU Europejskie Stowarzyszenie Urologii 
+(European Association of Urology) 
+EBRT Radioterapia przy użyciu wiązki zewnętrznej 
+(External beam radiation therapy) 
+EMA Europejska Agencja Leków 
+(European Agency for the Evaluation of Medicinal Products) 
+ENZ Enzalutamid 
+ESMO Europejskie Towarzystwo Onkologii Medycznej 
+(European Society for Medical Oncology) 
+ESMO-MCBS Skala do oceny korzyści klinicznych 
+(European Society for Medical Oncology-Magnitude of Clinical Benefit Scale) 
+ESTRO Europejskie Towarzystwo Radioterapii i Onkologii 
+(European Society for Radiotherapy & Oncology) 
+ESUR - ISUP Europejskie Towarzystwo Radiologii Urogenitalnej – Międzynarodowe Towarzystwo 
+Patologii Urologicznej 
+(European Society of Urogenital Radiology - International Society of Urological Pathology) 
+FDA Amerykańska Agencja ds. Żywności i Leków 
+(Food and Drug Administration) 
+FU Zaplanowany w ramach badania klinicznego okres obserwacji pacjentów 
+(Follow-up) 
+GnRH Hormon uwalniający hormon gonadotropiny 
+(Gonadotropin-Releasing Hormone) 
+HAS Francuska agencja HTA 
+(Haute Autorité de Santé) 
+IQWiG Niemiecka agencja HTA 
+(Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen) 
+KRN Krajowy Rejestr Nowotworów 
+Nubeqa (darolutamid) w leczeniu dorosłych pacjentów z hormonowrażliwym nowotworem gruczołu krokowego z przerzutami 
+ HTA Consulting 2024 (www.hta.pl) Strona 7 
+LHRH Hormon uwalniający hormon luteinizujący (Luteinizing Hormone-Releasing Hormone) 
+mCRPC Oporny na kastrację rak gruczołu krokowego z przerzutami 
+(Metastatic castrate resistant prostate cancer) 
+mHSPC Hormonowrażliwy rak gruczołu krokowego z przerzutami 
+(Metastatic hormone-sensitive prostate cancer) 
+NCCN Amerykańskie Stowarzyszenie Onkologiczne 
+(National Comprehensive Cancer Network) 
+nmCRPC Oporny na kastrację rak gruczołu krokowego bez przerzutów 
+(Non-metastatic castrate resistant prostate cancer) 
+NICE Agencja Oceny Technologii Medycznych w Anglii i Walii 
+(National Institute for Clinical Excellence) 
+NMA Metaanaliza sieciowa 
+(Network metaanalysis) 
+OS Przeżycie całkowite 
+(Overall Survival) 
+PBAC Australijska agencja HTA 
+(Pharmaceutical Benefits Advisory Committee) 
+PC Rak gruczołu krokowego 
+(Prostate cancer) 
+PCWG Grupa Robocza ds. Raka Prostaty 
+(Prostate Cancer Working Group) 
+PFS Przeżycie wolne od progresji 
+(Progression free survival) 
+PLC Placebo 
+p.o. Podanie doustne leku 
+PrL Program lekowy 
+PSA Swoisty antygen gruczołu krokowego 
+(Prostate Specific Antigen) 
+PTOK Polskie Towarzystwo Onkologii Klinicznej 
+PTU Polskie Towarzystwo Urologiczne 
+RCT Randomizowane badanie kliniczne 
+(Randomized Controlled Trial) 
+RTH Radioterapia 
+Nubeqa (darolutamid) w leczeniu dorosłych pacjentów z hormonowrażliwym nowotworem gruczołu krokowego z przerzutami 
+ HTA Consulting 2024 (www.hta.pl) Strona 8 
+SIOG Międzynarodowe Towarzystwo Onkologii Geriatrycznej) 
+(International Society of Geriatric Oncology) 
+SMC Szkocka agencja HTA 
+(Scottish Medicine Consortium) 
+SUO Towarzystwo Onkologii Urologicznej 
+(Society of Urologic Oncology) 
+TNM Klasyfikacja stopnia zaawansowania nowotworów opisująca wielkość guza pierwotnego (T), 
+stan regionalnych węzłów chłonnych (N), brak/obecność przerzutów odległych (M) 
+(Tumor, Nodus, Metastases) 
+ 
+Nubeqa (darolutamid) w leczeniu dorosłych pacjentów z hormonowrażliwym nowotworem gruczołu krokowego z przerzutami 
+ HTA Consulting 2024 (www.hta.pl) Strona 9 
+1. Wstęp 
+1.1. Cel analizy problemu decyzyjnego 
+Celem analizy problemu decyzyjnego jest zaplanowanie procesu zmierzającego do przygotowania 
+analiz oceny technologii medycznych, które będą częścią wniosku o finansowanie terapii 
+darolutamidem (DAR, produkt leczniczy Nubeqa) w skojarzeniu z docetakselem (DOC) oraz 
+deprywacją androgenową (ADT, ang. androgen deprivation therapy) w leczeniu dorosłych pacjentów 
+z wrażliwym na hormonoterapię rakiem gruczołu krokowego z przerzutami (mHSPC, ang. metastatic 
+hormone-sensitive prostate cancer) w ramach programu lekowego (PrL) B.56. o odpowiednio 
+zmienionych zapisach. 
+W ramach analizy problemu decyzyjnego uwzględniono następujące aspekty: 
+1. Opis problemu zdrowotnego; 
+2. Przedstawienie aktualnych standardów postępowania we wskazaniu rak gruczołu krokowego 
+(practice guidelines) w Polsce i na świecie; 
+3. Prezentację opcji terapeutycznych finansowanych pacjentom z mHSPC w Polsce; 
+4. Analizę rekomendacji dotyczących finansowania DAR wydanych przez agencje oceny technologii 
+medycznych (HTA) w Polsce i na świecie; 
+5. Zdefiniowanie problemu decyzyjnego, w tym wybór komparatorów, wraz z uzasadnieniem. 
+1.2. Uzasadnienie celu analizy 
+Rak gruczołu krokowego jest najczęstszym nowotworem diagnozowanym wśród mężczyzn w Polsce, 
+a jego przerzutowa postać stanowi drugą przyczynę zgonów z powodu raka wśród Polaków [1]. Mimo 
+dostępu do różnych form terapii, nadal brak jest skutecznych metod leczenia, które całkowicie 
+eliminowałyby tę chorobę. Wciąż istnieje potrzeba wprowadzania nowych produktów leczniczych 
+i rozwiązań terapeutycznych, które nie tylko przedłużą życie pacjentów, ale także pozwolą na 
+zachowanie jakości życia leczonych. 
+Nowe podejście terapeutyczne, takie jak dodanie DAR do kombinacji ADT + DOC, w porównaniu do 
+stosowania jedynie ADT + DOC, może przynieść znaczące korzyści w opóźnieniu pogorszenia stanu 
+klinicznego pacjentów z rakiem gruczołu krokowego. Co więcej, wprowadzenie schematu trójlekowego 
+nie wpływa negatywnie na profil bezpieczeństwa tradycyjnie prowadzonego leczenia [2]. W związku 
+z tym, refundacja DAR w leczeniu mHSPC jest uzasadniona, zwłaszcza że jest to leczenie 
+rekomendowane przez międzynarodowe wytyczne praktyki klinicznej. 
+Nubeqa (darolutamid) w leczeniu dorosłych pacjentów z hormonowrażliwym nowotworem gruczołu krokowego z przerzutami 
+ HTA Consulting 2024 (www.hta.pl) Strona 10 
+2. Problem zdrowotny 
+2.1. Definicja 
+Rak gruczołu krokowego (ICD-10: C61): Jest to nowotwór złośliwy, inicjujący się w komórkach 
+gruczołu krokowego, integralnej części męskiego układu rozrodczego. Etiologia tego nowotworu jest 
+wieloczynnikowa, obejmuje zarówno czynniki genetyczne, jak i środowiskowe. Rak ten jest jednym 
+z najczęściej diagnozowanych nowotworów u mężczyzn [3–6]. 
+Hormonowrażliwy rak gruczołu krokowego (HSPC; ang. hormone-sensitive / castrate-sensitive / 
+endocrine-sensitive / hormone-naïve / hormone-dependent prostate cancer): To podtyp raka gruczołu 
+krokowego, którego progresja jest ściśle związana z obecnością męskich hormonów, głównie 
+testosteronu. W tej postaci nowotworu, komórki rakowe wykazują ekspresję receptorów 
+androgenowych, co sprawia, że są one wrażliwe na manipulacje poziomem androgenów 
+w organizmie. Terapia deprywacji androgenowej (ADT) jest zatem kluczowym elementem leczenia w 
+tej grupie pacjentów [7]. 
+Przerzutowy hormonowrażliwy rak gruczołu krokowego (mHSPC): Jest to zaawansowane 
+stadium HSPC, w którym komórki nowotworowe rozprzestrzeniły się poza pierwotne miejsce 
+występowania, dając przerzuty głównie do pozaregionalnych węzłów chłonnych, kości lub innych 
+narządów. mHSPC może wystąpić w wyniku nawrotu po początkowej lokalnej terapii raka 
+gruczołu krokowego lub być rozpoznany jako pierwotna postać przerzutowa (Rysunek 1). 
+Rozróżnienie to może być kluczowe przy podejmowaniu decyzji o terapii systemowej [7, 8]. 
+W kontekście mHSPC, używa się również terminu high-volume metastatic disease, który jest 
+definiowany jako obecność przerzutów narządowych i/lub co najmniej czterech przerzutów kostnych, 
+z których przynajmniej jeden znajduje się poza kręgosłupem i miednicą. Z kolei low-volume metastatic 
+disease opisuje chorobę przerzutową, która nie spełnia kryteriów choroby o dużym obciążeniu. 
+Rozróżnienie to jest przydatne przy wyborze leczenia mHSPC. Są one również związane z lepszym 
+(low-volume) lub gorszym (high-volume) rokowaniem w stanie choroby mHSPC [7]. 
+Mimo przerzutowego charakteru, komórki nowotworowe wciąż wykazują wrażliwość na terapię ADT. 
+W kontekście klinicznym, głównym celem terapeutycznym jest opóźnienie progresji choroby, 
+minimalizacja objawów oraz optymalizacja jakości życia pacjenta [7]. 
+Nubeqa (darolutamid) w leczeniu dorosłych pacjentów z hormonowrażliwym nowotworem gruczołu krokowego z przerzutami 
+ HTA Consulting 2024 (www.hta.pl) Strona 11 
+Rysunek 1.   
+Schemat obrazujący kolejne stadia rozwoju raka gruczołu krokowego [8] 
+ 
+Kolorem zielonym oznaczono populację docelową 
+2.2. Epidemiologia 
+ŚWIAT 
+Rak gruczołu krokowego stanowi jedno z największych obciążeń onkologicznych w populacji 
+mężczyzn na świecie. Reprezentuje około 14% wszystkich diagnozowanych nowotworów u mężczyzn 
+oraz odpowiada za około 10% wszystkich zgonów z powodu nowotworów złośliwych (Rysunek 2) [9]. 
+Zgodnie z globalnymi danymi z 2020 roku, zapadalność na raka gruczołu krokowego była tylko 
+nieznacznie niższa niż dla raka płuca, z 1,41 miliona nowych przypadków zdiagnozowanych w tym 
+roku. Wskaźnik standaryzowany wiekiem (ASR) dla zapadalności wynosił 30,7 na 100 tysięcy 
+mężczyzn. W tym samym roku odnotowano 375 304 zgony z powodu raka gruczołu krokowego, co 
+daje ASR na poziomie 7,7 na 100 tysięcy mężczyzn. Całkowita pięcioletnia chorobowość osiągnęła 
+wartość 4,96 miliona osób [3, 9]. 
+Warto zauważyć, że ryzyko rozwoju raka gruczołu krokowego zwiększa się wraz z wiekiem pacjenta. 
+W związku z tym w krajach o wyższej przewidywanej długości życia obserwuje się wyższą 
+zapadalność na ten nowotwór. Wzrost liczby przypadków w tych krajach może być również związany 
+z lepszym dostępem do badań przesiewowych oraz z większą świadomością społeczną na temat tej 
+choroby [3, 9]. 
+Nubeqa (darolutamid) w leczeniu dorosłych pacjentów z hormonowrażliwym nowotworem gruczołu krokowego z przerzutami 
+ HTA Consulting 2024 (www.hta.pl) Strona 12 
+Rysunek 2.   
+Nowe przypadki i zgony wśród mężczyzn z powodu nowotworów złośliwych na świecie (GLOBOCAN 2020) [9] 
+ 
+ 
+POLSKA 
+Rak gruczołu krokowego stanowi również znaczący problem zdrowotny wśród mężczyzn w Polsce. 
+Analiza danych z Krajowego Rejestru Nowotworów (KRN) z 2020 roku pokazuje, że liczba nowo 
+zdiagnozowanych przypadków tego nowotworu wyniosła 14 244, co daje wskaźnik standaryzowany 
+wiekiem (ASR) na poziomie 38,7 na 100 tysięcy mężczyzn. W tym samym roku odnotowano 5 748 
+zgonów z powodu raka gruczołu krokowego, co przekłada się na ASR wynoszący 13,6 na 100 tysięcy 
+mężczyzn [1]. 
+Rak gruczołu krokowego stanowił blisko 20% wszystkich nowotworów zdiagnozowanych u mężczyzn 
+w Polsce w 2020 roku. Co więcej, był to drugi, zaraz po raku płuca, najczęstszy nowotwór prowadzący 
+do śmierci wśród polskich mężczyzn (Rysunek 3) [1]. 
+Prognozy na najbliższe lata wskazują na wzrost liczby zachorowań. Szacuje się, że w 2024 roku 
+liczba nowych przypadków raka gruczołu krokowego wzrośnie do 27 375, a liczba zgonów osiągnie 
+wartość 6 463 [10]. 
+Ze względu na postępującą poprawę w diagnostyce oraz rosnącą świadomość społeczną dotyczącą 
+raka gruczołu krokowego, coraz rzadziej diagnozuje się tę chorobę w postaci rozsianej. Z analizy 
+danych KRN wynika, że w 2006 roku 20% pacjentów miało zaawansowaną postać choroby w chwili 
+diagnozy, podczas gdy w 2016 roku odsetek ten spadł do 13% [11]. 

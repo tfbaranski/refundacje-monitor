@@ -1,0 +1,120 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8295-147-2023-zlc",
+ "pola": {
+  "produkt": "Vyndaqel, Tafamidisum, Kapsułki miękkie, 61 mg, 30, kaps., GTIN: 05415062359426",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1401.2023.21.DGO; 21.12.2023",
+  "dotyczy": "Przygotowanie analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "28.02.2024r. BIP – 147/2023, analiza OT.423.1.50.2023 Wniosek o objęcie refundacją produktu leczniczego Vyndaqel (Tafamidisum) w ramach programu lekowego „Leczenie pacjentów z kardiomiopatią w przebiegu amyloidozy transtyretynowej (ICD 10 E85)” Zbigniew Pawłowski Prezes Stowarzyszenia Rodzin z Amyloidozą TTR Uwaga ogólna dotycząca potrzeby leczenia tafamidisem pacjentów z ATTR-CM. Prezes Stowarzyszenia informuje o zakończeniu programu wczesnego dostępu do leczenia finansowanego przez producenta leku w 2023 r. Uwaga nie wpływa na zmianę wnioskowania z AWA. prof. dr hab. Alicja Dąbrowska-Kugacka Uwaga ogólna dotycząca potrzeby leczenia tafamidisem pacjentów z ATTR-CM. Opinia w sprawie istotności wykonywania badań genetycznych w kierunku ATTR uwarunkowanej genetycznie. Uwaga nie wpływa na zmianę wnioskowania z AWA. Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 147/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/147/AW/147_AW_OT.423.1.50.2023_Vyndaqel_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "f14162fb46e4de1b4bacb0657cc36d361ccc58937e2a97812c45de397667a6e4",
+   "rozmiar": 8655615,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/147_AW_f14162fb_147_AW_OT.423.1.50.2023_Vyndaqel_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 147/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/147/AW/147_AW_OT.423.1.50.2023_Vyndaqel_AK.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "17357b29bf66956be9c985f3524eb8f281a7d102b62d43950a3df994042dca47",
+   "rozmiar": 15138544,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/147_AW_17357b29_147_AW_OT.423.1.50.2023_Vyndaqel_AK.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 147/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/147/AW/147_AW_OT.423.1.50.2023_Vyndaqel_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "931ca60f92f57b3ec2c4cc05d9e083067f971014e581a53b5d4773cb0f4e4cf0",
+   "rozmiar": 7462721,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/147_AW_931ca60f_147_AW_OT.423.1.50.2023_Vyndaqel_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 147/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/147/AW/147_AW_OT.423.1.50.2023_Vyndaqel_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "52a8a26fca8078c02c7414d66008b6d288cb2b4291446a97e2c4ba9df0bd8148",
+   "rozmiar": 4276158,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/147_AW_52a8a26f_147_AW_OT.423.1.50.2023_Vyndaqel_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 147/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/147/AW/147_AW_OT.423.1.50.2023_Vyndaqel_AR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "8540633f1c2223c9de75f99b5b5867275615049966e789a5b52b1e8bcd0a9d5c",
+   "rozmiar": 1024742,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/147_AW_8540633f_147_AW_OT.423.1.50.2023_Vyndaqel_AR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 147/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/147/AW/147_AW_OT.423.1.50.2023_Vyndaqel_UZUP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "78a73904c36c3e0118ee5665e27184e256a069837764967aaf0b6686824fc3a2",
+   "rozmiar": 1021547,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/147_AW_78a73904_147_AW_OT.423.1.50.2023_Vyndaqel_UZUP.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 147/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/147/AWA/147_AWA_OT.423.1.50.2023_Vyndaqel_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "40a0292178756b870aca482d5bd0676c6cea87c634fa8a3d6b57e3a978401df0",
+   "rozmiar": 2447100,
+   "tekst": "teksty/aotmit/2023/147/AWA_40a0292178.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/147_AWA_40a02921_147_AWA_OT.423.1.50.2023_Vyndaqel_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 147/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/147/UW/147_UW_FORM_OT.423.1.50.2023_Vyndaqel.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "ea5d3dd88aad9670d8d71157c94257fd4898a7f916a71ab737304997d0815b8a",
+   "rozmiar": 54206,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/147_UW_ea5d3dd8_147_UW_FORM_OT.423.1.50.2023_Vyndaqel.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 18/2024 do zlecenia 147/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/147/SRP/U_401_10_50_04032024_s_18_Vyndaqel_w_ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "8abc202305163197815a5973f3233556f4a11d27b03346bafd831bc71a72a45a",
+   "rozmiar": 264997,
+   "tekst": "teksty/aotmit/2023/147/SRP_8abc202305.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/147_SRP_8abc2023_U_401_10_50_04032024_s_18_Vyndaqel_w_ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 19/2024 do zlecenia 147/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/147/REK/2024%2003%2008%20BP%20RP%2019_2024%20Vyndaqel%20publikacja%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "ee92b44d331dc2ecf2b2c74f362808937ed8131e1dad60e3040918023213015b",
+   "rozmiar": 383738,
+   "tekst": "teksty/aotmit/2023/147/REK_ee92b44d33.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/147_REK_ee92b44d_2024_2003_2008_20BP_20RP_2019_2024_20Vyndaqel_20publikacja_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Zbigniew Pawłowski Prezes Stowarzyszenia Rodzin z Amyloidozą TTR",
+  "prof. dr hab. Alicja Dąbrowska-Kugacka"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Vyndaqel (Tafamidisum) w ramach programu lekowego „Leczenie pacjentów z kardiomiopatią w przebiegu amyloidozy transtyretynowej (ICD 10 E85)”",
+ "awa_nr": "BIP – 147/2023, analiza OT.423.1.50.2023",
+ "utworzono": "2024-01-22 11:03:06",
+ "poprawiono": "2024-03-12 17:23:42",
+ "data_wplyniecia": "2023-12-21",
+ "nr": "147/2023",
+ "lp": 147,
+ "rok": 2023,
+ "produkt_lista": "Vyndaqel, Tafamidisum, Kapsułki miękkie, 61 mg, 30, kaps., GTIN: 05415062359426",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

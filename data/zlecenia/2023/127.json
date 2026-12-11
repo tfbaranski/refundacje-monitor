@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8248-127-2023-zlc",
+ "pola": {
+  "produkt": "Renastart, proszek, puszka 400 g,",
+  "wskazanie": "przewlekła niewydolność nerek u pacjentów pediatrycznych do 2 roku życia",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45341.1004.2023.2.KB; 16.10.2023",
+  "dotyczy": "zbadanie zasadności wydawania zgód na refundację środka spożywczego specjalnego przeznaczenia żywieniowego"
+ },
+ "dokumenty": [
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 130/2023 do zlecenia 127/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/127/SRP/U_401_45_313_13112023_s_130_Renastart.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "0c913957816833c57e6c8fa4d082adf39c1a7a9e6e0d8facda82e0cdc03b7bad",
+   "rozmiar": 258620,
+   "tekst": "teksty/aotmit/2023/127/SRP_0c91395781.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/127_SRP_0c913957_U_401_45_313_13112023_s_130_Renastart.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 131/2023 do zlecenia 127/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/127/REK/RP%20nr%20131_2023_Renastart_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "fb9d9e1c79ddf79bd48d3b148d2f77bff9b9a04fe37021ce517ef5fab58e931e",
+   "rozmiar": 455889,
+   "tekst": "teksty/aotmit/2023/127/REK_fb9d9e1c79.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/127_REK_fb9d9e1c_RP_20nr_20131_2023_Renastart_BIP.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/127/RPT/127_OT.4211.26.2023_Renastart_09.11.2023_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "61bab57332832b89db03adc1cc94f8b3567f385abf649241245cad80587c2885",
+   "rozmiar": 1050056,
+   "tekst": "teksty/aotmit/2023/127/RPT_61bab57332.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/127_RPT_61bab573_127_OT.4211.26.2023_Renastart_09.11.2023_BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-10-31 11:51:18",
+ "poprawiono": "2024-02-29 13:36:05",
+ "data_wplyniecia": "2023-10-16",
+ "nr": "127/2023",
+ "lp": 127,
+ "rok": 2023,
+ "produkt_lista": "Renastart, proszek, puszka 400 g,",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

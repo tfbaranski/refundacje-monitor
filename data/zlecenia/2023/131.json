@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8259-131-2023-zlc",
+ "pola": {
+  "produkt": "Bedica, cannabis flos Bedica, susz, 14% THC, 1%>CBD, opakowanie à 5g; Bediol, cannabis flos Bediol, susz, 6,3% THC, 8% CBD, opakowanie à 5g; Bedrolite, cannabis flos Bedrolite, susz, 1%>THC, 9% CBD, opakowanie à 5g; Bedrocan, cannabis flos Bedrocan, susz, 22% THC, 1%>CBD, opakowanie à 5g;",
+  "wskazanie": "padaczka lekooporna u pacjentów kontynuujących leczenie konopiami medycznym; przewlekły ból, w tym: ból w chorobie nowotworowej, ból neuropatyczny, ból fantomowy u pacjentów kontynuujących leczenie konopiami medycznym.",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.2290.2023.AD; 11.10.2023",
+  "dotyczy": "zbadanie zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 145/2023 do zlecenia 131/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/131/SRP/U_401_49_345_11122023_s_145_Bedica_import.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "e841c78c7405740bf3b1fa41dc588a41b52006184d991d44db90d957a3087003",
+   "rozmiar": 285679,
+   "tekst": "teksty/aotmit/2023/131/SRP_e841c78c74.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/131_SRP_e841c78c_U_401_49_345_11122023_s_145_Bedica_import.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/131/RPT/131_OT.4211.25.2023_Bedrocan%20raport%20import%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "d190b2227d9f966a2a9d771a6f4d7d5dba035b5edbf494632351e69c2095b7d1",
+   "rozmiar": 1107192,
+   "tekst": "teksty/aotmit/2023/131/RPT_d190b2227d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/131_RPT_d190b222_131_OT.4211.25.2023_Bedrocan_20raport_20import_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 146/2023 do zlecenia 131/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/131/REK/RP%20nr%20146_2023%20Bedrocan%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "1321fd5039279ca43aeddb2de13aa3c07fcd4ab9562b72d251b304b2d0c4567d",
+   "rozmiar": 424835,
+   "tekst": "teksty/aotmit/2023/131/REK_1321fd5039.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/131_REK_1321fd50_RP_20nr_20146_2023_20Bedrocan_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-11-21 13:36:07",
+ "poprawiono": "2024-01-15 18:23:10",
+ "data_wplyniecia": "2023-10-11",
+ "nr": "131/2023",
+ "lp": 131,
+ "rok": 2023,
+ "produkt_lista": "Bedica, cannabis flos Bedica, susz, 14% THC, 1%>CBD, opakowanie à 5g; Bediol, cannabis flos Bediol, susz, 6,3% THC, 8% CBD, opakowanie à 5g; Bedrolite, cannabis flos Bedrolite, susz, 1%>THC, 9% CBD, opakowanie à 5g; Bedrocan, cannabis flos Bedrocan, susz, 22% THC, 1%>CBD, opakowanie à 5g;",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

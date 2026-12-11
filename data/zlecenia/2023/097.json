@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8181-97-2023-zlc",
+ "pola": {
+  "produkt": "Calcort, deflazacort, tabletki 6 mg, we wskazaniu: toczeń rumieniowaty układowy",
+  "wskazanie": "toczeń rumieniowaty układowy",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.1294.2023.1.KSz; 06.06.2023",
+  "dotyczy": "zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "OT.4211.9.2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/097/RPT/OT.4211.9.2023_Calcort_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "e21bab686e6c4e7c2eb229c509d946bde20492b1b02ec5352c43e7c6d359ce62",
+   "rozmiar": 490528,
+   "tekst": "teksty/aotmit/2023/097/RPT_e21bab686e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/097_RPT_e21bab68_OT.4211.9.2023_Calcort_BIP.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 94/2023 do zlecenia 97/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/097/SRP/U_33_236_21082023_s_94_Calcort_deflazacort_import.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "cc1cf442ea8706d13ffda66eaac7a8b5a115536eec57214ca0b9d2b31ec8cfb2",
+   "rozmiar": 246262,
+   "tekst": "teksty/aotmit/2023/097/SRP_cc1cf442ea.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/097_SRP_cc1cf442_U_33_236_21082023_s_94_Calcort_deflazacort_import.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 95/2023 do zlecenia 97/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/097/REK/2023%2009%2015%20%20RP_nr_95_2023_Calcort.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "e3b5ffaa1def5eb0a6884b12c3cde1b2723cc03b43444bf2c575a8ff9b943a97",
+   "rozmiar": 333620,
+   "tekst": "teksty/aotmit/2023/097/REK_e3b5ffaa1d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/097_REK_e3b5ffaa_2023_2009_2015_20_20RP_nr_95_2023_Calcort.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-08-08 14:31:29",
+ "poprawiono": "2023-09-29 14:00:24",
+ "data_wplyniecia": "2023-06-06",
+ "nr": "97/2023",
+ "lp": 97,
+ "rok": 2023,
+ "produkt_lista": "Calcort, deflazacort, tabletki 6 mg, we wskazaniu: toczeń rumieniowaty układowy",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

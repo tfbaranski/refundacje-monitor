@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8285-145-2023-zlc",
+ "pola": {
+  "produkt": "Milupa Basic CaD, proszek doustny, puszka 400 g",
+  "wskazanie": "zaburzenia przemian wapnia u pacjentów pediatrycznych",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45341. 1247.2023.1.AD; 30.11.2023",
+  "dotyczy": "zbadanie zasadności wydawania zgód na refundację środka spożywczego specjalnego przeznaczenia żywieniowego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/145/RPT/145_OT.4211.32.2023_Milupa%20Basic%20CaD_import.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "ae8e0f7e4be74b56450d7d9818cc69568ba272cdb820a971aafc128a312148b5",
+   "rozmiar": 671400,
+   "tekst": "teksty/aotmit/2023/145/RPT_ae8e0f7e4b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/145_RPT_ae8e0f7e_145_OT.4211.32.2023_Milupa_20Basic_20CaD_import.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 4/2024 do zlecenia 145/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/145/SRP/U_401_3_6_15012024_s_4_Milupa%20CaD_Import_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "d8442da57f8fc3a86a633d11802411b4dd5dbd4d5ab7489cf49d93d31237cfb4",
+   "rozmiar": 259598,
+   "tekst": "teksty/aotmit/2023/145/SRP_d8442da57f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/145_SRP_d8442da5_U_401_3_6_15012024_s_4_Milupa_20CaD_Import_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 4/2024 do zlecenia 145/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/145/REK/2024_01_26_BP_RP_nr_04_2024__Milupa_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "9012a365dff3d7c0a58d71986eff3a30bfff6e9d4d422272653b18af1956b060",
+   "rozmiar": 387491,
+   "tekst": "teksty/aotmit/2023/145/REK_9012a365df.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/145_REK_9012a365_2024_01_26_BP_RP_nr_04_2024__Milupa_BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-12-15 11:22:19",
+ "poprawiono": "2024-01-31 08:59:45",
+ "data_wplyniecia": "2023-11-30",
+ "nr": "145/2023",
+ "lp": 145,
+ "rok": 2023,
+ "produkt_lista": "Milupa Basic CaD, proszek doustny, puszka 400 g",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

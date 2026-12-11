@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8288-146-2023-zlc",
+ "pola": {
+  "produkt": "Dokonanie oceny w zakresie zakwalifikowania opieki farmaceutycznej jako świadczenia gwarantowanego i ewentualnie określenie sposobu finansowania",
+  "wskazanie": "nie dotyczy",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLPR.781.1.2023.ES; 28.04.2023",
+  "dotyczy": "Przygotowanie rekomendacji Prezesa Agencji"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Plik Raportu",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/146/RPT/2023%2012%2008%20WS.420.10.2023%20Raport_Opieka%20farmaceutyczna_Ocena%20świadczenia%20opieki%20zdrowotnej_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "aa1cc9f693eb4ff4c293e80d127d36ab35e43035c26424f784515fb2925f2b41",
+   "rozmiar": 3682824,
+   "tekst": "teksty/aotmit/2023/146/RPT_aa1cc9f693.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/146_RPT_aa1cc9f6_2023_2012_2008_20WS.420.10.2023_20Raport_Opieka_20farmaceutyczna_Ocena_20swiadczenia_20opieki_20zdrowotnej_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 144/2023 do zlecenia 146/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/146/SRP/U_401_49_343_11122023_s_144_opieka_farmaceutyczna_kw_swiadczenia.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "9f3e32e768b2efcee5ffc083fc37792bfadb3b575183af84245b49d26f44ce8c",
+   "rozmiar": 364808,
+   "tekst": "teksty/aotmit/2023/146/SRP_9f3e32e768.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/146_SRP_9f3e32e7_U_401_49_343_11122023_s_144_opieka_farmaceutyczna_kw_swiadczenia.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 145/2023 do zlecenia 146/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/146/REK/2023%2012%2015%20BP.410.145.2023.MZ_Opieka%20farmaceutyczna_publikacja%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "536a924da0d373a7fe9fdd52bf90aff073d7788f33cf36f59514187badbb1cd0",
+   "rozmiar": 418288,
+   "tekst": "teksty/aotmit/2023/146/REK_536a924da0.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/146_REK_536a924d_2023_2012_2015_20BP.410.145.2023.MZ_Opieka_20farmaceutyczna_publikacja_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-01-03 14:06:53",
+ "poprawiono": "2024-01-19 14:52:03",
+ "data_wplyniecia": "2023-04-28",
+ "nr": "146/2023",
+ "lp": 146,
+ "rok": 2023,
+ "produkt_lista": "Dokonanie oceny w zakresie zakwalifikowania opieki farmaceutycznej jako świadczenia gwarantowanego i ewentualnie określenie sposobu finansowania",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

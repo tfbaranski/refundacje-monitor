@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8128-70-2023-zlc",
+ "pola": {
+  "produkt": "Nilemdo, bempedoic acid, tabletki powlekane 180 mg",
+  "wskazanie": "miażdżyca",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.1297.2023.1.AB; 07.07.2023",
+  "dotyczy": "zbadanie zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 103/2023 do zlecenia 070/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/070/SRP/U_36_260_11092023_s_103_Nilemdo_import%20docelowy.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "686b5021d06c022baae8c216806667b01b5f9cdc6ae6a0b95d5f48b44a2568ed",
+   "rozmiar": 270939,
+   "tekst": "teksty/aotmit/2023/070/SRP_686b5021d0.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/070_SRP_686b5021_U_36_260_11092023_s_103_Nilemdo_import_20docelowy.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 104/2023 do zlecenia 70/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/070/REK/RP_104_2023_Nilemdo_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "182b7d3bf5d1d4e7df7eb6f53a7684df35e716bec4c346c7cee5ffb4f7ac892c",
+   "rozmiar": 438693,
+   "tekst": "teksty/aotmit/2023/070/REK_182b7d3bf5.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/070_REK_182b7d3b_RP_104_2023_Nilemdo_BIP.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/070/RPT/OT.4211.12.2023_Nilemdo_07092023_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "4a25e37a3672ba8fedc107c9cf17c1f9a5f02d0540b02524ec01c29804cacb06",
+   "rozmiar": 1707143,
+   "tekst": "teksty/aotmit/2023/070/RPT_4a25e37a36.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/070_RPT_4a25e37a_OT.4211.12.2023_Nilemdo_07092023_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-07-21 15:27:36",
+ "poprawiono": "2023-12-01 15:58:52",
+ "data_wplyniecia": "2023-07-07",
+ "nr": "70/2023",
+ "lp": 70,
+ "rok": 2023,
+ "produkt_lista": "Nilemdo, bempedoic acid, tabletki powlekane 180 mg",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

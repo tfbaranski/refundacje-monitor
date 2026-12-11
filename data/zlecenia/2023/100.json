@@ -1,0 +1,32 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8187-100-2023-zlc",
+ "pola": {
+  "produkt": "Przygotowanie materiałów analitycznych, dotyczących objęcia refundacją produktów leczniczych zawierających substancję czynną trastuzumab i.v. we wskazaniu pozarejestracyjnym (off-label) w leczeniu chorych na raka endometrium na podstawie opracowanego załącznika „C. 86. X TRASTUZUMABUM I.V. - projekt załącznika do chemioterapii (off-label, trastuzumab, rak endometrium)”",
+  "podstawa": "art. 40 ust. 1 ust. ref.",
+  "znak": "PLR.4504.624.2023.MK; 06.07.2023",
+  "dotyczy": "przygotowania materiałów analitycznych oraz wydania opinii Rady Przejrzystości"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Plik raportu",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/100/RPT/100_RPT_OT.422.1.35.2023_trastuzumab_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "2a405b3fa4cae215875f7ebe695419cf985df4f46f540777f081e1f687203aeb",
+   "rozmiar": 1120755,
+   "tekst": "teksty/aotmit/2023/100/RPT_2a405b3fa4.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/100_RPT_2a405b3f_100_RPT_OT.422.1.35.2023_trastuzumab_BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-08-08 14:37:37",
+ "poprawiono": "2024-01-16 13:30:08",
+ "data_wplyniecia": "2023-07-06",
+ "nr": "100/2023",
+ "lp": 100,
+ "rok": 2023,
+ "produkt_lista": "Przygotowanie materiałów analitycznych, dotyczących objęcia refundacją produktów leczniczych zawierających substancję czynną trastuzumab i.v. we wskazaniu pozarejestracyjnym (off-label) w leczeniu chorych na raka endometrium na podstawie opracowanego załącznika „C. 86. X TRASTUZUMABUM I.V. - projekt załącznika do chemioterapii (off-label, trastuzumab, rak endometrium)”",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8301-150-2023-zlc",
+ "pola": {
+  "produkt": "Keveyis, dichlorphenamide, tabletki 50 mg",
+  "wskazanie": "Hiperkaliemiczne porażenie okresowe; Hipokaliemiczne porażenie okresowe",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.2924.2023.AD; 21.12.2023",
+  "dotyczy": "zbadanie zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/150/RPT/150_RPT_OT.4211.34.2023_Keveyis_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "0f70b09a9d9f9f6148f0a484ff4fa0fd144d8f6abe2e65537b22967e0c2015d7",
+   "rozmiar": 560966,
+   "tekst": "teksty/aotmit/2023/150/RPT_0f70b09a9d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/150_RPT_0f70b09a_150_RPT_OT.4211.34.2023_Keveyis_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 12/2024 do zlecenia 150/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/150/SRP/U_401_7_28_12022024_s_12_Keveyis_import%20uwagi.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "4788dfbfe11c2410a1d1ce84762f3398c1a4f73204244461b39eb9419b449f38",
+   "rozmiar": 270087,
+   "tekst": "teksty/aotmit/2023/150/SRP_4788dfbfe1.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/150_SRP_4788dfbf_U_401_7_28_12022024_s_12_Keveyis_import_20uwagi.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 13/2024 do zlecenia 150/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/150/REK/2024_02_14_BP.410.13.2024.MZ_Keveyis_publikacja.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "9ef6897d713da089b6eb1bd9ac3cc0926998972a5a3c48a0d1e07f955f2fa05e",
+   "rozmiar": 341830,
+   "tekst": "teksty/aotmit/2023/150/REK_9ef6897d71.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/150_REK_9ef6897d_2024_02_14_BP.410.13.2024.MZ_Keveyis_publikacja.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-01-22 11:20:00",
+ "poprawiono": "2024-08-27 11:07:13",
+ "data_wplyniecia": "2023-12-21",
+ "nr": "150/2023",
+ "lp": 150,
+ "rok": 2023,
+ "produkt_lista": "Keveyis, dichlorphenamide, tabletki 50 mg",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

@@ -1,0 +1,189 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8019-21-2023-zlc",
+ "pola": {
+  "produkt": "Opdivo, Nivolumabum, koncentrat do sporządzania roztworu do infuzji, 10 mg/ml, 1, fiol. 10 ml, GTIN: 05909991220518;Opdivo, Nivolumabum, koncentrat do sporządzania roztworu do infuzji, 10 mg/ml, 1, fiol. 4 ml, GTIN: 05909991220501;",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2414.2022.15.ELA; PLR.4500.2413.2022.20.ELA; 01.03.2023",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej AOTMiT; stanowiska Rady Przejrzystości; rekomendacji Prezesa Agencji",
+  "termin_uwag": "01.06.2023r. BIP – 21/2023, analiza OT.423.1.5.2023 Opdivo (niwolumab) w leczeniu uzupełniającym raka urotelialnego u dorosłych z ekspresją PD-L1 na komórkach guza ≥ 1% z wysokim ryzykiem nawrotu po radykalnej cystektomii z cechą R0 1. Aleksandra Rudnicka Przedstawione uwagi są prywatnymi stanowiskami aprobującym zasadność refundacji ocenianej technologii. Uwagi nie wypływają na wnioskowanie z AWA. 2. Joanna Konarzewska 3. Artur Drobniak 4. Monika Rychlik-Grabowska 5. Tadeusz Włodarczyk 6. Szymon Chrostowski 7. dr Marek Jasiówka"
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 21/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/021/AW/Analiza%20problemu%20decyzyjnego_Opdivo%20(adj%20MIUC)_czarna_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "23c19fc9bc990b061104554e6024b16372836cc5b201baaf04243e5e8bd5642a",
+   "rozmiar": 8800266,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/021_AW_23c19fc9_Analiza_20problemu_20decyzyjnego_Opdivo_20_adj_20MIUC__czarna_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 21/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/021/AW/Analiza%20kliniczna_Opdivo%20(adj%20MIUC)_czarna_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "ea3199c149ba04450997979d31363f24b45e47c2c76dd87de3b5ce6070cfac63",
+   "rozmiar": 12110430,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/021_AW_ea3199c1_Analiza_20kliniczna_Opdivo_20_adj_20MIUC__czarna_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 21/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/021/AW/Analiza%20ekonomiczna_Opdivo%20(adj%20MIUC)_czarna_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "82e573e6cc95c600ffef44ff9c808fa76aacafed6f4ba6ed71dc577841904634",
+   "rozmiar": 4537762,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/021_AW_82e573e6_Analiza_20ekonomiczna_Opdivo_20_adj_20MIUC__czarna_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 21/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/021/AW/Analiza%20wplywu%20na%20budzet_Opdivo%20(adj%20MIUC)_czarna_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "1a6daf73c8ce004d19c3c360f3fe614bc1dc712f82132222d22a95857e33d169",
+   "rozmiar": 5296624,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/021_AW_1a6daf73_Analiza_20wplywu_20na_20budzet_Opdivo_20_adj_20MIUC__czarna_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 21/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/021/AW/Analiza%20racjonalizacyjna_Opdivo%20(adj%20MIUC)_czarna_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "c2c4a0a735c669f5708da5b82d1b82e9bc5a18a36434d860d57f0f303edf7c95",
+   "rozmiar": 719143,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/021_AW_c2c4a0a7_Analiza_20racjonalizacyjna_Opdivo_20_adj_20MIUC__czarna_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Aneks do zlecenia 21/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/021/AW/Aneks_Opdivo%20(adj%20MIUC)_czarna_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "aff7a3b2e68c03060c7adec07cb62f6bafa8abf7c107bb39dcd6f34c0d650458",
+   "rozmiar": 930116,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/021_AW_aff7a3b2_Aneks_Opdivo_20_adj_20MIUC__czarna_REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 21/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/021/AWA/2023%2005%2024%20OT%20AWA%20Opdivo%20BIP%201478_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "009130085b4a80b2317c8676147587a465d7207886926ccee380d6f6bbc75488",
+   "rozmiar": 1229057,
+   "tekst": "teksty/aotmit/2023/021/AWA_009130085b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/021_AWA_00913008_2023_2005_2024_20OT_20AWA_20Opdivo_20BIP_201478_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 21/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/021/UW/021_UW_FORM_Opdivo_OT.423.1.5.2023.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "d07c9a30559bd6fa67dec268faca0586a210a6282d76186050eff0fc5ab4936a",
+   "rozmiar": 31357,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/021_UW_d07c9a30_021_UW_FORM_Opdivo_OT.423.1.5.2023.docx"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "2023%2005%2027%20Rudnicka%20uwagi%20AWA%20Opdivo.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/021/UW/2023%2005%2027%20Rudnicka%20uwagi%20AWA%20Opdivo.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "c58dde456971813aeae190fe53b5dc38843d3736a0b7d81671c2d5e72e2d595e",
+   "rozmiar": 2299608,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/021_UW_c58dde45_2023_2005_2027_20Rudnicka_20uwagi_20AWA_20Opdivo.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "2023%2005%2030%20Konarzewska-Krol%20uwagi%20AWA%20Opdivo.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/021/UW/2023%2005%2030%20Konarzewska-Krol%20uwagi%20AWA%20Opdivo.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "74bcbefb3b1733f02e82e234c386f6de9c482ced8cf1b2e0e6387516bb48efcf",
+   "rozmiar": 1594982,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/021_UW_74bcbefb_2023_2005_2030_20Konarzewska-Krol_20uwagi_20AWA_20Opdivo.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "2023%2005%2031%20Drobniak%20uwagi%20AWA%20Opdivo.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/021/UW/2023%2005%2031%20Drobniak%20uwagi%20AWA%20Opdivo.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "d6579e52ab21d494f1fad27a9c4fbf811fae0cf38715726abc594d9958a84082",
+   "rozmiar": 1552702,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/021_UW_d6579e52_2023_2005_2031_20Drobniak_20uwagi_20AWA_20Opdivo.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "2023%2005%2031%20Rychlik-Grabowska%20uwagi%20AWA%20Opdivo.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/021/UW/2023%2005%2031%20Rychlik-Grabowska%20uwagi%20AWA%20Opdivo.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "50deabd6151a5b0d56d81640ed72b7eeae56184e6575d5e6c1a0f7ed83b39485",
+   "rozmiar": 1876137,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/021_UW_50deabd6_2023_2005_2031_20Rychlik-Grabowska_20uwagi_20AWA_20Opdivo.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "2023%2005%2031%20Wlodarczyk%20uwagi%20AWA%20Opdivo.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/021/UW/2023%2005%2031%20Wlodarczyk%20uwagi%20AWA%20Opdivo.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "a469e1a826d727472232bb12d1172fcbd409fe1c34c67378267a4c8e52d35339",
+   "rozmiar": 1977041,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/021_UW_a469e1a8_2023_2005_2031_20Wlodarczyk_20uwagi_20AWA_20Opdivo.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "2023%2005%2029%20Chrostowski%20uwagi%20AWA%20Opdivo.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/021/UW/2023%2005%2029%20Chrostowski%20uwagi%20AWA%20Opdivo.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "d885ffd58c74fe149cf4b4ff5dcd887dd4dcec418006f670e9d3680b6a34db65",
+   "rozmiar": 400343,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/021_UW_d885ffd5_2023_2005_2029_20Chrostowski_20uwagi_20AWA_20Opdivo.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "2023%2005%2030%20Jasiowka%20uwagi%20AWA%20Opdivo.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/021/UW/2023%2005%2030%20Jasiowka%20uwagi%20AWA%20Opdivo.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "5c0dd432c9b27770f25d77d35225f768d4a09657a728829e2d841faa697a2efa",
+   "rozmiar": 2497921,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/021_UW_5c0dd432_2023_2005_2030_20Jasiowka_20uwagi_20AWA_20Opdivo.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 60/2022 do zlecenia 21/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/021/SRP/U_22_164_s_60_Opdivo_nivolumab_w%20ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "b81a9de4e8db944e149bfb4c9c3785dad623f96dc1e30d5101d9db90a6d0d204",
+   "rozmiar": 369069,
+   "tekst": "teksty/aotmit/2023/021/SRP_b81a9de4e8.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/021_SRP_b81a9de4_U_22_164_s_60_Opdivo_nivolumab_w_20ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 61/2023 do zlecenia 21/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/021/REK/2023_06_12_BP_Rekomendacja_nr_61_2023_Opdivo_publikacja_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "e48edf72a31a7a77bb23f8e1b8f3039918cfb126499a51d262ab74dca4b291fb",
+   "rozmiar": 332074,
+   "tekst": "teksty/aotmit/2023/021/REK_e48edf72a3.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/021_REK_e48edf72_2023_06_12_BP_Rekomendacja_nr_61_2023_Opdivo_publikacja_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Lp.",
+  "1.",
+  "2.",
+  "3.",
+  "4.",
+  "5.",
+  "6.",
+  "7."
+ ],
+ "awa_tytul": "Opdivo (niwolumab) w leczeniu uzupełniającym raka urotelialnego u dorosłych z ekspresją PD-L1 na komórkach guza ≥ 1% z wysokim ryzykiem nawrotu po radykalnej cystektomii z cechą R0",
+ "awa_nr": "BIP – 21/2023, analiza OT.423.1.5.2023",
+ "utworzono": "2023-04-04 12:44:13",
+ "poprawiono": "2023-06-13 15:02:39",
+ "data_wplyniecia": "2023-03-01",
+ "nr": "21/2023",
+ "lp": 21,
+ "rok": 2023,
+ "produkt_lista": "Opdivo, Nivolumabum, koncentrat do sporządzania roztworu do infuzji, 10 mg/ml, 1, fiol. 10 ml, GTIN: 05909991220518;Opdivo, Nivolumabum, koncentrat do sporządzania roztworu do infuzji, 10 mg/ml, 1, fiol. 4 ml, GTIN: 05909991220501;",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

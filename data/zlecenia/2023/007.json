@@ -1,0 +1,118 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/7972-7-2023-zlc",
+ "pola": {
+  "produkt": "Detriol, Calcitriolum, Kapsułki miękkie, 0,25 mcg, 90, kaps., GTIN: 05907464420816;Detriol, Calcitriolum, Kapsułki miękkie, 0,5 mcg, 90, kaps., GTIN: 05907464420823",
+  "wskazanie": "w całym zakresie zarejestrowanych wskazań i przeznaczeń",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2373.2022.2.ELA; PLR.4500.2374.2022.2.ELA; 13.01.2023",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej AOTMiT; stanowiska Rady Przejrzystości; rekomendacji Prezesa Agencji",
+  "termin_uwag": "14.04.2023r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 7/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/007/AW/7_AW_OT.423.0.1.2023_Detriol_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "af63bc549c69dd822bfb75c2df804f192c6a3e24e6e8ddf53e655950fa10aab8",
+   "rozmiar": 1151749,
+   "tekst": "teksty/aotmit/2023/007/AW_af63bc549c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/007_AW_af63bc54_7_AW_OT.423.0.1.2023_Detriol_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 7/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/007/AW/7_AW_OT.423.0.1.2023_Detriol_AK.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "00b73501ab94a4687dbbb87c6fb2273940621c8fef0f7acc5d8db119a45a8b51",
+   "rozmiar": 1484619,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/007_AW_00b73501_7_AW_OT.423.0.1.2023_Detriol_AK.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 7/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/007/AW/7_AW_OT.423.0.1.2023_Detriol_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "9bf8c0e6dcb502b851ed763b6c026e96d6f2f637ab44f0fad8bb9144fe09b542",
+   "rozmiar": 867525,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/007_AW_9bf8c0e6_7_AW_OT.423.0.1.2023_Detriol_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 7/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/007/AW/7_AW_OT.423.0.1.2023_Detriol_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "a555bf12e9a96eea0b40f613e491ca2963b24eb0a65b61bc4b83a7be92eb0ea1",
+   "rozmiar": 934412,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/007_AW_a555bf12_7_AW_OT.423.0.1.2023_Detriol_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 7/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/007/AW/7_AW_OT.423.0.1.2023_Detriol_AR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "25002fa0d2aa3d2a96ccedb7377d046f6f2040daa9d3a50dd69cefcc41eb3553",
+   "rozmiar": 391559,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/007_AW_25002fa0_7_AW_OT.423.0.1.2023_Detriol_AR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 7/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/007/AW/7_AW_OT.423.0.1.2023_Detriol_UZUP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "a76d64eb030696334ba89e9db0c8283f229a598b30bd897878b1d358ae764b07",
+   "rozmiar": 1619152,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/007_AW_a76d64eb_7_AW_OT.423.0.1.2023_Detriol_UZUP.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 7/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/007/AWA/7_AWA_OT.423.0.1.2023_Detriol_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "2ae790b77c201b2551b0d1a39ca1fe4dcc021be03c7963406bb910599d2c81d8",
+   "rozmiar": 1365309,
+   "tekst": "teksty/aotmit/2023/007/AWA_2ae790b77c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/007_AWA_2ae790b7_7_AWA_OT.423.0.1.2023_Detriol_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 7/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/007/UW/7_UW_FORM_OT.423.0.1.2023_Detriol.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "46effd0c5651f00b86fb229f2b26fb891caa660f83f6940b6b4760f3d1c96c86",
+   "rozmiar": 45289,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/007_UW_46effd0c_7_UW_FORM_OT.423.0.1.2023_Detriol.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 45/2023 do zlecenia 7/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/007/SRP/U_16_111_17042023_s_45_Detriol_wniosek%20refundacyjny_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "46249325eabb4b20cd5c4cdc7d2b1a78fd7a35ee26d91434d8166a5cd1d7911c",
+   "rozmiar": 333717,
+   "tekst": "teksty/aotmit/2023/007/SRP_46249325ea.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/007_SRP_46249325_U_16_111_17042023_s_45_Detriol_wniosek_20refundacyjny_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 45/2023 do zlecenia 7/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/007/REK/2023_04_20_BP_Rekomendacja_nr_45_2023_Detriol_publikacja__egz_do_podpisu_RTM_272_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "7c142fc3da7c4baea9df330d00f2175b27a6ffa01c799880ee734c22b313bd8b",
+   "rozmiar": 434261,
+   "tekst": "teksty/aotmit/2023/007/REK_7c142fc3da.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/007_REK_7c142fc3_2023_04_20_BP_Rekomendacja_nr_45_2023_Detriol_publikacja__egz_do_podpisu_RTM_272_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-02-07 11:50:10",
+ "poprawiono": "2023-04-25 13:13:27",
+ "data_wplyniecia": "2023-01-13",
+ "nr": "7/2023",
+ "lp": 7,
+ "rok": 2023,
+ "produkt_lista": "Detriol, Calcitriolum, Kapsułki miękkie, 0,25 mcg, 90, kaps., GTIN: 05907464420816;Detriol, Calcitriolum, Kapsułki miękkie, 0,5 mcg, 90, kaps., GTIN: 05907464420823",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

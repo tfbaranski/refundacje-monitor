@@ -1,0 +1,120 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8068-44-2023-zlc",
+ "pola": {
+  "produkt": "Crysvita, Burosumab, roztwór do wstrzykiwań, 10mg, 1 fiolka, GTIN: 05038903003915;Crysvita, Burosumab, roztwór do wstrzykiwań, 20mg, 1 fiolka, GTIN: 05038903003922;Crysvita, Burosumab, roztwór do wstrzykiwań, 30mg, 1 fiolka, GTIN: 05038903003939;",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.528.2023.13.ELA, PLR.4500.529.2023.17.ELA, PLR.4500.530.2023.13.ELA; 15.05.2023",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej AOTMiT; stanowiska Rady Przejrzystości; rekomendacji Prezesa Agencji",
+  "termin_uwag": "28.07.2023r. OT.423.1.18.2023 Wniosek o objęcie refundacją leku Crysvita (burosumab) w ramach programu lekowego: „Leczenie chorych na hipofosfatemię sprzężoną z chromosomem X (XLH) (ICD 10E.83.3)\" Michał Opuchlik Rozdz. 4.3 (str. 50) W uwadze odniesiono do komentarza analityków Agencji dotyczącego braku długoterminowych wyników skuteczności i bezpieczeństwa burosumabu. Rozszerzono argumentację podaną w analizach. W oparciu m.in. o wynik badań CL201 i CL 205, danych z publikacji Glorieux 2022 oraz opinię profesora Colina Farquharsona wskazano na długoterminowe korzyści wynikające ze stosowania burosumabu obserwowane w dorosłym życiu. Biorąc pod uwagę, iż najdłuższe okresy obserwacji uwzględnione w opublikowanych dotychczas badaniach wyniosły ok. 3 lata, analitycy Agencji podtrzymują stanowisko o braku długoterminowych danych dotyczących wpływu burosumabu na odległe powikłania XLH. Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 44/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/044/AW/44_AW_OT.423.1.18.2023_Crysvita_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "12c8d2a60395b82b29f6cc8fb2915f1ee93dd96b7680ba172d1bb424649448cb",
+   "rozmiar": 1036458,
+   "tekst": "teksty/aotmit/2023/044/AW_12c8d2a603.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/044_AW_12c8d2a6_44_AW_OT.423.1.18.2023_Crysvita_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 44/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/044/AW/44_AW_OT.423.1.18.2023_Crysvita_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "6bf9aac8506303cc6e7899a3ad8e807888b2422b52de210f552f50d76be00e62",
+   "rozmiar": 3001922,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/044_AW_6bf9aac8_44_AW_OT.423.1.18.2023_Crysvita_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 44/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/044/AW/44_AW_OT.423.1.18.2023_Crysvita_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "712db126185def0c0129dbd76d01733d70fd3a0b742687202da782f7cd9611e6",
+   "rozmiar": 1475628,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/044_AW_712db126_44_AW_OT.423.1.18.2023_Crysvita_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 44/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/044/AW/44_AW_OT.423.1.18.2023_Crysvita_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "9cb8a861cc72085aecd150f82a7f977a7f48e87c2cf19c5071a72d16b9935ac6",
+   "rozmiar": 697590,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/044_AW_9cb8a861_44_AW_OT.423.1.18.2023_Crysvita_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 44/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/044/AW/44_AW_OT.423.1.18.2023_Crysvita_AR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "de25b60f0a4640bd2ca1b00b61968463372e03e8d1788e8d106ecfbf11c7811c",
+   "rozmiar": 265845,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/044_AW_de25b60f_44_AW_OT.423.1.18.2023_Crysvita_AR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 44/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/044/AW/44_AW_OT.423.1.18.2023_Crysvita_uzupelnienia.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "4afddd704cf9e9a063a10bec3639a0781a5c6a7f567c88e61389f6d534d038d4",
+   "rozmiar": 348198,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/044_AW_4afddd70_44_AW_OT.423.1.18.2023_Crysvita_uzupelnienia.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 44/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/044/AWA/44_AWA_OT.423.1.18.2023_Crysvita_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "05349cacdf7a8a50245b8aae9838e0cce3d9f8ea1ddcd7610f61aa2a4c263ad5",
+   "rozmiar": 1553429,
+   "tekst": "teksty/aotmit/2023/044/AWA_05349cacdf.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/044_AWA_05349cac_44_AWA_OT.423.1.18.2023_Crysvita_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 44/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/044/UW/44_UW_FORM_OT.423.1.18.2023_Crysvita.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "eba03a2677316a8f54b5be75a2265908cce8b927c87d3e47b14762d7ca5651e5",
+   "rozmiar": 39291,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/044_UW_eba03a26_44_UW_FORM_OT.423.1.18.2023_Crysvita.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 82/2023 do zlecenia 44/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/044/SRP/U_30_214_31072023_s_82_Crysvita_burosumab_w%20ref_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "f356294d0c989f58b826dfd9ab16a7d00975612c5a1d6511f1f278c3cc824859",
+   "rozmiar": 309098,
+   "tekst": "teksty/aotmit/2023/044/SRP_f356294d0c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/044_SRP_f356294d_U_30_214_31072023_s_82_Crysvita_burosumab_w_20ref_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 83/2023 do zlecenia 44/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/044/REK/BP%20RP%2083_2023%20Crysvita%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "ea6f9958fc87033b6e777988cfa999417c273c1ac067baf1d4fbe509dfe0b928",
+   "rozmiar": 480083,
+   "tekst": "teksty/aotmit/2023/044/REK_ea6f9958fc.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/044_REK_ea6f9958_BP_20RP_2083_2023_20Crysvita_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Michał Opuchlik"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Crysvita (burosumab) w ramach programu lekowego: „Leczenie chorych na hipofosfatemię sprzężoną z chromosomem X (XLH) (ICD 10E.83.3)\"",
+ "awa_nr": "OT.423.1.18.2023",
+ "utworzono": "2023-05-16 18:12:58",
+ "poprawiono": "2023-08-08 14:53:36",
+ "data_wplyniecia": "2023-05-15",
+ "nr": "44/2023",
+ "lp": 44,
+ "rok": 2023,
+ "produkt_lista": "Crysvita, Burosumab, roztwór do wstrzykiwań, 10mg, 1 fiolka, GTIN: 05038903003915;Crysvita, Burosumab, roztwór do wstrzykiwań, 20mg, 1 fiolka, GTIN: 05038903003922;Crysvita, Burosumab, roztwór do wstrzykiwań, 30mg, 1 fiolka, GTIN: 05038903003939;",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

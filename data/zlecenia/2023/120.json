@@ -1,0 +1,62 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8234-120-2023-zlc",
+ "pola": {
+  "produkt": "Liquigen, płyn, butelka 250 ml",
+  "wskazanie": "deficyt dehydrogenazy pirogronianowej, padaczka lekooporna, deficyt transportera glukozy GLUT-1, deficyt LCHAD, deficyt VLCAD, naczyniakowatość limfatyczna jelita cienkiego.",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.555.2023.1.KSz; 13.09.2023"
+ },
+ "dokumenty": [
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 122/2023 do zlecenia 120/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/120/SRP/U_42_297_23102023_s_122_Liquigen_import.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "4274b3d26d9b895d7603e459af16ddbe43e79e2cdd078171fc70dae42507ba16",
+   "rozmiar": 315171,
+   "tekst": "teksty/aotmit/2023/120/SRP_4274b3d26d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/120_SRP_4274b3d2_U_42_297_23102023_s_122_Liquigen_import.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 123/2023 do zlecenia 120/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/120/REK/RP_nr_123_2023_Liquigen_PO%20KOREKCIE-sig.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "150fe670872c80b44bc905d52be85cf3ffe52f758cbfcafb629b442d5331fa18",
+   "rozmiar": 483352,
+   "tekst": "teksty/aotmit/2023/120/REK_150fe67087.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/120_REK_150fe670_RP_nr_123_2023_Liquigen_PO_20KOREKCIE-sig.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "errata Liquigen",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/120/REK/errata%20rekomendacji%20123_2023%20Liquigen-sig.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "725aeb04fe5538aa457abd1e2da5ee70d25a668d965dc01d75c6cfe0561d4473",
+   "rozmiar": 277519,
+   "tekst": "teksty/aotmit/2023/120/REK_725aeb04fe.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/120_REK_725aeb04_errata_20rekomendacji_20123_2023_20Liquigen-sig.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/120/RPT/120_OT.4211.17.2023_Liquigen_23.10.19_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "2036e177ad671b173d54cf7d47d48120c1fea79d7cd845e14f558a02db8bcf06",
+   "rozmiar": 1156818,
+   "tekst": "teksty/aotmit/2023/120/RPT_2036e177ad.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/120_RPT_2036e177_120_OT.4211.17.2023_Liquigen_23.10.19_BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-10-25 13:02:21",
+ "poprawiono": "2024-01-31 20:30:11",
+ "data_wplyniecia": "2023-09-13",
+ "nr": "120/2023",
+ "lp": 120,
+ "rok": 2023,
+ "produkt_lista": "Liquigen, płyn, butelka 250 ml",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

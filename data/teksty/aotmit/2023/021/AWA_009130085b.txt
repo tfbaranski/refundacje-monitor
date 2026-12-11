@@ -1,0 +1,1187 @@
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Opdivo (niwolumab) 
+w leczeniu uzupełniającym raka urotelialnego u dorosłych 
+z ekspresją PD-L1 na komórkach guza ≥ 1% z wysokim 
+ryzykiem nawrotu po radykalnej cystektomii z cechą R0 
+Analiza weryfikacyjna 
+nr OT.423.1.5.2023 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Data ukończenia: 24.05.2023 r. 
+Opdivo (niwolumab) OT.423.1.5.2023
+ 
+ 
+Analiza weryfikacyjna Agencji Oceny Technologii Medycznych i Taryfikacji 2/61 
+KARTA NIEJAWNOŚCI 
+Dane zakreślone kolorem żółtym stanowią informacje publiczne podlegające wyłączeniu ze względu 
+na tajemnicę przedsiębiorcy (Bristol-Myers Squibb Pharma EEIG). 
+Zakres wyłączenia jawności: dane objęte oświadczeniem Bristol-Myers Squibb Pharma EEIG o zakresie 
+tajemnicy przedsiębiorcy. 
+Podstawa prawna wyłączenia jawności: art. 5 ust. 2 ustawy z dnia 6 września 2001 r. o dostępie do informacji 
+publicznej (Dz. U. z 2020 r., poz. 2176 z późn. zm.) w zw. z art. 11 ust. 2 ustawy z dnia 16 kwietnia 1993 r. 
+o zwalczaniu nieuczciwej konkurencji (Dz. U. z 2020 r., poz. 1913 z późn. zm.). 
+Organ dokonujący wyłączenia jawności: Agencja Oceny Technologii Medycznych i Taryfikacji. 
+Podmiot, w interesie którego dokonano wyłączenia jawności: Bristol-Myers Squibb Pharma EEIG 
+ 
+Dane zakreślone kolorem czerwonym stanowią informacje publiczne podlegające wyłączeniu ze względu 
+na prywatność osoby fizycznej. 
+Zakres wyłączenia jawności: dane osobowe.  
+Podstawa prawna wyłączenia jawności: art. 5 ust. 2 ustawy z dnia 6 września 2001 r. o dostępie do informacji 
+publicznej (Dz. U. z 2020 r., poz. 2176 z późn. zm.) w zw. z art. 11 ust. 2 ustawy z dnia 16 kwietnia 1993 r. 
+o zwalczaniu nieuczciwej konkurencji (Dz. U. z 2020 r., poz. 1913 z późn. zm.). 
+Organ dokonujący wyłączenia jawności: Agencja Oceny Technologii Medycznych i Taryfikacji. 
+Podmiot, w interesie którego dokonano wyłączenia jawności: osoba fizyczna. 
+ 
+Dane zakreślone kolorem czarnym stanowią informacje publiczne podlegające wyłączeniu ze względu 
+na tajemnicę przedsiębiorcy (nie dotyczy). 
+Zakres wyłączenia jawności: dane objęte oświadczeniem o zakresie tajemnicy przedsiębiorcy.  
+Podstawa prawna wyłączenia jawności: art. 5 ust.1 ustawy z dnia 6 września 2001 r. o dostępie do informacji 
+publicznej (Dz. U. z 2020 r., poz. 2176 z późn. zm.) w zw. z rozporządzeniem Parlamentu Europejskiego i Rady (UE) 
+2016/679 z dnia 27 kwietnia 20161 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych 
+osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne 
+rozporządzenie o ochronie danych) (Dz. U. UE.L. z 2016 r.119.1). 
+Organ dokonujący wyłączenia jawności: Agencja Oceny Technologii Medycznych i Taryfikacji. 
+Podmioty, w interesie których dokonano wyłączenia jawności: nie dotyczy  
+ 
+Opdivo (niwolumab) OT.423.1.5.2023
+ 
+ 
+Analiza weryfikacyjna Agencji Oceny Technologii Medycznych i Taryfikacji 3/61 
+Wykaz wybranych skrótów 
+95% CI przedział ufności dla α=0,05 
+AE analiza ekonomiczna 
+AEs zdarzenia niepożądane (ang. adverse events) 
+Agencja / AOTMiT Agencja Oceny Technologii Medycznych i Taryf kacji 
+AKL analiza kliniczna 
+AR analiza racjonalizacyjna 
+ATC klasyfikacja anatomiczno-terapeutyczno-chemiczna 
+AWA analiza weryf kacyjna Agencji 
+AWB analiza wpływu na budżet 
+BSC najlepsze leczenie wspomagające 
+CHB cena hurtowa brutto 
+ChPL Charakterystyka Produktu Leczniczego 
+CI przedział ufności (confidence interval)  
+COVID-19 choroba koronawirusowa typu 2019 (od ang. coronavirus disease 2019) 
+CZN cena zbytu netto 
+DDD określona dawka dobowa / dzienna dawka leku (ang. defined daily dose) 
+EAN europejski kod towarowy (ang. european article number) 
+EMA Europejska Agencja Leków (ang. European Medicines Agency) 
+FDA Agencja ds. Żywności i Leków (ang. Food and Drug Administration) 
+G-BA Gemeinsame Bundesausschuss 
+GUS Główny Urząd Statystyczny 
+HAS Haute Autorité de Santé 
+HR iloraz hazardów (hazard ratio) 
+HRQoL jakość życia związana ze zdrowiem 
+HTA ocena technologii medycznych (ang. health technology assessment) 
+ICD-10 międzynarodowa klasyfikacja chorób i stanów zdrowia 
+ICUR inkrementalny współczynnik kosztów użyteczności (incremental cost utility ratio) 
+JGP jednorodna grupa pacjentów 
+Komparator 
+interwencja alternatywna finansowana w tożsamym wskazaniu ze środków publicznych na terytorium 
+Rzeczypospolitej Polskiej, zgodnie ze stanem faktycznym w dniu złożenia wniosku, opcjonalna wobec interwencji 
+ocenianej 
+LEK baza Narodowego Funduszu Zdrowia, w której gromadzone są informacje dotyczące realizacji recept aptecznych u pacjentów 
+Lek 
+produkt leczniczy w rozumieniu ustawy z dnia 6 września 2011 r. – Prawo farmaceutyczne (Dz. U. z 2021 r. 
+poz. 974, 981) 
+substancja lub mieszanina substancji, przedstawiana jako posiadająca właściwości zapobiegania lub leczenia 
+chorób występujących u ludzi lub zwierząt lub podawana w celu postawienia diagnozy lub w celu przywrócenia, 
+poprawienia lub modyfikacji fizjologicznych funkcji organizmu poprzez działanie farmakologiczne, 
+immunologiczne lub metaboliczne 
+MD różnica średnich (mean difference) 
+MZ Ministerstwo Zdrowia 
+NCPE National Centre for Pharmacoeconomics 
+Opdivo (niwolumab) OT.423.1.5.2023
+ 
+ 
+Analiza weryfikacyjna Agencji Oceny Technologii Medycznych i Taryfikacji 4/61 
+nd nie dotyczy 
+NFZ Narodowy Fundusz Zdrowia 
+NICE National Institute for Health and Care Excellence 
+OR iloraz szans (odds ratio) 
+PESEL numer identyfikacyjny zgodny z Powszechnym Elektronicznym Systemem Ewidencji Ludności  
+PKB produkt krajowy brutto 
+PO poziom odpłatności 
+QALY lata życia skorygowane o jakość (quality adjusted life years) 
+RCT randomizowane badania kliniczne 
+Rozporządzenie 
+ws. analizy 
+weryfikacyjnej 
+rozporządzenie Ministra Zdrowia z dnia 18 grudnia 2013 r. w sprawie sposobu i procedur przygotowania analizy 
+weryfikacyjnej Agencji Oceny Technologii Medycznych oraz wysokości opłaty za tę analizę  
+(Dz. U. z 2014 r., poz. 4) 
+Rozporządzenie 
+ws. wymagań 
+minimalnych 
+rozporządzenie Ministra Zdrowia z dnia 8 stycznia 2021 r. w sprawie minimalnych wymagań, jakie muszą 
+spełniać analizy uwzględnione we wnioskach o objęcie refundacją i ustalenie urzędowej ceny zbytu, o objęcie 
+refundacją i ustalenie urzędowej ceny zbytu technologii lekowej o wysokiej wartości klinicznej oraz 
+o podwyższenie urzędowej ceny zbytu leku, środka spożywczego specjalnego przeznaczenia żywieniowego, 
+wyrobu medycznego, które nie mają odpowiednika refundowanego w danym wskazaniu  
+(Dz. U. z 2021 r., poz. 74) 
+RR ryzyko względne (relative risk, risk ratio) 
+SAEs ciężkie zdarzenia niepożądane (ang. serious adverse events) 
+SD odchylenie standardowe (ang. standard deviation) 
+SMC Scottish Medicines Consortium 
+SMPT system monitorowania programów terapeutycznych 
+SWIAD baza świadczeń NFZ 
+Technologia 
+technologia medyczna w rozumieniu art. 5 pkt 42 b ustawy o świadczeniach  
+leki, urządzenia, procedury diagnostyczne i terapeutyczne stosowane w określonych wskazaniach, a także 
+organizacyjne systemy wspomagające, w obrębie których wykonywane są świadczenia zdrowotne 
+lub środek spożywczy specjalnego przeznaczenia żywieniowego lub wyrób medyczny w rozumieniu art. 2 pkt 21 
+i 28 ustawy o refundacji 
+środek spożywczy, o którym mowa w art. 24 ust. 2 pkt 1 i 4 ustawy z dnia 25 sierpnia 2006 r. o bezpieczeństwie 
+żywności i żywienia (Dz. U. z 2020 r. poz. 2021) przeznaczony do dietetycznego odżywiania pacjentów pod 
+nadzorem lekarza, którego stosowania nie można uniknąć przez modyfikację normalnej diety lub podawanie 
+innych środków spożywczych specjalnego przeznaczenia żywieniowego 
+wyrób medyczny, wyposażenie wyrobu medycznego, wyrób medyczny do diagnostyki in vitro, wyposażenie 
+wyrobu medycznego do diagnostyki in vitro, o których mowa w art. 2 ust. 1 pkt 33, 34, 38 i 39 ustawy z dnia 
+20 maja 2010 r. o wyrobach medycznych 
+UCZ urzędowa cena zbytu 
+URPL Urząd Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych 
+Ustawa o refundacji ustawa z dnia 12 maja 2011 r. o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych (Dz. U. z 2015 r., poz. 345 z późn. zm.) 
+Ustawa 
+o świadczeniach 
+ustawa z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych 
+(Dz. U. z 2016 r., poz. 1793, z późn. zm.) 
+WDŚ wysokość dopłaty świadczeniobiorcy 
+WHO Światowa Organizacja Zdrowia (ang. World Health Organization) 
+WLF wysokość limitu finansowania 
+Wnioskodawca wnioskodawca w rozumieniu art. 2 pkt 27 ustawy o refundacji 
+Wytyczne AOTMiT 
+Wytyczne przeprowadzania Oceny Technologii Medycznych (HTA). Załącznik do Zarządzenia nr 40/2016 
+Prezesa Agencji Oceny Technologii Medycznych i Taryfikacji z dnia 13 września 2016 r. w sprawie wytycznych 
+oceny świadczeń opieki zdrowotnej.  
+Opdivo (niwolumab) OT.423.1.5.2023
+ 
+ 
+Analiza weryfikacyjna Agencji Oceny Technologii Medycznych i Taryfikacji 5/61 
+Spis treści 
+1. Informacje o wniosku .................................................................................................................................... 7 
+2. Przedmiot i historia zlecenia ........................................................................................................................ 8 
+2.1. Korespondencja w sprawie ................................................................................................................... 8 
+2.2. Kompletność dokumentacji ................................................................................................................... 8 
+3. Problem decyzyjny ........................................................................................................................................ 9 
+3.1. Technologia wnioskowana .................................................................................................................... 9 
+3.1.1. Informacje podstawowe ......................................................................................................... 9 
+3.1.1.1. Charakterystyka wnioskowanej technologii ......................................................... 9 
+3.1.1.2. Status rejestracyjny wnioskowanej technologii .................................................. 11 
+3.1.1.3. Wcześniejsze oceny wnioskowanej technologii ................................................ 12 
+3.1.2. Wnioskowane warunki objęcia refundacją ........................................................................... 12 
+3.1.2.1. Wnioskowany sposób finansowania .................................................................. 12 
+3.1.2.2. Ocena analityków Agencji .................................................................................. 12 
+3.2. Problem zdrowotny .............................................................................................................................. 13 
+3.3. Liczebność i charakterystyka populacji wnioskowanej ....................................................................... 15 
+3.3.1. Metodologia badania rzeczywistej praktyki klinicznej .......................................................... 15 
+3.3.2. Liczebność populacji ............................................................................................................ 15 
+3.3.3. Stosowane opcje terapeutyczne .......................................................................................... 18 
+3.3.4. Refundacja u pacjentów z atopowym zapaleniem skóry ..................................................... 22 
+3.3.5. Opinie ekspertów klinicznych ............................................................................................... 22 
+3.4. Rekomendowane / stosowane technologie medyczne ....................................................................... 23 
+3.4.1. Rekomendacje i wytyczne kliniczne .................................................................................... 23 
+3.4.2. Opinie ekspertów klinicznych ............................................................................................... 24 
+3.5. Refundowane technologie medyczne ................................................................................................. 25 
+3.6. Technologie alternatywne wskazane przez wnioskodawcę ................................................................ 25 
+4. Ocena analizy klinicznej ............................................................................................................................. 26 
+4.1. Ocena metodyki przeglądu systematycznego wnioskodawcy ............................................................ 26 
+4.1.1. Ocena kryteriów włączenia/wykluczenia.............................................................................. 26 
+4.1.2. Ocena strategii wyszukiwania .............................................................................................. 27 
+4.1.3. Opis badań włączonych do przeglądu wnioskodawcy......................................................... 27 
+4.1.3.1. Charakterystyka badań włączonych do przeglądu wnioskodawcy .................... 28 
+4.1.3.2. Ocena jakości badań włączonych do przeglądu wnioskodawcy ....................... 29 
+4.1.3.3. Ocena syntezy wyników w przeglądzie systematycznym wnioskodawcy ......... 30 
+4.2. Wyniki analizy skuteczności i bezpieczeństwa ................................................................................... 31 
+4.2.1. Wyniki przeglądu systematycznego wnioskodawcy ............................................................ 31 
+4.2.1.1. Wyniki analizy skuteczności .............................................................................. 31 
+4.2.1.2. Wyniki analizy bezpieczeństwa ......................................................................... 34 
+4.2.2. Informacje na podstawie innych źródeł................................................................................ 36 
+Opdivo (niwolumab) OT.423.1.5.2023
+ 
+ 
+Analiza weryfikacyjna Agencji Oceny Technologii Medycznych i Taryfikacji 6/61 
+4.2.2.1. Dodatkowe informacje dotyczące skuteczności i bezpieczeństwa .................... 36 
+4.2.2.2. Informacje na temat bezpieczeństwa skierowane do osób wykonujących 
+zawody medyczne ............................................................................................. 39 
+5. Ocena analizy ekonomicznej ...................................................................................................................... 40 
+5.1. Przedstawienie metodyki analizy ekonomicznej wnioskodawcy ......................................................... 40 
+5.1.1. Opis i struktura modelu wnioskodawcy................................................................................ 40 
+5.1.2. Dane wejściowe do modelu ................................................................................................. 40 
+5.2. Wyniki analizy ekonomicznej wnioskodawcy ...................................................................................... 40 
+5.2.1. Wyniki analizy podstawowej ................................................................................................ 40 
+5.2.2. Wyniki analizy progowej ...................................................................................................... 41 
+5.2.3. Wyniki analiz wrażliwości ..................................................................................................... 41 
+5.3. Ocena metodyki analizy ekonomicznej wnioskodawcy ....................................................................... 41 
+5.3.1. Ocena założeń i struktury modelu wnioskodawcy ............................................................... 42 
+5.3.2. Ocena danych wejściowych do modelu ............................................................................... 42 
+5.3.3. Ocena walidacji .................................................................................................................... 42 
+5.3.4. Obliczenia własne Agencji ................................................................................................... 42 
+6. Ocena analizy wpływu na budżet ............................................................................................................... 43 
+6.1. Przedstawienie metodyki analizy wpływu na budżet wnioskodawcy .................................................. 43 
+6.1.1. Opis modelu wnioskodawcy ................................................................................................ 43 
+6.1.2. Dane wejściowe do modelu ................................................................................................. 43 
+6.2. Wyniki analizy wpływu na budżet wnioskodawcy ............................................................................... 44 
+6.3. Ocena metodyki analizy wpływu na budżet wnioskodawcy ................................................................ 45 
+6.3.1. Ocena modelu wnioskodawcy ............................................................................................. 46 
+6.3.2. Wyniki analiz wrażliwości ..................................................................................................... 46 
+6.3.3. Obliczenia własne Agencji ................................................................................................... 46 
+7. Analiza racjonalizacyjna – rozwiązania proponowane przez wnioskodawcę ....................................... 47 
+8. Uwagi do zapisów programu lekowego .................................................................................................... 48 
+9. Przegląd rekomendacji refundacyjnych .................................................................................................... 50 
+10. Warunki objęcia refundacją w innych państwach ................................................................................... 52 
+11. Kluczowe informacje i wnioski .................................................................................................................. 53 
+12. Wykaz niezgodności analiz względem wymagań minimalnych ............................................................. 58 
+13. Wykaz niezgodności analiz względem wytycznych HTA ........................................................................ 59 
+14. Źródła ............................................................................................................................................................ 60 
+15. Załącznik (szczegóły obwieszczenia z 1 maja 2023 r.) ............................................................................ 61 
+Opdivo (niwolumab) OT.423.1.5.2023
+ 
+ 
+Analiza weryfikacyjna Agencji Oceny Technologii Medycznych i Taryfikacji 7/61 
+1. Informacje o wniosku 
+Data (DD.MM.RRRR) i znak pisma z Ministerstwa Zdrowia 
+przekazującego kopię wniosku wraz z analizami  
+01.03.2023 r. 
+PLR.4500.2414.2022.15.ELA 
+PLR.4500.2413.2022.20.ELA 
+Przedmiot wniosku (art. 24 ust. 1 ustawy o refundacji) – wniosek o: 
+• objęcie refundacją i ustalenie urzędowej ceny zbytu leku  
+Wnioskowana technologia: 
+• Produkt leczniczy:  
+Opdivo (niwolumab), konc. do sporządzania r-ru do inf., 10 mg/ml, 1 fiol. 10 ml, GTIN: 05909991220518; 
+Opdivo (niwolumab), konc. do sporządzania r-ru do inf., 10 mg/ml, 1 fiol. 4 ml, GTIN: 05909991220501 
+Wnioskowane wskazanie: 
+„Leczenie pacjentów z rakiem urotelialnym (ICD-10: C61, C65, C66, C67, C68)” 
+Wnioskowana kategoria dostępności refundacyjnej (zgodnie z wnioskiem i art. 6 ust. 1 ustawy o refundacji): 
+• Lek stosowany w ramach programu lekowego 
+Deklarowany poziom odpłatności: 
+• bezpłatnie 
+Proponowana cena zbytu netto:  
+•   ł – 10 ml;   ł – 4 ml  
+Czy wniosek obejmuje instrumenty dzielenia ryzyka? 
+     
+Analizy załączone do wniosku: 
+▪ analiza kliniczna 
+▪ analiza ekonomiczna 
+▪ analiza wpływu na budżet podmiotu zobowiązanego do finansowania świadczeń 
+ze środków publicznych 
+▪ analiza racjonalizacyjna 
+▪ analiza problemu decyzyjnego  
+Podmiot odpowiedzialny: 
+Bristol-Myers Squibb Pharma EEIG 
+Plaza 254 
+Blanchardstown Corporate Park 2 
+Dublin 15, D15 T867 
+Irlandia 
+Wnioskodawca: 
+Bristol-Myers Squibb Polska sp. z o.o. 
+Al. Armii Ludowej 26 
+00-609 Warszawa 
+Polska 
+Opdivo (niwolumab) OT.423.1.5.2023
+ 
+ 
+Analiza weryfikacyjna Agencji Oceny Technologii Medycznych i Taryfikacji 8/61 
+2. Przedmiot i historia zlecenia 
+2.1. Korespondencja w sprawie 
+Pismem z dnia 01.03.202 r., znak PLR.4500.2414.2022.15.ELA, PLR.4500.2413.2022.20.ELA (data wpływu 
+do AOTMiT 01.03.2022 r.), Minister Zdrowia zlecił przygotowanie analizy weryfikacyjnej AOTMiT, stanowiska 
+Rady Przejrzystości oraz rekomendacji Prezesa AOTMiT na zasadzie art. 35 ust. 1 ustawy z dnia 12 maja 
+2011 r. o refundacji leków, środków spożywczych specjalnego przeznaczenia oraz wyrobów medycznych 
+(Dz. U. z 2022 r. poz. 2555, z późn. zm.) w przedmiocie objęcia refundacją produktu leczniczego: 
+• Opdivo (niwolumab) konc. do sporządzania r-ru do inf., 10 mg/ml, 1 fiol. 10 ml, GTIN: 05909991220518; 
+• Opdivo (niwolumab) konc. do sporządzania r-ru do inf., 10 mg/ml, 1 fiol. 4 ml, GTIN: 05909991220501, 
+w ramach aktualnie funkcjonującego programu lekowego B.141 „Leczenie pacjentów z rakiem urotelialnym 
+(ICD-10: C61, C65, C66, C67, C68)”. 
+W dniu 15 marca 2022 r., pismem znak OT.034.2.3.2023.1.JC Prezes Agencji zwrócił się do Ministra Zdrowia 
+z prośbą o wyrażenie zgody na przesunięcie terminu rozpoczęcia prac m.in. dla ww. zlecenia z uwagi na dużą 
+liczbę zleceń. Dnia 3 kwietnia 2023 r. Minister Zdrowia w piśmie PLR.4504.351.2023.JKB wyraził zgodę 
+na przesunięcie terminu realizacji zlecenia oraz przedłużył dostęp do dokumentacji dla Agencji Oceny 
+Technologii Medycznych i Taryfikacji w systemie SOLR. Za nową datę wpływu uznano 24.03.2023 r. 
+Analizy załączone do wniosku nie spełniały wymagań zawartych w rozporządzeniu ws. minimalnych wymagań, 
+o czym wnioskodawca został poinformowany przez Agencję pismem z dnia 13 kwietnia 2023 r., znak 
+OT.423.1.5.2023.2.MKS. Wnioskodawca przekazał uzupełnienia w dniu 04.05.2023 r. 
+2.2. Kompletność dokumentacji 
+Zweryfikowane przez analityków Agencji zostały następujące analizy: 
+▪ Niwolumab (Opdivo) w leczeniu uzupełniającym raka urotelialnego naciekającego błonę mięśniową, 
+Analiza problemu decyzyjnego, HealthQuest sp. z o.o., Warszawa 2023 r.; 
+▪ Niwolumab (Opdivo) w leczeniu uzupełniającym raka urotelialnego naciekającego błonę mięśniową, 
+Analiza kliniczna, HealthQuest sp. z o.o., Warszawa 2023 r.; 
+▪ Niwolumab (Opdivo) w leczeniu uzupełniającym raka urotelialnego naciekającego błonę mięśniową, 
+Analiza ekonomiczna, HealthQuest sp. z o.o., Warszawa 2023 r.; 
+▪ Niwolumab (Opdivo) w leczeniu uzupełniającym raka urotelialnego naciekającego błonę mięśniową, 
+Analiza wpływu na budżet, HealthQuest sp. z o.o., Warszawa 2023 r.; 
+▪ Niwolumab (Opdivo) w leczeniu uzupełniającym raka urotelialnego naciekającego błonę mięśniową, 
+Analiza racjonalizacyjna, HealthQuest sp. z o.o., Warszawa, 2023 r.; 
+▪ Niwolumab (Opdivo) w leczeniu uzupełniającym raka urotelialnego naciekającego błonę mięśniową, 
+Uzupełnienie analiz HTA względem minimalnych wymagań, HealthQuest sp. z o.o., Warszawa 2023 r. 
+Opdivo (niwolumab) OT.423.1.5.2023
+ 
+ 
+Analiza weryfikacyjna Agencji Oceny Technologii Medycznych i Taryfikacji 9/61 
+3. Problem decyzyjny 
+3.1. Technologia wnioskowana 
+3.1.1. Informacje podstawowe 
+3.1.1.1. Charakterystyka wnioskowanej technologii 
+Tabela 1. Charakterystyka ocenianego produktu leczniczego 
+Nazwa handlowa, postać 
+i dawka – opakowanie – 
+kod EAN 
+Opdivo (niwolumab), konc. do sporządzania r-ru do inf., 10 mg/ml, 1 fiol. 10 ml, GTIN: 05909991220518; 
+Opdivo (niwolumab), konc. do sporządzania r-ru do inf., 10 mg/ml, 1 fiol. 4 ml, GTIN: 05909991220501 
+Kod ATC 
+L01FF01  
+leki przeciwnowotworowe, przeciwciała monoklonalne i koniugaty leków z przeciwciałami, inhibitory 
+PD-1/PDL-1 (białko programowanej śmierci 1/ligand śmierci 1) 
+Substancja czynna niwolumab 
+Kryteria kwalifikacji 
+Niwolumab stosowany jest w leczeniu uzupełniającym raka urotelialnego naciekającego błonę mięśniową 
+u dorosłych z ekspresją PD-L1 na komórkach guza ≥ 1% i z wysokim ryzykiem nawrotu po radykalnej 
+cystektomii z cechą R0. 
+Kryteria kwalifikacji do leczenia uzupełniającego niwolumabem: 
+1) histologicznie potwierdzone rozpoznanie raka urotelialnego (lub o mieszanej histopatologii 
+z dominacją komponenty urotelialnej) naciekającego błonę mięśniową, bez obecności 
+przerzutów odległych;  
+2) przeprowadzenie radykalnej cystektomii z cechą R0 w okresie do 120 dni przed włączeniem 
+do leczenia; 
+3) niestosowanie adjuwantowej terapii systemowej lub radioterapii po radykalnej chirurgicznej resekcji 
+raka urotelialnego;  
+4) dopuszczalne jest wcześniejsze leczenie neoadjuwantowe z wykorzystaniem chemioterapii opartej 
+na cisplatynie;  
+5) potwierdzenie badaniem histopatologicznym wysokiego nawrotu nowotworu; 
+a) stopień zaawansowania pT3-pT4a lub pN+ w przypadku pacjentów, u których nie 
+zastosowano neoadjuwantowej chemioterapii opartej na platynie; 
+b) stopień zaawansowania ypT2-ypT4a lub ypN+ w przypadku pacjentów po zastosowaniu 
+neoadjuwantowej chemioterapii opartej na platynie;  
+6) potwierdzenie poziomu ekspresji PD-L1 na komórkach nowotworowych ≥ 1%;  
+7) stan sprawności 0-1 wg. kryteriów Zubroda-WHO lub ECOG;  
+8) wiek powyżej 18. roku życia; 
+9) niestosowanie systemowych leków kortykosteroidowych (w dawce przekraczającej 10 mg 
+prednizonu na dobę lub równoważnej innego leku kortykosteroidowego) lub leków 
+immunosupresyjnych w ciągu 14 dni przed rozpoczęciem leczenia (kortykosteroidy wziewne 
+są dozwolone); 
+10) nieobecność aktywnych chorób autoimmunologicznych z wyłączeniem cukrzycy typu 1, 
+niedoczynności tarczycy, łuszczycy, bielactwa i zespołu Sjögrena; 
+11) nieobecność innych nowotworów złośliwych niekontrolowanych leczeniem; 
+12) negatywny wywiad w kierunku HIV lub AIDS;  
+13) nieobecność istotnych schorzeń współistniejących stanowiących przeciwskazanie do terapii 
+stwierdzonych przez lekarza prowadzącego w oparciu o aktualną na dzień wydania decyzji 
+Charakterystykę Produktu Leczniczego oraz wytyczne Polskiego Towarzystwa Onkologii Klinicznej 
+w leczeniu raka urotelialnego; 
+14) adekwatna wydolność narządowa określona na podstawie badań laboratoryjnych krwi pozwalająca 
+na zastosowanie leku zgodnie z aktualną na dzień wydania decyzji Charakterystyką Produktu 
+Leczniczego; 
+15) wykluczenie ciąży lub karmienia piersią u pacjentek w wieku rozrodczym; 
+16) brak nadwrażliwości na przeciwciała monoklonalne w wywiadzie; 
+Kryteria kwalifikacji muszą być spełnione łącznie. 
+Opdivo (niwolumab) OT.423.1.5.2023
+ 
+ 
+Analiza weryfikacyjna Agencji Oceny Technologii Medycznych i Taryfikacji 10/61 
+W celu kontynuacji terapii, do programu lekowego mogą zostać włączeni pacjenci leczeni niwolumabem 
+w ramach innego sposobu finansowania (poza badaniami klinicznymi) do momentu objęcia refundacją leku 
+w programie lekowym, pod warunkiem, iż w momencie rozpoczęcia leczenia spełniali kryteria kwalifikacji 
+uwzględnione w punkcie 1 oraz nie spełniali kryteriów uwzględnionych w punkcie 3.  
+W programie istnieje jednorazowa możliwość leczenia immunoterapią. 
+Kryteria wyłączające 
+1) progresja choroby nowotworowej oceniona zgodnie z kryteriami RECIST 1.1. (z możliwością 
+potwierdzenia progresji w kolejnym badaniu po upływie przynajmniej 4 tygodni); 
+2) pogorszenie (istotne klinicznie) stanu pacjenta w związku z nowotworem bez progresji 
+potwierdzonej w badaniu przedmiotowym lub obrazowym; 
+3) wystąpienie toksyczności leczenia będącej zagrożeniem życia według aktualnych kryteriów 
+klasyfikacji CTC-AE; 
+4) wystąpienie nawracającej lub nieakceptowalnej toksyczności leczenia w stopniu 3. lub 4. według 
+aktualnych kryteriów klasyfikacji CTC-AE (wznowienie leczenia możliwe po ustąpieniu objawów 
+toksyczności lub zmniejszeniu nasilenia do stopnia 1. lub 2.); 
+5) długotrwałe pogorszenie sprawności ogólnej do stopnia 2- 4 według kryteriów Zubroda-WHO 
+lub ECOG; 
+6) wystąpienie nadwrażliwości na lek, białko mysie lub substancję pomocniczą uniemożliwiające 
+kontynuację leczenia; 
+7) pogorszenie jakości życia o istotnym znaczeniu według oceny lekarza; 
+8) okres ciąży lub karmienia piersią – z wyjątkiem przypadków, w których lekarz wspólnie 
+z Konsultantem Krajowym lub Konsultantem Wojewódzkim oceni, że ryzyko zastosowania terapii 
+przeciwnowotworowej ma większą korzyść niż ryzyko i uzasadnione jest finansowanie terapii 
+w programie w takim przypadku 
+Monitorowanie leczenia 
+1) TK lub MR odpowiedniego obszaru; 
+2) RTG klatki piersiowej - jeżeli nie jest wykonywane badanie TK; 
+3) inne badania obrazowe w razie wskazań klinicznych. 
+Badania wykonuje się: 
+1) co 12 tygodni lub częściej, jeśli wymaga tego stan kliniczny pacjenta; 
+2) w chwili wyłączenia z programu, o ile nie nastąpiło z powodu udokumentowanej progresji 
+choroby. 
+Wykonane badania obrazowe muszą umożliwić obiektywną ocenę odpowiedzi na leczenie. 
+Ocena odpowiedzi na leczenie powinna być przeprowadzana zgodnie z kryteriami RECIST 1.1.  
+Określenie czasu 
+leczenia w programie 
+Leczenie trwa do czasu podjęcia przez lekarza prowadzącego decyzji o wyłączeniu świadczeniobiorcy 
+z programu zgodnie z kryteriami wyłączenia. W zależności od indywidualnej tolerancji i bezpieczeństwa 
+stosowania leczenie może być odroczone lub przerwane. 
+W przypadku terapii niwolumabem leczenie trwa maksymalnie 12 miesięcy, możliwe jest okresowe 
+przerwanie leczenia w przypadkach wystąpienia działań niepożądanych lub z innych powodów. 
+Maksymalny okres opóźnienia podania kolejnego kursu leczenia może wynosić 8 tygodni; 
+Droga podania dożylna 
+Mechanizm działania 
+na podstawie ChPL 
+Niwolumab jest ludzkim przeciwciałem monoklonalnym (HuMAb), z klasy immunoglobulin G4 (IgG4), 
+które wiąże się z receptorem zaprogramowanej śmierci-1 (PD-1) i blokuje jego oddziaływanie z PD-L1 
+i PD-L2. Receptor PD-1 jest ujemnym regulatorem aktywności limfocytów T i wykazano, że uczestniczy 
+w kontroli odpowiedzi immunologicznej ze strony limfocytów T.  
+Przyłączenie się do receptora PD-1 ligandów PD-L1 i PD-L2, które są obecne na komórkach prezentujących 
+przeciwciała i mogą ulegać ekspresji w komórkach nowotworów lub w innych komórkach występujących 
+w mikrośrodowisku guza, powoduje zahamowanie proliferacji limfocytów T oraz wydzielania cytokin. 
+Niwolumab nasila odpowiedź limfocytów T, w tym odpowiedzi przeciwnowotworowe, poprzez zablokowanie 
+przyłączania się ligandów PD-L1 i PD-L2 do receptora PD-1.  
+W modelach myszy syngenicznych zablokowanie aktywności receptora PD-1 powodowało zmniejszenie 
+wzrostu guza. 
+Skojarzone działanie hamujące niwolumabu (anty-PD-1) i ipilimumabu (anty-CTLA-4) powoduje lepszą 
+odpowiedź przeciwnowotworową w czerniaku z przerzutami.  
+W mysich syngenicznych modelach nowotworów podwójna blokada PD-1 i CTLA-4 skutkowała 
+synergistycznym działaniem przeciwnowotworowym. 
+Źródło: ChPL Opdivo  
+Opdivo (niwolumab) OT.423.1.5.2023
+ 
+ 
+Analiza weryfikacyjna Agencji Oceny Technologii Medycznych i Taryfikacji 11/61 
+3.1.1.2. Status rejestracyjny wnioskowanej technologii 
+Tabela 2. Status rejestracyjny wnioskowanego produktu leczniczego 
+Pozwolenie na 
+dopuszczenie do obrotu 
+Data wydania pierwszego pozwolenia na dopuszczenie do obrotu: 19 czerwca 2015 
+Data ostatniego przedłużenia pozwolenia: 23 kwietnia 2020 
+Zarejestrowane wskazania 
+do stosowania 
+OPDIVO w monoterapii lub w skojarzeniu z ipilimumabem jest wskazany do leczenia zaawansowanego 
+czerniaka (nieoperacyjnego lub przerzutowego) u dorosłych. W porównaniu do niwolumabu w monoterapii 
+dłuższy czas przeżycia bez progresji choroby (PFS) i przeżycia całkowitego (OS) dla niwolumabu 
+w skojarzeniu z ipilimumabem został stwierdzony tylko u pacjentów z małą ekspresją PD-L1 
+na komórkach guza.  
+OPDIVO w monoterapii jest wskazany do leczenia uzupełniającego czerniaka z zajęciem węzłów 
+chłonnych lub z przerzutami, u dorosłych po całkowitej resekcji.  
+OPDIVO w skojarzeniu z ipilimumabem i 2 cyklami chemioterapii opartej na pochodnych platyny jest 
+wskazany do leczenia pierwszej linii niedrobnokomórkowego raka płuca z przerzutami u dorosłych, 
+u których w tkance nowotworowej nie występują mutacje aktywujące w genie EGFR lub translokacje 
+w genie ALK.  
+OPDIVO w monoterapii jest wskazany w leczeniu miejscowo zaawansowanego lub z przerzutami 
+niedrobnokomórkowego raka płuca po wcześniejszej chemioterapii u dorosłych.  
+OPDIVO w skojarzeniu z ipilimumabem jest wskazany do leczenia pierwszej linii nieoperacyjnego 
+złośliwego międzybłoniaka opłucnej, u dorosłych pacjentów.  
+OPDIVO w monoterapii jest wskazany do leczenia zaawansowanego raka nerkowokomórkowego 
+po wcześniejszym leczeniu u dorosłych.  
+OPDIVO w skojarzeniu z ipilimumabem jest wskazany do leczenia pierwszej linii zaawansowanego raka 
+nerkowokomórkowego, u dorosłych pacjentów z pośrednim lub niekorzystnym rokowaniem.  
+OPDIVO w skojarzeniu z kabozantynibem jest wskazany do leczenia pierwszej linii zaawansowanego raka 
+nerkowokomórkowego, u dorosłych pacjentów (patrz punkt 5.1).  
+OPDIVO w monoterapii jest wskazany w leczeniu dorosłych pacjentów z nawrotowym lub opornym 
+na leczenie klasycznym chłoniakiem Hodgkina po autologicznym przeszczepieniu komórek macierzystych 
+szpiku (ang. autologous stem cell transplant, ASCT) i leczeniu brentuksymabem z wedotyną.  
+OPDIVO w monoterapii jest wskazany w leczeniu nawrotowego lub z przerzutami płaskonabłonkowego 
+raka głowy i szyi, który uległ progresji podczas lub po zakończeniu terapii opartej na pochodnych platyny 
+u dorosłych.  
+OPDIVO w monoterapii jest wskazany w leczeniu nieoperacyjnego raka urotelialnego miejscowo 
+zaawansowanego lub z przerzutami u dorosłych po niepowodzeniu wcześniejszej terapii opartej 
+na pochodnych platyny.  
+OPDIVO w monoterapii jest wskazany do leczenia uzupełniającego raka urotelialnego naciekającego 
+błonę mięśniową (ang. muscle invasive urothelial carcinoma, MIUC) u dorosłych z ekspresją PD-L1 
+na komórkach guza ≥ 1%, z wysokim ryzykiem nawrotu po radykalnej resekcji MIUC.  
+OPDIVO w skojarzeniu z ipilimumabem jest wskazany w leczeniu raka jelita grubego w tym odbytnicy 
+u dorosłych pacjentów z zaburzeniami mechanizmów naprawy nieprawidłowo sparowanych nukleotydów 
+DNA lub z wysoką niestabilnością m krosatelitarną, po wcześniejszej chemioterapii skojarzonej opartej 
+na fluoropirymidynie.  
+OPDIVO w skojarzeniu z ipilimumabem jest wskazany do leczenia pierwszej linii zaawansowanego, 
+nieoperacyjnego, nawrotowego lub z przerzutami płaskonabłonkowego raka przełyku, u dorosłych 
+pacjentów z ekspresją PD-L1 na komórkach guza ≥ 1%.  
+OPDIVO w połączeniu z chemioterapią skojarzoną opartą na fluoropirymidynie i pochodnych platyny jest 
+wskazany do leczenia pierwszej linii zaawansowanego, nieoperacyjnego, nawrotowego lub z przerzutami 
+płaskonabłonkowego raka przełyku, u dorosłych pacjentów z ekspresją PD-L1 na komórkach guza ≥ 1%.  
+OPDIVO w monoterapii jest wskazany w leczeniu dorosłych pacjentów z zaawansowanym nieoperacyjnym, 
+nawrotowym lub z przerzutami płaskonabłonkowym rakiem przełyku po wcześniejszej chemioterapii 
+skojarzonej opartej na fluoropirymidynie i pochodnych platyny.  
+OPDIVO w monoterapii jest wskazany w leczeniu uzupełniającym dorosłych pacjentów z rakiem przełyku 
+lub połączenia żołądkowo-przełykowego, z chorobą resztkową, po wcześniejszej chemioradioterapii 
+neoadiuwantowej.  
+OPDIVO w połączeniu z chemioterapią skojarzoną opartą na fluoropirymidynie i pochodnych platyny jest 
+wskazany do leczenia pierwszej linii HER-2 ujemnego, zaawansowanego lub z przerzutami gruczolakoraka 
+żołądka, połączenia żołądkowo-przełykowego lub przełyku u dorosłych pacjentów, u których łączny wynik 
+pozytywny (ang. combined positive score, CPS) z ekspresją PD-L1 w tkance nowotworowej wynosi ≥ 5. 
+Status leku sierocego NIE 
+Warunki dopuszczenia 
+do obrotu okresowe raporty o bezpieczeństwie stosowania 
+Źródło: ChPL Opdivo 
+Opdivo (niwolumab) OT.423.1.5.2023
+ 
+ 
+Analiza weryfikacyjna Agencji Oceny Technologii Medycznych i Taryfikacji 12/61 
+3.1.1.3. Wcześniejsze oceny wnioskowanej technologii 
+Wnioskowana technologia rozumiana jako cząsteczko-wskazanie niwolumab w leczeniu uzupełniającym raka 
+urotelialnego naciekającego błonę mięśniową u dorosłych z ekspresją PD-L1 na komórkach guza ≥ 1%, 
+z wysokim ryzykiem nawrotu po radykalnej resekcji MIUC nie był dotychczas przedmiotem prac w Agencji.  
+W odniesieniu do raka urotelialnego i niwolumabu w Agencji oceniono: 
+• Zlecenie 14/20181 
+Wniosek o objęcie refundacją i ustalenie urzędowej ceny zbytu leku Opdivo (niwolumab) w ramach 
+programu lekowego: „leczenie raka urotelialnego z zastosowaniem niwolumabu (ICD-10: C65, C66, 
+C67, C68)”, doprecyzowane wskazanie obejmowało leczenie dorosłych pacjentów z nieoperacyjnym 
+rakiem urotelialnym miejscowo zaawansowanym lub z przerzutami po niepowodzeniu wcześniejszej 
+terapii zawierającej związku platyny 
+• Zlecenie 292/20192 
+Opdivo, nivolumabum, koncentrat do sporządzania roztworu do infuzji, 10mg/ml, jedna fiolka 4 ml 
+zawiera 40 mg niwolumabu, we wskazaniu: leczenie raka urotelialnego miedniczki nerkowej w stadium 
+uogólnienia u pacjentów w II linii leczenia (ICD-10: C65) w ramach ratunkowego dostępu do technologii 
+lekowych. Zgodnie z dodatkowymi informacjami ujętymi w zleceniu wcześniejsze leczenie obejmowało 
+prawostronną nefrektomię oraz leczenie gemcytabiną i cisplatyną (terapia I linii choroby uogólnionej), 
+w trakcie której stwierdzono dalszy postęp choroby. 
+• Zlecenie 168/20203 
+Opdivo (niwolumab), koncentrat do sporządzania roztworu do infuzji, fiolka á 100 mg/10ml oraz fiolka 
+á 40 mg/4ml, we wskazaniu: rak urotelialny pęcherza moczowego (ICD-10: C67), w ramach 
+ratunkowego dostępu do technologii lekowych (RDTL). Z informacji przekazanych przez MZ wynika, 
+że wniosek dotyczy pacjentki w stopniu zaawansowania pT3b, po chemioterapii: cisplatyna + 
+gemcytabina oraz terapii niwolumabem (3 podania z dobrą tolerancją) sfinansowanego 
+ze środków własnych. 
+3.1.2. Wnioskowane warunki objęcia refundacją 
+3.1.2.1. Wnioskowany sposób finansowania 
+Tabela 3. Wnioskowany sposób finansowania 
+Proponowana cena 
+zbytu netto   ł – 10 ml;   ł – 4 ml  
+Kategoria dostępności 
+refundacyjnej lek dostępny w ramach programu lekowego 
+Poziom odpłatności bezpłatnie 
+Grupa limitowa istniejąca 1144.0, Niwolumab 
+Proponowany instrument 
+dzielenia ryzyka 
+           
+                 
+            
+3.1.2.2. Ocena analityków Agencji 
+Treść wskazania jest zgodna z przedłożonymi przez wnioskodawcę analizami. Kategoria refundacyjna, 
+przynależność do grupy limitowej oraz poziom odpłatności zasadne. Dane NFZ za 2022 rok wskazują, 
+że średnia CHB/mg wyniosła 36,14 zł.        . 
+ 
+1 https://bipold.aotm.gov.pl/index.php/zlecenia-mz-2018/883-materialy-2018/5370-14-2018-zlc  
+2 https://bipold.aotm.gov.pl/index.php/zlecenia-mz-2019/908-materialy-2019/6467-292-2019-zlc  
+3 https://bipold.aotm.gov.pl/index.php/zlecenia-mz-2020/939-materialy-2020/6874-168-2020-zlc  
+Opdivo (niwolumab) OT.423.1.5.2023
+ 
+ 
+Analiza weryfikacyjna Agencji Oceny Technologii Medycznych i Taryfikacji 13/61 
+3.2. Problem zdrowotny 
+Definicja 
+Rak przejściowonabłonkowy (urotelialny) jest nowotworem rozwijającym się najczęściej w dolnych drogach 
+moczowych (pęcherzu moczowym lub cewce moczowej) lub górnych drogach moczowych (miedniczce 
+nerkowej lub moczowodzie). Ok. 95% przypadków raka urotelialnego stanowi rak pęcherza moczowego (RPM) 
+oznaczany kodem ICD-10 C67. Pozostałe 5% to nowotwory miedniczki nerkowej (ICD-10 C65), moczowodu 
+(ICD-10 C66) oraz cewki moczowej i innych nieokreślonych narządów moczowych (ICD-10 C68). Większość 
+raków pęcherza moczowego stanowią raki brodawczakowe, które lokalizują się przede wszystkim 
+na powierzchni pęcherza.  
+Ze względu na postać kliniczną raka przejściowokomórkowego wyróżnia się: raka śródnabłonkowego (in situ), 
+nowotwory powierzchowne – brodawczaki i nowotwory naciekające. Raka pęcherza moczowego klasyfikuje się 
+wg systemu TNM służącego do określania stopnia zaawansowania klinicznego nowotworu, w którym oceniane 
+są 3 parametry nowotworu: wielkość guza (T – tumor), przerzuty w węzłach chłonnych (N – nodules) 
+oraz przerzuty odległe (M – metastases): 
+Wielkość guza: 
+• Tx – nie można ocenić ogniska pierwotnego; 
+• Tis – rak śródnabłonkowy (in situ); 
+• T0 – oznacza brak możliwości znalezienia guza pierwotnego; 
+• T1, T2, T3, T4 – im wyższa liczba przy literze tym większy jest guz lub tym bardziej wrósł on w pobliskie 
+tkanki. 
+Węzły chłonne: 
+• NX – nie można sprawdzić, czy w węzłach chłonnych występują komórki nowotworowe; 
+• N0 – w węzłach chłonnych nie ma komórek rakowych; 
+• N1, N2, N3, N4 – im wyższe wartości przy literze, tym więcej węzłów chłonnych zawiera komórki 
+nowotworowe. 
+Przerzuty odległe: 
+• MX – w tym przypadku nie jest możliwe sprawdzenie czy doszło do przerzutów; 
+• M0 – bez przerzutów; 
+• M1, M2 – obecność przerzutów odległych. 
+Rak pęcherza moczowego zazwyczaj jest złośliwym nowotworem, w przeważającej części (90%) rozwijającym 
+się z komórek urotelium, czyli nabłonka wyściełającego drogi moczowe. Zmiany tego typu zlokalizowane 
+są najczęściej w dolnych drogach moczowych (pęcherzu moczowym lub cewce moczowej) lub górnych drogach 
+moczowych (miedniczce nerkowej lub moczowodzie). Pod względem morfologicznym większość raków 
+pęcherza moczowego stanowią raki brodawczakowe, które lokalizują się przede wszystkim 
+na powierzchni pęcherza.  
+Ze względu na postać kliniczną raka urotelialnego wyróżnia się: raka śródnabłonkowego (in situ), nowotwory 
+powierzchowne – brodawczaki (oznaczane w badaniach histologicznych jako pT1 – niski potencjał złośliwości, 
+guz nacieka tkankę łączną znajdującą się pod nabłonkiem) i nowotwory naciekające typu niebrodawczakowego 
+(pT2-4 – wysoki potencjał złośliwości, guz nacieka tkankę mięśniową ściany pęcherza, tkanki okołopęcherzowe 
+i/lub co najmniej jedną z okolic: gruczoł krokowy, pęcherzyki nasienne, macicę, pochwę, ścianę miednicy, 
+powłoki brzuszne). 
+Źródło: AWA OT.4331.31.2019 
+Etiologia i patogeneza 
+Etiologia nie jest w pełni poznana. Wśród najczęściej wymienianych czynników etiologicznych mających 
+związek z rozwojem raka pęcherza moczowego znajdują się: palenie tytoniu, ekspozycja na karcynogeny 
+przemysłowe (chlorowane węglowodany alifatyczne, akroleina), nadmierne spożycie kawy, przebyte choroby, 
+przyjmowane leczenie, czynniki genetyczne oraz inne. 
+Opdivo (niwolumab) OT.423.1.5.2023
+ 
+ 
+Analiza weryfikacyjna Agencji Oceny Technologii Medycznych i Taryfikacji 14/61 
+Rozpoznanie choroby 
+Rozpoznanie RPM ustala się w trakcie badań: 
+• cystoskopii z pobraniem wycinków do oceny histologicznej, 
+• cytologii moczu, 
+• TK jamy brzusznej i miednicy oraz innych badań obrazowych. 
+Obraz kliniczny, przebieg naturalny, powikłania i rokowania 
+Do najczęstszych objawów raka pęcherza należą: 
+• krwiomocz, często o charakterze masywnym i przerywanym, również z obecnością skrzepów, które 
+mogą wywoływać silny ból w okolicy lędźwiowej i spojenia łonowego, spowodowany zablokowaniem 
+dróg moczowych, 
+• częstomocz, 
+• bolesne parcie na mocz, guz w okolicy nadłonowej (w zaawansowanym stadium nowotworu). 
+Odsetek 5-letnich przeżyć wynosi <50%. Rak powierzchowny po wstępnym leczeniu nawraca u 50-80% 
+chorych, a następnie ulega progresji do raka inwazyjnego w 10-25% przypadków. Rak pęcherza moczowego 
+daje przerzuty do węzłów chłonnych, płuc, wątroby i kości. 
+W badaniu EUROCARE-4 odsetek przeżyć 5-letnich u chorych na raka pęcherza rozpoznanego w latach 
+1995-1999 wyniósł w Polsce 61,2% (dane obejmowały tylko 6% zachorowań), a średnia w krajach europejskich 
+miała wartość 72,4%. Obecnie przyjmuje się, że odsetek przeżyć 5-letnich nie przekracza wartości 50%, raki 
+o morfologii brodawkowatej po wstępnym leczeniu nawracają u 50-80% pacjentów, ulegając w 10-25% progresji 
+do raka złośliwego.  
+Źródło: Szczeklik 2018 
+Epidemiologia i obciążenie chorobą 
+Rak pęcherza moczowego występuje powszechnie u ludzi starszych (szczyt zachorowalności przypada między 
+65 a 69 r.ż.). Roczna zachorowalność plasuje się na poziomie ok. 4 tys. nowych przypadków. W 2014 roku 
+w Polsce na raka pęcherza moczowego zachorowało 6700 osób (5100 mężczyzn i 1600 kobiet). 
+Standaryzowany współczynnik zachorowalności (na 100 000 osób na rok) w Polsce wyniósł 16,7 dla mężczyzn 
+i 3,6 dla kobiet. Rak pęcherza moczowego zajmuje drugie miejsce po raku gruczołu krokowego pod względem 
+częstości występowania spośród nowotworów układu moczowo-płciowego u mężczyzn. 
+Źródło: AWA OT.4331.2.2018 
+Opdivo (niwolumab) OT.423.1.5.2023
+ 
+ 
+Analiza weryfikacyjna Agencji Oceny Technologii Medycznych i Taryfikacji 15/61 
+3.3. Liczebność i charakterystyka populacji wnioskowanej 
+W toku prac analitycznych podjęto działania mające na celu analizę informacji zebranych w bazach danych 
+prowadzących przez płatnika publicznego – Narodowy Fundusz Zdrowia. Główną motywacją do podjęcia tego 
+typu działań była weryfikacja założeń wnioskodawcy. 
+3.3.1. Metodologia badania rzeczywistej praktyki klinicznej 
+Prace prowadzono wieloetapowo, punktem wyjścia była baza SWIAD, w której NFZ gromadzi dane dotyczące 
+zrealizowanych świadczeń, wraz z informacją o rozpoznaniu zgodnym z ICD-10. W bazie identyfikowano 
+wszystkich pacjentów z kiedykolwiek sprawozdanym rozpoznaniem głównym lub współistniejącym określonym 
+jak w analizowanym programie lekowym jako C61, C65, C66, C67, C68. 
+Wyszukiwanie poszerzono o wszystkie możliwe podkody, ze względu na fakt, że dane sprawozdawcze 
+niejednokrotnie wskazały na brak jednolitego podejścia świadczeniodawców. 
+3.3.2. Liczebność populacji  
+Populacja została określona na podstawie indywidualnych identyfikatorów pacjenta (zanonimizowana wersja 
+numeru PESEL). Z uwagi na zakres gromadzonych danych analizowany zakres danych obejmuje okres między 
+styczniem 2014 r., a czerwcem 2022 r. Dane zostały zaprezentowane jako unikalny identyfikator pacjenta 
+w zadanych kryteriach bazy danych, w związku z czym dane nie podlegają kumulowaniu się. 
+Przedstawiono łączną liczbę pacjentów z rozpoznaniem jak w tytule programu (Metoda I). 
+Określenie liczebności populacji docelowej (Metoda II) przeprowadzono wg następującego podejścia. 
+• Zidentyfikowano wszystkich pacjentów z  
+o nowotworami złośliwymi gruczołu krokowego (C61),  
+o nowotworami złośliwymi miedniczki nerkowej (C65),  
+o nowotworami złośliwymi moczowodu (C66),  
+o nowotworami złośliwymi pęcherza moczowego (C67),  
+o nowotworami złośliwymi innych i nieokreślonych narządów układu moczowego (C68).  
+• Populację zidentyfikowaną w pierwszym kroku ograniczono w oparciu o kryteria włączenia 
+do proponowanego rozszerzenia brzmienia programu B.141: 
+o wiek pacjentów ≥18 roku życia 
+o przeprowadzenie radykalnej cystektomii 
+Radykalną cystektomię mapowano na podstawie procedur z listy kodów ICD-9 jako: 
+▪ 5.7 Całkowite wycięcie pęcherza moczowego 
+▪ 57.71 Radykalne wycięcie pęcherza 
+▪ 57.72 Wycięcie pęcherza radykalne u mężczyzny 
+▪ 57.73 Wycięcie pęcherza radykalne u kobiety 
+▪ 57.74 Wycięcie pęcherza radykalne laparoskopowo 
+wraz z kategoriami szczegółowymi 
+Analizowaną populację stanowią więc pacjenci dorośli z rakiem urotelialnym z lokalizacją pierwotną 
+w pęcherzu moczowym po zabiegu radykalnego, całkowitego usunięcia pęcherza moczowego. 
+Opdivo (niwolumab) OT.423.1.5.2023
+ 
+ 
+Analiza weryfikacyjna Agencji Oceny Technologii Medycznych i Taryfikacji 16/61 
+Tabela 4. Łączna liczba pacjentów z rozpoznaniem C61, C65, C66, C67, C68 w podziale na lata i miesiące (Metoda I) 
+Miesiąc 2014 2015 2016 2017 2018 2019 2020 2021 2022* 
+styczeń 45 835 48 555 50 957 56 341 62 194 66 974 70 957 62 730 68 283 
+luty 43 997 46 577 51 602 54 202 57 098 62 011 67 910 62 015 66 918 
+marzec 46 500 51 162 54 177 62 188 63 492 67 155 61 851 70 420 76 903 
+kwiecień 46 841 50 332 56 480 57 307 63 147 67 833 53 412 65 198 71 337 
+maj 46 018 48 448 52 037 59 111 61 506 68 029 59 270 66 011 73 535 
+czerwiec 45 037 49 809 55 454 58 945 62 605 63 456 65 139 67 647 73 985 
+lipiec 45 914 49 473 51 266 55 610 61 234 68 111 66 184 66 586 - 
+sierpień 41 819 44 558 51 768 54 816 58 609 61 978 60 580 64 708 - 
+wrzesień 47 529 51 093 57 721 59 155 62 649 67 954 67 256 71 083 - 
+październik 49 634 52 642 57 696 62 335 68 141 73 734 63 968 70 686 - 
+listopad 45 464 50 166 56 095 60 970 63 657 66 890 59 262 68 675 - 
+grudzień 45 334 49 175 54 011 56 477 58 483 65 227 61 910 68 492 - 
+suma 
+146 783 
+157 513 168 832 180 608 191 396 204 755 203 369 212 018 181 496 
+dynamika +7,31% +7,19% +6,97% +5,97% +6,98% -0,68% +4,25% +9,36%** 
+wsp.epi. 381,47 409,79 439,29 469,92 498,28 533,46 531,48 559,30 - 
+* rok 2022 w czasie sporządzania niniejszego dokumentu został sprawozdany do końca czerwca 
+** dynamika dla roku 2022 została przeprowadzona w oparciu o dane z pierwszego półrocza  
+dynamika – oznacza odsetek przyrostu rocznego populacji rozpoznawanej w roku X względem roku poprzedniego (X-1) 
+wsp.epi. – oznacza współczynnik chorobowości na 100 tys. mieszkańców, na podstawie GUS4 
+Na przestrzeni lat 2014-2022 zidentyfikowano łącznie 476 081 pacjentów z rozpoznaniem zgodnym z ICD-10 
+wskazującym na nowotwory złośliwe gruczołu krokowego (C61), miedniczki nerkowej (C65), moczowodu (C66), 
+pęcherza moczowego (C67), innych i nieokreślonych narządów układu moczowego (C68). sprawozdanych 
+zarówno jako główne rozpoznanie w chwili wykonywania danego świadczenia lub jedno z rozpoznań 
+współistniejących – najszersze podejście identyfikacji potencjalnej populacji. Oszacowanie rozpowszechnienia 
+zostało przeprowadzone w oparciu o dane sprawozdawcze NFZ, liczebność została zaprezentowana w rozbiciu 
+na poszczególne miesiące. Analizując dynamikę przyrostu populacji uwagę zwraca fakt, że ogólna 
+rozpoznawalność analizowanych nowotworów wykazuje tendencję wzrostową (147 tys. pacjentów 
+rozpoznanych w 2014 roku w porównaniu z 212 tys. pacjentów rozpoznanych w roku 2021), jednak przyrost 
+rozpoznanych przypadków rok do roku początkowo zmniejszał się (lata 2015-2020) a aktualnie obserwowany 
+jest wzrost (2021-2022). Spadek liczebności został odnotowany wyłącznie dla porównania 2020/2019 r/r. 
+Spadek wielkości populacji rozpoznawanej, prawdopodobnie wynika z sytuacji epidemicznej związanej 
+z pandemią koronawirusa SARS-CoV-2, trwającej od marca na terytorium Rzeczpospolitej Polskiej.  
+Na podstawie danych o ludności w analizowanych latach oszacowano również współczynnik epidemiologiczny 
+związany z chorobowością – liczba leczonych przypadków na 100 000 mieszkańców. W analizowanym okresie 
+obserwowano konsekwentny wzrost chorobowości z powodu analizowanej grupy nowotworów. W 2014 roku 
+odnotowano 381,5 przypadku / 100 000 mieszkańców. W 2021 roku współczynnik był najwyższy i wyniósł 
+559,3 przypadku / 100 000 mieszkańców. U uwagi na połowiczne dane za rok 2022, nie szacowano 
+współczynnika chorobowości. 
+ 
+4 Roczn k Demograficzny 2022, Podstawowe informacje o liczbie i strukturze ludności Polski w 2021 r. oraz dane retrospektywne 
+opracowane na podstawie bilansów ludności.  
+Rocznik Demograficzny 2022. Tablice w formacie XLSX  
+Opdivo (niwolumab) OT.423.1.5.2023
+ 
+ 
+Analiza weryfikacyjna Agencji Oceny Technologii Medycznych i Taryfikacji 17/61 
+Tabela 5. Łączna liczba pacjentów z radykalną cystektomią, w podziale na lata i miesiące (Metoda II) 
+Miesiąc 2013*** 2014 2015 2016 2017 2018 2019 2020 2021 2022* 
+styczeń - 116 134 128 173 165 155 164 158 136 
+luty - 141 142 169 197 156 178 177 167 154 
+marzec - 155 177 177 180 157 161 169 180 204 
+kwiecień - 167 176 168 135 151 156 179 163 175 
+maj - 147 153 148 154 153 140 225 150 174 
+czerwiec - 141 129 152 152 174 150 185 176 127 
+lipiec - 153 140 144 153 155 185 167 168 - 
+sierpień - 123 134 130 156 175 144 139 159 - 
+wrzesień 1 125 146 164 170 152 186 162 196 - 
+październik 11 153 144 167 177 181 185 151 161 - 
+listopad 16 135 136 172 165 165 142 150 173 - 
+grudzień 34 128 123 171 125 161 131 170 154 - 
+suma 61 1 679 1 729 1 884 1 932 1 942 1 909 2 034 2 003 970 
+dynamika - - 2,07% 8,64% 2,18% 0,92% -2,27% 6,50% -1,74% -2,50%** 
+śr. /mies. - 145 148 161 164 166 162 172 169 164 
+* rok 2022 w czasie sporządzania niniejszego dokumentu został sprawozdany do końca czerwca 
+** dynamika dla roku 2022 została przeprowadzona w oparciu o dane z pierwszego półrocza  
+*** rok 2013 – dane szczątkowe 
+dynamika – oznacza odsetek przyrostu rocznego populacji rozpoznawanej w roku X względem roku poprzedniego (X-1) 
+Na przestrzeni lat 2014-2022 zidentyfikowano łącznie 16 130 pacjentów z rozpoznaniem zgodnym z ICD-10 
+wskazującym na nowotwory złośliwe gruczołu krokowego (C61), miedniczki nerkowej (C65), moczowodu (C66), 
+pęcherza moczowego (C67), innych i nieokreślonych narządów układu moczowego (C68), u których 
+przeprowadzono procedurę wskazującą na radykalną cystektomię. W analizie uwzględniono również dane 
+raportowane szczątkowo jako przeprowadzenie procedury w 2013 roku sprawozdane i wprowadzone do bazy 
+NFZ w roku 2014. Wykazano dużą stabilność łącznej populacji z rakiem pęcherza moczowego wymagającym 
+przeprowadzenia całkowitej radykalnej resekcji, liczba pacjentów w 2014 roku wyniosła 1 679, siedem lat 
+później wzrosła do 2 003, co nie jest znaczącą zmianą liczebności populacji. Uwagę analityków Agencji zwróciła 
+dodatkowo wyrównana liczba pacjentów w poszczególnych miesiącach. We wszystkich analizowanych latach 
+sprawozdawczych odnotowano, że rekordowa liczba cystektomii radykalnych miała miejsce w maju 2020 roku 
+(łącznie 225 zabiegów wykonanych w Polsce). Analizując wyłącznie pełne lata sprawozdawcze w styczniu 2014 
+przeprowadzono najmniejszą liczbę zabiegów w ilości 116.  
+Tabela 6. Charakterystyka pacjentów z radykalną cystektomią 
+ 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 
+kobiety 
+udział 25,00% 24,15% 22,92% 22,87% 23,96% 24,19% 25,53% 23,87% 23,11% 23,75% 
+wiek 68,02 66,70 66,75 66,95 67,11 66,32 67,74 69,08 68,81 68,90 
+mężczyźni 
+udział 75,00% 75,85% 77,08% 77,13% 76,04% 75,81% 74,47% 76,13% 76,89% 76,25% 
+wiek 70,09 65,79 67,18 66,92 67,21 66,85 67,70 68,24 68,25 68,01 
+W całkowitej analizowanej populacji odnotowano łączny udział 76,17% mężczyzn. Udział płci męskiej był 
+dominujący dla populacji identyfikowanej we wszystkich latach sprawozdawczych. Wiek pacjentów, zarówno 
+kobiet jak i mężczyzn operowanych był porównywalny wynoszący około 67 lat.  
+Opdivo (niwolumab) OT.423.1.5.2023
+ 
+ 
+Analiza weryfikacyjna Agencji Oceny Technologii Medycznych i Taryfikacji 18/61 
+3.3.3. Stosowane opcje terapeutyczne  
+Zarówno polskie jak i zagraniczne wytyczne praktyki klinicznej wskazują, że u pacjentów z rakiem pęcherza 
+moczowego wykorzystywane są schematy chemioterapii neoadjuwantowej oraz adjuwantowej.  
+• Wśród schematów neoadjuwantowych preferowanym jest schemat chemioterapii czterolekowej opartej 
+o związki platyny z dodatkowym wykorzystaniem metotreksatu, winblastyny oraz doksorubicyny 
+stosowanych wraz z czynnikami wzrostu przez 3 do sześciu cykli. Innym schematem jest stosowanie 
+terapii dwulekowej, z wykorzystaniem gemcytabiny oraz związków platyny przez 4 cykle.  
+• Jako adjuwant, u pacjentów, którzy nie wykorzystali chemioterapii neoadjuwantowej wskazywane 
+są te same schematy leczenia oparte o związki platyny jak i immunoterapia z wykorzystaniem 
+niwolumabu będącego przedmiotem oceny w niniejszej analizie.  
+Celem określenia charakterystyki pacjentów, u których wykorzystano chemioterapię opartą na platynie 
+przeanalizowano następujące sytuacje kliniczne: 
+• wykorzystanie związków platyny przed przeprowadzeniem cystektomii rozumiane w analizie jako 
+leczenie neoadjuwantowe raka pęcherza moczowego, 
+• wykorzystanie związków platyny do 120 lub alternatywnie 90 dni po przeprowadzonym zabiegu 
+radykalnej cystektomii rozumiane jako leczenie adjuwantowe raka pęcherza moczowego, 
+• wykorzystanie związków platyny po upływie 120 dni po cystektomii, rozumiane jako leczenie nawrotu. 
+Tabela 7. Losy pacjentów z radykalną cystektomią 
+Miesiąc 2013** 2014 2015 2016 2017 2018 2019 2020 2021 2022* 
+NEO - 98 187 276 363 460 515 534 566 315 
+ADJ 12 291 308 305 297 250 195 241 226 84 
+nawrót 2 122 116 135 89 90 75 61 51 2 
+bez zw. PLT 48 1 224 1 160 1 208 1 217 1 184 1 154 1 229 1 186 580 
+* rok 2022 w czasie sporządzania niniejszego dokumentu został sprawozdany do końca czerwca 
+** rok 2013 – dane szczątkowe 
+Analiza danych pochodzących z baz sprawozdawczo rozliczeniowych NFZ pozwoliła na przedstawienie 
+oszacowań dotyczących rzeczywistej praktyki postepowania z pacjentami, u których przeprowadzono 
+zabieg radykalnego usunięcia pęcherza moczowego w warunkach krajowych. Wykazano, że u większości 
+pacjentów (10 180 pacjentów) nie zastosowano żadnego schematu chemioterapii opartego o związki platyny 
+(rekomendowana cisplatyna lub karboplatyna). Pozostała część pacjentów prawdopodobnie nie spełniła 
+kryteriów kwalifikacji do leczenia z wykorzystaniem związków platyny.  
+Przeciwskazania do leczenia związkami platyny na podstawie ChPL Cisplatin-Ebewe, 0,5 mg/ml, koncentrat 
+do sporządzania roztworu do infuzji5: 
+• nadwrażliwość na substancję czynną lub na chlorek sodu lub kwas solny, 
+• pacjentów, u których w przeszłości wystąpiły reakcje alergiczne na cisplatynę, inne związki zawierające 
+platynę lub na którykolwiek ze składników tego produktu leczniczego, 
+• pacjentów z zaburzeniami czynności nerek, 
+• pacjentów z zaburzeniami słuchu, 
+• pacjentów z zahamowaniem czynności szpiku kostnego, 
+• pacjentów odwodnionych. 
+Dodatkowo, w ChPL Carbomedac, 10 mg/ml, koncentrat do sporządzania roztworu do infuzji6 doprecyzowano, 
+że za zaburzenia czynności nerek rozumiana jest wartość klirensu kreatyniny <30 ml/min, przeciwskazania 
+objęły także krwawiące guzy. 
+ 
+5 https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/1459/characteristic  
+6 https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/5770/characteristic  
+Opdivo (niwolumab) OT.423.1.5.2023
+ 
+ 
+Analiza weryfikacyjna Agencji Oceny Technologii Medycznych i Taryfikacji 19/61 
+W badaniu CheckMate 274 w kryteriach dla populacji docelowej wskazano pacjentów z przeciwskazaniami 
+do otrzymywania cisplatyny, określonych jako: 
+• klirens kreatyniny (na podstawie wzoru Cockcroft’a-Gault’a): <60 ml/min; 
+• audiometryczny ubytek słuchu stopnia 2. lub wyższego zgodnie z powszechnymi kryteriami 
+terminologicznymi dotyczącymi zdarzeń niepożądanych (CTCAE) wersją 4; 
+• neuropatia obwodowa stopnia 2. według CTCAE wersja 4; 
+• stopień sprawności 2 według ECOG PS; 
+• niewydolność serca klasy III lub IV według NYHA. 
+Analizując dane dla pacjentów operowanych w 2021 roku – ostatnim w pełni sprawozdanym, wykazano, 
+że na 2 029 wszystkich pacjentów poddanych radykalnym zabiegom usunięcia pęcherza moczowego 
+566 pacjentów (27,9%) poddano neoadjuwantowej chemioterapii opartej o związki platyny. W przypadku 
+kolejnych 226 pacjentów (11,1%) chemioterapię z wykorzystaniem platyny zastosowano jako chemioterapię 
+adjuwantową, czyli przed operacją nie zidentyfikowano żadnego podania cisplatyny lub karboplatyny. Nawrót, 
+który w niniejszej analizie identyfikowany jest jako wykorzystanie platyny po upływie co najmniej 120 dni oraz 
+brak uprzedniego wykorzystania platyny został odnotowany w przypadku 51 pacjentów (2,5%). Analitycy 
+zwracają szczególną uwagę na najliczniejszą grupę 1 186 pacjentów (58,6%), u których nie zastosowano 
+związków platyny na żadnym etapie leczenia – przedoperacyjnego, pooperacyjnego lub przy nawrocie.  
+Analitycy Agencji, celem uzupełnienia wiedzy w zakresie analizy przeżycia i rokowania pacjentów 
+z analizowanej populacji, którzy kwalifikowali się do leczenia związkami platyny, przeprowadzono analizę 
+na podstawie danych pochodzących z systemu opieki zdrowotnej w Polsce, zgodnie z ogólnie przyjętą 
+metodyką sporządzania analiz przeżycia7 z wykorzystaniem powszechnie stosowanego w literaturze estymatora 
+Kaplana-Meier. Analizę wykonano w środowisku oprogramowania R version 4.1.2 (2021-11-01) – „Bird Hippie”. 
+Wykorzystano instalowany pakiet „survival” – stosowany w literaturze medycznej do analizy przeżycia. 
+Do uzyskanych krzywych Kaplana-Meier dołączano zakres przedziałów ufności. 
+Próbę ograniczono czasowo z uwagi na aktualność bazy zgonów będącej w dyspozycji Agencji na czas 
+sporządzania niniejszej analizy do okresu od 12 października 2013 roku do 31 grudnia 2020 roku. Łącznie 
+zidentyfikowano 5 009 pacjentów właściwych do analizy. 
+Założenia metodyczne: 
+• wejście pacjenta do analizy 
+Za moment od którego liczony jest czas wejścia do analizy przyjęto sprawozdaną przez 
+świadczeniodawcę datę wykonania jednej z analizowanych procedur radykalnego usunięcia pęcherza, 
+określoną na podstawie klasyfikacji ICD-9 jako wszystkie zabiegi w kodach:  
+57.71 Radykalne wycięcie pęcherza, 57.72 Wycięcie pęcherza radykalne u mężczyzny, 57.73 Wycięcie 
+pęcherza radykalne u kobiety oraz 57.74 Wycięcie pęcherza radykalne laparoskopowo  
+wraz z podkodami szczegółowymi (do trzeciego miejsca po kropce).  
+Data wykonania procedury jest sprawozdawana w bazie SWIAD.  
+• cenzorowanie 
+Przyjęto, że z uwagi na dostępność bazy zgonów w momencie sporządzenia niniejszej analizy 
+cenzorowaniu zostaną poddani wszyscy pacjenci, których procedura radykalnej resekcji pęcherza miała 
+miejsce przed dniem 31 grudnia 2020 roku. W sytuacji kiedy u pacjenta, który wszedł do analizy nie 
+odnotowano zgonu do powyższej daty przypisywano cenzorowanie określone na ten dzień. Jest to 
+jednoznaczne z utratą pacjenta z obserwacji w rozumieniu analizy przeżycia.  
+ 
+7 Kaplan, E. L., and Paul Meier. Nonparametric Estimation from Incomplete Observations. Journal of the American Statistical Association 
+53, no. 282 (1958): 457–81.  
+https://doi.org/10.2307/2281868  
+Opdivo (niwolumab) OT.423.1.5.2023
+ 
+ 
+Analiza weryfikacyjna Agencji Oceny Technologii Medycznych i Taryfikacji 20/61 
+Tabela 8. Charakterystyka pacjentów z radykalną resekcją pęcherza moczowego, którzy kwalifikowali się 
+do leczenia związkami platyny włączonych do analizy przeżycia 
+PARAMETR ADJ NAW NEO 
+l.pts. 1 893 689 2 427 
+odsetek mężczyzn 78,87% 78,08% 77,18% 
+średnia wieku [lata] 64,87 66,12 65,01 
+odsetek najczęściej wykonywanych procedur w podgrupie 
+Usunięcie pęcherza, stercza, pęcherzyków 
+nasiennych i tkanki tłuszczowej 32,77% 35,12% 29,11% 
+Wycięcie pęcherza radykalne 
+z odprowadzeniem moczu przez wstawkę 
+jelitową u mężczyzny 
+25,50% 24,82% 26,73% 
+Wycięcie pęcherza radykalne 
+z wytworzeniem przetok moczowodowo-
+skórnych u mężczyzny 
+14,54% 13,79% 14,10% 
+Wycięcie pęcherza radykalne wraz z całą 
+cewką moczową, macicą, przydatkami 
+i przednią ścianą pochwy z wytworzeniem 
+przetok moczowodowo-skórnych 
+4,21% 3,77% 5,72% 
+Pod względem wskazanych w tabeli cech będących przedmiotem oceny analiza wykazała wysoką 
+homogeniczność analizowanych grup pacjentów.  
+Kluczowe ograniczenia przeprowadzonej analizy: 
+• Analitycy pragną szczególnie zaznaczyć, że przeprowadzona analiza nie obejmowała dopasowania. 
+Przedstawione wyniki należy interpretować wyłącznie jako zestawienie danych nie natomiast jako 
+analizę porównawczą. Ma to szczególne znaczenie ze względu na fakt, że wyszczególnione grupy 
+pacjentów w rozumieniu klinicznym przedstawiają odrębne grupy, w potencjalnie różnym stanie. 
+• Z uwagi na powyższe założenie nie testowano proporcjonalności hazardów, a przebieg krzywych 
+sugeruje brak proporcjonalności (odnotowano liczne przecięcia się krzywych bez jednoznacznie 
+proporcjonalnego przebiegu). 
+• Zidentyfikowano również ograniczenia związane z bazą danych wejściowych. W licznych analizach 
+analitycy zidentyfikowali różnego rodzaju nieprawidłowości, które znajdują się w bazie Narodowego 
+Funduszu Zdrowia. Mając na uwadze, że baza SWIAD postała w celach sprawozdawczo-
+rozliczeniowych prowadzenie analiz związanych z analizą skuteczności praktycznej technologii 
+medycznych wiąże się z koniecznością przyjęcia pewnych założeń oraz przyjęcie istoty ograniczeń 
+wnioskowania na tej podstawie. Niemniej, należy podkreślić, że centralnie prowadzona baza płatnika 
+publicznego jest źródłem danych najwyższej wiarygodności w kontekście populacyjnym.  
+Opdivo (niwolumab) OT.423.1.5.2023
+ 
+ 
+Analiza weryfikacyjna Agencji Oceny Technologii Medycznych i Taryfikacji 21/61 
+ 
+group=ADJ – grupa pacjentów, którzy przyjęli chemioterapię opartą o związki platyny jako leczenie adjuwantowe, określone początkiem 
+stosowania do 120 dni po radykalnej resekcji; group=NAW – grupa pacjentów, u których zastosowano chemioterapię opartą o związki 
+platyny jako leczenie nawrotu, określonego początkiem leczenia po upływie 120 dni od radykalnej resekcji; group=NEO – grupa pacjentów, 
+którzy otrzymali chemioterapię opartą o związki platyny przez radykalną resekcją 
+Log-rank – test oceniający istotność różnić pomiędzy krzywymi przeżycia. Hipoteza zerowa zakłada brak różnic w rozkładzie przeżycia 
+pomiędzy krzywymi reprezentującymi grupy terapeutyczne 
+Rysunek 1. Krzywe Kaplana-Meiera dla przeżycia całkowitego pacjentów poddanych radykalnej cystektomii, 
+którzy kwalifikują się do chemioterapii z wykorzystaniem związków platyny 
+Tabela 9. Wyniki analizy przeżycia dla pacjentów z radykalną resekcją pęcherza moczowego, którzy kwalifikowali 
+się do leczenia związkami platyny włączonych do analizy przeżycia 
+PARAMETR ADJ NAW NEO 
+Mediana 21,62 27,79 33,12 
+95% CI (19,91; 23,79) (25,89; 29,63) (29,86; 37,19) 
+
+Opdivo (niwolumab) OT.423.1.5.2023
+ 
+ 
+Analiza weryfikacyjna Agencji Oceny Technologii Medycznych i Taryfikacji 22/61 
+3.3.4. Refundacja u pacjentów z atopowym zapaleniem skóry 
+Raportowane wartości w refundacji aptecznej są zbliżone do cen z obwieszczenia MZ, jednak z uwagi 
+na refundację produktów spoza obwieszczenia, w przypadku takrolimusu w maści jest to kwota sprawozdana 
+przez aptekę. Analiza obciążenia została przeprowadzona w perspektywie płatnika publicznego, poprzez 
+określenie łącznej kwoty refundacji u pacjentów (bez uwzględnienia dopłaty pacjentów). 
+Tabela 10. Refundacja stosowanych opcji terapeutycznych przez pacjentów ze sprawozdaną cystektomią radykalną 
+ 2014 2015 2016 2017 2018 2019 2020 2021 2022 
+AOS 
+2 993 4 205 5 181 5 887 6 425 6 952 7 110 7 236 5 563 
+1,96 2,98 3,50 4,25 4,81 5,44 6,06 7,36 3,49 
+ 661,84 zł   730,55 zł   778,11 zł   762,90 zł   754,12 zł   787,78 zł   879,07 zł   1 020,94 zł   651,08 zł  
+szpit. 
+3 135 3 777 4 266 4 388 4 550 4 622 4 432 4 186 2 256 
+47,47 55,77 57,51 63,07 68,86 76,15 75,49 81,52 38,10 
+ 15 536,93 zł   14 904,49 zł   14 729,77 zł   14 938,88 zł   15 322,35 zł   16 925,74 zł   17 787,57 zł   19 548,80 zł   17 521,26 zł  
+res. 
+1 679 1 729 1 884 1 932 1 942 1 909 2 034 2 003 970 
+27,06 28,75 30,53 31,94 32,20 36,63 39,42 40,32 20,76 
+ 16 763,08 zł   16 820,58 zł   16 850,64 zł   17 153,34 zł   17 665,72 zł   19 951,17 zł   20 320,83 zł   20 976,47 zł   21 384,35 zł  
+CHT 
+477 827 1 003 1 153 1 140 1 192 1 197 1 265 606 
+0,41 0,58 0,63 0,72 0,73 0,74 0,72 0,73 0,29 
+ 850,40 zł   696,98 zł   628,32 zł   621,54 zł   639,23 zł   622,31 zł   605,49 zł  574,37 zł  486,00 zł  
+COVID 
+- - - - - - - 85 44 
+- - - - - - - 0,32 0,24 
+- - - - - - -  3 774,83 zł   5 570,50 zł  
+paliat. 
+241 497 625 720 839 872 884 955 657 
+0,71 1,76 1,99 3,74 4,64 5,30 5,71 6,65 3,81 
+ 3 068,79 zł   3 633,38 zł   3 492,03 zł   5 281,46 zł   5 709,73 zł   6 214,19 zł   6 512,98 zł   6 992,53 zł   6 039,85 zł  
+w tabeli przedstawiono wartości dla każdej substancji czynnej będące odpowiednio: liczbą pacjentów, sumą udzielonej refundacji, średnią 
+kwotą refundacji na pacjenta 
+AOS – wizyty w ambulatoryjnej opiece specjalistycznej; szpit. – koszty leczenia szpitalnego; res. – resekcje pęcherza moczowego;  
+CHT – koszty poniesione przez płatnika na refundacje związków platyny, metotreksatu, winblastyny, doksorubicyny, COVID – świadczenia 
+opieki zdrowotnej związane z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19; paliat. – opieka paliatywna i hospicyjna 
+3.3.5. Opinie ekspertów klinicznych 
+Ankietowana przez Agencję Konsultant Wojewódzka dr Filipczyk-Cisarż wskazała, że ok. 9 000 to pacjenci 
+spełniający kryteria kwalifikacji do PL z potwierdzonym badaniem histopatologicznym wysokim ryzykiem 
+nawrotu nowotworu. Z tego ok 25% jest operowanych tj. ok 2 250 w tym u ok. 20% nie zastosowano chth 
+neoadjuwantowej tj. ok 562, u ok. 80% zastosowano chth neoadjuwantową tj ok 1 800 pacjentów. Ekspert 
+oszacowała, że nowych zachorowań w ciągu roku może być ok. 6 000. Odsetek osób, u których oceniana 
+technologia byłaby stosowana po objęciu jej refundacją to prawdopodobnie 80%. Jako źródło informacji 
+wskazano KRN, Onkologia Kliniczna pod red M. Krzakowskiego Zalecenia Postępowania diagnostyczno-
+terapeutycznego w chorobach nowotworowych – PUO, PTOK, szacunek własny.  
+Drugi z ankietowanych Konsultant Wojewódzki dr Bal przedstawił szacunki, zgodnie z którymi kryteria 
+programu mogą być obecnie spełnione przez 150 pacjentów, 100 kolejnych będzie pojawiać się rocznie jako 
+nowe zachorowania. Podobnie jak w przypadku dr Filipczyk Cisarż odsetek osób, u których oceniana 
+technologia byłaby stosowana po objęciu jej refundacją oszacowano na 80%. Z uzasadnienia wynika, że wśród 
+6 400 zachorowań C67 (w zapisach programu lekowego konieczna jest cystektomia więc inne raki 
+z komponentą urotelialną nie wchodzą do leczenia) 95% stanowią raki pęcherza urotelialne (TCC), wśród 
+których 90% stanowią raki w stadium poniżej pT2. Szacuje się że wśród około 1 200 chorych 
+z zaawansowaniem co najmniej pT2 50% stanowią pacjenci będący kandydatami do leczenia radykalnego, 
+następnie u 30-40% tych chorych komórki raka będą wykazywać ekspresję PD-L1 powyżej 1% [ok. 210].  
+Opdivo (niwolumab) OT.423.1.5.2023
+ 
+ 
+Analiza weryfikacyjna Agencji Oceny Technologii Medycznych i Taryfikacji 23/61 
+3.4. Rekomendowane / stosowane technologie medyczne 
+3.4.1. Rekomendacje i wytyczne kliniczne 
+Przeszukano następujące źródła w celu odnalezienia wytycznych praktyki klinicznej:  
+• Polskie Towarzystwo Onkologii Klinicznej: https://ptok.pl/,  
+• European Society for Medical Oncology: https://www.esmo.org/, 
+• National Comprehensive Cancer Network: https://www.nccn.org/.  
+Wyszukiwanie przeprowadzono w dniu 17.05.2023 r. W jego wyniku odnaleziono 3 dokumenty, polskie 
+wytyczne PTOK 2022, europejskie wytyczne ESMO 2021 oraz amerykańskie wytyczne NCCN z 2023 r.  
+Ze względu na treść proponowanego programu lekowego (pierwotna lokalizacja guza w pęcherzu moczowym), 
+opis wytycznych klinicznych zawężono do tych, które odnoszą się do urotelialnego raka pęcherza 
+moczowego naciekającego mięśniówkę. 
+Tabela 11. Przegląd interwencji wg wytycznych praktyki klinicznej 
+Organizacja, 
+rok 
+(kraj/region) 
+Rekomendowane interwencje 
+PTOK 2022 
+(Polska) 
+Wytyczne dotyczące diagnostyki i leczenia raka pęcherza 
+Leczenie uzupełniające nowotworów urotelialnych pęcherza moczowego oraz górnego odcinka układu moczowego: 
+• Rekomenduje się adjuwantową chemioterapię systemową opartą o cisplatynę chorym po radykalnej 
+cystektomii/ cystoprostatektomii w stopniu zaawansowania pT3/4 i/lub pN+, jeśli nie otrzymali neoadjuwantowej 
+chemioterapii (II, B). 
+• Zastosowanie uzupełniającej chemioterapii opartej o cisplatynę nie poprawia znamiennie rokowania chorych 
+w porównaniu do zastosowania tej samej chemioterapii w momencie nawrotu choroby (I, A). 
+• Rekomenduje się chemioterapię uzupełniającą opartą o schemat GC lub GK (GFR < 50 ml//min) u chorych 
+na raka urotelialnego górnych dróg moczowych, którzy nie otrzymali neoadjuwantowej chemioterapii (II, A). 
+• Rekomenduje się udział w badaniach klinicznych nad rolą okołooperacyjnej terapii systemowej. 
+Leczenie uzupełniające z wykorzystaniem immunoterapii: 
+Immunoterapia z wykorzystaniem inh bitorów punktów kontrolnych znajduje zastosowanie w leczeniu paliatywnym 
+chorych na zaawansowane raki urotelialne, dając szansę na poprawę rokowania oraz lepszą tolerancję leczenia. 
+Przeprowadzono jest kilka badań III fazy nad rolą monoterapii atezolizumabem, niwolumabem, pembrolizumabem jako 
+leczenia uzupełniającego po radykalnej cystektomii/ cystoprostatektomii. (…) Wstępne wyn ki kolejnego badania III fazy 
+(Check-Mate 274) nad rocznym leczeniem uzupełniającym niwolumabem u chorych z wysokim ryzykiem nawrotu raka 
+urotelialnego dróg moczowych, opublikowane na kongresie ASCO GU w 2021 roku wskazały na istotną poprawę DFS; 
+mediana wyniosła 21 vs. 10,9 miesiąca, niezależnie od poziomu ekspresji PD–L1. W badaniu uczestniczyło 709 chorych. 
+Oczekiwane są pełne wyniki badania. Na obecnym etapie adjuwantowa immunoterapia u chorych na raki 
+urotelialne nie jest rekomendowana. 
+ESMO 2021 
+(Europa) 
+Wytyczne dotyczące diagnostyki i leczenia raka pęcherza 
+Leczenie raka pęcherza naciekającego mięśniówkę: 
+• W leczeniu raka pęcherza naciekającego mięśniówkę zaleca się 3-4 cykle neodajuwantowej chemioterapii 
+opartej na platynie. [I, A].  
+• Istnieją słabe dowody wspierające stosowanie adjuwantowej chemioterapii opartej na platynie u pacjentów, 
+którzy nie otrzymali terapii neodjuwantowej [II, B]. Preferowana jest chemioterapia neodjuwantowa. 
+• Wyniki dotyczące zastosowania inhibitorów immunologicznych punktów kontrolnych w adjuwantowym leczeniu 
+raka urotelialnego są niespójne [I, A]. Aby zostały one uznane za rekomendowaną terapię standardową 
+wymagana jest udokumentowana przewaga w zakresie OS [I, D]. 
+NCCN 2.2023 
+(Stany 
+Zjednoczone) 
+Wytyczne dotyczące raka pęcherza 
+Terapia adjuwantowa raka pęcherza naciekającego mięśniówkę: 
+• U pacjentów ze stopniem zaawansowania pT3-pT4a lub pN+, u których nie zastosowano neoadjuwantowej 
+chemioterapii opartej na cisplatynie należy rozważyć adjuwantową chemioterapię opartą na platynie (terapia 
+preferowana) lub terapię adjuwantową niwolumabem. [2A] 
+• U pacjentów ze stopniem zaawansowania ypT2-ypT4a lub ypN+, u których zastosowano neoadjuwantową 
+chemioterapię opartą na cisplatynie należy rozważyć niwolumab. [2A] 
+• U pacjentów ze stopniem zaawansowania pT3-4 z pozytywnym wynikiem w węzłach chłonnych/ marginesie 
+w czasie operacji należy rozważyć adjuwantową radioterapię. [2B] 
+Opdivo (niwolumab) OT.423.1.5.2023
+ 
+ 
+Analiza weryfikacyjna Agencji Oceny Technologii Medycznych i Taryfikacji 24/61 
+Wszystkie odnalezione wytyczne rekomendują zastosowanie terapii adjuwantowej opartej na cisplatynie 
+u pacjentów, którzy nie otrzymali cisplatyny jako leczenia neoadjuwantowej, jednakże wytyczne PTOK 2022 
+i ESMO 2021 podnoszą, iż taka terapia nie poprawia znamiennie rokowania chorych w porównaniu 
+do zastosowania tej samej chemioterapii w momencie nawrotu choroby.  
+Odnośnie do zastosowania niwolumabu zdania są podzielone, wytyczne polskie (PTOK 2022) oraz europejskie 
+(ESMO 2021) nie rekomendują stosowania adjuwantowej immunoterapii z uwagi na brak pełnych wyników 
+badań klinicznych (brak udokumentowanej przewagi w zakresie przeżycia całkowitego). Wytyczne 
+amerykańskie (NCCN 2023) wskazują niwolumab jako alternatywę dla adjuwantowej chemioterapii opartej 
+na cisplatynie, jednakże terapią preferowaną pozostaje chemioterapia z cisplatyną.  
+Wytyczne NCCN 2023 rekomendują niwolumab u pacjentów ze stopniem zaawansowania ypT2-ypT4a 
+lub ypN+, u których wcześniej zastosowano neoadjuwantową chemioterapię opartą na cisplatynie. 
+3.4.2. Opinie ekspertów klinicznych 
+Wystąpiono o opinię do 9 ekspertów. Do dnia zakończenia prac nad AWA otrzymano dwie odpowiedzi.  
+Tabela 12. Przegląd interwencji stosowanych we wnioskowanym wskazaniu według opinii ekspertów klinicznych 
+Ekspert Dr Filipczyk-Cisarż Dr Bal 
+Aktualnie stosowane 
+technologie 
+DDP + GEM8 80% 
+Nivolumab 0% 
+ ddMVAC9 20% 
+Pacjenci, u których nie zastosowano neoadjuwantowej 
+chemioterapii opartej na platynie 
+ adj CHT   30% 
+ adj RTH   40% 
+obserwacja 30% 
+Pacjenci po zastosowaniu neoadjuwantowej 
+chemioterapii opartej na platynie 
+ adj RTH   60% 
+obserwacja 40% 
+Najskuteczniejsza 
+technologia Nivolumab adj RTH 
+Uzasadnienie 
+NCCN, ESMO, Zalecenia Postępowania diagnostyczno 
+terapeutycznego w nowotworach złośliwych 
+urologicznych 
+- 
+Problemy Nie widzę - 
+ 
+8 nazywany również schematem GC – gemcytabina 1250 mg/m2 (d1,8) + cisplatyna 35 mg/m2 (d1,8) co 21 dni 
+9 zintensyfikowana wersja standardowego MVAC – metotreksat, winblastyna, doksorubicyna, cisplatyna; rytm podawania co 28 dni 
+Opdivo (niwolumab) OT.423.1.5.2023
+ 
+ 
+Analiza weryfikacyjna Agencji Oceny Technologii Medycznych i Taryfikacji 25/61 
+3.5. Refundowane technologie medyczne 
+Ze względu na szczegółową treść ocenianego wskazania jakim jest uzupełniająca immunoterapia u pacjentów 
+po radykalnej cystektomii raka pęcherza moczowego wywodzącego się z urotelium wskazano, że zgodnie 
+z obwieszczeniem Ministra Zdrowia z dnia 20 kwietnia 2023 r. w sprawie wykazu refundowanych leków, 
+środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych (Dz.U. MZ 
+z 2023 r., poz. 29), finansowane ze środków publicznych w Polsce są produkty z katalogu chemioterapii. 
+Szczegółowe dane dotyczące wielkości opakowań zamieszczono w załączniku. 
+Tabela 13. Refundowane produkty lecznicze w analizowanym wskazaniu 
+substancja 
+czynna refundowane produkty koszt NFZ za mg substancji (dane za 2022 rok) 
+carboplatinum 
+Carbomedac, konc. do sporządzania r-ru do inf., 10 mg/ml 
+Carboplatin - Ebewe, konc. do sporządzania r-ru do inf., 10 mg/ml 
+Carboplatin Accord, konc. do sporządzania r-ru do inf., 10 mg/ml 
+Carboplatin Pfizer, r-r do wstrzyk., 10 mg/ml 
+0,2161 
+cisplatinum Cisplatin-Ebewe, konc. do sporządzania r-ru do inf., 1 mg/ml Cisplatinum Accord, konc. do sporządzania r-ru do inf., 1 mg/ml 0,4945 
+gemcitabinum Gemcitabinum Accord, konc. do sporządzania r-ru do inf., 100 mg/ml Gemsol, konc. do sporządzania r-ru do inf., 40 mg/ml 0,0472 
+methotrexatum 
+Methotrexat - Ebewe, tabl., 10 mg 
+Methotrexat - Ebewe, konc. do sporządzania r-ru do inf., 100 mg/ml 
+Metotreksat Accord, konc. do sporządzania r-ru do inf., 100 mg/ml 
+0,0587 
+doxorubicinum 
+Adr blastina PFS, roztwór do wstrzykiwań, 2 mg/ml 
+Doxorubicin - Ebewe, konc. do sporządzania r-ru do inf., 10/ 50/ 100/ 200 mg 
+Doxorubicinum Accord, konc. do sporządzania r-ru do inf., 2 mg/ml 
+0,6613 
+3.6. Technologie alternatywne wskazane przez wnioskodawcę 
+Tabela 14. Zestawienie komparatorów wybranych przez wnioskodawcę i ocena ich wyboru 
+Komparator Uzasadnienie wnioskodawcy Ocena wyboru wg analityków Agencji 
+brak aktywnego 
+leczenia 
+schematy wielolekowe 
+oparte o związki 
+platyny (dodatkowy) 
+stosowanie terapii uzupełniającej w leczeniu raka urotelialnego naciekającego błonę 
+mięśniową w Polsce nie jest postępowaniem standardowym i nie stanowi aktualnej 
+praktyki klinicznej. W związku z tym, nie uwzględniono chemioterapii adjuwantowej jako 
+komparatora dla niwolumabu w analizowanej populacji chorych. Uznano, że właściwym 
+komparatorem dla niwolumabu w analizowanym wskazaniu jest brak aktywnego leczenia. 
+Mając na uwadze, że w leczeniu adjuwantowym schematy oparte na cisplatynie nie są 
+postępowaniem standardowym można je rozważać wyłącznie jako komparator dodatkowy 
+wybór niepełny 
+Odnalezione polskie, europejskie i amerykańskie wytyczne kliniczne zgodnie zalecają adjuwantową 
+chemioterapię opartą na związkach platyny, zwłaszcza u chorych, którzy nie otrzymali chemioterapii opartej 
+na platynie w ramach terapii neodjuwantowej. Co więcej, wytyczne amerykańskie (NCCN 2023), wskazują, 
+że adjuwantowa chemioterapia z cisplatyną jest terapią preferowaną nad terapią niwolumabem.  
+Ponadto, dane NFZ dotyczące rzeczywistej praktyki klinicznej jednoznacznie wskazują, że w ocenianej 
+populacji adjuwantowa chemioterapia w oparciu o związki platyny jest istniejącą praktyką w Polsce 
+wykorzystywaną u znacznej części populacji docelowej.  
+Tym samym u pacjentów, którzy nie otrzymali neoadjuwantowej chemioterapii opartej na związkach 
+platyny właściwym komparatorem dla ocenianej interwencji jest adjuwantowa chemioterapia zawierająca 
+platynę, zaś w przypadku pacjentów, którzy otrzymali leczenie neodajuwantowe – brak aktywnego leczenia. 

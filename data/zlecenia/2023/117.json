@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8228-117-2023-zlc",
+ "pola": {
+  "produkt": "Thiola, Tiopronina, tabletki 250 mg",
+  "wskazanie": "cystynuria, nawrotowa kamica nerkowa i moczowodowa, kamica nerkowa obustronna uwarunkowana genetycznie",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.2213.2023.1.KB; 21.09.2023",
+  "dotyczy": "zbadanie zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "OT.4211.19.2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/117/RPT/117%20OT.4211.19.2023%20Thiola%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "b4239b23736908e4d09646b6d1de3648b700277bee496d29544b27717c2a7d32",
+   "rozmiar": 619139,
+   "tekst": "teksty/aotmit/2023/117/RPT_b4239b2373.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/117_RPT_b4239b23_117_20OT.4211.19.2023_20Thiola_20BIP.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 129/2023 do zlecenia 117/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/117/SRP/U_401_44_309_06112023_s_129_Thiola_import%20docelowy.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "6bfee474badec0cadaf178fc9895443e3c3d622bf78d73560897343344514486",
+   "rozmiar": 259300,
+   "tekst": "teksty/aotmit/2023/117/SRP_6bfee474ba.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/117_SRP_6bfee474_U_401_44_309_06112023_s_129_Thiola_import_20docelowy.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 130/2023 do zlecenia 117/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/117/REK/RP%20nr%20130_2023%20Thiola_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "2f386d00487d97fe071fbdc03e4df514674d4badc5d47563ea50ce34f26cdb3b",
+   "rozmiar": 443727,
+   "tekst": "teksty/aotmit/2023/117/REK_2f386d0048.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/117_REK_2f386d00_RP_20nr_20130_2023_20Thiola_BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-10-25 13:01:31",
+ "poprawiono": "2023-12-04 15:07:25",
+ "data_wplyniecia": "2023-09-21",
+ "nr": "117/2023",
+ "lp": 117,
+ "rok": 2023,
+ "produkt_lista": "Thiola, Tiopronina, tabletki 250 mg",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

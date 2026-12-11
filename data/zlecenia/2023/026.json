@@ -1,0 +1,160 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8031-26-2023-zlc",
+ "pola": {
+  "produkt": "Toujeo, Insulinum glarginum, roztwór do wstrzykiwań, 300 j/ml, 10 wstrzykiwaczy 1,5 ml SoloStar, GTIN: 05909991231538",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku refundacyjnego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.423.2023.2.EBI; 03.04.2023",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej AOTMiT; stanowiska Rady Przejrzystości; rekomendacji Prezesa Agencji",
+  "termin_uwag": "14.06.2023r. BIP – 26/2023, analiza OT.423.0.8.2023 Wniosek o objęcie refundacją leku Toujeo (insulina glargine) we wskazaniu: Leczenie cukrzycy typu 2 u osób dorosłych 1. Anna Śliwińska Prezes Zarządu Głównego Polskiego Stowarzyszenia Diabetyków Uwaga ogólna W uwagach przedstawiono ogólny komentarz dotyczący stosowania produktu leczniczego Toujeo z perspektywy organizacji pacjentów. Uwaga nie wpływa na wnioskowanie z AWA. 2. prof. dr hab. n. med. Grzegorz Dzida Uniwersytet Medyczny w Lublinie Uwaga ogólna W komentarzu przedstawiono stanowisko dotyczące stosowania długodziałających analogów insuliny oraz odniesiono się do wytycznych Polskiego Towarzystwa Diabetologicznego z 2023 roku. Uwaga nie wpływa na wnioskowanie z AWA. 3. Prof. dr hab. med. Maciej Małecki Collegium Medicum Uniwersytetu Jagiellońskiego w Krakowie Uwaga ogólna W uwadze przedstawiono stanowisko Zarządu Polskiego Towarzystwa Diabetologicznego dot. leku Toujeo. Uwaga nie wpływa na wnioskowanie z AWA. 4. Katarzyna Linda-Ciosek Sanofi-Aventis sp. z o.o. Uwaga ogólna W uwadze ogólnej odniesiono się do wyników analizy ekonomicznej. W odniesieniu do zdania „We wszystkich porównaniach potwierdzono również opłacalność GLA-300 względem schematów zawierających insulinę ludzką, a w niektórych przypadkach wykazano wręcz dominację Toujeo, czyli niższe koszty terapii przy większych efektach zdrowotnych” należy wskazać, iż porównania te dotyczyły perspektywy NFZ. Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 26/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/026/AW/26_AW_OT.423.0.8.2023_Toujeo_APD_2.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "36c80bdc7cae5d96d55b36abc6aa5667d280da5de38593b1860ac1891f391ddb",
+   "rozmiar": 10161634,
+   "tekst": "teksty/aotmit/2023/026/AW_36c80bdc7c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/026_AW_36c80bdc_26_AW_OT.423.0.8.2023_Toujeo_APD_2.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 26/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/026/AW/26_AW_OT.423.0.8.2023_Toujeo_AK_2.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "353d35957d7731681572238ceb4b4944b46466c5d83cf8071863f747bfaaec21",
+   "rozmiar": 7691877,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/026_AW_353d3595_26_AW_OT.423.0.8.2023_Toujeo_AK_2.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 26/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/026/AW/26_AW_OT.423.0.8.2023_Toujeo_AE_2.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "7059f52cadb3415790952b2addb799de3c46b1606f0390bd39f7e82b560261a8",
+   "rozmiar": 18127437,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/026_AW_7059f52c_26_AW_OT.423.0.8.2023_Toujeo_AE_2.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 26/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/026/AW/26_AW_OT.423.0.8.2023_Toujeo_BIA_2.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "1aeb54ffbf18a3c66cac566a5c0da61a127102b069be0275a1d7a700ca176aaf",
+   "rozmiar": 4201460,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/026_AW_1aeb54ff_26_AW_OT.423.0.8.2023_Toujeo_BIA_2.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Aneks do zlecenia 26/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/026/AW/26_AW_OT.423.0.8.2023_Toujeo_AK_aneks.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "3e163f811572885f20fbc71f6f9ef7737c9286cba064a613df1081918f8e50ad",
+   "rozmiar": 3721883,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/026_AW_3e163f81_26_AW_OT.423.0.8.2023_Toujeo_AK_aneks.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 26/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/026/AW/26_AW_OT.423.0.8.2023_Toujeo_UZUP_2.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "c5104742ce98b02693291aa16f9b2aea322c77970cb3e56129558666f445070d",
+   "rozmiar": 852520,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/026_AW_c5104742_26_AW_OT.423.0.8.2023_Toujeo_UZUP_2.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 26/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/026/AWA/26_AWA_OT.423.0.8.2023_Toujeo_T2DM_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "1a190d844faf7750ae23f6577cb20790015950872481b76b1c0e42d5a67f91c6",
+   "rozmiar": 2391921,
+   "tekst": "teksty/aotmit/2023/026/AWA_1a190d844f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/026_AWA_1a190d84_26_AWA_OT.423.0.8.2023_Toujeo_T2DM_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 26/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/026/UW/26_UW_FORM_OT.423.0.8.2023_Toujeo.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "d9aaafddba581adda0f0ce79ea6f486c29c40e5d61e6c676d52d672ef64b46fe",
+   "rozmiar": 45513,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/026_UW_d9aaafdd_26_UW_FORM_OT.423.0.8.2023_Toujeo.docx"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "26_UW_01_Sliwinska.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/026/UW/26_UW_01_Sliwinska.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "d180efb4d2199b0eac7d606b7a3ac6f744a969ee43fff7971317687911a2cb25",
+   "rozmiar": 1499333,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/026_UW_d180efb4_26_UW_01_Sliwinska.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "26_UW_02_Dzida.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/026/UW/26_UW_02_Dzida.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "5ab6370657db3f3eb8ff3ae0adb21d0bd24632bcc03e20b86cf7b02077dc9e3a",
+   "rozmiar": 407930,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/026_UW_5ab63706_26_UW_02_Dzida.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "26_UW_03_Malecki.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/026/UW/26_UW_03_Malecki.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "5f09f5b34a08927c01e864779162d17c40790b6f9835cdc4d2d8ab50dd61ea7d",
+   "rozmiar": 362550,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/026_UW_5f09f5b3_26_UW_03_Malecki.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "26_UW_04_Linda-Ciosek.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/026/UW/26_UW_04_Linda-Ciosek.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "bdf6d860bd6e4fadc00cd008b1c80a7fdc68f7762e629c635bee742a0d050d60",
+   "rozmiar": 404992,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/026_UW_bdf6d860_26_UW_04_Linda-Ciosek.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 67/2023 do zlecenia 26/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/026/SRP/U_25_181_19062023_s_67_Toujeo_Insulinum%20glarginum_w%20ref_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "1d34b933b671d342cc22a44112828ed0dfd9ba94db205d2c104187083ff48713",
+   "rozmiar": 294940,
+   "tekst": "teksty/aotmit/2023/026/SRP_1d34b933b6.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/026_SRP_1d34b933_U_25_181_19062023_s_67_Toujeo_Insulinum_20glarginum_w_20ref_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 67/2023 do zlecenia 026/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/026/REK/2023_06_22_BP_Rekomendacja_nr_67_2023_Toujeo_egz_do_publikacji_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "6f1f4c23bc86485f67462aae11ce33d161de0358f27567800bb7e27fea86f905",
+   "rozmiar": 464457,
+   "tekst": "teksty/aotmit/2023/026/REK_6f1f4c23bc.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/026_REK_6f1f4c23_2023_06_22_BP_Rekomendacja_nr_67_2023_Toujeo_egz_do_publikacji_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Lp.",
+  "1.",
+  "2.",
+  "3.",
+  "4."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Toujeo (insulina glargine) we wskazaniu: Leczenie cukrzycy typu 2 u osób dorosłych",
+ "awa_nr": "BIP – 26/2023, analiza OT.423.0.8.2023",
+ "utworzono": "2023-04-04 12:57:56",
+ "poprawiono": "2023-07-20 10:37:36",
+ "data_wplyniecia": "2023-04-03",
+ "nr": "26/2023",
+ "lp": 26,
+ "rok": 2023,
+ "produkt_lista": "Toujeo, Insulinum glarginum, roztwór do wstrzykiwań, 300 j/ml, 10 wstrzykiwaczy 1,5 ml SoloStar, GTIN: 05909991231538",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

@@ -1,0 +1,111 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8179-95-2023-zlc",
+ "pola": {
+  "produkt": "Rinvoq, Upadacitinibum, Tabletki o przedłużonym uwalnianiu, 15 mg, 28, tabl., GTIN:08054083020334",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.178.2023.14.RBO; 05.06.2023",
+  "dotyczy": "przygotowania analizy weryfikacyjnej AOTMiT; stanowiska Rady Przejrzystości; rekomendacji Prezesa Agencji",
+  "termin_uwag": "18.08.2023 r. OT.423.1.24.2023 Rinvoq (upadacytynib) w ramach programu lekowego: „Leczenie pacjentów z spondyloartropatią (SpA) bez zmian radiograficznych charakterystycznych dla ZZSK (ICD-10: M46.8)” Roman Markowski Abbvie sp. z o.o Uwaga 1. stanowi dodatkowe wyjaśnienia dotyczące ograniczeń AKL wskazanych w AWA. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga 2. stanowi dodatkowe wyjaśnienie dotyczące potencjalnego zawężenia populacji w stosunku do wnioskowanej populacji. W uwadze podkreślono, że manifestacja objawów jednej z postaci nie wyklucza zapalenia pozostałych stawów w związku z tym wyniki badań uwzględnionych w analizie klinicznej mogą być ekstrapolowane na całą grupę. W ramach uwagi powołano się na opinię eksperta i stwierdzono, że populacja z postacią obwodową nie została pominięta. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga 3. stanowi dodatkowe wyjaśnienie dotyczące wykonania większej ilości badań podczas kwalifikacji do terapii UPA oraz w ramach monitorowania leczenia UPA w porównaniu do leczenia pozostałymi lekami refundowanymi w programie lekowym B.82. W uwadze wskazano na podobne różnice w ramach innych programów lekowych dla chorób reumatycznych. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga 4. stanowi dodatkowe wyjaśnienie dotyczące przedstawienia wyników z perspektywy wspólnej oraz NFZ. W ramach AWA wskazano, że „w ramach dostarczonego przez wnioskodawcę modelu elektronicznego możliwe jest wygenerowanie wyników dla każdej z rozpatrywanych perspektyw.” Uwaga nie wpływa na wnioskowanie z AWA. Uwaga 5. stanowi dodatkowe wyjaśnienie dotyczące ograniczenia danych analizy CMA. W uwadze wskazano na uzasadnienie wykorzystania parametrów skuteczności po 6 miesiącach zastosowanej terapii. Uwaga nie wpływa na wnioskowanie z AWA. Uwagi 6. i 7. stanowią dodatkowe wyjaśnienia dot. liczebności populacji docelowej. W uwadze wskazano, iż w przeprowadzonych oszacowaniach oparto się na danych historycznych populacji leczonej w ramach programu lekowego B.82. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga 8. dotyczy dodatkowego wyjaśnienia dotyczącego przyjętych udziałów w AWB. W uwadze powtórzono argumentację z analizy wnioskodawcy. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga 9. stanowi dodatkowe wyjaśnienie dotyczące zadeklarowanej liczby dostarczonych opakowań. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga 10. stanowi dodatkowe wyjaśnienie dotyczące liczebności populacji docelowej. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga 11. stanowi dodatkowe wyjaśnienie dotyczące liczebności populacji docelowej. W uwadze słusznie zaznaczono, iż w rozdz. 3.3 AWA przedstawiono liczbę chorych rozpoczynających leczenie w programie lekowym B.82 w latach 2017-2022. Uwaga nie wpływa na wnioskowanie. Uwaga 12. stanowi dodatkowe wyjaśnienie dotyczące przyjętego horyzontu w AWB. Uwaga nie wpływa na wnioskowanie. Uwaga 13. XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 95/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/095/AW/095_AW_OT.423.1.24.2023_Rinvoq_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "5fa4a59e779da802a774081277b4a6516092fa11f6dfe7e132f3e7c15c1367cf",
+   "rozmiar": 866052,
+   "tekst": "teksty/aotmit/2023/095/AW_5fa4a59e77.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/095_AW_5fa4a59e_095_AW_OT.423.1.24.2023_Rinvoq_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 95/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/095/AW/095_AW_OT.423.1.24.2023_Rinvoq_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "8b34e9786ed3c48b573b33c19ff35d3ba788774db32ec8bbe043fd3192399424",
+   "rozmiar": 2789517,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/095_AW_8b34e978_095_AW_OT.423.1.24.2023_Rinvoq_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 95/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/095/AW/095_AW_OT.423.1.24.2023_Rinvoq_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "4bbbbca424c6ad063c4ed72d812acd91cc350e253c58227acbd2625d95ce8cd1",
+   "rozmiar": 958054,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/095_AW_4bbbbca4_095_AW_OT.423.1.24.2023_Rinvoq_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 95/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/095/AW/095_AW_OT.423.1.24.2023_Rinvoq_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "517319a4330d7b748e90c21d7f79d5eaad01803803765c2cf47fd2f7814e9b61",
+   "rozmiar": 792859,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/095_AW_517319a4_095_AW_OT.423.1.24.2023_Rinvoq_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 95/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/095/AW/095_AW_OT.423.1.24.2023_Rinvoq_Odpowiedz_minimalne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "ab18d3948859a66beb8c3a2e6cec7ebab5c17169933d3b8958d4e168f64f64da",
+   "rozmiar": 441380,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/095_AW_ab18d394_095_AW_OT.423.1.24.2023_Rinvoq_Odpowiedz_minimalne.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 95/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/095/AWA/095_AWA_OT.423.1.24.2023_Rinvoq%20_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "38cc9e5954455964b9b3308897af32c486b4737d72d7b11aa3b1914b8154e06d",
+   "rozmiar": 1014059,
+   "tekst": "teksty/aotmit/2023/095/AWA_38cc9e5954.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/095_AWA_38cc9e59_095_AWA_OT.423.1.24.2023_Rinvoq_20_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 95/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/095/UW/095_UW_FORM_OT.423.1.24.2023_Rinvoq.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "30bdf53f500deeba800ded90ef1e16aecdab241e6ea73ab6eb0914cffe9e484d",
+   "rozmiar": 46971,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/095_UW_30bdf53f_095_UW_FORM_OT.423.1.24.2023_Rinvoq.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 93/2023 do zlecenia 95/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/095/SRP/U_33_235_21082023_s_93_Rinvoq_upadacitinibum_w%20ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "6fa7c53e35cfd46d9e071255f33e644a78269ef0b7e4cabebeb63c84a1f3ea33",
+   "rozmiar": 351388,
+   "tekst": "teksty/aotmit/2023/095/SRP_6fa7c53e35.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/095_SRP_6fa7c53e_U_33_235_21082023_s_93_Rinvoq_upadacitinibum_w_20ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 89/2023 do zlecenia 95/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/095/REK/2023%2008%2022%20BP%20Rekomendacja%20nr%2089_2023_Rinvoq_egz%20do%20publikacji_3909_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "26a0127bf1c9b7e17a83f16083b99a03f8876406c78049a1d53854c58ee7b0f9",
+   "rozmiar": 437750,
+   "tekst": "teksty/aotmit/2023/095/REK_26a0127bf1.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/095_REK_26a0127b_2023_2008_2022_20BP_20Rekomendacja_20nr_2089_2023_Rinvoq_egz_20do_20publikacji_3909_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Roman Markowski Abbvie sp. z o.o"
+ ],
+ "awa_tytul": "Rinvoq (upadacytynib) w ramach programu lekowego: „Leczenie pacjentów z spondyloartropatią (SpA) bez zmian radiograficznych charakterystycznych dla ZZSK (ICD-10: M46.8)”",
+ "awa_nr": "OT.423.1.24.2023",
+ "utworzono": "2023-08-08 13:27:00",
+ "poprawiono": "2023-09-25 17:38:43",
+ "data_wplyniecia": "2023-06-05",
+ "nr": "95/2023",
+ "lp": 95,
+ "rok": 2023,
+ "produkt_lista": "Rinvoq, Upadacitinibum, Tabletki o przedłużonym uwalnianiu, 15 mg, 28, tabl., GTIN:08054083020334",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

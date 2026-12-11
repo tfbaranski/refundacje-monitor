@@ -1,0 +1,33 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8074-47-2023-zlc",
+ "pola": {
+  "produkt": "możliwość stosowania zamiennego lanadelumabu i ludzkiego inhibitora C1-esterazy",
+  "wskazanie": "stosowanie zamiennie lanadelumabu i ludzkiego inhibitora C1-esterazy, czyli terapii dostępnej dotychczas i nowo wprowadzanej do refundacji w ramach programu lekowego B.122 „Leczenie zapobiegawcze chorych z nawracającymi napadami dziedzicznego obrzęku naczynioruchowego o ciężkim przebiegu (ICD-10: D 84.1)",
+  "podstawa": "art. 40 ust. 1 ust. ref.",
+  "znak": "PLR.4500.88.2.2022.KK (EZD); 22.03.2023",
+  "dotyczy": "Przygotowanie opinii Rady Przejrzystości nt. zasadności objęcia refundacją leków zawierających ww. substancje czynne we wskazaniach pozarejestracyjnych"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport do zlecenia 47/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/047/RPT/OT.4220.37.2022_OT.4221.51.2022_B.122_lanadelumab_C1-INH_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "258aa6989237b8fd363999f5e30a1aa642511aebecf3ab2a6d074c1845e7d71f",
+   "rozmiar": 917941,
+   "tekst": "teksty/aotmit/2023/047/RPT_258aa69892.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/047_RPT_258aa698_OT.4220.37.2022_OT.4221.51.2022_B.122_lanadelumab_C1-INH_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-05-25 12:32:22",
+ "poprawiono": "2023-06-19 14:25:16",
+ "data_wplyniecia": "2023-03-22",
+ "nr": "47/2023",
+ "lp": 47,
+ "rok": 2023,
+ "produkt_lista": "możliwość stosowania zamiennego lanadelumabu i ludzkiego inhibitora C1-esterazy",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

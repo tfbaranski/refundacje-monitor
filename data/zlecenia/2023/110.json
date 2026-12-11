@@ -1,0 +1,52 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8214-110-2023-zlc",
+ "pola": {
+  "produkt": "przygotowanie rekomendacji w sprawie zasadności kwalifikacji świadczeń opieki zdrowotnej – „Badanie kompleksowego profilowania genomowego (CGP), wykonywane metodą wysokoprzepustowego sekwencjonowania następnej generacji (NGS) w diagnostyce molekularnej pacjentów z nowotworami złośliwymi”",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "DLG.741.45.2023.AT; 31.07.2023",
+  "dotyczy": "Przygotowania rekomendacji w zakresie wprowadzenia do świadczeń gwarantowanych"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/110/RPT/2023%2009%2021%20WS.420.13.2023_raport_NGS%20CGP_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "342ae48176f98a8a29b5f69cf4f31c3518fa586c6f9a37659ed9d3642b752106",
+   "rozmiar": 1934226,
+   "tekst": "teksty/aotmit/2023/110/RPT_342ae48176.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/110_RPT_342ae481_2023_2009_2021_20WS.420.13.2023_raport_NGS_20CGP_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 111/2023 do zlecenia 110/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/110/SRP/U_38_270_25092023_s_111_profilowanie%20genomowe_kw_swiadczenia%20prop%20zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "6ece439e468f37a756f3dd21fd6fa9518a1a4c01f2853ac4e14eb526620aef0d",
+   "rozmiar": 279088,
+   "tekst": "teksty/aotmit/2023/110/SRP_6ece439e46.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/110_SRP_6ece439e_U_38_270_25092023_s_111_profilowanie_20genomowe_kw_swiadczenia_20prop_20zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 112/2023 do zlecenia 110/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/110/REK/2023%2009%2029%20BP%20Rekomendacja%20nr%20112_2023_NGS_publikacja.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "61e8d7ce94cca3d3ba26040c1c4441e552e97acff6b46b766373c2ab7c92ec79",
+   "rozmiar": 479121,
+   "tekst": "teksty/aotmit/2023/110/REK_61e8d7ce94.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/110_REK_61e8d7ce_2023_2009_2029_20BP_20Rekomendacja_20nr_20112_2023_NGS_publikacja.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-09-22 10:04:20",
+ "poprawiono": "2023-10-24 16:43:48",
+ "data_wplyniecia": "2023-07-31",
+ "nr": "110/2023",
+ "lp": 110,
+ "rok": 2023,
+ "produkt_lista": "przygotowanie rekomendacji w sprawie zasadności kwalifikacji świadczeń opieki zdrowotnej – „Badanie kompleksowego profilowania genomowego (CGP), wykonywane metodą wysokoprzepustowego sekwencjonowania następnej generacji (NGS) w diagnostyce molekularnej pacjentów z nowotworami złośliwymi”",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

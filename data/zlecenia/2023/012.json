@@ -1,0 +1,123 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/7997-12-2023-zlc",
+ "pola": {
+  "produkt": "Oramorph, morphini sulfas, krople doustne, roztwór, 20 mg/ml, 1, butelka 20 ml, GTIN: 05909991436902",
+  "wskazanie": "w aptece na receptę we wskazaniu określonym stanem klinicznym:",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2319.2022.5.WMO; 13.03.2023",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej AOTMiT; stanowiska Rady Przejrzystości; rekomendacji Prezesa Agencji",
+  "termin_uwag": "06.07.2023r. OT.423.0.6.2023 Wniosek o objęcie refundacją leku Oramorph (morphini sulfas) we wskazaniu: nowotwory złośliwe, neuralgia popółpaścowa przewlekła, wieloobjawowy miejscowy zespół bólowy typu I - odruchowa dystrofia współczulna oraz typu II – kauzalgia Zbigniew Brydak Przedstawiciel firmy L.Molteni & C.dei F.lli Alitti Rozdział 3.1.2.3, str. 12 W uwadze powtórzono informacje przedstawione w analizach i uzupełnieniach otrzymanych od wnioskodawcy. Wskazano na problemy z dostępnością produktu Sevredol oraz podkreślono niezaspokojoną potrzebę pacjentów na refundację morfiny w postaci roztworu do podawania doustnego. Podtrzymano stanowisko w zakresie utworzenia odrębnej grupy limitowej. Uwaga nie wpływa na wnioskowanie z AWA. Aleksandra Ciałkowska-Rysz Prezes Polskiego Towarzystwa Medycyny Paliatywnej Rozdział 3.1.2.3, str. 12 W uwadze podano informację, iż morfina w postaci roztworu nie może być utożsamiana z lekiem Sevredol, wskazując przykłady grup pacjentów, u których Sevredol nie może być stosowany. Wymieniono również morfinę w ampułkach (zazwyczaj w podaniu podskórnym) oraz fentanyl jako droższe opcje terapeutyczne. Wskazano również, iż siarczan morfiny w postaci roztworu i produkt Sevredol nie mogą być swobodnie zamieniane, dlatego powinny być finansowane w odrębnych grupach limitowych. Zdaniem analityków Agencji, w analizie wnioskodawcy nie przedstawiono wystarczającego uzasadnienia w zakresie wpływu różnic w postaci farmaceutycznej produktu Oramorph względem produktu Sevredol na efekt zdrowotny lub dodatkowy efekt zdrowotny. Niemniej biorąc pod uwagę wskazane w uwadze argumenty dotyczące praktyki klinicznej i specyfikę analizowanej populacji, kwalifikacja do odrębnej grupy limitowej wydaje się być uzasadniona. Uwaga nie wpływa na wnioskowanie z AWA. Magdalena Kocot-Kępska Prezes Polskiego Badania Bólu W ramach komentarza publicznego przesłano stanowisko Polskiego Towarzystwa Badania Bólu w zakresie finansowania produktu Oramorph. Zarząd Polskiego Towarzystwa Badania Bólu wnioskuje o objęcie refundacją produktu Oramorph, określając go „jako niezwykle potrzebną i bezkonkurencyjna na rynku polskim postać podania morfiny”. Podkreślono również istnienie grup pacjentów, w której zastosowanie siarczanu morfiny w postaci roztworu doustnego ma szczególne znaczenie kliniczne. Uwaga nie wpływa na wnioskowanie z AWA. Tomasz Dzierżanowski Specjalista chorób wewnętrznych i medycyny paliatywnej Uwaga dotyczy analizy ekonomicznej wnioskodawcy."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 12/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/012/AW/12_AW_OT.423.0.6.2023_Oramorph_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "edac05e31e09065a2c05466bea17893f60bd8f2174941c094fde1e896404a80e",
+   "rozmiar": 1364598,
+   "tekst": "teksty/aotmit/2023/012/AW_edac05e31e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/012_AW_edac05e3_12_AW_OT.423.0.6.2023_Oramorph_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 12/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/012/AW/12_AW_OT.423.0.6.2023_Oramorph_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "62a71979771c6bcc451000c78e70a78b4cc1ea2bc99a6024f86179e30d82f406",
+   "rozmiar": 5356728,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/012_AW_62a71979_12_AW_OT.423.0.6.2023_Oramorph_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 12/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/012/AW/12_AW_OT.423.0.6.2023_Oramorph_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "ccf916b8bbb98193adad10a0f99d1b07b44607e5d4aeb5c6cd5026e109b40930",
+   "rozmiar": 1020611,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/012_AW_ccf916b8_12_AW_OT.423.0.6.2023_Oramorph_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 12/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/012/AW/12_AW_OT.423.0.6.2023_Oramorph_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "782f54b12857e6f0c0ddbb3d3201e7db4c4ca7fc209705f569701838cff03546",
+   "rozmiar": 980798,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/012_AW_782f54b1_12_AW_OT.423.0.6.2023_Oramorph_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 12/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/012/AW/12_AW_OT.423.0.6.2023_Oramorph_AR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "c4d81a4c99dca15399c52090d9ff0b304ef1a5d0c54fe67d8f9ca2474340d773",
+   "rozmiar": 756300,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/012_AW_c4d81a4c_12_AW_OT.423.0.6.2023_Oramorph_AR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 12/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/012/AW/12_AW_OT.423.0.6.2023_Oramorph_uzupelnienia.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "476fca008f005fdab791dcb85e999c76f8494b6b39691091d4927570381a5908",
+   "rozmiar": 491693,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/012_AW_476fca00_12_AW_OT.423.0.6.2023_Oramorph_uzupelnienia.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 12/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/012/AWA/12_AWA_OT.423.0.6.2023_Oramorph_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "4a96799baedca312afe8b0f39bb77e720df3ffdcc5e25fbe5fe22ab7e21665b1",
+   "rozmiar": 1452355,
+   "tekst": "teksty/aotmit/2023/012/AWA_4a96799bae.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/012_AWA_4a96799b_12_AWA_OT.423.0.6.2023_Oramorph_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 12/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/012/UW/12_UW_FORM_OT.423.0.6.2023_Oramorph.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "79afb45bccfa21b4d83bc6e7c527c839ce66cf71de153e74d6f2bf5ed5b4029b",
+   "rozmiar": 39541,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/012_UW_79afb45b_12_UW_FORM_OT.423.0.6.2023_Oramorph.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 75/2023 do zlecenia 012/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/012/SRP/U_27_195_10072023_s_75_Oramorph_siarczan%20morfiny_w%20ref_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "5edc19a262176711b4ee3f3b97c980ade0055ccb177c31725569347b90052848",
+   "rozmiar": 353640,
+   "tekst": "teksty/aotmit/2023/012/SRP_5edc19a262.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/012_SRP_5edc19a2_U_27_195_10072023_s_75_Oramorph_siarczan_20morfiny_w_20ref_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja Rekomendacja nr 77/2023 do zlecenia MZ nr 12/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/012/REK/Porządek_obrad_RP_nr_28_w_dniu_17072023%20_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "ebaaba76d7adf6eadc9f49ce5adc7b0be4d22dba92e70f481209c0a525a4e901",
+   "rozmiar": 452547,
+   "tekst": "teksty/aotmit/2023/012/REK_ebaaba76d7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/012_REK_ebaaba76_Porzadek_obrad_RP_nr_28_w_dniu_17072023_20_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Zbigniew Brydak Przedstawiciel firmy L.Molteni & C.dei F.lli Alitti",
+  "Aleksandra Ciałkowska-Rysz Prezes Polskiego Towarzystwa Medycyny Paliatywnej",
+  "Magdalena Kocot-Kępska Prezes Polskiego Badania Bólu",
+  "Tomasz Dzierżanowski Specjalista chorób wewnętrznych i medycyny paliatywnej"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Oramorph (morphini sulfas) we wskazaniu: nowotwory złośliwe, neuralgia popółpaścowa przewlekła, wieloobjawowy miejscowy zespół bólowy typu I - odruchowa dystrofia współczulna oraz typu II – kauzalgia",
+ "awa_nr": "OT.423.0.6.2023",
+ "utworzono": "2023-03-20 14:17:22",
+ "poprawiono": "2023-09-13 16:00:43",
+ "data_wplyniecia": "2023-03-13",
+ "nr": "12/2023",
+ "lp": 12,
+ "rok": 2023,
+ "produkt_lista": "Oramorph, morphini sulfas, krople doustne, roztwór, 20 mg/ml, 1, butelka 20 ml, GTIN: 05909991436902",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

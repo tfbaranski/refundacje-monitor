@@ -1,0 +1,119 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8297-148-2023-zlc",
+ "pola": {
+  "produkt": "Ngenla, Somatrogonum, Roztwór do wstrzykiwań we wstrzykiwaczu, 24 mg, 1 wstrzykiwacz 1,2 ml, GTIN: 05415062388037, Ngenla, Somatrogonum, Roztwór do wstrzykiwań we wstrzykiwaczu, 60 mg, 1 wstrzykiwacz 1,2 ml, GTIN: 05415062388044.",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1265.2023.20.ELA PLR.4500.1266.2023.20.ELA; 18.12.2023",
+  "dotyczy": "Przygotowanie analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "29.02.2024r. OT.423.1.48.2023 Wniosek o objęcie refundacją leku Ngenla (somatrogon) w ramach programu lekowego: „Leczenie niskorosłych dzieci z somatotropinową niedoczynnością przysadki (ICD-10: E23)” Uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 148/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/148/AW/148_AWA_OT.423.1.48.2023_Ngenla_GHD_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "e205ebf99680810123bf0c500b34dbdfd85c19a847fc1926e4f77c8492c1fd0a",
+   "rozmiar": 9283976,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/148_AW_e205ebf9_148_AWA_OT.423.1.48.2023_Ngenla_GHD_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 148/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/148/AW/148_AWA_OT.423.1.48.2023_Ngenla_GHD_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "011dec620057c4ac6f1ca1b834051fe7c8d31ca900e9be89e0d0895a4cfed09c",
+   "rozmiar": 12074622,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/148_AW_011dec62_148_AWA_OT.423.1.48.2023_Ngenla_GHD_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 148/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/148/AW/148_AWA_OT.423.1.48.2023_Ngenla_GHD_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "62cf0ab574410c4817f23db5261321aa6ef7d1e0489c2473bed0bfc6d679161e",
+   "rozmiar": 5730833,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/148_AW_62cf0ab5_148_AWA_OT.423.1.48.2023_Ngenla_GHD_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 148/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/148/AW/148_AWA_OT.423.1.48.2023_Ngenla_GHD_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "fe700f91358ff508bd5e21c06b70ca7e11632e9583c7c903cb8545224763ff77",
+   "rozmiar": 7153396,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/148_AW_fe700f91_148_AWA_OT.423.1.48.2023_Ngenla_GHD_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 148/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/148/AW/148_AWA_OT.423.1.48.2023_Ngenla_GHD_AR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "8afc15221b75bac1c45b030676a1943da1f8fbca9a5352ab2fc719a11f3c2930",
+   "rozmiar": 1210084,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/148_AW_8afc1522_148_AWA_OT.423.1.48.2023_Ngenla_GHD_AR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 148/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/148/AW/148_AWA_OT.423.1.48.2023_Ngenla_GHD_Uzupełnienia.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "25d4e4de9bbcfacc93043cb0cce148a5e5004944a7979a18d754ae1a67df6590",
+   "rozmiar": 3903441,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/148_AW_25d4e4de_148_AWA_OT.423.1.48.2023_Ngenla_GHD_Uzupenienia.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 148/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/148/AWA/OT.423.1.48.2023_Ngenla_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "1065f67c32be7fcab0ea3c523de1362293cee911186d08bf70bf5be90d6cb4b8",
+   "rozmiar": 1153467,
+   "tekst": "teksty/aotmit/2023/148/AWA_1065f67c32.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/148_AWA_1065f67c_OT.423.1.48.2023_Ngenla_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 148/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/148/UW/148_UW_FORM_OT.423.1.48.2023_Ngenla.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "961f75b91650c3ff84f1b4535243d0e16224905aa6ff879b6ae096c10a29aaca",
+   "rozmiar": 52926,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/148_UW_961f75b9_148_UW_FORM_OT.423.1.48.2023_Ngenla.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 16/2024 do zlecenia 148/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/148/SRP/U_401_10_48_04032024_s_16_Ngenla_w_ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "41cc3169e803da82a6efe068a36ab8a693b38fe1d9cb31185e2d665e20d26f01",
+   "rozmiar": 278340,
+   "tekst": "teksty/aotmit/2023/148/SRP_41cc3169e8.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/148_SRP_41cc3169_U_401_10_48_04032024_s_16_Ngenla_w_ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 17/2024 do zlecenia 148/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/148/REK/BP%20RP%2017_2024%20Ngenla%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "6639e6e05a8081123c63a28a48bf38770d8cae005602f2e4b729db828dfe3222",
+   "rozmiar": 437378,
+   "tekst": "teksty/aotmit/2023/148/REK_6639e6e05a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/148_REK_6639e6e0_BP_20RP_2017_2024_20Ngenla_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Lp."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Ngenla (somatrogon) w ramach programu lekowego: „Leczenie niskorosłych dzieci z somatotropinową niedoczynnością przysadki (ICD-10: E23)”",
+ "awa_nr": "OT.423.1.48.2023",
+ "utworzono": "2024-01-22 11:10:56",
+ "poprawiono": "2024-03-13 23:42:21",
+ "data_wplyniecia": "2023-12-18",
+ "nr": "148/2023",
+ "lp": 148,
+ "rok": 2023,
+ "produkt_lista": "Ngenla, Somatrogonum, Roztwór do wstrzykiwań we wstrzykiwaczu, 24 mg, 1 wstrzykiwacz 1,2 ml, GTIN: 05415062388037, Ngenla, Somatrogonum, Roztwór do wstrzykiwań we wstrzykiwaczu, 60 mg, 1 wstrzykiwacz 1,2 ml, GTIN: 05415062388044.",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

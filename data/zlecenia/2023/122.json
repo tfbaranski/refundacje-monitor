@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8238-122-2023-zlc",
+ "pola": {
+  "inne": "Orap, Pimozidum, tabletki",
+  "wskazanie": "przewlekłe tiki ruchowe lub głosowe (wokalne), zespół tików głosowych i ruchowych (zespół Giles de la Tourette), zespół Leigha.",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.1992.2023.2.KB; 27.09.2023",
+  "dotyczy": "zbadanie zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 149/2023 do zlecenia 122/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/122/SRP/U_401_50_349_18122023_s_149_Orap_import(2).pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "15e8180677c99100c4390e82e0fa47f66b1f89d5134b15fb87fa0a0751f3c0fc",
+   "rozmiar": 258529,
+   "tekst": "teksty/aotmit/2023/122/SRP_15e8180677.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/122_SRP_15e81806_U_401_50_349_18122023_s_149_Orap_import_2_.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/122/RPT/OT.4211.21.2023_Orap_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "b333f436b1624302b607918c83510b2b97e71a10728e605361758ec559b2b479",
+   "rozmiar": 965539,
+   "tekst": "teksty/aotmit/2023/122/RPT_b333f436b1.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/122_RPT_b333f436_OT.4211.21.2023_Orap_BIP.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/122/REK/2024%2001%2010%20BP.410.150.2023.MZ_Orap_publikacja%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "c77e48010ad1109eea817b162ff2c3591734a7bacc60381134223cde16aa8e1b",
+   "rozmiar": 345709,
+   "tekst": "teksty/aotmit/2023/122/REK_c77e48010a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/122_REK_c77e4801_2024_2001_2010_20BP.410.150.2023.MZ_Orap_publikacja_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-10-27 22:03:07",
+ "poprawiono": "2024-01-12 15:52:06",
+ "data_wplyniecia": "2023-09-27",
+ "nr": "122/2023",
+ "lp": 122,
+ "rok": 2023,
+ "produkt_lista": "Orap, Pimozidum, tabletki",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

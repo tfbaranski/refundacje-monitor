@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8050-35-2023-zlc",
+ "pola": {
+  "produkt": "Lipistart, proszek, puszka 400 g",
+  "wskazanie": "we wskazaniach: deficyt LCHAD, deficyt VLCAD, deficyt CPT I, deficyt CPT II, chłonkobrzusze, wada serca – stan po leczeniu kardiochirurgicznym",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45341.245.2023.1.KB; 10.03.2023",
+  "dotyczy": "zbadanie zasadności wydawania zgody na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "OT.4211.5.2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/035/RPT/OT.4211.5.2023_Lipistart_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "72a5d0e1b787e1c78674dd6df54aaaa0fe0e3ca847cc5dc4e1e354c8075822f5",
+   "rozmiar": 706613,
+   "tekst": "teksty/aotmit/2023/035/RPT_72a5d0e1b7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/035_RPT_72a5d0e1_OT.4211.5.2023_Lipistart_BIP.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 61/2022 do zlecenia 35/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/035/SRP/U_22_165_s_61_Lipistart_import%20docelowy_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "f9c82ca1b42daea1d29df9d568162917252572849f78187026883470ea2242a7",
+   "rozmiar": 249455,
+   "tekst": "teksty/aotmit/2023/035/SRP_f9c82ca1b4.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/035_SRP_f9c82ca1_U_22_165_s_61_Lipistart_import_20docelowy_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 62/2023 do zlecenia 35/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/035/REK/Rekomendacja%20nr%2062_2023%20Lipistart%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "f84875a5b11985553dcd194e6fee5c2f75285517b2751689c8fdb05e339f05ad",
+   "rozmiar": 409611,
+   "tekst": "teksty/aotmit/2023/035/REK_f84875a5b1.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/035_REK_f84875a5_Rekomendacja_20nr_2062_2023_20Lipistart_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-04-19 14:23:14",
+ "poprawiono": "2024-09-03 16:42:18",
+ "data_wplyniecia": "2023-03-10",
+ "nr": "35/2023",
+ "lp": 35,
+ "rok": 2023,
+ "produkt_lista": "Lipistart, proszek, puszka 400 g",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

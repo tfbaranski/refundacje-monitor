@@ -1,0 +1,121 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8066-43-2023-zlc",
+ "pola": {
+  "produkt": "Lynparza, Olaparibum, Tabletki powlekane, 100 mg, 56, tabl., GTIN: 05000456031325,Lynparza, olaparibum, tabletki powlekane, 150 mg, 56 tabl., GTIN: 05000456031318",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.198.2023.17.MKO, PLR.4500.199.2023.16.MKO; 10.05.2023",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej AOTMiT; stanowiska Rady Przejrzystości; rekomendacji Prezesa Agencji",
+  "termin_uwag": "28.07.2023r. OT.423.1.17.2023 Wniosek o objęcie refundacją leku Lynparza (olaparyb) we wskazaniu: „Leczenie chorych na raka jajnika, raka jajowodu lub raka otrzewnej ICD 10: C56, C57, C48)” Barbara Stark AstraZeneca AB 6.3. Założenia analizy wpływu na budżet. W uwadze wskazano na spójność założeń dotyczących przyszłej sprzedaży wnioskowanego leku i danych ujętych we wniosku. Uwaga zostanie uwzględniona przez analityków w prezentacji na posiedzeniu Rady Przejrzystości. 6.3.1 Komentarz nt. liczebności populacji docelowej. W uwadze wskazano, że w ramach kalkulacji liczebności populacji docelowej wnioskodawca wykorzystał najaktualniejsze z dostępnych źródeł informacji, a uwzględnienie danych z KRN dotyczących chorych w wieku 15 lub więcej lat ma charakter konserwatywny. Uwagi nie wpływają na wnioskowanie z AWA. Krzysztof Kępiński, GSK Services Sp. z o.o. 5.3.1 Ocena założeń i struktury modelu wnioskodawcy. W uwadze wskazano, że zgodnie z dostępnymi dowodami naukowymi leczenie podtrzymujące niraparybem jest dobrze tolerowane przy odpowiednich wczesnych modyfikacjach dawki, a założenie wnioskodawcy o „niekorzystnym profilu bezpieczeństwa” jest niezasadne. Wyniki badania ENGOT-OV16/NOVA potwierdzają bezpieczeństwo długotrwałego stosowania niraparybu w leczeniu podtrzymującym u pacjentek z nawrotowym rakiem jajnika, rakiem jajowodu lub pierwotnym rakiem otrzewnej. Dodatkowo wskazano na brak wiarygodnych randomizowanych badań klinicznych oceniających skuteczność i bezpieczeństwo olaparybu stosowanego w formie tabletek w populacji wnioskowanej (bez obecności mutacji genu BRCA). Uwagi nie wpływają na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 43/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/043/AW/43_AW_OT.423.1.17.2023_Lynparza_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "a8933d4381f8a57f523bd7d92f304017f4dce839cf9af1a8959b53705bc1094d",
+   "rozmiar": 2201508,
+   "tekst": "teksty/aotmit/2023/043/AW_a8933d4381.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/043_AW_a8933d43_43_AW_OT.423.1.17.2023_Lynparza_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 43/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/043/AW/43_AW_OT.423.1.17.2023_Lynparza_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "abf53a74d4647fe609660c91eeab9132512dffa7daae055368ea5d02703545a3",
+   "rozmiar": 7709763,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/043_AW_abf53a74_43_AW_OT.423.1.17.2023_Lynparza_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 43/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/043/AW/43_AW_OT.423.1.17.2023_Lynparza_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "1cc84436f7a127b6953e9ab29ac1fe86e9f016af8b3daff643ebd2c0c549da77",
+   "rozmiar": 1592970,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/043_AW_1cc84436_43_AW_OT.423.1.17.2023_Lynparza_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 43/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/043/AW/43_AW_OT.423.1.17.2023_Lynparza_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "27bab0f23034925389fe229a13c0a881964692a58dba515ad5137ae75d08b904",
+   "rozmiar": 1361490,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/043_AW_27bab0f2_43_AW_OT.423.1.17.2023_Lynparza_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 43/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/043/AW/43_AW_OT.423.1.17.2023_Lynparza_AR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "c3d80c8e14f3a1bb86fea95113dc16fa4f4f8453ac0ca21a497a3bdd07388aa6",
+   "rozmiar": 817264,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/043_AW_c3d80c8e_43_AW_OT.423.1.17.2023_Lynparza_AR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 43/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/043/AW/43_AW_OT.423.1.17.2023_Lynparza_odp_na_wym_min.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "16de42797d9c005966c5060e8652a6d2671a3bbf7712cafc9a423920281ad9a5",
+   "rozmiar": 309125,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/043_AW_16de4279_43_AW_OT.423.1.17.2023_Lynparza_odp_na_wym_min.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 43/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/043/AWA/43_AWA_OT.423.1.17.2023_Lynparza_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "87630cbcd5106610b0d8108a50322c6d11bfc2baad1dd20b86ae1cccca6a6e04",
+   "rozmiar": 1564121,
+   "tekst": "teksty/aotmit/2023/043/AWA_87630cbcd5.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/043_AWA_87630cbc_43_AWA_OT.423.1.17.2023_Lynparza_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 43/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/043/UW/43_UW_FORM_OT.423.1.17.2023_Lynparza.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "958a9d3f1adcf651791186351b8d520fdb56c1e8fe6ffbbac902a1cf628fcc0c",
+   "rozmiar": 31043,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/043_UW_958a9d3f_43_UW_FORM_OT.423.1.17.2023_Lynparza.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 81/2023 do zlecenia 43/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/043/SRP/U_30_213_31072023_s_81_Lynparza_olaparibum_w%20ref_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "a68005189e634a70f45fe7f51491f9ddc78e5f4d483e941e4b991b9e7502aaff",
+   "rozmiar": 260519,
+   "tekst": "teksty/aotmit/2023/043/SRP_a68005189e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/043_SRP_a6800518_U_30_213_31072023_s_81_Lynparza_olaparibum_w_20ref_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 82/2023 do zlecenia 43/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/043/REK/BP%20RP%2082_2023%20Lynparza%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "90ea6c412f89615ff5ed7106758ec4aa07754259bc1aba016d200950bf49583b",
+   "rozmiar": 446286,
+   "tekst": "teksty/aotmit/2023/043/REK_90ea6c412f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/043_REK_90ea6c41_BP_20RP_2082_2023_20Lynparza_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Barbara Stark AstraZeneca AB",
+  "Krzysztof Kępiński, GSK Services Sp. z o.o."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Lynparza (olaparyb) we wskazaniu: „Leczenie chorych na raka jajnika, raka jajowodu lub raka otrzewnej ICD 10: C56, C57, C48)”",
+ "awa_nr": "OT.423.1.17.2023",
+ "utworzono": "2023-05-15 12:08:37",
+ "poprawiono": "2023-08-10 15:09:20",
+ "data_wplyniecia": "2023-05-10",
+ "nr": "43/2023",
+ "lp": 43,
+ "rok": 2023,
+ "produkt_lista": "Lynparza, Olaparibum, Tabletki powlekane, 100 mg, 56, tabl., GTIN: 05000456031325,Lynparza, olaparibum, tabletki powlekane, 150 mg, 56 tabl., GTIN: 05000456031318",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

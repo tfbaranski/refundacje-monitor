@@ -1,0 +1,180 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/7955-4-2023-zlc",
+ "pola": {
+  "produkt": "Tecentriq, Atezolizumabum, Koncentrat do sporządzania roztworu do infuzji, 840 mg, 1 fiol. 14 ml, kod GTIN: 07613326025546,Tecentriq, Atezolizumabum, Koncentrat do sporządzania roztworu do infuzji, 1200 mg, 1 fiol. 20 ml, kod GTIN: 05902768001167,",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2082.2022.12.MKO, PLR.4500.2083.2022.11.MKO; 19.01.2023",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej AOTMiT; stanowiska Rady Przejrzystości; rekomendacji Prezesa Agencji",
+  "termin_uwag": "31.03.2023 r. BIP – 4/2023 analiza OT.423.1.2.2023 Wniosek o objęcie refundacją produktu leczniczego: Tecentriq (atezolizumab) w ramach programu lekowego: „Leczenie chorych na raka płuca (ICD-10: C34) oraz międzybłoniaka opłucnej (ICD-10: C45)” 1. Anna Kupiecka Prezes Fundacji OnkoCafe - Razem Lepiej Uwaga ogólna, w której przedstawiono stanowisko fundacji OnkoCafe-Razem Lepiej, podkreślając potrzebę wczesnej diagnozy, profilaktyki i dostępu do nowoczesnych metod leczenia. Uwaga nie wpływa na wnioskowanie. 2. Agata Nowicka członek Zarządu Stowarzyszenia Walki z Rakiem Płuca Oddział Szczecin Uwaga ogólna, w której przestawiono stanowisko Stowarzyszenia Walki z Rakiem Płuca, zwracając uwagę na skuteczność atezolizumabu i potrzebę poprawy dostępu do leczenia raka płuca. Uwaga nie wpływa na wnioskowanie. 3. Elżbieta Kozik Prezes Stowarzyszenia Polskie Amazonki Ruch Społeczny - PARS Uwaga ogólna, w której zwrócono uwagę na potrzebę wczesnej diagnozy raka płuc i przedstawiono stanowisko Stowarzyszenia Polskie Amazonki Ruch Społeczny – PARS podkreślając skuteczność leczenia atezolizumabem i potrzebę poprawy standardów leczenia. Uwaga nie wpływa na wnioskowanie. 4. Joanna Konarzewska-Król Dyrektor Fundacji Onkologicznej Nadzieja Uwaga ogólna, w której zwrócono uwagę na potrzebę wczesnego rozpoznania i skutecznego leczenia raka płuc i przedstawiono stanowisko Fundacji Onkologicznej Nadzieja, dotyczące konieczności zapewnienia dostępu do leczenia atezolizumabem w leczeniu uzupełniającym. Uwaga nie wpływa na wnioskowanie. 5. lek. med. Grzegorz Czyżewicz, Kierownik Oddziału Onkologicznego z Pododdziałem Diagnostyki Nowotworów Klatki Piersiowej Uwaga do analizy klinicznej wnioskodawcy, stąd została pozostawiona bez rozpatrzenia. W uwadze przedstawiono opinię, dotyczącą skuteczności atezolizumabu w leczeniu uzupełniającym niedrobnokomórkowego raka płuca."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 4/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/004/AW/4_AW_OT.423.1.2.2023_Tecentriq_APD_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "8589488f3f3ec132af93eace27d487f971b3c3aa07b2e0481e1501eb2a4ed80a",
+   "rozmiar": 2044032,
+   "tekst": "teksty/aotmit/2023/004/AW_8589488f3f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/004_AW_8589488f_4_AW_OT.423.1.2.2023_Tecentriq_APD_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 4/2023 - uzupełnienie",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/004/AW/4_AW_OT.423.1.2.2023_Tecentri_APD_Uzupelnienia_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "0d83a398222aa979fe68ade31a41cd1b6ecfcb2936f046c9f943d2ff141d18c3",
+   "rozmiar": 690931,
+   "tekst": "teksty/aotmit/2023/004/AW_0d83a39822.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/004_AW_0d83a398_4_AW_OT.423.1.2.2023_Tecentri_APD_Uzupelnienia_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 4/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/004/AW/4_AW_OT.423.1.2.2023_Tecentriq%20AKL_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "4431aa412c30ef169dd2d536c96a2a050699e4b10f47c39df386b5f58feceb4a",
+   "rozmiar": 2354884,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/004_AW_4431aa41_4_AW_OT.423.1.2.2023_Tecentriq_20AKL_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 4/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/004/AW/4_AW_OT.423.1.2.2023_Tecentriq_AE_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "1082961a46fe8278e2a37e5ea6db06ec54885d4d05a4f12a4f88ef6ef18b5dc9",
+   "rozmiar": 3024047,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/004_AW_1082961a_4_AW_OT.423.1.2.2023_Tecentriq_AE_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 4/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/004/AW/4%20AW%20OT.423.1.2.2023_Tecentriq_BIA_dokreslony.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "4b42bb713d67407f515e67f615231ebdf9b58ad5cd53569f50a2ac9dd6496b2a",
+   "rozmiar": 1823258,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/004_AW_4b42bb71_4_20AW_20OT.423.1.2.2023_Tecentriq_BIA_dokreslony.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 4/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/004/AW/4_AW_OT.423.1.2.2023_Tecentriq_AR_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "591dea4703f166cf097864a75d9e761b0ce99cbad94af99bdb41bd7e9fc53b7d",
+   "rozmiar": 377067,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/004_AW_591dea47_4_AW_OT.423.1.2.2023_Tecentriq_AR_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 4/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/004/AW/4_AW_OT.423.1.2.2023_Tecentriq_Uzupelnienia_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "98f0de300700acc7ad260b7597541e104c7de38bb468434b0ce951bf7b50f4bb",
+   "rozmiar": 433654,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/004_AW_98f0de30_4_AW_OT.423.1.2.2023_Tecentriq_Uzupelnienia_REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 4/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/004/AWA/4_AWA_OT.423.1.2.2023_Tecentriq_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "438f672c3ee302c63d49823c6f92794caefe22ccec01aa672a1f3cb2ba05fc3f",
+   "rozmiar": 1447103,
+   "tekst": "teksty/aotmit/2023/004/AWA_438f672c3e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/004_AWA_438f672c_4_AWA_OT.423.1.2.2023_Tecentriq_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 4/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/004/UW/4_UW_FORM_OT.423.1.2.2023_Tecentriq.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "b978e34dd9a6596fe87de77133c82e89786a8d3b623577c84eff92bbb98839b8",
+   "rozmiar": 41560,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/004_UW_b978e34d_4_UW_FORM_OT.423.1.2.2023_Tecentriq.docx"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "4_UW_01_Kupiecka.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/004/UW/4_UW_01_Kupiecka.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "e7e1a52b7fa9097e5c138ad6cc09e96003615895ea0e16c6c7f06359cc134f2a",
+   "rozmiar": 404137,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/004_UW_e7e1a52b_4_UW_01_Kupiecka.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "4_UW_02_Nowicka.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/004/UW/4_UW_02_Nowicka.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "cbbaf8ee8cd4d5e312187b84688d585fc856a1dc55ebaea42084a64602bea696",
+   "rozmiar": 527152,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/004_UW_cbbaf8ee_4_UW_02_Nowicka.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "4_UW_03_Kozik.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/004/UW/4_UW_03_Kozik.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "b0a46234aaf6b2333699b3c893ff1c3dc56009f12b203e6bb2b3f73620dd3b78",
+   "rozmiar": 1717774,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/004_UW_b0a46234_4_UW_03_Kozik.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "4_UW_04_Konarzewska-Krol.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/004/UW/4_UW_04_Konarzewska-Krol.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "414c9c5687c0c38ef712628b08477c0e57e974aaf1d939cb6e9a4381c18d5819",
+   "rozmiar": 1808166,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/004_UW_414c9c56_4_UW_04_Konarzewska-Krol.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "4_UW_05_Czyzewicz.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/004/UW/4_UW_05_Czyzewicz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "fe760ad38314e76a1148cef33d215c86c3b1332623c3ca6ca26c855f1655b629",
+   "rozmiar": 1326499,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/004_UW_fe760ad3_4_UW_05_Czyzewicz.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 39/2023 do zlecenia 4/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/004/SRP/U_14_88_3042023_s_39_Tecentriq_atezolizumab_w%20ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "252ecfd955d1060801b0b2e5725c7d533a9cb0b26bd71c102e844c5d6237cf5b",
+   "rozmiar": 405544,
+   "tekst": "teksty/aotmit/2023/004/SRP_252ecfd955.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/004_SRP_252ecfd9_U_14_88_3042023_s_39_Tecentriq_atezolizumab_w_20ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 39/2023 do zlecenia 4/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/004/REK/2023_04_07_BP_RP_nr_39_2023_Tecentriq_Publikacja_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "14c1c556f758c57cb635b2c26e4d5968ccf16893a9ac3fe6c5677c37e999c3e9",
+   "rozmiar": 395517,
+   "tekst": "teksty/aotmit/2023/004/REK_14c1c556f7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/004_REK_14c1c556_2023_04_07_BP_RP_nr_39_2023_Tecentriq_Publikacja_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Lp.",
+  "1.",
+  "2.",
+  "3.",
+  "4.",
+  "5."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego: Tecentriq (atezolizumab) w ramach programu lekowego: „Leczenie chorych na raka płuca (ICD-10: C34) oraz międzybłoniaka opłucnej (ICD-10: C45)”",
+ "awa_nr": "BIP – 4/2023 analiza OT.423.1.2.2023",
+ "utworzono": "2023-02-03 13:09:40",
+ "poprawiono": "2023-04-11 10:25:29",
+ "data_wplyniecia": "2023-01-19",
+ "nr": "4/2023",
+ "lp": 4,
+ "rok": 2023,
+ "produkt_lista": "Tecentriq, Atezolizumabum, Koncentrat do sporządzania roztworu do infuzji, 840 mg, 1 fiol. 14 ml, kod GTIN: 07613326025546,Tecentriq, Atezolizumabum, Koncentrat do sporządzania roztworu do infuzji, 1200 mg, 1 fiol. 20 ml, kod GTIN: 05902768001167,",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

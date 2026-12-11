@@ -1,0 +1,121 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8299-149-2023-zlc",
+ "pola": {
+  "produkt": "Produodopa, Foslevodopum Foscarbidopum, Roztwór do infuzji, (240 mg 12 mg)/ml, 7, fiol. 10 ml, GTIN: 08054083025162",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1729.2023.14.JWI; 19.12.2023",
+  "dotyczy": "Przygotowanie analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "01.03.2024 r. OT.423.1.49.2023 Wniosek o objęcie refundacją produktu leczniczego Produodopa (foslewodopa+foskarbidopa) we wskazaniu wynikających ze złożonego wniosku i treści uzgodnionego programu lekowego B.90. „Leczenie zaburzeń motorycznych w przebiegu zaawansowanej choroby Parkinsona (ICD-10: G.20)”. Analiza weryfikacyjna Roman Markowski Uwaga nr 1 do „Str. 33” Uwaga stanowi komentarz do opinii przedstawicielki stowarzyszenia pacjentów ankietowanej przez Agencję w kwestiach związanych z potencjalnymi problemami wynikającymi z zastosowania wnioskowanej technologii medycznej. Uwaga nr 2 do „Str. 50, 55, 63” Wnioskodawca w ramach analizy ekonomicznej dla porównaniu z LCIG przedstawił analizę minimalizacji kosztów (CMA), w dokumencie wskazano, iż Zastosowane podejście jest zgodne z wytycznymi AOTMiT, gdzie wskazano, że „w przypadku stwierdzenia w ramach analizy klinicznej równorzędności klinicznej porównywanych technologii medycznych lub gdy różnice między nimi nie są istotne klinicznie należy przeprowadzić analizę minimalizacji kosztów”. Jak zaznaczono w piśmie ws. wymagań minimalnych do Wnioskodawcy w przypadku posiadania dowodów wskazujących na poprawę jakości życia pacjentów stosujących produkt leczniczy Produodopa względem przyjętych komparatorów, należy takie dane przedstawić w ramach analizy klinicznej i na ich podstawie przedstawić AE przeprowadzoną z zastosowaniem odpowiedniej techniki analitycznej. W ramach odpowiedzi nie przedstawiono takiej analizy. Uwaga nr 3 do „Str. 83 i 87” Na podstawie opinii ekspertów ankietowanych przez Agencję uwzględniono dodatkową liczbę pacjentów, która w scenariuszu nowym stosowałaby wnioskowany lek (przejęcie pacjentów w scenariuszu istniejącym stosujących APO). W AWA wskazano, że poszczególne wartości przyjęto arbitralnie z powodu braku dokładnych wartości raportowanych przez ekspertów. Obliczenia stanowią uzupełnienie obliczeń Wnioskodawcy, które cechowała niepewność w tym obszarze. Uwaga nr 4 do „Rozdział 8., str. 90.” Uwaga stanowi komentarz na temat wprowadzenia zapisu do treści programu lekowego dotyczącego możliwości zamiany terapii pomiędzy lewodopą + karbidopą, a foslewodopą + foskarbidopą. Uwaga zasadna, jednakże należy mieć na uwadze niepewność związaną z liczbą pacjentów, którzy zmienialiby terapię z obecnej już w programie lekowym B.90. terapii lewodopa + karbidopa na foslewodopa + foskarbidopa oraz z foslewodopa + foskarbidopa na lewodopa + karbidopa. Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 149/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/149/AW/149_AW_OT.423.1.49.2023_APD_Produodopa.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "8e0536110b7e19c068dd136c6869e14034d0578c1be1fd1c3a87ff1885842635",
+   "rozmiar": 5714811,
+   "tekst": "teksty/aotmit/2023/149/AW_8e0536110b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/149_AW_8e053611_149_AW_OT.423.1.49.2023_APD_Produodopa.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 149/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/149/AW/149_AW_OT.423.1.49.2023_AKL_Produodopa.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "433ca0154d765f40388f2ac30b27b51db188b75afbc44b0eeebbc80075cde45e",
+   "rozmiar": 15856776,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/149_AW_433ca015_149_AW_OT.423.1.49.2023_AKL_Produodopa.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 149/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/149/AW/149_AW_OT.423.1.49.2023_AE_Produodopa.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "3f6ec2e667304b2477e05adcdcab10e913918ecb51e497c34f1391e4a9fd37d4",
+   "rozmiar": 4779970,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/149_AW_3f6ec2e6_149_AW_OT.423.1.49.2023_AE_Produodopa.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 149/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/149/AW/149_AW_OT.423.1.49.2023_BIA_Produodopa.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "39955b1f6015673e8bd12123783da014b6cf40f89b673ec7040588603cbf47ef",
+   "rozmiar": 3759486,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/149_AW_39955b1f_149_AW_OT.423.1.49.2023_BIA_Produodopa.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 149/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/149/AW/149_AW_OT.423.1.49.2023_AR_Produodopa.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "a3b322358a9fdb6741873eb2bfe8dbc4258531cf3d500c05f8b072effe50481f",
+   "rozmiar": 541400,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/149_AW_a3b32235_149_AW_OT.423.1.49.2023_AR_Produodopa.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 149/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/149/AW/149_AW_OT.423.1.49.2023_Uzupelnienia_Produodopa.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "a9ad78f89e8982bbf85ea81918bb3f8496e775b3cd1de6e90f5d4a8a162d05b3",
+   "rozmiar": 449479,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/149_AW_a9ad78f8_149_AW_OT.423.1.49.2023_Uzupelnienia_Produodopa.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 149/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/149/AWA/149_AWA_OT.423.1.49.2023_Produodopa_22.02.2024_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "3723a0c0815219e33c56e17288ff70830ffb643e59fb90c173e47d016f398cc3",
+   "rozmiar": 1522030,
+   "tekst": "teksty/aotmit/2023/149/AWA_3723a0c081.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/149_AWA_3723a0c0_149_AWA_OT.423.1.49.2023_Produodopa_22.02.2024_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 149/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/149/UW/149_UW_FORM_OT.423.1.49.2023_Produodopa.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "f27636058ad08cfd8ed7474e901dd6bed58cc8ac431398f005c607246aa31d16",
+   "rozmiar": 54184,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/149_UW_f2763605_149_UW_FORM_OT.423.1.49.2023_Produodopa.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 17/2024 do zlecenia 149/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/149/SRP/U_401_10_49_04032024_s_17_Produodopa_w_ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "0cf7a5dcbc918aebc5091d90ef26357921e9be604910c0d08aacc9151031ffc7",
+   "rozmiar": 270479,
+   "tekst": "teksty/aotmit/2023/149/SRP_0cf7a5dcbc.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/149_SRP_0cf7a5dc_U_401_10_49_04032024_s_17_Produodopa_w_ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 18/2024 do zlecenia 149/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/149/REK/2024%2003%2008%20BP%20Rekomendacja%20nr%2018_2024_Produodopa_publikacja_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "1be18280834db69a2b15d6857acde3a351cbe5802306cacdb508938554fe1f75",
+   "rozmiar": 448587,
+   "tekst": "teksty/aotmit/2023/149/REK_1be1828083.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/149_REK_1be18280_2024_2003_2008_20BP_20Rekomendacja_20nr_2018_2024_Produodopa_publikacja_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "LP",
+  "1"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Produodopa (foslewodopa+foskarbidopa) we wskazaniu wynikających ze złożonego wniosku i treści uzgodnionego programu lekowego B.90. „Leczenie zaburzeń motorycznych w przebiegu zaawansowanej choroby Parkinsona (ICD-10: G.20)”. Analiza weryfikacyjna",
+ "awa_nr": "OT.423.1.49.2023",
+ "utworzono": "2024-01-22 11:11:59",
+ "poprawiono": "2024-03-12 17:18:28",
+ "data_wplyniecia": "2023-12-19",
+ "nr": "149/2023",
+ "lp": 149,
+ "rok": 2023,
+ "produkt_lista": "Produodopa, Foslevodopum Foscarbidopum, Roztwór do infuzji, (240 mg 12 mg)/ml, 7, fiol. 10 ml, GTIN: 08054083025162",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

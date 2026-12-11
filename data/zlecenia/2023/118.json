@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8230-118-2023-zlc",
+ "pola": {
+  "produkt": "Imukin, Interferon gamma-1b",
+  "wskazanie": "pierwotny niedobór odporności – niedobór receptora dla interferonu gamma;",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.2104.2023.6.KB; 25.09.2023",
+  "dotyczy": "zbadanie zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "OT.4211.20.2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/118/RPT/2023%2011%2029%20OT%20Imukin%20import%20docelowy%206735.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "7ad730db83a29278235fcef1f8409a612d0ff35e40e275e85f89ab98d4437ba0",
+   "rozmiar": 687710,
+   "tekst": "teksty/aotmit/2023/118/RPT_7ad730db83.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/118_RPT_7ad730db_2023_2011_2029_20OT_20Imukin_20import_20docelowy_206735.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 141/2023 do zlecenia 118/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/118/SRP/U_401_48_336_04122023_s_141_Imukin_import.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "cfaa9f8bfa8950ce8052d39eb8e8aafd8202924ac9283e83b89bb4bdd55bdc27",
+   "rozmiar": 271112,
+   "tekst": "teksty/aotmit/2023/118/SRP_cfaa9f8bfa.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/118_SRP_cfaa9f8b_U_401_48_336_04122023_s_141_Imukin_import.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 142/2023 do zlecenia 118/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/118/REK/2023%2012%2015%20BP.410.142.2023.MZ_Imukin_publikacja_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "8683e90d532f9cfbe8067ee2521f3f3ee9197ea44704e896cc344c4f631d199a",
+   "rozmiar": 335109,
+   "tekst": "teksty/aotmit/2023/118/REK_8683e90d53.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/118_REK_8683e90d_2023_2012_2015_20BP.410.142.2023.MZ_Imukin_publikacja_BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-10-25 13:01:52",
+ "poprawiono": "2024-01-15 17:37:29",
+ "data_wplyniecia": "2023-09-25",
+ "nr": "118/2023",
+ "lp": 118,
+ "rok": 2023,
+ "produkt_lista": "Imukin, Interferon gamma-1b",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

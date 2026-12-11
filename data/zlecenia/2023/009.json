@@ -1,0 +1,121 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/7976-9-2023-zlc",
+ "pola": {
+  "produkt": "Dysport, Toxinum botulinicum typum A ad iniectabile, proszek do sporządzania roztworu do wstrzykiwań, 500 jednostek kompleksu neurotoksyny Clostridium botulinum typu A/fiolkę , 1, fiol. proszku, GTIN: 05909990729227Dysport, Toxinum botulinicum typum A ad iniectabile, proszek do sporządzania roztworu do wstrzykiwań, 300 jednostek kompleksu neurotoksyny Clostridium botulinum typu A/fiolkę, 1, fiol. proszku, GTIN: 05909991072094",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2284.2022.17.JWI; PLR.4500.2285.2022.18.JWI; 31.01.2023",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej AOTMiT; stanowiska Rady Przejrzystości; rekomendacji Prezesa Agencji",
+  "termin_uwag": "21.04.2023 r. BIP – 9/2023, analiza OT.423.1.3.2023 Wniosek o objęcie refundacją leku Dysport (Toxinum botulinicum typum A ad iniectabile) w ramach programu lekowego: „Leczenie spastyczności kończyny górnej lub dolnej z użyciem toksyny botulinowej typu A (ICD–10 I61, I63, I69, G35, G80, G82, G83, T90, T91)” Prof. dr hab. n. med. Jarosław Sławek Konsultant wojewódzki w dz. neurologii W uwaga 1. Uwaga ogólna dotycząca stosowania toksyny botulinowej typu A w leczeniu spastyczności Uwaga nie wpływa na wnioskowanie z AWA. Magdalena Konarska W uwaga 1. Uwaga do zapisów programu lekowego. Uwaga nie wpływa na wnioskowanie z AWA. W uwaga 2. Uwaga dotyczy oceny metodyki i założeń przeprowadzonej analizy ekonomicznej w zakresie wykazania skuteczności wnioskowanej technologii w oparciu o przeprowadzony przegląd systematyczny w populacji chorych z uszkodzeniem rdzenia kręgowego. Uwaga nie wpływa na wnioskowanie z AWA. W uwaga 3. Uwaga dotyczy walidacji modelu – zastosowanych formuł. Uwaga nie wpływa na wnioskowanie z AWA"
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 9/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/009/AW/9_AW_OT.423.1.3.2023_Dysport_APD_2.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "5c7a9fe81ad8a0137967f9fc1fae6c79470c3cae41c241b7236ab4854e702bf8",
+   "rozmiar": 3759753,
+   "tekst": "teksty/aotmit/2023/009/AW_5c7a9fe81a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/009_AW_5c7a9fe8_9_AW_OT.423.1.3.2023_Dysport_APD_2.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 9/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/009/AW/9_AW_OT.423.1.3.2023_Dysport_AK_2.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "24339c12460fcf12b77d9c277c3fc1e005570bc3fd9f9d176431a04330f1d4ca",
+   "rozmiar": 15928219,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/009_AW_24339c12_9_AW_OT.423.1.3.2023_Dysport_AK_2.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 9/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/009/AW/9_AW_OT.423.1.3.2023_Dysport_AE_2.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "1aafe940331e45e16d5a2da94d1a490a4d8d9c06e1e6017d577feac000da75f2",
+   "rozmiar": 3856393,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/009_AW_1aafe940_9_AW_OT.423.1.3.2023_Dysport_AE_2.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 9/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/009/AW/9_AW_OT.423.1.3.2023_Dysport_BIA_2.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "a30c4c872af8ca9670848f765ed8ee05921b5e92e21e4b4f96c351e8883d45f4",
+   "rozmiar": 3725187,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/009_AW_a30c4c87_9_AW_OT.423.1.3.2023_Dysport_BIA_2.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 9/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/009/AW/9_AW_OT.423.1.3.2023_Dysport_AR_2.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "10ab26fbd7764850587d6e89422deec14106f9121786e05ce73e5c14c1cdfb63",
+   "rozmiar": 528785,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/009_AW_10ab26fb_9_AW_OT.423.1.3.2023_Dysport_AR_2.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 9/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/009/AW/9_AW_OT.423.1.3.2023_Dysport_UZUP_2.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "dcdaf853312b2ab0213cf9880cda78afbae59c6cfd8a2f555703e4fe47f00d03",
+   "rozmiar": 190450,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/009_AW_dcdaf853_9_AW_OT.423.1.3.2023_Dysport_UZUP_2.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 9/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/009/AWA/9_AWA_OT.423.1.3.2023_Dysport_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "1ce5e6e3c22a94ce17befd8be0fdd2081eb81e9ad6c1b043d75902330b0dc0e4",
+   "rozmiar": 1472199,
+   "tekst": "teksty/aotmit/2023/009/AWA_1ce5e6e3c2.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/009_AWA_1ce5e6e3_9_AWA_OT.423.1.3.2023_Dysport_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 9/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/009/UW/9_UW_FORM_OT.423.1.3.2023_Dysport.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "5669bc0235d7864600ea788edbcbc1f6cfc25bf01a5ce3c49562c5665d366c27",
+   "rozmiar": 45237,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/009_UW_5669bc02_9_UW_FORM_OT.423.1.3.2023_Dysport.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 47/2023 do zlecenia 9/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/009/SRP/U_17_118_24042023_s_47_Dysport_toxinum%20botulinicum_typum_A_ad_iniectabile_w.ref_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "5466a95522572384f8a53bc95909a5c6d609e770563a8f8ac9fc656345b52eb3",
+   "rozmiar": 274291,
+   "tekst": "teksty/aotmit/2023/009/SRP_5466a95522.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/009_SRP_5466a955_U_17_118_24042023_s_47_Dysport_toxinum_20botulinicum_typum_A_ad_iniectabile_w.ref_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 47/2023 do zlecenia 9/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/009/REK/2023_04_30_BP_RP_nr_47_2023_Dysport_publikacja_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "a59098e0fa9923c66362958c42e89c356051817d3fe5b3499ef4ff9065b194c1",
+   "rozmiar": 363374,
+   "tekst": "teksty/aotmit/2023/009/REK_a59098e0fa.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/009_REK_a59098e0_2023_04_30_BP_RP_nr_47_2023_Dysport_publikacja_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Prof. dr hab. n. med. Jarosław Sławek Konsultant wojewódzki w dz. neurologii",
+  "Magdalena Konarska Dyrektor ds. Refundacji i Kontaktów Zewnętrznych w Ipsen Poland sp. z o.o."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Dysport (Toxinum botulinicum typum A ad iniectabile) w ramach programu lekowego: „Leczenie spastyczności kończyny górnej lub dolnej z użyciem toksyny botulinowej typu A (ICD–10 I61, I63, I69, G35, G80, G82, G83, T90, T91)”",
+ "awa_nr": "BIP – 9/2023, analiza OT.423.1.3.2023",
+ "utworzono": "2023-02-07 11:54:41",
+ "poprawiono": "2023-10-23 10:53:25",
+ "data_wplyniecia": "2023-01-31",
+ "nr": "9/2023",
+ "lp": 9,
+ "rok": 2023,
+ "produkt_lista": "Dysport, Toxinum botulinicum typum A ad iniectabile, proszek do sporządzania roztworu do wstrzykiwań, 500 jednostek kompleksu neurotoksyny Clostridium botulinum typu A/fiolkę , 1, fiol. proszku, GTIN: 05909990729227Dysport, Toxinum botulinicum typum A ad iniectabile, proszek do sporządzania roztworu do wstrzykiwań, 300 jednostek kompleksu neurotoksyny Clostridium botulinum typu A/fiolkę, 1, fiol. proszku, GTIN: 05909991072094",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

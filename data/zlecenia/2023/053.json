@@ -1,0 +1,42 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8094-53-2023-zlc",
+ "pola": {
+  "produkt": "Przygotowanie rekomendacji dotyczącej wprowadzenia do świadczeń gwarantowanych z zakresu leczenia stomatologicznego profilaktycznego świadczenia stomatologicznego dla dziecka w 3. roku życia",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "DLG.747.16.2023.TK; 31.03.2023",
+  "dotyczy": "Przygotowania rekomendacji dotyczącej wprowadzenia do świadczeń gwarantowanych z zakresu leczenia stomatologicznego profilaktycznego świadczenia stomatologicznego dla dziecka w 3. roku życia"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "WS.420.7.2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/053/RPT/WS.420.7.2023_Profilaktyka_stomatologia_dzieci.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "db678b1eaa121d5cfd3f5994bce1920656866f91341d71f8ac856a80756e6d8c",
+   "rozmiar": 1358320,
+   "tekst": "teksty/aotmit/2023/053/RPT_db678b1eaa.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/053_RPT_db678b1e_WS.420.7.2023_Profilaktyka_stomatologia_dzieci.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 70/2023 do zlecenia 53/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/053/REK/2023%2006%2030%20BP%20Rekomendacja%20nr%2070_2023_Profilaktyczne%20świadczenie%20stomatologiczne%20dla%20dziecka%20w%203.%20r.ż._publikacja.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "694aab7f743e21f571f66e40966beb5d36033b25ea5a72554efc5c2ece643263",
+   "rozmiar": 447484,
+   "tekst": "teksty/aotmit/2023/053/REK_694aab7f74.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/053_REK_694aab7f_2023_2006_2030_20BP_20Rekomendacja_20nr_2070_2023_Profilaktyczne_20swiadczenie_20stomatologiczne_20dla_20dziecka_20w_203._20r.z._publikacja.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-06-30 09:21:42",
+ "poprawiono": "2023-07-05 09:53:50",
+ "data_wplyniecia": "2023-03-31",
+ "nr": "53/2023",
+ "lp": 53,
+ "rok": 2023,
+ "produkt_lista": "Przygotowanie rekomendacji dotyczącej wprowadzenia do świadczeń gwarantowanych z zakresu leczenia stomatologicznego profilaktycznego świadczenia stomatologicznego dla dziecka w 3. roku życia",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

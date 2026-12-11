@@ -1,0 +1,100 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8252-129-2023-zlc",
+ "pola": {
+  "produkt": "Efluelda, Czterowalentna szczepionka przeciw grypie (rozszczepiony wirion), inaktywowana, Zawiesina do wstrzykiwań w ampułko-strzykawce, 1 dawka (0,7ml), 1, amp.-strzyk. 0,7 ml igła, GTIN: 05909991435875",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku refundacyjnego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1914.2023.2.RBO; 20.10.2023",
+  "dotyczy": "przygotowanie analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "15.12.2023r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 129/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/129/AW/129_AW_OT.423.0.24.2023_APD_Efluelda.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "8d90ef2e0d297a275d37ba887751b40ac7bfe4fb118d66aaee3d66f4298823b1",
+   "rozmiar": 2066660,
+   "tekst": "teksty/aotmit/2023/129/AW_8d90ef2e0d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/129_AW_8d90ef2e_129_AW_OT.423.0.24.2023_APD_Efluelda.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 129/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/129/AW/129_AW_OT.423.0.24.2023_AKL_Efluelda.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "c097c45d183aa84fd43fae493530e5fd22bc5ed624536677687edba2390a3e80",
+   "rozmiar": 8361185,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/129_AW_c097c45d_129_AW_OT.423.0.24.2023_AKL_Efluelda.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 129/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/129/AW/129_AW_OT.423.0.24.2023_AE_BIA_Efluelda.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "28e8f287e2c88cdee62b17e7fea26746a8da8af469f707bf6e7e966d03203220",
+   "rozmiar": 4262938,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/129_AW_28e8f287_129_AW_OT.423.0.24.2023_AE_BIA_Efluelda.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 129/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/129/AW/129_AW_OT.423.0.24.2023_AR_Efluelda.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "1e3090dbd4e741b927c8fde21f661e17cb77bc0fb3c4043dcc13b899b6d0338b",
+   "rozmiar": 516962,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/129_AW_1e3090db_129_AW_OT.423.0.24.2023_AR_Efluelda.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 129/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/129/AWA/129_AWA_OT.423.0.24.2023_Efluelda_07.12.2023_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "f96ecf8305db91cfeb484a45df5631f3128d5d8ce53209e0c929055aec491a3f",
+   "rozmiar": 1734843,
+   "tekst": "teksty/aotmit/2023/129/AWA_f96ecf8305.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/129_AWA_f96ecf83_129_AWA_OT.423.0.24.2023_Efluelda_07.12.2023_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 129/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/129/UW/129_UW_FORM_OT.423.0.24.2023_Efluelda.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "4cc34f8d66a8df955e4587c3b8eb79a35a6f14d0452a5af09f10513932c37f57",
+   "rozmiar": 54215,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/129_UW_4cc34f8d_129_UW_FORM_OT.423.0.24.2023_Efluelda.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 147/2023 do zlecenia 129/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/129/SRP/U_401_50_347_18122023_s_147_Efluelda_w%20ref.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "0f376d23083dbe10abe4ef549c1f0608cb5aa457345382d9f57d25d73eec4a04",
+   "rozmiar": 270405,
+   "tekst": "teksty/aotmit/2023/129/SRP_0f376d2308.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/129_SRP_0f376d23_U_401_50_347_18122023_s_147_Efluelda_w_20ref.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 148/2023 do zlecenia 129/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/129/REK/2023%2012%2029%20BP%20RP%20148%20Efluelda%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "f45607effa10afa46e16a536d54019cba3071b11fe9e2bb8c45b88df58caa5ed",
+   "rozmiar": 441375,
+   "tekst": "teksty/aotmit/2023/129/REK_f45607effa.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/129_REK_f45607ef_2023_2012_2029_20BP_20RP_20148_20Efluelda_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-11-08 12:22:00",
+ "poprawiono": "2024-01-15 17:49:34",
+ "data_wplyniecia": "2023-10-20",
+ "nr": "129/2023",
+ "lp": 129,
+ "rok": 2023,
+ "produkt_lista": "Efluelda, Czterowalentna szczepionka przeciw grypie (rozszczepiony wirion), inaktywowana, Zawiesina do wstrzykiwań w ampułko-strzykawce, 1 dawka (0,7ml), 1, amp.-strzyk. 0,7 ml igła, GTIN: 05909991435875",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

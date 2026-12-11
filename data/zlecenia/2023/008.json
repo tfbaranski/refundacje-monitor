@@ -1,0 +1,130 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/7974-8-2023-zlc",
+ "pola": {
+  "produkt": "Scemblix, Asciminibum, Tabletka powlekana, 20 mg, 60, tabl., GTIN: 07613421131616,Scemblix, Asciminibum, Tabletki powlekane, 40 mg, 60, tabl., GTIN: 07613421131623",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2134.2022.17.PRU; PLR.4500.2135.2022.18.PRU; 16.01.2023",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej AOTMiT; stanowiska Rady Przejrzystości; rekomendacji Prezesa Agencji",
+  "termin_uwag": "07.04.2023 r. OT.423.1.1.2023 Wniosek o objęcie refundacją produktu leczniczego Scemblix (asciminib) w ramach programu lekowego: „Leczenie chorych na przewlekłą białaczkę szpikową (ICD-10 C 92.1)” 1. Weronika Brzoszczyk, Novartis Poland sp. z o.o. Uwaga nr 1 rozpatrzona W uwadze odniesiono się do uwag analityków Agencji dotyczących niejednorodnej populacji badania pod względem rozkładu płci, a także liczby terapii i rodzajów wcześniej stosowanych inhibitorów kinazy tyrozynowej. Uwaga nie wpływa na wnioskowanie Uwaga nr 2 rozpatrzona Uwaga dotyczy wskazanych przez analityków Agencji ograniczeń odnoszących się do faktu, iż część wyników badania ASCEMBL pochodziła z niepublikowanych danych wnioskodawcy. Wnioskodawca wyjaśnia, iż część danych została zawarta jednak także w abstrakcie konferencyjnym oraz publikacji dostępnej po dacie złożenia wniosku. Uwaga nie wpływa na wnioskowanie Uwaga nr 3 rozpatrzona xxxxxxxx xxxxxxxx xxxxxxxx xxxxxxxx xxxxxxxx xxxxxxxx xxxxxxxx xxxxxxxx xxxxxxxx xxxxxxxx xxxxxxxx xxxxxxxx xxxxxxxx xxxxxxxx xxxxxxxx xxxxxxxx Uwaga nie wpływa na wnioskowanie"
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 8/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/008/AW/8_AW_OT.4231.1.2023_%20Scemblix%20_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "bdd1d12c9d3ffbeb0424967203347a78c3bf8262675f96ae2b09af923e6c58d3",
+   "rozmiar": 1706067,
+   "tekst": "teksty/aotmit/2023/008/AW_bdd1d12c9d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/008_AW_bdd1d12c_8_AW_OT.4231.1.2023__20Scemblix_20_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 8/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/008/AW/8_AW_OT.4231.1.2023_%20Scemblix%20_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "cc6318d7835f8cb348c3b1e4082ea788967c584749102d07cc9b8775c4187821",
+   "rozmiar": 4623669,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/008_AW_cc6318d7_8_AW_OT.4231.1.2023__20Scemblix_20_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 8/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/008/AW/8_AW_OT.4231.1.2023_Scemblix_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "97b755d1371c807a6a124eca988b1d0ff06eb12d052f68267dbe5226eaa86a8d",
+   "rozmiar": 1925165,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/008_AW_97b755d1_8_AW_OT.4231.1.2023_Scemblix_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 8/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/008/AW/Scemblix%20raport%20BIA%2008.03.2023%20zaczernione%2029.03.2023.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "77a5eeec30b27ad9307167d6ae838cdd290aaebc28489296497470525a684325",
+   "rozmiar": 997664,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/008_AW_77a5eeec_Scemblix_20raport_20BIA_2008.03.2023_20zaczernione_2029.03.2023.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 8/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/008/AW/8_AW_OT.4231.1.2023_%20Scemblix%20_AR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "8fddf6797a030ebad7ea0a994cf226d417d8288730296d3839f81db1c1799248",
+   "rozmiar": 758950,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/008_AW_8fddf679_8_AW_OT.4231.1.2023__20Scemblix_20_AR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 8/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/008/AW/8_AW_OT.4231.1.2023_%20Scemblix%20_minimalne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "aaad9c0201ec2c031a00580135f25113a9fa60d4fefe90ce1f530aa4cc038f3c",
+   "rozmiar": 699347,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/008_AW_aaad9c02_8_AW_OT.4231.1.2023__20Scemblix_20_minimalne.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 8/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/008/AWA/008_AWA_OT.423.1.1.2023_Scemblix_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "3e589ffc0a6015b650dfeb22066a04199da8f0e40045d26dbb36042516ea63b2",
+   "rozmiar": 978380,
+   "tekst": "teksty/aotmit/2023/008/AWA_3e589ffc0a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/008_AWA_3e589ffc_008_AWA_OT.423.1.1.2023_Scemblix_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 8/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/008/UW/008_UW_FORM_OT_423.1.1.2023_Scemblix_BIP.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "0aec1cbbf84b1d932e910efbbcb0ef01ec5ca730a7043b6be2ab4fb5caf7be41",
+   "rozmiar": 31260,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/008_UW_0aec1cbb_008_UW_FORM_OT_423.1.1.2023_Scemblix_BIP.docx"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "008_UW_1_Scemblix_Brzoszczyk_Novartis.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/008/UW/008_UW_1_Scemblix_Brzoszczyk_Novartis.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "c2be3b40d68a6c5bce7e83c6f4433d2f307a7a8ea9409192e807345fe84eba0a",
+   "rozmiar": 701224,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/008_UW_c2be3b40_008_UW_1_Scemblix_Brzoszczyk_Novartis.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 43/2023 do zlecenia 8/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/008/SRP/U_15_102_11042023_s_43_Scemblix_asciminibum_w%20ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "ebe4e340e35d021393e34f30b9a3317f4bb776db700b4fc4a26f7688574587be",
+   "rozmiar": 390921,
+   "tekst": "teksty/aotmit/2023/008/SRP_ebe4e340e3.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/008_SRP_ebe4e340_U_15_102_11042023_s_43_Scemblix_asciminibum_w_20ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 43/2023 do zlecenia 8/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/008/REK/2023-04-25_BP_Rekomendacja_nr_43_2023_Scemblix_publikacja_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "3adee560c913cf3ed73c93369d1debccb2e8f12bf7ad73178770827e549a4a00",
+   "rozmiar": 458037,
+   "tekst": "teksty/aotmit/2023/008/REK_3adee560c9.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/008_REK_3adee560_2023-04-25_BP_Rekomendacja_nr_43_2023_Scemblix_publikacja_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Lp.",
+  "1."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Scemblix (asciminib) w ramach programu lekowego: „Leczenie chorych na przewlekłą białaczkę szpikową (ICD-10 C 92.1)”",
+ "awa_nr": "OT.423.1.1.2023",
+ "utworzono": "2023-02-07 11:54:09",
+ "poprawiono": "2023-05-05 16:22:44",
+ "data_wplyniecia": "2023-01-16",
+ "nr": "8/2023",
+ "lp": 8,
+ "rok": 2023,
+ "produkt_lista": "Scemblix, Asciminibum, Tabletka powlekana, 20 mg, 60, tabl., GTIN: 07613421131616,Scemblix, Asciminibum, Tabletki powlekane, 40 mg, 60, tabl., GTIN: 07613421131623",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

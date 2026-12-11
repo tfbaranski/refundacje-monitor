@@ -1,0 +1,118 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8130-71-2023-zlc",
+ "pola": {
+  "produkt": "VaxigripTetra, Czterowalentna szczepionka przeciw grypie (rozszczepiony wirion), inaktywowana, Zawiesina do wstrzykiwań w ampułko-strzykawce, 1 dawka (0,5 ml), 1, amp.-strzyk. 0,5 ml z igłą, GTIN: 05909991302108",
+  "wskazanie": "wskazana do zapobiegania grypie wywołanej przez dwa podtypy wirusa grypy A oraz dwa typy wirusa grypy B, które są zawarte w szczepionce: - czynne uodpornienie dorosłych, w tym kobiet w ciąży, oraz dzieci od ukończenia 6. miesiąca życia, - bierne uodpornienie niemowląt od urodzenia do wieku poniżej sześciu miesięcy po szczepieniu kobiet w ciąży",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1116.2023.3.RBO; 13.07.2023",
+  "dotyczy": "przygotowanie materiałów analitycznych, wydanie opinii Rady Przejrzystości",
+  "termin_uwag": "7.09.2023r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 71/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/071/AW/71_AWA_OT.423.0.15.2023_uzupelnienia_APD_VaxigripTetra_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "e5190b3edf30386d4f33b31b311cb3f87221d44a8fb46cdb3bd4fdf676786f06",
+   "rozmiar": 408688,
+   "tekst": "teksty/aotmit/2023/071/AW_e5190b3edf.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/071_AW_e5190b3e_71_AWA_OT.423.0.15.2023_uzupelnienia_APD_VaxigripTetra_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 71/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/071/AW/71_AWA_OT.423.0.15.2023_AKL_VaxigripTetra_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "45e1b8ec6cd186488ec79293169581399cb9a104cc8138629efeb4ef2f30e0a9",
+   "rozmiar": 1256461,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/071_AW_45e1b8ec_71_AWA_OT.423.0.15.2023_AKL_VaxigripTetra_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 71/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/071/AW/71_AWA_OT.423.0.15.2023_uzupelnienia_AE_VaxigripTetra_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "df0070376e0fef0e0adf0129443f2c01d976bf467cf2e07a1a32513134934f02",
+   "rozmiar": 322397,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/071_AW_df007037_71_AWA_OT.423.0.15.2023_uzupelnienia_AE_VaxigripTetra_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 71/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/071/AW/71_AWA_OT.423.0.15.2023_AE_BIA_VaxigripTetra_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "fb24d72180f97f229e7a9d45bc7cb9e370e47e90892aebd1aca36ef82eaf25bd",
+   "rozmiar": 1006432,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/071_AW_fb24d721_71_AWA_OT.423.0.15.2023_AE_BIA_VaxigripTetra_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 71/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/071/AW/71_AWA_OT.423.0.15.2023_AR_VaxigripTetra_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "0b49f1e87a88f28e8fed916805e9f73695e0a2be66bebacad42a23f45a47ef99",
+   "rozmiar": 366022,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/071_AW_0b49f1e8_71_AWA_OT.423.0.15.2023_AR_VaxigripTetra_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 71/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/071/AW/71_AWA_OT.423.0.15.2023_uzupelnienia_VaxigripTetra_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "b4e0bcd2a8b997d8284b1ca421bd5a6caf5181fc523f23b8b52911c745ac5566",
+   "rozmiar": 421882,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/071_AW_b4e0bcd2_71_AWA_OT.423.0.15.2023_uzupelnienia_VaxigripTetra_REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 71/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/071/AWA/71_AWA_OT.423.0.15.2023_VaxigripTetra_30.08.2023_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "b73106b410f567cd4f9fcded2a4224d7c9172c11ac8015feb680ec5483af1b0b",
+   "rozmiar": 1634333,
+   "tekst": "teksty/aotmit/2023/071/AWA_b73106b410.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/071_AWA_b73106b4_71_AWA_OT.423.0.15.2023_VaxigripTetra_30.08.2023_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 71/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/071/UW/71_UW_FORM_OT.423.0.15.2023_VaxigripTetra.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "959b739aebc72515478b852f9beca24561cd31fea3926efc1fd039739efe2bc3",
+   "rozmiar": 39311,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/071_UW_959b739a_71_UW_FORM_OT.423.0.15.2023_VaxigripTetra.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 102/2023 do zlecenia 071/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/071/SRP/U_36_259_11092023_s_102_VaxigripTetra_w%20ref.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "4bf0008740d422de010bd1950409b5666dea370bd1052fa9ae4920069ca73931",
+   "rozmiar": 258963,
+   "tekst": "teksty/aotmit/2023/071/SRP_4bf0008740.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/071_SRP_4bf00087_U_36_259_11092023_s_102_VaxigripTetra_w_20ref.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 103/2023 do zlecenia 71/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/071/REK/2023%2009%2015%20BP%20Rekomendacja%20nr%20103_2023_VaxigripTetra_egz%20do%20publikacji_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "3ee1b1445e9ce22566d7ba32abc45678f5ef3bdc0c7446be301244e271cfe4ae",
+   "rozmiar": 413863,
+   "tekst": "teksty/aotmit/2023/071/REK_3ee1b1445e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/071_REK_3ee1b144_2023_2009_2015_20BP_20Rekomendacja_20nr_20103_2023_VaxigripTetra_egz_20do_20publikacji_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-07-24 16:30:44",
+ "poprawiono": "2023-10-09 11:02:36",
+ "data_wplyniecia": "2023-07-13",
+ "nr": "71/2023",
+ "lp": 71,
+ "rok": 2023,
+ "produkt_lista": "VaxigripTetra, Czterowalentna szczepionka przeciw grypie (rozszczepiony wirion), inaktywowana, Zawiesina do wstrzykiwań w ampułko-strzykawce, 1 dawka (0,5 ml), 1, amp.-strzyk. 0,5 ml z igłą, GTIN: 05909991302108",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

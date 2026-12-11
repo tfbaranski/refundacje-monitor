@@ -1,0 +1,464 @@
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+DURWALUMAB (PRODUKT LECZNICZY IMFINZI®)  
+W SKOJARZENIU Z GEMCYTABINĄ I CISPLATYNĄ  
+W LECZENIU CHORYCH Z RAKIEM DRÓG ŻÓŁCIOWYCH 
+ 
+ANALIZA PROBLEMU DECYZYJNEGO (APD)  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Kraków, sierpień 2023 
+
+ 
+LISTA OSÓB ZAANGAŻOWANYCH W OPRACOWANIE ANALIZY PROBLEMU DECYZYJNEGO 
+Analizę problemu decyzyjnego 
+opracowało 
+(nazwa firmy, dane kontaktowe) 
+ 
+Centrum HTA Sp. z o.o.  
+os. Mozarta 1/29, 31 - 232 Kraków 
+e-mail: centrumhta@centrumhta.com 
+telefon: 0 607 345 792 
+ 
+Autorzy analizy problemu 
+decyzyjnego 
+Imię i nazwisko 
+(inicjały) Stanowisko Wkład pracy 
+Analiza problemu decyzyjnego 
+została wykonana na zlecenie  
+i sfinansowana przez 
+(nazwa firmy, dane kontaktowe) 
+ 
+AstraZeneca Pharma Poland Sp. z.o.o. 
+ul. Postępu 14, 
+02-676  Warszawa 
+ 
+Konflikt interesów 
+ 
+Autorzy nie zgłosili konfliktu interesów 
+ 
+ 
+ 
+ 
+ 
+ 
+
+Durwalumab (produkt leczniczy Imfinzi®) w skojarzeniu z gemcytabiną i cisplatyną, w leczeniu chorych z rakiem dróg 
+żółciowych. Analiza Problemu Decyzyjnego (APD).  
+ 
+3 
+ 
+SPIS TREŚCI 
+ 
+INDEKS AKRONIMÓW WYKORZYSTANYCH W RAMACH ANALIZY PROBLEMU DECYZYJNEGO ................................................... 4 
+STRESZCZENIE ................................................................................................................................................................... 6 
+1. CEL I METODY ANALIZY PROBLEMU DECYZYJNEGO (APD) ............................................................................................ 11 
+2. ANALIZOWANA POPULACJA – PROBLEM ZDROWOTNY W KONTEKŚCIE KLINICZNYM ...................................................... 13 
+2.1. OPIS PROBLEMU ZDROWOTNEGO – DEFINICJA ................................................................................................... 15 
+2.2. ETIOLOGIA I PATOGENEZA RAKA DRÓG ŻÓŁCIOWYCH – PODSTAWOWE INFORMACJE ......................................... 16 
+2.3. OBJAWY, PRZEBIEG I DIAGNOSTYKA RAKA DRÓG ŻÓŁCIOWYCH – PODSTAWOWE INFORMACJE ........................... 17 
+2.4. ROKOWANIE W RAKU DRÓG ŻÓŁCIOWYCH ......................................................................................................... 17 
+2.5. JAKOŚĆ ŻYCIA CHORYCH Z RAKIEM DRÓG ŻÓŁCIOWYCH .................................................................................... 19 
+2.6. EPIDEMIOLOGIA RAKA DRÓG ŻÓŁCIOWYCH I OBCIĄŻENIE CHOROBĄ .................................................................. 21 
+2.7. METODY LECZENIA PIERWSZEJ LINII RAKA DRÓG ŻÓŁCIOWYCH ......................................................................... 27 
+2.8. WYTYCZNE PRAKTYKI KLINICZNEJ (ang. practice guidelines)................................................................................ 30 
+2.9. NIEZASPOKOJONE POTRZEBY PACJENTÓW Z RAKIEM DRÓG ŻÓŁCIOWYCH .......................................................... 40 
+3. INTERWENCJA WNIOSKOWANA ................................................................................................................................... 41 
+4. KOMPARATORY – INTERWENCJE ALTERNATYWNE STOSOWANE W ANALIZOWANYM WSKAZANIU .................................. 48 
+4.1. WYBÓR POTENCJALNYCH KOMPARATORÓW (INTERWENCJI ALTERNATYWNYCH) STOSOWANYCH W ANALIZOWANYM 
+WSKAZANIU ................................................................................................................................................................. 48 
+5. WYNIKI ZDROWOTNE (OCENIANE PUNKTY KOŃCOWE) ................................................................................................ 51 
+6. ANALIZA REKOMENDACJI FINANSOWYCH DLA ANALIZOWANEJ INTERWENCJI I KOMPARATORÓW ................................. 52 
+6.1. DURWALUMAB W ŚWIETLE STANOWISK RADY PRZEJRZYSTOŚCI PRZY AGENCJI OCENY TECHNOLOGII MEDYCZNYCH 
+I TARYFIKACJI I/LUB REKOMENDACJI PREZESA AGENCJI OCENY TECHNOLOGII MEDYCZNYCH I TARYFIKACJI ................ 52 
+6.2. INTERWENCJA WNIOSKOWANA ORAZ KOMPARATORY W ŚWIETLE REKOMENDACJI ŚWIATOWYCH AGENCJI OCENY 
+TECHNOLOGII MEDYCZNYCH ........................................................................................................................................ 53 
+7. BIBLIOGRAFIA ............................................................................................................................................................ 56 
+8. SPIS TABEL I RYSUNKÓW ............................................................................................................................................ 60 
+9. ANEKS ........................................................................................................................................................................ 62 
+9.1. ETIOLOGIA I PATOGENEZA RAKA DRÓG ŻÓŁCIOWYCH – SZCZEGÓŁOWE INFORMACJE ......................................... 62 
+9.2. OBJAWY ORAZ PRZEBIEG RAKA DRÓG ŻÓŁCIOWYCH – SZCZEGÓŁOWE INFORMACJE ........................................... 63 
+9.3. DIAGNOSTYKA I ROZPOZNANIE RAKA DRÓG ŻÓŁCIOWYCH – SZCZEGÓŁOWE INFORMACJE .................................. 64 
+9.4. KRYTERIA ODPOWIEDZI NA LECZENIE RECIST .................................................................................................... 69 
+9.5. CHARAKTERYSTYKI PRODUKTÓW LECZNICZYCH ................................................................................................. 71 
+10. ANKIETA DOTYCZĄCA ZGODNOŚCI PRZEPROWADZENIA ANALIZY PROBLEMU DECYZYJNEGO Z „WYTYCZNYMI OCENY 
+TECHNOLOGII MEDYCZNYCH” ........................................................................................................................................... 90 
+ 
+ 
+ 
+Indeks akronimów wykorzystywanych w ramach Analizy Problemu Decyzyjnego 
+ 
+ 
+4 
+ 
+INDEKS AKRONIMÓW WYKORZYSTANYCH W RAMACH ANALIZY PROBLEMU DECYZYJNEGO 
+Akronim Rozwinięcie skrótu, interpretacja (pełna nazwa) 
+AJCC ang. American Joint Committee on Cancer 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+APD Analiza Problemu Decyzyjnego 
+ASCO 
+ang. American Society of Clinical Oncology; 
+Amerykańskie Towarzystwo Onkologii Klinicznej 
+AWMSG ang. All Wales Medicines Strategy Group; Walijska Agencja Oceny Technologii Medycznych 
+BCT ang. Biliary tract cancer; Rak dróg żółciowych 
+CADTH ang. Canadian Agency for Drugs and Technologies in Health; Kanadyjska Agencja Oceny Technologii Medycznych 
+CCA Łac. Choloangiocarcinoma; Rak dróg żółciowych 
+ChPL Charakterystyka Produktu Leczniczego 
+CR ang. Complete Response; Całkowita odpowiedź na leczenie 
+CT Tomografia komputerowa 
+EBM 
+ang. Evidence Based Medicine; 
+Medycyna oparta na dowodach naukowych 
+eCCA (lub ECC) 
+ang. Extrahepatic cholangiocarcinoma; 
+Rak dróg żółciowych zewnątrzwątrobowych (pozawątrobowych) 
+ECOG (skala/klasyfikacja) 
+ang. Eastern Cooperative Oncology Group; 
+Skala pozwalająca określić stan ogólny i jakość życia pacjenta z chorobą nowotworową 
+ECPW 
+ang. Endoscopic retrograde cholangiopancreatography;  
+Endoskopowa cholangiopankreatografia wsteczna 
+EMA ang. European Medicines Agency; Europejska Agencja do spraw Leków 
+ESMO ang. European Society for Medical Oncology; Europejskie Towarzystwo Medycyny Onkologicznej 
+ERCP ang. Endoscopic retrograde cholangiopancreatogram; Endoskopowy cholangiopankreatogram wsteczny 
+EUS Ultrasonografia endoskopowa 
+FDA ang. Food and Drug Administration; Amerykańska Agencja ds. Żywności i Leków 
+FGFR ang. Fibroblast growth factor receptor; Receptor czynnika wzrostu fibroblastów 
+HAS fr. Haute Autorité de Santé; Francuska Agencja Oceny Technologii Medycznych 
+HR 
+ang. Hazard Ratio; 
+Hazard względny, współczynnik ryzyka, wskaźnik ryzyka 
+HTA ang. Health Technology Assessment; Ocena Technologii Medycznych 
+iCCA (lub ICC) ang. Intrahepatic cholangiocarcinoma; Rak dróg żółciowych wewnątrzwątrobowych 
+ICD-10 
+ang. International Statistical Classification of Diseases and Health Related Problems 10th 
+Revision; 
+Międzynarodowa Statystyczna Klasyfikacja Chorób i Problemów Zdrowotnych, wersja 10. 
+KRN Krajowy Rejestr Nowotworów 
+MDT ang. Multidisciplinary Team; Zespół multidyscyplinarny 
+Durwalumab (produkt leczniczy Imfinzi®) w skojarzeniu z gemcytabiną i cisplatyną, w leczeniu chorych z rakiem dróg 
+żółciowych. Analiza Problemu Decyzyjnego (APD).  
+ 
+5 
+ 
+Akronim Rozwinięcie skrótu, interpretacja (pełna nazwa) 
+MZ Ministerstwo Zdrowia 
+NCCN 
+ang. National Comprehensive Cancer Network; 
+Amerykańska organizacja zajmująca się tematyką onkologiczną (wydająca wytyczne 
+praktyki klinicznej) 
+NCI 
+ang. National Cancer Institute; 
+Dział amerykańskiej rządowej agencji National Institutes of Health, zajmujący się 
+tematyką onkologiczną 
+NFZ Narodowy Fundusz Zdrowia 
+NICE ang. National Institute for Health and Clinical Excellence; Brytyjski Narodowy Instytut Zdrowia i Doskonałości Klinicznej 
+OS ang. Overall Survival; Czas przeżycia całkowitego 
+PBAC ang. Pharmaceutical Benefits Advisory Committee; Australijski Komitet Doradztwa Korzyści Farmaceutycznych 
+pCCA ang. Perihilar cholangiocarcinoma; Okołownękowy rak dróg żółciowych 
+PET Pozytronowa tomografia emisyjna 
+PFS ang. Progression-Free Survival; Czas przeżycia wolny od progresji choroby 
+PICO ang. population, intervention, comparison, outcome; Populacja, interwencja, komparator, wyniki zdrowotne 
+PR ang. Partial Response; Częściowa odpowiedź na leczenie 
+PTC ang. Percutaneous transhepatic cholangiography; Przeskórna cholangiografia przezwątrobowa 
+PTOK Polskie Towarzystwo Onkologii Klinicznej 
+QoL ang. Quality of life; Jakość życia 
+RECIST ang. Response Evaluation Criteria in Solid Tumors; Kryteria odpowiedzi na leczenie w litych guzach 
+RK Rada Konsultacyjna przy Agencji Oceny Technologii Medycznych 
+RP Rada Przejrzystości przy Agencji Oceny Technologii Medycznych i Taryfikacji 
+SBU ang. Swedish Council on Technology Assessment in Health Care; Szwedzka Rada do spraw Oceny Technologii Medycznych 
+SD ang. Stable disease; Stabilna choroba 
+SEER ang. Surveillance, Epidemiology and End Results; Amerykańska baza danych epidemiologicznych 
+SMC ang. Scottish Medicines Consortium; Szkockie Agencja Oceny Technologii Medycznych 
+TNM 
+ang. Tumor, nodus, metastases; 
+Klasyfikacja zaawansowania nowotworu z uwzględnieniem cech guza, zajęcia węzłów 
+chłonnych i obecności przerzutów odległych 
+Technologia (interwencja) 
+wnioskowana 
+Substancja czynna/ produkt leczniczy, który jest analizowany w ramach przeprowadzanej 
+oceny w danym wskazaniu klinicznym (populacji docelowej) 
+UICC ang. Union for International Cancer Control  
+USG Badanie ultrasonograficzne 
+WHO ang. World Health Organization; Światowa Organizacja Zdrowia 
+ 
+Streszczenie 
+ 
+ 
+6 
+ 
+STRESZCZENIE 
+ 
+CEL ANALIZY 
+ 
+Celem niniejszej analizy jest opis zagadnień kontekstu klinicznego zgodnie ze schematem PICO (ang. population, intervention, 
+comparison, outcome; populacja, interwencja, komparator, wynik zdrowotny) w odniesieniu do durwalumabu (produkt leczniczy 
+Imfinzi®, 50 mg/ml koncentrat do sporządzania roztworu do infuzji) stosowanego w skojarzeniu z gemcytabiną i cisplatyną w 
+leczeniu chorych z rakiem dróg żółciowych. 
+ 
+Niniejszy dokument został sporządzony w celu analizy możliwości objęcia finansowaniem ze środków publicznych produktu 
+leczniczego Imfinzi® (durwalumab, 50 mg/ml koncentrat do sporządzania roztworu do infuzji), stosowanego w leczeniu 
+skojarzonym z gemcytabiną i cisplatyną, w leczeniu dorosłych chorych z rakiem dróg żółciowych w ramach proponowanego 
+programu lekowego „LECZENIE CHORYCH NA RAKA DRÓG ŻÓŁCIOWYCH (ICD-10: C22.1, C23, C24.0, C24.1, C24.8, C24.9)” [1]. 
+ 
+PODSUMOWANIE SCHEMATU PICO 
+ 
+Schemat PICO (ang. population, intervention, comparison, outcome; populacja, interwencja, komparator, wynik zdrowotny) 
+określony w ramach niniejszej analizy problemu decyzyjnego obejmuje: 
+(P) populację docelową (populację pacjentów w stanie klinicznym wskazanym we wniosku), którą stanowią dorośli chorzy z 
+miejscowo zaawansowanym lub przerzutowym gruczolakorakiem dróg żółciowych, niepoddani wcześniej leczeniu systemowemu 
+z powodu zaawansowanego raka dróg żółciowych albo pacjentów, u których doszło do wznowy miejscowej, regionalnej lub 
+odległej po uprzednim leczeniu chirurgicznym z intencją radykalną; 
+(I) interwencję wnioskowaną, którą stanowi podanie durwalumabu w postaci koncentratu do sporządzania roztworu do infuzji 
+(produkt leczniczy Imfinzi®), w ramach pierwszej linii leczenia, w terapii skojarzonej z gemcytabiną i cisplatyną, zgodnie ze 
+schematem dawkowania przedstawionym w programie lekowym „LECZENIE CHORYCH NA RAKA DRÓG ŻÓŁCIOWYCH (ICD-10: 
+C22.1, C23, C24.0, C24.1, C24.8, C24.9)” [1] oraz w Charakterystyce Produktu Leczniczego (ChPL) [2]; 
+(C) komparator (interwencję alternatywną stosowaną w analizowanym wskazaniu), który stanowi stosowanie 
+gemcytabiny+cisplatyny (tj. placebo stosowane wraz z gemcytabiną i cisplatyną); 
+(O) wyniki zdrowotne (punkty końcowe istotne klinicznie) z zakresu skuteczności klinicznej, jakości życia, profilu 
+bezpieczeństwa. 
+ 
+PODSUMOWANIE DOTYCZĄCE ASPEKTÓW KLINICZNO-EPIDEMIOLOGICZNYCH ANALIZY PROBLEMU 
+DECYZYJNEGO  
+ 
+Rak dróg żółciowych (ang. Biliary tract cancer; BTC) jest pierwotnym nowotworem złośliwym pochodzenia nabłonkowego 
+wywodzącym się z błony śluzowej przewodów żółciowych (łac. cholangiocarcinoma), pęcherzyka (woreczka) żółciowego lub 
+brodawki Vatera [3], [4], [5].  
+Raki dróg [przewodów] żółciowych (łac. choloangiocarcinoma) dzieli się ze względu na lokalizację na: 
+• raki wewnątrzwątrobowych dróg żółciowych (10-15%); 
+• raki zewnątrzwątrobowych dróg żółciowych: górne – zlokalizowane powyżej miejsca podziału przewodu wątrobowego 
+wspólnego na prawy i lewy przewód wątrobowy (60-70%) i dolne – znajdujący się w dalszej części przewodu żółciowego 
+wspólnego (20-30%) [4], [6], [23]. 
+ 
+Widoczne objawy raka dróg żółciowych występują zazwyczaj późno, w sytuacji gdy choroba jest już 
+zaawansowana. Podczas diagnozy u 35–40% chorych występują już przerzuty do węzłów chłonnych lub przerzuty 
+odległe, a większość pacjentów w chwili rozpoznania nie kwalifikuje się do zabiegu operacyjnego, co znacznie 
+pogarsza rokowania. 
+Durwalumab (produkt leczniczy Imfinzi®) w skojarzeniu z gemcytabiną i cisplatyną, w leczeniu chorych z rakiem dróg 
+żółciowych. Analiza Problemu Decyzyjnego (APD).  
+ 
+7 
+ 
+Leczenie I linii nieoperacyjnego lub rozsianego raka dróg żółciowych 
+Postępowanie w leczeniu raka dróg żółciowych zależy głównie od stopnia zaawansowania nowotworu oraz możliwości jego resekcji 
+[3], [6], [8], [11].  
+ 
+Polskie wytyczne PTOK z 2015 roku [8] oraz wytyczne kliniczne: hiszpańskie SEOM z 2021 roku [9], włoskie z 2020 roku [10], 
+europejskie ESMO [15] i EASL/ILCA [17] oraz amerykańskie NCI [18] i NCCN [20], [21], opublikowane przed zarejestrowaniem 
+durwalumabu wskazywały, że standardem leczenia systemowego u pacjentów z zaawansowanym nowotworem dróg żółciowych 
+jest chemioterapia gemcytabiną i cisplatyną (co 21 dni [8 cykli]: gemcytabina 1 000 mg/m2 dożylnie - dzień 1. i 8. + cisplatyna 
+25 mg/m2 dożylnie - dzień 1. i 8.). W określonych przypadkach (np. w przypadku pacjentów o niższym stanie sprawności czy z 
+zaburzeniami funkcji niektórych narządów) wytyczne dopuszczały stosowanie alternatywnych schematów chemioterapii opartych 
+na gemcytabinie w terapii skojarzonej (np. z oksaliplatyną – schemat GEMOX, kapecytabiną, fluorouracylem) lub monoterapii czy 
+też stosowanie kapecytabiny i oksaliplatyny (XELOX). Najnowsze kanadyjskie wytyczne AHS [22] wskazują, że preferowanym 
+leczeniem u pacjentów z chorobą nieoperacyjną lub z przerzutami jest terapia durwalumabem z gemcytabiną i cisplatyną przez 
+maksymalnie osiem cykli a następnie zaleca się stosowanie durwalumabu w monoterapii. 
+Natomiast wszystkie najnowsze wytyczne opublikowane po 2022 roku, tj. po ukazaniu się badań dla durwalumabu 
+wskazują, że nowym standardem leczenia I linii w przypadku pacjentów z nieresekcyjnym lub zaawansowanym 
+rakiem dróg żółciowych jest zastosowanie terapii skojarzonej durwalumabem, gemcytabiną i cisplatyną.  
+ 
+Epidemiologia raka dróg żółciowych 
+Ogólnie częstość występowania raka dróg żółciowych jest niska  (<1% wszystkich przypadków raka na świecie), stąd nowotwór 
+ten jest uznany przez EMA za rzadką jednostkę chorobową [54], [85]. Spośród wszystkich nowotworów przewodu pokarmowego 
+rak dróg żółciowych (cholangiocarcinoma) stanowi około 3-5% przypadków [52]. W Raporcie [53] poświęconym epidemiologii 
+raka dróg żółciowych przedstawiono oszacowania wskaźników epidemiologicznych jak również prognozy na najbliższe lata dla 
+siedmiu krajów: Stanów Zjednoczonych, krajów UE-5 (Niemiec, Hiszpanii, Włoch, Francji i Wielkiej Brytanii) oraz Japonii od 2019 
+do 2032 roku. W roku 2021 łączna liczba przypadków raka dróg żółciowych wyniosła w tych krajach: 37 451 i oczekuje się, że 
+liczba chorych wzrośnie w latach 2019-2032 [53]. 
+Nie odnaleziono precyzyjnych danych odnoszących się do chorobowości, co może wynikać z faktu, że wskaźniki przeżycia w tej 
+jednostce chorobowej są bardzo niskie. 
+ 
+Epidemiologia raka dróg żółciowych w Polsce: 
+• dane z Krajowego Rejestru Nowotworów: rocznie około 350 mężczyzn i 400 kobiet zapada na nowotwór złośliwy dróg 
+żółciowych (rozpoznanie wg ICD-10: C24), a odpowiednio 200 i 600 na nowotwór złośliwy woreczka żółciowego (rozpoznanie 
+wg ICD-10: C23) [25]; 
+• dane z Narodowego Fundusz Zdrowia (NFZ): w latach 2014-2018 w Polsce z rozpoznaniem raka dróg żółciowych (rozpoznania 
+wg ICD-10: C22.1, C23, C24.0, C24.1, C24.8, C24.9) żyło około 6 000 pacjentów [6]; 
+• szacowana chorobowość raka dróg żółciowych (na podstawie danych z NFZ [6] i Głównego Urzędu Statystycznego z 2018 
+roku [24]) wynosi 1,6 na 10 000 osób; 
+• dane z NFZ: w latach 2016-2018, z grupy osób z rozpoznaniem raka dróg żółciowych, średnio 800 pacjentów stosowało 
+chemioterapię złożoną z gemcytabiny i cisplatyny, co może w wysokim stopniu odpowiadać szacunkom dla populacji 
+docelowej [6]. 
+ 
+Rokowanie, obciążenie społeczno-ekonomiczne oraz jakość życia pacjentów z rakiem dróg żółciowych 
+Rokowanie w raku dróg żółciowych jest ściśle związane ze stopniem zaawansowania choroby oraz resekcyjnością w momencie 
+diagnozy. U większości pacjentów (50-90%) zmiany nowotworowe dróg żółciowych w chwili rozpoznania nie kwalifikują się do 
+leczenia chirurgicznego. Lepiej rokują przypadki raka obwodowego, przydwunastniczego odcinka przewodu żółciowego wspólnego 
+oraz brodawki Vatera. Odsetek 5-letnich przeżyć wynosi 5-10% i jest większy w raku dróg żółciowych zlokalizowanym 
+pozawątrobowo (20-30%). Po operacyjnym usunięciu nowotworu odsetek 5-letnich przeżyć wynosi zwykle 15-30% [3], [23]. 
+Streszczenie 
+ 
+ 
+8 
+ 
+Rak dróg żółciowych zlokalizowany w obwodowej części dróg żółciowych jest resekcyjny u około 30% chorych, a odsetek 5-letnich 
+przeżyć w tej grupie wynosi 15–45% (średnia 39 miesięcy). W proksymalnej części dróg żółciowych resekcyjność sięga 60% (3-
+letnie przeżycia do 20%). U chorych na raka dróg żółciowych po resekcjach R0 odsetek 5-letnich przeżyć wynosi 19–60%, zaś po 
+zabiegach R1 nie przekracza 10% [3], [23], [34]. 
+ 
+Pacjenci z nieoperacyjnym rakiem dróg żółciowych doświadczają znacznego obciążenia ze względu na połączenie objawów 
+związanych z chorobą i konsekwencji farmakoterapii (np. działań niepożądanych) oraz ich wpływu na codzienne funkcjonowanie. 
+Nieoperacyjny rak dróg żółciowych wiąże się ze słabą jakością życia związaną ze zdrowiem, szczególnie ze względu na duże 
+nasilenie typowych objawów, co może spowodować szybkie obniżenie sprawności fizycznej i samopoczucia emocjonalnego. 
+Sugeruje to, że wczesne i skuteczne leczenie, które spowalnia postęp choroby i łagodzi objawy związane z chorobą, 
+może potencjalnie poprawić jakość życia pacjenta [45], [46], [47], [48]. Istotny problem kliniczny, pogarszający jakość 
+życia stanowi znaczna toksyczność leczenia, która zwiększa ogólne obciążenie kliniczne związane z nieoperacyjnym rakiem 
+dróg żółciowych. Dodatkowo, ze względu na agresywny przebieg raka dróg żółciowych i szybkie obniżenie jakości życia 
+spowodowane wysoce zaawansowaną chorobą, dalsza chemioterapia po niepowodzeniu leczenia pierwszego rzutu jest często 
+trudna i/lub przeciwwskazana [45]. Problemy natury fizycznej wynikające z objawów chorobowych oraz będące 
+następstwami zastosowanego leczenia, które wiąże się z licznymi działaniami niepożądanymi, przyczyniają się do 
+znacznego obniżenia jakości życia chorych, często uniemożliwiając pełnienie ról społecznych, rodzinnych czy 
+zawodowych. 
+ 
+Rak dróg żółciowych generuje obciążenie zarówno społeczne jak i ekonomiczne. Nieresekcyjny rak dróg 
+żółciowych wiąże się z dużym obciążeniem finansowym z powodu kosztów opieki szpitalnej i progresji, a koszty 
+rosną wraz z kolejnymi liniami leczenia. 
+ 
+Niezaspokojone potrzeby pacjentów z rakiem dróg żółciowych 
+Rak dróg żółciowych jest schorzeniem rzadkim, a jego widoczne objawy choroby występują zazwyczaj w zaawansowanych 
+stadiach, w związku z czym większość pacjentów w chwili rozpoznania nie kwalifikuje się do zabiegu operacyjnego, co 
+znacznie pogarsza rokowania. W przypadku pacjentów z rakiem nieresekcyjnym czy przerzutowym szanse na długotrwałe 
+przeżycie są niskie, a ponadto od 10 lat nie pojawiły się nowe, skuteczne opcje terapeutyczne, poza aktualnie stosowaną 
+standardową chemioterapią opierającą się na gemcytabinie i cisplatynie. Ponadto nie wszyscy pacjenci po progresji choroby w 
+czasie pierwszej linii leczenia są w stanie tolerować kolejne terapie a dodatkowo wraz z kolejnymi liniami leczenia maleje 
+potencjał na wydłużenie przeżycia całkowitego. Niezwykle ważne jest wprowadzanie nowoczesnych 
+farmakoterapii o najwyższej skuteczności już od pierwszej linii leczenia, aby zmaksymalizować korzyści dla 
+pacjentów [38], [39], [49]. Istnieje wysoce niezaspokojona potrzeba zastosowania wysoce skutecznych terapii, 
+które pozwolą na wydłużenie wskaźników przeżycia w populacji z nieoperacyjnym lub rozsianym rakiem dróg 
+żółciowych, przy jednocześnie akceptowanej toksyczności i braku negatywnego wpływu na jakość życia [49]. 
+ 
+Interwencja wnioskowana 
+Durwalumab stanowi całkowicie ludzkie przeciwciało monoklonalne z klasy immunoglobulin G1 kappa (IgG1κ), które selektywnie 
+blokuje interakcję PD-L1 z PD-1 i CD80 (B7.1). Durwalumab nie indukuje cytotoksyczności komórkowej zależnej od przeciwciał. 
+Selektywna blokada interakcji PD-L1/PD-1 i PD-L1/CD80 wzmacnia odpowiedzi przeciwnowotworowe układu immunologicznego i 
+zwiększa aktywację limfocytów T [2]. Durwalumab w założeniu będzie stosowany ze standardową chemioterapią złożoną z dwóch 
+leków o odmiennych mechanizmach działania - gemcytabiny będącej fazowo-specyficznym antymetabolitem oraz cisplatyny, 
+należącej do grupy związków alkilujących, hamujących syntezę DNA [29], [30]. 
+ 
+ 
+ 
+ 
+Durwalumab (produkt leczniczy Imfinzi®) w skojarzeniu z gemcytabiną i cisplatyną, w leczeniu chorych z rakiem dróg 
+żółciowych. Analiza Problemu Decyzyjnego (APD).  
+ 
+9 
+ 
+Wyniki kluczowego badania randomizowanego o akronimie TOPAZ-1 
+TOPAZ-1 [2], [31]-[33] to randomizowane, podwójnie zaślepione badanie kliniczne III fazy, którego celem była ocena efektów 
+stosowania durwalumabu w skojarzeniu z gemcytabiną i cisplatyną względem placebo stosowanego z gemcytabiną i cisplatyną, 
+w populacji pacjentów z rakiem dróg żółciowych.  
+ 
+Wyniki badania TOPAZ-1 wskazują, że dodanie durwalumabu do standardowej chemioterapii w pierwszej linii leczenia pacjentów 
+z nieoperacyjnym lub przerzutowym rakiem dróg żółciowych, wiąże się z: 
+• istotnym statystycznie wydłużeniem przeżycia całkowitego (redukcją ryzyka zgonu o 24%); 
+• istotnym statystycznie wydłużeniem przeżycia wolnego od progresji choroby (redukcją ryzyka progresji 
+o 25%); 
+• wyższym prawdopodobieństwem uzyskania obiektywnej odpowiedzi na leczenie. 
+ 
+Obserwowane korzyści kliniczne z zastosowania durwalumabu w terapii skojarzonej uzyskano przy jednoczesnym braku 
+negatywnego wpływu na jakość życia, a ogólny profil bezpieczeństwa wnioskowanej interwencji (ryzyko 
+zdarzeń/działań niepożądanych, w tym ciężkich, 3-4 stopnia nasilenia czy prowadzących do przerwania terapii) był 
+porównywalny z placebo (tj. ze stosowaniem samej gemcytabiny i cisplatyny).  
+ 
+Wybór komparatora dla durwalumabu w rozpatrywanym wskazaniu 
+Uwzględniając polską praktykę kliniczną, zalecenia polskich i światowych wytycznych praktyki klinicznej, zarejestrowane wskazania 
+oraz przeciwwskazania dla porównywanych opcji terapeutycznych, charakterystykę populacji docelowej oraz perspektywę 
+przyszłego finansowania ze środków publicznych w Polsce, za odpowiednie komparatory dla durwalumabu, stosowanego w 
+skojarzeniu z gemcytabiną i cisplatyną w leczeniu pierwszej linii osób dorosłych z miejscowo zaawansowanym lub przerzutowym 
+rakiem dróg żółciowych wybrano podawanie gemcytabiny+cisplatyny (tj. placebo stosowane wraz z gemcytabiną i cisplatyną).  
+ 
+Rekomendacje finansowe dla durwalumabu we wnioskowanym wskazaniu 
+Jak dotychczas (marzec 2023) dwie agencje oceny technologii medycznych zakończyły ocenę zasadności finasowania 
+durwalumabu w rozpatrywanym wskazaniu. Francuska agencja HAS udzieliła we wrześniu 2022 roku zezwolenia na wczesny 
+dostęp do terapii produktem leczniczym Imfinzi® (durwalumab) „w skojarzeniu z chemioterapią opartą na gemcytabinie/cisplatynie 
+w leczeniu pierwszej linii dorosłych pacjentów z nieresekcyjnym lub przerzutowym rakiem dróg żółciowych” [81], podkreślając 
+korzystne efekty terapeutyczne stosowania durwalumabu w terapii skojarzonej, które pretendują ten lek do 
+miana innowacyjnej terapii, skuteczniejszej od aktualnego standardu terapeutycznego. Podobnie, pozytywną 
+rekomendację finansową wydała kanadyjska agencja CADTH dla zastosowania leku Imfinzi® (durwalumab) w leczeniu 
+skojarzonym z gemcytabiną i cisplatyną, w pierwszej linii leczenia pacjentów z rakiem dróg żółciowych miejscowo zaawansowanym 
+lub z przerzutami, którzy nie byli wcześniej leczeni [77]. 
+  
+Podsumowując, wyniki badania TOPAZ-1 wskazują, że rozpatrywana interwencja ma wysoką wartość 
+terapeutyczną i stanowi odpowiedź na niezaspokojone potrzeby pacjentów z rakiem dróg żółciowych.  
+ 
+Powyższe wyniki kliniczne znajdują odzwierciedlenie w najnowszych wytycznych postępowania klinicznego, zarówno europejskich 
+(ESMO oraz EASL/ILCA), kanadyjskich (AHS), jak i amerykańskich (NCCN, NCI), opublikowanych po 2022 roku, z których wynika 
+że nowym standardem leczenia I linii w przypadku pacjentów z miejscowo zaawansowanym lub przerzutowym 
+rakiem dróg żółciowych jest zastosowanie terapii skojarzonej durwalumabem, gemcytabiną i cisplatyną; 
+dodatkowo zastosowanie tego leku w analizowanym wskazaniu zostało pozytywnie ocenione przez instytucje 
+zajmujące się oceną technologii medycznych: HAS i CADTH.  
+ 
+Streszczenie 
+ 
+ 
+10 
+ 
+Finansowanie ze środków publicznych durwalumabu we wnioskowanej populacji pozwoli pacjentom na dostęp do 
+efektywnej terapii już od pierwszej linii leczenia oraz umożliwi wdrożenie leczenia zgodnego z aktualnymi 
+wytycznymi praktyki klinicznej. 
+ 
+ 
+1. Cel i metody analizy problemu decyzyjnego (APD)  
+ 
+11 
+ 
+1. CEL I METODY ANALIZY PROBLEMU DECYZYJNEGO (APD) 
+ 
+Celem niniejszej analizy jest opis zagadnień kontekstu klinicznego zgodnie ze schematem PICO 
+(ang. population, intervention, comparison, outcome; populacja, interwencja, komparator, wynik 
+zdrowotny) w odniesieniu do durwalumabu (produkt leczniczy Imfinzi®, 50 mg/ml koncentrat do 
+sporządzania roztworu do infuzji) stosowanego w skojarzeniu z gemcytabiną i cisplatyną w leczeniu 
+chorych z rakiem dróg żółciowych. 
+ 
+Niniejszy dokument został sporządzony w celu analizy możliwości objęcia finansowaniem ze środków 
+publicznych produktu leczniczego Imfinzi® (durwalumab, 50 mg/ml koncentrat do sporządzania 
+roztworu do infuzji) stosowanego w leczeniu skojarzonym z gemcytabiną i cisplatyną, w terapii pierwszej 
+linii dorosłych chorych z miejscowo zaawansowanym lub przerzutowym rakiem dróg żółciowych w 
+ramach proponowanego programu lekowego „LECZENIE CHORYCH NA RAKA DRÓG ŻÓŁCIOWYCH 
+(ICD-10: C22.1, C23, C24.0, C24.1, C24.8, C24.9)” [1]. 
+ 
+Analiza problemu decyzyjnego (APD) ma na celu określenie zakresu i kierunków działań analitycznych 
+odpowiadających analizowanemu zagadnieniu. Umożliwi to wybór najbardziej odpowiednich 
+komparatorów (interwencji alternatywnych stosowanych w analizowanym wskazaniu) do porównania 
+klinicznego oraz farmakoekonomicznego w odniesieniu do durwalumabu stosowanego w skojarzeniu z 
+gemcytabiną i cisplatyną, w analizowanym wskazaniu, jak również pozwoli określić najbardziej 
+optymalny sposób refundacji w odniesieniu do finansowania ze środków publicznych produktu 
+leczniczego Imfinzi® (50 mg/ml koncentrat do sporządzania roztworu do infuzji). 
+ 
+W analizie problemu decyzyjnego zostaną uwzględnione następujące aspekty: 
+• opis zagadnień kontekstu klinicznego uwzględniający przedstawienie analizowanej populacji 
+i problemu zdrowotnego (w tym danych epidemiologicznych); 
+• przedstawienie zidentyfikowanych, aktualnych standardów postępowania klinicznego 
+w analizowanym wskazaniu (ang. practice guidelines) w Polsce i na świecie; 
+• przedstawienie interwencji wnioskowanej (produkt leczniczy Imfinzi®, durwalumab w postaci 
+koncentratu do sporządzania roztworu do infuzji) z punktu widzenia farmakologicznego 
+(mechanizm działania i efekty działania leku); 
+• wybór opcji terapeutycznych, z którymi należy porównać interwencję wnioskowaną w ramach 
+oceny technologii medycznych; 
+• przedstawienie wyników zdrowotnych (punktów końcowych) rozpatrywanych w ramach analizy 
+klinicznej; 
+• przedstawienie stanowisk Rady Konsultacyjnej, Rady Przejrzystości przy Agencji Oceny Technologii 
+Medycznych i Taryfikacji lub rekomendacji Prezesa Agencji Oceny Technologii Medycznych i 
+Durwalumab (produkt leczniczy Imfinzi®) w skojarzeniu z gemcytabiną i cisplatyną, w leczeniu chorych z rakiem dróg 
+żółciowych. Analiza Problemu Decyzyjnego (APD).  
+ 
+12 
+ 
+Taryfikacji dotyczących finansowania technologii wnioskowanej i komparatorów w analizowanym 
+wskazaniu; 
+• przedstawienie rekomendacji finansowych wybranych światowych agencji HTA, dotyczących 
+zastosowania durwalumabu oraz komparatorów w analizowanym wskazaniu. 

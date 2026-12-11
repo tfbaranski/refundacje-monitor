@@ -1,0 +1,131 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8126-69-2023-zlc",
+ "pola": {
+  "produkt": "Vyvgart, efgartigimod alfa, Koncentrat do sporządzania roztworu do infuzji., 400 mg, 1,1 fiolka, kod GTIN: 04150179912881",
+  "wskazanie": "Leczenie chorych z uogólnioną postacią miastenii",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.464.2023.15.JW; 11.07.2023",
+  "dotyczy": "przygotowania analizy weryfikacyjnej AOTM, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "15.09.2023r. 423.1.33.2023 Wniosek o objęcie refundacją produktów leczniczych Vyvgart (efgartigimod alfa) w ramach programu lekowego „Leczenie chorych z uogólnioną postacią miastenii (G.70.0)” 1. Anna Kostera-Pruszczyk Uwaga stanowi odpowiedź poproszonego przez Agencję eksperta klinicznego o stanowisko w sprawie procesu refundacyjnego leku Vyvgart. Odpowiedzi zamieszczone w uwadze są zgodne z założeniami przyjętymi w AWA. Uwaga rozpatrzona. Uwaga nie wpływa na wnioskowanie. 2. Katarzyna Kozłowska Uwaga 1 W uwadze przedstawiono dzisiejszą sytuację pacjentów chorych na miastenię. Zwrócono uwagę na szczególną korzyść płynącą z rozpoczęcia refundacji efgartigimodu alfa dla pacjentów o ciężkim i skomplikowanym przebiegu choroby. Uwaga rozpatrzona. Uwaga nie wpływa na wnioskowanie. 3. Tomasz Barański Uwaga 1 W uwadze zwrócono uwagę na liczbę zrekrutowanych do badań klinicznych dotyczących miastenii o postaci uogólnionej obywateli polskich oraz na wieloletnie doświadczenie lekarzy w stosowaniu wnioskowanej technologii. Uwaga rozpatrzona. Uwaga nie wpływa na wnioskowanie Uwaga 2 Uwaga dotyczy doprecyzowania informacji dotyczącej założonych przez wnioskodawcę odsetków przejęcia rynku wnioskowanej technologii w przypadku podjęcia pozytywnej decyzji o jej refundacji. Uwaga rozpatrzona. Uwaga nie wpływa na wnioskowanie. Uwaga 3 Uwaga dotyczy wskazania dodatkowej rekomendacji refundacyjnej, nieuwzględnionej w AWA, pochodzącej z Włoskiej Agencji Lekowej AIFA. Rekomendacja jest pozytywna, wskazując na warunki dostępności leku dla pacjentów: recepta lekarska, wyłącznie w środowisku szpitalnym (lub placówce o zbliżonym przeznaczeniu)."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 69/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/069/AW/69_AW_OT.423.1.33.2023_Vyvgart_APD_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "ef93100a22771194c1ec4b612f57084f4995b34b42654fade47bf5c0867fec54",
+   "rozmiar": 7854518,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/069_AW_ef93100a_69_AW_OT.423.1.33.2023_Vyvgart_APD_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 69/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/069/AW/69_AW_OT.423.1.33.2023_Vyvgart_AKL_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "2c1a98d862466074ad21cfb952713fa169741849b1d34e01526e05a87b714dc4",
+   "rozmiar": 10215512,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/069_AW_2c1a98d8_69_AW_OT.423.1.33.2023_Vyvgart_AKL_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 69/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/069/AW/69_AW_OT.423.1.33.2023_Vyvgart_AE_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "b9fbbed2ae7d96581cd1da79eacf7e9468b3e5f68520f5a05c196ef1afd8387d",
+   "rozmiar": 12105471,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/069_AW_b9fbbed2_69_AW_OT.423.1.33.2023_Vyvgart_AE_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 69/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/069/AW/69_AW_OT.423.1.33.2023_Vyvgart_BIA_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "0107d3547543b56ffac53a1412986071158045ea266298522e017e407c511739",
+   "rozmiar": 4895716,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/069_AW_0107d354_69_AW_OT.423.1.33.2023_Vyvgart_BIA_czarne.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 69/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/069/AWA/69_AWA_OT.432.1.33.2023_Vyvgart_07.09.23_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "442f8e5b5367ee032cb6c0323e366bdc9ba174dcc1fb7bd3d48ab617faea7d03",
+   "rozmiar": 1402760,
+   "tekst": "teksty/aotmit/2023/069/AWA_442f8e5b53.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/069_AWA_442f8e5b_69_AWA_OT.432.1.33.2023_Vyvgart_07.09.23_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 69/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/069/UW/69_UW_FORM_OT_423.1.33.2023_Vyvgart.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "1c41c10f6d3b044ce18b25d92dcd216a188ecd3cf8d105842fefc541503e9e36",
+   "rozmiar": 30924,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/069_UW_1c41c10f_69_UW_FORM_OT_423.1.33.2023_Vyvgart.docx"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "69_UW_1_Kostera-Pruszczyk.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/069/UW/69_UW_1_Kostera-Pruszczyk.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "1d89aedffb30ad36ab4b6372cf3beb1fff597bcb9cef13979cd387f21c193658",
+   "rozmiar": 469820,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/069_UW_1d89aedf_69_UW_1_Kostera-Pruszczyk.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "69_UW_2_Kozlowska.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/069/UW/69_UW_2_Kozlowska.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "3905ac88d563a26e8921de2b76924a6de045ba5ab88186f20f1a44e1d432c142",
+   "rozmiar": 3815302,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/069_UW_3905ac88_69_UW_2_Kozlowska.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "69_UW_3_Baranski.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/069/UW/69_UW_3_Baranski.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "99a62639ad47656c7a21561861b07e9f91aae1b9d10edce69bf5316e62d3af3b",
+   "rozmiar": 1109227,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/069_UW_99a62639_69_UW_3_Baranski.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 110/2023 do zlecenia 69/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/069/SRP/U_37_268_18092023_s_110_Vyvgart_w_ref.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "8027cc9a87db96ac7256601fed85c2a94581dab797df7b4b7afa2428acce70a8",
+   "rozmiar": 271368,
+   "tekst": "teksty/aotmit/2023/069/SRP_8027cc9a87.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/069_SRP_8027cc9a_U_37_268_18092023_s_110_Vyvgart_w_ref.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 105/2023 do zlecenia 69/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/069/REK/RP%20105_2023%20Vyvgart%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "f2dbf698e8c34a04aa5041abe497e75650e44e36dfdec6d918c8ba73f6e825b0",
+   "rozmiar": 497490,
+   "tekst": "teksty/aotmit/2023/069/REK_f2dbf698e8.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/069_REK_f2dbf698_RP_20105_2023_20Vyvgart_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Lp.",
+  "1.",
+  "2.",
+  "3."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktów leczniczych Vyvgart (efgartigimod alfa) w ramach programu lekowego „Leczenie chorych z uogólnioną postacią miastenii (G.70.0)”",
+ "awa_nr": "423.1.33.2023",
+ "utworzono": "2023-07-21 15:26:14",
+ "poprawiono": "2023-10-09 15:23:12",
+ "data_wplyniecia": "2023-07-11",
+ "nr": "69/2023",
+ "lp": 69,
+ "rok": 2023,
+ "produkt_lista": "Vyvgart, efgartigimod alfa, Koncentrat do sporządzania roztworu do infuzji., 400 mg, 1,1 fiolka, kod GTIN: 04150179912881",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

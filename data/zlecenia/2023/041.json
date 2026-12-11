@@ -1,0 +1,132 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8062-41-2023-zlc",
+ "pola": {
+  "produkt": "Brukinsa, Zanubrutinibum, Kapsułki twarde, 80 mg, 120, kaps., kod GTIN: 08720598340112",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.225.2023.15.PRU; 28.04.2023",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej AOTMiT; stanowiska Rady Przejrzystości; rekomendacji Prezesa Agencji",
+  "termin_uwag": "14.07.2023 r. OT.423.1.15.2023 Wniosek o objęcie refundacją leku Brukinsa (zanubrutynib) w ramach programu lekowego: „Leczenie chorych na przewlekłą białaczkę limfocytową (ICD-10: C91.1)” Dominik Dytfeld Klinika Hematologii i Transplantacji Szpiku Rozdz. 3.5.; Rozdz. 3.6. tab.10; Rozdz. 5.3. tab. 73; Rozdz. 11; Rozdz., 12. tab. 85 W uwadze odniesiono się do komentarzy analityków dotyczących braku uwzględnienia schematu chlorambucyl + obinutuzumab (CLB + OBI) jako komparatora. Ekspert wskazał, iż powyższy schemat nie został uwzględniony ze względu na znikomy udział wśród dostępnych opcji terapeutycznych (<5%). Zdaniem analityków ze względu na fakt, iż schemat CLB + OBI jest finansowany w programie lekowym B.79 w populacji uprzednio nieleczonej oraz wymieniany w zaleceniach praktyki klinicznej spełnia formalne warunki komparatora względem ZAN. Przy czym, biorąc pod uwagę niewielki udział w terapii pacjentów z PBL, jego pominiecie wydaje się nie mieć znaczącego wpływu na wyniki analiz. Uwaga nie wpływa na wnioskowanie z AWA. Robert Plisko Przedstawiciel firmy HTA przygotowującej raport dla leku Brukinsa Rozdz. 3.6, tab.10, str. 26-27; Rozdz. 4.1.3.2, str. 38, tab. 73, str. 92 Uwaga odnosi się do komentarzy analityków dotyczących braku uwzględnienia schematu chlorambucyl + obinutuzumab (CLB + OBI), chlorambucylu i cyklofosfamidu w monoterapii jako komparatorów. W uwadze rozwinięto argumenty w zakresie ich znikomego rozpowszechnienia w terapii pacjentów z PBL. Biorąc pod uwagę status refundacyjny oraz zalecenia kliniczne, zdaniem analityków powyższe schematy spełniają formalne warunki komparatora względem ZAN. Przy czym, biorąc pod uwagę przedłożone argumenty oraz niewielki udział w terapii pacjentów z PBL, ich pominiecie wydaje się nie mieć znaczącego wpływu na wyniki analiz. Uwaga nie wpływa na wnioskowanie z AWA. Rozdz. 4.1.4, str. 38 Uwaga dotyczy komentarza analityków Agencji w zakresie uwzględnienia w MAIC populacji z del17. W uwadze wskazano m.in., Uwaga nie wpływa na wnioskowanie z AWA. Łukasz Rokicki Prezes Fundacji Carita im. Wiesławy Adamiec Uwaga ogólna, w której przedstawiono stanowisko Fundacji Carita. Ze względu na charakterystykę populacji docelowej, tj. pacjentów z PBL >65 r.ż. często obciążoną chorobami współistniejącymi podkreślono potrzebę wprowadzenia kolejnego leku. Wskazano również, iż zanubrutynib stanowi terapię przebadaną i zalecaną w wytycznych NCCN. Uwaga nie wpływa na wnioskowanie z AWA. Iwona Hus Rozdz. 3.5. str. 25, Rozdz. 3.6, tab.10, str. 27; Rozdz. 5.3, tab.73, str. 90; Rozdz. 11, str. 113, Rozdz. 12., tab. 85, str. 120. Uwaga odnosi się do komentarzy analityków dotyczących braku uwzględnienia schematu chlorambucyl + obinutuzumab (CLB + OBI), chlorambucylu i cyklofosfamidu w monoterapii jako komparatorów. W uwadze wskazano m.in. iż wnioskowaną populację stanowią chorzy kwalifikujący się do programu lekowego, czyli chorzy w dobrym stanie ogólnym (ECOG 0-2), w związku z tym zdaniem eksperta chlorambucyl lub cyklofosfamid nie mogą być komparatorem dla zanubrutynibu. Wskazano również, iż schemat CLB + OBI jest obecnie stosowany rzadko i nie powinien być brany pod uwagę jako komparator dla zanubrutynibu. Biorąc pod uwagę status refundacyjny oraz zalecenia kliniczne, zdaniem analityków powyższe schematy spełniają formalne warunki komparatora względem ZAN. Przy czym, biorąc pod uwagę zasadność przedłożonych argumentów oraz niewielki udział w terapii pacjentów z PBL, pominięcie powyższych schematów wydaje się nie mieć wpływu na wyniki analiz. Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 41/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/041/AW/41_AW_OT.423.1.15.2023_Brukinsa_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "6124653246d521c6426588a525df2cdb30cfb388b4889274d172488e4e55e3f0",
+   "rozmiar": 7467660,
+   "tekst": "teksty/aotmit/2023/041/AW_6124653246.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/041_AW_61246532_41_AW_OT.423.1.15.2023_Brukinsa_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 41/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/041/AW/41_AW_OT.423.1.15.2023_Brukinsa_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "0e72990934ba44359cc432a0b8c084635aacbf6b534252501f6081852a3616be",
+   "rozmiar": 14226780,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/041_AW_0e729909_41_AW_OT.423.1.15.2023_Brukinsa_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 41/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/041/AW/41_AW_OT.423.1.15.2023_Brukinsa_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "5bee902162aa9952c957fe912d5a6c4bb090e79a3963b44a0101463d58221304",
+   "rozmiar": 8461051,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/041_AW_5bee9021_41_AW_OT.423.1.15.2023_Brukinsa_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 41/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/041/AW/41_AW_OT.423.1.15.2023_Brukinsa_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "adef72e57cf2750db531c87ff5016e148a9f125b034be42816a32b2e3272c000",
+   "rozmiar": 10721374,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/041_AW_adef72e5_41_AW_OT.423.1.15.2023_Brukinsa_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 41/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/041/AW/41_AW_OT.423.1.15.2023_Brukinsa_AR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "9c3b9032d8a88448d982c829eb3d954c0522e9fdda5b930edc42410fcbf2c368",
+   "rozmiar": 555182,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/041_AW_9c3b9032_41_AW_OT.423.1.15.2023_Brukinsa_AR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Aneks do zlecenia 41/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/041/AW/41_AW_OT.423.1.15.2023_Brukinsa_uzupelnienia.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "deec2a524f657960bdd56fbec7f9722f1d269dba1353640e9dc689c9c94554bd",
+   "rozmiar": 302560,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/041_AW_deec2a52_41_AW_OT.423.1.15.2023_Brukinsa_uzupelnienia.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 41/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/041/AW/41_AW_OT.423.1.15.2023_Brukinsa_minimalne_odpowiedz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "f59bbb3bed7b9c88c424e3c5df26ac54ba3a4114adea3b761de633691527007a",
+   "rozmiar": 645319,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/041_AW_f59bbb3b_41_AW_OT.423.1.15.2023_Brukinsa_minimalne_odpowiedz.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 41/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/041/AWA/2023%2007%2006%20OT%20AWA%20Brukinsa%20raport%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "1fd86e9b153cb5fd8289d39a2c3c32a4d51a9f895ea3bf8dc22b86a39a86f13c",
+   "rozmiar": 2020938,
+   "tekst": "teksty/aotmit/2023/041/AWA_1fd86e9b15.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/041_AWA_1fd86e9b_2023_2007_2006_20OT_20AWA_20Brukinsa_20raport_20BIP.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 41/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/041/UW/41_UW_FORM_OT.423.1.15.2023_Brukinsa.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "87a323b7a24683cd8e972c04fda70c547ab9ee30bbf230bb6c9b7e2bed7510db",
+   "rozmiar": 39547,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/041_UW_87a323b7_41_UW_FORM_OT.423.1.15.2023_Brukinsa.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP SRP 79/2023 do zlecenia 41/2023/2022 do zlecenia 41/2022",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/041/SRP/U_28_201_17072023_s_79_Brukinsa_zanubrutinibum_w%20ref_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "c86b61fb70e8819a1fe69b12b36aae2d056d3389b7401d6e9f117af4287ceed7",
+   "rozmiar": 254012,
+   "tekst": "teksty/aotmit/2023/041/SRP_c86b61fb70.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/041_SRP_c86b61fb_U_28_201_17072023_s_79_Brukinsa_zanubrutinibum_w_20ref_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 80/2023 do zlecenia 41/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/041/REK/RP%2080_2023%20Brukinsa%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "1d5d3c3556b5a20eaca8eeb21591d004b98149791978b4740270eb480e435081",
+   "rozmiar": 489596,
+   "tekst": "teksty/aotmit/2023/041/REK_1d5d3c3556.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/041_REK_1d5d3c35_RP_2080_2023_20Brukinsa_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Dominik Dytfeld Klinika Hematologii i Transplantacji Szpiku",
+  "Robert Plisko Przedstawiciel firmy HTA przygotowującej raport dla leku Brukinsa",
+  "Łukasz Rokicki Prezes Fundacji Carita im. Wiesławy Adamiec",
+  "Iwona Hus"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Brukinsa (zanubrutynib) w ramach programu lekowego: „Leczenie chorych na przewlekłą białaczkę limfocytową (ICD-10: C91.1)”",
+ "awa_nr": "OT.423.1.15.2023",
+ "utworzono": "2023-05-15 12:00:59",
+ "poprawiono": "2023-07-28 14:22:55",
+ "data_wplyniecia": "2023-04-28",
+ "nr": "41/2023",
+ "lp": 41,
+ "rok": 2023,
+ "produkt_lista": "Brukinsa, Zanubrutinibum, Kapsułki twarde, 80 mg, 120, kaps., kod GTIN: 08720598340112",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

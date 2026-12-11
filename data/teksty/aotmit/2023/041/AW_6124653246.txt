@@ -1,0 +1,294 @@
+
+Analiza problemu decyzyjnego. Leczenie przewlekłej białaczki limfocytowej z wykorzystaniem zanubrutynibu (Brukinsa®) 
+ HTA Consulting 2023 (www hta pl) Strona 2 
+HTA Consulting  
+ul. Starowiślna 17/3 
+31-038 Kraków 
+Tel.: +48 (0) 12 421-88-32 
+www.hta.pl 
+ 
+Projekt zakończono:  29 grudnia 2022 r.  
+W dniu 16 lutego 2023 r. podlegał aktualizacji w zakresie wytycznych praktyki klinicznych, statusu 
+refundacyjnego oraz rekomendacji finansowych.  
+W dniu 26 maja 2023 r. analiza została uzupełniona zgodnie z pismem OT.423.1.15.2023.2.OG, 
+dotyczącym minimalnych wymagań, jakie muszą spełniać analizy dołączone do wniosku 
+refundacyjnego. Ponadto dokument został zaktualizowany w zakresie statusu refundacyjnego oraz 
+rekomendacji finansowych.  
+    
+ 
+          
+       
+       
+         
+      
+    
+          
+      
+   
+          
+  
+ 
+Nazwiska ekspertów biorących udział w opracowaniu analizy do wiadomości AOTMiT i ewentualnych 
+innych zainteresowanych urzędów dostępne u wykonawcy. Konflikt interesów ekspertów 
+zewnętrznych nieznany. 
+ 
+Zgodnie z procedurami firmy HTA Consulting analizę poddano wewnętrznej kontroli jakości 
+w następujących obszarach: 
+        
+ 
+Powielanie tego dokumentu w całości, w częściach, jak również wykorzystywanie całości tekstu lub jego 
+fragmentów wymaga zgody właściciela praw majątkowych oraz podania źródła. 
+ 
+Analiza została sfinansowana i przeprowadzona na zlecenie: 
+   
+  
+  
+  
+   
+Analiza problemu decyzyjnego. Leczenie przewlekłej białaczki limfocytowej z wykorzystaniem zanubrutynibu (Brukinsa®) 
+ HTA Consulting 2023 (www hta pl) Strona 3 
+Spis treści 
+INDEKS SKRÓTÓW ................................................................................................................. 5 
+1. WSTĘP ............................................................................................................................. 8 
+1.1. Cel analizy problemu decyzyjnego ........................................................................................................ 8 
+1.2. Uzasadnienie celu analizy i niezaspokojone potrzeby terapeutyczne ................................................... 9 
+2. PROBLEM ZDROWOTNY ................................................................................................. 12 
+2.1. Definicja i klasyfikacje ...........................................................................................................................12 
+2.2. Epidemiologia .......................................................................................................................................14 
+2.2.1. Dane światowe ........................................................................................................................ 14 
+2.2.2. Dane polskie ........................................................................................................................... 16 
+2.2.3. Liczebność populacji docelowej .............................................................................................. 17 
+2.3. Etiopatogeneza .....................................................................................................................................18 
+2.4. Obraz kliniczny i rozpoznanie ...............................................................................................................19 
+2.5. Rokowanie ............................................................................................................................................23 
+2.6. Leczenie ...............................................................................................................................................29 
+2.6.1. Postępowanie terapeutyczne .................................................................................................. 29 
+2.6.2. Ocena skuteczności i bezpieczeństwa terapii ......................................................................... 33 
+2.7. Obciążenie społeczno-ekonomiczne ....................................................................................................37 
+3. WYTYCZNE PRAKTYKI KLINICZNEJ................................................................................ 42 
+4. FINANSOWANIE POSZCZEGÓLNYCH OPCJI TERAPEUTYCZNYCH .................................. 54 
+4.1. Status refundacyjny w Polsce ...............................................................................................................54 
+4.2. Rekomendacje finansowe ....................................................................................................................56 
+4.3. Proponowany program lekowy [dane poufne] ......................................................................................58 
+5. AKTUALNA PRAKTYKA KLINICZNA ................................................................................ 61 
+      .................................................................................61 
+5.2. Realizacja programów lekowych w PBL ...............................................................................................63 
+6. UZASADNIENIE WYBORU KOMPARATORÓW .................................................................. 70 
+7. DEFINIOWANIE PROBLEMU DECYZYJNEGO ................................................................... 73 
+         .........................................73 
+   ...............................................................................................................74 
+8. CHARAKTERYSTYKA OCENIANYCH INTERWENCJI ........................................................ 76 
+8.1. Zanubrutynib.........................................................................................................................................76 
+8.2. Akalabrutynib ........................................................................................................................................78 
+8.3. Bendamustyna ......................................................................................................................................80 
+Analiza problemu decyzyjnego. Leczenie przewlekłej białaczki limfocytowej z wykorzystaniem zanubrutynibu (Brukinsa®) 
+ HTA Consulting 2023 (www hta pl) Strona 4 
+8.4. Chlorambucyl........................................................................................................................................81 
+8.5. Ibrutynib ................................................................................................................................................83 
+8.6. Obinutuzumab ......................................................................................................................................85 
+8.7. Rytuksymab ..........................................................................................................................................87 
+8.8. Wenetoklaks .........................................................................................................................................89 
+9. BIBLIOGRAFIA ............................................................................................................... 93 
+10. SPIS TABEL, WYKRESÓW I RYSUNKÓW ......................................................................... 97 
+ANEKS A. DODATKOWE MATERIAŁY ........................................................................... 99 
+A.1. Skala CIRS ...........................................................................................................................................99 
+A.2. Szczegółowy status rejestracyjny i refundacyjny ................................................................................100 
+Analiza problemu decyzyjnego. Leczenie przewlekłej białaczki limfocytowej z wykorzystaniem zanubrutynibu (Brukinsa®) 
+ HTA Consulting 2023 (www hta pl) Strona 5 
+Indeks skrótów 
+AETS Hiszpańska agencja HTA 
+(Agencia de Evaluación de Tecnologias Sanitarias) 
+allo-HSCT Allogeniczne przeszczepienie krwiotwórczych komórek macierzystych 
+(Allogenic Hematopoietic Stem Cell Transplantation) 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+BCL-2 Białko antyapoptotyczne BCL-2 
+(B-cell Lymphoma 2) 
+BCR Receptor limfocytów B 
+(B-cell Receptor) 
+BCRi Inhibitor receptora limfocytów B 
+(B-cell Receptor inhibitor) 
+bd Brak danych 
+BTK kinaza tyrozynowa Brutona  
+(Bruton tyrosine kinase) 
+CADTH Kanadyjska Agencja HTA 
+(Canadian Agency for Drugs and Technologies in Health) 
+CCR Schemat chemioterapii złożony z kladrybiny, cyklofosfamidu i rytuksymabu 
+ChPL Charakterystyka produktu leczniczego 
+CIRS Skala oceny chorób współistniejących 
+(Cumulative Illness Rasting Scale) 
+CR Odpowiedź całkowita 
+(Complete Response) 
+CrCl Klirens kreatyniny 
+Del17p Delecja fragmentu krótkiego ramienia chromosomu 17 
+ECOG 
+(WHO) 
+Skala sprawności chorego wg ECOG (Eastern Cooperative Oncology Group),  nazywana 
+inaczej skalą WHO 
+EMA Europejska Agencja Leków 
+(European Medicines Agency) 
+ESMO Europejskie Towarzystwo Onkologii Klinicznej 
+(European Society for Medical Oncology) 
+Analiza problemu decyzyjnego. Leczenie przewlekłej białaczki limfocytowej z wykorzystaniem zanubrutynibu (Brukinsa®) 
+ HTA Consulting 2023 (www hta pl) Strona 6 
+FCR Schemat chemioimmunoterapii złożony z fludarabiny, cyklofosfamidu i rytuksymabu 
+FDA Amerykańska Agencja ds. Żywności i Leków 
+(Food and Drug Administration) 
+HAS Francuska agencja HTA 
+(Haute Autorité de Santé) 
+HDMP Wysokie dawki metyloprednizolonu 
+(High-dose Methylprednisolone) 
+HSCT Przeszczepienie krwiotwórczych komórek macierzystych 
+(Hematopoietic Stem Cell Transplantation) 
+HTA Ocena technologii medycznych 
+(Health Technology Assessment) 
+ICD-10 Międzynarodowa Statystyczna Klasyfikacja Chorób i Problemów Zdrowotnych 
+(International Statistical Classification of Diseases and Related Health Problems) 
+IGHV Geny kodujące zmienne części łańcucha ciężkiego immunoglobulin 
+(Immunoglobulin Variable Heavy Chain) 
+iwCLL Międzynarodowe warsztaty CLL 
+(International Workshop on Chronic Lymphocytic Leukemia) 
+KRN Krajowy Rejestr Nowotworów 
+MRD Choroba resztkowa 
+(Minimal Residual Disease) 
+MSS Ministerstwo Ubezpieczeń Społecznych Luksemburga 
+(Ministère de la Sécurité sociale) 
+mTP53 Mutacja genu TP53 
+NCCN Amerykański panel ekspertów 
+(National Comprehensive Cancer Network) 
+NFZ Narodowy Fundusz Zdrowia 
+NICE Brytyjska agencja HTA 
+(National Institute for Health and Clinical Excellence) 
+ORR Ogólna/obiektywna odpowiedź na leczenie 
+(Overall Response Rate) 
+OS Przeżycie całkowite 
+(Overall Survival) 
+PALG Stowarzyszenie Polskiej Grupy ds. Leczenia Białaczek u Dorosłych 
+Analiza problemu decyzyjnego. Leczenie przewlekłej białaczki limfocytowej z wykorzystaniem zanubrutynibu (Brukinsa®) 
+ HTA Consulting 2023 (www hta pl) Strona 7 
+PBAC Australijska agencja HTA 
+(Pharmaceutical Benefits Advisory Committee) 
+PBL Przewlekła białaczka limfocytowa  
+(Chronic Lymphocytic Leukemia / CLL) 
+PFS Przeżycie wolne od progresji 
+(Progression-free Survival) 
+PR Odpowiedź częściowa 
+(Partial Response) 
+PTOK Polskie Towarzystwo Onkologii Klinicznej 
+PTHiT Grupa Robocza Polskiego Towarzystwa Hematologów i Transfuzjologów 
+RCD Schemat terapii rytuksymab + cyklofosfamid + deksametazon 
+RTX Rytuksymab 
+SBU Szwedzka agencja HTA 
+(Statens beredning för medicinsk och social utvärdering) 
+SEER Amerykański program ds. epidemiologii nowotworów 
+(Surveillance, Epidemiology, and End Results) 
+SMC Szkocka Agencja HTA 
+(Scottish Medicines Consortium) 
+SLL Chłoniak z małych limfocytów B 
+(Small Lymphocytic Lymphoma) 
+VEN Wenetoklaks 
+WHO Światowa Organizacja Zdrowia 
+(World Health Organization) 
+ZAN Zanubrutynib 
+ZN Holenderska agencja HTA 
+(Zorgverzekeraars Nederland) 
+ 
+
+
+Analiza problemu decyzyjnego. Leczenie przewlekłej białaczki limfocytowej z wykorzystaniem zanubrutynibu (Brukinsa®) 
+ HTA Consulting 2023 (www hta pl) Strona 10 
+pacjentów może być również częstsza rezygnacja z leczenia przeciwnowotworowego lub stosowanie 
+schematów suboptymalnych o mniejszej toksyczności, z powodu braku dostępu do optymalnych i mniej 
+obciążających terapii celowanych [6]. 
+Standardem postępowania u pacjentów z nową rozpoznaną PBL jest chemioimmunoterapia 
+z wykorzystaniem schematu FCR (fludarabina, cyklofosfamid, rytuksymab). Ze względu na wysoką 
+toksyczność, terapia ta nie jest zalecana dla pacjentów w podeszłym wieku (≥65 lat), z chorobami 
+współistniejącymi lub częstymi infekcjami, stąd preferowane jest wykorzystanie terapii celowanych, 
+o wysokiej skuteczności i ograniczonej toksyczności leczenia. Należą do nich inhibitory kinazy Brutona 
+(zanubrutynib, akalabrutynib, ibrutynib) oraz schematy oparte o antagonistów białka BCL-2 
+(wenetoklaks) [8]. Również w przypadku pacjentów uprzednio leczonych, wytyczne praktyki klinicznej 
+preferują stosowanie nowoczesnych terapii (zanubrutynib, akalabrutynib, ibrutynib, idelalizyb, 
+wenetoklaks), przy czym ze względu na przewlekły charakter choroby, w perspektywie wieloletniej, PBL 
+często wymaga zastosowania wielu, następujących po sobie linii leczenia z różnych grup 
+farmakoterapeutycznych [8]. 
+Pomimo postępujących zmian w polskiej opiece zdrowotnej nad pacjentami PBL, tj. udostępniania 
+nowych programów lekowych i rozszerzania ich wskazań (np. dla wenetoklaksu i ibrutynibu), 
+dotychczasowe wysiłki zmierzające do poprawy wyników chorych na PBL są niewystarczające. Jak 
+wskazują dostępne dane, odsetki 5-letnich przeżyć pacjentów z PBL w grupie wiekowej 65–74 lata były 
+o ok. 25 pp. niższe w Polsce niż w Stanach Zjednoczonych w zbliżonym okresie obserwacji [3, 9]. 
+Jednocześnie w 2019 r. Polska była 2. na świecie krajem z największym procentowym przyrostem 
+standaryzowanego wiekiem wskaźnika umieralności oraz utraty lat życia wskutek przedwczesnej 
+śmierci lub uszczerbku na zdrowiu wskutek choroby, zaraz po Jamajce. Podczas gdy w Europie 
+Zachodniej w 2019 r. odnotowywano wyraźne spadki wskaźników umieralności i utraty lat życia 
+w porównaniu z 1990 r., w Polsce odnotowano roczny przyrost ww. wskaźników o ponad 5% [4].  
+Przyczyną powyższych problemów może być ograniczona dostępność nowoczesnych terapii 
+o udowodnionej skuteczności i bezpieczeństwie. Do końca 2022 r., dla pacjentów uprzednio 
+nieleczonych, spośród nowoczesnych terapii dostępny był jedynie wenetoklaks i obinutuzumab, przy 
+czym refundacja obu leków była ograniczona do specyficznej subpopulacji, która nie obejmowała 
+pacjentów ze wskazaniami do terapii celowanych z powodu infekcji oraz z innym stanem sprawności 
+ogólnej niż dobry (WHO = 1). Z kolei w przypadku pacjentów uprzednio leczonych, do końca 2022 r., 
+refundowany był jedynie wenetoklaks z rytuksymabem oraz w ograniczonym zakresie ibrutynib. Pomimo 
+że terapie celowane aktualnie podlegają refundacji w ramach programu lekowego, istnieją co najmniej 
+trzy powody, dla których obecna dostępność terapii celowanych w Polsce może być uznana za 
+niewystarczającą. Po pierwsze, dotychczasowa refundacja nie obejmuje wszystkich chorych, a jedynie 
+ściśle wyselekcjonowane podgrupy. Po drugie, PBL jako choroba przewlekła i nieuleczalna, prędzej czy 
+później, po wystąpieniu progresji choroby lub nieakceptowalnej toksyczności, będzie wymagała 
+zastosowania kolejnej linii leczenia. Stąd też konieczne jest włączanie do programów lekowych nowych 
+i skutecznych substancji, wydłużających czas do progresji. Po trzecie, niektóre kombinacje 
+Analiza problemu decyzyjnego. Leczenie przewlekłej białaczki limfocytowej z wykorzystaniem zanubrutynibu (Brukinsa®) 
+ HTA Consulting 2023 (www hta pl) Strona 11 
+terapeutyczne (np. wenetoklaks z obinutuzumabem) wymagają ścisłego miareczkowania oraz 
+obserwacji pod kątem wystąpienia powikłań w warunkach szpitalnych, co nie zawsze jest możliwe dla 
+pacjentów w podeszłym wieku, obciążonych chorobami współistniejącymi. Konieczność monitorowania 
+w warunkach szpitalnych sprzyja również tworzeniu się kolejek dla uzyskania świadczenia, zwiększając 
+obciążenie systemu opieki zdrowotnej. Znacznie wygodniejszym rozwiązaniem, a dla niektórych 
+chorych jednym akceptowalnym, może być terapia przyjmowana wyłącznie w formie doustnej, 
+w warunkach domowych. 
+Rozwiązaniem powyższych niezaspokojonych potrzeb może być refundacja zanubrutynibu, nowej 
+doustnej terapii przeciwbiałaczkowej, należącej do grona tzw. inhibitorów BTK drugiej generacji. 
+W porównaniu z BTKi pierwszej generacji (np. ibrutynib) cechuje się on większą biodostępnością 
+w osoczu oraz selektywnym mechanizmem działania, czego efektem jest korzystniejszy profil 
+bezpieczeństwa oraz większa skuteczność terapeutyczna [10, 11]. Jak wskazują dotychczas 
+opublikowane wyniki z badań klinicznych, zanubrutynib w porównaniu z ibrutynibem u pacjentów 
+uprzednio leczonych wydłuża przeżycie wolne od progresji, jak również zmniejsza ryzyko wystąpienia 
+zaburzeń sercowo-naczyniowych, takich jak np. migotanie i trzepotanie przedsionków. U pacjentów 
+uprzednio nieleczonych, zanubrutynib wydłuża przeżycie wolne od progresji, jak również zmniejsza 
+ryzyko wystąpienia ciężkich zdarzeń niepożądanych, zdarzeń niepożądanych stopnia ≥3 i specjalnego 
+zainteresowania w porównaniu z chemioimmunoterapią, opartą o bendamustynę i rytuksymab [12]. 
+Korzyści ze stosowania zanubrutynibu obserwowano we wszystkich podgrupach, niezależnie od stanu 
+sprawności ogólnej, wieku czy obecności zaburzeń cytogenetycznych [12]. 
+Podsumowując, objęcie refundacją zanubrutynibu zapewni pacjentom populacji docelowej możliwość 
+leczenia nowoczesną opcją terapeutyczną o potwierdzonej skuteczności i bezpieczeństwie oraz 
+przyczyni się do poszerzenia dostępnych terapii dla pacjentów z PBL. Umożliwi to większą 
+indywidualizację leczenia pacjentów z PBL i dostosowania ścieżki kolejnych linii leczenia pod 
+charakterystykę danego pacjenta, co korzystnie wpłynie na ogólne rokowanie chorych na PBL. 
+Analiza problemu decyzyjnego. Leczenie przewlekłej białaczki limfocytowej z wykorzystaniem zanubrutynibu (Brukinsa®) 
+ HTA Consulting 2023 (www hta pl) Strona 12 
+2. Problem zdrowotny 
+2.1. Definicja i klasyfikacje 
+Przewlekła białaczka limfocytowa – PBL (CLL, chronic lymphocytic leukemia; ICD-10: C91.1) – jest 
+chorobą nowotworową układu chłonnego, której cechą charakterystyczną jest niekontrolowane 
+namnażanie się limfocytów B, wykazujących powierzchniową ekspresję antygenów CD19, CD20, CD5, 
+CD23, a następnie gromadzenie tychże komórek we krwi obwodowej, szpiku kostnym, narządach 
+limfatycznych i znacznie rzadziej – w narządach pozalimfatycznych [1, 2]. 
+Według najnowszej klasyfikacji nowotworów tkanek krwiotwórczych i limfoidalnych Światowej 
+Organizacji Zdrowia (WHO, World Health Organization), PBL należy do grupy nowotworów dojrzałych 
+z komórek B (Rysunek 1) [13]. Zgodnie z obowiązującymi kryteriami, PBL definiowana jest przez 
+obecność limfocytozy B-komórkowej w liczbie ≥5,0×109/l we krwi obwodowej, utrzymującej się przez co 
+najmniej 3 miesiące i o potwierdzonej klonalności limfocytów w cytometrii przepływowej oraz ich 
+właściwym wyglądzie w rozmazie (Rysunek 2) [2, 13]. Według aktualnego podziału, PBL tworzy 
+z chłoniakiem z małych limfocytów B (SLL, small lymphocytic lymphoma; ICD-10: C85.7) wspólną 
+jednostkę chorobową, ze względu na taki sam wygląd zmienionych nowotworowo limfocytów B 
+w obrazie mikroskopowym, zbliżone objawy i przebieg kliniczny. Czynnikiem różnicującym oba 
+schorzenia jest miejsce gromadzenia się limfocytów B – w przypadku PBL jest to krew obwodowa i szpik 
+kostny, natomiast dla SLL – węzły chłonne. Wobec powyższego limfocytoza we krwi obwodowej w SLL 
+wynosi <5,0×109/l [2, 14]. 
+W kontekście wcześniej stosowanych opcji terapeutycznych PBL dzieli się na: 
+ uprzednio nieleczoną (TN, treatment naive), występującą u chorych z nowo rozpoznaną PBL 
+lub u których do chwili obecnej nie zastosowano żadnego leczenia przeciwbiałaczkowego oraz 
+ oporną/nawrotową (R/R, relapsed/refractory), dotyczącą pacjentów, u których zastosowano już 
+co najmniej jedną linię leczenia przeciwnowotworowego. 
+Zgodnie z wytycznymi iwCLL (International Workshop on Chronic Lymphocytic Leukemia), PBL oporna 
+na leczenie (refractory) definiowana jest jako niepowodzenie leczenia (treatment failure), tj. brak 
+uzyskania całkowitej lub częściowej odpowiedzi na leczenie lub progresja choroby w ciągu 6 mies. od 
+podania ostatniej dawki leku. Z kolei nawrót (relapse) choroby oznacza jej progresję u pacjentów, 
+u których osiągnięta odpowiedź na leczenie trwała ≥6 mies. [2]. 

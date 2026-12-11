@@ -1,0 +1,122 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8108-60-2023-zlc",
+ "pola": {
+  "produkt": "Strensiq, Asfotasum alfa, Roztwór do wstrzykiwań, 40 mg/ml, 12 fiol. po 0,70 ml, kod GTIN: 05391527745136; Strensiq, Asfotasum alfa, Roztwór do wstrzykiwań, 40 mg/ml, 12 fiol. po 0,45 ml, kod GTIN: 05391527745143; Strensiq, Asfotasum alfa, Roztwór do wstrzykiwań, 40 mg/ml, 12 fiol. po 1 ml, kod GTIN: 05391527745129; Strensiq, Asfotasum alfa, Roztwór do wstrzykiwań, 100 mg/ml, 12 fiol. po 0,8 ml, kod GTIN: 05391527745122",
+  "wskazanie": "długotrwała enzymatyczna terapia zastępcza u pacjentów z hipofosfatazją dziecięcą w leczeniu objawów kostnych choroby",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2472.2022.17.ELA; PLR.4500.2473.2022.17.ELA; PLR.4500.2474.2022.19.ELA; PLR.4500.2475.2022.17.ELA; 12.06.2023",
+  "dotyczy": "Przygotowanie analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji w związku z wnioskiem o objęcie refundacją i ustalenie urzędowej ceny produktu leczniczego",
+  "termin_uwag": "01.09.2023r. 423.1.27.2023 Wniosek o objęcie refundacją produktów leczniczych Strensiq (asfotasum alfa) w ramach programu lekowego „Leczenie chorych z objawami kostnymi w przebiegu hipofosfatazji dziecięcej (HPP) (ICD-10 E83.3)”. Ewa Kamińska Uwaga 1 W uwadze wskazano, iż w ramach przeglądu systematycznego odnaleziono publikacje opisujące skuteczność praktyczną Strensiq, lecz nie spełniały kryteriów włączenia, w związku z czym nie zostały one uwzględnione w AKL wnioskodawcy. Uwaga rozpatrzona. Uwaga nie wpływa na wnioskowanie. Uwaga 2 W uwadze przedstawiono komentarz na temat założenia przyjętego w modelu analizy ekonomicznej, dotyczącego wieku pacjentów kwalifikowanych jako „postać dziecięca HPP” – 5 lat. W programie lekowym postać dziecięca HPP jest rozpoznawana u pacjentów z diagnoza postawiona w wieku 6 miesięcy. Uwaga rozpatrzona. Uwaga nie wpływa na wnioskowanie. Uwaga 3 W uwadze wskazano, iż uwzględniono w modelu analizy ekonomicznej kryteria przerwania leczenia zgodne z zapisami wnioskowanego programu lekowego. Uwaga rozpatrzona. Uwaga nie wpływa na wnioskowanie. Uwaga 4 W uwadze wskazano, iż koszty przepisania i podania leków zostały uwzględnione w analizie jako jedna z kategorii kosztów różniących. Uwaga rozpatrzona. Uwaga nie wpływa na wnioskowanie. Uwaga 5 W uwadze przedstawiono komentarz na temat braku danych epidemiologicznych dla HPP z polski. Uwaga rozpatrzona. Uwaga nie wpływa na wnioskowanie. Uwaga 6 W uwadze wskazano, iż w ramach analizy ekonomicznej przedstawiono również oszacowania z perspektywy społecznej, uwzględniającej dodatkowo efekty zdrowotne dotyczące rodziców i opiekunów pacjenta. Zdaniem wnioskodawcy jest to najbardziej adekwatna perspektywa. Wyniki oszacowań przeprowadzonych w analizie ekonomicznej wnioskodawcy dla perspektywy społecznej, nie zmieniają wyników dotyczących opłacalności ocenianej technologii medycznej. Uwaga nie wpływa na wnioskowanie. Kamila Anna Dratkowicz Uwaga 1 W uwadze przedstawiono pozytywne stanowisko fundacji „Hypogenek” dla refundacji wnioskowanej technologii medycznej. Zwrócono uwagę na wysokie obciążenie pacjentów chorobą, które wynika z ilości oraz ciężkości objawów występujących w przebiegu choroby. Wskazano, iż choroba stanowi poważne obciążenie dla opiekunów pacjenta. Przedstawiono również problemy związane z aktualnie dostępnymi w Polsce sposobami leczenia pacjentów z populacji docelowej. Uwaga nie wpływa na wnioskowanie."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 60/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/060/AW/60_AW_OT.423.1.27.2023_Strensiq_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "c6769ecb7d88e424db27178c439bd0c883de7f0ec06a4a8b527938d437309a8f",
+   "rozmiar": 899679,
+   "tekst": "teksty/aotmit/2023/060/AW_c6769ecb7d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/060_AW_c6769ecb_60_AW_OT.423.1.27.2023_Strensiq_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 60/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/060/AW/60_AW_OT.423.1.27.2023_Strensiq_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "1a514d612fada2d9b5300b283328b05225fd99e988af12f49df97793e62f0645",
+   "rozmiar": 4097696,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/060_AW_1a514d61_60_AW_OT.423.1.27.2023_Strensiq_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 60/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/060/AW/60_AW_OT.423.1.27.2023_Strensiq_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "b227c9f5b50901380d3aaf1ee322e961708f9e6191cf1c58c55ec0784e72fe73",
+   "rozmiar": 2185726,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/060_AW_b227c9f5_60_AW_OT.423.1.27.2023_Strensiq_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 60/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/060/AW/60_AW_OT.423.1.27.2023_Strensiq_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "7ce65c763eda3f9b93c2614512b69e9abef82a7d895f47f0ba49d41f4f45dd4e",
+   "rozmiar": 932372,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/060_AW_7ce65c76_60_AW_OT.423.1.27.2023_Strensiq_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 60/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/060/AW/60_AW_OT.423.1.27.2023_Strensiq_AR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "6d9cfd84adb75bc5235db2e603ffaadac55e3b83dba1115d6c8193c20e76ee90",
+   "rozmiar": 262400,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/060_AW_6d9cfd84_60_AW_OT.423.1.27.2023_Strensiq_AR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Aneks do zlecenia 60/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/060/AW/60_AW_OT.423.1.27.2023_Strensiq_wym_min_odpowiedz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "e3a81ddc72cc0eca1f33a2c37ca9ecac0910d829a3c016bd8d92d09dcce56752",
+   "rozmiar": 210669,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/060_AW_e3a81ddc_60_AW_OT.423.1.27.2023_Strensiq_wym_min_odpowiedz.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 60/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/060/AWA/60_AWA_OT.432.1.27.2023_Strensiq_25.08.23_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "7853a014962f9bc60c5e8fc9a932a07bedae04b35a16f0625d1c503238d3320a",
+   "rozmiar": 1811615,
+   "tekst": "teksty/aotmit/2023/060/AWA_7853a01496.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/060_AWA_7853a014_60_AWA_OT.432.1.27.2023_Strensiq_25.08.23_BIP.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 60/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/060/UW/60_UW_FORM_OT_423.1.27.2023_Strensiq.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "ef5f43fb11f7a38d398c9fded6d1266c029aa92748a4811fa26556f3978afffe",
+   "rozmiar": 31081,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/060_UW_ef5f43fb_60_UW_FORM_OT_423.1.27.2023_Strensiq.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 98/2023 do zlecenia 60/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/060/SRP/U_35_249_04092023_s_98_Strensiq_asfotasum%20alfa_w%20ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "d0ce88f2e40ea45a4df8d7868f493afb373588440eb91d9113217564f98d9eb9",
+   "rozmiar": 372373,
+   "tekst": "teksty/aotmit/2023/060/SRP_d0ce88f2e4.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/060_SRP_d0ce88f2_U_35_249_04092023_s_98_Strensiq_asfotasum_20alfa_w_20ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 99/2023 do zlecenia 60/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/060/REK/2023%2009%2011%20BP%20RP%20nr%2099_2023%20Strensiq%20publikacja_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "643c5e8104b3f7f1188dac20f32fb0b98716a4cbf0f733915179003b55d5853b",
+   "rozmiar": 372207,
+   "tekst": "teksty/aotmit/2023/060/REK_643c5e8104.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/060_REK_643c5e81_2023_2009_2011_20BP_20RP_20nr_2099_2023_20Strensiq_20publikacja_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Lp",
+  "1",
+  "2"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktów leczniczych Strensiq (asfotasum alfa) w ramach programu lekowego „Leczenie chorych z objawami kostnymi w przebiegu hipofosfatazji dziecięcej (HPP) (ICD-10 E83.3)”.",
+ "awa_nr": "423.1.27.2023",
+ "utworzono": "2023-07-18 11:31:41",
+ "poprawiono": "2023-10-02 13:06:10",
+ "data_wplyniecia": "2023-06-12",
+ "nr": "60/2023",
+ "lp": 60,
+ "rok": 2023,
+ "produkt_lista": "Strensiq, Asfotasum alfa, Roztwór do wstrzykiwań, 40 mg/ml, 12 fiol. po 0,70 ml, kod GTIN: 05391527745136; Strensiq, Asfotasum alfa, Roztwór do wstrzykiwań, 40 mg/ml, 12 fiol. po 0,45 ml, kod GTIN: 05391527745143; Strensiq, Asfotasum alfa, Roztwór do wstrzykiwań, 40 mg/ml, 12 fiol. po 1 ml, kod GTIN: 05391527745129; Strensiq, Asfotasum alfa, Roztwór do wstrzykiwań, 100 mg/ml, 12 fiol. po 0,8 ml, kod GTIN: 05391527745122",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

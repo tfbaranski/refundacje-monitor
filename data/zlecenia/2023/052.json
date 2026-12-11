@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8088-52-2023-zlc",
+ "pola": {
+  "produkt": "Dokonanie analizy oraz przygotowanie raportu w sprawie zmiany sposobu lub poziomu finansowania świadczeń opieki zdrowotnej i wydanie rekomendacji, w związku ze wzrostem najniższego wynagrodzenia wprowadzanym ustawą z dnia 26 maja 2022 r. o zmianie ustawy o sposobie ustalania najniższego wynagrodzenia zasadniczego niektórych pracowników zatrudnionych w podmiotach leczniczych oraz niektórych innych ustaw (Dz. U. z 2022 r., poz. 1352)",
+  "wskazanie": "nie dotyczy",
+  "podstawa": "na podstawie art. 31n pkt 2c w związku z art. 31ha ustawy o świad.",
+  "znak": "MMI.7802.11.2023.MMIL; 22.02.2023",
+  "dotyczy": "Dokonania analizy oraz przygotowania raportu w sprawie zmiany sposobu lub poziomu finansowania świadczeń opieki zdrowotnej i wydanie rekomendacji, w związku ze wzrostem najniższego wynagrodzenia wprowadzanym ustawą z dnia 26 maja 2022 r. o zmianie ustawy o sposobie ustalania najniższego wynagrodzenia zasadniczego niektórych pracowników zatrudnionych w podmiotach leczniczych oraz niektórych innych ustaw (Dz. U. z 2022 r., poz. 1352)"
+ },
+ "dokumenty": [
+  {
+   "typ": "REK",
+   "nazwa": "Obwieszczenie ws. rekomendacji nr 54/2023 do zlecenia 52/2023 zmiana sposobu lub poziomu finansowania świadczeń opieki zdrowotnej",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/052/REK/2023%2006%2005%20Obwieszczenie_rek_54_2023%20publikacja%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "68c280409f7734329a6c53b245316279919c1461bf567776c411e9e1859f9f79",
+   "rozmiar": 1075389,
+   "tekst": "teksty/aotmit/2023/052/REK_68c280409f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/052_REK_68c28040_2023_2006_2005_20Obwieszczenie_rek_54_2023_20publikacja_20BIP.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Akceptacja MZ rekomendacji",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/052/REK/2023%2006%2005%20akceptacja%20MZ%20publikacja%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "532d07a12b4a82899b72f52fe1988f94766e906402748cecfff2544dd2976db1",
+   "rozmiar": 86279,
+   "tekst": "teksty/aotmit/2023/052/REK_532d07a12b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/052_REK_532d07a1_2023_2006_2005_20akceptacja_20MZ_20publikacja_20BIP.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Raport nr WT.543.7.2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/052/REK/2023%2005%2031%20WT%20do%20MZ%20wzrost%20wynagrodzeń%20RAPORT.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "0c2428ef527778ab7e2f1a46f2a57d73b3d6b1d34efbfd7577c19cc3f5e53fbf",
+   "rozmiar": 1597499,
+   "tekst": "teksty/aotmit/2023/052/REK_0c2428ef52.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/052_REK_0c2428ef_2023_2005_2031_20WT_20do_20MZ_20wzrost_20wynagrodzen_20RAPORT.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-06-05 23:07:19",
+ "poprawiono": "2023-06-05 23:59:01",
+ "data_wplyniecia": "2023-02-22",
+ "nr": "52/2023",
+ "lp": 52,
+ "rok": 2023,
+ "produkt_lista": "Dokonanie analizy oraz przygotowanie raportu w sprawie zmiany sposobu lub poziomu finansowania świadczeń opieki zdrowotnej i wydanie rekomendacji, w związku ze wzrostem najniższego wynagrodzenia wprowadzanym ustawą z dnia 26 maja 2022 r. o zmianie ustawy o sposobie ustalania najniższego wynagrodzenia zasadniczego niektórych pracowników zatrudnionych w podmiotach leczniczych oraz niektórych innych ustaw (Dz. U. z 2022 r., poz. 1352)",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

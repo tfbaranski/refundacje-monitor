@@ -1,0 +1,52 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/7951-2-2023-zlc",
+ "pola": {
+  "produkt": "Przygotowanie rekomendacji dla zakwalifikowania świadczenia opieki zdrowotnej: kompleksowej opieki specjalistycznej nad pacjentem uczulonym na alergeny wziewne, obejmującej kryteria kwalifikacji do świadczenia oraz prowadzenie podskórnej swoistej immunoterapii alergenowej, jako świadczenia gwarantowanego",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "MMI.7802.14.2022.TM; 13.01.2023",
+  "dotyczy": "Przygotowanie rekomendacji dla zakwalifikowania świadczenia opieki zdrowotnej: kompleksowej opieki specjalistycznej nad pacjentem uczulonym na alergeny wziewne, obejmującej kryteria kwalifikacji do świadczenia oraz prowadzenie podskórnej swoistej immunoterapii alergenowej, jako świadczenia gwarantowanego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "WS.420.4.2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/002/RPT/2023%2005%2029%20Opracowanie%20analityczne%20WS.420.4.2023.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "af41413749c2849937952648e00526bba2e47dfb59f2c4517c832c8e675b7857",
+   "rozmiar": 1728705,
+   "tekst": "teksty/aotmit/2023/002/RPT_af41413749.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/002_RPT_af414137_2023_2005_2029_20Opracowanie_20analityczne_20WS.420.4.2023.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 56/2023 do zlecenia 2/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/002/SRP/U_21_160_29052023_s_56_alergeny_wziewne_31c_prop_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "cd34c3326df58dc4463783b83976cacf40452fcca443db7f687d642c747cb177",
+   "rozmiar": 264907,
+   "tekst": "teksty/aotmit/2023/002/SRP_cd34c3326d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/002_SRP_cd34c332_U_21_160_29052023_s_56_alergeny_wziewne_31c_prop_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 58/2023 do zlecenia 2/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/002/REK/2023%2005%2031%20BP%20Rekomendacja%20nr%2058_2023_immunoterapia_alergenowa_publikacja_314.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "b4ec1ae20f13a57b13b3c6b303b0a5f40f1be5d131408d0f07c7fbbd6671e787",
+   "rozmiar": 445955,
+   "tekst": "teksty/aotmit/2023/002/REK_b4ec1ae20f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/002_REK_b4ec1ae2_2023_2005_2031_20BP_20Rekomendacja_20nr_2058_2023_immunoterapia_alergenowa_publikacja_314.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-02-03 12:54:34",
+ "poprawiono": "2023-06-29 13:31:13",
+ "data_wplyniecia": "2023-01-13",
+ "nr": "2/2023",
+ "lp": 2,
+ "rok": 2023,
+ "produkt_lista": "Przygotowanie rekomendacji dla zakwalifikowania świadczenia opieki zdrowotnej: kompleksowej opieki specjalistycznej nad pacjentem uczulonym na alergeny wziewne, obejmującej kryteria kwalifikacji do świadczenia oraz prowadzenie podskórnej swoistej immunoterapii alergenowej, jako świadczenia gwarantowanego",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

@@ -1,0 +1,253 @@
+
+Niwolumab i relatlimab (Opdualag®) w pierwszej linii leczenia zaawansowanego czerniaka 
+ HTA Consulting 2023 (www hta pl) Strona 2 
+HTA Consulting  
+ul. Starowiślna 17/3 
+31-038 Kraków 
+Tel.: +48 (0) 12 421-88-32 
+www.hta.pl 
+ 
+Projekt zakończono:  13 kwietnia 2023 roku 
+ 
+ 
+ 
+    
+ 
+         
+ 
+         
+    
+   
+        
+    
+ 
+ 
+            
+         
+  
+ 
+           
+   
+    
+ 
+Powielanie tego dokumentu w całości, w częściach, jak również wykorzystywanie całości tekstu lub jego 
+fragmentów wymaga zgody właściciela praw majątkowych oraz podania źródła. 
+ 
+ 
+Analiza została sfinansowana i przeprowadzona na zlecenie: 
+Bristol-Myers Squibb Services Sp. z o. o. 
+Al. Armii Ludowej 26 
+00-609 Warszawa 
+ 
+   
+  
+Niwolumab i relatlimab (Opdualag®) w pierwszej linii leczenia zaawansowanego czerniaka 
+ HTA Consulting 2023 (www hta pl) Strona 3 
+Spis treści 
+1. WSTĘP ............................................................................................................................. 7 
+1.1. Cel analizy problemu decyzyjnego ........................................................................................................ 7 
+1.2. Uzasadnienie celu analizy w kontekście niezaspokojonych potrzeb medycznych ................................ 7 
+2. PROBLEM ZDROWOTNY ................................................................................................. 11 
+2.1. Definicje i klasyfikacje ...........................................................................................................................11 
+2.2. Epidemiologia .......................................................................................................................................13 
+2.2.1. Dane światowe ........................................................................................................................ 13 
+2.2.2. Dane polskie ........................................................................................................................... 17 
+2.3. Etiopatogeneza .....................................................................................................................................21 
+2.4. Rozpoznanie i ocena stopnia zaawansowania .....................................................................................23 
+2.5. Objawy i obraz kliniczny .......................................................................................................................25 
+2.6. Rokowanie i czynniki prognostyczne ....................................................................................................25 
+2.7. Obciążenie społeczno-ekonomiczne ....................................................................................................28 
+2.8. Postępowanie terapeutyczne................................................................................................................32 
+2.9. Ocena skuteczności leczenia ...............................................................................................................36 
+3. WYTYCZNE PRAKTYKI KLINICZNEJ................................................................................ 39 
+4. FINANSOWANIE TERAPII ................................................................................................ 43 
+4.1. Status refundacyjny w Polsce ...............................................................................................................43 
+4.2. Rekomendacje finansowe ....................................................................................................................48 
+5. AKTUALNA PRAKTYKA KLINICZNA ................................................................................ 49 
+5.1. Program lekowy ....................................................................................................................................49 
+     ........................................................................................................50 
+6. DEFINIOWANIE PROBLEMU DECYZYJNEGO ................................................................... 53 
+6.1. Populacja ..............................................................................................................................................53 
+6.2. Interwencja ...........................................................................................................................................53 
+6.3. Komparator ...........................................................................................................................................53 
+6.4. Punkty końcowe ...................................................................................................................................55 
+6.5. Metodyka ..............................................................................................................................................55 
+7. CHARAKTERYSTYKA INTERWENCJI ORAZ KOMPARATORÓW ....................................... 56 
+7.1. Niwolumab i relatlimab (preparat złożony) ............................................................................................56 
+7.2. Niwolumab ............................................................................................................................................59 
+7.3. Ipilimumab ............................................................................................................................................64 
+7.4. Pembrolizumab .....................................................................................................................................67 
+8. BIBLIOGRAFIA ............................................................................................................... 71 
+Niwolumab i relatlimab (Opdualag®) w pierwszej linii leczenia zaawansowanego czerniaka 
+ HTA Consulting 2023 (www hta pl) Strona 4 
+9. SPIS TABEL, RYSUNKÓW I WYKRESÓW ......................................................................... 77 
+ANEKS A. MATERIAŁY DODATKOWE ........................................................................... 79 
+A.1. Klasyfikacja TNM ..................................................................................................................................79 
+A.2. Skala ECOG .........................................................................................................................................82 
+Niwolumab i relatlimab (Opdualag®) w pierwszej linii leczenia zaawansowanego czerniaka 
+ HTA Consulting 2023 (www hta pl) Strona 5 
+Indeks skrótów 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+ASR Standaryzowany wiekiem współczynnik zachorowalności 
+(Age-standardized ratio) 
+BRAF Białko B-Raf 
+CADTH Szkocka agencja HTA 
+(Canadian Agency for Drugs and Technologies in Health) 
+ChPL Charakterystyka Produktu Leczniczego 
+CTLA-4 Antygen 4 związany z limfocytem T cytotoksycznym 
+(Cytotoxic T lymphocyte-assiociated antygen 4) 
+ICD-10 Międzynarodowa Statystyczna Klasyfikacja Chorób i Problemów Zdrowotnych 
+(International Statistical Classification of Diseases and Related Health Problems) 
+EMA Europejska Agencja Leków 
+(European Medicines Agency) 
+FDA Agencja ds. Żywności i Leków 
+(Food and Drug Agency) 
+HAS Francuska Agencja HTA 
+(Haute Autorité de Santé) 
+HTA Ocena technologii medycznych 
+(Health Technology Assessment) 
+ICD-10 Międzynarodowa Statystyczna Klasyfikacja Chorób i Problemów Zdrowotnych 
+IQWIG Niemiecka Agencja HTA 
+(Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen) 
+KRN Krajowy Rejestr Nowotworów 
+LAG-3 Gen aktywacji limfocytów 
+(Lymphocyte-activation gene 3) 
+MAPK Kinazy aktywowane mitogenami 
+(Mitogen-activated protein kinases) 
+NCCN Amerykański panel ekspertów onkologicznych 
+(National Comprehensive Cancer Network) 
+NICE Brytyjska agencja HTA 
+(National Institute for Health and Clinical Excellence) 
+Niwolumab i relatlimab (Opdualag®) w pierwszej linii leczenia zaawansowanego czerniaka 
+ HTA Consulting 2023 (www hta pl) Strona 6 
+PBAC Australijska agencja HTA 
+(Pharmaceutical Benefits Advisory Committee) 
+PD-1 Receptor programowanej śmierci komórki 1 
+(Programmed death receptor 1) 
+PD-L1 Ligand receptora programowanej śmierci komórki 1 
+(Programmed death-ligand 1) 
+PTOK Polskie Towarzystwo Onkologii Klinicznej 
+SEER Amerykański program ds. epidemiologii nowotworów 
+(Surveillance, Epidemiology, and End Results Program) 
+SMC Szkocka Agencja HTA 
+(Scottish Medicine Consortium) 
+TNM Klasyfikacja zaawansowania nowotworu 
+(Tumor-node-metastasis) 
+UV Promieniowanie ultrafioletowe 
+(Ultraviolet) 
+WHO Światowa Organizacja Zdrowia 
+(World Health Organization) 
+URPL Urząd Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych 
+ZUS Zakład Ubezpieczeń Społecznych 
+ 
+Niwolumab i relatlimab (Opdualag®) w pierwszej linii leczenia zaawansowanego czerniaka 
+ HTA Consulting 2023 (www hta pl) Strona 7 
+1. Wstęp 
+1.1. Cel analizy problemu decyzyjnego 
+Celem analizy problemu decyzyjnego było zaplanowanie procesu zmierzającego do przygotowania 
+analiz oceny technologii medycznych, które będą częścią wniosku o finansowanie niwolumabu i 
+relatlimabu (produkt leczniczy Opdualag®) stosowanych w ramach pierwszej linii leczenia u pacjentów 
+w wieku ≥12 lat z zaawansowanym, nieoperacyjnym (III) lub przerzutowym (IV) czerniakiem skóry lub 
+błon śluzowych z ekspresją PD-L1 na mniej niż jednym 1% komórek (PD-L1 <1%), spełniających 
+kryteria kwalifikacji do wnioskowanego programu lekowego. 
+W ramach analizy problemu decyzyjnego uwzględniono następujące aspekty: 
+1. opis problemu zdrowotnego, 
+2. aktualne standardy postępowania w omawianym wskazaniu (practice guidelines) w Polsce i na 
+świecie, 
+3. opcje terapeutyczne dostępne w Polsce, 
+4. aktualny status rejestracyjny i refundacyjny poszczególnych opcji terapeutycznych w Polsce,  
+5. analizę rekomendacji dotyczących finansowania wnioskowanej interwencji wydanych przez agencje 
+HTA w Polsce i na świecie, 
+6. wybór opcji terapeutycznych, z którymi należy porównać wnioskowaną interwencję analizach oceny 
+technologii medycznych wraz z uzasadnieniem. 
+1.2. Uzasadnienie celu analizy w kontekście niezaspokojonych 
+potrzeb medycznych 
+Czerniak jest szczególnym nowotworem skóry, który stanowi 5% tej grupy schorzeń, a jednocześnie 
+odpowiada za aż 80% zgonów wśród chorych na tego rodzaju nowotwory [1–3]. Ponad 90% przypadków 
+czerniaka dotyczy zmian zlokalizowanych w skórze, natomiast u około 2% pacjentów choroba rozwija 
+się w obrębie błon śluzowych [4]. W ciągu ostatnich 50 lat przyrost liczby zachorowań na czerniaka był 
+najszybszy spośród niemal wszystkich nowotworów [5]. W 2020 roku w Polsce zdiagnozowano ponad 
+3,2 tys. przypadków czerniaka i odnotowano ponad 1,4 tys. zgonów z jego powodu [6]. 
+Rokowanie pacjentów w dużej mierze zależy od stadium zaawansowania nowotworu. Wśród pacjentów 
+z wczesnym stadium, bez przerzutów, rokowanie jest bardzo dobre, a odsetki 5-letnich przeżyć wynoszą 
+ponad 99%. Sytuacja chorych pogarsza się wraz z występowaniem przerzutów i w momencie, gdy 
+występują one regionalnie, odsetki 5-letnich przeżyć wynoszą 71%, natomiast u pacjentów z 
+Niwolumab i relatlimab (Opdualag®) w pierwszej linii leczenia zaawansowanego czerniaka 
+ HTA Consulting 2023 (www hta pl) Strona 8 
+przerzutami odległymi wynoszą już tylko 32%. Bardzo źle rokują także czerniaki błony śluzowej, które 
+charakteryzują się agresywnym przebiegiem [7, 8]. 
+Rozwój immunoterapii oraz terapii celowanej doprowadził do poprawy rokowania pacjentów z 
+zaawansowanym czerniakiem. Refundowane w Polsce leczenie czerniaka w stadium nieoperacyjnym 
+(III) lub przerzutowym (IV) polega na immunoterapii inhibitorami punktów kontrolnych: 
+ przeciwciał anty-PD-1 (ang. programmed death receptor-1), które nasilają odpowiedź limfocytów 
+T poprzez zablokowanie przyłączania się ligandów PD-L1 i PD-L2 do receptora PD-1, 
+ przeciwciał anty-CTLA-4 (ang. cytotoxic T cell antigen 4), które zwiększają proporcję limfocytów 
+T efektorowych do limfocytów T regulatorowych wewnątrz guza, co powoduje śmierć komórek 
+nowotworowych [9, 10]. 
+Immunoterapię przeciwciałami anty-PD-1 stosuje się w monoterapii (niwolumab, pembrolizumab) lub w 
+połączeniu z przeciwciałami anty-CTLA-4 (niwolumab z ipilimumabem). Leki te są stosowane 
+niezależnie od poziomu ekspresji PD-L1. Ponadto dla chorych, u których potwierdzona zostaje 
+obecność mutacji BRAF V600 refundowana w Polsce jest terapia celowana z zastosowaniem 
+inhibitorów BRAF i MEK (dabrafenib + trametynib, enkorafenib + binimetynib, 
+wemurafenib + kobimetynib) [7, 11–14]. 
+Szczególną grupą pacjentów z czerniakiem, u której obecnie dostępne metody leczenia są 
+suboptymalne jest populacja chorych z poziomem ekspresji PD-L1 wynoszącym <1%, która występuje 
+u około połowy pacjentów z zaawansowanym czerniakiem [15–18]. W randomizowanych badaniach 
+klinicznych dla immunoterapii mediany przeżycia całkowitego dla chorych z ekspresją PD-L1 <1% były 
+krótsze niż w populacji z ekspresją PD-L1 ≥1%. Zastosowanie podwójnej immunoterapii tj. skojarzenia 
+niwolumabu z ipilimumabem skutkowało medianą przeżycia całkowitego wynoszącą 61,4 mies. w 
+grupie PD-L1 <1%, a w grupie PD-L1 ≥1% wartość ta nie została osiągnięta przy medianie okresu 
+obserwacji wynoszącej 57,5 mies. W przypadku monoterapii pembrolizumabem mediana przeżycia 
+całkowitego wynosiła 17,2 mies. w grupie PD-L1 <1% i 35,6 mies. w grupie PD-L1 ≥1%. Wśród 
+leczonych niwolumabem w monoterapii mediana przeżycia całkowitego wynosiła 23,5 mies. w grupie 
+PD-L1 <1%, a w grupie PD-L1 ≥1% nie została osiągnięta przy medianie okresu obserwacji wynoszącej 
+36 mies. [19, 20]. Wyniki te wskazują, że populacja pacjentów z poziomem ekspresji PD-L1 <1% co 
+prawda odpowiada na dostępne obecnie leczenie, ale rokowanie nadal ma mniej korzystne niż pacjenci 
+z większą ekspresją PD-L1.  
+Co więcej, jedyna aktualnie refundowana podwójna immunoterapia (skojarzenie niwolumabu z 
+ipilimumabem) charakteryzuje się wysoką skutecznością wśród chorych z PD-L1 <1%, potwierdzoną w 
+randomizowanych badaniach klinicznych, jednak obarczona jest gorszym profilem bezpieczeństwa w 
+porównaniu z monoimmunoterapią. Zdarzenia niepożądane uznane za związane z leczeniem stopnia 
+3–4. raportowano u 48–59% chorych leczonych terapią skojarzoną niwolumabem i ipilimumabem. Z 
+kolei wśród pacjentów otrzymujących monoterapię niwolumabem lub pembrolizumabem odsetki te 
+wynosiły odpowiednio 11% i 17–33% [19–28]. 
+Niwolumab i relatlimab (Opdualag®) w pierwszej linii leczenia zaawansowanego czerniaka 
+ HTA Consulting 2023 (www hta pl) Strona 9 
+Wśród chorych z ekspresją PD-L1 <1% skuteczność immunoterapii stosowanej w monoterapii nie jest 
+zatem optymalna, ponieważ część pacjentów nie reaguje na to leczenie, a z kolei immunoterapia 
+dwulekowa nie zawsze jest możliwa do zastosowania ze względu na jej obciążający pacjenta profil 
+bezpieczeństwa.  
+Odpowiedzią na niezaspokojone potrzeby medyczne pacjentów może być immunoterapia złożona z 
+niwolumabu i relatlimabu dostępna w formie jednego produktu (Opdualag®), która we wrześniu 
+2022 roku uzyskała rejestrację w Unii Europejskiej w leczeniu pierwszej linii u pacjentów w wieku ≥12 lat 
+z zaawansowanym nieoperacyjnym (III) lub przerzutowym (IV) czerniakiem skóry lub błon śluzowych z 
+ekspresją PD-L1 <1%. Terapia niwolumabem i relatlimabem jest już zalecana przez najnowsze, 
+opublikowane w 2023 roku, amerykańskie wytyczne praktyki klinicznej (NCCN) [11]. 
+Oba składniki leku stanowią inhibitory punktów kontrolnych, anty-PD-1 i anty-LAG3, działające na różne 
+receptory. Efektem działania obu substancji jest zwiększenie liczby limfocytów T i wydzielanie cytokin, 
+co prowadzi do zwiększenia odpowiedzi immunologicznej przeciw komórkom nowotworowym. W 
+badaniach przedklinicznych na modelach zwierzęcych wykazano, że połączenie niwolumabu i 
+relatlimabu powoduje zwiększoną aktywację limfocytów T w porównaniu z aktywnością każdego z tych 
+przeciwciał osobno. Zablokowanie receptorów LAG-3 przez relatlimab potęguje przeciwnowotworowe 
+działanie blokady PD-1 spowodowanej niwolumabem, hamując wzrost guza i sprzyjając jego regresji 
+[29–31]. 
+Wysoka skuteczność nowej terapii w populacji pacjentów z zaawansowanym czerniakiem z ekspresją 
+PD-L1 <1% została potwierdzona w obejmującym kilkuset pacjentów, randomizowanym badaniu 
+klinicznym III fazy RELATIVITY-047. Wykazano istotne statystycznie wydłużenie przeżycia wolnego od 
+progresji choroby (32-procentowa redukcja ryzyka progresji choroby), przy ponad dwukrotnie dłuższej 
+medianie PFS dla relatlimabu i niwolumabu w porównaniu z niwolumabem (6,7 mies. i 3 mies.). Na 
+leczenie zawierające relatlimab i niwolumab odpowiedziało też więcej pacjentów w porównaniu z 
+leczonymi monoterapią niwolumabem (36% vs 24%). O dobrym efekcie terapeutycznym świadczy też 
+fakt, że mimo ponad 1,5-letniego okresu obserwacji, wśród leczonych relatlimabem i niwolumabem 
+mediana przeżycia całkowitego nie została osiągnięta, podczas gdy dla pacjentów stosujących 
+niwolumab wyniosła 27 mies. [21]. 
+Terapia niwolumabem i relatlimabem cechuje się wysoką skutecznością przy akceptowalnym profilu 
+bezpieczeństwa. W porównaniu z aktualnie refundowaną w Polsce podwójną immunoterapią 
+obejmującą niwolumab i ipilimumab, odsetek pacjentów, u których wystąpiły zdarzenia niepożądane 
+uznane za związane z leczeniem stopnia 3–4. był ponad 2-krotnie niższy (21% vs 48–59%) [19, 21, 27, 
+28]. 
+Warto również podkreślić, że na produkt leczniczy Opdualag® składają się dwie substancje czynne, 
+jednak podawane są one w postaci jednego wlewu, w przeciwieństwie do terapii skojarzonej 
+niwolumabem z ipilimumabem, która wymaga dwóch osobnych wlewów. Zastosowanie jednego wlewu 
+
+

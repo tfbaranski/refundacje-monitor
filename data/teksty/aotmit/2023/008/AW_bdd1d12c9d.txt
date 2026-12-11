@@ -1,0 +1,464 @@
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Produkt leczniczy Scemblix® (asciminib)  
+w leczeniu dorosłych pacjentów z przewlekłą białaczką szpikową  
+z chromosomem Philadelphia w fazie przewlekłej,  
+leczonych wcześniej dwoma lub więcej inhibitorami kinazy 
+tyrozynowej 
+ 
+ANALIZA PROBLEMU DECYZYJNEGO (APD) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Kraków, wrzesień 2022 
+ 
+
+ 
+1 
+ 
+ 
+LISTA OSÓB ZAANGAŻOWANYCH W OPRACOWANIE ANALIZY PROBLEMU DECYZYJNEGO 
+Analizę problemu decyzyjnego opracowało 
+(nazwa firmy, dane kontaktowe) 
+ 
+Centrum HTA Sp. z o.o. 
+Os. Mozarta 1/29, 31 - 232 Kraków 
+e-mail: centrumhta@centrumhta.com 
+telefon: 0 607 345 792 
+ 
+Autorzy analizy problemu decyzyjnego 
+Imię i nazwisko 
+(inicjały) Stanowisko Wkład pracy 
+Analiza problemu decyzyjnego została 
+wykonana na zlecenie i sfinansowana przez 
+(nazwa firmy, dane kontaktowe) 
+ 
+Novartis Polska Sp. z o.o. 
+Ul. Marynarska 15 
+02-674 Warszawa 
+ 
+Konflikt interesów 
+ 
+Autorzy nie zgłosili konfliktu interesów 
+ 
+
+Spis treści 
+ 
+ 
+2 
+ 
+SPIS TREŚCI 
+ 
+INDEKS AKRONIMÓW WYKORZYSTANYCH W RAMACH ANALIZY PROBLEMU DECYZYJNEGO ............................................................... 3 
+ZDEFINIOWANIE NIEKTÓRYCH OKREŚLEŃ UŻYTYCH W ANALIZIE PROBLEMU DECYZYJNEGO NA PODSTAWIE ROZPORZĄDZENIA 
+MINISTRA ZDROWIA Z DNIA 8 STYCZNIA 2021 ROKU ...................................................................................................................... 5 
+STRESZCZENIE ............................................................................................................................................................................... 6 
+1. CEL I METODY ANALIZY PROBLEMU DECYZYJNEGO (APD) ..................................................................................................... 11 
+2. ANALIZOWANA POPULACJA - PROBLEM ZDROWOTNY W KONTEKŚCIE KLINICZNYM ............................................................... 12 
+2.1. OPIS PROBLEMU ZDROWOTNEGO ........................................................................................................................... 13 
+2.2. ETIOLOGIA I PATOGENEZA PRZEWLEKŁEJ BIAŁACZKI SZPIKOWEJ ........................................................................... 13 
+2.3. OBJAWY I ROZPOZNAWANIE PRZEWLEKŁEJ BIAŁACZKI SZPIKOWEJ......................................................................... 15 
+2.4. DIAGNOSTYKA RÓŻNICOWA, KLASYFIKACJA CHOROBY ORAZ OCENA RYZYKA.......................................................... 16 
+2.5. EPIDEMIOLOGIA PRZEWLEKŁEJ BIAŁACZKI SZPIKOWEJ ........................................................................................... 19 
+2.6. OBCIĄŻENIE SPOŁECZNE I EKONOMICZNE CHOROBĄ .............................................................................................. 22 
+2.7. AKTUALNE POSTĘPOWANIE MEDYCZNE W LECZENIU PRZEWLEKŁEJ BIAŁACZKI SZPIKOWEJ .................................... 24 
+2.8. WYTYCZNE PRAKTYKI KLINICZNEJ (ang. practice guidelines) ................................................................................... 28 
+2.9. MONITOROWANIE ODPOWIEDZI NA LECZENIE ....................................................................................................... 33 
+3. NIEZASPOKOJONE POTRZEBY PACJENTÓW Z PRZEWLEKŁĄ BIAŁACZKĄ SZPIKOWĄ ................................................................ 34 
+4. INTERWENCJA WNIOSKOWANA ............................................................................................................................................ 35 
+5. KOMPARATORY – INTERWENCJE ALTERNATYWNE STOSOWANE W ANALIZOWANYM WSKAZANIU .......................................... 40 
+6. EFEKTY ZDROWOTNE (OCENIANE PUNKTY KOŃCOWE) ......................................................................................................... 47 
+7. ANALIZA REKOMENDACJI FINANSOWYCH DLA TECHNOLOGII MEDYCZNYCH STOSOWANYCH W LECZENIU DOROSŁYCH 
+PACJENTÓW Z PRZEWLEKŁĄ BIAŁACZKĄ SZPIKOWĄ....................................................................................................................... 48 
+7.1. OCENIANA INTERWENCJA WNIOSKOWANA I KOMPARATORY W ŚWIETLE STANOWISK RADY KONSULTACYJNEJ, RADY 
+PRZEJRZYSTOŚCI PRZY AGENCJI OCENY TECHNOLOGII MEDYCZNYCH I TARYFIKACJI I/LUB REKOMENDACJI PREZESA AGENCJI 
+OCENY TECHNOLOGII MEDYCZNYCH I TARYFIKACJI ................................................................................................................... 48 
+7.2. OCENIANA INTERWENCJA WNIOSKOWANA I KOMPARATORY W ŚWIETLE REKOMENDACJI ŚWIATOWYCH AGENCJI 
+OCENY TECHNOLOGII MEDYCZNYCH .......................................................................................................................................... 51 
+8. BIBLIOGRAFIA ..................................................................................................................................................................... 58 
+9. SPIS TABEL ......................................................................................................................................................................... 66 
+10. ANEKS ................................................................................................................................................................................. 67 
+10.1. CHARAKTERYSTYKI PRODUKTÓW LECZNICZYCH ..................................................................................................... 67 
+10.2. AKTUALNIE OBOWIĄZUJĄCY PROGRAM LEKOWY B.14 „LECZENIE CHORYCH NA PRZEWLEKŁĄ BIAŁACZKĘ SZPIKOWĄ 
+(ICD 10 C92.1)” ....................................................................................................................................................................... 105 
+10.3. ANKIETA DOTYCZĄCA ZGODNOŚCI PRZEPROWADZENIA ANALIZY PROBLEMU DECYZYJNEGO Z „WYTYCZNYMI OCENY 
+TECHNOLOGII MEDYCZNYCH” .................................................................................................................................................. 112 
+Produkt leczniczy Scemblix® (asciminib) w leczeniu dorosłych pacjentów z przewlekłą białaczką szpikową z chromosomem 
+Philadelphia w fazie przewlekłej, leczonych wcześniej dwoma lub więcej inhibitorami kinazy tyrozynowej. Analiza Problemu 
+Decyzyjnego (APD).   
+ 
+3 
+ 
+INDEKS AKRONIMÓW WYKORZYSTANYCH W RAMACH ANALIZY PROBLEMU DECYZYJNEGO 
+Akronim Wyjaśnienie 
+4MR 
+ang. 4 molecular response; 
+Odpowiedź molekularna z 4-krotną logarytmiczną redukcją ilości transkryptu genu BCR-ABL1 
+IS 
+4,5MR 
+ang. 4,5 molecular response; 
+Odpowiedź molekularna z 4,5-krotną logarytmiczną redukcją ilości transkryptu genu BCR-
+ABL1 IS 
+Allo-HSCT ang. Allogeneic hematopoietic stem cell transplant; Allogeniczny przeszczep krwiotwórczych komórek macierzystych 
+ANC ang. Absolute neutrophil count; Bezwzględna liczba neutrofilów 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+AP ang. Accelerated phase; Faza akceleracji  
+AWMSG ang All Wales Medicines Strategy Group; Walijska Agencja Oceny Technologii Medycznych 
+APD Analiza Problemu Decyzyjnego 
+BP ang. Blast phase; Faza kryzy blastycznej 
+CADTH ang. Canadian Agency for Drugs and Technologies in Health; Kanadyjska Agencja Oceny Technologii Medycznych 
+CCyR ang. Complete cytogenetic response; Całkowita odpowiedź cytogenetyczna 
+ChPL Charakterystyka Produktu Leczniczego 
+CI ang. Confidence interval; Przedział ufności 
+CML ang. Chronic myeloid leukemia; Przewlekła białaczka szpikowa 
+CP ang. Chronic phase; Faza przewlekła 
+CTCAE ang. Common Terminology Criteria for Adverse Events 
+DMR ang. Deep molecular response; Głęboka odpowiedź molekularna 
+EBM ang. Evidence based medicine; Medycyna oparta na dowodach naukowych 
+EFS ang. Event-free survival; Przeżycie wolne od zdarzeń niepożądanych 
+ELN European Leukemia Net 
+ELTS ang. European Treatment and Outcome Study Long-Term Survival 
+EMA ang. European Medicines Agency; Europejska Agencja Leków 
+EMR ang. Early molecular response; Wczesna odpowiedź molekularna 
+EUTOS ang. European Treatment and Outcome Study  
+FDA ang. Food and Drug Administration; Amerykańska Agencja ds. Żywności i Leków 
+FISH ang. fluorescent in situ hybridization Fluorescencyjna hybrydyzacja in situ  
+G-Ba niem. Der Gemeinsamer Bundesausschuss; Niemiecka Agencja Oceny Technologii Medycznych 
+HAS fr. Haute Autorité de Santé; Francuska Agencja Oceny Technologii Medycznych 
+HBV ang. Hepatitis B Virus; Wirus zapalenia wątroby typu B 
+Indeks akronimów wykorzystanych w ramach analizy problemu decyzyjnego 
+ 
+ 
+ 
+ 
+4 
+ 
+Akronim Wyjaśnienie 
+HTA ang. Health Technology Assessment; Ocena technologii medycznych 
+ICD-10 ang. International Statistical Classification of Diseases and Related Health Problems; Międzynarodowa Statystyczna Klasyfikacja Chorób i Problemów Zdrowotnych ICD-10 
+JGP Jednorodne Grupy Pacjentów 
+MCyR ang. Major cytogenetic response; Większa odpowiedź cytogenetyczna 
+MMR ang. Major molecular response; Większa odpowiedź molekularna 
+NICE ang. National Institute for Health and Clinical Excellence; Brytyjski Narodowy Instytut Zdrowia i Doskonałości Klinicznej 
+NCCN ang. National Comprehensive Cancer Network 
+NCI CTCAE ang. National Cancer Institute Common Terminology Criteria for Adverse Events; Kryteria Terminologiczne dla Zdarzeń Niepożądanych wg Narodowego Instytutu Raka 
+OS ang. Overall survival; Całkowie przeżycie 
+PBAC ang. Pharmaceutical Benefits Advisory Committee; Australijski Komitet Doradztwa Korzyści Farmaceutycznych 
+PCyR ang. Partial cytogenetic response; Częściowa odpowiedź cytogenetyczna 
+PFS ang. Progression-free survival; Przeżycie wolne od progresji 
+Ph ang. Philadelphia chromosome; Chromosom Philadelphia (pl. Filadelfia) 
+PICO ang. Population, intervention, comparison, outcome; Populacja, interwencja wnioskowana, komparator, wynik zdrowotny 
+PCR ang. Polymerase Chain Reaction; Badanie metodą łańcuchowej reakcji polimerazy 
+PLT ang. Platelets; Całkowita liczba płytek krwi 
+RP Rada Przejrzystości 
+RQ-PCR ang. Real-time quantitative polymerase chain reaction; Badanie ilościowe metodą łańcuchowej reakcji polimerazy w czasie rzeczywistym  
+RT-PCR ang. Reverse transcriptase polymerase chain reaction; Łańcuchowa reakcja polimerazy poprzedzona odwrotną transkrypcją 
+SBU ang. Swedish Council on Technology Assessment in Health Care; Szwedzka Rada ds. Oceny Technologii Medycznych 
+SMC ang. Scottish Medicines Consortium; Szkocka Agencja Oceny Technologii Medycznych 
+TFS ang. Transformation-free survival; Przeżycie bez transformacji 
+TKI ang. Tyrosine Kinase Inhibitor; Inhibitory kinazy tyrozynowej 
+TTD ang. Time to Treatment Discontinuation; Czas do przerwania leczenia 
+ULN ang. Upper limit of normal; Górna granica normy 
+WHO ang. World Health Organisation; Światowa Organizacja Zdrowia 
+ 
+ 
+ 
+ 
+Produkt leczniczy Scemblix® (asciminib) w leczeniu dorosłych pacjentów z przewlekłą białaczką szpikową z chromosomem 
+Philadelphia w fazie przewlekłej, leczonych wcześniej dwoma lub więcej inhibitorami kinazy tyrozynowej. Analiza Problemu 
+Decyzyjnego (APD).  
+ 
+5 
+ 
+ZDEFINIOWANIE NIEKTÓRYCH OKREŚLEŃ UŻYTYCH W ANALIZIE PROBLEMU DECYZYJNEGO NA 
+PODSTAWIE ROZPORZĄDZENIA MINISTRA ZDROWIA Z DNIA 8 STYCZNIA 2021 ROKU 
+Pojęcie Definicja na podstawie Rozporządzenia Ministra Zdrowia z dnia 8 stycznia 2021 roku [91] 
+Porównanie 
+Przedstawienie badań, których przedmiotem jest wykazanie lub opis różnic pomiędzy technologią 
+wnioskowaną a technologią opcjonalną, a w przypadku braku takich badań – przedstawienie odrębnych 
+badań odnoszących się do technologii wnioskowanej oraz technologii opcjonalnej lub naturalnego przebiegu 
+choroby. 
+Refundowana 
+technologia 
+opcjonalna 
+Technologia opcjonalna finansowana ze środków publicznych na terytorium Rzeczypospolitej Polskiej, 
+zgodnie ze stanem faktycznym w dniu złożenia wniosku. 
+Technologia 
+Technologia medyczna w rozumieniu art. 5 pkt 42b ustawy z dnia 27 sierpnia 2004 r. o świadczeniach 
+opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2020 r. poz. 1398, z późn. zm.2) lub 
+środek spożywczy specjalnego przeznaczenia żywieniowego lub wyrób medyczny w rozumieniu art. 2 pkt 21 i 
+28 ustawy. 
+Technologia 
+opcjonalna 
+Procedura medyczna w rozumieniu art. 5 pkt. 42 ustawy z dnia 27 sierpnia 2004 roku o świadczeniach opieki 
+zdrowotnej finansowanych ze środków publicznych możliwa do zastosowania w danym stanie klinicznym, we 
+wnioskowanym wskazaniu, dostępna na terytorium Rzeczypospolitej Polskiej, zgodnie ze stanem faktycznym 
+w dniu złożenia wniosku. 
+Streszczenie  
+ 
+ 
+6 
+ 
+STRESZCZENIE 
+ 
+Cel analizy 
+Przedstawienie problemu decyzyjnego, jak również określenie zakresu i kierunków analiz: klinicznej, ekonomicznej oraz wpływu na system 
+ochrony zdrowia w odniesieniu do produktu leczniczego Scemblix® (asciminib, 20 mg i 40 mg, tabletki powlekane), stosowanego  
+w leczeniu dorosłych pacjentów z przewlekłą białaczką szpikową (ang. chronic myeloid leukemia, CML) z chromosomem Philadelphia 
+ w fazie przewlekłej (ang. chronic phase, CP), leczonych wcześniej dwoma lub więcej inhibitorami kinazy tyrozynowej (ang. tyrosine kinase 
+inhibitors, TKI).  
+ 
+Niniejszy dokument został sporządzony w celu analizy możliwości objęcia finansowaniem ze środków publicznych produktu leczniczego 
+Scemblix® (asciminib) w ramach zmodyfikowanego programu lekowego B.14 „Leczenie chorych na przewlekłą białaczkę szpikową  
+(ICD-10 C 92.1)” [53]. 
+ 
+Schemat PICO 
+Schemat PICO (ang. population, intervention, comparison, outcome; populacja, interwencja wnioskowana, komparator, wynik zdrowotny) 
+określony na potrzeby niniejszej analizy problemu decyzyjnego obejmuje: 
+(P) populację docelową (populację pacjentów w stanie klinicznym wskazanym we wniosku), którą stanowią dorośli pacjenci 
+z przewlekłą białaczką szpikową z chromosomem Philadelphia w fazie przewlekłej, leczeni wcześniej dwoma lub więcej inhibitorami kinazy 
+tyrozynowej; 
+(I) interwencję wnioskowaną, którą stanowi zastosowanie produktu leczniczego Scemblix® (asciminib), zgodnie z dawkowaniem 
+przedstawionym w Charakterystyce Produktu Leczniczego (ChPL) [93] i proponowanym, zmodyfikowanym programem lekowym B.14 
+[53]; 
+(C) komparatory, które stanowią preparaty z grupy inhibitorów kinazy tyrozynowej stosowane w trzeciej linii leczenia CML: dazatynib, 
+nilotynib, bosutynib i ponatynib;  
+(O) wyniki zdrowotne (punkty końcowe istotne klinicznie) w zakresie skuteczności klinicznej: uzyskanie większej odpowiedzi 
+molekularnej (ang. major molecular response, MMR), uzyskanie odpowiedzi molekularnej z 4,5-krotną logarytmiczną redukcją ilości 
+transkryptu genu BCR-ABL1 IS (ang. 4,5-molecular response, 4,5MR), uzyskanie odpowiedzi molekularnej z 4-krotną logarytmiczną 
+redukcją ilości transkryptu genu BCR-ABL1 IS (ang. 4-molecular response; 4MR), uzyskanie głębokiej odpowiedzi molekularnej (ang. deep 
+molecular response, DMR), uzyskanie całkowitej odpowiedzi cytogenetycznej (ang. complete cytogenetic response; CCyR), uzyskanie 
+częściowej odpowiedzi cytogenetycznej (ang. partial cytogenetic response, PCyR), uzyskanie całkowitej odpowiedzi hematologicznej (ang. 
+complete hematological response, CHR), przeżycie całkowite (ang. overall survival, OS), przeżycie wolne od progresji (ang. progression-
+free survival, PFS), przeżycie wolne od zdarzeń (ang. event-free survival, EFS), przeżycie bez transformacji (ang. transformation-free 
+survival, TFS), czas do przerwania leczenia (ang. time to treatment discontinuation, TTD), ocena jakości życia; w zakresie profilu 
+bezpieczeństwa, ocena ryzyka wystąpienia: zdarzeń/działań niepożądanych (w tym zdarzeń/działań niepożądanych ogółem, 
+poszczególnych zdarzeń/działań niepożądanych, ciężkich lub w zależności od stopnia nasilenia), rezygnacji z udziału w badaniu z powodu 
+wystąpienia zdarzeń/działań niepożądanych ogółem, zdarzeń/działań niepożądanych prowadzących do zmiany dawkowania, zgonu 
+ z powodu zdarzeń/działań niepożądanych. 
+ 
+Wnioski dotyczące aspektów kliniczno-epidemiologicznych analizy problemu decyzyjnego 
+ 
+Definicja, objawy i diagnostyka przewlekłej białaczki szpikowej 
+Przewlekła białaczka szpikowa (CML) to klonalne zaburzenie mieloproliferacyjne charakteryzujące się wzajemną translokacją między 
+długimi ramionami chromosomów 9 (ch9) i 22 (ch22), zwaną chromosomem Philadelphia (Ph), co skutkuje produkcją transkryptów mRNA 
+BCR-ABL1 i białek fuzyjnych o nieregulowanej aktywności kinazy tyrozynowej, które odgrywają kluczową rolę w patogenezie choroby [1], 
+[2], [3], [4], [5], [6]. Chromosom Philadelphia wykrywalny jest u ponad 90% pacjentów [79]. Etiologia przewlekłej białaczki szpikowej 
+nie jest znana, jest to schorzenie nabyte [14]. Choroba może wystąpić we wszystkich grupach wiekowych, jednak około 50% przypadków 
+diagnozuje się u osób w wieku > 65 lat. Średni wiek w momencie rozpoznania przewlekłej białaczki szpikowej wynosi około 64 lata [6], 
+Produkt leczniczy Scemblix® (asciminib) w leczeniu dorosłych pacjentów z przewlekłą białaczką szpikową z chromosomem 
+Philadelphia w fazie przewlekłej, leczonych wcześniej dwoma lub więcej inhibitorami kinazy tyrozynowej. Analiza Problemu 
+Decyzyjnego (APD).  
+ 
+7 
+ 
+[10]. Jedynymi udowodnionymi czynnikami ryzyka wystąpienia tej choroby są: narażenie na wysokie dawki promieniowania (takie jak 
+przeżycie wybuchu bomby atomowej lub wypadku reaktora jądrowego), podeszły wiek i płeć męska [25], [26]. 
+U 30–40% pacjentów przewlekła białaczka szpikowa jest rozpoznawana przypadkowo, najczęściej podczas rutynowych badań morfologii 
+krwi obwodowej [14]. Początkowo choroba może być asymptomatyczna [39]. Podczas prezentacji CML, najczęstsze objawy obejmują 
+niedokrwistość i splenomegalię oraz wynikające z nich zmęczenie, utratę masy ciała, złe samopoczucie, łatwe uczucie sytości i wrażenie 
+pełności lub ból w lewym górnym kwadracie jamy brzusznej [12]. 
+ 
+Podczas diagnostyki przewlekłej białaczki szpikowej wykorzystuje się badania laboratoryjne – morfologię krwi obwodowej, badania szpiku 
+kostnego, badania cytologiczne, cytogenetyczne oraz badania patomorfologiczne i molekularne. Przy rozpoznaniu CML niezbędne jest 
+wykrycie chromosomu Philadelphia za pomocą konwencjonalnej cytogenetyki lub badania genu BCR/ABL1 metodą PCR lub FISH [14].  
+Po potwierdzeniu rozpoznania choroby, kolejnym krokiem jest określenie fazy choroby w celu doboru odpowiedniego leczenia. Przewlekła 
+białaczka szpikowa to zaburzenie mieloproliferacyjne, które rozpoczyna się w fazie utajonej, zwanej fazą przewlekłą (CP). W tej fazie 
+znajduje się większość początkowo diagnozowanych pacjentów  (pacjenci z CML CP). Nieleczona przewlekła białaczka szpikowa w fazie 
+przewlekłej samoistnie przechodzi do bardziej zaawansowanej fazy akceleracji (AP), a następnie do bardzo agresywnej fazy kryzy 
+blastycznej (BP) w ciągu 3–5 lat od początku choroby; niektórzy pacjenci również zgłaszają się z AP lub BP w momencie rozpoznania [3], 
+[6], [7]. 
+ 
+Epidemiologia przewlekłej białaczki szpikowej i obciążenie chorobą 
+CML stanowi około 15% wszystkich białaczek [39], a zapadalność CML na całym świecie szacowana jest na 0,8 przypadku na 100 000 
+osób [23]. W 2019 roku na wszystkie białaczki szpikowe w Polsce zachorowało 669 mężczyzn i 571 kobiet [24]. W ramach badania  
+The European Treatment Outcome Study (EUTOS) z 2007 r. oceniano wskaźniki zapadalności na przewlekłą białaczkę szpikową w krajach 
+europejskich. Polska została podzielona na dwa regiony z ogólną populacją po około 5 milionów w każdym. Dane do rejestru zebrali 
+hematolodzy nadzorujący terapię inhibitorami kinazy tyrozynowej w centrach leczenia CML, a dodatkowo dostarczano je przez referencyjne 
+laboratoria molekularne, standaryzowane zgodnie z regulacjami European Leukemia Net, które były odpowiedzialne za molekularną 
+diagnostykę przewlekłej białaczki szpikowej w każdym regionie. Roczna zapadalność na CML w obu regionach (północnej i południowej 
+Polsce) obliczona po trzech latach zbierania danych wyniosła około 0,7 przypadku na 100 000 osób z populacji ogólnej [79]. Na całym 
+świecie w 2019 r. oszacowano chorobowość przewlekłej białaczki szpikowej na 3,2 przypadków na 100 000 osób [23]. W latach 2012-
+2016 liczba pacjentów żyjących z rozpoznaniem przewlekłej białaczki szpikowej w Polsce wynosiła od 3 207 do 3 805 pacjentów  
+w zależności od roku (dane z roku 2016 obejmują miesiące styczeń-marzec) [158]. 
+ 
+Obowiązujące w Polsce regulacje - Rozporządzenie (WE) NR 141/2000 Parlamentu Europejskiego i Rady Europy z dnia 16 grudnia 1999 r. 
+[159], załącznik nr 6 do Zarządzenia nr 15/2014/DGL Prezesa Narodowego Funduszu Zdrowia z dnia 7 kwietnia 2014 roku [161] definiują 
+choroby rzadkie jako występujące w populacji z częstością nie większą niż 5 przypadków na 10 000 osób. Biorąc pod uwagę przytoczone 
+wyżej dane epidemiologiczne, przewlekła białaczka szpikowa spełnia kryteria schorzenia rzadkiego. Rzadkie choroby mają 
+priorytetowe znaczenie w programach Unii Europejskiej dotyczących zdrowia i badań naukowych, a osoby na nie 
+chorujące powinny być uprawnione do takiej samej jakości i dostępności świadczeń jak inni pacjenci [166]. 
+ 
+Pacjenci z przewlekłą białaczką szpikową doświadczają gorszej jakości życia w porównaniu z populacją ogólną dopasowaną 
+pod względem wieku i płci, w zakresie funkcjonowania fizycznego, emocjonalnego, poznawczego, społecznego i pełnionych ról. W grupie 
+chorych na CML nasilenie zmęczenia, interferencja zmęczenia i obciążenie objawami były również znacznie większe niż w populacji ogólnej. 
+Wpływ choroby na jakość życia kobiet i młodszych pacjentów z przewlekłą białaczką szpikową był większy, w porównaniu odpowiednio  
+z mężczyznami i ze starszymi pacjentami z CML [81], [82]. 
+ 
+Przewlekła białaczka szpikowa jest odpowiedzialna za występowanie wysokich kosztów w porównaniu z pacjentami z innymi 
+nowotworami hematologicznymi i w porównaniu z kohortą ogólną (chorzy zdrowi, bez schorzeń onkologicznych) [84], [88]. W Niemczech 
+średnie roczne koszty leczenia inhibitorami kinazy tyrozynowej oszacowano na 58 230 Euro, z czego ponad 50% przypisano kosztom 
+aptecznym (60–70% z tego stanowi koszt TKI) [87]. Koszty związane z leczeniem zdarzeń niepożądanych związanych z TKI wydają się 
+Streszczenie 
+ 
+ 
+8 
+ 
+stanowić dodatkowe znaczne obciążenie finansowe dla pacjentów [85], [86]. Obciążenie kosztami znacznie wzrasta wraz  
+z kolejnymi liniami terapii. Niepowodzenia w leczeniu inhibitorami kinazy tyrozynowej drugiej linii powodowały o 27% wyższe średnie 
+koszty niż niepowodzenia pierwszej linii. W późniejszych liniach terapii leczenia przewlekłej białaczki szpikowej (trzeciej lub dalszej) koszty 
+związane z CML stanowiły u tych pacjentów około 90% całkowitych kosztów opieki zdrowotnej ze wszystkich przyczyn, a koszty medyczne 
+i koszty apteczne stanowiły po około 50% całkowitych kosztów opieki zdrowotnej [87], [89], [90]. Powyższe dane wskazują,  
+że zapewnienie skutecznego i bezpiecznego leczenia CML stanowi wysoce niezaspokojoną potrzebę, nie tylko  
+z perspektywy pacjenta, ale także z perspektywy płatnika publicznego, z uwagi na obciążenie społeczne i ekonomiczne 
+chorobą. 
+ 
+Leczenie przewlekłej białaczki szpikowej i niezaspokojone potrzeby pacjentów 
+Leczenie farmakologiczne przewlekłej białaczki szpikowej opiera się na zastosowaniu leków z grupy inhibitorów kinazy tyrozynowej. 
+Lekami aktualnie zatwierdzonymi przez FDA i EMA są imatynib, nilotynib, dazatynib, bosutynib i ponatynib. Nie ma zaleceń dla stosowania 
+konkretnego inhibitora kinazy tyrozynowej w fazie przewlekłej CML. Podczas terapii stosuje się cykliczne zmiany jednego TKI na inny [5], 
+[40], [41]. Allo-HSCT – allogeniczny przeszczep krwiotwórczych komórek macierzystych, stanowi istotne postępowanie 
+niefarmakologiczne dla pacjentów z CML w fazie przewlekłej w późniejszych liniach leczenia (u pacjentów, u których terapia więcej niż 
+dwoma inhibitorami kinazy tyrozynowej zawiodła) lub u pacjentów z mutacją T315I (wraz z terapią ponatynibem lub gdy ponatynib jest 
+przeciwwskazany) [5], [40]. 
+ 
+Pomimo dostępności kilku inhibitorów kinazy tyrozynowej, stosowanych i refundowanych w Polsce w leczeniu pacjentów 
+z CML, wciąż istnieje wiele niezaspokojonych potrzeb w tym obszarze. Nie ma wystarczających dowodów mogących pokierować 
+klinicystów w podejmowaniu decyzji o wyborze konkretnego TKI w danej linii leczenia przewlekłej białaczki szpikowej. Co więcej, wytyczne 
+dotyczące leczenia nie zawierają jednoznacznych zaleceń odnośnie wyboru konkretnego inhibitora kinazy tyrozynowej pod kątem linii 
+terapii, co powoduje, że jedyną opcją jest sekwencyjne wykorzystanie dostępnych TKI. W związku z tym niektórzy pacjenci w późniejszych 
+liniach pozostają bez tolerowanych i skutecznych opcji leczenia [5], [40], [41], [54], [55]. Wśród osób rozpoczynających leczenie 
+pierwszego rzutu imatynibem około 31% pacjentów nie spełnia kryteriów odpowiedzi po 3 miesiącach. Około 30%–50% pacjentów 
+przerywa leczenie imatynibem przed upływem 5 lat od jego rozpoczęcia, przy czym 5%–7% pacjentów przerywa leczenie z powodu 
+nietolerancji, a 15%–20% z powodu oporności [58], [56], [57], [55]. Podczas leczenia drugiej linii wskaźniki niepowodzeń wzrastają  
+i około 50%-56% pacjentów nie osiąga pełnej odpowiedzi cytogenetycznej po 2 latach terapii [59], [60], [61], [62]. W trzeciej linii 
+leczenia odsetek niepowodzeń wynosi nawet 75%–80%, a u pacjentów z niepowodzeniem terapii odsetek progresji i zgonów jest wyższy 
+[56], [63], [64]. Bezpieczeństwo odgrywa główną rolę w długoterminowej opiece nad pacjentami z CML w fazie przewlekłej. Stwierdzono 
+ze 2%–24% pacjentów przerywa terapię TKI z powodu działań niepożądanych [56], [57], [62], [63], [64], [65], [66], [67], [68], [69], 
+[70]. Zatem niezwykle istotne jest opracowywanie i udostępnianie klinicystom i pacjentom nowych leków, o wysokiej i 
+długo utrzymującej się skuteczności klinicznej i jednocześnie lepszym profilu bezpieczeństwa od stosowanych aktualnie 
+terapii. Szczególną grupę chorych stanowią osoby z wnioskowanej populacji, po niepowodzeniu leczenia co najmniej 2 
+TKI, w przypadku których możliwości terapeutyczne są ograniczone.  
+ 
+Interwencja wnioskowana - asciminib 
+Interwencję wnioskowaną stanowi zastosowanie produktu leczniczego Scemblix® (asciminib; 20 mg i 40 mg, tabletki powlekane)  
+w leczeniu dorosłych pacjentów z przewlekłą białaczką szpikową w fazie przewlekłej, u których występuje chromosom Philadelphia i którzy 
+byli wcześniej leczeni dwoma lub większą ilością leków z grupy inhibitorów kinazy tyrozynowej [93]. Asciminib jest silnym, pierwszym w 
+swojej klasie, swoistym, biodostępnym po podaniu doustnym inhibitorem BCR-ABL1, który różni się od zatwierdzonych inhibitorów kinazy 
+ABL1 tym, że nie wiąże się z miejscem wiązania adenozynotrifosforanu (ATP) kinazy. Asciminib działa jako inhibitor allosteryczny 
+i angażuje wolną kieszeń w miejscu domeny kinazy normalnie zajmowanej przez mirystoilowany N-koniec ABL1 — motyw, który służy 
+jako allosteryczny negatywny element regulatorowy tracony podczas fuzji ABL1 z BCR, dlatego jest określany mianem inhibitora STAMP 
+(ang. Specifically Targeting the ABL Myristoyl Pocket).  
+ 
+Produkt leczniczy Scemblix® (asciminib) w leczeniu dorosłych pacjentów z przewlekłą białaczką szpikową z chromosomem 
+Philadelphia w fazie przewlekłej, leczonych wcześniej dwoma lub więcej inhibitorami kinazy tyrozynowej. Analiza Problemu 
+Decyzyjnego (APD).  
+ 
+9 
+ 
+W randomizowanym badaniu klinicznym III fazy o akronimie ASCEMBL, stanowiącym podstawę do rejestracji w Unii Europejskiej 
+asciminibu we wnioskowanym wskazaniu, porównywano efekty stosowania tego leku z innym TKI – bosutynibem.  
+ 
+Wykazano, że u pacjentów z CML w fazie przewlekłej, po nieskutecznym lub nietolerowanym leczeniu dwoma lub więcej TKI, zastosowanie 
+asciminibu w porównaniu z bosutynibem wiąże się z:  
+• istotnie statystycznie wyższym prawdopodobieństwem uzyskania tzw. dużej odpowiedzi molekularnej (MMR)  
+w 24 tygodniu badania, która stanowiła pierwszorzędowy punkt końcowy; co ważne efekt ten utrzymywał się również  
+w dłuższym okresie obserwacji – w 96. tygodniu badania także wykazano istotnie statystycznie wyższe 
+prawdopodobieństwo uzyskania MMR (kluczowy drugorzędowy punkt końcowy); przewaga asciminibu nad bosutynibem  
+w zakresie MMR była widoczna we wszystkich subpopulacjach wyodrębnionych ze względu na cechy demograficzne czy 
+prognostyczne, w tym między innymi niezależnie od rasy, wieku, liczby wcześniej stosowanych terapii, przyczyn przerwania 
+wcześniejszych terapii czy obecności mutacji BCR-ABL1; 
+• blisko 2-krotnie wyższym odsetkiem pacjentów, którzy uzyskali całkowitą cytogenetyczną odpowiedź na leczenie 
+(CCyR) w 24 (40,8% vs 24,2%) i 96 tygodniu terapii (39,8% vs 16,1%; formalnie w badaniu nie badano istotności statystycznej 
+dla tych punktów końcowych); 
+• korzystniejszym profilem bezpieczeństwa i tolerancji: wskaźnik przerwania leczenia z powodu zdarzeń niepożądanych był 
+ponad czterokrotnie wyższy w przypadku bosutynibu w porównaniu z asciminibem i wyższy odsetek pacjentów wymagał 
+zmniejszenia/przerwania dawki z powodu zdarzeń niepożądanych w ramieniu z bosutynibem w porównaniu z asciminibem.  
+Pod względem wyników zgłaszanych przez pacjentów, terapia asciminibem wiązała się z redukcją obciążenia objawami oraz 
+poprawą jakości życia. Objawy, które uległy poprawie po leczeniu asciminibem, to w szczególności zmęczenie, zdenerwowanie  
+i obniżony nastrój. W przypadku pacjentów leczonych bosutynibem, u których wiele objawów nasiliło się, największy wzrost 
+zaobserwowano w przypadku nudności i biegunki [75], [76], [78], [93]. 
+ 
+Podsumowując, asciminib jest pierwszym i jedynym inhibitorem STAMP (tj. specyficznie ukierunkowanym na kieszeń 
+mirystoliową ABL; ang. Specifically Targeting the ABL Myristoyl Pocket) i jedynym TKI wykazującym lepsze wskaźniki 
+odpowiedzi na leczenie w bezpośrednim porównaniu z aktywnym komparatorem, w trzeciej lub późniejszej linii leczenia 
+CML w fazie przewlekłej. 
+Asciminib (produkt leczniczy Scemblix®) nie jest obecnie w Polsce finansowany ze środków publicznych [52]. Dnia 24 marca 2020 roku 
+Komisja Europejska przyznała asciminibowi status leku sierocego (EU/3/20/2261) w leczeniu przewlekłej białaczki szpikowej [157], 
+natomiast 25 sierpnia 2022 roku asciminib (produkt leczniczy Scemblix®) uzyskał pozwolenie na dopuszczenie do obrotu na terenie Unii 
+Europejskiej we wnioskowanym wskazaniu. 
+ 
+Wybór komparatorów dla asciminibu 
+ 
+Asciminib w świetle rekomendacji finansowych polskiej i światowych agencji HTA 
+Jak do tej pory (wrzesień 2022) brytyjska agencja The National Institute for Health and Clinical Excellence (NICE) [125], francuska agencja 
+Haute Autorité de Santé (HAS) [139] oraz kanadyjska agencja Canadian Agency for Drugs and Technologies in Health (CADTH) [120] 
+wydały pozytywne rekomendacje finansowe odnoszące się do zastosowania asciminibu (interwencji wnioskowanej) w leczeniu 
+dorosłych pacjentów z przewlekłą białaczką szpikową z chromosomem Philadelphia w fazie przewlekłej, leczonych wcześniej dwoma lub 
+
+Streszczenie 
+ 
+ 
+10 
+ 
+więcej inhibitorami kinazy tyrozynowej. Jedynie australijska agencja PBAC wydała negatywną rekomendację finansową dla asciminibu 
+stosowanym w rozpatrywanej populacji pacjentów z CML-CP [115]. 
+Pozostałe agencje, w tym polska AOTMiT, nie wydały jak dotąd rekomendacji, co wynika z niedawnego dopuszczenia produktu Scemblix® 
+do obrotu (sierpień 2022 roku) na terenie Unii Europejskiej w analizowanym wskazaniu [115], [120], [129], [147]. 
+1. Cel i metody Analizy problemu decyzyjnego (APD) 
+ 
+ 
+11 
+ 
+1. CEL I METODY ANALIZY PROBLEMU DECYZYJNEGO (APD) 
+ 
+Celem niniejszej analizy jest opis zagadnień kontekstu klinicznego zgodnie ze schematem PICO (ang. 
+population, intervention, comparison, outcome; populacja, interwencja wnioskowana, komparator, wynik 
+zdrowotny) w odniesieniu do produktu leczniczego Scemblix® (asciminib; 20 mg i 40 mg, tabletki powlekane), 
+stosowanego w leczeniu dorosłych pacjentów z przewlekłą białaczką szpikową z chromosomem Philadelphia 
+w fazie przewlekłej, leczonych wcześniej dwoma lub więcej inhibitorami kinazy tyrozynowej.  
+ 
+Niniejszy dokument został sporządzony w celu analizy możliwości objęcia finansowaniem ze środków 
+publicznych produktu leczniczego Scemblix® (asciminib) w analizowanym wskazaniu w ramach 
+proponowanego, zmodyfikowanego programu lekowego B.14 „Leczenie chorych na przewlekłą białaczkę 
+szpikową (ICD-10 C 92.1)” [53]. 
+ 
+Analiza problemu decyzyjnego (APD) ma na celu określenie zakresu i kierunków analitycznych 
+odpowiadających analizowanemu zagadnieniu. Daje to możliwość wyboru najlepiej dopasowanych 
+komparatorów (interwencji alternatywnych stosowanych w analizowanym wskazaniu) na potrzeby porównania 
+klinicznego oraz ekonomicznego względem produktu leczniczego Scemblix® w analizowanym wskazaniu, jak 
+również pozwala określić najbardziej optymalny sposób refundacji w odniesieniu do finansowania ze środków 
+publicznych produktu leczniczego Scemblix®. 
+ 
+W analizie problemu decyzyjnego zostaną uwzględnione następujące aspekty: 
+• opis zagadnień kontekstu klinicznego uwzględniający przedstawienie analizowanej populacji i problemu 
+zdrowotnego (w tym danych epidemiologicznych); 
+• przedstawienie zidentyfikowanych, aktualnych standardów postępowania klinicznego w analizowanym 
+wskazaniu (ang. practice guidelines) w Polsce i na świecie; 
+• przedstawienie charakterystyki interwencji wnioskowanej (produktu leczniczego Scemblix®); 
+• wybór opcji terapeutycznych, z którymi należy porównać interwencję wnioskowaną w ramach oceny 
+technologii medycznych, a także zestawienie danych dla komparatorów (interwencji alternatywnych 
+stosowanych w analizowanym wskazaniu); 
+• przedstawienie wyników zdrowotnych (punktów końcowych) rozpatrywanych w ramach analizy klinicznej; 
+• przedstawienie stanowisk Rady Konsultacyjnej, Rady Przejrzystości przy Agencji Oceny Technologii 
+Medycznych i Taryfikacji lub rekomendacji Prezesa Agencji Oceny Technologii Medycznych i Taryfikacji, 
+dotyczących finansowania interwencji wnioskowanej i komparatorów w analizowanym wskazaniu; 
+• przedstawienie rekomendacji finansowych wybranych światowych agencji HTA, dotyczących stosowania 
+interwencji wnioskowanej oraz komparatora w analizowanym wskazaniu. 

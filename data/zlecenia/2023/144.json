@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8283-144-2023-zlc",
+ "pola": {
+  "produkt": "ARIKAYCE liposomal, amikacini sulfas, dyspersja do nebulizacji, ampułki 590 mg",
+  "wskazanie": "mykobakterioza płuc",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.2445.2023.1.AB; 17.11.2023",
+  "dotyczy": "zbadanie zasadności wydawania zgody na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Plik raportu",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/144/RPT/144_RPT_OT.4211.30.2023_Arikayce_liposomal_02012024_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "3c114a35b99e3cc4af67441d8c1f02c85321ee8ac4da87b83385504eeacdf30d",
+   "rozmiar": 874891,
+   "tekst": "teksty/aotmit/2023/144/RPT_3c114a35b9.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/144_RPT_3c114a35_144_RPT_OT.4211.30.2023_Arikayce_liposomal_02012024_BIP.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 2/2024 do zlecenia 144/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/144/SRP/U_2_2_08012024_s_2_ARIKAYCE_import_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "d4ebb388e0a194d06ee2685cf65591d337e86917edbef257c729c87bc01ea81a",
+   "rozmiar": 268930,
+   "tekst": "teksty/aotmit/2023/144/SRP_d4ebb388e0.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/144_SRP_d4ebb388_U_2_2_08012024_s_2_ARIKAYCE_import_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 2/2024 do zlecenia 144/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/144/REK/BP%20RP%20nr%202_2024_Arikayce%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "04e8c6885efc99f425984fe97cd12e43549072d73c0c42a479945acc3967b90f",
+   "rozmiar": 420260,
+   "tekst": "teksty/aotmit/2023/144/REK_04e8c6885e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/144_REK_04e8c688_BP_20RP_20nr_202_2024_Arikayce_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-12-15 11:21:46",
+ "poprawiono": "2024-01-31 20:01:47",
+ "data_wplyniecia": "2023-11-17",
+ "nr": "144/2023",
+ "lp": 144,
+ "rok": 2023,
+ "produkt_lista": "ARIKAYCE liposomal, amikacini sulfas, dyspersja do nebulizacji, ampułki 590 mg",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

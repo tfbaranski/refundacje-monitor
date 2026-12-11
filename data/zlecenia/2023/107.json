@@ -1,0 +1,31 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8212-107-2023-zlc",
+ "pola": {
+  "produkt": "zmiana technologii medycznej w zakresie poszerzenia populacji objętej świadczeniami opieki koordynowanej dla następujących zakresów świadczeń: diabetologii, endokrynologii",
+  "podstawa": "art. 31 e ust o św.",
+  "znak": "DLG.740.61.2023.TK; 02.08.2023"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/107/RPT/107%202023%20RAPORT%20budzet%20powierzony%20diabetologia%20endokrynologia_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "27cafb50edb5001c76b0370f2b13b7142eeda8c96e6991d7688dcba8269e4ac9",
+   "rozmiar": 849682,
+   "tekst": "teksty/aotmit/2023/107/RPT_27cafb50ed.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/107_RPT_27cafb50_107_202023_20RAPORT_20budzet_20powierzony_20diabetologia_20endokrynologia_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-09-20 11:22:00",
+ "poprawiono": "2024-09-02 16:55:39",
+ "data_wplyniecia": "2023-08-02",
+ "nr": "107/2023",
+ "lp": 107,
+ "rok": 2023,
+ "produkt_lista": "zmiana technologii medycznej w zakresie poszerzenia populacji objętej świadczeniami opieki koordynowanej dla następujących zakresów świadczeń: diabetologii, endokrynologii",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

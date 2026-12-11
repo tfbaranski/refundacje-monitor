@@ -1,40 +1,40 @@
 {
  "zrodla": {
   "rp_protokoly": {
-   "ostatnia_proba": "2026-12-11T10:38:34+00:00",
-   "ok": "2026-12-11T10:38:34+00:00",
+   "ostatnia_proba": "2026-12-11T12:00:20+00:00",
+   "ok": "2026-12-11T12:00:20+00:00",
    "blad": null,
    "info": {
     "protokoly": 48
    }
   },
   "rp_plan": {
-   "ostatnia_proba": "2026-12-11T10:38:34+00:00",
-   "ok": "2026-12-11T10:38:34+00:00",
+   "ostatnia_proba": "2026-12-11T12:00:20+00:00",
+   "ok": "2026-12-11T12:00:20+00:00",
    "blad": null,
    "info": {
     "pozycje": 1523
    }
   },
   "rp_posiedzenia": {
-   "ostatnia_proba": "2026-12-11T10:38:34+00:00",
-   "ok": "2026-12-11T10:38:34+00:00",
+   "ostatnia_proba": "2026-12-11T12:00:20+00:00",
+   "ok": "2026-12-11T12:00:20+00:00",
    "blad": null,
    "info": {
     "komunikaty": 3
    }
   },
   "ke": {
-   "ostatnia_proba": "2026-12-11T10:38:34+00:00",
-   "ok": "2026-12-11T10:38:34+00:00",
+   "ostatnia_proba": "2026-12-11T12:00:20+00:00",
+   "ok": "2026-12-11T12:00:20+00:00",
    "blad": null,
    "info": {
     "dokumenty": 288
    }
   },
   "obwieszczenia": {
-   "ostatnia_proba": "2026-12-11T10:38:34+00:00",
-   "ok": "2026-12-11T10:38:34+00:00",
+   "ostatnia_proba": "2026-12-11T12:00:20+00:00",
+   "ok": "2026-12-11T12:00:20+00:00",
    "blad": null,
    "info": {
     "obwieszczenia": 20,
@@ -60,24 +60,24 @@
    }
   },
   "rpl": {
-   "ostatnia_proba": "2026-12-11T10:38:34+00:00",
-   "ok": "2026-12-11T10:38:34+00:00",
+   "ostatnia_proba": "2026-12-11T12:00:20+00:00",
+   "ok": "2026-12-11T12:00:20+00:00",
    "blad": null,
    "info": {
-    "gtin": 433,
-    "nazwy": 246
+    "gtin": 383,
+    "nazwy": 239
    }
   },
-  "aotmit_zlecenia_2024": {
-   "ostatnia_proba": "2026-12-11T10:38:34+00:00",
-   "ok": "2026-12-11T10:38:34+00:00",
+  "aotmit_zlecenia_2023": {
+   "ostatnia_proba": "2026-12-11T12:00:20+00:00",
+   "ok": "2026-12-11T12:00:20+00:00",
    "blad": null,
    "info": {
-    "zlecenia": 242,
-    "odczytane": 241
+    "zlecenia": 148,
+    "odczytane": 147
    }
   }
  },
- "ostatni_przebieg": "2026-12-11T10:38:34+00:00",
- "czas_s": 4796
+ "ostatni_przebieg": "2026-12-11T12:00:20+00:00",
+ "czas_s": 2874
 }

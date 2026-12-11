@@ -1,0 +1,33 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8159-86-2023-zlc",
+ "pola": {
+  "produkt": "Technologie stosowane w profilaktyce raka gruczołu krokowego.",
+  "wskazanie": "Rak gruczołu krokowego",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "DLG.4020.13.2022.MN; 13.02.2023",
+  "dotyczy": "Przygotowanie przeglądu doniesień naukowych"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "OT.422.0.5.2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/086/RPT/Technologie_stosowane_w_profilaktyce_raka_gruczołu_krokowego.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "86fc6f46bfaf47067369a688c33babaf379fe8719714677c99795db2d8c602fe",
+   "rozmiar": 1620633,
+   "tekst": "teksty/aotmit/2023/086/RPT_86fc6f46bf.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/086_RPT_86fc6f46_Technologie_stosowane_w_profilaktyce_raka_gruczou_krokowego.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-08-04 12:41:57",
+ "poprawiono": "2024-01-16 14:00:29",
+ "data_wplyniecia": "2023-02-13",
+ "nr": "86/2023",
+ "lp": 86,
+ "rok": 2023,
+ "produkt_lista": "Technologie stosowane w profilaktyce raka gruczołu krokowego.",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

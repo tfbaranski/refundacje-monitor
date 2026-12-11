@@ -1,0 +1,169 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8076-48-2023-zlc",
+ "pola": {
+  "produkt": "Darzalex, Daratumumabum, Roztwór do wstrzykiwań, 1800 mg (120 mg/ml), 1, fiol. 15 ml, kod GTIN: 05413868119596",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2476.2022.16.PRU; 16.05.2023",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej AOTMiT; stanowiska Rady Przejrzystości; rekomendacji Prezesa Agencji",
+  "termin_uwag": "11.08.2023r. OT.423.1.21.2023 Darzalex (daratumumab) w ramach programu lekowego: „ Leczenie chorych na szpiczaka plazmocytowego (ICD 10: C90.0)” Dr n. med. Wojciech Legieć Uwaga dotyczy podkreślenia potrzeby wprowadzenia schematu DRd w leczeniu I linii szpiczaka plazmocytowego. Ponadto, wskazano na potencjalne zmniejszenie liczby hospitalizacji oraz zmniejszenie liczby nawrotów choroby oraz związanych z tym kosztów i czasu leczenia szpiczaka, wynikające z objęciem refundacją wnioskowanej technologii. Uwaga nie wpływa na wnioskowanie z AWA. Dr n. med. Agnieszka Kowalik W uwadze wskazano na potrzebę refundacji schematu DRd w leczeniu I linii szpiczaka plazmocytowego zarówno ze strony pacjentów, jak i lekarzy. Uwaga nie wpływa na wnioskowanie z AWA. Paweł Trelski Janssen Polska sp. z o.o Uwaga 1. dotyczy dodatkowych wyjaśnień w zakresie wyboru technologii opcjonalnych. W uwadze rozszerzono argumentację dotyczącą wyboru technologii, wskazano na technologie stosowane w praktyce. Ponadto przedstawiono wyniki skuteczności technologii nieuwzględnionych wcześniej w analizie. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga 2. dotyczy refundacji bendamustyny w Polsce. W uwadze wskazano, iż schemat BP (bendamustyna + prednizon) stosowany jest w 2. i następnych liniach leczenia szpiczaka plazmocytowego. Uwaga zasadna, nie wpływa na wnioskowanie z AWA. Uwaga 3. stanowi dodatkowe wyjaśnienie dotyczące braku możliwości przeprowadzenia porównania pośredniego DRd vs VRd w zakresie minimalnej choroby resztkowej. Uwaga nie wpływa na wnioskowanie z AWA. Uwagi 4. i 5. stanowią dodatkowe wyjaśnienie dotyczące kwalifikacji do badań MAIA i SWOG S0777 pacjentów z brakiem lub obecnością istotnych schorzeń współistniejących oraz stanem sprawności wg ECOG. Uwagi nie wpływają na wnioskowanie z AWA. Uwaga 6. wskazuje na błąd edytorski w podsumowaniu skuteczności klinicznej. W uwadze słusznie zauważono, iż w akapicie dotyczącym różnic między schematami DRd oraz VRd omyłkowo podano informację o braku istotnych statystycznie różnic między porównywanymi interwencjami. Należy mieć jednak na uwadze, iż w tym samym akapicie w AWA wskazano „Porównanie pośrednie wykazało istotne statystycznie wydłużenie PFS w grupie DRd w porównaniu z VRd”. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga 7. dotyczy zmiany kategorii refundacyjnej lenalidomidu. W uwadze wskazano, iż w przeprowadzonych analizach uwzględniono dane kosztowe dla LEN zaczerpnięto z przetargów, tym samym jest to koszt zbliżony do sprawozdawanego w danych NFZ dopiero w komunikatach opublikowanych w czerwcu i lipcu 2023 r. Dodatkowo wskazano, iż obniżka ryczałtu na monitorowanie leczenia w programie B.54 miała miejsce po dacie złożenia wniosku, tym samym nie została uwzględniona w analizach. Uwaga nie wpływa na wnioskowanie z AWA. Anna Kupiecka W uwadze wskazano na oczekiwania pacjentów dotyczące objęcia refundacją schematu DRd w ramach I linii leczenia szpiczaka plazmocytowego. Podkreślono wygodną formę podania schematu DRd (tj. podanie podskórne i doustne poszczególnych leków). Uwaga nie wpływa na wnioskowanie z AWA. Łukasz Rokicki W uwadze wskazano na oczekiwania pacjentów dotyczące objęcia refundacją schematu DRd w ramach I linii leczenia szpiczaka plazmocytowego u chorych niekwalifikujących się do przeszczepienia komórek macierzy stych. Podkreślono także wygodną formę podania schematu DRd oraz jego skuteczność. Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 48/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/048/AW/048_AW_OT.423.1.21.2023_Darzalex_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "1e39a586735b2d4a3b83b517d72495faf9b8e1ed0a0c9617e285df6eb44af841",
+   "rozmiar": 5517337,
+   "tekst": "teksty/aotmit/2023/048/AW_1e39a58673.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/048_AW_1e39a586_048_AW_OT.423.1.21.2023_Darzalex_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 48/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/048/AW/048_AW_OT.423.1.21.2023_Darzalex_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "423a4b0094e90df30693e29524cacd583e788fc45f36de03f5c43934eef02750",
+   "rozmiar": 14900993,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/048_AW_423a4b00_048_AW_OT.423.1.21.2023_Darzalex_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 48/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/048/AW/048_AW_OT.423.1.21.2023_Darzalex_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "7c101cd5022daa41525884519cb2dd249ba3318014e26fc8940dad7cee9ff409",
+   "rozmiar": 6858879,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/048_AW_7c101cd5_048_AW_OT.423.1.21.2023_Darzalex_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 48/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/048/AW/048_AW_OT.423.1.21.2023_Darzalex_AWB.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "0bfddef993f8cbe5c8c3fde78996c2f6a5bf42749e85fa1285e1e1dc0e01ac2a",
+   "rozmiar": 2616453,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/048_AW_0bfddef9_048_AW_OT.423.1.21.2023_Darzalex_AWB.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 48/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/048/AW/048_AW_OT.423.1.21.2023_Darzalex_AR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "0c4bb452def8f517b0e4025af96f0b945cb73171329497a6cd919a677bdc0368",
+   "rozmiar": 590080,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/048_AW_0c4bb452_048_AW_OT.423.1.21.2023_Darzalex_AR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 48/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/048/AW/048_AW_OT.423.1.21.2023_Darzalex_Odpowiedz_minimalne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "92d91c3cf808d3042b8bc7229b1ecffb2f6de5aee3a8a9f5e0642f339620ecac",
+   "rozmiar": 1645410,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/048_AW_92d91c3c_048_AW_OT.423.1.21.2023_Darzalex_Odpowiedz_minimalne.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 48/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/048/AWA/048_AWA_OT.423.1.21.2023_Darzalex_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "24a80dac433b38f9a0cb9720f5249a42cd3380e9e17e6d2d033d425a7b3f8d2c",
+   "rozmiar": 1353042,
+   "tekst": "teksty/aotmit/2023/048/AWA_24a80dac43.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/048_AWA_24a80dac_048_AWA_OT.423.1.21.2023_Darzalex_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 48/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/048/UW/048_UW_FORM_OT.423.1.21.2023_Darzalex.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "22ae5251310fdd643e3750e036aad83ea01772aed089e5b209a73ec4cdb06591",
+   "rozmiar": 39919,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/048_UW_22ae5251_048_UW_FORM_OT.423.1.21.2023_Darzalex.docx"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "048_UW_01_Legiec.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/048/UW/048_UW_01_Legiec.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "7b2f24b601b8b25d551406c02260fc6b99453b3c8892b9bdb7335bfc1504be7d",
+   "rozmiar": 1127672,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/048_UW_7b2f24b6_048_UW_01_Legiec.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "048_UW_02_Kowalik.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/048/UW/048_UW_02_Kowalik.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "4de53a72e2a5621c1e5a1b5c26961af1e760d6afb1e83c28ebbfa115b001e892",
+   "rozmiar": 2209033,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/048_UW_4de53a72_048_UW_02_Kowalik.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "048_UW_03_Trelski.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/048/UW/048_UW_03_Trelski.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "f6389ec3db22af2cf7bf1352b15975ba88906aafdb006de204e9db1e22b999da",
+   "rozmiar": 831750,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/048_UW_f6389ec3_048_UW_03_Trelski.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "048_UW_04_Kupiecka.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/048/UW/048_UW_04_Kupiecka.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "19a1a4fd38e539fe7b6909764d626d3e4550dec466911893634cd63464796e0b",
+   "rozmiar": 351232,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/048_UW_19a1a4fd_048_UW_04_Kupiecka.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "048_UW_05_Rokicki.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/048/UW/048_UW_05_Rokicki.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "7bd329ea30f8ed2c7be2b6ec959ef9da552470180fbc9eea0c1c5751caea549d",
+   "rozmiar": 5458606,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/048_UW_7bd329ea_048_UW_05_Rokicki.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 87/2023 do zlecenia 048/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/048/SRP/U_32_225_14082023_s_87_Darzalex_daratumumab_w%20ref.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "8a029809a43e3fa4e4838e3c3c5d5dc3f087eb24a0d3e006fbdd18a8f86214f6",
+   "rozmiar": 276281,
+   "tekst": "teksty/aotmit/2023/048/SRP_8a029809a4.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/048_SRP_8a029809_U_32_225_14082023_s_87_Darzalex_daratumumab_w_20ref.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja do zlecenia 48/2022",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/048/REK/2023%2008%2016%20BP%20RP%20nr%2088_2023%20Darzalex%20publikacja_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "7111a2cbde67525b0a08d3313f39df04edf12142744c62d0a5cba7a23dc929b2",
+   "rozmiar": 407204,
+   "tekst": "teksty/aotmit/2023/048/REK_7111a2cbde.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/048_REK_7111a2cb_2023_2008_2016_20BP_20RP_20nr_2088_2023_20Darzalex_20publikacja_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Dr n. med. Wojciech Legieć",
+  "Dr n. med. Agnieszka Kowalik",
+  "Paweł Trelski Janssen Polska sp. z o.o",
+  "Anna Kupiecka",
+  "Łukasz Rokicki"
+ ],
+ "awa_tytul": "Darzalex (daratumumab) w ramach programu lekowego: „ Leczenie chorych na szpiczaka plazmocytowego (ICD 10: C90.0)”",
+ "awa_nr": "OT.423.1.21.2023",
+ "utworzono": "2023-05-29 14:14:13",
+ "poprawiono": "2023-09-18 16:16:54",
+ "data_wplyniecia": "2023-05-16",
+ "nr": "48/2023",
+ "lp": 48,
+ "rok": 2023,
+ "produkt_lista": "Darzalex, Daratumumabum, Roztwór do wstrzykiwań, 1800 mg (120 mg/ml), 1, fiol. 15 ml, kod GTIN: 05413868119596",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

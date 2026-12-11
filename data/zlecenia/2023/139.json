@@ -1,0 +1,139 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8273-139-2023-zlc",
+ "pola": {
+  "produkt": "Evenity, Romosozumabum, Roztwór do wstrzykiwań w ampułko-strzykawce, 90 mg/ml, 2 amp.-strzyk. 1,17 ml, GTIN: 05413787222025",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.591.2023.17.ELA; 11.11.2023",
+  "dotyczy": "przygotowanie analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji.",
+  "termin_uwag": "26.01.2024 r. OT.423.1.43.2023 Wniosek o objęcie refundacją produktu leczniczego Evenity (Romosozumabum) w ramach programu lekowego: „Leczenie pacjentek z ciężką postacią osteoporozy pomenopauzalnej (ICD-10: M80.0)” 1. Prof. dr hab. n. med. Tomasz Blicharski Uniwersytet Medyczny w Lublinie Uwaga ogólna W uwadze podkreślono korzyści z wprowadzenia do refundacji romosozumabu. Uwaga nie wpływa na wnioskowanie z AWA. 2. Ewelina Rogowska Amgen Biotechnologia sp. z o.o. Rozdz. 4.4.1 - dotyczy przyjęcia w AKL porównania z alendronianem jako reprezentantem grupy doustnych bisfosfonianów. Wnioskodawca podtrzymał swoje założenie o zbliżonej skuteczności alendronianu i ryzedronianu przyjęte w złożonych analizach. Analitycy Agencji zwracają uwagę, iż to, że ALN jest najczęściej stosowanym bisfosfonianem doustnym oraz że nie jest dostępne bezpośrednie porównanie romosozumabu z ryzedronianem, nie powinno stanowić argumentów za nie przedstawianiem porównania z ryzedronianem. Uwaga nie wpływa na wnioskowanie z AWA. Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych (niewpłynięcie do Agencji oryginału w wymaganym terminie)."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 139/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/139/AW/139_AW_Evenity_OT.423.1.43.2023_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "61aad21296ee8bd9c5d00fb63a40ca5f3ee11d2463164aac5ba307a32c6649b7",
+   "rozmiar": 9110952,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/139_AW_61aad212_139_AW_Evenity_OT.423.1.43.2023_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 139/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/139/AW/139_AW_Evenity_OT.423.1.43.2023_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "e45b79c8b98f3967ca851bfcc592b12fd0b4cf213d9dba6433c7e6d01330e75d",
+   "rozmiar": 14754606,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/139_AW_e45b79c8_139_AW_Evenity_OT.423.1.43.2023_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 139/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/139/AW/139_AW_Evenity_OT.423.1.43.2023_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "f6a93452be7437f65680296d2bbdeb40e1b67aa2b01527684af76f00ed321917",
+   "rozmiar": 12545642,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/139_AW_f6a93452_139_AW_Evenity_OT.423.1.43.2023_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 139/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/139/AW/139_AW_Evenity_OT.423.1.43.2023_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "18509a44052fe2207104e781fde143fe0841e77bd8cffb9e76e511e1a2400f25",
+   "rozmiar": 9912764,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/139_AW_18509a44_139_AW_Evenity_OT.423.1.43.2023_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 139/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/139/AW/139_AW_Evenity_OT.423.1.43.2023_AR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "127b9c14263b255eb2df6b0a726d8d9efe50ce351c058dbdb5a6fc6d73664075",
+   "rozmiar": 1776630,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/139_AW_127b9c14_139_AW_Evenity_OT.423.1.43.2023_AR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 139/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/139/AW/139_AW_Evenity_OT.423.1.43.2023_odp_wym_min.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "8d36ec659493939343c6ba6ea4009c6b7dc63838b65929746a7d46ab6c194c77",
+   "rozmiar": 6191281,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/139_AW_8d36ec65_139_AW_Evenity_OT.423.1.43.2023_odp_wym_min.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 139/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/139/AWA/139_AWA_OT.423.1.43.2023_Evenity_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "e9398cb8c89a66866e2e9dfaac91896cab26579a3b2a9bfe1399a6de4dcc2128",
+   "rozmiar": 1594503,
+   "tekst": "teksty/aotmit/2023/139/AWA_e9398cb8c8.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/139_AWA_e9398cb8_139_AWA_OT.423.1.43.2023_Evenity_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 139/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/139/UW/139_UW_OT.423.1.43.2023_Evenity.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "506ff29d31ab23c449d1637f65be7907fdad3fc70a4f718e3d7f9e6ad134ca52",
+   "rozmiar": 50867,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/139_UW_506ff29d_139_UW_OT.423.1.43.2023_Evenity.docx"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "139_UW_01_Blicharski_zaczernione.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/139/UW/139_UW_01_Blicharski_zaczernione.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "eaeff13088ad68696027d433e6bf3fc9b89a0d8419cd0edc5fc5e6f78ef7d79d",
+   "rozmiar": 2414871,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/139_UW_eaeff130_139_UW_01_Blicharski_zaczernione.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "139_UW_02_Rogowska_Amgen_zaczernione.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/139/UW/139_UW_02_Rogowska_Amgen_zaczernione.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "a6434978d2534d9c18a6fe3c7407ed702cad2bb6210fef68d0d228c120e0d709",
+   "rozmiar": 610599,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/139_UW_a6434978_139_UW_02_Rogowska_Amgen_zaczernione.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 9/2024 do zlecenia 139/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/139/SRP/U_401_5_17_29012024_s_9_Evenity_w%20ref.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "b0fcf61d7caea7e2689f2331667710f49150d60be3b9064281165f84f15983ea",
+   "rozmiar": 325192,
+   "tekst": "teksty/aotmit/2023/139/SRP_b0fcf61d7c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/139_SRP_b0fcf61d_U_401_5_17_29012024_s_9_Evenity_w_20ref.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 9/2024 do zlecenia MZ nr 139/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/139/REK/2024%2001%2030%20BP%20RP%209_2024%20Evenity%20publikacja%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "419e47627a4f3f8f8c5934b0b472f6c3e83c5858bfcf87bff9675eaa1f23bce0",
+   "rozmiar": 337907,
+   "tekst": "teksty/aotmit/2023/139/REK_419e47627a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/139_REK_419e4762_2024_2001_2030_20BP_20RP_209_2024_20Evenity_20publikacja_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Lp.",
+  "1.",
+  "2."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Evenity (Romosozumabum) w ramach programu lekowego: „Leczenie pacjentek z ciężką postacią osteoporozy pomenopauzalnej (ICD-10: M80.0)”",
+ "awa_nr": "OT.423.1.43.2023",
+ "utworzono": "2023-12-14 10:08:44",
+ "poprawiono": "2024-02-06 18:01:36",
+ "data_wplyniecia": "2023-11-11",
+ "nr": "139/2023",
+ "lp": 139,
+ "rok": 2023,
+ "produkt_lista": "Evenity, Romosozumabum, Roztwór do wstrzykiwań w ampułko-strzykawce, 90 mg/ml, 2 amp.-strzyk. 1,17 ml, GTIN: 05413787222025",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

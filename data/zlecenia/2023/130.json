@@ -1,0 +1,129 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8254-130-2023-zlc",
+ "pola": {
+  "produkt": "Cosentyx, Secukinumabum, Roztwór do wstrzykiwań, 150 mg/ml, 2, amp. - strzyk. 1 ml; 2 wstrzykiwacze 1 ml, GTIN: 05909991203832; Cosentyx, Secukinumabum, Roztwór do wstrzykiwań, 300 mg, 1, wstrzykiwacz, GTIN: 07613421040130",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1061.2023.11.RBO PLR.4500.1063.2023.10.RBO; 20.10.2023",
+  "dotyczy": "przygotowanie analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "03.01.2024r. OT.423.1.41.2023 Wniosek o objęcie refundacją leku Cosentyx (sekukinumab) w ramach programu lekowego: „Leczenie chorych z ropnym zapaleniem apokrynowych gruczołów potowych (HS) (ICD-10: L73.2)” 1. Małgorzata Szafaryn Rozdział 3.1.2.1; Tabela 3. str. 13 Uwaga zasadna, dotyczy omyłki pisarskiej. Błąd występuje przy wartości liczbowej, natomiast prawidłowa wartość to ta napisała słownie. Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 130/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/130/AW/130_AW_OT.423.1.41.2023_Cosentyx_HS_APD_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "cedd71f1677a3aa7a1bf2c73ab0555155b35b97abaa61ee46fe473b1f059dd41",
+   "rozmiar": 9545284,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/130_AW_cedd71f1_130_AW_OT.423.1.41.2023_Cosentyx_HS_APD_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 130/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/130/AW/130_AW_OT.423.1.41.2023_Cosentyx_HS_AKL_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "da3f8df721d44f449797a56e0aa3ad20f81b94ad8968ba2fd5c485a623e7e101",
+   "rozmiar": 14598698,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/130_AW_da3f8df7_130_AW_OT.423.1.41.2023_Cosentyx_HS_AKL_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 130/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/130/AW/130_AW_OT.423.1.41.2023_Cosentyx_HS_AE_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "4cd3d9221c93ddee32a073570dd8311565d415223e502f69a76be2cb42b59f14",
+   "rozmiar": 5412578,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/130_AW_4cd3d922_130_AW_OT.423.1.41.2023_Cosentyx_HS_AE_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 130/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/130/AW/130_AW_OT.423.1.41.2023_Cosentyx_HS_BIA_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "8132e4d30cfb564d70402377799539f0f98a98fb8fa473834f77f92e244c6ed2",
+   "rozmiar": 5551470,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/130_AW_8132e4d3_130_AW_OT.423.1.41.2023_Cosentyx_HS_BIA_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 130/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/130/AW/130_AW_OT.423.1.41.2023_Cosentyx_HS_AR_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "0833ebedbc3f7de3781eab4b18a1255435ca5dd9b49a5c51982ec231c27492db",
+   "rozmiar": 4739524,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/130_AW_0833ebed_130_AW_OT.423.1.41.2023_Cosentyx_HS_AR_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 130/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/130/AW/130_AW_OT.423.1.41.2023_Cosentyx_HS_Uzupełnienia_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "d1c17dee77d6411c336110a748566edabd740605f737886dae00dbe72ad260aa",
+   "rozmiar": 11791475,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/130_AW_d1c17dee_130_AW_OT.423.1.41.2023_Cosentyx_HS_Uzupenienia_REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 130/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/130/AWA/130_AWA_OT.423.1.41.2023_Cosentyx_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "647ea06c527d2b17cdcc6659dc8cf37ee89719c57b96ce5c1cfe2523dcc0ad64",
+   "rozmiar": 1998072,
+   "tekst": "teksty/aotmit/2023/130/AWA_647ea06c52.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/130_AWA_647ea06c_130_AWA_OT.423.1.41.2023_Cosentyx_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 130/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/130/UW/130_UW_FORM_OT.423.1.41.2023_Cosentyx.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "106ae2ccd5231119f4fc9eb980ee9156deda851b19cb06121cdba29b3353a2f5",
+   "rozmiar": 50061,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/130_UW_106ae2cc_130_UW_FORM_OT.423.1.41.2023_Cosentyx.docx"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "130_UW_01_Szafaryn.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/130/UW/130_UW_01_Szafaryn.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "ff331616d765abe5c7b41c71b85283600f1cce3f6f983841af246c6864080eab",
+   "rozmiar": 2785621,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/130_UW_ff331616_130_UW_01_Szafaryn.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 1/2024 do zlecenia 130/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/130/SRP/U_2_1_08012024_s_1_Cosentyx_w_ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "887e8251e4d833afbb7a4fd9046194791db33d67ccc557fea635c58c6594eab9",
+   "rozmiar": 363728,
+   "tekst": "teksty/aotmit/2023/130/SRP_887e8251e4.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/130_SRP_887e8251_U_2_1_08012024_s_1_Cosentyx_w_ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 1/2024 do zlecenia 130/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/130/REK/2024%2001%2009%20BP%20RP%201_2024%20Cosentyx%20publikacja%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "1f85c2568252eb01329c1d67f0356a887c541b6a268edf3acc3d88b341da68c3",
+   "rozmiar": 323982,
+   "tekst": "teksty/aotmit/2023/130/REK_1f85c25682.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/130_REK_1f85c256_2024_2001_2009_20BP_20RP_201_2024_20Cosentyx_20publikacja_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Lp.",
+  "1."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Cosentyx (sekukinumab) w ramach programu lekowego: „Leczenie chorych z ropnym zapaleniem apokrynowych gruczołów potowych (HS) (ICD-10: L73.2)”",
+ "awa_nr": "OT.423.1.41.2023",
+ "utworzono": "2023-11-08 12:22:58",
+ "poprawiono": "2024-01-15 17:48:07",
+ "data_wplyniecia": "2023-10-20",
+ "nr": "130/2023",
+ "lp": 130,
+ "rok": 2023,
+ "produkt_lista": "Cosentyx, Secukinumabum, Roztwór do wstrzykiwań, 150 mg/ml, 2, amp. - strzyk. 1 ml; 2 wstrzykiwacze 1 ml, GTIN: 05909991203832; Cosentyx, Secukinumabum, Roztwór do wstrzykiwań, 300 mg, 1, wstrzykiwacz, GTIN: 07613421040130",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

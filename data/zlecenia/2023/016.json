@@ -1,0 +1,94 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8027-16-2023-zlc",
+ "pola": {
+  "produkt": "Influvac Tetra, Vaccinum influenzae inactivatum ex corticis antigeniis praeparatum Szczepionka przeciw grypie (antygen powierzchniowy), inaktywowana, Zawiesina do wstrzykiwań w ampułko-strzykawce, -, 1, amp.-strzyk. 0,5 ml z igłą, GTIN: 05909991347352",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku refundacyjnego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.421.2023.2.RBO; 15.03.2023",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej AOTMiT; stanowiska Rady Przejrzystości; rekomendacji Prezesa Agencji",
+  "termin_uwag": "21.04.2023r. OT.423.0.7.2023 Wniosek o objęcie refundacją leku Influvac Tetra szczepionka przeciw grypie, w całym zakresie zarejestrowanych wskazań i przeznaczeń 1. Viatris Healthcare Limited – Krzysztof Neumann"
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 16/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/016/AW/16_AW_OT.423.0.7.2023_APD_AKL_Influvac_Tetra.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "ba1089c79cba7009692997913b5a9eed5bd39d6635b8e970b699b060f2b1130b",
+   "rozmiar": 2778377,
+   "tekst": "teksty/aotmit/2023/016/AW_ba1089c79c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/016_AW_ba1089c7_16_AW_OT.423.0.7.2023_APD_AKL_Influvac_Tetra.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 16/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/016/AW/16_AW_OT.423.0.7.2023_AE_BIA_AR_Influvac_Tetra.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "9319d2b07b1eebdb53c201ece51ed9446c9aa0999fc0e0efd8db79b44a4f43f1",
+   "rozmiar": 1734653,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/016_AW_9319d2b0_16_AW_OT.423.0.7.2023_AE_BIA_AR_Influvac_Tetra.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 16/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/016/AWA/16_AWA_OT.423.0.7.2023_Influvac_Tetra_14.04.2023_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "daf06dfe40307f1cf4b92aaeeb9979d39c10a278fca6c51cdf312b08b79db20d",
+   "rozmiar": 2776703,
+   "tekst": "teksty/aotmit/2023/016/AWA_daf06dfe40.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/016_AWA_daf06dfe_16_AWA_OT.423.0.7.2023_Influvac_Tetra_14.04.2023_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 16/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/016/UW/16_UW_FORM_OT.423.0.7.2023_Influvac_Tetra.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "6a98f49ad00d0704a82236dab4165546b688dee0d6ea105772d518a06d3fbd84",
+   "rozmiar": 39777,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/016_UW_6a98f49a_16_UW_FORM_OT.423.0.7.2023_Influvac_Tetra.docx"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "016_UW_01_K.Neumann.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/016/UW/016_UW_01_K.Neumann.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "acf5f77c222acfb354308aa2b1472584e33442f14cca472f136ecad3d726cfa8",
+   "rozmiar": 874365,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/016_UW_acf5f77c_016_UW_01_K.Neumann.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 48/2023 do zlecenia 016/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/016/SRP/U_17_119_24042023_s_48_Influvac%20Tetra_szczepionka_grypa_w.ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "5709cdf9a628cb2e20deaa94a180b5ac75987ab47d6077ea8f3acec44431fb24",
+   "rozmiar": 386030,
+   "tekst": "teksty/aotmit/2023/016/SRP_5709cdf9a6.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/016_SRP_5709cdf9_U_17_119_24042023_s_48_Influvac_20Tetra_szczepionka_grypa_w.ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 48/2023 do zlecenia 16/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/016/REK/2023%2005%2004%20BP%20Rekomendacja%20nr%2048_2023_Influvac%20Tetra_publikacja_egz%20do%20podpisu%20RTM_1799_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "5ee89e8ffe45e683fcbfc2f0fd12eaed45cbe204371108426a3405df078418d7",
+   "rozmiar": 424716,
+   "tekst": "teksty/aotmit/2023/016/REK_5ee89e8ffe.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/016_REK_5ee89e8f_2023_2005_2004_20BP_20Rekomendacja_20nr_2048_2023_Influvac_20Tetra_publikacja_egz_20do_20podpisu_20RTM_1799_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Lp.",
+  "1."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Influvac Tetra szczepionka przeciw grypie, w całym zakresie zarejestrowanych wskazań i przeznaczeń",
+ "awa_nr": "OT.423.0.7.2023",
+ "utworzono": "2023-03-30 12:23:32",
+ "poprawiono": "2023-05-05 16:23:49",
+ "data_wplyniecia": "2023-03-15",
+ "nr": "16/2023",
+ "lp": 16,
+ "rok": 2023,
+ "produkt_lista": "Influvac Tetra, Vaccinum influenzae inactivatum ex corticis antigeniis praeparatum Szczepionka przeciw grypie (antygen powierzchniowy), inaktywowana, Zawiesina do wstrzykiwań w ampułko-strzykawce, -, 1, amp.-strzyk. 0,5 ml z igłą, GTIN: 05909991347352",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

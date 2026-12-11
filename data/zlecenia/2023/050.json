@@ -1,0 +1,180 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8080-50-2023-zlc",
+ "pola": {
+  "produkt": "Respreeza, Inhibitor alfa-1 proteinazy, ludzki, Proszek i rozpuszczalnik do sporządzania roztworu do infuzji, 1000 mg, 1, fiol. proszku 1 fiol. rozp. zestaw do transferu,Respreeza, Human alpha1-proteinase inhibitor, Proszek i rozpuszczalnik do sporządzania roztworu do infuzji, 4000 mg, 1, fiol. proszku 1 fiol. rozp. zestaw do transferu,Respreeza, Human alpha1-proteinase inhibitor, Proszek i rozpuszczalnik do sporządzania roztworu do infuzji, 5000 mg, 1, fiol. proszku 1 fiol. rozp. zestaw do transferu, GTIN: 05909991439804",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.3977.2021.21.WMO; PLR.4500.3978.2021.20.WMO; PLR.4500.3979.2021.19.WMO; 16.05.2023",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej AOTMiT; stanowiska Rady Przejrzystości; rekomendacji Prezesa Agencji",
+  "termin_uwag": "4.08.2023r. BIP – 50/2023, analiza OT.423.1.22.2023 Wniosek o objęcie refundacją leku Respreeza (ludzki inhibitor alfa1 proteinazy) we wskazaniu: „Leczenie chorych z ciężkim niedoborem alfa1 antytrypsyny i rozedmą płuc (ICD10: J44.8 i E88.0)” 1. Ewa Barczyk Ogólna uwaga dotycząca dostępności terapii. Uwaga nie wpływa na wnioskowanie z AWA. 2. Anna Marszałek Ogólna uwaga dotycząca dostępności terapii. Uwaga nie wpływa na wnioskowanie z AWA. 3. Elżbieta Pałka Ogólna uwaga dotycząca dostępności terapii. Uwaga nie wpływa na wnioskowanie z AWA. 4. Małgorzata Reinfuss Ogólna uwaga dotycząca dostępności terapii. Uwaga nie wpływa na wnioskowanie z AWA. 5. Maria Mikrut Ogólna uwaga dotycząca dostępności terapii. Uwaga nie wpływa na wnioskowanie z AWA. 6. Marek Skotnicki Uwaga 1 (dot. Rozdział 5.3. str. 76) Uwaga do komentarza Agencji nt. niespójnego wskazania populacji. Wnioskodawca wskazał rozdział, gdzie przedstawiono szczegółowo populację docelową. Uwaga nie wpływa na zmianę wnioskowania z AWA. Uwaga 2 (dot. Rozdział 5.3. str. 76) Uwaga dotyczy charakterystyki ocenianej interwencji. Wnioskodawca potwierdził, że interwencją ocenianą w analizie ekonomicznej stanowiło dodanie produktu Respreeza do aktualnego standardu leczenia choroby płuc (BSC), a zatem strategia Respreeza + BSC. Uwaga nie wpływa na zmianę wnioskowania z AWA. Uwaga 3 (dot. Rozdział 6.3.1. str. 89) Uwaga dotyczy ograniczenia analizy wpływu na budżet wskazanego przez Agencję. Wnioskodawca wyjaśnia przyjęte założenia dotyczące kosztu przeszczepienia płuc. Uwaga nie wpływa na zmianę wnioskowania z AWA. Uwaga 4 (dot. Rozdział 5.3.1 str. 77) Uwaga stanowi komentarz wyjaśniający ograniczenia analizy ekonomicznej. Uwaga nie wpływa na zmianę wnioskowania z AWA. Uwaga 5 (dot. Rozdział 5.3.1. str. 77) Uwaga dotyczy komentarza Agencji nt. braku możliwości modelowania wyników u pacjentów powyżęj 45 r.ż. Wg wnioskodawcy, pacjenci dożywający 50 lat stanowią znikomy odsetek (0,4% w ramieniu Respreeza+BSC i 0,2% w ramieniu BSC w analizie podstawowej), stąd brak modelowania dalszych cykli leczenia nie ma praktycznie wpływu na wyniki analizy dla chorych w średnim wieku niższym od przyjętego w analizie podstawowej. Uwaga nie wpływa na zmianę wnioskowania z AWA. Uwaga 6 (dot. Rozdział 4.1.1 str. 20, Rozdział 12 str. 105) Uwaga do komentarza Agencji dotyczącego braku w kryteriach PICO metody fenotypowania jako jednej z metod diagnozy niedoboru AAT. Agencja zwraca uwagę, że, aby uniknąć ewentualnych nieporozumień, należy stosować"
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 50/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/050/AW/50_AW_OT.423.1.22.2023_Respreeza_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "2f4b9d3131ef9dc8be99af9dec882181bb3680cb83f461b4a99edd09fcaf74fa",
+   "rozmiar": 2254005,
+   "tekst": "teksty/aotmit/2023/050/AW_2f4b9d3131.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/050_AW_2f4b9d31_50_AW_OT.423.1.22.2023_Respreeza_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 50/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/050/AW/50_AW_OT.423.1.22.2023_Respreeza_AK.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "2d73c913960ef1d5c3fc937ba33cc9632036f0907871e93a449acf7017a37a43",
+   "rozmiar": 4992396,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/050_AW_2d73c913_50_AW_OT.423.1.22.2023_Respreeza_AK.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 50/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/050/AW/50_AW_OT.423.1.22.2023_Respreeza_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "5dc0c4cfb89d622e54686c80e386707de4e6156077d84f923d2322e601609f35",
+   "rozmiar": 2860040,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/050_AW_5dc0c4cf_50_AW_OT.423.1.22.2023_Respreeza_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 50/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/050/AW/50_AW_OT.423.1.22.2023_Respreeza_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "d9baab78589397877c302e45dd1bd681ca7cb7b981236f072e96a77bc1e52ea9",
+   "rozmiar": 1829517,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/050_AW_d9baab78_50_AW_OT.423.1.22.2023_Respreeza_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 50/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/050/AW/50_AW_OT.423.1.22.2023_Respreeza_AR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "6a247d546605f0f3c236fe0afdcdf859a126af01a2b30b0d82fd4f7acafee937",
+   "rozmiar": 404486,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/050_AW_6a247d54_50_AW_OT.423.1.22.2023_Respreeza_AR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 50/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/050/AW/50_AW_OT.423.1.22.2023_Respreeza_UZUP_ZAL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "c76659ce75bca346d63dc91449b89076bb29094eb247cb23b9e887bc6175a01a",
+   "rozmiar": 972303,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/050_AW_c76659ce_50_AW_OT.423.1.22.2023_Respreeza_UZUP_ZAL.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 50/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/050/AWA/50_AWA_OT.423.1.22.2023_Respreeza_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "5e8bd22975a8d0a629e7c6d279972156a23a4175cd5ef08b9ba6be58309b3200",
+   "rozmiar": 1983756,
+   "tekst": "teksty/aotmit/2023/050/AWA_5e8bd22975.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/050_AWA_5e8bd229_50_AWA_OT.423.1.22.2023_Respreeza_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 50/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/050/UW/50_UW_FORM_OT.423.1.22.2023_Respreeza.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "cec0566d5184cd90976db86fe1b037a1c5073fdcc22718a1941584564ba96e1f",
+   "rozmiar": 46914,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/050_UW_cec0566d_50_UW_FORM_OT.423.1.22.2023_Respreeza.docx"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "50_UW_01_Barczyk.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/050/UW/50_UW_01_Barczyk.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "55e06a2268694f3455ec262d698f4f583e1a86619bf7ced00342678bfc207f3f",
+   "rozmiar": 518372,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/050_UW_55e06a22_50_UW_01_Barczyk.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "50_UW_02_Marszalek.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/050/UW/50_UW_02_Marszalek.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "67d8c4fbb089151f8641f0c82fb53133af69dac22f7a94ef18bca56c4c4cbce5",
+   "rozmiar": 3039331,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/050_UW_67d8c4fb_50_UW_02_Marszalek.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "50_UW_03_Palka.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/050/UW/50_UW_03_Palka.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "eaddccf823c0ce64786206963162fed1296a4e0b5e8eb71ff8f617e772c782f0",
+   "rozmiar": 348263,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/050_UW_eaddccf8_50_UW_03_Palka.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "50_UW_04_Reinfuss.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/050/UW/50_UW_04_Reinfuss.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "453be20da8f8dc79e7cb8e5615362567bad7ec1baf1a3aa9ee4b1bf3e24f5379",
+   "rozmiar": 18429353,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/050_UW_453be20d_50_UW_04_Reinfuss.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "50_UW_05_Mikrut.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/050/UW/50_UW_05_Mikrut.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "c6e7c77e00560760ea0eca8abc74bdf06e0d82ea8198c0853e94fd23dbf17c04",
+   "rozmiar": 20423873,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/050_UW_c6e7c77e_50_UW_05_Mikrut.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "50_UW_06_Skotnicki.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/050/UW/50_UW_06_Skotnicki.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "b15e22bbe8ff4bb4284f1df41dc9b2197d6fd48eca4a2c728ca6f0f9a7eb2a5c",
+   "rozmiar": 307210,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/050_UW_b15e22bb_50_UW_06_Skotnicki.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 86/2023 do zlecenia 50/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/050/SRP/U_31_218_07082023_s_86_Respreeza_ludzki_inhibitor_alfa1-protein_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "87d715eaaffe1375ab0bc29107a7bdea43da84261023b12fc35b722941511caf",
+   "rozmiar": 282305,
+   "tekst": "teksty/aotmit/2023/050/SRP_87d715eaaf.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/050_SRP_87d715ea_U_31_218_07082023_s_86_Respreeza_ludzki_inhibitor_alfa1-protein_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja do zlecenia 50/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/050/REK/2023%2008%2008%20BP%20Rekomendacja%20nr%2087_2023_Respreeza_egz%20do%20publikacji_3429_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "8870cb5cf1951251cc249cf68dad771b1019bf746e35651adeb38f81b09b4570",
+   "rozmiar": 447003,
+   "tekst": "teksty/aotmit/2023/050/REK_8870cb5cf1.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/050_REK_8870cb5c_2023_2008_2008_20BP_20Rekomendacja_20nr_2087_2023_Respreeza_egz_20do_20publikacji_3429_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Lp.",
+  "1.",
+  "2.",
+  "3.",
+  "4.",
+  "5.",
+  "6."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Respreeza (ludzki inhibitor alfa1 proteinazy) we wskazaniu: „Leczenie chorych z ciężkim niedoborem alfa1 antytrypsyny i rozedmą płuc (ICD10: J44.8 i E88.0)”",
+ "awa_nr": "BIP – 50/2023, analiza OT.423.1.22.2023",
+ "utworzono": "2023-05-29 14:53:32",
+ "poprawiono": "2024-01-16 17:01:16",
+ "data_wplyniecia": "2023-05-16",
+ "nr": "50/2023",
+ "lp": 50,
+ "rok": 2023,
+ "produkt_lista": "Respreeza, Inhibitor alfa-1 proteinazy, ludzki, Proszek i rozpuszczalnik do sporządzania roztworu do infuzji, 1000 mg, 1, fiol. proszku 1 fiol. rozp. zestaw do transferu,Respreeza, Human alpha1-proteinase inhibitor, Proszek i rozpuszczalnik do sporządzania roztworu do infuzji, 4000 mg, 1, fiol. proszku 1 fiol. rozp. zestaw do transferu,Respreeza, Human alpha1-proteinase inhibitor, Proszek i rozpuszczalnik do sporządzania roztworu do infuzji, 5000 mg, 1, fiol. proszku 1 fiol. rozp. zestaw do transferu, GTIN: 05909991439804",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

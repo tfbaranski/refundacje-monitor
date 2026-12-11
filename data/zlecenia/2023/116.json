@@ -1,0 +1,118 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8226-116-2023-zlc",
+ "pola": {
+  "produkt": "Jardiance, Empagliflozinum, tabl. powl., 10 mg, 28 szt., GTIN: 05909991138509",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku refundacyjnego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1587.2023.2.ELA; 12.09.2023",
+  "dotyczy": "przygotowanie materiałów analitycznych, wydanie opinii Rady Przejrzystości",
+  "termin_uwag": "17.11.2023r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 116/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/116/AW/116_AWA_OT.423.0.20.2023_APD_Jardiance.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "5c1e1375caac5f8eadd66248b47e818173ea0480ea2893d8e76d57c8f366c7f5",
+   "rozmiar": 1868756,
+   "tekst": "teksty/aotmit/2023/116/AW_5c1e1375ca.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/116_AW_5c1e1375_116_AWA_OT.423.0.20.2023_APD_Jardiance.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 116/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/116/AW/116_AWA_OT.423.0.20.2023_AKL_Jardiance.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "566e41409923498d3f7620f3d1b83d622fcee33162b5c55e10e0eb3ed0e0ad15",
+   "rozmiar": 5096966,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/116_AW_566e4140_116_AWA_OT.423.0.20.2023_AKL_Jardiance.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 116/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/116/AW/116_AWA_OT.423.0.20.2023_AE_Jardiance.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "9380aad731951181439b8fec65e760b4c8e1657dcca207c11f303e99402231a6",
+   "rozmiar": 2485065,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/116_AW_9380aad7_116_AWA_OT.423.0.20.2023_AE_Jardiance.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 116/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/116/AW/116_AWA_OT.423.0.20.2023_BIA_Jardiance.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "2d59859dbfd1a435cb3c7156b00571d120d58ec8127d19479915859758690d3f",
+   "rozmiar": 1314457,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/116_AW_2d59859d_116_AWA_OT.423.0.20.2023_BIA_Jardiance.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 116/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/116/AW/116_AWA_OT.423.0.20.2023_AR_Jardiance.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "901090dbd0dd80660385f97a654ad248905825dc8819e5767d54e279374ec19a",
+   "rozmiar": 392835,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/116_AW_901090db_116_AWA_OT.423.0.20.2023_AR_Jardiance.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 116/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/116/AW/116_AWA_OT.423.0.20.2023_uzupelnienia_Jardiance.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "ae0a7c27a6fa5c39b21bdabae6135b6ab41de3d3ec0aca5203845986760e3208",
+   "rozmiar": 318910,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/116_AW_ae0a7c27_116_AWA_OT.423.0.20.2023_uzupelnienia_Jardiance.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 116/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/116/AWA/116_AWA_OT.423.0.20.2023_Jardiance_09.11.2023_BIP_w_poprawiona_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "ec9d3121081f012fb487067fe9433f1463a236b2f84d4eaf600882d466f7d27b",
+   "rozmiar": 1993790,
+   "tekst": "teksty/aotmit/2023/116/AWA_ec9d312108.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/116_AWA_ec9d3121_116_AWA_OT.423.0.20.2023_Jardiance_09.11.2023_BIP_w_poprawiona_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 116/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/116/UW/116_UW_FORM_OT.423.0.20.2023_Jardiance.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "2e61d7424b0ca5b2f85969846dc2e43c20afa0a4b9901c7dab27ad4971021f5d",
+   "rozmiar": 53934,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/116_UW_2e61d742_116_UW_FORM_OT.423.0.20.2023_Jardiance.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 131/2023 do zlecenia 116/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/116/SRP/U_401_46_318_20112023_s_131_Jardiance_w%20ref_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "43e00e17cdb2838e1655093aa44f5c42319b155aa1151ac4a3dd9eeabdd357ce",
+   "rozmiar": 376489,
+   "tekst": "teksty/aotmit/2023/116/SRP_43e00e17cd.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/116_SRP_43e00e17_U_401_46_318_20112023_s_131_Jardiance_w_20ref_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 132/2023 do zlecenia 116/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/116/REK/RP%20nr%20132%202023%20Jardiance%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "0b7d07d6ff05224c75fb3fbb07a2a1c5ec15199a2b7aaeb27ffaa842495dc45c",
+   "rozmiar": 444295,
+   "tekst": "teksty/aotmit/2023/116/REK_0b7d07d6ff.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/116_REK_0b7d07d6_RP_20nr_20132_202023_20Jardiance_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-10-04 11:56:17",
+ "poprawiono": "2023-11-27 17:09:06",
+ "data_wplyniecia": "2023-09-12",
+ "nr": "116/2023",
+ "lp": 116,
+ "rok": 2023,
+ "produkt_lista": "Jardiance, Empagliflozinum, tabl. powl., 10 mg, 28 szt., GTIN: 05909991138509",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

@@ -1,0 +1,130 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8242-123-2023-zlc",
+ "pola": {
+  "produkt": "Jardiance, Empagliflozinum, tabl. powl., 10 mg, 28 tabl., GTIN: 05909991138509",
+  "wskazanie": "Cukrzyca typu 2, u pacjentów stosujących co najmniej jeden lek przeciwcukrzycowy, z niewystarczająco kontrolowaną cukrzycą oraz z bardzo wysokim ryzykiem sercowo-naczyniowym rozumianym jako: 1) potwierdzona choroba sercowo-naczyniowa, lub 2) uszkodzenie innych narządów objawiające się poprzez: białkomocz lub przerost lewej komory lub retinopatię, lub 3) obecność 3 lub więcej głównych czynników ryzyka spośród wymienionych poniżej: wiek ≥ 55 lat dla mężczyzn, ≥ 60 lat dla kobiet, dyslipidemia, nadciśnienie tętnicze, palenie tytoniu, otyłość.",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1738.2023.2.EBI; 28.09.2023",
+  "dotyczy": "przygotowanie materiałów analitycznych, wydanie opinii Rady Przejrzystości",
+  "termin_uwag": "01.12.2023r. OT.423.0.22.2023 Wniosek o objęcie refundacją leku Jardiance (empagliflozinum) we wskazaniu: cukrzyca typu 2, u pacjentów stosujących co najmniej jeden lek przeciwcukrzycowy, z niewystarczająco kontrolowaną cukrzycą oraz z bardzo wysokim ryzykiem sercowo-naczyniowym rozumianym jako: 1) potwierdzona choroba sercowo-naczyniowa, lub 2) uszkodzenie innych narządów objawiające się poprzez: białkomocz lub przerost lewej komory lub retinopatię, lub 3) obecność 3 lub więcej głównych czynników ryzyka spośród wymienionych poniżej: wiek ≥55 lat dla mężczyzn, ≥ 60 lat dla kobiet, dyslipidemia, nadciśnienie tętnicze, palenie tytoniu, otyłość. Sebastian Schubert Rozdz. 5.3, str. 80 Uwaga dotyczy komentarza analityków dot. uwzględnienia w modelu analizy ekonomicznej wnioskodawcy łącznych wyników badania EMPA-REG OUTCOME dotyczących skuteczności empagliflozyny w dawce 10 mg i 25 mg. W uwadze wskazano m.in., iż w ramach powyższego badania nie wykazano różnic w skuteczności między dawkami 10 mg i 25 mg, a wyniki dla dawki 10 mg były spójne z wynikami raportowanymi dla populacji łącznej. Podkreślono też, że tożsame założenia przyjęto w ramach analiz przedłożonych w 2022 r. oraz fakt uzyskania pozytywnego stanowiska Rady Przejrzystości i rekomendacji Prezesa Agencji. Zdaniem analityków Agencji, biorąc pod uwagę, iż zgodnie z wnioskiem refundacyjnym ocena dotyczy produktu Jardiance 10 mg (koszt interwencji określono dla dawki 10 mg), brak przedstawienia odrębnego wariantu obliczeń uwzględniającego wyłącznie dane dotyczące skuteczności EMPA-10 stanowi ograniczenie analizy. Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 123/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/123/AW/123_AW_OT.423.0.22.2023_Jardiance_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "af279374aaafd483019ccdac4b464ed6be2dc3baf98278101e69f205b1544eb3",
+   "rozmiar": 2936533,
+   "tekst": "teksty/aotmit/2023/123/AW_af279374aa.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/123_AW_af279374_123_AW_OT.423.0.22.2023_Jardiance_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 123/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/123/AW/123_AW_OT.423.0.22.2023_Jardiance_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "d5408bea92ff6381cda3204c3a8ed2180e782ef0ffdebad23bdb63dcb19f9aac",
+   "rozmiar": 3493654,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/123_AW_d5408bea_123_AW_OT.423.0.22.2023_Jardiance_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 123/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/123/AW/123_AW_OT.423.0.22.2023_Jardiance_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "d86acc560027f4119eaf92d507f7878c0a659642bbf6f72330a03f409c6e0c4f",
+   "rozmiar": 3707185,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/123_AW_d86acc56_123_AW_OT.423.0.22.2023_Jardiance_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 123/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/123/AW/123_AW_OT.423.0.22.2023_Jardiance_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "6978dbfeb0686581e04477e1933a5006d1f443c4a1701f18adf5b1c10647d7bd",
+   "rozmiar": 1444730,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/123_AW_6978dbfe_123_AW_OT.423.0.22.2023_Jardiance_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 123/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/123/AW/123_AW_OT.423.0.22.2023_Jardiance_AR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "db22ee4f6a9b8c4022f0cd0ee362414ce043dd9562d168004aafb54595720d4e",
+   "rozmiar": 387314,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/123_AW_db22ee4f_123_AW_OT.423.0.22.2023_Jardiance_AR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 123/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/123/AW/123_AW_OT.423.0.22.2023_Jardiance_Uzupelniania.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "0d08ed203cdbe036d316c38b467bca68a5ff6c48a8f268f51255924fceff5716",
+   "rozmiar": 423534,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/123_AW_0d08ed20_123_AW_OT.423.0.22.2023_Jardiance_Uzupelniania.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 123/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/123/AWA/123_AWA_OT.423.0.22.2023_Jardiance_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "7dc286c3ffded8fdc2fb48694defd954ccd738809988ec2428aebabab326522c",
+   "rozmiar": 2702164,
+   "tekst": "teksty/aotmit/2023/123/AWA_7dc286c3ff.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/123_AWA_7dc286c3_123_AWA_OT.423.0.22.2023_Jardiance_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Errata",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/123/AWA/123_OT.423.0.22.2023_AWA_Jardiance_errata_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "98a35ce04c92ea2abb4005d511023388a09649e21b09e82e0cc2675cc195ef56",
+   "rozmiar": 156388,
+   "tekst": "teksty/aotmit/2023/123/AWA_98a35ce04c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/123_AWA_98a35ce0_123_OT.423.0.22.2023_AWA_Jardiance_errata_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 123/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/123/UW/123_UW_FORM_OT.423.0.22.2023_Jardiance.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "f69057f6b32a0a6b7abf8edb04ef33cd9330cf688278c66c45f12f2ced97d569",
+   "rozmiar": 50508,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/123_UW_f69057f6_123_UW_FORM_OT.423.0.22.2023_Jardiance.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 139/2023 do zlecenia 123/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/123/SRP/U_401_48_334_04122023_s_139_Jardiance_w%20ref.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "db7f68fc80d58c770842f8ac98c8b616b7545156aec0dd30a57c7e6949cc8ecd",
+   "rozmiar": 299052,
+   "tekst": "teksty/aotmit/2023/123/SRP_db7f68fc80.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/123_SRP_db7f68fc_U_401_48_334_04122023_s_139_Jardiance_w_20ref.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 140/2023 do zlecenia 123/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/123/REK/RP%20nr%20140%202023%20Jardiance%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "d9f1cd146c5ccf131b48cd7f477bc4683a1118e819d80dc52e06d53f6ac12574",
+   "rozmiar": 455222,
+   "tekst": "teksty/aotmit/2023/123/REK_d9f1cd146c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/123_REK_d9f1cd14_RP_20nr_20140_202023_20Jardiance_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Sebastian Schubert"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Jardiance (empagliflozinum) we wskazaniu: cukrzyca typu 2, u pacjentów stosujących co najmniej jeden lek przeciwcukrzycowy, z niewystarczająco kontrolowaną cukrzycą oraz z bardzo wysokim ryzykiem sercowo-naczyniowym rozumianym jako: 1) potwierdzona choroba sercowo-naczyniowa, lub 2) uszkodzenie innych narządów objawiające się poprzez: białkomocz lub przerost lewej komory lub retinopatię, lub 3) obecność 3 lub więcej głównych czynników ryzyka spośród wymienionych poniżej: wiek ≥55 lat dla mężczyzn, ≥ 60 lat dla kobiet, dyslipidemia, nadciśnienie tętnicze, palenie tytoniu, otyłość.",
+ "awa_nr": "OT.423.0.22.2023",
+ "utworzono": "2023-10-27 22:05:00",
+ "poprawiono": "2023-12-13 10:55:16",
+ "data_wplyniecia": "2023-09-28",
+ "nr": "123/2023",
+ "lp": 123,
+ "rok": 2023,
+ "produkt_lista": "Jardiance, Empagliflozinum, tabl. powl., 10 mg, 28 tabl., GTIN: 05909991138509",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

@@ -1,0 +1,42 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8078-49-2023-zlc",
+ "pola": {
+  "produkt": "Przygotowanie rekomendacji w sprawie zasadności zakwalifikowania świadczenia oceny immunohistochemicznej receptora Er, PgR i HER 2 oraz Ki67 z materiału z biopsji gruboigłowej guza piersi w przypadku potwierdzenia w badaniu histopatologicznym komórek raka piersi jako świadczenia gwarantowanego z zakresu programów zdrowotnych na etapie diagnostyki pogłębionej w programie profilaktyki raka piersi.",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "DLG.748.20.2023.MN; 09.09.2023",
+  "dotyczy": "Przygotowania rekomendacji w zakresie wprowadzenia do świadczeń gwarantowanych"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "WS.420.14.2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/049/RPT/2023%2009%2021%20WS.420.14.2023%20RAPORT%20PPRP%20IHC_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "183916b8ec4338dda0de4c5a793538506eb93660eeca8840b70ebd8313e1d1a6",
+   "rozmiar": 1346214,
+   "tekst": "teksty/aotmit/2023/049/RPT_183916b8ec.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/049_RPT_183916b8_2023_2009_2021_20WS.420.14.2023_20RAPORT_20PPRP_20IHC_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 113/2023 do zlecenia 49/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/049/REK/2023_09_26_BP_Rekomendacja_113_2023_kwalifikacja_swiadczenia.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "39bc1b99f94cc831f7f5d628d45af94a1ca2bd2e4564560e9947faeb2ec363cf",
+   "rozmiar": 354956,
+   "tekst": "teksty/aotmit/2023/049/REK_39bc1b99f9.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/049_REK_39bc1b99_2023_09_26_BP_Rekomendacja_113_2023_kwalifikacja_swiadczenia.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-05-29 14:52:40",
+ "poprawiono": "2023-10-24 14:31:46",
+ "data_wplyniecia": "2023-09-09",
+ "nr": "49/2023",
+ "lp": 49,
+ "rok": 2023,
+ "produkt_lista": "Przygotowanie rekomendacji w sprawie zasadności zakwalifikowania świadczenia oceny immunohistochemicznej receptora Er, PgR i HER 2 oraz Ki67 z materiału z biopsji gruboigłowej guza piersi w przypadku potwierdzenia w badaniu histopatologicznym komórek raka piersi jako świadczenia gwarantowanego z zakresu programów zdrowotnych na etapie diagnostyki pogłębionej w programie profilaktyki raka piersi.",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

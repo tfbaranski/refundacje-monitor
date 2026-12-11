@@ -1,0 +1,109 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8042-31-2023-zlc",
+ "pola": {
+  "produkt": "Cabometyx, Cabozantinibum, tabletki powlekane, 60 mg, 30, tabl., GTIN: 03582186003961,Cabometyx, Cabozantinibum, tabletki powlekane, 40 mg, 30, tabl., GTIN: 03582186003954,Cabometyx, Cabozantinibum, tabletki powlekane, 20 mg, 30, tabl., GTIN: 03582186003947",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego \"LECZENIE PACJENTÓW ZE ZRÓŻNICOWANYM RAKIEM TARCZYCY (ICD-10 C 73)\"",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2287.2022.17.KKL, PLR.4500.2286.2022.17.KKL , PLR.4500.2288.2022.22.KKL; 31.03.2023",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej AOTMiT; stanowiska Rady Przejrzystości; rekomendacji Prezesa Agencji",
+  "termin_uwag": "16.06.2023r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 31/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/031/AW/31_AW_423.1.10.2023_Cabometyx_APD_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "01c5d7ae03150dc133469559acb13467e2438b6768ea95a2aabd63104a9d1fbb",
+   "rozmiar": 1030900,
+   "tekst": "teksty/aotmit/2023/031/AW_01c5d7ae03.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/031_AW_01c5d7ae_31_AW_423.1.10.2023_Cabometyx_APD_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 31/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/031/AW/31_AW_423.1.10.2023_Cabometyx_AKL_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "a81c1a14203c6cb74a96e52e0b1b0f45db7c2c3c4b01696c21181ef09408f0a6",
+   "rozmiar": 1402860,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/031_AW_a81c1a14_31_AW_423.1.10.2023_Cabometyx_AKL_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 31/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/031/AW/31_AW_423.1.10.2023_Cabometyx_AE_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "237fdede1fa0262f2d966f5777393e0e410a80f2142cb770882d355079fece0c",
+   "rozmiar": 10860567,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/031_AW_237fdede_31_AW_423.1.10.2023_Cabometyx_AE_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 31/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/031/AW/31_AW_423.1.10.2023_Cabometyx_AWB_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "deea9d4c3fbd6ab68acec41bb8a066d1866140ee4548a5dd8c9bff5ba07234a1",
+   "rozmiar": 8679724,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/031_AW_deea9d4c_31_AW_423.1.10.2023_Cabometyx_AWB_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 31/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/031/AW/31_AW_423.1.10.2023_Cabometyx_AR_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "01abc55187fb96af08fdef868da6490510d4772de362232888c89783aec296a5",
+   "rozmiar": 2388356,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/031_AW_01abc551_31_AW_423.1.10.2023_Cabometyx_AR_REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 31/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/031/AWA/31_AWA_OT.423.1.10.2023_Cabometyx_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "19203700a56fea8ea5733ad18668a584249a02a4e5cf0414841c4b9ae8b6ba61",
+   "rozmiar": 1319724,
+   "tekst": "teksty/aotmit/2023/031/AWA_19203700a5.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/031_AWA_19203700_31_AWA_OT.423.1.10.2023_Cabometyx_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 31/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/031/UW/31_UW_FORM_OT.423.1.10.2023_Cabometyx.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "613b9d6ec67654c858c32dff8559c9f44224c7a072a8a47a504016d2416baa70",
+   "rozmiar": 39806,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/031_UW_613b9d6e_31_UW_FORM_OT.423.1.10.2023_Cabometyx.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 65/2023 do zlecenia 31/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/031/SRP/U_25_179_19062023_s_65_Cabometyx_cabozantinib_w%20ref_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "3e54399ad2004b49ec04d69582876707736c748c0121963aa1e9f8d413c0e21a",
+   "rozmiar": 270826,
+   "tekst": "teksty/aotmit/2023/031/SRP_3e54399ad2.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/031_SRP_3e54399a_U_25_179_19062023_s_65_Cabometyx_cabozantinib_w_20ref_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja do zlecenia 31/2022",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/031/REK/2023%2006%2021%20BP%20RP%20nr%2068_2023%20Cabometyx%20publikacja_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "bfb790359e55b3fc7a18073a970e4e112c15ba273001d3552fade2ded815fa65",
+   "rozmiar": 379102,
+   "tekst": "teksty/aotmit/2023/031/REK_bfb790359e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/031_REK_bfb79035_2023_2006_2021_20BP_20RP_20nr_2068_2023_20Cabometyx_20publikacja_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-04-14 10:25:14",
+ "poprawiono": "2023-06-23 15:10:16",
+ "data_wplyniecia": "2023-03-31",
+ "nr": "31/2023",
+ "lp": 31,
+ "rok": 2023,
+ "produkt_lista": "Cabometyx, Cabozantinibum, tabletki powlekane, 60 mg, 30, tabl., GTIN: 03582186003961,Cabometyx, Cabozantinibum, tabletki powlekane, 40 mg, 30, tabl., GTIN: 03582186003954,Cabometyx, Cabozantinibum, tabletki powlekane, 20 mg, 30, tabl., GTIN: 03582186003947",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

@@ -1,0 +1,130 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8011-17-2023-zlc",
+ "pola": {
+  "produkt": "Wakix, Pitolisantum, Tabletki powlekane, 4,5 mg, 30, tabl., GTIN: 03760254600360",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku refundacyjnego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.144.2023.4.JWI; 15.02.2023",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej AOTMiT; stanowiska Rady Przejrzystości; rekomendacji Prezesa Agencji",
+  "termin_uwag": "25.05.2023 r. OT.423.0.3.2023 Wniosek o objęcie refundacją produktu leczniczych Wakix (pitolisant) w ramach refundacji aptecznej, we wskazaniu leczenie dorosłych z narkolepsją z katapleksją lub bez 1. Katarzyna Kłos Uwaga 1 Komentarz dotyczy uwagi analityków dotyczącej zasadności uwzględnienia leków przeciwdepresyjnych SSRI i SNRI. Uwaga nie wpływa na wnioskowanie. Uwaga 2 Uwaga częściowo zasadna, nie wpływa na wnioskowanie. Komentarz dotyczy błędu w analizie w postaci literówki. Uwaga 3 Uwaga dotyczy przedstawienia przez analityków Agencji dodatkowego przeglądu systematycznego Zhan 2023. W AWA opisano wyniki dla przeglądu systematycznego Zhan 2023 uwzględniając wszystkie oceniane w przeglądzie substancje. Uwaga nie wpływa na wnioskowanie. Uwaga 4 Uwaga dotyczy wyjaśnienia od strony wnioskodawcy sposobu wykonania obliczeń w ramach Analizy Ekonomicznej. Uwaga nie wpływa na wnioskowanie"
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 17/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/017/AW/17_AW_OT.423.0.3.2023_Wakix_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "aeae2cfc89aa0ab4e1089f6e608eeca649bc62450d96102aae05bff00e240a7a",
+   "rozmiar": 1449030,
+   "tekst": "teksty/aotmit/2023/017/AW_aeae2cfc89.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/017_AW_aeae2cfc_17_AW_OT.423.0.3.2023_Wakix_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 17/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/017/AW/17_AW_OT.423.0.3.2023_Wakix_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "22edb678eb4801f71c5f5a089ab56816f12af20414f5a743195768d90fe83ec0",
+   "rozmiar": 3063742,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/017_AW_22edb678_17_AW_OT.423.0.3.2023_Wakix_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 17/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/017/AW/17_AW_OT.423.0.3.2023_Wakix_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "e2b689a0530b9c57595b109fd75d56a375206d798f7ab0bec229b1658c1fe4df",
+   "rozmiar": 711064,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/017_AW_e2b689a0_17_AW_OT.423.0.3.2023_Wakix_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 17/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/017/AW/17_AW_OT.423.0.3.2023_Wakix_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "ddf9ab5b6a9202f7de0302ee1138f29349b04074df6a754aaf79fb6b6833f77b",
+   "rozmiar": 702455,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/017_AW_ddf9ab5b_17_AW_OT.423.0.3.2023_Wakix_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 17/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/017/AW/17_AW_OT.423.0.3.2023_Wakix_AR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "01ce9e0968a523e5d3848dc97ba5e04c73f2a4bd1e40e09b6b5d6668d29898b4",
+   "rozmiar": 252594,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/017_AW_01ce9e09_17_AW_OT.423.0.3.2023_Wakix_AR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Aneks do zlecenia 17/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/017/AW/17_Aneks_OT.423.0.3.2023_Wakix_wym_min_odpowiedz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "e9b57f5157295e4a14338b141e48cae5ea3f0e121216f497edf065e66e0da909",
+   "rozmiar": 505534,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/017_AW_e9b57f51_17_Aneks_OT.423.0.3.2023_Wakix_wym_min_odpowiedz.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 17/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/017/AWA/17_AWA_OT.423.0.3.2023_Wakix_17.05.23_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "9cdfe0f9e1656dd1517d829abb70dc4b56887f390694a764f842f8eaaa0a9999",
+   "rozmiar": 1414733,
+   "tekst": "teksty/aotmit/2023/017/AWA_9cdfe0f9e1.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/017_AWA_9cdfe0f9_17_AWA_OT.423.0.3.2023_Wakix_17.05.23_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 17/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/017/UW/17_UW_FORM_OT_423.0.3.2023_Wakix.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "3bcc628eb92fea8487b5dc7948a1ec37744dc6a24031937c0d06dc66c16691e3",
+   "rozmiar": 30912,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/017_UW_3bcc628e_17_UW_FORM_OT_423.0.3.2023_Wakix.docx"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "17_UW_1_Klos.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/017/UW/17_UW_1_Klos.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "c808387af7bc6bd39ddb2d6171ca3489b9aff8c8128e54d5847f37ae896b4197",
+   "rozmiar": 269626,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/017_UW_c808387a_17_UW_1_Klos.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 57/2023 do zlecenia 17/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/017/SRP/U_21_161_29052023_s_57_Wakix_pitolisantum_w%20ref_prop_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "86d988b861ff71cf1982e4d1680c8ebe461eb4c91569d80c70bfe3fe0c84bae8",
+   "rozmiar": 261636,
+   "tekst": "teksty/aotmit/2023/017/SRP_86d988b861.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/017_SRP_86d988b8_U_21_161_29052023_s_57_Wakix_pitolisantum_w_20ref_prop_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 55/2023 do zlecenia 17/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/017/REK/2023_05_30_BP_Rekomendacja_55-2023_Wakix_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "12664e1c311d110355392b83d13a9f269dab9337b161ca2d6731db819ef33d2f",
+   "rozmiar": 366975,
+   "tekst": "teksty/aotmit/2023/017/REK_12664e1c31.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/017_REK_12664e1c_2023_05_30_BP_Rekomendacja_55-2023_Wakix_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Lp.",
+  "1."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczych Wakix (pitolisant) w ramach refundacji aptecznej, we wskazaniu leczenie dorosłych z narkolepsją z katapleksją lub bez",
+ "awa_nr": "OT.423.0.3.2023",
+ "utworzono": "2023-04-04 12:41:40",
+ "poprawiono": "2023-05-31 11:23:07",
+ "data_wplyniecia": "2023-02-15",
+ "nr": "17/2023",
+ "lp": 17,
+ "rok": 2023,
+ "produkt_lista": "Wakix, Pitolisantum, Tabletki powlekane, 4,5 mg, 30, tabl., GTIN: 03760254600360",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

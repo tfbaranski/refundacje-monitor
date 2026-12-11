@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8246-126-2023-zlc",
+ "pola": {
+  "produkt": "Daybue, trofinetide, roztwór doustny 200 mg/ml",
+  "wskazanie": "zespół Retta",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.2403.2023.1.AB; 20.10.2023",
+  "dotyczy": "zbadanie zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 142/2023 do zlecenia 126/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/126/SRP/U_401_48_337_04122023_s_142_Daybue_import.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "dc2f59f7b777d0fc5d0c2e52bf7e963a90c925a6e3a7200436a35d90b1c3d40a",
+   "rozmiar": 270409,
+   "tekst": "teksty/aotmit/2023/126/SRP_dc2f59f7b7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/126_SRP_dc2f59f7_U_401_48_337_04122023_s_142_Daybue_import.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/126/RPT/OT.4211.27.2023_Daybue_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "678ceee1e7b4a3d020e93f8f5d86ad64e643992a574347b0e91bfd1e3e7d6881",
+   "rozmiar": 1051575,
+   "tekst": "teksty/aotmit/2023/126/RPT_678ceee1e7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/126_RPT_678ceee1_OT.4211.27.2023_Daybue_BIP.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 144/2023 do zlecenia 126/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/126/REK/RP%20nr%20144_2023%20Daybue%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "66f062f78806cce25f68e69e609c0f6d6bb85805b62867969a44ec2cb5e026f6",
+   "rozmiar": 484893,
+   "tekst": "teksty/aotmit/2023/126/REK_66f062f788.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/126_REK_66f062f7_RP_20nr_20144_2023_20Daybue_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-10-31 11:47:29",
+ "poprawiono": "2024-01-31 20:41:20",
+ "data_wplyniecia": "2023-10-20",
+ "nr": "126/2023",
+ "lp": 126,
+ "rok": 2023,
+ "produkt_lista": "Daybue, trofinetide, roztwór doustny 200 mg/ml",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

@@ -1,0 +1,120 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8098-55-2023-zlc",
+ "pola": {
+  "produkt": "Solitombo, Solifenacini succinas Tamsulosini hydrochloridum, Tabletki o zmodyfikowanym uwalnianiu, 6 mg 0,4 mg, 30 szt., GTIN: 05900411009164",
+  "wskazanie": "we wskazaniu określonym stanem klinicznym, we wskazaniu wynikającym ze złożonego wniosku refundacyjnego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.853.2023.4.ELA; 05.06.2023",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji w związku z wnioskiem o objęcie refundacją i ustalenie urzędowej ceny zbytu.",
+  "termin_uwag": "18.08.2023r. OT.423.0.11.2023 Wniosek o objęcie refundacją leku Solitombo (solifenacyny bursztynian + tamsulosyny chlorowodorek) we wskazaniu: leczenie umiarkowanych i ciężkich objawów w fazie napełnienia pęcherza i w fazie opróżniania pęcherza, związanych z łagodnym rozrostem gruczołu krokowego u mężczyzn, którzy niewystarczająco odpowiadają na leczenie w monoterapii. Katarzyna Kurek, Adamed Pharma S.A.. 5.3.1 Ocena założeń i struktury modelu wnioskodawcy (s. 51). W uwadze powtórzono przedstawione w AWA uzasadnienie wnioskodawcy dotyczące pominięcia niektórych istotnych statystycznie różnic wykazanych w ramach przeprowadzonego porównania pośredniego. Uwaga nie wpływa na wnioskowanie z AWA. 5.3.1 Ocena założeń i struktury modelu wnioskodawcy (s. 51). W uwadze powtórzono przedstawione w AWA uzasadnienie wnioskodawcy dotyczące uwzględnienia refundacji solifenacyny we wnioskowanym wskazaniu. Uwaga nie wpływa na wnioskowanie z AWA. 6.3.1 Ocena modelu Wnioskodawcy (s. 58). W uwadze wyjaśniono, iż uwzględnienie w ramach analizy BIA oszacowania populacji wg danych epidemiologicznych mogłoby zawyżać jej wielkość. Uwaga nie wpływa na wnioskowanie z AWA"
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 55/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/055/AW/55_AW_OT.423.0.11.2023_Solitombo_APD_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "26b4bba04922f5e88882ec4971a5a00b702b036974288d1db965848254b3c8ba",
+   "rozmiar": 1244534,
+   "tekst": "teksty/aotmit/2023/055/AW_26b4bba049.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/055_AW_26b4bba0_55_AW_OT.423.0.11.2023_Solitombo_APD_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 55/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/055/AW/55_AW_OT.423.0.11.2023_Solitombo_AKL_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "c4a035f130d54c286ffe65d05057185c50730e6ec945b8a1a8ade94611180228",
+   "rozmiar": 5803256,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/055_AW_c4a035f1_55_AW_OT.423.0.11.2023_Solitombo_AKL_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 55/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/055/AW/55_AW_OT.423.0.11.2023_Solitombo_AE_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "85598663a2577cf6c918ecf7dd4e9b52a28295a697d6daba74e0c74517429c72",
+   "rozmiar": 1117000,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/055_AW_85598663_55_AW_OT.423.0.11.2023_Solitombo_AE_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 55/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/055/AW/55_AW_OT.423.0.11.2023_Solitombo_BIA_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "ba625b1f48bef8a191a39863186f7e5cca17a2fe5dee01bd24e05638636b2b25",
+   "rozmiar": 951590,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/055_AW_ba625b1f_55_AW_OT.423.0.11.2023_Solitombo_BIA_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 55/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/055/AW/55_AW_OT.423.0.11.2023_Solitombo_AR_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "9815a74e95e82e31414a48865985d1fe664af4a9841c328084a88f9c52fe602c",
+   "rozmiar": 734488,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/055_AW_9815a74e_55_AW_OT.423.0.11.2023_Solitombo_AR_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 55/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/055/AW/55_AW_OT.423.0.11.2023_Solitombo_odp_wym_min_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "bf5510fec9f9ee76dfd630426ca5c77c7c43dcef4c7ec6f6b679146a8e4ba371",
+   "rozmiar": 264053,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/055_AW_bf5510fe_55_AW_OT.423.0.11.2023_Solitombo_odp_wym_min_REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 55/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/055/AWA/55_AWA_OT.423.0.11.2023_Solitombo_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "ad0ecd55f19f923e3d04b74b3092ee5091363a62f100854640c71324dea82087",
+   "rozmiar": 1157841,
+   "tekst": "teksty/aotmit/2023/055/AWA_ad0ecd55f1.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/055_AWA_ad0ecd55_55_AWA_OT.423.0.11.2023_Solitombo_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 55/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/055/UW/55_UW_FORM_423.0.11.2023_Solitombo_BIP.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "046b2349f1d7b5f837f2115587a1681657e60329488d1b63c8db63e6757611fd",
+   "rozmiar": 32326,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/055_UW_046b2349_55_UW_FORM_423.0.11.2023_Solitombo_BIP.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 92/2023 do zlecenia 55/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/055/SRP/U_33_234_21082023_s_92_Solitombo_w%20ref.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "bff7b1d1ccf8ba3daf78a12c177ebcd5dadd83259a7176dd96371e2f810917fc",
+   "rozmiar": 260705,
+   "tekst": "teksty/aotmit/2023/055/SRP_bff7b1d1cc.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/055_SRP_bff7b1d1_U_33_234_21082023_s_92_Solitombo_w_20ref.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 90/2023 do zlecenia 55/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/055/REK/2023%2008%2024%20BP%20Rekomendacja%20nr%2090_2023_Solitombo_egz%20do%20publikacji_3908_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "5ad4df5f1ae26552f700e7d909900bd9bb635ba2d72f62c3ab9f7602dcf30f73",
+   "rozmiar": 408818,
+   "tekst": "teksty/aotmit/2023/055/REK_5ad4df5f1a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/055_REK_5ad4df5f_2023_2008_2024_20BP_20Rekomendacja_20nr_2090_2023_Solitombo_egz_20do_20publikacji_3908_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Katarzyna Kurek, Adamed Pharma S.A.."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Solitombo (solifenacyny bursztynian + tamsulosyny chlorowodorek) we wskazaniu: leczenie umiarkowanych i ciężkich objawów w fazie napełnienia pęcherza i w fazie opróżniania pęcherza, związanych z łagodnym rozrostem gruczołu krokowego u mężczyzn, którzy niewystarczająco odpowiadają na leczenie w monoterapii.",
+ "awa_nr": "OT.423.0.11.2023",
+ "utworzono": "2023-07-05 15:50:17",
+ "poprawiono": "2023-09-25 17:35:37",
+ "data_wplyniecia": "2023-06-05",
+ "nr": "55/2023",
+ "lp": 55,
+ "rok": 2023,
+ "produkt_lista": "Solitombo, Solifenacini succinas Tamsulosini hydrochloridum, Tabletki o zmodyfikowanym uwalnianiu, 6 mg 0,4 mg, 30 szt., GTIN: 05900411009164",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

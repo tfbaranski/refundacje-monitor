@@ -1,0 +1,124 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8015-19-2023-zlc",
+ "pola": {
+  "produkt": "Forxiga, Dapagliflozinum, Tabletki powlekane, 10 mg, 30 tabl. (30 x 1), GTIN: 05909990975884;Forxiga, Dapagliflozinum, Tabletki powlekane, 10 mg, 28 tabl., GTIN: 05909990975860",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku refundacyjnego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.73.2023.2.ELA, PLR.4500.74.2023.2.ELA; 17.02.2023",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej AOTMiT; stanowiska Rady Przejrzystości; rekomendacji Prezesa Agencji",
+  "termin_uwag": "12.05.2023r. OT.423.0.4.2023 Wniosek o objęcie refundacją leku Forxiga (dapagliflozyna) we wskazaniu: dorośli pacjenci z rozpoznaną przewlekłą chorobą nerek, z eGFR <60ml/min/1,73 m2, z albuminurią lub białkomoczem, leczeni terapią opartą na ACE-i/ARB nie krócej niż 4 tygodnie lub z przeciwwskazaniami do tych terapii Prof. dr hab. Magdalena Krajewska W uwadze przedstawiono opinię, że proponowane rozszerzenie wskazania refundacyjnego jest uzasadnione praktycznie i klinicznie ze względu na ograniczony dostęp w ramach POZ do ilościowego oznaczania albuminurii, które aktualnie jest wymagane przy refundacji Forxiga. Uwaga nie wpływa na wnioskowanie z AWA. Prof. dr hab. Marcin Adamczak W uwadze przedstawiono opinię, że proponowane rozszerzenie wskazania refundacyjnego jest uzasadnione ze względu na ograniczony dostęp do ilościowego oznaczania albuminurii, które aktualnie jest wymagane przy refundacji Forxiga. Ponadto aktualne wskazanie refundacyjne pozwala na rozpoczęcie leczenia dopiero gdy choroba jest bardziej zaawansowana, tj. ACR osiągnie wartość 200 mg/g, a takie wstrzymywanie się z leczeniem w oczekiwaniu na postęp choroby nie znajduje uzasadnienia. Uwaga nie wpływa na wnioskowanie z AWA . Prof. dr hab. Tomasz Hryszko W uwadze przedstawiono opinię, że proponowane rozszerzenie wskazania refundacyjnego jest uzasadnione praktycznie i klinicznie ze względu na ograniczony dostęp w ramach POZ do ilościowego oznaczania albuminurii, które aktualnie jest wymagane przy refundacji Forxiga Uwaga nie wpływa na wnioskowanie z AWA . Prof. dr hab. Beata Naumnik W uwadze przedstawiono opinię, że proponowane rozszerzenie wskazania refundacyjnego jest uzasadnione praktycznie i klinicznie ze względu na ograniczony dostęp w ramach POZ do ilościowego oznaczania albuminurii, które aktualnie jest wymagane przy refundacji Forxiga. Według przedstawionej opinii aktualna refundacja tylko w przypadku UACR > 200 mg/g jest niezasadna, a z chorzy z mniejszą albuminurią również mogą odnieść korzyści z leczenia dapagliflozyną, na co wskazują: ekstrapolacja wyników badania DAPA-CKD i jego analiza post-hoc, a także wyniki badania DECLARE-TMI 58. Uwaga nie wpływa na wnioskowanie z AWA ."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 19/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/019/AW/19_AW_OT.423.0.4.2023_Forxiga_APD_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "ed2c50802da178020fe42d3b1a1386c016019c209f4594da74b8f7f568384696",
+   "rozmiar": 4787955,
+   "tekst": "teksty/aotmit/2023/019/AW_ed2c50802d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/019_AW_ed2c5080_19_AW_OT.423.0.4.2023_Forxiga_APD_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 19/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/019/AW/19_AW_OT.423.0.4.2023_Forxiga_AKL_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "17ad2c10e0b579f893f60f7918e5f27a54a64d8c32144a1bc56bc3893e9a9868",
+   "rozmiar": 10202283,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/019_AW_17ad2c10_19_AW_OT.423.0.4.2023_Forxiga_AKL_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 19/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/019/AW/19_AW_OT.423.0.4.2023_Forxiga_AE_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "664a850fb358593b91f8e164760edcdde17e0b29004d6f467ec5e4289ef2d977",
+   "rozmiar": 10518738,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/019_AW_664a850f_19_AW_OT.423.0.4.2023_Forxiga_AE_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 19/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/019/AW/19_AW_OT.423.0.4.2023_Forxiga_BIA_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "ffa9b1e42112bf311f0ce96e37298ac1a063d3f7dcebba22e4b4cecc5840aa77",
+   "rozmiar": 7200873,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/019_AW_ffa9b1e4_19_AW_OT.423.0.4.2023_Forxiga_BIA_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 19/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/019/AW/19_AW_OT.423.0.4.2023_Forxiga_AR_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "26eb4cd51574d3d672c897416e13564c4b3932f9a686b5268073d6dd17ec001e",
+   "rozmiar": 881302,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/019_AW_26eb4cd5_19_AW_OT.423.0.4.2023_Forxiga_AR_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Aneks do zlecenia 19/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/019/AW/19_AW_OT.423.0.4.2023_Forxiga_Aneks_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "f5fced96314fb692c61012779ef23af01b26fddd62c96f184e0a4f490ae31376",
+   "rozmiar": 986632,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/019_AW_f5fced96_19_AW_OT.423.0.4.2023_Forxiga_Aneks_REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 19/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/019/AWA/19_AWA_OT.423.0.4.2023_Forxiga_PChN_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "506bd8ff3ccadab4ae0a2d20f5e014aba1877dfd8333ccc7c7edc678c86b6936",
+   "rozmiar": 1515330,
+   "tekst": "teksty/aotmit/2023/019/AWA_506bd8ff3c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/019_AWA_506bd8ff_19_AWA_OT.423.0.4.2023_Forxiga_PChN_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 19/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/019/UW/19_UW_FORM_OT.423.0.4.2023_Forxiga_PChN.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "388bc8df182ec7c1d775f41c7849bd5b169d9c53874b5de1a7061ed8d333aad7",
+   "rozmiar": 39577,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/019_UW_388bc8df_19_UW_FORM_OT.423.0.4.2023_Forxiga_PChN.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 51/2023 do zlecenia 19/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/019/SRP/U_19_147_15052023_s_51_Forxiga_dapagliflozinum_nerki_w_ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "23217a0cb7f345eb8bfe5be68ff5c40c145263c110f553950ee3aeac60e849d6",
+   "rozmiar": 363358,
+   "tekst": "teksty/aotmit/2023/019/SRP_23217a0cb7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/019_SRP_23217a0c_U_19_147_15052023_s_51_Forxiga_dapagliflozinum_nerki_w_ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 52/2023 do zlecenia 19/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/019/REK/2023%2005%2017%20BP%20RP%20nr%2052%202023%20Forxiga%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "e10e92f0d6682fd6601dc88123debd44726705a7ef95d1d045fdc4d32cea59fa",
+   "rozmiar": 421171,
+   "tekst": "teksty/aotmit/2023/019/REK_e10e92f0d6.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/019_REK_e10e92f0_2023_2005_2017_20BP_20RP_20nr_2052_202023_20Forxiga_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "LP",
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Forxiga (dapagliflozyna) we wskazaniu: dorośli pacjenci z rozpoznaną przewlekłą chorobą nerek, z eGFR <60ml/min/1,73 m2, z albuminurią lub białkomoczem, leczeni terapią opartą na ACE-i/ARB nie krócej niż 4 tygodnie lub z przeciwwskazaniami do tych terapii",
+ "awa_nr": "OT.423.0.4.2023",
+ "utworzono": "2023-04-04 12:42:52",
+ "poprawiono": "2023-05-29 16:58:47",
+ "data_wplyniecia": "2023-02-17",
+ "nr": "19/2023",
+ "lp": 19,
+ "rok": 2023,
+ "produkt_lista": "Forxiga, Dapagliflozinum, Tabletki powlekane, 10 mg, 30 tabl. (30 x 1), GTIN: 05909990975884;Forxiga, Dapagliflozinum, Tabletki powlekane, 10 mg, 28 tabl., GTIN: 05909990975860",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

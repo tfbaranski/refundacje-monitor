@@ -1,0 +1,32 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8157-85-2023-zlc",
+ "pola": {
+  "produkt": "Program profilaktyki chorób płuc.",
+  "wskazanie": "Choroby płuc",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "DLG.4020.13.2022.MN; 13.02.2023",
+  "dotyczy": "Przygotowanie materiałów analitycznych"
+ },
+ "dokumenty": [
+  {
+   "typ": "inne",
+   "nazwa": "Model programu profilaktyk chorób płuc",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/085/Model_programu_profilaktyk_chorób_płuc.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "7840e20072c7647165b0eea093d70a69675cca44903fbe39db5e0f9b627ca5c8",
+   "rozmiar": 197936,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/085_inne_7840e200_Model_programu_profilaktyk_chorob_puc.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-08-03 14:11:42",
+ "poprawiono": "2024-01-16 13:59:53",
+ "data_wplyniecia": "2023-02-13",
+ "nr": "85/2023",
+ "lp": 85,
+ "rok": 2023,
+ "produkt_lista": "Program profilaktyki chorób płuc.",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

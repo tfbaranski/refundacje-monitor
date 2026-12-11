@@ -1,0 +1,121 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8104-58-2023-zlc",
+ "pola": {
+  "produkt": "Kyprolis, Carfilzomibum, Proszek do sporządzania roztworu do infuzji, 60 mg, 1, fiol. proszku, kod GTIN: 05909991256388, Kyprolis, Carfilzomibum, Proszek do sporządzania roztworu do infuzji, 10 mg, 1, fiol. proszku, kod GTIN: 05909991298463, oraz Kyprolis, Carfilzomibum, Proszek do sporządzania roztworu do infuzji, 30 mg, 1, fiol. proszku, kod GTIN: 05909991298470,",
+  "wskazanie": "chorzy na szpiczaka plazmocytowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.175.2023.18.PRU; PLR.4500.176.2023.18.PRU; PLR.4500.177.2023.18.PRU; 05.06.2023",
+  "dotyczy": "Przygotowanie analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji w związku z wnioskiem o objęcie refundacją i ustalenie urzędowej ceny produktu leczniczego",
+  "termin_uwag": "24.08.2023r. BIP – 58/2023, analiza nr OT.423.1.25.2023 Kyprolis (karfilzomib) w ramach programu lekowego „Leczenie chorych na szpiczaka plazmocytowego (ICD-10 C90.0)” dr hab. Dominik Dytfeld Ekspert kliniczny przedstawia argumenty za objęciem refundacją karfilzomibu w schemacie KDd. Uwaga nie wpływa na wnioskowanie. Ewelina Rogowska Amgen sp. z o.o. Uwagi 1 i 3 Uwagi dotyczą wyboru komparatorów. Zgodnie z wymaganiami minimalnymi wnioskowaną technologię należy porównać ze wszystkimi refundowanymi technologiami opcjonalnymi. Wybór komparatorów nie powinien być ograniczany na etapie analizy problemu decyzyjnego, np. do komparatorów najczęściej stosowanych, podobnie na etapie przeglądu systematycznego. Z oczywistych względów dla części porównań nie będą dostępne żadne dowody naukowe. Również w analizie ekonomicznej należy przyjąć możliwie szeroki zakres komparatorów, nawet jeśli nie dla wszystkich będzie możliwe przedstawienie analizy użyteczności czy efektywności kosztów. Analitycy podtrzymują swoje stanowisko przedstawione w AWA. Uwagi nie wpływają na wnioskowanie z AWA. Uwaga 2 dotyczy rozbieżności między populacją docelową a PICO Analitycy zwracają uwagę na występujące rozbieżności między kryteriami selekcji badań pierwotnych a kryteriami włączenia do programu lekowego. Różnice nie miały wpływu na przedstawione dowody kliniczne. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga 4 dotyczy wniosków analityków Agencji dot. populacji w AWB Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 58/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/058/AW/058_AW_Kyprolis%20KDd%20APD%20v_1.0%20(wersja%20czarna)_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "bf76e9d18bfc4192933d4549103fc05757adb36b2a95098262bb23a84625a099",
+   "rozmiar": 3121367,
+   "tekst": "teksty/aotmit/2023/058/AW_bf76e9d18b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/058_AW_bf76e9d1_058_AW_Kyprolis_20KDd_20APD_20v_1.0_20_wersja_20czarna__REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 58/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/058/AW/058_AW_Kyprolis%20KDd%20AKL%20v_1.0%20(wersja%20czarna)_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "5394690abd145f92a6281b54a12e95804103c9784651169a5efed5837ad0c78b",
+   "rozmiar": 3294407,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/058_AW_5394690a_058_AW_Kyprolis_20KDd_20AKL_20v_1.0_20_wersja_20czarna__REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 58/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/058/AW/058_AW_Kyprolis%20KDd%20AE%20v_1.0%20(wersja%20czarna)_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "f7c59d8cc35d56dcfeb1edc18d3abf1081710a8218c8bdd9b00304626287690d",
+   "rozmiar": 3442530,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/058_AW_f7c59d8c_058_AW_Kyprolis_20KDd_20AE_20v_1.0_20_wersja_20czarna__REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 58/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/058/AW/058_AW_Kyprolis%20KDd%20BIA%20v_1.0%20(wersja%20czarna)_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "83b2e7d8567a8e0ce7e6500bca86e240e770980e6911282b16749f8c066fc513",
+   "rozmiar": 1316956,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/058_AW_83b2e7d8_058_AW_Kyprolis_20KDd_20BIA_20v_1.0_20_wersja_20czarna__REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 58/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/058/AW/058_AW_Kyprolis%20KDd%20AR%20v_1.0%20(wersja%20czarna)_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "4b54de4db9738121129e618885eaa0eb24ed636f3d48c94e2d45c446f35861f7",
+   "rozmiar": 368285,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/058_AW_4b54de4d_058_AW_Kyprolis_20KDd_20AR_20v_1.0_20_wersja_20czarna__REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Aneks do zlecenia 58/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/058/AW/058_AW__Kyprolis_KdD_aneks_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "572d1eb2ff16568075035d3bfcca0a6d902596d597bda2365a76bb49fb38841f",
+   "rozmiar": 640812,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/058_AW_572d1eb2_058_AW__Kyprolis_KdD_aneks_REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 58/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/058/AWA/2023%2008%2016%20OT%20AWA%20Kyprolis%20BIP%203899_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "272d6350dc71b921a3e30826889f67666bd3f9e979b63d00cfd39192cf606ad8",
+   "rozmiar": 1988831,
+   "tekst": "teksty/aotmit/2023/058/AWA_272d6350dc.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/058_AWA_272d6350_2023_2008_2016_20OT_20AWA_20Kyprolis_20BIP_203899_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 58/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/058/UW/2023%2008%2024%20Rogowska%20uwagi%20AWA%20czarna.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "724023c0ffcb0897f2b6dfb22b7cb24a77531fda11d4e9c45b4d9db12668aa6d",
+   "rozmiar": 465139,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/058_UW_724023c0_2023_2008_2024_20Rogowska_20uwagi_20AWA_20czarna.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 95/2023 do zlecenia 58/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/058/SRP/U_34_242_28082023_s_93_Kyprolis_carfilzomibum_w%20ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "03063e69dee5a7db58b120dbfb9651f45180543566ee6ee3efb9474e331136f2",
+   "rozmiar": 342361,
+   "tekst": "teksty/aotmit/2023/058/SRP_03063e69de.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/058_SRP_03063e69_U_34_242_28082023_s_93_Kyprolis_carfilzomibum_w_20ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 96/2023 do zlecenia 58/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/058/REK/2023.08.29%20BP.410.96.2023.AP%20RP%2096_2023%20Kyprolis%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "89dd4de0a99a7f5984870276f10fba553e88aaee453f031815eccdcafb0c0d5c",
+   "rozmiar": 441603,
+   "tekst": "teksty/aotmit/2023/058/REK_89dd4de0a9.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/058_REK_89dd4de0_2023.08.29_20BP.410.96.2023.AP_20RP_2096_2023_20Kyprolis_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "dr hab. Dominik Dytfeld",
+  "Ewelina Rogowska Amgen sp. z o.o."
+ ],
+ "awa_tytul": "Kyprolis (karfilzomib) w ramach programu lekowego „Leczenie chorych na szpiczaka plazmocytowego (ICD-10 C90.0)”",
+ "awa_nr": "BIP – 58/2023, analiza nr OT.423.1.25.2023",
+ "utworzono": "2023-07-18 10:56:33",
+ "poprawiono": "2023-09-27 14:32:56",
+ "data_wplyniecia": "2023-06-05",
+ "nr": "58/2023",
+ "lp": 58,
+ "rok": 2023,
+ "produkt_lista": "Kyprolis, Carfilzomibum, Proszek do sporządzania roztworu do infuzji, 60 mg, 1, fiol. proszku, kod GTIN: 05909991256388, Kyprolis, Carfilzomibum, Proszek do sporządzania roztworu do infuzji, 10 mg, 1, fiol. proszku, kod GTIN: 05909991298463, oraz Kyprolis, Carfilzomibum, Proszek do sporządzania roztworu do infuzji, 30 mg, 1, fiol. proszku, kod GTIN: 05909991298470,",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

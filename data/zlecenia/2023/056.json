@@ -1,0 +1,122 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8100-56-2023-zlc",
+ "pola": {
+  "produkt": "Rozlytrek, Entrectinibum, Kapsułki twarde, 100 mg, 30, kaps., GTIN: 07613326024891,Rozlytrek, Entrectinibum, Kapsułki twarde, 200 mg, 30, kaps., GTIN: 07613326024624,",
+  "wskazanie": "Leczenie pacjentów z guzami litymi z fuzją genu receptorowej kinazy tyrozynowej dla neurotrofin (NTRK)",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.189.2023.9.KKL PLR.4500.190.2023.11.KKL; 16.05.2023",
+  "dotyczy": "przygotowanie analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji w związku z wnioskiem o objęcie refundacją i ustalenie urzędowej ceny produktu leczniczego",
+  "termin_uwag": "28.07.2023r. BIP – 56/2023 analiza OT.423.1.20.2023 Wniosek o objęcie refundacją produktu leczniczego: Rozlytrek (entrektynib) w ramach programu lekowego: „Leczenie pacjentów z guzami litymi z fuzją genu receptorowej kinazy tyrozynowej dla neurotrofin (NTRK)” Prof. dr hab. n. med. Paweł Krawczyk Kierownik Pracowni Immunologii i Genetyki Uniwersytet Medyczny w Lublinie Rozdział 4.2.1.1 W uwadze odniesiono się do częstości występowania rearanżacji genów NTRK oraz ograniczonego dostępu pacjentów do diagnostyki genetycznej w Polsce. Wskazano także liczebność populacji pacjentów, która spełniałaby kryteria włączenia do wnioskowanego PL. Podkreślono również skuteczność leku Rozlytrek wykazaną w badaniach ALKA, STRTRK-1 i STARTRK-2. Uwaga nie wpływa na wnioskowanie. Rozdz. 5.3.1 (str. 64) W uwadze przedstawiono wyniki dot. bezpieczeństwa stosowania leku Rozlytrek. Uwaga nie wpływa na wnioskowanie. Lek. med. Izabella Dębicka Specjalista chorób płuc, specjalista onkologii klinicznej DCOPiH Wrocław W uwadze podkreślono, że entrektynib przenika barierę krew-mózg i charakteryzuje się skutecznością w przypadku zmian przerzutowych w ośrodkowym układzie nerwowym. Uwaga nie wpływa na wnioskowanie. Aleksandra Wilk Dyrektor Sekcji Raka Płuca Fundacja TO SIĘ LECZY Uwaga do analizy klinicznej wnioskodawcy, stąd została pozostawiona bez rozpatrzenia. W uwadze podkreślono skuteczność entrektynibu, zwłaszcza w przypadku przerzutów do ośrodkowego układu nerwowego."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 56/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/056/AW/56%20AW%20OT.423.1.20.2023%20Rozlytrek%20ADP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "eea7edc4d001f779e55ebcf50d7215cc79f5249a37bfba334f763092bee44a16",
+   "rozmiar": 2766823,
+   "tekst": "teksty/aotmit/2023/056/AW_eea7edc4d0.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/056_AW_eea7edc4_56_20AW_20OT.423.1.20.2023_20Rozlytrek_20ADP_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 56/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/056/AW/56%20AW%20OT.423.1.20.2023%20Rozlytrek%20AKL_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "9096493e35c6691ebe87d2ac1f140efc7a3cc46e7f79f6fc319980b758b116d3",
+   "rozmiar": 3526769,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/056_AW_9096493e_56_20AW_20OT.423.1.20.2023_20Rozlytrek_20AKL_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 56/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/056/AW/56%20AW%20OT.423.1.20.2023%20Rozlytrek%20AE_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "ec6caaa5ec54ce877225e6efa3d5755c3dd0477a654da8e429014fd6feab7de1",
+   "rozmiar": 1739541,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/056_AW_ec6caaa5_56_20AW_20OT.423.1.20.2023_20Rozlytrek_20AE_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 56/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/056/AW/56%20AW%20OT.423.1.20.2023%20Rozlytrek%20BIA_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "950455bc1547145e1e9777dabfc481da8e79b978e904647c467c5b2cfc80ec57",
+   "rozmiar": 1143253,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/056_AW_950455bc_56_20AW_20OT.423.1.20.2023_20Rozlytrek_20BIA_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 56/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/056/AW/56%20AW%20OT.423.1.20.2023%20Rozlytrek%20AR_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "424b907835101f35ba98aa06c71d2abbf93c07a7b5602da06d3a54d876f10312",
+   "rozmiar": 264840,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/056_AW_424b9078_56_20AW_20OT.423.1.20.2023_20Rozlytrek_20AR_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 56/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/056/AW/56%20AW%20OT.423.1.20.2023%20Rozlytrek%20uzupelnienia_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "14ef886999c82f6ff61a4b946af1aefa7b03843d746991d1e681be13cad42dbe",
+   "rozmiar": 737345,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/056_AW_14ef8869_56_20AW_20OT.423.1.20.2023_20Rozlytrek_20uzupelnienia_REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 56/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/056/AWA/56_AWA_OT.423.1.20.2023%20Rozlytrek%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "476975e8fb34a813fd7a838742e028d8e903f35bf147cbaa43b6b33e2559da04",
+   "rozmiar": 2171830,
+   "tekst": "teksty/aotmit/2023/056/AWA_476975e8fb.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/056_AWA_476975e8_56_AWA_OT.423.1.20.2023_20Rozlytrek_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 56/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/056/UW/56_UW_FORM_OT.4231.20.2023_Rozlytrek.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "b9e5a1906b9a036e58b119d6b1daf5f7d85c6ad2d5d450b2295c8a684932a8bf",
+   "rozmiar": 41505,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/056_UW_b9e5a190_56_UW_FORM_OT.4231.20.2023_Rozlytrek.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 85/2023 do zlecenia 56/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/056/SRP/U_30_217_31072023_s_85_Rozlytrek_entrectinibum_w%20ref_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "32ac3c22e17c67c2bada34e338f115aa8b8b5797e1ffa3f2f1347ff221eeefdf",
+   "rozmiar": 305403,
+   "tekst": "teksty/aotmit/2023/056/SRP_32ac3c22e1.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/056_SRP_32ac3c22_U_30_217_31072023_s_85_Rozlytrek_entrectinibum_w_20ref_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja do zlecenia 56/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/056/REK/2023%2008%2004%20BP%20Rekomendacja%20nr%2086_2023%20Rozlytrek_publikacja_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "5cf4af5ce30b0583451f7207f7c34a676cf7c38f36a04c46eb7103479abb33bc",
+   "rozmiar": 398839,
+   "tekst": "teksty/aotmit/2023/056/REK_5cf4af5ce3.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/056_REK_5cf4af5c_2023_2008_2004_20BP_20Rekomendacja_20nr_2086_2023_20Rozlytrek_publikacja_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Prof. dr hab. n. med. Paweł Krawczyk Kierownik Pracowni Immunologii i Genetyki Uniwersytet Medyczny w Lublinie",
+  "Lek. med. Izabella Dębicka Specjalista chorób płuc, specjalista onkologii klinicznej DCOPiH Wrocław",
+  "Aleksandra Wilk Dyrektor Sekcji Raka Płuca Fundacja TO SIĘ LECZY"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego: Rozlytrek (entrektynib) w ramach programu lekowego: „Leczenie pacjentów z guzami litymi z fuzją genu receptorowej kinazy tyrozynowej dla neurotrofin (NTRK)”",
+ "awa_nr": "BIP – 56/2023 analiza OT.423.1.20.2023",
+ "utworzono": "2023-07-18 10:53:43",
+ "poprawiono": "2023-08-08 17:01:06",
+ "data_wplyniecia": "2023-05-16",
+ "nr": "56/2023",
+ "lp": 56,
+ "rok": 2023,
+ "produkt_lista": "Rozlytrek, Entrectinibum, Kapsułki twarde, 100 mg, 30, kaps., GTIN: 07613326024891,Rozlytrek, Entrectinibum, Kapsułki twarde, 200 mg, 30, kaps., GTIN: 07613326024624,",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

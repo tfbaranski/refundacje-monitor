@@ -1,0 +1,323 @@
+
+Awalglukozydaza alfa (Nexviadyme®) w leczeniu choroby Pompego 
+ HTA Consulting 2023 (www hta pl) Strona 2 
+HTA Consulting 
+ul. Starowiślna 17/3 
+31-038 Kraków 
+Tel.: +48 (0) 12 421-88-32 
+www.hta.pl 
+ 
+Projekt zakończono:  28 listopada 2022 roku  
+ 
+ 
+ 
+ 
+    
+ 
+         
+ 
+        
+     
+     
+  
+ 
+ 
+Zgodnie z procedurami firmy HTA Consulting analizę poddano wewnętrznej kontroli jakości 
+w następujących obszarach: 
+ 
+    
+ 
+ 
+ 
+Powielanie tego dokumentu w całości, w częściach, jak również wykorzystywanie całości tekstu lub jego 
+fragmentów wymaga zgody właściciela praw majątkowych oraz podania źródła. 
+ 
+ 
+ 
+Analiza została sfinansowana i przeprowadzona na zlecenie: 
+Sanofi-Aventis Sp.z o.o. 
+ul. Bonifraterska 17 
+00-203 Warszawa 
+ 
+  
+  
+Awalglukozydaza alfa (Nexviadyme®) w leczeniu choroby Pompego 
+ HTA Consulting 2023 (www hta pl) Strona 3 
+Spis treści 
+1. WSTĘP ............................................................................................................................. 6 
+1.1. Cel analizy problemu decyzyjnego ........................................................................................................ 6 
+1.2. Uzasadnienie celu analizy ..................................................................................................................... 6 
+2. PROBLEM ZDROWOTNY ................................................................................................... 8 
+2.1. Definicja i klasyfikacja ............................................................................................................................ 8 
+2.2. Epidemiologia ........................................................................................................................................ 8 
+2.3. Etiopatogeneza .....................................................................................................................................11 
+2.4. Rozpoznanie i obraz kliniczny ..............................................................................................................13 
+2.5. Rokowanie ............................................................................................................................................16 
+2.6. Leczenie ...............................................................................................................................................19 
+2.7. Ocena skuteczności leczenia ...............................................................................................................23 
+2.8. Obciążenie społeczno-ekonomiczne ....................................................................................................29 
+2.8.1. Aspekty społeczne .................................................................................................................. 29 
+2.8.2. Aspekty ekonomiczne ............................................................................................................. 30 
+3. WYTYCZNE PRAKTYKI KLINICZNEJ................................................................................ 34 
+4. FINANSOWANIE POSZCZEGÓLNYCH OPCJI TERAPEUTYCZNYCH .................................. 41 
+4.1. Status rejestracyjny i refundacyjny w Polsce ........................................................................................41 
+4.2. Rekomendacje finansowe agencji HTA ................................................................................................41 
+4.3. Proponowany program lekowy .............................................................................................................42 
+5. AKTUALNA PRAKTYKA KLINICZNA ................................................................................ 48 
+6. DEFINIOWANIE PROBLEMU DECYZYJNEGO ................................................................... 52 
+6.1. Populacja ..............................................................................................................................................52 
+6.2. Interwencja ...........................................................................................................................................52 
+6.3. Komparator ...........................................................................................................................................52 
+6.4. Punkty końcowe ...................................................................................................................................53 
+6.5. Metodyka ..............................................................................................................................................53 
+6.6. Podsumowanie .....................................................................................................................................53 
+7. CHARAKTERYSTYKA INTERWENCJI I KOMPARATORA .................................................. 54 
+7.1. Awalglukozydaza alfa (Nexviadyme®) ..................................................................................................54 
+7.2. Alglukozydaza alfa (Myozyme®) ...........................................................................................................55 
+8. BIBLIOGRAFIA ............................................................................................................... 57 
+9. SPIS TABEL, RYSUNKÓW I WYKRESÓW ......................................................................... 61 
+Awalglukozydaza alfa (Nexviadyme®) w leczeniu choroby Pompego 
+ HTA Consulting 2023 (www hta pl) Strona 4 
+Indeks skrótów 
+6MWT Test 6-minutowego marszu 
+(6-minute walk test) 
+AlAT Aminotransferaza alaninowa 
+AspAT Aminotransferaza asparaginowa 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+CADTH Kanadyjska agencja HTA 
+(Canadian Agency for Drugs and Technologies in Health) 
+ChPL Charakterystyka Produktu Leczniczego 
+CRIM Syntetyzujący krzyżowo reagujący materiał immunologiczny 
+(Cross-reactive immunologic material) 
+EMA Europejska Agencja Leków 
+(Europe Medicines Agency) 
+EQ-5D Kwestionariusz do oceny jakości życia 
+(Euro-Quality of Life Questionnaire 5-Dimensions) 
+ERT Enzymatyczna terapia zastępcza 
+(Enzymatic replacement therapy) 
+FVC Natężona pojemność życiowa 
+(Forced vital capacity) 
+GAA Kwaśna α-1,4-glukozydaza 
+(Acid α-1,4-glucosidase) 
+GMFM-88 Test do oceny sprawności motorycznej 
+(Gross Motor Function Measure-88) 
+GSGC Test do oceny sprawności motorycznej 
+(Gait, Stair, Gower’s Maneuver, Chair) 
+HAS Francuska agencja HTA 
+(Haute Autorité de Santé) 
+HEX4 Tetrasacharyd glukozy 
+(Hexose tetrasaccharide) 
+HHD Test do oceny siły mięśni 
+(Hand-held dynamometry) 
+HTA Ocena technologii medycznych 
+(Health technology assessment) 
+Awalglukozydaza alfa (Nexviadyme®) w leczeniu choroby Pompego 
+ HTA Consulting 2023 (www hta pl) Strona 5 
+ICD-10 Międzynarodowa Statystyczna Klasyfikacja Chorób i Problemów Zdrowotnych 
+IQWIG Niemiecka agencja HTA 
+(Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen) 
+LDH Dehydrogenaza mleczanowa 
+(Lactate dehydrogenase) 
+MEP Maksymalne ciśnienie wydechowe  
+(Maximal expiratory pressure)  
+MIP Maksymalne ciśnienie wdechowe  
+(Maximal inspiratory pressure) 
+NFZ Narodowy Fundusz Zdrowia 
+NICE Brytyjska agencja HTA 
+(National Institute for Health and Clinical Excellence) 
+PBAC Australijska agencja HTA 
+(Pharmaceutical Benefits Advisory Committee) 
+PDIS Kwestionariusz do oceny obciążenia chorobą Pompego 
+(Pompe Disease Impact Scale) 
+PDSS Kwestionariusz do oceny nasilenia choroby Pompego 
+(Pompe Disease Symptom Scale) 
+PGIC Kwestionariusz do oceny zmiany jakości życia po zastosowaniu leczenia 
+(Patient Global Impression of Change) 
+QMFT Test do oceny sprawności motorycznej 
+(Quick Motor Function Test) 
+R-PACT Kwestionariusz do oceny nasilenia choroby Pompego 
+(Rasch-built Pompe specific activity scale) 
+SF-12 Kwestionariusz do oceny jakości życia 
+(12-Items Short-Form Health Survey) 
+SMC Szkocka agencja HTA 
+(Scottish Medicine Consortium) 
+ 
+Awalglukozydaza alfa (Nexviadyme®) w leczeniu choroby Pompego 
+ HTA Consulting 2023 (www hta pl) Strona 6 
+1. Wstęp 
+1.1. Cel analizy problemu decyzyjnego 
+Celem analizy problemu decyzyjnego jest zaplanowanie procesu zmierzającego do przygotowania 
+analiz oceny technologii medycznych, które będą częścią wniosku o finansowanie produktu leczniczego 
+Nexviadyme® (awalglukozydaza alfa) u pacjentów z chorobą Pompego, spełniających kryteria do 
+proponowanego programu lekowego.  
+W ramach analizy problemu decyzyjnego uwzględniono następujące aspekty: 
+1. opis problemu zdrowotnego, 
+2. aktualne standardy postępowania we wskazaniu obejmującym leczenie choroby Pompego (practice 
+guidelines) w Polsce i na świecie, 
+3. opcje terapeutyczne dostępne w Polsce, 
+4. aktualny status rejestracyjny i refundacyjny poszczególnych opcji terapeutycznych w Polsce,  
+5. analizę rekomendacji dotyczących finansowania terapii awalglukozydazą alfa wydanych przez 
+agencje HTA w Polsce i na świecie, 
+6. wybór opcji terapeutycznych, z którymi należy porównać terapię awalglukozydazę alfa 
+(komparatorów) w analizach oceny technologii medycznych wraz z uzasadnieniem, 
+7. proponowany zakres oraz metodykę analiz oceny technologii medycznych wymaganych do 
+wnioskowania o finansowanie awalglukozydazy alfa ze środków publicznych. 
+1.2. Uzasadnienie celu analizy 
+Choroba Pompego jest ultra-rzadką chorobą genetyczną, której przyczyną jest mutacja w genie 
+kodującym kwaśną α-1,4-glukozydazę. Jest to enzym, którego fizjologiczną funkcją jest rozkład 
+glikogenu w lizosomach komórek. Niedobór ilości i/lub aktywności tego enzymu powoduje nadmierne 
+gromadzenie się glikogenu w komórkach mięśniowych, co skutkuje ich uszkodzeniem. W wyniku 
+progresji choroby dochodzi do osłabienia mięśni, co związane jest z pogorszeniem czynności 
+oddechowych i motorycznych chorego. W konsekwencji choroba może prowadzić do unieruchomienia 
+pacjenta na wózku inwalidzkim i przedwczesnego zgonu na skutek niewydolności oddechowej [1–3]. 
+Wyróżnia się dwie postacie choroby Pompego: wczesną – ujawniającą się przed pierwszym rokiem 
+życia i prowadzącą do zgonu w ciągu kilkunastu miesięcy w przypadku braku zastosowania leczenia, 
+oraz późną, której pierwsze objawy manifestują się w dzieciństwie lub dorosłości, a stopień nasilenia 
+niepełnosprawności oraz skrócenie przeżycia są zindywidualizowane [1–3]. 
+Obecnie jedynym sposobem leczenia przyczynowego obydwu postaci choroby Pompego jest 
+egzogenna suplementacja rekombinowanego enzymu, czyli enzymatyczna terapia zastępcza (ERT, 
+Awalglukozydaza alfa (Nexviadyme®) w leczeniu choroby Pompego 
+ HTA Consulting 2023 (www hta pl) Strona 7 
+enzyme replacement therapy). Do niedawna jedynym zarejestrowanym w Europie preparatem ERT był 
+produkt leczniczy Myozyme® (alglukozydaza alfa), finansowany w Polsce w ramach programu lekowego 
+B.22 „Leczenie choroby Pompego” [4]. Pomimo, że terapia ta miała ogromny wpływ na naturalny 
+przebieg choroby, wydłużając przeżycie u chorych z postacią wczesną, jak i poprawiając sprawność 
+pacjentów z chorobą późną, nadal istnieją niezaspokojone potrzeby terapeutyczne w tej grupie chorych. 
+Jak wskazują długoletnie dane z badań obserwacyjnych, w tym np. rejestru osób z chorobą Pompego 
+(Pompe Registry), początkowa poprawa parametrów czynności oddechowej i sprawności motorycznej 
+po zastosowaniu ERT ulega wyhamowaniu w perspektywie wieloletniej [5].  
+Przyczyną suboptymalnej odpowiedzi na leczenie w długoterminowym horyzoncie czasowym może być 
+rozwój przeciwciał skierowanych przeciwko rekombinowanemu enzymowi (anty-glukozydaza), 
+obniżających skuteczność leczenia. W szczególności dotyczy to podgrupy pacjentów z wczesną 
+postacią z tzw. statusem CRIM- (cross-reactivity immunologic material), którzy nie syntetyzują 
+fizjologicznie nawet śladowych ilości kwaśnej α-1,4-glukozydazy. W konsekwencji w tej grupie chorych 
+przeciwciała hamujące działanie alglukozydazy alfa pojawiają się znacznie wcześniej niż u pacjentów 
+z postacią późną, a ponadto występuje u nich podwyższone ryzyko ciężkich i zagrażających życiu 
+reakcji związanych z wlewem [6]. Innym powodem progresji choroby pomimo leczenia jest brak 
+możliwości rozkładu glikogenu przez alglukozydazę alfa w komórkach nerwowych. W literaturze 
+sugeruje się, że nagromadzenie glikogenu w neuronach w długoterminowym horyzoncie czasowym 
+może niwelować pozytywne efekty leczenia obserwowane w komórkach mięśniowych [7].  
+Poprawa w tej grupie chorych może zostać osiągnięta poprzez włączenie do finansowania nowego 
+rekombinowanego enzymu – awalglukozydazy alfa (Nexviadyme®), który został zarejestrowany przez 
+EMA w czerwcu 2022 [8]. Enzym ten w porównaniu do alglukozydazy alfa posiada 15 razy więcej 
+mannozo-6-fosforanu na swojej powierzchni, za pośrednictwem którego możliwe jest wnikanie 
+rekombinowanego enzymu do komórek. Jak wykazały przeprowadzone badania przedkliniczne, 
+zarówno na modelach komórkowych, jak i zwierzęcych zwiększenie reszt fosforanowych związane jest 
+z istotnie większym wnikaniem enzymu do zmienionych chorobowo komórek, a w konsekwencji nawet 
+5-krotnie wydajniejszym usuwaniem glikogenu z komórek [9–11]. Dotychczas opublikowane badania 
+kliniczne (COMET, mini-COMET) wskazują, że awalglukozydaza alfa jest opcją terapeutyczną o co 
+najmniej porównywalnej skuteczności do alglukozydazy alfa, a w wybranych punktach końcowych 
+obserwowano różnice na korzyść nowej wersji enzymu [12, 13]. Dodatkowo, dostępne dane z dłuższych 
+obserwacji (NEO-EXT) potwierdzają utrzymywanie się korzystnego efektu terapeutycznego w wyniku 
+leczenia awalglukozydazą alfa w wieloletnim oknie czasowym [14]. Światowi eksperci kliniczni 
+prowadzący pacjentów z chorobą Pompego są zgodni, że opisywane różnice pomiędzy działaniem 
+enzymów mają charakter istotny klinicznie i w długoterminowej horyzoncie czasowym będą związane 
+z poprawą stanu pacjenta wskutek zastosowania awalglukozydazy alfa w porównaniu z alglukozydazą 
+alfa [12]. Dodatkowo, czas przygotowania nowej wersji produktu do wlewu jest znacząco krótszy, co 
+związane jest z korzyściami dla personelu i świadczeniodawców (możliwość przyjęcia i obsłużenia 
+większej liczby pacjentów w tym samym czasie). Mając na uwadze powyższe, zasadnym jest objęcie 
+refundacją awalglukozydazy alfa. 
+Awalglukozydaza alfa (Nexviadyme®) w leczeniu choroby Pompego 
+ HTA Consulting 2023 (www hta pl) Strona 8 
+2. Problem zdrowotny 
+2.1. Definicja i klasyfikacja 
+Choroba Pompego (ICD-10-CM: E74.02), zwana również glikogenozą typu II, jest ultra-rzadką 
+i dziedziczoną autosomalnie recesywnie chorobą genetyczną, należącą do grona chorób 
+spichrzeniowych glikogenu (ICD-10: E74.0). Przyczyną choroby jest niedobór lizosomalnej kwaśnej 
+α-1,4-glukozydazy (kwaśnej maltazy) (GAA, acid alfa-glucosidase), tj. enzymu odpowiedzialnego za 
+rozkład glikogenu w lizosomach komórek, spowodowany mutacją w zlokalizowanym na chromosomie 
+17q25 genie dla tego enzymu (GAA). Konsekwencją niedoboru kwaśnej maltazy jest gromadzenie się 
+(spichrzanie) glikogenu w komórkach tkanek i narządów, w szczególności serca, wątroby, mięśni oraz 
+ośrodkowym układzie nerwowym, co prowadzi do ich postępującej niewydolności [1–3]. 
+Wyróżnia się 2 postaci choroby Pompego, w zależności od czasu pojawienia się objawów: 
+ postać o wczesnym początku (IOPD, infantile-onset Pompe disease), ujawniającą się w 1. roku 
+życia chorego, 
+ postać o późnym początku (LOPD, late-onset Pompe disease), która może ujawnić się w każdym 
+wieku po okresie niemowlęcym [1–3]. 
+2.2. Epidemiologia 
+DANE ŚWIATOWE 
+Uważa się, że postać o wczesnym początku odpowiada za nie więcej niż 20% wszystkich przypadków 
+choroby Pompego. Przyjmowane w literaturze wskaźniki rozpowszechnienia w populacji ogólnej 
+wynoszą: 
+  1:40 000 (1–9 na 100 tys.) dla obydwu postaci klinicznych,  
+ 1:140 000 – dla postaci niemowlęcej, 
+ 1:60 000 – dla postaci późnej [3, 15].  
+Wskaźniki te mogą być jednak niedoszacowane, ze względu na nieswoiste objawy utrudniające 
+postawienie rozpoznania w przypadku postaci późnej. Jak wykazały prowadzone w niektórych krajach 
+badania przesiewowe noworodków, częstość występowania schorzenia może być istotnie wyższa. 
+Rozpowszechnienie choroby Pompego na podstawie danych rzeczywistych wynosiła 1:4 400 na 
+Węgrzech, 1:8 684 w Austrii oraz 1:16 919 na Tajwanie [16].  
+Przeprowadzona w 2021 r. analiza dotycząca wariantów genu GAA wykazała natomiast, że 
+przewidywana częstość występowania choroby Pompego na świecie może wynosić 4,3 na 100 tys. 
+Awalglukozydaza alfa (Nexviadyme®) w leczeniu choroby Pompego 
+ HTA Consulting 2023 (www hta pl) Strona 9 
+żywych urodzeń (1:23 tys.), z czego najwyższą częstość odnotowywano w krajach Azji Wschodniej, tj. 
+8,25 na 100 tys. żywych urodzeń (1:12 tys.). W Europie przewidywaną częstość rozpowszechnia 
+choroby Pompego oszacowano na 7,27 na 100 tys. żywych urodzeń (1:14 tys.). Powyższe dane nie 
+dotyczą Finlandii, dla której rozpowszechnienie choroby Pompego jest znacznie niższe (Rysunek 1) 
+[17]. 
+DANE POLSKIE 
+Choroba Pompego należy do grupy chorób rzadkich, brak jest jednak szczegółowych wskaźników 
+epidemiologicznych dotyczących zapadalności, chorobowości i umieralności związanej z tą chorobą dla 
+Polski. 
+Ze względu na brak rejestru i oficjalnych danych epidemiologicznych, liczba potencjalnych osób 
+z chorobą Pompego w Polsce nie jest do końca znana [18]. Jedyne dane nt. rozpowszechnienia choroby 
+Pompego pochodzą z raportów dotyczących realizacji programu lekowego B.22 „Leczenie choroby 
+Pompego”. Liczba pacjentów w programie w ciągu ostatnich 5 lat była stała i nie przekraczała 
+50 chorych z postawionym rozpoznaniem choroby Pompego (Wykres 1) [19]. U około 20 pacjentów 
+chorobę zdiagnozowano we wczesnym dzieciństwie [20]. Szacuje się, że w Polsce może żyć nawet 400 
+chorych na chorobę Pompego, z których około 350 jest niezdiagnozowanych [18]. 
+Wykres 1.  
+Liczba osób leczonych alglukozydazą alfa w ramach programu lekowego B.22 „Leczenie choroby Pompego” [19] 
+ 
+ 
+41
+48 48 48 49
+0
+10
+20
+30
+40
+50
+60
+2017 2018 2019 2020 2021
+Awalglukozydaza alfa (Nexviadyme®) w leczeniu choroby Pompego 
+ HTA Consulting 2023 (www.hta.pl) Strona 10 
+Rysunek 1.  
+Przewidywana częstość występowania choroby Pompego w różnych rejonach świata na postawie analizy Park 2021 [17] 
+ 
+ 
+
+Awalglukozydaza alfa (Nexviadyme®) w leczeniu choroby Pompego 
+ HTA Consulting 2023 (www hta pl) Strona 11 
+2.3. Etiopatogeneza 
+ETIOLOGIA 
+Przyczyną choroby Pompego jest obecność mutacji w obrębie genu kodującego lizosomalny enzym 
+α-1,4-glukozydazę (GAA), znajdującego się na długim ramieniu chromosomu 17 (17q25). Do chwili 
+obecnej w bazie Human Gene Mutation Database opisano 779 mutacji genu GAA, związanych 
+z rozwojem choroby Pompego (stan na: 30.05.2022 r.). Mutacje dziedziczone są w sposób autosomalny 
+recesywny, co oznacza, że do wystąpienia objawów choroby konieczne jest posiadanie dwóch 
+zmutowanych alleli genu GAA, tj. pochodzących od matki i ojca, będących nosicielami mutacji (Rysunek 
+2).  
+Rysunek 2.  
+Mechanizm dziedziczenia choroby Pompego 
+ 
+ 
+
+Awalglukozydaza alfa (Nexviadyme®) w leczeniu choroby Pompego 
+ HTA Consulting 2023 (www hta pl) Strona 12 
+PATOGENEZA 
+Obecność mutacji w genie GAA prowadzi do niedoboru aktywności kwaśnej α-1,4-glukozydazy, 
+tj. enzymu należącego do hydrolaz lizosomalnych i uczestniczącego w rozkładzie glikogenu do glukozy 
+w lizosomach komórek. W zależności od rodzaju mutacji genetycznej, enzym ten może nie być w ogóle 
+syntetyzowany (aktywność enzymu <1%) lub jego ilość i/lub aktywność jest znacząco zmniejszona 
+(aktywność enzymu 1–40%).  
+Konsekwencją niedoboru kwaśnej α-1,4-glukozydazy jest postępująca akumulacja (spichrzanie) 
+glikogenu w komórkach tkanek i narządów, co prowadzi do upośledzenia ich funkcji, a w dalszej 
+kolejności do ich niewydolności. Najbardziej narażonymi na uszkodzenie są komórki, w których 
+fizjologicznie gromadzony jest glikogen, tj. mięśni szkieletowych, mięśnia sercowego i wątroby [1–3, 
+20]. 
+Rysunek 3.  
+Uproszczony patomechanizm choroby Pompego 
+ 
+ 

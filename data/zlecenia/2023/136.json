@@ -1,0 +1,111 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8267-136-2023-zlc",
+ "pola": {
+  "produkt": "Nubeqa, Darolutamidum, tabl. powl., 300 mg, 112 szt., GTIN: 05908229303337",
+  "wskazanie": "wynikające ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1833.2023.13.MKO; 07.12.2023",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji.",
+  "termin_uwag": "15.02.2024r. BIP – 136/2023, analiza nr OT.423.1.46.2023 Nubeqa (darolutamid) w ramach programu lekowego „Leczenie chorych na raka gruczołu krokowego (ICD-10 C61)” Robert Stryczek Bayer sp. z o.o. Uwaga 1 dotyczy rozbieżności w badaniu RCT i projekcie programu lekowego w zakresie przyjętego poziomu sprawności ECOG. Rozbieżność ta stanowi pewne ograniczenie włączonego badania, nie wpływa na ogólną ocenę skuteczności leku. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga 2 dotyczy niezgodności komparatorów między analizami Uwaga zasadna, analitycy zgadzają się ze stanowiskiem wnioskodawcy. Uwaga 3 dotyczy obliczeń własnych Agencji w zakresie BIA Uwaga zasadna, jednak wykorzystanie potencjalnie zawyżonych prognoz KRN stanowi założenie konserwatywne (zawyżające wydatki płatnika). Uwaga nie wpływa na ostateczne wnioskowanie z AWA. Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych (niewpłynięcie do Agencji oryginału w wymaganym terminie)."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 136/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/136/AW/Nubeqa_APD_mHSPC_v_2_0_zaczernione.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "261cddefd8052279b54a63ff75f46aaf31c65e57ff398fa21d6752f5d70585ee",
+   "rozmiar": 5186991,
+   "tekst": "teksty/aotmit/2023/136/AW_261cddefd8.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/136_AW_261cddef_Nubeqa_APD_mHSPC_v_2_0_zaczernione.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 136/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/136/AW/Nubeqa_AK_mHSPC_v_2_0_zaczernione.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "1d85956c8bdae35b3b83d0469b9ea2e69ed5c54d8a5cb25713d3c789b2640313",
+   "rozmiar": 20062745,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/136_AW_1d85956c_Nubeqa_AK_mHSPC_v_2_0_zaczernione.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 136/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/136/AW/Nubeqa_AE_mHSPC_minimalne_zaczernione.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "2fa7f05338fed6b4a90b04fc38c63569d59290c6216ff6cf364ed5fa9a21d353",
+   "rozmiar": 6541298,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/136_AW_2fa7f053_Nubeqa_AE_mHSPC_minimalne_zaczernione.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 136/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/136/AW/Nubeqa_BIA_mHSPC_v_2_0_zaczernione.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "ed2680e58828e9a490fa94f90dfec01660a061fac43716012c9bb7e30693b773",
+   "rozmiar": 3643054,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/136_AW_ed2680e5_Nubeqa_BIA_mHSPC_v_2_0_zaczernione.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 136/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/136/AW/Nubeqa_AR_mHSPC_minimalne_zaczernione.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "f1a315357b8188f7ef7b6ea78b14a087d4b857e7171f541ccecdf0f3ceb4e5e6",
+   "rozmiar": 553581,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/136_AW_f1a31535_Nubeqa_AR_mHSPC_minimalne_zaczernione.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 136/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/136/AWA/2024%2001%2008%20OT%20AWA%20Nubeqa%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "f29a27d863e73f9769bbd71a58d4a571391d3abb1dfeaa3498913e3901703865",
+   "rozmiar": 1429561,
+   "tekst": "teksty/aotmit/2023/136/AWA_f29a27d863.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/136_AWA_f29a27d8_2024_2001_2008_20OT_20AWA_20Nubeqa_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 136/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/136/UW/136_UW_KOM_OT.4231.1.46.2023_Nubeqa_BIP.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "18c4498c9b5b3a5c3467f0e0182e44bb365278b45eceaf34c0212fc2fef33059",
+   "rozmiar": 58536,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/136_UW_18c4498c_136_UW_KOM_OT.4231.1.46.2023_Nubeqa_BIP.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 15/2024 do zlecenia 136/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/136/SRP/U_401_8_36_19022024_s_15_Nubeqa_darolutamidum_w%20ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "0ecaf7c9e96b1a053a70c4940764f981b148022f344b57f46d95f0e1a4161633",
+   "rozmiar": 312026,
+   "tekst": "teksty/aotmit/2023/136/SRP_0ecaf7c9e9.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/136_SRP_0ecaf7c9_U_401_8_36_19022024_s_15_Nubeqa_darolutamidum_w_20ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 16/2024 do zlecenia 136/2023.",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/136/REK/BP_RP_nr_16_2023%20NUBEQA_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "757c1cf97e1e90ee626e85f513ad85a18df630ffa9c227877961723815a9d2d7",
+   "rozmiar": 425136,
+   "tekst": "teksty/aotmit/2023/136/REK_757c1cf97e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/136_REK_757c1cf9_BP_RP_nr_16_2023_20NUBEQA_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Robert Stryczek Bayer sp. z o.o."
+ ],
+ "awa_tytul": "Nubeqa (darolutamid) w ramach programu lekowego „Leczenie chorych na raka gruczołu krokowego (ICD-10 C61)”",
+ "awa_nr": "BIP – 136/2023, analiza nr OT.423.1.46.2023",
+ "utworzono": "2023-12-13 10:27:01",
+ "poprawiono": "2024-03-08 15:04:51",
+ "data_wplyniecia": "2023-12-07",
+ "nr": "136/2023",
+ "lp": 136,
+ "rok": 2023,
+ "produkt_lista": "Nubeqa, Darolutamidum, tabl. powl., 300 mg, 112 szt., GTIN: 05908229303337",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

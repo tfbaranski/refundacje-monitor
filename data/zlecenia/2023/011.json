@@ -1,0 +1,120 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/7995-11-2023-zlc",
+ "pola": {
+  "produkt": "Vabysmo, farycymab, roztwór do wstrzykiwań, 120 mg/ml, 1 fiol. 0,24 ml 1 igła, GTIN: 07613326050708",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2384.2022.18.EBI; 13.03.2023",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej AOTMiT; stanowiska Rady Przejrzystości; rekomendacji Prezesa Agencji",
+  "termin_uwag": "30.06.2023r. OT.423.1.6.2023 Vabysmo (farycymab) w ramach programu lekowego: „Leczenie pacjentów z chorobami siatkówki (ICD-10: H35.3, H36.0)” Krzysztof Orłowski"
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 11/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/011/AW/011_AW_OT.423.1.6.2023_Vabysmo_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "39886a1bb9ae5718a276e6079794738236986a4eeadb8354698fd6fa2f6dfc8a",
+   "rozmiar": 1090539,
+   "tekst": "teksty/aotmit/2023/011/AW_39886a1bb9.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/011_AW_39886a1b_011_AW_OT.423.1.6.2023_Vabysmo_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 11/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/011/AW/011_AW_OT.423.1.6.2023_Vabysmo_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "aaf60ba3a9564abb718e05e87f6f39c89b178a931304b3715c8981cc72b8c030",
+   "rozmiar": 6090076,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/011_AW_aaf60ba3_011_AW_OT.423.1.6.2023_Vabysmo_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 11/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/011/AW/011_AW_OT.423.1.6.2023_Vabysmo_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "e4adc42762e7564d731e1836daff00515a8815753255b230469fb1503a4029af",
+   "rozmiar": 2392074,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/011_AW_e4adc427_011_AW_OT.423.1.6.2023_Vabysmo_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 11/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/011/AW/011_AW_OT.423.1.6.2023_Vabysmo_AWB.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "ff3acc1fe7b9c196d51c1bd8534ea829510defa1cec7335b7eb06e160aa890d7",
+   "rozmiar": 1236013,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/011_AW_ff3acc1f_011_AW_OT.423.1.6.2023_Vabysmo_AWB.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Aneks do zlecenia 11/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/011/AW/011_AW_OT.423.1.6.2023_Vabysmo_Odpowiedz_minimalne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "5a0c1258f304dc38c3c804482562bb910c395c923e134af36d3debdc6fd8cc33",
+   "rozmiar": 7115135,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/011_AW_5a0c1258_011_AW_OT.423.1.6.2023_Vabysmo_Odpowiedz_minimalne.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 11/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/011/AWA/011_AWA_OT.423.1.6.2023_Vabysmo_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "961256122c58fc46c350d3aa72d99a6dd4f8f276ae32eb0e53b68aa4bc96ffba",
+   "rozmiar": 1584700,
+   "tekst": "teksty/aotmit/2023/011/AWA_961256122c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/011_AWA_96125612_011_AWA_OT.423.1.6.2023_Vabysmo_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 11/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/011/UW/011_UW_FORM_OT.423.1.6.2023_Vabysmo.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "fd566cc1d57a2c20bfc32070eabc2a7c5535628aac82bb145ce1ad70fd4f5722",
+   "rozmiar": 39611,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/011_UW_fd566cc1_011_UW_FORM_OT.423.1.6.2023_Vabysmo.docx"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "011_UW_01_Orlowski_Bayer.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/011/UW/011_UW_01_Orlowski_Bayer.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "143ad83ab71664a0f295a3a0914943184b6d33b6ec849401379a25a9c8085a16",
+   "rozmiar": 424174,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/011_UW_143ad83a_011_UW_01_Orlowski_Bayer.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 71/2023 do zlecenia 11/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/011/SRP/U_26_187_03072023_s_71_Vabysmo_farycymabum_w%20ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "81b6b5afb8ffd27614ab176e2c83c318358bf4eef4ad77a3e8a507f392ddaa4b",
+   "rozmiar": 358658,
+   "tekst": "teksty/aotmit/2023/011/SRP_81b6b5afb8.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/011_SRP_81b6b5af_U_26_187_03072023_s_71_Vabysmo_farycymabum_w_20ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja do zlecenia 11/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/011/REK/2023%2007%2004%20BP%20Rekomendacja%20nr%2072_2023_Vabysmo_egz%20do%20publikacji_1769_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "370e1274ddb45a2d746af46e438761a77cd19db88b6108ce261bfd10f5e28e12",
+   "rozmiar": 479908,
+   "tekst": "teksty/aotmit/2023/011/REK_370e1274dd.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/011_REK_370e1274_2023_2007_2004_20BP_20Rekomendacja_20nr_2072_2023_Vabysmo_egz_20do_20publikacji_1769_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Krzysztof Orłowski"
+ ],
+ "awa_tytul": "Vabysmo (farycymab) w ramach programu lekowego: „Leczenie pacjentów z chorobami siatkówki (ICD-10: H35.3, H36.0)”",
+ "awa_nr": null,
+ "utworzono": "2023-03-20 14:15:43",
+ "poprawiono": "2023-07-06 11:36:50",
+ "data_wplyniecia": "2023-03-13",
+ "nr": "11/2023",
+ "lp": 11,
+ "rok": 2023,
+ "produkt_lista": "Vabysmo, farycymab, roztwór do wstrzykiwań, 120 mg/ml, 1 fiol. 0,24 ml 1 igła, GTIN: 07613326050708",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

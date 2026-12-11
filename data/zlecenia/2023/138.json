@@ -1,0 +1,121 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8271-138-2023-zlc",
+ "pola": {
+  "produkt": "Poteligeo, Mogamulizumabum, Koncentrat do sporządzania roztworu do infuzji, 4 mg/ml, 1, fiol. 5 ml, kod GTIN: 05038903004233",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1305.2023.17.PRU; 07.11.2023",
+  "dotyczy": "przygotowanie analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji.",
+  "termin_uwag": "17.01.2024r. BIP – 138/2023, analiza nr OT.423.1.42.2023 OPoteligeo (mogamulizumab) w ramach programu lekowego „Leczenie chorych na chłoniaki T-komórkowe (ICD 10 C84)” 1. Michał Opuchlik Kyowa Kirin Holdings B.V. Uwaga 1 dotyczy rozbieżności w badaniu RCT i projekcie programu lekowego w zakresie przyjętej skali ECOG. Rozbieżność ta stanowi pewne ograniczenie włączonego badania, nie wpływa na ogólną ocenę skuteczności leku. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga 2 i uwaga 3 dotyczą ograniczeń analizy MAIC Analitycy zgadzają się z faktem, że wnioskodawca przedstawił aktualnie najlepsze dostępne dane, a jedynym badaniem RCT jest MAVORIC. Analitycy podtrzymują stanowisko, że porównanie pośrednie oraz porównanie bezpośrednie z technologią niezarejestrowaną w UE stanowi znaczące ograniczenie przedstawionych analiz. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga 4 dotyczy braku przekazania bazy danych wykorzystanych w porównaniu pośrednim wnioskodawcy Wniosek refundacyjny może opierać się na recenzowanych publikacjach lub oszacowaniach wnioskodawcy, które następnie zostają zweryfikowane przez analityków Agencji. Wnioskodawca opisał metodykę przedstawionego porównania pośredniego, jednakże nie przekazał bazy danych pozwalających na powtórzenie ww. obliczeń, zatem nie mogły być one zweryfikowane. Analitycy Agencji podtrzymują swoje stanowisko. Uwaga 5 dotyczy oszacowania udziałów rynkowych w BIA Analitycy Agencji podtrzymują, że precyzyjne oszacowanie udziałów rynkowych technologii medycznych nie jest możliwe, dlatego przyjęte szacunki ekspertów klinicznych wydają się być adekwatnym rozwiązaniem. Mimo to należy mieć na uwadze obarczenie niepewnością ww. szacunków. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga 6 dotyczy oszacowania populacji docelowej uwzględnionej w BIA Analitycy Agencji podtrzymują swoje stanowisko dotyczące przyjętej metodyki oszacowania populacji docelowej w przedmiotowym zakresie. Dane te są zbieżne z oszacowaniami i praktyką ekspertów klinicznych specjalizujących się w przedmiotowym wskazaniu, poproszonych o opinię przez Agencję."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 138/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/138/AW/Poteligeo%20(mogamulizumab)_APD_1.1_na%20czarno.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "d7f809dd0d2748940825aaa066363a5a26e9c010f5e3d18cb8c5d41f0dbda5ad",
+   "rozmiar": 1309342,
+   "tekst": "teksty/aotmit/2023/138/AW_d7f809dd0d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/138_AW_d7f809dd_Poteligeo_20_mogamulizumab__APD_1.1_na_20czarno.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 138/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/138/AW/Poteligeo%20(mogamulizumab)_AKL_1.1_na%20czarno.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "034fae360a44bbfb8a8c2175679d301e75062f481325137263df60cefb66e357",
+   "rozmiar": 3698658,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/138_AW_034fae36_Poteligeo_20_mogamulizumab__AKL_1.1_na_20czarno.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 138/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/138/AW/Poteligeo%20(mogamulizumab)_AE_1.1_na%20czarno.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "03eddca6c96a26f2bea532ee3343d21701ff5bb7d10eb94b2fedd56655171535",
+   "rozmiar": 6218898,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/138_AW_03eddca6_Poteligeo_20_mogamulizumab__AE_1.1_na_20czarno.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 138/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/138/AW/Poteligeo%20(mogamulizumab)_BIA_1.1_na%20czarno.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "1dfb1758b6096e020ced93162a0ae85a566e55a646afd93952ed4ee8568b2c61",
+   "rozmiar": 1006685,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/138_AW_1dfb1758_Poteligeo_20_mogamulizumab__BIA_1.1_na_20czarno.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 138/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/138/AW/Poteligeo%20(mogamulizumab)_AR_1.0_na%20czarno.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "1a29c07ffdfd3d3925a303f28e0424f4c547aea40bedbc7d598c475045697160",
+   "rozmiar": 252134,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/138_AW_1a29c07f_Poteligeo_20_mogamulizumab__AR_1.0_na_20czarno.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 138/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/138/AWA/2024%2001%2008%20OT%20AWA%20Poteligeo%20BIP%20poprawione%20zakreslenia_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "f68e17b868600ea7c55ff507c4705ce20a726095636205c75e682ce011961c5d",
+   "rozmiar": 1090848,
+   "tekst": "teksty/aotmit/2023/138/AWA_f68e17b868.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/138_AWA_f68e17b8_2024_2001_2008_20OT_20AWA_20Poteligeo_20BIP_20poprawione_20zakreslenia_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 138/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/138/UW/138_UW_KOM_OT.4231.1.39.2023_Poteligeo_BIP.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "8be4f3c5d9a15c6ef104757f0b5cf30c2bed7a302fff7d1d36fa80dcb199201b",
+   "rozmiar": 53032,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/138_UW_8be4f3c5_138_UW_KOM_OT.4231.1.39.2023_Poteligeo_BIP.docx"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "2024_01_17_uwagi_AWA_Opuchlik_czarne.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/138/UW/2024_01_17_uwagi_AWA_Opuchlik_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "e0ae36652f6d9d76856d24ef9edcad2e59039ffa1ade356519351293bb8ba5c8",
+   "rozmiar": 521372,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/138_UW_e0ae3665_2024_01_17_uwagi_AWA_Opuchlik_czarne.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 6/2024 do zlecenia 138/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/138/SRP/U_401_4_9_22012024_s_6_Poteligeo_w%20ref_%20do_publ.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "f7341efc4909e7bcaf27e538b79f1e1617de68404a93b82747b26491102d6d7b",
+   "rozmiar": 262861,
+   "tekst": "teksty/aotmit/2023/138/SRP_f7341efc49.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/138_SRP_f7341efc_U_401_4_9_22012024_s_6_Poteligeo_w_20ref__20do_publ.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 6/2024 do zlecenia 138/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/138/REK/BP%20RP%206_2024%20Poteliego%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "043faf03aea9b53b3d52c7c78799f94b43b316125b95a1477c5f9cfca0b56e07",
+   "rozmiar": 445114,
+   "tekst": "teksty/aotmit/2023/138/REK_043faf03ae.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/138_REK_043faf03_BP_20RP_206_2024_20Poteliego_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Lp.",
+  "1."
+ ],
+ "awa_tytul": "OPoteligeo (mogamulizumab) w ramach programu lekowego „Leczenie chorych na chłoniaki T-komórkowe (ICD 10 C84)”",
+ "awa_nr": "BIP – 138/2023, analiza nr OT.423.1.42.2023",
+ "utworzono": "2023-12-14 10:08:13",
+ "poprawiono": "2024-01-31 19:53:14",
+ "data_wplyniecia": "2023-11-07",
+ "nr": "138/2023",
+ "lp": 138,
+ "rok": 2023,
+ "produkt_lista": "Poteligeo, Mogamulizumabum, Koncentrat do sporządzania roztworu do infuzji, 4 mg/ml, 1, fiol. 5 ml, kod GTIN: 05038903004233",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

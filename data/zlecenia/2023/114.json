@@ -1,0 +1,158 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8222-114-2023-zlc",
+ "pola": {
+  "produkt": "Repatha, Evolocumabum, roztwór do wstrzykiwań, 140 mg, 2, wstrzykiwacze, kod GTIN: 05909991224370",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.226.2023.30.SGÓ; 15.09.2023",
+  "dotyczy": "przygotowania materiałów analitycznych, wydania opinii Rady Przejrzystości",
+  "termin_uwag": "14.12.2023r. BIP – 114/2023, analiza nr OT.423.1.39.2023 Repatha (ewolokumab) w ramach programu lekowego „Leczenie pacjentów z zaburzeniami lipidowymi (ICD-10 E78.01, I21, I22, I25)” 1. Magdalena Maria Cysewska Amgen Uwaga 1 dotyczy rozbieżności w wyjściowym poziomie LDL-C w badaniach RCT oraz w projekcie programu lekowego. Rozbieżność ta stanowi pewne ograniczenie włączonych badań, jednak nie wpływa na ogólną ocenę skuteczności leku. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga 2 dotyczy różnic w schemacie modelu wnioskodawcy w AE wnioskodawcy oraz w AWA. Analitycy Agencji zweryfikowali zaprezentowany schemat modelu wnioskodawcy. Konstrukcja modelu prawidłowa. Sam schemat modelu został skopiowany z analiz wnioskodawcy. Różnice wynikają z ukrycia przez wnioskodawcę niektórych elementów modelu pod białymi polami, tak że są niewidoczne w wersji pdf i word, jednak pojawiają się przy kopiowaniu do AWA. Uwaga nie wpływa na wnioskowanie z AWA. Schemat modelu wnioskodawcy z uwag prawidłowy. Uwaga 3 dotyczy omyłki pisarskiej. Analitycy Agencji dziękują za zwrócenie uwagi. Jest: XXXX XXXXXXX XXXXXX XXXXXX XXXXXX XXXXX XXXXX XXXXX XXXXXX Powinno być: XXXX XXXX XXXXX XXXXXX XXXXXXX XXXXXXX XXXXXX XXXXX XXXXXXX Analitycy Agencji zwracają uwagę, że zaprezentowano wyniki modelu po aktualizacji, którego wyniki nieznacznie, tj. o X p.p. różnią się od modelu wnioskodawcy. Prawidłowe wyniki zostaną zaprezentowane na posiedzeniu Rady Przejrzystości. Uwaga 4 dotyczy oszacowania populacji docelowej. Analitycy podtrzymują swoje stanowisko – BIA wykonana prawidłowo, tj. ewentualnie zawyżająca populację docelową. Uwaga 5 dotyczy pokrycia zapotrzebowania wynikającego ze scenariusza maksymalnego. Analitycy Agencji podtrzymują swoje stanowisko, tj. zwracają uwagę, że zapotrzebowanie nie jest pokryte w scenariuszu maksymalnym. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga 6 dotyczy braku analizy wrażliwości w BIA. Analitycy Agencji podtrzymują swoje stanowisko. W opinii analityków Agencji wyniki analizy BIA prezentuje się w formacie BC [MIN, MAX], tj. scenariusz podstawowy [minimalny, maksymalny]. Analizę wrażliwości dla BIA prezentuje się natomiast jako scenariusze alternatywne w formacie BCA [MINA, MAXA], analogicznie jak ma to miejsce w AE. Samo zaprezentowanie scenariusza minimalnego i maksymalnego nie pozwala wnioskować o stabilności wyników BIA. Analitycy nie sugerują błędu wnioskodawcy, jedynie zwracają uwagę na ograniczą przydatność „analizy wrażliwości” obejmującej jedynie dwa scenariusze. Uwaga nie wpływa na wnioskowanie z AWA. 2. prof. Barbara Idzior-Waluś Uwaga do projektu programu lekowego. Dotyczy braku możliwości kontynuacji leczenia pacjentów pediatrycznych z HoFH po ukończeniu przez nich 18 r.ż. Uwaga jest zbieżna z uwagą do projektu lekowego przedstawioną w AWA. Uwaga nie wpływa na wnioskowanie z AWA. 3. dr n. med Małgorzata Waluś-Miarka Uwaga do projektu programu lekowego. Dotyczy braku możliwości kontynuacji leczenia pacjentów pediatrycznych z HoFH po ukończeniu przez nich 18 r.ż. Uwaga jest zbieżna z uwagą do projektu lekowego przedstawioną w AWA. Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 114/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/114/AW/APD_Repatha_FH_ped_v1.0_zaczerniona.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "c9af0a3de0b5b2887104a505fa7ec9310f7159efa9957f805de0ff7a0f267f7b",
+   "rozmiar": 44575709,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/114_AW_c9af0a3d_APD_Repatha_FH_ped_v1.0_zaczerniona.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 114/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/114/AW/AKL_Repatha_FH_ped_v1.0_zaczerniona.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "23e04b334823effaab2b54cda877f25c38c2b087303a42f78562b42690a42f7c",
+   "rozmiar": 52967319,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/114_AW_23e04b33_AKL_Repatha_FH_ped_v1.0_zaczerniona.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 114/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/114/AW/AE_Repatha_FH_ped_v1.0_zaczerniona.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "205bd4f62ca820516635f271784019986ceb3627426d713f90b68daa08d39071",
+   "rozmiar": 50997043,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/114_AW_205bd4f6_AE_Repatha_FH_ped_v1.0_zaczerniona.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 114/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/114/AW/BIA_Repatha_FH_ped_v1.1_zaczerniona.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "0f4eded6e07283ac3fd99807a25c0386e7643de88dc69c27095f3a4ee071559c",
+   "rozmiar": 16068168,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/114_AW_0f4eded6_BIA_Repatha_FH_ped_v1.1_zaczerniona.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 114/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/114/AW/AR_Repatha_FH_ped_v1.0_zaczerniona.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "7c0d2204d2107df9cf4e173001c9b3e32728238204e1b569919eef3b535c867b",
+   "rozmiar": 3938547,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/114_AW_7c0d2204_AR_Repatha_FH_ped_v1.0_zaczerniona.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie nr 1 do zlecenia 114/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/114/AW/Repatha_Uzupelnienie_30.10.2023_zaczerniona.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "678e10475b9483068986f8c704649bcac5f4fc68355434b4380ba857fb8763a6",
+   "rozmiar": 52632053,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/114_AW_678e1047_Repatha_Uzupelnienie_30.10.2023_zaczerniona.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie nr 2 do zlecenia 114/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/114/AW/Repatha_Uzupelnienie2_21.11.2023_zaczerniona.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "ff81fb6158b264fa1662d9cd7c252ea5dc68f21709f040870a4c936a0ccef419",
+   "rozmiar": 6399302,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/114_AW_ff81fb61_Repatha_Uzupelnienie2_21.11.2023_zaczerniona.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 114/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/114/AWA/2023%2012%2006%20OT%20AWA%20Repatha%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "a029ff97948c224e96768138bc2f369774cc1f7a44ee4ccea4029ed293386d53",
+   "rozmiar": 1116923,
+   "tekst": "teksty/aotmit/2023/114/AWA_a029ff9794.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/114_AWA_a029ff97_2023_2012_2006_20OT_20AWA_20Repatha_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 114/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/114/UW/114_UW_KOM_OT.4231.1.39.2023_Repatha_BIP.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "d433d7976bfee4832f652c8471da532f56be075fd640eb34057d7bf5497cd1b7",
+   "rozmiar": 57384,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/114_UW_d433d797_114_UW_KOM_OT.4231.1.39.2023_Repatha_BIP.docx"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "2023%2012%2014%20Amgen%20uwagi%20AWA%20czarne.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/114/UW/2023%2012%2014%20Amgen%20uwagi%20AWA%20czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "793eaa206f02c54d682ed98857e119e85c1cc67d277f61c65dddab6b11bf02d8",
+   "rozmiar": 6432798,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/114_UW_793eaa20_2023_2012_2014_20Amgen_20uwagi_20AWA_20czarne.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "2023%2012%2013%20Idzior-Waluś%20uwagi%20AWA%20czarne.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/114/UW/2023%2012%2013%20Idzior-Waluś%20uwagi%20AWA%20czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "28bdba8bfd1bd702c6e5375a07182993b8190734f9590cc80967d34def82daf4",
+   "rozmiar": 675282,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/114_UW_28bdba8b_2023_2012_2013_20Idzior-Walus_20uwagi_20AWA_20czarne.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "2023%2012%2014%20Waluś-Miarka%20uwagi%20AWA%20czarne.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/114/UW/2023%2012%2014%20Waluś-Miarka%20uwagi%20AWA%20czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "d7102121cce85f0ba30037c7f11ff8096621b126dad198cf5385f6c1bed02e87",
+   "rozmiar": 2611838,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/114_UW_d7102121_2023_2012_2014_20Walus-Miarka_20uwagi_20AWA_20czarne.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 148/2023 do zlecenia 114/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/114/SRP/U_401_50_348_18122023_s_148_Repatha_w%20ref(2).pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "012510063b9ea3afed0b0cdaf18aeffc535afff06d0cdb93261647697a10fe5f",
+   "rozmiar": 267007,
+   "tekst": "teksty/aotmit/2023/114/SRP_012510063b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/114_SRP_01251006_U_401_50_348_18122023_s_148_Repatha_w_20ref_2_.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 149/2023 do zlecenia 114/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/114/REK/RP%20nr%20149%20Repatha%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "6f091c470a9cc52b920a2985b2aaceca534c2ce80a78380f2ed8c75503b982db",
+   "rozmiar": 409216,
+   "tekst": "teksty/aotmit/2023/114/REK_6f091c470a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/114_REK_6f091c47_RP_20nr_20149_20Repatha_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Lp.",
+  "1.",
+  "2.",
+  "3."
+ ],
+ "awa_tytul": "Repatha (ewolokumab) w ramach programu lekowego „Leczenie pacjentów z zaburzeniami lipidowymi (ICD-10 E78.01, I21, I22, I25)”",
+ "awa_nr": "BIP – 114/2023, analiza nr OT.423.1.39.2023",
+ "utworzono": "2023-10-04 11:55:50",
+ "poprawiono": "2024-01-12 16:40:30",
+ "data_wplyniecia": "2023-09-15",
+ "nr": "114/2023",
+ "lp": 114,
+ "rok": 2023,
+ "produkt_lista": "Repatha, Evolocumabum, roztwór do wstrzykiwań, 140 mg, 2, wstrzykiwacze, kod GTIN: 05909991224370",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

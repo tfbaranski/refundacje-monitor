@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8183-98-2023-zlc",
+ "pola": {
+  "produkt": "Lamzede, Velmanase alfa, proszek do sporządzania roztworu do infuzji, 10 mg, we wskazaniu: alfa-mannozydoza u pacjenta kontynuującego leczenie, w którym odniósł korzyść.",
+  "wskazanie": "alfa-mannozydoza u pacjenta kontynuującego leczenie, w którym odniósł korzyść",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.3741.2022.10.KB; 21.06.2023",
+  "dotyczy": "zbadanie zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "OT.4211.11.2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/098/RPT/OT.4211.11.2023_Lamzede_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "57ce6494e35ffbadc71e47c8730fa727838b8dc90f07f97a6e6809570a4cf39c",
+   "rozmiar": 836010,
+   "tekst": "teksty/aotmit/2023/098/RPT_57ce6494e3.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/098_RPT_57ce6494_OT.4211.11.2023_Lamzede_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 116/2023 do zlecenia 98/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/098/SRP/U_401_39_280_02102023_s_116_Lamzede_import%20docelowy_prop_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "6549b75cffa65bbf8a3cafec5b16fac11a597d300b41e1b35f523e65efc77bf1",
+   "rozmiar": 378272,
+   "tekst": "teksty/aotmit/2023/098/SRP_6549b75cff.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/098_SRP_6549b75c_U_401_39_280_02102023_s_116_Lamzede_import_20docelowy_prop_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 117/2023 do zlecenia 98/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/098/REK/RP%20nr%20117_2023%20Lamzede%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "4f7b7b73e685a1e0afaeb50bea9c37c59f0f2ec5eb0770213ec535245d3b78d9",
+   "rozmiar": 406906,
+   "tekst": "teksty/aotmit/2023/098/REK_4f7b7b73e6.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/098_REK_4f7b7b73_RP_20nr_20117_2023_20Lamzede_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-08-08 14:34:36",
+ "poprawiono": "2024-01-15 18:10:56",
+ "data_wplyniecia": "2023-06-21",
+ "nr": "98/2023",
+ "lp": 98,
+ "rok": 2023,
+ "produkt_lista": "Lamzede, Velmanase alfa, proszek do sporządzania roztworu do infuzji, 10 mg, we wskazaniu: alfa-mannozydoza u pacjenta kontynuującego leczenie, w którym odniósł korzyść.",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

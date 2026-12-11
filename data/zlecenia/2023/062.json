@@ -1,0 +1,120 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8112-62-2023-zlc",
+ "pola": {
+  "produkt": "Entresto, Sacubitrilum Valsartanum, Tabletki powlekane, 24 mg 26 mg, 28, tabl., GTIN: 05909991245443 Entresto, Sacubitrilum Valsartanum, Tabletki powlekane, 49 mg 51 mg, 56, tabl., GTIN: 05909991245467 Entresto, Sacubitrilum Valsartanum, Tabletki powlekane, 97 mg 103 mg, 56, tabl., GTIN: 05909991245498",
+  "wskazanie": "u dorosłych pacjentów w leczeniu objawowej, przewlekłej niewydolności serca ze zmniejszoną frakcją wyrzutową",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.850.2023.3.DŻY PLR.4500.851.2023.3.DŻY PLR.4500.852.2023.3.DŻY; 15.06.2023",
+  "dotyczy": "Przygotowanie analizy weryfikacyjnej AOTMiT; stanowiska Rady Przejrzystości; rekomendacji Prezesa Agencji",
+  "termin_uwag": "7.09.2023r. OT.423.0.13.2023 Wniosek o objęcie refundacją leku Entresto (sacubitrilum + valsartanum) we wskazaniu: u dorosłych pacjentów w leczeniu objawowej, przewlekłej niewydolności serca ze zmniejszoną frakcją wyrzutową Aleksandra Frołow Rozdz. 6.4 str. 89, rozdz. 11 str. 102 Uwaga dotyczy fragmentu: „Istnieje również ryzyko, iż wskazanie refundacyjne może w praktyce klinicznej obejmować również populację szerszą niż wnioskowana, np.: pacjentów hospitalizowanych z powodu ostrej niewydolności serca.” Celem komentarza Agencji było wskazanie, iż biorąc pod uwagę wytyczne kliniczne, które formułują zalecenia dla populacji pacjentów ze zmniejszoną LVEF na podstawie zarówno badania PARADIGM-HF, jak i m.in. PIONEER-HF, istnieje ryzyko, iż wskazanie refundacyjne może w praktyce klinicznej obejmować również populację po hospitalizacji z powodu ostrej niewydolności serca (ustabilizowanych po epizodzie AHF) i zmniejszonej frakcji wyrzutowej. Powyższe wątpliwości mają szczególne znaczenie w kontekście wnioskowanego sposobu refundacji tj. refundacja apteczna, w realizacji, której brak jest ścisłych kryteriów kwalifikacji pacjentów do leczenia. Uwaga nie wpływa na wnioskowanie z AWA. Rozdz. 6.3.1 str. 85, rozdz. 6.3.3 str. 87-88, rozdz. 11 str. 102 Uwaga dotyczy komentarzy Agencji do szacunków populacji docelowej w AWB wnioskodawcy oraz obliczeń własnych AOTMiT. Zwrócono uwagę, iż analitycy AOTMiT błędnie zawyżyli wyniki analizy wpływu na budżet (oparli szacunki na zawyżonej liczebności populacji docelowej przedstawionej przez wnioskodawcę). Uwaga zasadna. Analitycy Agencji błędnie założyli, że wnioskodawca w oszacowaniach wyników analizy wpływu na budżet uwzględnił zużycie opakowań leku Entresto w przeliczeniu na pacjenta. Tym samym komentarz dotyczący szacunków populacji docelowej i (str. 85, podpunkt 2) oraz obliczenia własne analityków Agencji (rodz. 6.3.3) należy uznać za nieuzasadnione. Uwaga nie wpływa na wnioskowanie z AWA. Ma wpływ na obliczenia własne Agencji, co zostanie skorygowane. Rozdz. 6.3.1 str. 85, rozdz. 6.3.3 str. 87-88, rozdz. 11 str. 102 Uwaga dotyczy przedstawienia przez analityków Agencji wyników analizy wpływu na budżet dla perspektywy wspólnej: płatnika publicznego oraz pacjentów. W uwadze wskazano m.in., iż wyliczenia przedstawione przez AOTMiT oparte na założeniu wspólnej perspektywy analizy wpływu na budżet nie odzwierciedlają wyników wpływu na budżet płatnika publicznego tj. w sposób sztuczny i nieuzasadniony merytorycznie zawyżają wyniki obciążenia budżetu płatnika publicznego powiększając go o dopłaty pacjentów do wnioskowanej technologii (…) Należy podkreślić, że zapisy wytycznych HTA z 2016 r. dla oceny produktów leczniczych wskazują, iż (…) analizę wpływu na budżet należy przeprowadzić z perspektywy podmiotu zobowiązanego do finansowania świadczeń ze środków publicznych oraz – w przypadku współpłacenia – z perspektywy wspólnej płatników: płatnika publicznego i pacjentów. Dodatkowo w przypadku współpłacenia zalecane jest przedstawienie kosztów ponoszonych przez pacjenta, ich wartości średnich, a w uzasadnionych przypadkach także zakresu. Agencja staje więc na stanowisku, iż przedstawienie oszacowań z perspektywy wspólnej jest zasadne. Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 62/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/062/AW/62_AW_OT.423.0.13.2023%20Entresto_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "5f589e78d097e7ba0a6003ccc7d1fa2ebf971d5d410337fde52219694bad4d2e",
+   "rozmiar": 13586601,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/062_AW_5f589e78_62_AW_OT.423.0.13.2023_20Entresto_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 62/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/062/AW/62_AW_OT.423.0.13.2023%20Entresto_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "1952bfe49a2be4f48b66f650d03fbb56ba484b792d303e4556a973658b45770c",
+   "rozmiar": 12526158,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/062_AW_1952bfe4_62_AW_OT.423.0.13.2023_20Entresto_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 62/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/062/AW/62_AW_OT.423.0.13.2023%20Entresto_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "6bb3e982a8b1002af08508cfd2866cb4cff7afc074d435010c9f478a1630c68f",
+   "rozmiar": 10232000,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/062_AW_6bb3e982_62_AW_OT.423.0.13.2023_20Entresto_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 62/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/062/AW/62_AW_OT.423.0.13.2023%20Entresto_BIA_AR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "58e79706bc8f352e9c8650fdbecf143fb06535d05e253a216a5ebb57101e500d",
+   "rozmiar": 3727922,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/062_AW_58e79706_62_AW_OT.423.0.13.2023_20Entresto_BIA_AR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 62/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/062/AW/62_AW_OT.423.0.13.2023%20Entresto_Uzupelnienia.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "5b5acad2413dee8c104e24ee234580bcc5f7181f98b391da6a90ae484c088e8d",
+   "rozmiar": 2909041,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/062_AW_5b5acad2_62_AW_OT.423.0.13.2023_20Entresto_Uzupelnienia.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 62/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/062/AWA/62_AWA_OT.423.0.13.2023_Entresto_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "02acd47e9a32bed9cf78a3e9a4286688955ec62b96fc4fd523f17cc92e11da2e",
+   "rozmiar": 1877971,
+   "tekst": "teksty/aotmit/2023/062/AWA_02acd47e9a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/062_AWA_02acd47e_62_AWA_OT.423.0.13.2023_Entresto_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "ERRATA do raportu nr: OT.423.0.13.2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/062/AWA/62_OT.423.0.13.2023_AWA_Entresto_errata_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "2021691ca9600bf9270e8d77cb29a6ee838c44d71908b5e169e5314f69b5d523",
+   "rozmiar": 204925,
+   "tekst": "teksty/aotmit/2023/062/AWA_2021691ca9.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/062_AWA_2021691c_62_OT.423.0.13.2023_AWA_Entresto_errata_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 62/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/062/UW/62_UW_FORM_OT.423.0.13.2023_Entresto.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "89c7b03e237843c10f6f92bce4bf3e3017258cfc17383d39aa4b526e31ebbb1b",
+   "rozmiar": 39967,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/062_UW_89c7b03e_62_UW_FORM_OT.423.0.13.2023_Entresto.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 101/2023 do zlecenia 062/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/062/SRP/U_36_258_11092023_s_101_Entresto_w%20ref_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "30ac611ab4acd6b23f99ffc24660d0e9a3a83a192cd5b2fed3d00839bbc9ebb8",
+   "rozmiar": 360518,
+   "tekst": "teksty/aotmit/2023/062/SRP_30ac611ab4.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/062_SRP_30ac611a_U_36_258_11092023_s_101_Entresto_w_20ref_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 102/2023 do zlecenia 62/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/062/REK/RP%20nr%20102_2023%20Entresto%20BiP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "6327a6abb7dc68948e06fb9e993fc0b6b6b7a894c0372114e84201837ee929d0",
+   "rozmiar": 476168,
+   "tekst": "teksty/aotmit/2023/062/REK_6327a6abb7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/062_REK_6327a6ab_RP_20nr_20102_2023_20Entresto_20BiP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Aleksandra Frołow"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Entresto (sacubitrilum + valsartanum) we wskazaniu: u dorosłych pacjentów w leczeniu objawowej, przewlekłej niewydolności serca ze zmniejszoną frakcją wyrzutową",
+ "awa_nr": "OT.423.0.13.2023",
+ "utworzono": "2023-07-18 11:32:45",
+ "poprawiono": "2024-08-20 16:51:54",
+ "data_wplyniecia": "2023-06-15",
+ "nr": "62/2023",
+ "lp": 62,
+ "rok": 2023,
+ "produkt_lista": "Entresto, Sacubitrilum Valsartanum, Tabletki powlekane, 24 mg 26 mg, 28, tabl., GTIN: 05909991245443 Entresto, Sacubitrilum Valsartanum, Tabletki powlekane, 49 mg 51 mg, 56, tabl., GTIN: 05909991245467 Entresto, Sacubitrilum Valsartanum, Tabletki powlekane, 97 mg 103 mg, 56, tabl., GTIN: 05909991245498",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

@@ -1,0 +1,111 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8118-65-2023-zlc",
+ "pola": {
+  "produkt": "Dupixent, Dupilumabum, Roztwór do wstrzykiwań w ampułko-strzykawce, 300 mg (150 mg/ml), 2, amp.-strzyk. 2 ml z osłonką na igłę, GTIN: 05909991341435; Dupixent, Dupilumabum, Roztwór do wstrzykiwań we wstrzykiwaczu, 300 mg (150 mg/ml), 2, wstrzykiwacze 2 ml, GTIN: 05909991490614",
+  "wskazanie": "pacjenci z ciężkim przewlekłym zapaleniem nosa i zatok przynosowych z polipami nosa",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2420.2022.19.RBO PLR.4500.544.2023.12.RBO; 03.07.2023",
+  "dotyczy": "Przygotowanie analizy weryfikacyjnej AOTM, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji w związku z wnioskiem o objęcie refundacją i ustalenie cenu urzędowej produktu leczniczego",
+  "termin_uwag": "7.09.2023r. BIP – 65/2023, analiza nr OT.423.1.29.2023 Dupixent (dupilumab) w ramach programu lekowego „Leczenie chorych z zapaleniem nosa i zatok przynosowych z polipami nosa (ICD-10 J32, J33)” Marta Polkowska Sanofi-Aventis sp. z o.o Uwaga 1 Uwaga dotyczy wyników badań klinicznych dla wnioskowanej populacji pacjentów. Wnioskodawca wskazuje na nieopublikowane dane oraz wyniki badania Hopkins 2021 przemawiające za tym, że liczba wcześniejszych zabiegów chirurgicznych nie wpływa na skuteczność dupilumabu. Uwaga nie wpływa na wnioskowanie. Uwaga 2 Uwaga dotyczy dodatkowego scenariusza analizy wrażliwości uwzględniającego koszty leczenia astmy. Wnioskodawca podkreśla znaczenie tego scenariusza analizy wrażliwości (w scenariuszu dochodzi do zmiany wnioskowania). Wg prof. Kariny Jahnz-Różyk, Konsultant Krajowej w dz. alergologii, współwystępowanie astmy dotyczy ok. 50% ocenianej populacji. Uwaga nie wpływa na ostateczne wnioskowanie."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 65/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/065/AW/Dupixent%20(dupilumab)_APD_1.1_na%20czarno.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "e6a3faa29adabd5d49c8ea05bf1d4419e56ce90ef81317613f00f55333af215a",
+   "rozmiar": 1232075,
+   "tekst": "teksty/aotmit/2023/065/AW_e6a3faa29a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/065_AW_e6a3faa2_Dupixent_20_dupilumab__APD_1.1_na_20czarno.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 65/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/065/AW/Dupixent%20(dupilumab)_AKL_1.1_na%20czarno.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "8f0fc4c2d831c47807895523645e7caea66dab8d95b559bec95f8bb36e185fa2",
+   "rozmiar": 5002849,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/065_AW_8f0fc4c2_Dupixent_20_dupilumab__AKL_1.1_na_20czarno.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 65/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/065/AW/Dupixent%20(dupilumab)_AE_1.1_na%20czarno.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "a5d8a0bea178f5fb94c1972c6daedeadc1d145afc52dfc043c79882a11a085f6",
+   "rozmiar": 1487367,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/065_AW_a5d8a0be_Dupixent_20_dupilumab__AE_1.1_na_20czarno.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 65/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/065/AW/Dupixent%20(dupilumab)_BIA_1.1_na%20czarno.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "603c576d497813894d04cd6eeb60082111b58b035f10514c8b0def014a40cded",
+   "rozmiar": 972042,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/065_AW_603c576d_Dupixent_20_dupilumab__BIA_1.1_na_20czarno.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 65/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/065/AW/Dupixent%20(dupilumab)_AR_1.0_na%20czarno.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "41c26f1e6aebf0debe4e5c32b60da3ace72045906b6680917afdec0953a74eb6",
+   "rozmiar": 238424,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/065_AW_41c26f1e_Dupixent_20_dupilumab__AR_1.0_na_20czarno.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 65/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/065/AWA/2023%2008%2031%20OT%20AWA%20Dupixent%20BIP%204572_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "32be743db0fd6ae563a39496fb9e2e6ec91f383379deadb01b070c3b768441dd",
+   "rozmiar": 1457346,
+   "tekst": "teksty/aotmit/2023/065/AWA_32be743db0.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/065_AWA_32be743d_2023_2008_2031_20OT_20AWA_20Dupixent_20BIP_204572_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 65/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/065/UW/065_UW_FORM_OT.423.1.29.2023_Dupixent.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "4b7d26bbfe5515cafcbb27893ec65c04350ac2302b3bfb1bc4edb8fc48ea96de",
+   "rozmiar": 44936,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/065_UW_4b7d26bb_065_UW_FORM_OT.423.1.29.2023_Dupixent.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 99/2023 do zlecenia 065/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/065/SRP/U_36_256_11092023_s_99_Dupixent_w%20ref_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "4812a65a440278e20d14a4a3fa75c25aa456cea0d2c0fb832d98aa17f3b4d3c8",
+   "rozmiar": 370663,
+   "tekst": "teksty/aotmit/2023/065/SRP_4812a65a44.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/065_SRP_4812a65a_U_36_256_11092023_s_99_Dupixent_w_20ref_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 100/2023 do zlecenia 65/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/065/REK/RP_nr_100_%202023_Dupixent_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "92a22ce225b67d84bf394a13bf705a485e8ed2ae557a667858d0ed467e91434b",
+   "rozmiar": 415521,
+   "tekst": "teksty/aotmit/2023/065/REK_92a22ce225.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/065_REK_92a22ce2_RP_nr_100__202023_Dupixent_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Marta Polkowska Sanofi-Aventis sp. z o.o"
+ ],
+ "awa_tytul": "Dupixent (dupilumab) w ramach programu lekowego „Leczenie chorych z zapaleniem nosa i zatok przynosowych z polipami nosa (ICD-10 J32, J33)”",
+ "awa_nr": "BIP – 65/2023, analiza nr OT.423.1.29.2023",
+ "utworzono": "2023-07-18 13:12:20",
+ "poprawiono": "2023-10-04 13:45:48",
+ "data_wplyniecia": "2023-07-03",
+ "nr": "65/2023",
+ "lp": 65,
+ "rok": 2023,
+ "produkt_lista": "Dupixent, Dupilumabum, Roztwór do wstrzykiwań w ampułko-strzykawce, 300 mg (150 mg/ml), 2, amp.-strzyk. 2 ml z osłonką na igłę, GTIN: 05909991341435; Dupixent, Dupilumabum, Roztwór do wstrzykiwań we wstrzykiwaczu, 300 mg (150 mg/ml), 2, wstrzykiwacze 2 ml, GTIN: 05909991490614",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

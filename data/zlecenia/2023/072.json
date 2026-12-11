@@ -1,0 +1,43 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8135-72-2023-zlc",
+ "pola": {
+  "produkt": "Leki stosowane w programie lekowym B.97 \"Leczenie dorosłych chorych na pierwotną małopłytkowość immunologiczną (ICD-10: D69.3)\"",
+  "wskazanie": "Leczenie dorosłych chorych na pierwotną małopłytkowość immunologiczną",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR.4504.88.2023.WM; 06.02.2023",
+  "dotyczy": "Ocena zasadności wprowadzenia kompleksowej zmiany polegającej na utworzeniu nowej treści PL B.97 Leczenie dorosłych chorych na pierwotną małopłytkowość immunologiczną (ICD-10: D69.3)"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Plik raportu",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/072/RPT/72_RPT_OT.422.0.1.2023_zmiana_PL_B.97_16032023_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "59602a101c14f017884d80ec45ed1a588e76f83cc7128656448abca36f732932",
+   "rozmiar": 726092,
+   "tekst": "teksty/aotmit/2023/072/RPT_59602a101c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/072_RPT_59602a10_72_RPT_OT.422.0.1.2023_zmiana_PL_B.97_16032023_BIP.pdf"
+  },
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 36/2023 do zlecenia 72/2023 (Dodano: 10.08.2023 r.)",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/072/ORP/U_12_65_20032023_o_36_PL_B.97_31s_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "d3e9ab703bc43c7bfe0cc45840b53cb85e99ee87bc145ecd4b7bb582e6a1621a",
+   "rozmiar": 352841,
+   "tekst": "teksty/aotmit/2023/072/ORP_d3e9ab703b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/072_ORP_d3e9ab70_U_12_65_20032023_o_36_PL_B.97_31s_zacz_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-08-01 13:05:17",
+ "poprawiono": "2024-01-15 18:01:39",
+ "data_wplyniecia": "2023-02-06",
+ "nr": "72/2023",
+ "lp": 72,
+ "rok": 2023,
+ "produkt_lista": "Leki stosowane w programie lekowym B.97 \"Leczenie dorosłych chorych na pierwotną małopłytkowość immunologiczną (ICD-10: D69.3)\"",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

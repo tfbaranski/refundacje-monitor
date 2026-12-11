@@ -1,0 +1,63 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8110-61-2023-zlc",
+ "pola": {
+  "produkt": "Forsteo, Teriparatidum, roztwór do wstrzykiwań 20 mcg/80 mcl",
+  "wskazanie": "niedoczynność przytarczyc",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.1211.2023.4.KB; 13.06.2023",
+  "dotyczy": "Zbadania zasadności wydawania zgody na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport OT.4211.10.2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/061/RPT/61_RPT_OT.4211.10.2023_Forsteo_21092023_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "5ea978e97bdea92a98b73a99517d48303eb74743eab0c9eeb89556c49fb904c7",
+   "rozmiar": 1720357,
+   "tekst": "teksty/aotmit/2023/061/RPT_5ea978e97b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/061_RPT_5ea978e9_61_RPT_OT.4211.10.2023_Forsteo_21092023_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 115/2023 do zlecenia 61/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/061/SRP/U_38_274_25092023_s_115_Forsteo_import%20docelowy%20prop_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "fbdffc6657ec215df029b7c1ad01f6c4cea2c2adb8c01528658b1ca77fae1a93",
+   "rozmiar": 249311,
+   "tekst": "teksty/aotmit/2023/061/SRP_fbdffc6657.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/061_SRP_fbdffc66_U_38_274_25092023_s_115_Forsteo_import_20docelowy_20prop_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 116/2023 do zlecenia 061/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/061/REK/RP_116_2023_Forsteo%20PO%20KOREKCIE_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "7f80fd5949bcb17ff781c67e89ea5aa840896750fe4af2301ad834223add48cb",
+   "rozmiar": 385109,
+   "tekst": "teksty/aotmit/2023/061/REK_7f80fd5949.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/061_REK_7f80fd59_RP_116_2023_Forsteo_20PO_20KOREKCIE_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "errata Forsteo",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/061/REK/errata%20rekomendacji%20116_2023%20Forsteo-sig.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "37634deca168aa26598df8cacb96cc7d2fea5b7495ad01008055bae7a0ab3d06",
+   "rozmiar": 276032,
+   "tekst": "teksty/aotmit/2023/061/REK_37634deca1.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/061_REK_37634dec_errata_20rekomendacji_20116_2023_20Forsteo-sig.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-07-18 11:32:18",
+ "poprawiono": "2024-01-31 20:24:30",
+ "data_wplyniecia": "2023-06-13",
+ "nr": "61/2023",
+ "lp": 61,
+ "rok": 2023,
+ "produkt_lista": "Forsteo, Teriparatidum, roztwór do wstrzykiwań 20 mcg/80 mcl",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

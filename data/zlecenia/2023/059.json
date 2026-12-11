@@ -1,0 +1,132 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8106-59-2023-zlc",
+ "pola": {
+  "produkt": "Adcetris, Brentuximabum vedotinum, Proszek do sporządzania koncentratu roztworu do infuzji, 50 mg, 1, fiol. proszku, kod GTIN: 05909991004545",
+  "wskazanie": "chorzy na klasycznego chłoniaka Hodgkina",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.514.2023.15.PRU; 09.06.2023",
+  "dotyczy": "przygotowania analizy weryfikacyjnej AOTMiT; stanowiska Rady Przejrzystości; rekomendacji Prezesa Agencji",
+  "termin_uwag": "18.08.2023r. BIP – 59/2023 analiza OT.423.1.26.2023 Wniosek o objęcie refundacją produktu leczniczego: Adcetris (brentuksymab wedotyny) w ramach programu lekowego: „Leczenie chorych na klasycznego chłoniaka Hodgkina (ICD-10: C81)” Iwona Dobrowolska Market Access Manager Takeda Pharma sp. z o.o. Str. 28, 29, 35, 49, 59, 63, 68, 69, 70, 77, 78, 79, 81 Uwaga dotyczy komentarza Agencji w zakresie wyboru komparatora przez wnioskodawcę. W uwadze odniesiono się również do analizy danych NFZ oraz opinii eksperta prof. Lidii Gil. W uwadze podkreślono, że standardem terapii chłoniaka Hodgkina w Polsce i najczęściej stosowaną opcją terapeutyczną jest schemat ABVD, natomiast schemat BEACOPP nie jest traktowany jako standardowa praktyka kliniczna, stąd też nie został wybrany jako komparator dla ocenianej interwencji. Analitycy Agencji pozostają na stanowisku, iż pozostałe opcje terapeutyczne stosowane w rozpatrywanym wskazaniu powinny zostać uznane jako komparatory dodatkowe. Uwaga nie wpływa na wnioskowanie. Prof. dr hab. Tomasz Wróbel Kierownik Katedry i Kliniki Hematologii, Nowotworów Krwi i Transplantacji Szpiku UM we Wrocławiu Str. 29 Ekspert zaznaczył, że schemat BEACOPP w I linii leczenia chłoniaka Hodgkina jest używany relatywnie rzadko, a w praktyce klinicznej stosowany jest zazwyczaj jako eskalacja leczenia po 2 cyklach ABVD u chorych PET2+. Analitycy Agencji pozostają na stanowisku, iż pozostałe opcje terapeutyczne stosowane w rozpatrywanym wskazaniu powinny zostać uznane jako komparatory dodatkowe. Uwaga nie wpływa na wnioskowanie. Anna Kupiecka, Prezes Fundacji OnkoCafe – Razem Lepiej Uwaga ogólna W uwadze podkreślono, że Adcetris jest odpowiedzią na niezaspokojone potrzeby medyczne chorych z chłoniakiem Hodgkina. Uwaga nie wpływa na wnioskowanie. Maria Szuba, Przewodnicząca Zarządu Stowarzyszenia Przyjaciół Chorych na Chłoniaki „Przebiśnieg” Uwaga ogólna W uwadze podkreślono potrzebę wprowadzenia leku Adcetris do refundacji w pierwszej linii leczenia chłoniaka Hodgkina. Zwrócono również uwagę na niezaspokojoną potrzebę pacjentów w tym zakresie. Uwaga nie wpływa na wnioskowanie. Prof. dr hab. Jan Maciej Zaucha Kierownik Katedry i Kliniki Hematologii i Transplantologii, Gdański Uniwersytet Medyczny Str. 29 Ekspert zaznaczył, że schemat BEACOPP w I linii leczenia chłoniaka Hodgkina jest rzadko stosowny. Zwrócił również uwagę na dane kliniczne, w których nie obserwuje się różnic w długoletnim przeżyciu całkowitym między chorymi leczonymi ABVD a BEACOPP mimo lepszego przeżycia wolnego od wznowy choroby na korzyść schematu BEACOPP. W uwadze ekspert podkreślił dodatkowo, że lek Adcetris jest odpowiedzią na niezaspokojone potrzeby medyczne chorych z chłoniakiem Hodgkina. Uwaga nie wpływa na wnioskowanie."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 59/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/059/AW/59_AW_OT.423.1.26.2023_Adcetris_APD_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "45efb27972ddb3bea840ce3bc0dee4b6712b0bf83ebfa93cba1bad27a1cea0ca",
+   "rozmiar": 10047513,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/059_AW_45efb279_59_AW_OT.423.1.26.2023_Adcetris_APD_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 59/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/059/AW/59_AW_OT.423.1.26.2023_Adcetris_AKL_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "0c5134427e8945a4ae68838d2f14368e36d2237568bc892013a52c9ec6bb7604",
+   "rozmiar": 11335124,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/059_AW_0c513442_59_AW_OT.423.1.26.2023_Adcetris_AKL_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 59/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/059/AW/59_AW_OT.423.1.26.2023_Adcetris_CUA_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "771d14dea72534ee318d0b0f6301020f6ee824bc4ebd2e79e0d1c5065d9e2673",
+   "rozmiar": 8215471,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/059_AW_771d14de_59_AW_OT.423.1.26.2023_Adcetris_CUA_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 59/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/059/AW/59_AW_OT.423.1.26.2023_Adcetris_BIA_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "79a2f6b0858e6f076c0c7d2f77fca1e7362e111a3d942b12f23de9246fa7d8af",
+   "rozmiar": 7051038,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/059_AW_79a2f6b0_59_AW_OT.423.1.26.2023_Adcetris_BIA_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 59/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/059/AW/59_AW_OT.423.1.26.2023_Adcetris_AR_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "8e0a62487361832e214ef42fe9a31a1babd4ddcf7e061afece50ccb21ed9dfbe",
+   "rozmiar": 1129573,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/059_AW_8e0a6248_59_AW_OT.423.1.26.2023_Adcetris_AR_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 59/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/059/AW/59_AW_OT.423.1.26.2023_Adcetris_Uzupelnienia_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "99ce72bfc648a07aed607263bd996bb143f50967cc307b49222b4b33e534a22f",
+   "rozmiar": 7428401,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/059_AW_99ce72bf_59_AW_OT.423.1.26.2023_Adcetris_Uzupelnienia_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Probabilistyczna analiza wrażliwości do zlecenia 59/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/059/AW/59_AW_OT.423.1.26.2023_Adcetris_PSA_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "9ef159f080b5d3eed5ae70e5ec4ef3dec5af5689456bf4154b68cff074e0b201",
+   "rozmiar": 54765,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/059_AW_9ef159f0_59_AW_OT.423.1.26.2023_Adcetris_PSA_REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 59/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/059/AWA/OT.423.1.26.2023%20Adcetris%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "e4d10c80c1a0dbbd79b8ecea078d4c64277b91a825574ba4e8a889bc17e63a5b",
+   "rozmiar": 1482999,
+   "tekst": "teksty/aotmit/2023/059/AWA_e4d10c80c1.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/059_AWA_e4d10c80_OT.423.1.26.2023_20Adcetris_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 59/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/059/UW/59_UW_FORM_OT.423.1.26.2023_Adcetris.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "d533acad79008c3e0850a853fbbbce0351771530dc72315f577913c225b2e7b5",
+   "rozmiar": 39488,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/059_UW_d533acad_59_UW_FORM_OT.423.1.26.2023_Adcetris.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 91/2023 do zlecenia 59/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/059/SRP/U_33_233_21082023_s_91_Adcetris_brentuximabum_vedotinum.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "c4777979f4a3adb067692bf14724f2a902eecf49c07064ebf7a87b04bc2f489f",
+   "rozmiar": 276067,
+   "tekst": "teksty/aotmit/2023/059/SRP_c4777979f4.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/059_SRP_c4777979_U_33_233_21082023_s_91_Adcetris_brentuximabum_vedotinum.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 92/2023 do zlecenia 59/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/059/REK/2023%2008%2025%20BP%20Rekomendacja%20nr%2092_2023%20Adcetris%20_publikacja_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "e907a1b4bfd418bf078d92af104f7303410b4e59f754f15879ff7189f72617d4",
+   "rozmiar": 379699,
+   "tekst": "teksty/aotmit/2023/059/REK_e907a1b4bf.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/059_REK_e907a1b4_2023_2008_2025_20BP_20Rekomendacja_20nr_2092_2023_20Adcetris_20_publikacja_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Iwona Dobrowolska Market Access Manager Takeda Pharma sp. z o.o.",
+  "Prof. dr hab. Tomasz Wróbel Kierownik Katedry i Kliniki Hematologii, Nowotworów Krwi i Transplantacji Szpiku UM we Wrocławiu",
+  "Anna Kupiecka, Prezes Fundacji OnkoCafe – Razem Lepiej",
+  "Maria Szuba, Przewodnicząca Zarządu Stowarzyszenia Przyjaciół Chorych na Chłoniaki „Przebiśnieg”",
+  "Prof. dr hab. Jan Maciej Zaucha Kierownik Katedry i Kliniki Hematologii i Transplantologii, Gdański Uniwersytet Medyczny"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego: Adcetris (brentuksymab wedotyny) w ramach programu lekowego: „Leczenie chorych na klasycznego chłoniaka Hodgkina (ICD-10: C81)”",
+ "awa_nr": "BIP – 59/2023 analiza OT.423.1.26.2023",
+ "utworzono": "2023-07-18 11:10:12",
+ "poprawiono": "2023-09-22 14:41:49",
+ "data_wplyniecia": "2023-06-09",
+ "nr": "59/2023",
+ "lp": 59,
+ "rok": 2023,
+ "produkt_lista": "Adcetris, Brentuximabum vedotinum, Proszek do sporządzania koncentratu roztworu do infuzji, 50 mg, 1, fiol. proszku, kod GTIN: 05909991004545",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

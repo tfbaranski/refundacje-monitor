@@ -1,0 +1,495 @@
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+TYSABRI® (NATALIZUMAB 150 mg, roztwór do 
+wstrzykiwań, do podania podskórnego)  
+W LECZENIU RZUTOWO-REMISYJNEJ POSTACI  
+STWARDNIENIA ROZSIANEGO  
+ 
+ 
+ANALIZA PROBLEMU DECYZYJNEGO (APD)  
+ 
+ 
+ 
+ 
+ 
+ 
+Kraków, grudzień 2022 (modyfikacja w czerwcu 2023, uzupełnienie w lipcu 2023)
+
+ 
+2 
+ 
+ 
+LISTA OSÓB ZAANGAŻOWANYCH W OPRACOWANIE ANALIZY PROBLEMU DECYZYJNEGO 
+Analizę problemu decyzyjnego 
+opracowało 
+(nazwa firmy, dane kontaktowe) 
+ 
+Centrum HTA Sp. z o.o.  
+Os. Mozarta 1/29, 31 - 232 Kraków 
+e-mail: centrumhta@centrumhta.com 
+telefon: 0 607 345792 
+ 
+Autorzy analizy problemu 
+decyzyjnego 
+Imię i nazwisko  Stanowisko Wkład pracy 
+Analiza problemu decyzyjnego 
+została wykonana na zlecenie i 
+sfinansowana przez 
+(nazwa firmy, dane kontaktowe) 
+ 
+Biogen Poland Sp. z o.o. 
+Ul. Salsy 2 
+02-823 Warszawa 
+ 
+Konflikt interesów 
+ 
+Autorzy nie zgłosili konfliktu interesów 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+3 
+SPIS TREŚCI 
+ 
+INDEKS AKRONIMÓW WYKORZYSTANYCH W RAMACH ANALIZY PROBLEMU DECYZYJNEGO ................................................... 4 
+STRESZCZENIE ................................................................................................................................................................... 7 
+1. CEL I METODY ANALIZY PROBLEMU DECYZYJNEGO (APD) ............................................................................................ 12 
+2. ANALIZOWANA POPULACJA – PROBLEM ZDROWOTNY W KONTEKŚCIE KLINICZNYM ...................................................... 13 
+2.1. OPIS PROBLEMU ZDROWOTNEGO – DEFINICJA I KLASYFIKACJA STWARDNIENIA ROZSIANEGO ............................ 18 
+2.2. ETIOLOGIA I PATOGENEZA STWARDNIENIA ROZSIANEGO ................................................................................... 20 
+2.2.1. CZYNNIKI RYZYKA ................................................................................................................................. 21 
+2.3. EPIDEMIOLOGIA STWARDNIENIA ROZSIANEGO .................................................................................................. 23 
+2.3.1. EPIDEMIOLOGIA STWARDNIENIA ROZSIANEGO NA ŚWIECIE .................................................................. 23 
+2.3.2. EPIDEMIOLOGIA STWARDNIENIA ROZSIANEGO W POLSCE ..................................................................... 24 
+2.4. POSTĘPOWANIE DIAGNOSTYCZNE W STWARDNIENIU ROZSIANYM ..................................................................... 30 
+2.5. PRZEBIEG STWARDNIENIA ROZSIANEGO, MONITOROWANIE POSTĘPU CHOROBY I ROKOWANIE ......................... 34 
+2.5.1. OBRAZ KLINICZNY STWARDNIENIA ROZSIANEGO ................................................................................... 34 
+2.5.2. MONITOROWANIE POSTĘPU CHOROBY .................................................................................................. 37 
+2.5.3. ROKOWANIE W STWARDNIENIU ROZSIANYM ......................................................................................... 40 
+2.6. OBCIĄŻENIE CHOROBĄ....................................................................................................................................... 41 
+2.6.1. OBCIĄŻENIE KLINICZNE......................................................................................................................... 41 
+2.6.2. JAKOŚĆ ŻYCIA CHORYCH NA STWARDNIENIE ROZSIANE ........................................................................ 42 
+2.6.3. OBCIĄŻENIE SPOŁECZNO-EKONOMICZNE ........................................................................................................ 45 
+2.7. METODY LECZENIA STWARDNIENIA ROZSIANEGO .............................................................................................. 50 
+2.7.1. OPCJE TERAPEUTYCZNE W LECZENIU STWARDNIENIA ROZSIANEGO ...................................................... 50 
+2.7.2. INTERWENCJE REFUNDOWANE W POLSCE W TERAPII STWARDNIENIA ROZSIANEGO .............................. 53 
+2.8. WYTYCZNE PRAKTYKI KLINICZNEJ (ang. practice guidelines) ............................................................................... 57 
+2.9. NIEZASPOKOJONE POTRZEBY MEDYCZNE ........................................................................................................... 67 
+3. INTERWENCJA WNIOSKOWANA ................................................................................................................................... 68 
+3.1. MECHANIZM DZIAŁANIA NATALIZUMABU ................................................................................................................ 69 
+3.2. DANE KLINICZNE ................................................................................................................................................... 70 
+4. KOMPARATORY – INTERWENCJE ALTERNATYWNE STOSOWANE W ANALIZOWANYM WSKAZANIU.................................. 71 
+4.1. WYBÓR KOMPARATORÓW (INTERWENCJI ALTERNATYWNYCH STOSOWANYCH  W ANALIZOWANYM WSKAZANIU) 72 
+5. WYNIKI ZDROWOTNE (OCENIANE PUNKTY KOŃCOWE) ................................................................................................ 74 
+6. ANALIZA REKOMENDACJI FINANSOWYCH DLA TECHNOLOGII MEDYCZNYCH STOSOWANYCH W LECZENIU STWARDNIENIA 
+ROZSIANEGO .................................................................................................................................................................... 78 
+6.1. OCENIANA INTERWENCJA WNIOSKOWANA ORAZ KOMPARATORY W ŚWIETLE STANOWISK RADY KONSULTACYJNEJ, 
+RADY PRZEJRZYSTOŚCI PRZY AGENCJI OCENY TECHNOLOGII MEDYCZNYCH I TARYFIKACJI I/LUB REKOMENDACJI PREZESA 
+AGENCJI OCENY TECHNOLOGII MEDYCZNYCH I TARYFIKACJI ........................................................................................ 78 
+6.2. OCENIANA INTERWENCJA WNIOSKOWANA ORAZ KOMPARATORY W ŚWIETLE REKOMENDACJI ŚWIATOWYCH 
+AGENCJI OCENY TECHNOLOGII MEDYCZNYCH ............................................................................................................... 88 
+7. BIBLIOGRAFIA .......................................................................................................................................................... 101 
+8. SPIS TABEL ............................................................................................................................................................... 116 
+9. ANEKS ...................................................................................................................................................................... 117 
+9.1. CHARAKTERYSTYKA PRODUKTU LECZNICZEGO TYSABRI® i KOMPARATORÓW .................................................... 117 
+9.2. ANKIETA ZGODNOŚCI Z WYTYCZNYMI AOTMIT ................................................................................................. 188 
+Tysabri® (natalizumab 150 mg, roztwór do wstrzykiwań, do podania podskórnego) w leczeniu rzutowo-remisyjnej 
+postaci stwardnienia rozsianego. Analiza problemu decyzyjnego. 
+ 
+ 
+4 
+INDEKS AKRONIMÓW WYKORZYSTANYCH W RAMACH ANALIZY PROBLEMU DECYZYJNEGO 
+Akronim Rozwinięcie skrótu, interpretacja (pełna nazwa) 
+AAN ang. American Academy of Neurology; Amerykańska Akademia Neurologiczna 
+ABN ang. Association of British Neurologists; Stowarzyszenie Brytyjskich Neurologów 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+APD Analiza Problemu Decyzyjnego 
+ARR ang. Annualised relapse rate;  Roczny wskaźnik rzutów  
+AWMSG ang. All Wales Medicines Strategy Group; Walijska Agencja Oceny Technologii Medycznych 
+bd. Brak danych 
+CADTH ang. Canadian Agency for Drugs and Technologies in Health; Kanadyjska Agencja Oceny Technologii Medycznych 
+CADASIL ang. Cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy; Mózgowa autosomalna dominująca arteriopatia z podkorowymi zawałami i leukoencefalopatią 
+CDEC ang. Canadian Drug Expert Committee; Kanadyjski Komitet ds. Leków 
+CIS ang. Clinically isolated syndrome; Zespół izolowany klinicznie 
+ChPL Charakterystyka Produktu Leczniczego 
+DGN niem. Deutsche Gesellschaft für Neurologie;  Niemieckie Towarzystwo Neurologii 
+DMT ang. Disease-modyfying therapy; Leczenie (leki) modyfikujące przebieg choroby 
+EBM 
+ang. Evidence Based Medicine; 
+Medycyna oparta na dowodach naukowych 
+EDSS ang. Expanded Disability Status Scale; Rozszerzona skala niepełnosprawności ruchowej Kurtzkego 
+EFNS ang. European Federation of Neurological Societies; Europejska Federacja Towarzystw Neurologicznych 
+EMA ang. European Medicines Agency; Europejska Agencja do spraw Leków 
+EMSP ang. European Multiple Sclerosis Platform; Europejska Platforma Stwardnienia Rozsianego 
+FS ang. Functional scale; Skala funkcjonalna 
+G-Ba niem. Gemeinsamer Bundesausschuss;  Niemiecka Agencja Oceny Technologii Medycznych 
+GD+ ang. Gadolinium-enhanced lesion; Zmiany w mózgu uwidocznione po podaniu kontrastu gadolinem 
+HTA ang. Health Technology Assessment; Ocena Technologii Medycznych 
+ICD-10 ang. International Statistical Classification of Diseases and Health Related Problems 10th Revision; Międzynarodowa Statystyczna Klasyfikacja Chorób i Problemów Zdrowotnych, wersja 10. 
+IFNβ Interferon β 
+IL Interleukina  
+Interwencja 
+wnioskowana Substancja czynna/ produkt leczniczy, który jest analizowany w ramach przeprowadzanej oceny 
+JCV ang. John Cunningham virus;  Poliomawirus nazwany od inicjałów pacjenta  
+MHC ang. Major histocompatability complex; Główny kompleks układu zgodności tkankowej 
+Tysabri® (natalizumab 150 mg, roztwór do wstrzykiwań, do podania podskórnego) w leczeniu rzutowo-remisyjnej 
+postaci stwardnienia rozsianego. Analiza problemu decyzyjnego. 
+ 
+ 
+5 
+Akronim Rozwinięcie skrótu, interpretacja (pełna nazwa) 
+MRI ang. Magnetic Resonance Imaging; Obrazowanie metodą rezonansu magnetycznego 
+MSIF ang. Multiple Sclerosis International Federation; Międzynarodowa Federacja Towarzystw ds. Stwardnienia Rozsianego 
+MSF ang. Multiple Sclerosis Foundation; Fundacja Stwardnienia Rozsianego 
+MSFC ang. Multiple Sclerosis Functional Composite Skala do oceny postępu choroby 
+MSIS-29 ang. Multiple Sclerosis Impact Scale;  Skala Wpływu Stwardnienia Rozsianego na Jakość Życia Chorych  
+MSQoL-54 ang. Multiple Sclerosis Quality of Life Instrument;  Kwestionariusz oceny jakości życia w stwardnieniu rozsianym 
+MZ Ministerstwo Zdrowia 
+NFZ Narodowy Fundusz Zdrowia 
+NHS ang. National Health Service;  Narodowa Służba Zdrowia 
+NK ang. Natural Killer; Subpopulacja limfocytów - komórek układu odpornościowego  
+NMSS ang. National Multiple Sclerosis Society; Narodowe Stowarzyszenie Stwardnienia Rozsianego 
+OUN Ośrodkowy układ nerwowy 
+PBAC ang. Pharmaceutical Benefits Advisory Committee; Australijski Komitet Doradztwa Korzyści Farmaceutycznych  
+PICO ang. Population, intervention, comparison, outcome; Populacja, interwencja, komparator, wynik zdrowotny 
+PML ang. Progressive multifocal leukoencephalopathy; Postępująca, wieloogniskowa leukoencefalopatia 
+PMR Płyn mózgowo-rdzeniowy 
+PPMS ang. Primary progressive multiple sclerosis; Postać pierwotnie postępująca stwardnienia rozsianego 
+PRMS ang. Progressive relapsing multiple sclerosis; Postać postępująco-nawracająca stwardnienia rozsianego 
+PTN Polskie Towarzystwo Neurologiczne 
+PTSR Polskie Towarzystwo Stwardnienia Rozsianego 
+RACGP ang. Royal Australian College of General Practitioners; Australijskie Królewskie Kolegium Lekarzy Rodzinnych 
+RCP ang. Royal College of Physicians; Królewskie Kolegium Lekarzy 
+REJM Rejestr Chorych ze Stwardnieniem Rozsianym 
+RES ang. Rapidly evolving severe;  Szybko rozwijająca się, ciężka postać choroby 
+RK Rada Konsultacyjna 
+RP Rada Przejrzystości 
+RRMS ang. Relapsing-remitting multiple sclerosis; Postać rzutowo-remisyjna stwardnienia rozsianego 
+RSM ang. Relapsed Multiple Sclerosis; Rzutowa postać stwardnienia rozsianego 
+RSS ang. Risk-sharing schemes; Instrumenty podziału ryzyka 
+QoL ang. Quality of life; Jakość życia 
+SBU ang. Swedish Council on Technology Assessment in Health Care; Szwedzka Rada do spraw Oceny Technologii Medycznych  
+SD ang. Standard deviation; 
+Tysabri® (natalizumab 150 mg, roztwór do wstrzykiwań, do podania podskórnego) w leczeniu rzutowo-remisyjnej 
+postaci stwardnienia rozsianego. Analiza problemu decyzyjnego. 
+ 
+ 
+6 
+Akronim Rozwinięcie skrótu, interpretacja (pełna nazwa) 
+Odchylenie standardowe 
+SM łac. Sclerosis multiplex; Stwardnienie rozsiane 
+SMC ang. Scottish Medicines Consortium; Szkockie Agencja Oceny Technologii Medycznych 
+SOT ang. Suboptimal therapy group;  Populacja nieodpowiadająca na dotychczasowe leczenie modyfikujące przebieg choroby 
+SPMS ang. Secondary progressive multiple sclerosis; Wtórnie-postępująca postać stwardnienia rozsianego 
+Technologia 
+wnioskowana 
+Substancja czynna/ produkt leczniczy, który jest analizowany w ramach przeprowadzanej oceny w 
+danym wskazaniu klinicznym (populacji docelowej) 
+VAS ang. Visual analogue scale;  Wizualna skala analogowa 
+VCAM-1 Cząsteczka adhezji międzykomórkowej naczyń 1 
+ZUS Zakład Ubezpieczeń Społecznych 
+ 
+ 
+Tysabri® (natalizumab 150 mg, roztwór do wstrzykiwań, do podania podskórnego) w leczeniu rzutowo-remisyjnej 
+postaci stwardnienia rozsianego. Analiza problemu decyzyjnego. 
+ 
+ 
+7 
+STRESZCZENIE 
+ 
+Celem analizy jest opis zagadnień kontekstu klinicznego zgodnie ze schematem PICO (ang. population, intervention, comparison, 
+outcome; populacja, interwencja, komparator, wynik zdrowotny) w odniesieniu do natalizumabu podawanego podskórnie (produkt 
+leczniczy Tysabri® 150 mg, roztwór do wstrzykiwań w ampułko-strzykawce) w leczeniu rzutowo-remisyjnej postaci stwardnienia 
+rozsianego (ang. Relapsing-remitting Multiple Sclerosis; RRMS)  
+ 
+• u  których stwierdzono nieskuteczność leczenia interferonem beta-1a lub interferonem beta-1b lub octanem glatirameru lub 
+fumaranem dimetylu lub peginterferonem beta-1a lub teryflunomidem lub ozanimodem lub ponesimodem lub oftamumabem, 
+definiowaną jako wystąpienie jednego lub więcej rzutów w poprzednich 12 miesiącach oraz co najmniej jedno nowe ognisko 
+GD+ lub co najmniej dwa nowe ogniska w sekwencji T2; 
+• z szybko rozwijającą się, ciężką postacią choroby, rozpoznawaną kiedy zostaną spełnione oba z poniższych parametrów: 
+o co najmniej dwa rzuty wymagające leczenia sterydami powodujące niesprawność; 
+o zmiany w badaniu rezonansu magnetycznego: co najmniej jedna nowa zmiana GD+ lub co najmniej dwie nowe 
+zmiany w sekwencji T2. 
+ 
+Dokument został sporządzony w celu analizy możliwości objęcia finansowaniem ze środków publicznych produktu leczniczego 
+Tysabri®, do podawania podskórnego we wnioskowanym wskazaniu, w ramach uzgodnionego zmodyfikowanego programu 
+lekowego Narodowego Funduszu Zdrowia (NFZ) B.29 „Leczenie chorych na stwardnienie rozsiane (ICD-10: G35)” [6].  
+ 
+Określony w ramach niniejszej analizy problemu decyzyjnego schemat PICO obejmuje: 
+(P) populację docelową (populację pacjentów w stanie klinicznym wskazanym we wniosku), którą stanowią pacjenci od 18. 
+roku życia z rzutowo-remisyjną postacią stwardnienia rozsianego  
+ 
+• u  których stwierdzono nieskuteczność leczenia interferonem beta-1a lub interferonem beta-1b lub octanem glatirameru lub 
+fumaranem dimetylu lub peginterferonem beta-1a lub teryflunomidem lub ozanimodem lub ponesimodem lub oftamumabem, 
+definiowaną jako wystąpienie jednego lub więcej rzutów w poprzednich 12 miesiącach oraz co najmniej jedno nowe ognisko 
+GD+ lub co najmniej dwa nowe ogniska w sekwencji T2; 
+• z szybko rozwijającą się, ciężką postacią choroby, rozpoznawaną kiedy zostaną spełnione oba z poniższych parametrów: 
+o co najmniej dwa rzuty wymagające leczenia sterydami powodujące niesprawność; 
+o zmiany w badaniu rezonansu magnetycznego: co najmniej jedna nowa zmiana GD+ lub co najmniej dwie nowe 
+zmiany w sekwencji T2 [6]; 
+(I) interwencję wnioskowaną, którą stanowi podskórne podawanie natalizumabu (produkt leczniczy Tysabri® 150 mg, roztwór 
+do wstrzykiwań w ampułko-strzykawce) w zarejestrowanej dawce 300 mg, raz na 4 tygodnie, zgodnie ze schematem i 
+dawkowaniem zawartym w Charakterystyce Produktu Leczniczego Tysabri® [5];  
+(C) komparatory (interwencje alternatywne stosowane w analizowanym wskazaniu): 
+• główne (podstawowe) komparatory – stosowanie fingolimodu i kladrybiny (zgodnie z dawkowaniem w programie 
+lekowym B.29); 
+• dodatkowe komparatory – stosowanie interferonu beta-1a, interferonu beta-1b, peginterferonu beta-1a, 
+octanu glatirameru, fumaranu dimetylu, teryflunomidu, ozanimodu, ponesimodu lub ofatumumabu (zgodnie z 
+dawkowaniem w programie lekowym B.29); 
+(O) wyniki zdrowotne z zakresu skuteczności klinicznej (roczny wskaźnik rzutów choroby, czas do wystąpienia pierwszego 
+rzutu choroby, odsetek pacjentów z rzutem choroby, odsetek pacjentów z progresją niesprawności, liczba nowych lub nowo 
+powiększonych hiperintensywnych zmian w obrazach T2-zależnych, liczba zmian po wzmocnieniu gadolinem, liczba nowych 
+hipointensywnych zmian w obrazach T1-zależnych, liczba nowych aktywnych zmian, objętość nowych lub nowo powiększonych 
+hiperintensywnych zmian w obrazach T2-zależnych, objętość zmian po wzmocnieniu gadolinem, objętość hipointensywnych zmian 
+w obrazach T1-zależnych, atrofia mózgu, ocena progresji niesprawności [niepełnosprawności], ocena zmian w zdolnościach 
+
+Tysabri® (natalizumab 150 mg, roztwór do wstrzykiwań, do podania podskórnego) w leczeniu rzutowo-remisyjnej 
+postaci stwardnienia rozsianego. Analiza problemu decyzyjnego. 
+ 
+ 
+8 
+poznawczych, ocena funkcji wzrokowych, jakość życia, brak aktywności choroby mierzony w badaniu MRI i/lub w oparciu o kryteria 
+kliniczne, rezygnacja z udziału w badaniu z powodu nieskuteczności) oraz profil bezpieczeństwa (ryzyko wystąpienia 
+działań/zdarzeń niepożądanych: ogółem, poszczególnych, ciężkich (ang. serious), poważnych (ang. severe), związanych z 
+zastosowanym leczeniem; ryzyko wycofania z badania z powodu wystąpienia działań/zdarzeń niepożądanych oraz ryzyko zgonu 
+z powodu działań/zdarzeń niepożądanych). 
+ 
+Podsumowanie kluczowych aspektów klinicznych i epidemiologicznych APD 
+Stwardnienie rozsiane (łac. sclerosis multiplex; SM) jest najczęstszą przewlekłą, demielinizacyjną chorobą ośrodkowego układu 
+nerwowego (OUN) o nieznanej etiologii i prawdopodobnym podłożu autoimmunologicznym z wtórną neurodegeneracją. Cechą 
+charakterystyczną choroby są widoczne w mózgu i rdzeniu kręgowym uszkodzenia w postaci utraty mieliny, oligodendrocytów,  
+a także zwyrodnienia neuronów [9], [12]. 
+ 
+Choroba przejawia się dużą zmiennością oraz trudnym do przewidzenia przebiegiem [6], [8]. Może zostać rozpoznana w każdym 
+wieku, przy czym najwięcej zachorowań notuje się między 20. a 40. rokiem życia [10], a szczyt zachorowań przypada na 30. rok 
+życia [11]. Stwardnienie rozsiane jest główną przyczyną niepełnosprawności neurologicznej i drugą, po urazach, przyczyną 
+niepełnosprawności u młodych dorosłych [8], [9], [111].  
+ 
+Obecnie wyróżnia się 4 główne postacie stwardnienia rozsianego:  
+• rzutowo-remisyjną (inaczej nawracająco-zwalniającą lub nawracająco-ustępującą) (ang. Relapsing-remitting multiple 
+sclerosis; RRMS) przebiegającą z rzutami i będącą najczęściej występującą postacią choroby (około 90% chorych w 
+momencie diagnozy);  
+• pierwotnie-postępującą (ang. Primary-progressive multiple sclerosis; PPMS) charakteryzującą się brakiem rzutów,  
+ale od początku powodującą stałe pogarszanie stanu neurologicznego chorego (około 10% chorych);  
+• wtórnie-postępującą (ang. Secondary-progressive multiple sclerosis; SPMS), w której na początkowym etapie występują 
+rzuty, natomiast wraz z rozwojem choroby obserwuje się stopniowe i stałe pogarszanie stanu neurologicznego (w tą postać 
+choroby przechodzi większość pacjentów, w przypadku których stwierdza się postać rzutowo-remisyjną); 
+• postępująco-nawracającą (ang. Progressive-relapsing multiple sclerosis; PRMS), w przebiegu której obserwuje się powolne, 
+stopniowe narastanie objawów neurologicznych, ale mogą również występować rzuty [6], [10], [12], [48], [103]. 
+ 
+Stwardnienie rozsiane dotyczy głównie osób młodych, w związku z czym stanowi ogromny problem społeczny, jak również 
+wyzwanie dla współczesnej medycyny [11]; jest obecnie chorobą nieuleczalną [9], a terapia polega głównie na: leczeniu 
+objawowym (łagodzeniu objawów choroby), leczeniu rzutów choroby (łagodzeniu ich następstw) oraz leczeniu modyfikującym 
+naturalny przebieg choroby (polegającym na zmniejszeniu liczby rzutów występujących w ciągu roku oraz opóźnieniu rozwoju 
+niepełnosprawności). Ze względu na przewlekły charakter choroby i zmienność przebiegu, rokowanie jest trudne do określenia 
+i często ma charakter niepewny [8].  
+ 
+Dane dotyczące rozpowszechnienia stwardnienia rozsianego w Polsce są zróżnicowane w zależności od źródła. Według danych 
+Narodowego Funduszu Zdrowia w 2019 roku liczba pacjentów (unikalne numery PESEL) z rozpoznaniem głównym lub 
+współistniejącym stwardnienia rozsianego (według ICD-10: G35) wynosiła 39 819 chorych. Z kolei, na podstawie wyników 
+prospektywnego badania obserwacyjnego przeprowadzonego w Polsce w oparciu o dane 11 632 pacjentów z rzutowo-remisyjną 
+postacią choroby i poddanych terapii w ramach Programów lekowych finansowanych przez NFZ w okresie od 2014 roku do stycznia 
+2018 roku liczba chorych na stwardnienie rozsiane w Polsce została oszacowana na około 45 000 [68]. 
+ 
+Wytyczne praktyki klinicznej opublikowane w ostatnich kilku latach, dotyczące leczenia pacjentów z rzutowo-remisyjną 
+(ustępująco-nawracającą) postacią stwardnienia rozsianego zalecają w I linii leczenia stosowanie: interferonu beta-1a, 
+peginterferonu beta-1a, interferonu beta-1b, octanu glatirameru, fumaranu dimetylu lub teryflunomidu. W przypadku pacjentów 
+z szybko postępującą chorobą o wysokiej aktywności lub agresywnym początku możliwe jest stosowanie natalizumabu, 
+Tysabri® (natalizumab 150 mg, roztwór do wstrzykiwań, do podania podskórnego) w leczeniu rzutowo-remisyjnej 
+postaci stwardnienia rozsianego. Analiza problemu decyzyjnego. 
+ 
+ 
+9 
+fingolimodu lub alemtuzumabu w ramach I linii leczenia. W przypadku braku odpowiedzi na leczenie I rzutu lub nietolerancji 
+zastosowanej terapii rekomenduje się podawanie natalizumabu lub fingolimodu. Dodatkowo, zgodnie z wytycznymi NICE z 2019 
+i 2022 roku, natalizumab, obok kladrybiny, fingolimodu oraz alemtuzumabu, jest rekomendowany do stosowania w przypadku 
+wysoce aktywnej lub szybko rozwijającej się ciężkiej rzutowo-remisyjnej postaci stwardnienia rozsianego. NICE w wytycznych z 
+2022 roku zaleca także ponesimod i ofatumumab w terapii rzutowo-remisyjnej postaci stwardnienia rozsianego z aktywną chorobą 
+określoną przez cechy kliniczne lub obrazowe. 
+ 
+Niektóre DMT stosowane w leczeniu stwardnienia rozsianego podawane są drogą dożylną. Niemniej jednak u niektórych pacjentów 
+obserwowana  
+ 
+ 
+Zbliżone dane 
+uzyskano we wstępnej analizie wyników badania TONIC, podczas którego spośród 95 pacjentów stosujących natalizumab dożylnie, 
+około 10% (n=9) zostało przestawionych na natalizumab SC [273]. 
+ 
+Zgodnie z obwieszczeniem Ministra Zdrowia z dnia 20 kwietnia 2023 r. w sprawie wykazu refundowanych leków, środków 
+spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych na 1 maja 2023 r., leczenie chorych na 
+stwardnienie rozsiane lekami modyfikującymi przebieg choroby jest aktualnie finansowane ze środków publicznych w Polsce w 
+ramach programu lekowego B.29 „Leczenie chorych na stwardnienie rozsiane (ICD-10: G35)” [4]. W nioskowane wskazanie dla 
+natalizumabu w postaci podskórnej [6] j est węższe od zarejstrowanego,  
+ 
+ 
+ 
+ 
+ 
+W ramach programu lekowego B.29 „Leczenie chorych na stwardnienie rozsiane (ICD-10: G35)” refundowane są aktualnie 
+następujące leki modyfikujące przebieg choroby (DMT): 
+• w postaci rzutowo-remisyjnej (RRMS) w I linii leczenia: interferon beta-1a, interferon beta-1b, peginterferon beta-1a, octan 
+glatirameru, fumaran dimetylu, teryflunomid, ozanimod, ponesimod, ofatumumab; 
+• w postaci rzutowo - remisyjna (RRMS) w II linii leczenia: okrelizumab, fingolimod, natalizumab w formie dożylnej, 
+alemtuzumab, kladrybina; 
+• w postaci szybko rozwijającej się, ciężkiej choroby (RES RRMS): fingolimod, natalizumab w formie dożylnej, alemtuzumab, 
+kladrybina; 
+• w postaci pierwotnie postępującej (PPMS): okrelizumab; 
+• w postaci wtórnie postępującej (SPMS): interferon beta-1b, siponimod [4]. 
+ 
+W programie lekowym B.29 „Leczenie stwardnienia rozsianego” w 2020 roku (tj. wcześniej obowiązującej wersji programu) 
+leczonych było 16 011 pacjentów, a w programie lekowym B.46 „Leczenie stwardnienia rozsianego po niepowodzeniu terapii 
+pierwszego rzutu lub szybko rozwijającej się ciężkiej postaci stwardnienia rozsianego” - 1 947 pacjentów [165]. Aktualnie oba 
+programy lekowe zostały połączone w jeden wspólny, kompleksowy program lekowy B.29 „LECZENIE CHORYCH NA 
+STWARDNIENIE ROZSIANE (ICD-10: G35)”. 
+
+Tysabri® (natalizumab 150 mg, roztwór do wstrzykiwań, do podania podskórnego) w leczeniu rzutowo-remisyjnej 
+postaci stwardnienia rozsianego. Analiza problemu decyzyjnego. 
+ 
+ 
+10 
+Interwencja wnioskowana tj. produkt leczniczy Tysabri® (natalizumab w postaci do podania podskórnego) jest rekombinowanym 
+humanizowanym przeciwciałem i selektywnym inhibitorem cząsteczek adhezyjnych wiążącym się z podjednostką α4 integryny 
+ludzkiej, która ulega znacznej ekspresji na powierzchni wszystkich leukocytów, z wyjątkiem neutrofili. Zablokowanie interakcji 
+molekularnych pomiędzy α4β1 i elementami docelowymi zmniejsza aktywność zapalną w mózgu u pacjentów ze stwardnieniem 
+rozsianym i hamuje dalszą rekrutację komórek odpornościowych do tkanki zapalnej, zmniejszając w ten sposób tworzenie  
+lub powiększanie się ognisk chorobowych [5]. Preparat jest wskazany do stosowania w monoterapii do modyfikacji przebiegu 
+choroby w ustępująco-nawracającej postaci stwardnienia rozsianego o dużej aktywności u dorosłych pacjentów z wysoce aktywną 
+chorobą pomimo pełnego i właściwego cyklu leczenia co najmniej jednym produktem leczniczym modyfikującym jej przebieg lub 
+pacjentów z szybko rozwijająca się, ciężką, ustępująco-nawracającą postacią stwardnienia rozsianego [5].  
+ 
+Wyniki badania II fazy o akronimie REFINE wskazały, że natalizumab podawany podskórnie w dawce 300 mg co 4 tygodnie był 
+porównywalny do natalizumabu podawanego dożylnie w dawce 300 mg w zakresie skuteczności klinicznej, parametrów 
+farmakokinetycznych/ farmakodynamicznych oraz bezpieczeństwa terapii [148].  
+ 
+Natalizumab jest uznanym lekiem o wysokiej skuteczności klinicznej, stosowanym od wielu lat w terapii rzutowej postaci 
+stwardnienia rozsianego, którego skuteczność w zakresie spowolnienia postępu niepełnosprawności, ograniczenia powstawania 
+nowych zmian w obrazach MRI i zmniejszenia częstości rzutów choroby została udowodniona w badaniach klinicznych [5], [40].  
+ 
+W przypadku pacjentów ze stwardnieniem rozsianym, kwalifikujących się do leczenia natalizumabem, których codzienne 
+funkcjonowanie w wyniku wysokiej aktywności choroby lub jej szybkiego i ciężkiego przebiegu jest znacznie utrudnione, 
+zapewnienie dostępu do alternatywnej formy podawania niezbędnego leku, która pozwoliłaby zminimalizować niedogodności 
+związane z leczeniem stanowi niezaspokojoną potrzebę medyczną. W kontekście proponowanej modyfikacji programu 
+lekowego, możliwość zmiany leczenia z natalizumabu IV na natalizumab SC,  
+ pozwoli pacjentom na dalsze kontynuowanie tej wysoce skutecznej terapii w mniej obciążającej 
+formie podania, a w dalszej perspektywie może dawać korzystne efekty również w zakresie obniżania kosztów 
+leczenia i opieki nad pacjentem chorującym na SM. Stosowanie natalizumabu w formie SC wiąże się ponadto z 
+innymi korzyściami, w tym umożliwia znaczące skrócenie czasu podawania leku (około 2-krotne w czasie pierwszych 6 dawek, 
+następnie czas ten może ulec skróceniu o ponad 95% i trwać zaledwie kilka minut1), nie wymaga wizyty w specjalistycznej 
+placówce uprawionej do wykonywania infuzji dożylnych, co bezpośrednio przekłada się na poprawę jakości życia chorych oraz 
+satysfakcję ze stosowanej terapii. Dostęp do podskórnej postaci natalizumabu może również przyczynić się do redukcji kosztów 
+medycznych związanych ze zużyciem materiałów medycznych, prewencją zakażeń szpitalnych a także redukcji obciążenia 
+personelu medycznego, poprzez skrócenie czasu podania leku i monitorowania pacjentów. 
+ 
+Przy wyborze komparatorów dla wnioskowanej interencji brano pod uwagę: wytyczne praktyki klinicznej, populację docelową, 
+zarejestrowane wskazania do stosowania, finansowanie ze środków publicznych w Polsce oraz rzeczywistą praktykę kliniczną.  
+Za odpowiednie komparatory (interwencje alternatywne) do porównania z produktem leczniczym Tysabri® (natalizumab w postaci 
+do podania podskórnego) stosowanym w leczeniu pacjentów z rzutowo-remisyjną postacią stwardnienia, zgodnie z kryteriami w 
+uzgodnionym zmodyfikkwanym programie lekowym B.29 [6] wybrano: 
+• jako główne (podstawowe) komparatory – stosowanie fingolimodu i kladrybiny (zgodnie z dawkowaniem w 
+programie lekowym B.29); 
+• jako dodatkowe komparatory – stosowanie interferonu beta-1a, interferonu beta-1b, peginterferonu beta-
+1a, octanu glatirameru, fumaranu dimetylu, teryflunomidu, ozanimodu, ponesimodu lub ofatumumabu 
+(zgodnie z dawkowaniem w programie lekowym B.29). 
+ 
+ 
+1 Po 6 dawkach 1-godzinną obserwację można skrócić lub jej zaniechać, zgodnie z kliniczną oceną, jeśli u pacjentów nie 
+występowały żadne reakcje związane ze wstrzyknięciem. 
+
+Tysabri® (natalizumab 150 mg, roztwór do wstrzykiwań, do podania podskórnego) w leczeniu rzutowo-remisyjnej 
+postaci stwardnienia rozsianego. Analiza problemu decyzyjnego. 
+ 
+ 
+11 
+Interwencja wnioskowana, tj. produkt leczniczy Tysabri® (natalizumab 150 mg, roztwór do wstrzykiwań, do 
+podania podskórnego) była przedmiotem oceny Rady Przejrzystości przy Agencji Oceny Technologii Medycznych 
+i Taryfikacji (AOTMiT) oraz Prezesa Agencji dwukrotnie (do listopada 2022 r.). Rada Przejrzystości [243] i Prezes 
+Agencji [244] wydali pozytywne opinie w zakresie finansowania ze środków publicznych leku Tysabri® (natalizumab, roztwór do 
+wstrzykiwań, 150 mg, ampułkostrzykawka) w ramach programu lekowego „Leczenie stwardnienia rozsianego po niepowodzeniu 
+terapii lekami pierwszego rzutu lub szybko rozwijającej się ciężkiej postaci stwardnienia rozsianego lub pierwotnie postępującej 
+postaci stwardnienia rozsianego (ICD-10 G35)” (2021 rok). Natomiast stosowanie natalizumabu w ramach programu lekowego 
+„Leczenie stwardnienia rozsianego (ICD-10 G35) natalizumabem podawanym podskórnie” otrzymało negatywną rekomendację 
+Prezesa AOTMiT (2022 rok) [81] i Rady Przejrzystości [82], przy czym Rada Przejrzystości jednocześnie uznała za zasadne 
+refundowanie natalizumabu SC w ramach ówcześnie obowiązującego programu lekowego „Leczenie stwardnienia rozsianego po 
+niepowodzeniu terapii lekami pierwszego rzutu lub szybko rozwijającej się ciężkiej postaci stwardnienia rozsianego (ICD-10 G 
+35)”. Należy jednakże zaznaczyć, że żadne z dotychczas rozpatrywanych przez AOTMiT wskazań do stosowania 
+natalizumabu SC nie dotyczyło jego stosowania  
+ 
+ 
+Jak dotychczas (czerwiec/lipiec 2023 roku) australijska agencja PBAC [84] jak i francuska agencja HAS zaleciła 
+refundację natalizumabu SC, w tych samych okolicznościach [wskazaniach], co natalizumabu IV [84]. Żadna z 
+pozostałych światowych agencji oceny technologii medycznych nie wydała do tej pory rekomendacji w zakresie 
+finansowania natalizumabu podawanego podskórnie w leczeniu pacjentów z RRMS. Należy jednak mieć na 
+uwadze, że natalizumab w formie do podawania podskórnego został dopuszczony do obrotu relatywnie niedawno 
+(marzec 2021 r.). Agencja AWMSG w 2020 roku wykluczyła Tysabri® (natalizumab, wstrzyknięcie podskórne, 300 mg) z oceny 
+w leczeniu osób dorosłych z wysoce aktywną rzutowo-remisyjną postacią stwardnienia rozsianego ponieważ jest jedynie nową 
+postacią lub połączeniem istniejącego leku. Z kolei Agencja Canadian Agency for Drugs and Technologies in Health (CADTH) 
+rozpoczęła ocenę tej formy farmaceutycznej natalizumabu w 2022 roku, jednak sponsor wycofał dobrowolnie wniosek.
+ 
+
+Tysabri® (natalizumab 150 mg, roztwór do wstrzykiwań, do podania podskórnego) w leczeniu rzutowo-remisyjnej 
+postaci stwardnienia rozsianego. Analiza problemu decyzyjnego. 
+ 
+ 
+12 
+1. CEL I METODY ANALIZY PROBLEMU DECYZYJNEGO (APD) 
+ 
+Celem niniejszej analizy jest opis zagadnień kontekstu klinicznego zgodnie ze schematem PICO 
+(ang. population, intervention, comparison, outcome; populacja, interwencja, komparator, wynik 
+zdrowotny) w odniesieniu do natalizumabu podawanego podskórnie (produkt leczniczy Tysabri® 
+150 mg, roztwór do wstrzykiwań w ampułko-strzykawce) w leczeniu rzutowo-remisyjnej postaci 
+stwardnienia rozsianego (ang. Relapsing-Remitting Multiple Sclerosis; RRMS),  
+ 
+ 
+• u  których stwierdzono nieskuteczność leczenia interferonem beta-1a lub interferonem beta-1b lub 
+octanem glatirameru lub fumaranem dimetylu lub peginterferonem beta-1a lub teryflunomidem lub 
+ozanimodem lub ponesimodem lub oftamumabem, definiowaną jako wystąpienie jednego lub więcej 
+rzutów w poprzednich 12 miesiącach oraz co najmniej jedno nowe ognisko GD+ lub co najmniej 
+dwa nowe ogniska w sekwencji T2; 
+• z szybko rozwijającą się, ciężką postacią choroby, rozpoznawaną kiedy zostaną spełnione oba z 
+poniższych parametrów: 
+o co najmniej dwa rzuty wymagające leczenia sterydami powodujące niesprawność; 
+o zmiany w badaniu rezonansu magnetycznego: co najmniej jedna nowa zmiana GD+ lub co 
+najmniej dwie nowe zmiany w sekwencji T2. 
+ 
+Niniejszy dokument został sporządzony w celu analizy możliwości objęcia finansowaniem ze środków 
+publicznych produktu leczniczego Tysabri® (natalizumab do podawania podskórnego) w ramach 
+uzgodnionego programu lekowego B.29 „Leczenie chorych na stwardnienie rozsiane (ICD-10: G35)”, 
+[6]. 
+ 
+W analizie problemu decyzyjnego zostaną uwzględnione następujące aspekty: 
+• opis zagadnień kontekstu klinicznego uwzględniający przedstawienie analizowanej populacji 
+i problemu zdrowotnego (w tym danych epidemiologicznych), 
+• przedstawienie zidentyfikowanych, aktualnych standardów postępowania klinicznego 
+w analizowanym wskazaniu (ang. practice guidelines) w Polsce i na świecie, 
+• przedstawienie interwencji wnioskowanej (produkt leczniczy Tysabri®, natalizumab 
+w postaci roztworu do podania podskórnego) z punktu widzenia farmakologicznego, 
+• wybór opcji terapeutycznych, z którymi należy porównać interwencję wnioskowaną w ramach oceny 
+technologii medycznych, 
+• przedstawienie wyników zdrowotnych (punktów końcowych) rozpatrywanych w ramach analizy 
+klinicznej, 
+• przedstawienie stanowisk Rady Konsultacyjnej, Rady Przejrzystości przy Agencji Oceny Technologii 
+Medycznych i Taryfikacji lub rekomendacji Prezesa Agencji Oceny Technologii Medycznych i 

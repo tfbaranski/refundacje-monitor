@@ -1,0 +1,33 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8155-84-2023-zlc",
+ "pola": {
+  "produkt": "Test Fit w powiązaniu z profilaktyczną kolonoskopią.",
+  "wskazanie": "nie dotyczy",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "DLG.761.4.2022.AT; 12.02.2023",
+  "dotyczy": "Przygotowanie materiałów analitycznych - wprowadzenie modelu wdrożenia do systemu ochrony zdrowia testu FiT"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/084/RPT/2023%2006%2030%20WOT-WS%20RAPORT%20ws%20FIT.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "19678076567def7860c2786a4d8d4b6cb069cfb949f337628dda4f031beac3d4",
+   "rozmiar": 2404675,
+   "tekst": "teksty/aotmit/2023/084/RPT_1967807656.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/084_RPT_19678076_2023_2006_2030_20WOT-WS_20RAPORT_20ws_20FIT.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-08-03 14:10:43",
+ "poprawiono": "2023-12-21 18:40:37",
+ "data_wplyniecia": "2023-02-12",
+ "nr": "84/2023",
+ "lp": 84,
+ "rok": 2023,
+ "produkt_lista": "Test Fit w powiązaniu z profilaktyczną kolonoskopią.",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

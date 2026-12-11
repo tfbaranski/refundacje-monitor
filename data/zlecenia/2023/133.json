@@ -1,0 +1,51 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8263-133-2023-zlc",
+ "pola": {
+  "produkt": "przygotowanie rekomendacji w sprawie zasadności kwalifikacji świadczenia opieki zdrowotnej pn. Leczenie ostrej fazy udaru niedokrwiennego za pomocą przezcewnikowej trombektomii mechanicznej naczyń domózgowych lub wewnątrzczaszkowych",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "DLG.72.7.2023.MG; 23.10.2023"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "2023 11 23 WS.420.15.2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/133/RPT/2023%2011%2023%20WS.420.15.2023%20Trombektomia%20mech%20RAPORT%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "7da49ad7f1518a82e17cacbff281ba79d5cb43aa84c5263b365556b625b20a93",
+   "rozmiar": 4162513,
+   "tekst": "teksty/aotmit/2023/133/RPT_7da49ad7f1.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/133_RPT_7da49ad7_2023_2011_2023_20WS.420.15.2023_20Trombektomia_20mech_20RAPORT_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 134/2023 do zlecenia 133/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/133/SRP/U_401_47_323_27112023_s_134_trombektomia_31c.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "25db77bf4c8fea6facf74cd7f37dc5a1a1810686a608cfbe3093390f9ebabebd",
+   "rozmiar": 282369,
+   "tekst": "teksty/aotmit/2023/133/SRP_25db77bf4c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/133_SRP_25db77bf_U_401_47_323_27112023_s_134_trombektomia_31c.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja RP 135/2023 do zlecenia 133/2023/2022 do zlecenia 133/2022",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/133/REK/2023%2011%2028%20%20BP%20RP%20135_023%20trombektomia%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "bb36ff10b3a159ac31877bdf7efef01cbadc24bf5ecfba48c3873bb0aa0f129c",
+   "rozmiar": 418753,
+   "tekst": "teksty/aotmit/2023/133/REK_bb36ff10b3.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/133_REK_bb36ff10_2023_2011_2028_20_20BP_20RP_20135_023_20trombektomia_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-11-21 13:37:56",
+ "poprawiono": "2023-12-14 10:30:54",
+ "data_wplyniecia": "2023-10-23",
+ "nr": "133/2023",
+ "lp": 133,
+ "rok": 2023,
+ "produkt_lista": "przygotowanie rekomendacji w sprawie zasadności kwalifikacji świadczenia opieki zdrowotnej pn. Leczenie ostrej fazy udaru niedokrwiennego za pomocą przezcewnikowej trombektomii mechanicznej naczyń domózgowych lub wewnątrzczaszkowych",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

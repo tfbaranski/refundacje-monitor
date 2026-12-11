@@ -1,0 +1,33 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8165-89-2023-zlc",
+ "pola": {
+  "produkt": "Przygotowanie materiałów analitycznych dotyczących oceny zasadności objęcia refundacją ze środków publicznych leków zawierających substancję czynną Gemcitabinum",
+  "wskazanie": "nowotwór złośliwy moczowodu, nowotwór złośliwy innych i nieokreślonych narządów moczowych, cewka moczowa, gruczoły cewki moczowej, zmiana przekraczająca granice układu moczowego, układ moczowy nieokreślony",
+  "podstawa": "art. 40 ust. 1 ust. ref.",
+  "znak": "PLR.4506.8.2023.EL; 26.07.2023",
+  "dotyczy": "przygotowanie materiałów analitycznych dotyczących oceny zasadności objęcia refundacją ze środków publicznych leków zawierających substancję czynną"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "OT.422.1.36.2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/089/RPT/OT.422.1.36.2023%20off-label%20gemcytabina%20raport%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "b8f28275f89309fae34608c6a98a20bef7dbd305d3ebdfa1ed2a34f5b92433d2",
+   "rozmiar": 1484264,
+   "tekst": "teksty/aotmit/2023/089/RPT_b8f28275f8.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/089_RPT_b8f28275_OT.422.1.36.2023_20off-label_20gemcytabina_20raport_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-08-04 15:34:54",
+ "poprawiono": "2024-01-16 14:04:32",
+ "data_wplyniecia": "2023-07-26",
+ "nr": "89/2023",
+ "lp": 89,
+ "rok": 2023,
+ "produkt_lista": "Przygotowanie materiałów analitycznych dotyczących oceny zasadności objęcia refundacją ze środków publicznych leków zawierających substancję czynną Gemcitabinum",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8250-128-2023-zlc",
+ "pola": {
+  "produkt": "Modigraf, Tacrolimusum, granulat do sporządzania zawiesiny doustnej",
+  "wskazanie": "profilaktyka odrzucania przeszczepu serca w populacji pacjentów pediatrycznych",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.2415.2023.1.KB; 20.10.2023",
+  "dotyczy": "zbadanie zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/128/RPT/128_OT.4211.28.2023_Modigraf_30112023_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "64e0524c0cb533c129cf75e94e61daeb2da06f07a3bfe971a19318b2ae0e3b31",
+   "rozmiar": 540170,
+   "tekst": "teksty/aotmit/2023/128/RPT_64e0524c0c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/128_RPT_64e0524c_128_OT.4211.28.2023_Modigraf_30112023_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 143/2023 do zlecenia 128/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/128/SRP/U_401_48_338_04122023_s_143_Modigraf_import.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "770d52f419129058e6ee25c4aad8eb9cd3b36b70639580df1cf8c3224ea43115",
+   "rozmiar": 262850,
+   "tekst": "teksty/aotmit/2023/128/SRP_770d52f419.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/128_SRP_770d52f4_U_401_48_338_04122023_s_143_Modigraf_import.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 143/2023 do zlecenia 128/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/128/REK/2023%2012%2015%20BP.410.143.2023.MZ_Modigraf_publikacja_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "f1742a683a2b721f516255df34a02427fba24dd65abe0c9d3034dbecf077b56b",
+   "rozmiar": 334289,
+   "tekst": "teksty/aotmit/2023/128/REK_f1742a683a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/128_REK_f1742a68_2023_2012_2015_20BP.410.143.2023.MZ_Modigraf_publikacja_BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-10-31 11:52:38",
+ "poprawiono": "2024-01-15 18:36:08",
+ "data_wplyniecia": "2023-10-20",
+ "nr": "128/2023",
+ "lp": 128,
+ "rok": 2023,
+ "produkt_lista": "Modigraf, Tacrolimusum, granulat do sporządzania zawiesiny doustnej",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

@@ -1,0 +1,238 @@
+
+Foslewodopa/foskarbidopa w leczeniu zaawansowanej choroby Parkinsona 
+ HTA Consulting 2024 (www.hta.pl) Strona 2 
+HTA Consulting 
+ul. Starowiślna 17/3 
+31-038 Kraków 
+Tel.: +48 (0) 12 421-88-32; 
+Faks: +48 (0) 12 395-38-32 
+www.hta.pl 
+ 
+Projekt zakończono:  31.10.2023 (wersja 2.0) 
+W dniu 06 lutego 2024 roku analiza została uzupełniona zgodnie z pismem nr  
+OT.423.1.49.2023.12.MR dotyczącym minimalnych wymagań, jakie muszą spełniać analizy dołączone 
+do wniosku refundacyjnego.  
+ 
+ 
+Kierownik projektu:   
+Autorzy: 
+          
+      
+      
+ 
+         
+ 
+ 
+ 
+ 
+ 
+ 
+Zgodnie z procedurami firmy HTA Consulting analizę poddano wewnętrznej kontroli jakości 
+w następujących obszarach: 
+ 
+Kontrola merytoryczna:   
+ 
+ 
+Powielanie tego dokumentu w całości, w częściach, jak również wykorzystywanie całości tekstu lub 
+jego fragmentów wymaga zgody właściciela praw majątkowych oraz podania źródła. 
+ 
+ 
+Analiza została sfinansowana i przeprowadzona na zlecenie: 
+Abbvie 
+ul. Marynarska 15 
+02-674 Warszawa 
+ 
+Zamawiającego reprezentował: 
+  
+Foslewodopa/foskarbidopa w leczeniu zaawansowanej choroby Parkinsona 
+ HTA Consulting 2024 (www.hta.pl) Strona 3 
+Spis treści 
+1. WSTĘP ............................................................................................................................. 7 
+1.1. Cel analizy problemu decyzyjnego ........................................................................................................ 7 
+2. PROBLEM ZDROWOTNY ................................................................................................... 8 
+2.1. Definicja ................................................................................................................................................. 8 
+2.2. Etiologia i patogeneza ........................................................................................................................... 8 
+2.3. Obraz kliniczny ...................................................................................................................................... 9 
+2.3.1. Rokowanie .............................................................................................................................. 11 
+2.4. Diagnostyka i monitorowanie ................................................................................................................12 
+2.5. Leczenie choroby Parkinsona...............................................................................................................18 
+2.5.1. Leczenie farmakologiczne ....................................................................................................... 18 
+2.5.2. Leczenie operacyjne ............................................................................................................... 21 
+2.6. Epidemiologia .......................................................................................................................................22 
+3. WYTYCZNE PRAKTYKI KLINICZNEJ................................................................................ 26 
+3.1. Wytyczne polskie ..................................................................................................................................26 
+3.2. Wytyczne zagraniczne ..........................................................................................................................28 
+3.3. Podsumowanie wytycznych ..................................................................................................................32 
+4. AKTUALNA PRAKTYKA KLINICZNA ................................................................................ 33 
+4.1. Finansowanie poszczególnych opcji terapeutycznych ..........................................................................33 
+4.2. Aktualna praktyka kliniczna ..................................................................................................................35 
+5. REKOMENDACJE FINANSOWE ....................................................................................... 43 
+6. DEFINIOWANIE PROBLEMU DECYZYJNEGO ................................................................... 45 
+6.1. Populacja docelowa ..............................................................................................................................45 
+6.2. Interwencja ...........................................................................................................................................45 
+6.3. Komparatory .........................................................................................................................................45 
+6.4. Punkty końcowe ...................................................................................................................................46 
+7. CHARAKTERYSTYKA INTERWENCJI I KOMPARATORÓW ............................................... 48 
+7.1. Foslewodopa-foskarbidopa ..................................................................................................................48 
+7.2. Lewodopa z karbidopą w podaniu dojelitowym (Duodopa) ...................................................................53 
+7.3. Apomorfina (Dacepton) ........................................................................................................................58 
+7.4. Głęboka stymulacja mózgu (DBS) ........................................................................................................61 
+8. BIBLIOGRAFIA ............................................................................................................... 63 
+Foslewodopa/foskarbidopa w leczeniu zaawansowanej choroby Parkinsona 
+ HTA Consulting 2024 (www.hta.pl) Strona 4 
+9. SPIS TABEL.................................................................................................................... 66 
+ANEKS A. LEKI FINANSOWANE W PD .......................................................................... 67 
+Foslewodopa/foskarbidopa w leczeniu zaawansowanej choroby Parkinsona 
+ HTA Consulting 2024 (www.hta.pl) Strona 5 
+Indeks skrótów 
+AE Z darzenie niepożądane 
+(Adverse Event) 
+AOTMiT Agencja Oceny Technologii Medycznej i Taryfikacji 
+APO Apomorfina 
+ARD Agoniści receptorów dopaminowych 
+(Dopamine receptor agonist) 
+CADTH Kanadyjska agencja HTA 
+(Canadian Agency for Drugs and Technologies in Health) 
+ChPL Charakterystyka Produktu Leczniczego 
+COMT Katecholo-tleno-metylotransferaza 
+(Catechol-O-methyltransferase) 
+DBS Głęboka stymulacja mózgu 
+(Deep brain stimulation) 
+FLD/FCD Foslewodopa/foskarbidopa 
+GBI Program badawczy o zasięgu globalnym  
+(Global Burden of Disease) 
+GPi Wewnętrzna część gałki bladej 
+(Globus pallidus interna) 
+H&Y skala opracowana przez M.M. Hoehn i M.D. Yahr do oceny nasilenia choroby Parkinsona 
+HAS Francuska agencja HTA 
+(Haute Autorité de Santé) 
+IQWIG Niemiecka agencja HTA 
+(Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen) 
+LCIG Żel dojelitowy z lewodopą/karbidopą 
+(Levodopa, carbidopa intestinal gel)  
+LD/CD Lewodopa z karbidopą 
+MAO-B Monoaminooksydaza B 
+MDS-PD Kliniczne kryteria diagnostyczne MDS dla choroby Parkinsona 
+Foslewodopa/foskarbidopa w leczeniu zaawansowanej choroby Parkinsona 
+ HTA Consulting 2024 (www.hta.pl) Strona 6 
+(MDS clinical diagnostic criteria for Parkinson's disease) 
+MDS-UPDRS Skala powikłań ruchowych po rewizji Towarzystwa Zaburzeń Ruchu 
+(Movement Disorder Society -Unified Parkinson's Disease Rating Scale) 
+MRI Rezonans magnetyczny 
+(Magnetic Resonance Imaging) 
+NICE Agencja Oceny Technologii Medycznych w Anglii i Walii 
+(The National Institute for Health and Care Excellence) 
+PBAC Australijska agencja HTA 
+(Pharmaceutical Benefits Advisory Committee) 
+PD Choroba Parkinsona 
+(Parkinson’s Disease) 
+PEG Przezskórna endoskopowa gastrostomia 
+(Percutaneous endoscopic gastrostomy) 
+PET Badanie Pozytynowej Tomografii Emisyjnej 
+(Positron emission tomography) 
+SDI Wskaźnik społeczno-demograficzny  
+(Socio-demographic index) 
+SIGN Szkocka agencja rządowa zajmująca się opracowywaniem wytycznych praktyki klinicznej 
+(Scottish Intercollegiate Guidelines Network) 
+SMC Szkocka agencja HTA 
+(Scottish Medicine Consortium) 
+SPECT Tomografia emisyjna pojedynczych fotonów 
+(Single-photon emission computed tomography) 
+STN Jądro niskowzgórzowe 
+(Subthalamic nucleus) 
+TK Tomografia komputerowa 
+(Computed tomography) 
+UPDRS Skala powikłań ruchowych 
+(Unified Parkinson's Disease Rating Scale) 
+USG Ultrasonografia 
+(Medical ultrasound diagnostic technique) 
+VIM Jądro brzuszne pośrednie wzgórza 
+(Ventral intermedius nucleus) 
+ 
+Foslewodopa/foskarbidopa w leczeniu zaawansowanej choroby Parkinsona 
+ HTA Consulting 2024 (www.hta.pl) Strona 7 
+1. Wstęp 
+1.1. Cel analizy problemu decyzyjnego 
+Celem analizy problemu decyzyjnego jest zaplanowanie procesu zmierzającego do przygotowania 
+analiz oceny technologii medycznych, które będą częścią wniosku o finansowanie terapii 
+z wykorzystaniem produktu leczniczego Produodopa® (foslewodopa/foskarbidopa; FLD/FCD) roztwór 
+do infuzji, w terapii dorosłych pacjentów z zaawansowaną chorobą Parkinsona (PD). 
+W ramach analizy problemu decyzyjnego uwzględniono następujące aspekty: 
+1. opis problemu zdrowotnego; 
+2. przedstawienie aktualnych standardów postępowania we wskazaniu; 
+3. prezentację dostępnych opcji terapeutycznych oraz omówienie aktualnej praktyki klinicznej 
+w Polsce wraz ze wskazaniem metod finasowania; 
+4. analizę rekomendacji dotyczących finansowania produktu leczniczego FLD/FCD wydanych przez 
+agencje HTA na świecie; 
+5. wybór komparatorów dla FLD/FCD w analizach oceny technologii medycznych wraz 
+z uzasadnieniem. 
+ 
+Foslewodopa/foskarbidopa w leczeniu zaawansowanej choroby Parkinsona 
+ HTA Consulting 2024 (www.hta.pl) Strona 8 
+2. Problem zdrowotny 
+2.1. Definicja 
+Choroba Parkinsona (kod ICD-10: G.20), określana także jako drżączka poraźna, to przewlekłe 
+i postępujące schorzenie neurodegeneracyjne. Związane jest ono z uszkodzeniem układu 
+pozapiramidowego i stopniową utratą komórek dopaminergicznych w istocie czarnej śródmózgowia. 
+Do charakterystycznych objawów PD zalicza się spowolnienie ruchowe (bradykinezja), sztywność 
+mięśni, drżenie spoczynkowe oraz problemy z chodem i utrzymaniem postawy. W zaawansowanej 
+fazie choroby, pacjenci mogą doświadczać omamów wzrokowych lub słuchowych, deficytu uwagi oraz 
+zaburzeń funkcji poznawczych. Często towarzyszą im również zaburzenia autonomiczne [1–3]. 
+Chorobę Parkinsona można podzielić na etapy, zależnie od stopnia jej zaawansowania: 
+1. Etap przedkliniczny – charakteryzuje się zmniejszeniem liczby neuronów istoty czarnej 
+i obniżeniem poziomu dopaminy w strukturach mózgowych. Ten etap może trwać od 3 do 7 lat. 
+2. Etap kliniczny – poziom dopaminy spada do 20–30% wartości wyjściowej, a pacjent zaczyna 
+wykazywać objawy parkinsonowskie. Ten etap można podzielić na: 
+ Postać wczesną, niepowikłaną – efekt leczenia jest zadowalający, a objawy choroby są 
+łagodzone. Ten okres, często nazywany "miesiącem miodowym", trwa kilka lat. 
+ Postać późną, zaawansowaną – pojawiają się nowe objawy i problemy, takie jak upadki, 
+zaburzenia snu, depresja, zaburzenia psychiczne. Efektywność leków maleje, a długotrwałe 
+stosowanie lewodopy prowadzi do pojawienia się niepożądanych objawów [1–3]. 
+2.2. Etiologia i patogeneza 
+Etiologia PD nie została dotychczas w pełni poznana. Podejrzewa się, iż choroba ma podłoże 
+wieloczynnikowe – może zależeć zarówno od czynników środowiskowych, jak i predyspozycji 
+genetycznych. Ponadto, do rozwoju PD przyczyniać się mogą stres oksydacyjny oraz procesy zapalne 
+toczące się w centralnym układzie nerwowym [1, 4, 5].  
+Podobnie jak w przypadku innych chorób neurodegeneracyjnych, starzenie się jest głównym 
+czynnikiem ryzyka rozwoju PD, chociaż 10% diagnozowanych przypadków występuje u osób poniżej 
+45. roku życia [6].  
+Poza znanymi czynnikami ryzyka związanymi z rozwojem PD, zidentyfikowano również czynniki 
+protekcyjne, potencjalnie redukujące ryzyko wystąpienia choroby (Tabela 1) [5]. 
+
+
+Foslewodopa/foskarbidopa w leczeniu zaawansowanej choroby Parkinsona 
+ HTA Consulting 2024 (www.hta.pl) Strona 11 
+Dyskinezy są formą zaburzeń motorycznych, które przejawiają się wykonywaniem mimowolnych 
+ruchów wijących lub rotacyjnych, najczęściej w obrębie kończyn, tułowia i twarzy. Mogą występować 
+w szczycie działania leku, tj. w fazie on i mają wówczas charakter pląsawiczy. Mogą też przyjąć formę 
+dyskinez dystonicznych obserwowanych częściej w okresach off (np. po przebudzeniu się). Ruchy te 
+mogą mieć różny charakter, najczęściej są obszerne i szybkie, ale płynne [11, 12]. 
+Demencja jest często obserwowanym zjawiskiem wśród pacjentów z PD. Jej częstość wzrasta 
+proporcjonalnie do czasu trwania choroby. Badania przekrojowe sugerują, że średnia częstość 
+występowania demencji u pacjentów z PD wynosi 30-40%. W prospektywnych badaniach 
+kohortowych częstość występowania demencji u pacjentów z PD jest szacowana na około 100 
+przypadków na 1000 pacjento-lat. Wskaźnik ten jest prawie sześciokrotnie wyższy w porównaniu do 
+pacjentów z grupy kontrolnej bez PD. Wyniki tych badań sugerują, iż demencja jest praktycznie 
+nieunikniona u pacjentów z PD. I tak, skumulowane wskaźniki zapadalności w wysokości 80% 
+odnotowuje się u pacjentów, u których choroba trwa ponad 20 lat [13]. 
+2.3.1. Rokowanie 
+PD jest schorzeniem o charakterze progresywnym, lecz tempo jej postępu jest zróżnicowane i nie 
+istnieją obecnie żadne specyficzne objawy czy markery, które pozwoliłyby dokładnie przewidzieć 
+przebieg choroby dla konkretnego pacjenta [8].  
+Badanie przeprowadzone na grupie 618 pacjentów z PD wykazało, że okres od wystąpienia 
+upośledzenia (definiowanego jako trudności w wykonywaniu codziennych czynności bez utraty 
+samodzielności) do stanu niepełnosprawności (definiowanego jako utrata samodzielności) wynosił od 
+3 do 8 lat [14]. Inne badanie wykazało, że u 80-90% pacjentów nie poddanych leczeniu, po upływie 
+15 lat dochodzi do znacznej niepełnosprawności lub śmierci. Terapia może przedłużyć okres 
+sprawności o 7-10 lat [1].  
+Czynnikami pogarszającymi rokowanie u chorego z nowo zdiagnozowaną PD są: 
+ starszy wiek, 
+ współistniejące choroby, 
+ sztywność mięśni i spowolnienie ruchowe jako pierwsze objawy PD, 
+ gorsza odpowiedź kliniczna na lewodopę [1]. 
+Wyniki większości badań sugerują, że śmiertelność u pacjentów z PD jest tylko nieznacznie 
+zwiększona w porównaniu z grupą kontrolną w tym samym wieku [8]. Najczęstszą przyczyną zgonu 
+wśród pacjentów z PD są powikłania związane z chorobą, szczególnie zapalenie płuc. Sztywność 
+mięśni oddechowych, która pojawia się w przebiegu PD, prowadzi do osłabienia odruchu kaszlowego 
+i zwiększa podatność na zakażenia. Dodatkowo, zaburzenia połykania mogą prowadzić do aspiracji 
+treści pokarmowych, co z kolei może skutkować zachłystowym zapaleniem płuc. Inne powody zgonu 

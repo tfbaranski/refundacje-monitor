@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/7992-10-2023-zlc",
+ "pola": {
+  "produkt": "Berinert 2000, proszek i rozpuszczalnik do sporządzania roztworu do wstrzykiwań",
+  "wskazanie": "zapobieganie napadom nawracającego wrodzonego",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.175.2023.1.AB; 08.02.2023",
+  "dotyczy": "zbadanie zasadności wydawania zgody na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "10_RPT_OT.4211.4.2023_Berinert_2000_02032023_BIP",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/010/RPT/10_RPT_OT.4211.4.2023_Berinert_2000_02032023_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "1edb6c9cac97545b6a5809faef9860234a82689e249ace2dd181a674068fdac2",
+   "rozmiar": 647084,
+   "tekst": "teksty/aotmit/2023/010/RPT_1edb6c9cac.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/010_RPT_1edb6c9c_10_RPT_OT.4211.4.2023_Berinert_2000_02032023_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 24/2023 do zlecenia 010/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/010/SRP/U_10_52_6032023_s_24_Berinert_2000_import_docelowy.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "4d097d4bc3e6b7e2375232ab2a3b76c233007defdf162d923de97d9a91a97ca6",
+   "rozmiar": 260015,
+   "tekst": "teksty/aotmit/2023/010/SRP_4d097d4bc3.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/010_SRP_4d097d4b_U_10_52_6032023_s_24_Berinert_2000_import_docelowy.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 26/2023 do zlecenia 010/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/010/REK/2023_03_20_BP_Rekomendacja_nr_26_2023_Berinert2000_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "a040edcc8103e273966ea350931ea2679dd5d9b4ffc672ef1c2ffa83d2fabd3c",
+   "rozmiar": 384666,
+   "tekst": "teksty/aotmit/2023/010/REK_a040edcc81.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/010_REK_a040edcc_2023_03_20_BP_Rekomendacja_nr_26_2023_Berinert2000_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-02-28 16:51:27",
+ "poprawiono": "2023-03-22 12:54:42",
+ "data_wplyniecia": "2023-02-08",
+ "nr": "10/2023",
+ "lp": 10,
+ "rok": 2023,
+ "produkt_lista": "Berinert 2000, proszek i rozpuszczalnik do sporządzania roztworu do wstrzykiwań",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8279-142-2023-zlc",
+ "pola": {
+  "produkt": "TYR Anamix Junior, proszek; TYR Anamix Junior LQ, płyn; TYR Anamix Infant, proszek; TYR Lophlex LQ, płyn; TYR Sphere, proszek; TYR Gel, proszek u pacjentów pediatrycznych oraz; TYR Cooler, płyn u pacjentów pediatrycznych i młodzieży",
+  "wskazanie": "tyrozynemia",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45341.1167.2023.2.KSz; 10.11.2023",
+  "dotyczy": "zbadanie zasadności wydawania zgód na refundację środków spożywczych specjalnego przeznaczenia żywieniowego"
+ },
+ "dokumenty": [
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 150/2023 do zlecenia 142/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/142/SRP/U_401_50_350_18122023_s_150_Tyrozynemia_import.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "91eae1e287df342b9d7b211c384438678107e6f1c40469e709dbd1a9dd113d82",
+   "rozmiar": 268985,
+   "tekst": "teksty/aotmit/2023/142/SRP_91eae1e287.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/142_SRP_91eae1e2_U_401_50_350_18122023_s_150_Tyrozynemia_import.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/142/RPT/OT.4211.29.2023_TYR_Anamix_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "d2d4e669c80df6883732337a57c5d2c9f7e0b7f811189e625bff34085875e58f",
+   "rozmiar": 1026322,
+   "tekst": "teksty/aotmit/2023/142/RPT_d2d4e669c8.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/142_RPT_d2d4e669_OT.4211.29.2023_TYR_Anamix_BIP.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 151/2023 do zlecenia 142/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/142/REK/RP_nr_151_2023_TYR%20Anamix%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "8612fd5718f9533d7cc5c328402ba1d9fc4fcbaa2fdff3133021c4f9e4f19443",
+   "rozmiar": 425420,
+   "tekst": "teksty/aotmit/2023/142/REK_8612fd5718.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/142_REK_8612fd57_RP_nr_151_2023_TYR_20Anamix_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-12-15 11:18:03",
+ "poprawiono": "2024-01-15 18:25:31",
+ "data_wplyniecia": "2023-11-10",
+ "nr": "142/2023",
+ "lp": 142,
+ "rok": 2023,
+ "produkt_lista": "TYR Anamix Junior, proszek; TYR Anamix Junior LQ, płyn; TYR Anamix Infant, proszek; TYR Lophlex LQ, płyn; TYR Sphere, proszek; TYR Gel, proszek u pacjentów pediatrycznych oraz; TYR Cooler, płyn u pacjentów pediatrycznych i młodzieży",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

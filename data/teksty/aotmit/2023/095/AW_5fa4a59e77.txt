@@ -1,0 +1,416 @@
+  
+Rinvoq® (upadacytynib) stosowany w leczeniu 
+spondyloartropatii bez zmian radiograficznych 
+charakterystycznych dla ZZSK 
+ 
+Analiza problemu decyzyjnego 
+Wersja 1.1 
+ 
+Wykonawca: 
+MAHTA Sp. z o.o. 
+ul. Modra 90/111 
+02-661 Warszawa 
+Tel. biuro: +48 533 399 146 
+E-mail: biuro@mahta.pl 
+ 
+ 
+Przygotowano dla: 
+AbbVie Polska Sp. z o. o 
+ 
+ 
+ 
+Warszawa, 30.01.2023 r. 
+ 
+Osoby do kontaktu: 
+  
+Cezary Pruszko 
+  
+tel.: +48 602 10 44 55 
+cezary.pruszko@mahta.pl 
+  
+Michał Jachimowicz 
+  
+tel.: +48 608 555 595 
+michal.jachimowicz@mahta.pl 
+MAHTA Sp. z o.o. 
+  
+Warszawa 02-661 
+ul. Modra 90/111 
+  
+zarejestrowana w Sądzie 
+Rejonowym dla m.st. Warszawy, 
+XIII Wydział Gospodarczy 
+Krajowego Rejestru Sądowego 
+  
+KRS: 0000331173 
+NIP: 521-352-90-98 
+REGON: 141874221 
+  
+Kapitał zakładowy: 
+5 000,00 PLN 
+opłacony w pełnej wysokości 
+  
+nr rachunku bankowego: 
+mBank 
+35 1140 2017 0000 4702 1008 6223 
+ Rinvoq® (upadacytynib) stosowany w leczeniu spondyloartropatii bez zmian radiograficznych charakterystycznych dla ZZSK – 
+analiza problemu decyzyjnego 
+2 
+   
+  
+   
+ 
+Autorzy Wykonywane zadania 
+• Koncepcja analizy; 
+• Kontrola jakości; 
+• Kontrola merytoryczna. 
+ • Opis problemu zdrowotnego; 
+• Oszacowanie liczebności populacji; 
+• Wyszukiwanie i opis wytycznych; 
+• Wyszukiwanie i opis rekomendacji finansowych; 
+• Opis wyboru komparatorów; 
+• Opis interwencji; 
+• Opis komparatorów; 
+• Opis spodziewanych efektów drowotnych. 
+ • Opis komparatorów; 
+• Wyszukiwanie i opis wytycznych; 
+• Wyszukiwanie i opis rekomendacji finansowych; 
+• Opis interwencji. 
+ • Wyszukiwanie i opis wytycznych; 
+• Opis spodziewanych efektów zdrowotnych;. 
+Zgodnie z procedurami firmy MAHTA Sp. z o.o. raport został poddany wewnętrznej kontroli 
+jakości, korekcie językowej oraz kontroli merytorycznej przez Cezarego Pruszko  
+i Michała Jachimowicza. 
+Konflikt interesów:  
+Raport wykonano na zlecenie firmy AbbVie Polska Sp. z o. o, która finansowała pracę.  
+Autorzy nie mieli innego rodzaju konfliktu interesów.  
+  
+
+ Rinvoq® (upadacytynib) stosowany w leczeniu spondyloartropatii bez zmian radiograficznych charakterystycznych dla ZZSK – 
+analiza problemu decyzyjnego 
+3 
+   
+  
+   
+ 
+Spis treści 
+Indeks skrótów .....................................................................................................................5 
+Streszczenie ..........................................................................................................................8 
+1. Cel analizy ....................................................................................................................11 
+2. Metodyka ......................................................................................................................12 
+3. Problem zdrowotny .....................................................................................................13 
+3.1. Populacja docelowa ................................................................................................13 
+3.2. Definicja i klasyfikacja.............................................................................................14 
+3.3. Etiologia i patogeneza ............................................................................................15 
+3.4. Rozpoznawanie ......................................................................................................16 
+3.5. Obraz kliniczny, przebieg naturalny, powikłania i rokowanie ................................19 
+3.5.1. Obraz kliniczny i przebieg naturalny ..............................................................19 
+3.5.2. Rokowanie i powikłania ..................................................................................21 
+3.5.3. Monitorowanie postępów choroby .................................................................22 
+3.6. Epidemiologia i obciążenie chorobą.......................................................................23 
+3.7. Aktualne postępowanie medyczne.........................................................................24 
+3.7.1. Wytyczne kliniczne i sposób finansowania opcji terapeutycznych w Polsce 25 
+3.7.2. Aktualna praktyka kliniczna w Polsce ............................................................40 
+3.7.3. Niezaspokojona potrzeba lecznicza ..............................................................42 
+4. Interwencja – upadacytynib .......................................................................................44 
+4.1. Rekomendacje dotyczące finansowania upadacytynibu .......................................47 
+ Rinvoq® (upadacytynib) stosowany w leczeniu spondyloartropatii bez zmian radiograficznych charakterystycznych dla ZZSK – 
+analiza problemu decyzyjnego 
+4 
+   
+  
+   
+ 
+5. Komparatory ................................................................................................................51 
+6. Efekty zdrowotne ........................................................................................................59 
+7. Rodzaj i jakość dowodów ..........................................................................................67 
+7.1. Kierunki analiz – PICOS .........................................................................................68 
+8. Załączniki .....................................................................................................................71 
+8.1. Sprawdzenie zgodności analizy problemu decyzyjnego z Rozporządzeniem MZ 
+w sprawie minimalnych wymagań ..........................................................................71 
+8.2. Parametry stosowane w celu monitorowania choroby i wyników leczenia ...........71 
+9. Spis tabel .....................................................................................................................76 
+10. Spis rysunków .............................................................................................................77 
+11. Bibliografia ...................................................................................................................78 
+ Rinvoq® (upadacytynib) stosowany w leczeniu spondyloartropatii bez zmian radiograficznych charakterystycznych dla ZZSK – 
+analiza problemu decyzyjnego 
+5 
+   
+  
+   
+ 
+Indeks skrótów 
+Skrót Rozwinięcie 
+ACR ang. American College of Rheumatology – Amerykańskie Kolegium Reumatologiczne 
+ADRReports ang. European database of suspected adverse drug reaction reports – europejska baza danych zgłoszeń o podejrzewanych działaniach niepożądanych leków 
+AlAT ang. alanine transaminase – aminotransferaza alaninowa 
+anty-TNF ang. tumor necrosis factor inhibitor – inhibitor czynnika martwicy nowotworów 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji w Polsce 
+APD analiza problemu decyzyjnego 
+APLAR ang. the Asia‐Pacific League of Associations for Rheumatology – Liga Stowarzyszeń Reumatologicznych Azji i Pacyfiku 
+ASAS ang. Assessment of SpondyloArthritis International Society – międzynarodowa grupa ekspertów w obszarze spondyloartropatii 
+ASAS HI ang. Assessment of Spondyloarthritis International Society Health Index – wskaźnik oceny stanu zdrowia według ASAS 
+ASDAS ang. Ankylosing Spondylitis Disease Activity Score – skala służąca do pomiaru aktywności choroby 
+AspAT ang. asparagine aminotransferase – aminotransferaza asparaginowa 
+ATC klasyfikacja anatomiczno-terapeutyczno-chemiczna 
+AWMSG ang. All Wales Medicines Strategy Group – walijska agencja oceny technologii medycznych 
+axSpA ang. axial spondyloarthropathy – spondyloartropatia osiowa 
+BASDAI ang. Bath Ankylosing Spondylitis Disease Activity Index – wskaźnik aktywności choroby w zesztywniającym zapaleniu stawów kręgosłupa 
+BASFI ang. Bath Ankylosing Spondylitis Functional Index – skala służąca do oceny funkcjonowania, sprawności fizycznej 
+BASMI ang. Bath Ankylosing Spondylitis Metrology Index – skala służąca do oceny ruchomości stawów 
+BHPR ang. British Health Professionals in Rheumatology – Brytyjscy pracownicy służby zdrowia w dziedzinie reumatologii 
+bLMPCh biologiczne leki modyfikujące przebieg choroby 
+BSC ang. best supportive care – najlepsze leczenie wspomagające 
+BSR ang. British Society for Rheumatology – Brytyjskie Towarzystwo Reumatologiczne 
+CADTH ang. Canadian Agency for Drugs and Technologies in Health – kanadyjska Agencja Oceny Technologii Medycznych 
+CER Certolizumab 
+ChPL Charakterystyka Produktu Leczniczego 
+CRP ang. C-reactive protein – białko C-reaktywne 
+EKG Elektrokardiografia 
+EMA ang. European Medicines Agency – Europejska Agencja Leków 
+EQ-5D ang. EuroQoL-5 Dimension Questionnaire – europejski kwestionariusz służący do oceny jakości życia 
+ Rinvoq® (upadacytynib) stosowany w leczeniu spondyloartropatii bez zmian radiograficznych charakterystycznych dla ZZSK – 
+analiza problemu decyzyjnego 
+6 
+   
+  
+   
+ 
+Skrót Rozwinięcie 
+ESSG ang. European Spondyloarthropathy Group – Europejska Grupa Badawcza ds. Spondyloartropatii 
+ETA Etanercept 
+EULAR ang. European League Against Rheumatism – Europejska Liga Przeciw Reumatyzmowi 
+FDA ang. Food and Drug Administration – Amerykańska Agencja ds. Żywności i Leków 
+GKS Glikokortykosteroidy 
+HAS fr. Haute Autorité de Santé – francuska agencja oceny technologii medycznych 
+HBV ang. hepatitis B virus – wirus zapalenia wątroby typu B 
+HIV ang. human immunodeficiency virus – ludzki wirus niedoboru odporności 
+HLA-B27 ang. human leukocyte antygen – ludzki antygen leukocytarnego B27 
+hs-CRP ang. high-sensitivity C-reactive protein – białko C-reaktywne o wysokiej wrażliwości 
+HTA ang. health technology assessment – ocena technologii medycznych 
+IBD ang. inflammatory bowel disease – nieswoiste zapalenie jelit 
+ICUR ang. incremental cost-utility ratio – współczynnik kosztów-użyteczności 
+IKS Iksekizumab 
+IL Interleukina 
+JAK ang. Janus activated kinases – Inhibitory kinaz janusowych 
+JSEQ ang. Jenkins Sleep Evaluation Questionnaire – kwestionariusz służący do oceny jakości snu 
+ksLMPCh klasyczne syntetyczne leki modyfikujące przebieg choroby  
+LMPCh leki modyfikujące przebieg choroby 
+ŁZS łuszczycowe zapalenie stawów 
+MASES ang. Maastricht Ankylosing Spondylitis Enthesitis Score – skala służąca do oceny zapalenia przyczepów ścięgnistych  
+MID ang. minimal important difference – najmniejsza zmiana istotna klinicznie 
+MRI ang. magnetic resonance imaging – obrazowanie metodą rezonansu magnetycznego 
+mSASSS ang. modified Stoke Ankylosing Spondylitis Spinal Score – zmodyfikowana skala oceny kręgosłupa w przebiegu zesztywniającego zapalenia stawów kręgosłupa 
+MZ Ministerstwo Zdrowia 
+NFZ Narodowy Fundusz Zdrowia 
+NICE ang. National Institute for Health and Care Excellence – agencja oceny technologii medycznych w Wielkiej Brytanii 
+NLPZ niesteroidowe leki przeciwzapalne 
+nr-axSpA ang. non-radiographic axial spondyloarthropathy – spondyloartropatia osiowa bez zmian radiograficznych 
+NRS ang. Numerical Rating Scale – skala numeryczna 
+NLPZ ang. nonsteroidal anti-inflammatory drugs – niesterydowe leki przeciwzapalne 
+NYHA ang. New York Heart Association – Nowojorskie Towarzystwo Kardiologiczne 
+OB odczyn Biernackiego 
+PBAC ang. Pharmaceutical Benefits Advisory Committee – australijska agencja oceny technologii medycznych 
+ Rinvoq® (upadacytynib) stosowany w leczeniu spondyloartropatii bez zmian radiograficznych charakterystycznych dla ZZSK – 
+analiza problemu decyzyjnego 
+7 
+   
+  
+   
+ 
+Skrót Rozwinięcie 
+PGA ang. Patient Global Assessment – ogólna ocena według chorego 
+PICOS ang. population, intervention, comparison, outcome, study design – populacja, interwencja, komparatory, wyniki/punkty końcowe, metodyka 
+PLC Placebo 
+PSR ang. Portuguese Society of Rheumatology – Portugalskie Towarzystwo Reumatologiczne 
+PTR Polskie Towarzystwo Reumatologiczne 
+QALY ang. quality-adjusted life year – liczba lat życia skorygowana jego jakością 
+RCT ang. Randomised Controlled Trial – randomizowane badanie kliniczne 
+RZS reumatoidalne zapalenie stawów 
+s.c. ang. subcutaneous – podanie podskórne 
+SAA ang. Spondylitis Association of America – Amerykańskie Stowarzyszenie Stanów Zapalnych Kręgosłupa 
+SEK Sekukinumab 
+SFR fr. Société francaise derhumatologie – Francuskie Towarzystwo Reumatologii 
+SIJ ang. sacroiliac joint – staw krzyżowo-biodrowy 
+SMC ang. Scottish Medicines Consortium – Szkockie Konsorcjum ds. Leków 
+SpA ang. spondyloarthropathy – spondyloartropatia 
+SPARCC ang. Spondyloarthritis Research Consortium of Canada – Kanadyjskie Konsorcjum Badawcze Spondyloartropatii 
+SPARTAN ang. The Spondyloarthritis Research and Therapy Network – Badania nad Spondyloartropatią i Sieć Terapeutyczna 
+SSR ang. Spanish Society of Rheumatology – Hiszpańskie Towarzystwo Reumatologiczne 
+TOF Tofacytynib 
+URPLWMiPB Urząd Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych 
+VAS ang. Visual Analogue Scale – wizualna skala analogowa 
+WHO UMC ang. World Health Organization Uppsala Monitoring Centre – centralna baza danych Światowej Organizacji Zdrowia znajdująca się w Szwecji (w Uppsali) 
+WPAI-SpA 
+ang. Work Productivity and Activity Impairment-Ankylosing Spondylitis – narzędzie stosowane 
+przez chorych, zaprojektowane do oceny wpływu SpA na produktywność w pracy i zaburzenia 
+aktywności 
+ZZSK zesztywniające zapalenie stawów kręgosłupa 
+  
+ Rinvoq® (upadacytynib) stosowany w leczeniu spondyloartropatii bez zmian radiograficznych charakterystycznych dla ZZSK – 
+analiza problemu decyzyjnego 
+8 
+   
+  
+   
+ 
+Streszczenie 
+Celem Analizy Problemu Decyzyjnego (APD) jest określenie kierunków, zakresów i metod 
+dalszych analiz. W ramach tego dokumentu przedstawiono opis problemu zdrowotnego, 
+interwencji oraz technologii opcjonalnych. W następstwie tego zdefiniowano kryteria włączania 
+badań do analizy klinicznej według schematu PICOS (populacja, interwencja, komparator, 
+punkty końcowe, metodyka): 
+POPULACJA 
+Upadacytynib (UPA) zgodnie z treścią Charakterystyki Produktu Leczniczego Rinvoq®, jest 
+wskazany w leczeniu dorosłych z czynną nieradiograficzną postacią spondyloartropatii osiowej 
+z obiektywnymi objawami stanu zapalnego, o czym świadczy podwyższenie stężenia białka 
+C- reaktywnego (CRP) i (lub) wynik rezonansu magnetycznego (MR), u których odpowiedź na 
+niesteroidowe leki przeciwzapalne (NLPZ) była niewystarczająca.  
+Lek Rinvoq®, ma być finansowany w Polsce w ramach Programu lekowego B.82. 
+Rozpatrywana populacja docelowa dla leku Rinvoq®, jest ograniczona zapisami wnioskowanego 
+Programu lekowego. 
+Spondyloartropatie (SpA) obejmują grupę chorób zapalnych charakteryzujących się przewlekłymi 
+zmianami w obrębie stawów kręgosłupa, tkanek okołokręgosłupowych oraz stawów obwodowych, 
+przyczepów ścięgnistych, a także stanami zapalnymi w wielu innych narządach i układach. Dokładna 
+przyczyna spondyloartropatii nie jest znana. Prawdopodobnie wpływ na tę chorobę mają czynniki 
+genetyczne (m.in. antygen HLA-B27) oraz zakażenia. 
+NIEZASPOKOJONA POTRZEBA MEDYCZNA 
+Obecnie w ramach Programu lekowego „Leczenie pacjentów z aktywną postacią spondyloartropatii 
+(SpA) bez zmian radiograficznych charakterystycznych dla ZZSK” finansowane są cztery 
+technologie: certolizumab pegol, etanercept, iksekizumab oraz sekukinumab. 
+U chorych z utrzymującą się wysoką aktywnością choroby pomimo zastosowania terapii dwoma 
+NLPZ (przez co najmniej 4 tygodnie), zaleca się rozpoczęcie leczenia bLMPCh, a obecnie praktykuje 
+się rozpoczynanie terapii od zastosowania inhibitora TNF-alfa. W przypadku niepowodzenia tej 
+terapii zaleca się zmianę na inny inhibitor TNF-alfa lub inhibitor interleukiny 17 (IL-17i). Jednak w 
+przypadku nr-axSpA dostępne opcje leczenia pozostają ograniczone. W terapii axSpA 
+konwencjonalne syntetyczne leki przeciwreumatyczne modyfikujące przebieg choroby 
+i kortykosteroidy nie są skuteczne i dlatego nie są zalecane w leczeniu objawów osiowych. Gdy 
+chorzy wykazują niewystarczającą odpowiedź na NLPZ i wymagane są bardziej zaawansowane 
+terapie ogólnoustrojowe, dostępne leki biologiczne podaje się podskórnie lub dożylnie. Do tej pory 
+nie było zatwierdzonych doustnych terapii celowanych w leczeniu nr-axSpA, a zarejestrowany w tym 
+wskazaniu w lipcu 2022 upadacytynib stanowi pierwszy produkt leczniczy, który może być podawany 
+w ten sposób. Co więcej, w ramach obowiązującego programu lekowego nie jest możliwe podjęcie 
+terapii lekiem o odmiennym mechanizmie działania niż inhibitory TNF-alfa i inhibitory IL-17. 
+U chorych istnieje zatem znaczna niezaspokojona potrzeba odnośnie finansowania ze środków 
+publicznych w Polsce skutecznej i bezpiecznej opcji terapeutycznej w postaci upadacytynibu 
+Zwiększenie możliwości terapeutycznych u chorych ze zdiagnozowanym nr-axSpA jest istotne w 
+kontekście zapobiegania narastaniu stanu zapalnego a tym samym postępowi choroby. Skuteczne 
+leczenie oznacza ograniczenie dolegliwości bólowych, zachowanie ruchomości stawów kręgosłupa 
+a tym samym możliwość uczestniczenia w życiu społecznym i zawodowym, co przekłada się na 
+zachowanie dobrej jakości życia chorych. Należy podkreślić, iż zastosowanie skutecznej terapii ma 
+szczególne znaczenie u chorych w wieku produkcyjnym, ponieważ ogranicza wykorzystanie 
+świadczeń socjalnych oraz wpływa korzystnie na redukcję absenteizmu i prezenteizmu w pracy. 
+ Rinvoq® (upadacytynib) stosowany w leczeniu spondyloartropatii bez zmian radiograficznych charakterystycznych dla ZZSK – 
+analiza problemu decyzyjnego 
+9 
+   
+  
+   
+ 
+INTERWENCJA 
+Przedmiotem analiz: klinicznej, ekonomicznej oraz wpływu na system ochrony zdrowia jest produkt 
+leczniczy Rinvoq®. Upadacytynib jest selektywnym i odwracalnym inhibitorem kinaz janusowych 
+(JAK). JAK są wewnątrzkomórkowymi enzymami, które przekazują sygnały dla cytokin i czynników 
+wzrostu biorących udział w szerokim spektrum procesów komórkowych, w tym odpowiedziach 
+zapalnych, hematopoezie i nadzorze immunologicznym. Hamowanie JAK1 przez UPA moduluje 
+przekazywanie sygnału przez zależne od JAK cytokiny powodujące stan zapalny. 
+Zalecana dawka upadacytynibu wynosi 15 mg raz na dobę. 
+Należy rozważyć zaprzestanie leczenia u chorych ze spondyloartropatią osiową, którzy nie wykazali 
+odpowiedzi klinicznej po 16 tygodniach leczenia. U niektórych chorych z początkową częściową 
+odpowiedzią na leczenie poprawa może wystąpić później, gdy leczenie jest kontynuowane dłużej niż 
+przez 16 tygodni. 
+Sposób podawania: 
+Produkt leczniczy Rinvoq® należy przyjmować doustnie raz na dobę z jedzeniem lub bez jedzenia, 
+o dowolnej porze dnia. Tabletki należy połykać w całości i nie należy ich dzielić, rozkruszać 
+lub rozgryzać w celu zapewnienia prawidłowego podania całej dawki 
+KOMPARATOR 
+Agencja Oceny Technologii Medycznych i Taryfikacji zaleca, by ocenianą interwencję porównywać 
+z tzw. istniejącą praktyką. Taki sposób postępowania ma na celu wskazanie technologii medycznej, 
+która może zostać zastąpiona przez ocenianą interwencję.  
+W leczeniu rozpatrywanej populacji docelowej jako komparatory dla UPA należy rozważyć leki 
+finansowane obecnie w ramach Programu lekowego B.82 tj. certolizumab pegol, etanercept, 
+iksekizumab i sekukinumab. 
+Wybór komparatorów został wykonany zgodnie z Rozporządzeniem Ministra Zdrowia z dnia 8 
+stycznia 2021 r. w sprawie minimalnych wymagań oraz z Wytycznymi oceny technologii medycznych 
+AOTMiT. 
+PUNKTY KOŃCOWE 
+W ramach Analizy klinicznej dla leku Rinvoq® (upadacytynib) stosowanego w leczeniu 
+spondyloartropatii bez zmian radiograficznych charakterystycznych dla ZZSK, raportowane będą 
+następujące kategorie punktów końcowych: 
+• odpowiedź kliniczna; 
+• ocena sprawności; 
+• jakość życia związana ze stanem zdrowia; 
+• aktywność choroby; 
+• objawy choroby;  
+• zmiany radiograficzne; 
+• profil bezpieczeństwa. 
+Wymienione kategorie punktów końcowych dotyczą ocenianej jednostki chorobowej i jej przebiegu 
+oraz odzwierciedlają medycznie istotne aspekty problemu zdrowotnego. Punkty te umożliwiają 
+wykrycie potencjalnych różnic między porównywanymi technologiami i mają zasadnicze znaczenie 
+dla podejmowania racjonalnych decyzji. 
+METODYKA 
+• Opracowania wtórne (przeglądy systematyczne z lub bez metaanalizy). 
+• Badania eksperymentalne z grupą kontrolną (ocena skuteczności klinicznej 
+i bezpieczeństwa). 
+• Badania obserwacyjne z grupą kontrolną (ocena skuteczności praktycznej i ocena 
+bezpieczeństwa). 
+• Badania jednoramienne (ocena skuteczności i bezpieczeństwa analizowanej interwencji). 
+• Publikacje pełnotekstowe. 
+ Rinvoq® (upadacytynib) stosowany w leczeniu spondyloartropatii bez zmian radiograficznych charakterystycznych dla ZZSK – 
+analiza problemu decyzyjnego 
+10 
+   
+  
+   
+ 
+• Badania, w których udział brało co najmniej 10 chorych w grupie. 
+• Publikacje w językach: polskim i angielskim. 
+ Rinvoq® (upadacytynib) stosowany w leczeniu spondyloartropatii 
+bez zmian radiograficznych charakterystycznych dla ZZSK – 
+analiza problemu decyzyjnego 
+11 
+   
+  
+   
+ 
+1. Cel analizy 
+Zgodnie z Wytycznymi oceny technologii medycznych (HTA) Agencji Oceny Technologii 
+Medycznych i Taryfikacji (AOTMiT), stanowiącymi załącznik do Zarządzenia nr 40/2016 
+Prezesa Agencji Oceny Technologii Medycznych i Taryfikacji w sprawie wytycznych oceny 
+świadczeń opieki zdrowotnej, pełna ocena technologii medycznej powinna zawierać analizę 
+problemu decyzyjnego (APD).  
+Celem APD dla leku Rinvoq® (upadacytynib) stosowanego w leczeniu spondyloartropatii bez 
+zmian radiograficznych charakterystycznych dla ZZSK jest określenie kierunków, zakresów 
+i metod dalszych analiz.  
+ Rinvoq® (upadacytynib) stosowany w leczeniu spondyloartropatii 
+bez zmian radiograficznych charakterystycznych dla ZZSK – 
+analiza problemu decyzyjnego 
+12 
+   
+  
+   
+ 
+2. Metodyka 
+W Rozporządzeniu z dnia 8 stycznia 2021 r. w sprawie minimalnych wymagań, jakie muszą 
+spełniać analizy uwzględnione we wnioskach o objęcie refundacją i ustalenie urzędowej ceny 
+zbytu, o objęcie refundacją i ustalenie urzędowej ceny zbytu technologii lekowej o wysokiej 
+wartości klinicznej oraz o podwyższenie urzędowej ceny zbytu leku, środka spożywczego 
+specjalnego przeznaczenia żywieniowego, wyrobu medycznego, które nie mają odpowiednika 
+refundowanego w danym wskazaniu określono, że pierwszy etap raportu HTA powinien 
+zawierać: 
+• opis problemu zdrowotnego, uwzględniający przegląd dostępnych w literaturze 
+naukowej wskaźników epidemiologicznych, w tym współczynników zapadalności 
+i rozpowszechnienia stanu klinicznego wskazanego we wniosku, w szczególności 
+odnoszących się do polskiej populacji; 
+• opis technologii opcjonalnych, z wyszczególnieniem refundowanych technologii 
+opcjonalnych, z określeniem sposobu i poziomu ich finansowania; 
+Natomiast Wytyczne AOTMiT określają APD jako swoisty protokół dla analiz: klinicznej, 
+ekonomicznej i finansowej. Pozwala ona poprawnie zbudować kryteria włączania badań do 
+analizy według schematu PICOS (populacja, interwencja, komparator, punkty końcowe, 
+metodyka): 
+• populacja, w której dana interwencja będzie stosowana (P); 
+• proponowana interwencja (I); 
+• proponowane komparatory (C); 
+• efekty zdrowotne, czyli punkty końcowe, względem których oceniana będzie 
+efektywność kliniczna (O); 
+• rodzaj włączanych badań (S). 

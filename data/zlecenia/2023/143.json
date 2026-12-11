@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8281-143-2023-zlc",
+ "pola": {
+  "produkt": "Isoleucine 50, proszek doustny",
+  "wskazanie": "choroba syropu klonowego, acyduria metylomalonowa, acyduria propionowa, deficyt OTC u pacjentów pediatrycznych i dorosłych",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.1199.2023.2.KSz; 20.11.2023",
+  "dotyczy": "zbadanie zasadności wydawania zgód na refundację środka spożywczego specjalnego przeznaczenia żywieniowego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Plik raportu",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/143/RPT/143_RPT_OT.4211.31.2023_isoleucine_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "19d30ef9bae50ce14ade10e9088043a0ace22dd21bf16ba0d23adc75288fcc74",
+   "rozmiar": 900005,
+   "tekst": "teksty/aotmit/2023/143/RPT_19d30ef9ba.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/143_RPT_19d30ef9_143_RPT_OT.4211.31.2023_isoleucine_BIP.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 5/2024 do zlecenia 143/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/143/SRP/U_401_3_7_15012024_s_5_Isoleucine%2050_import_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "f196c626ca8d846670119f162f5db10c2371958fa3865b2d716ac089334eea32",
+   "rozmiar": 273533,
+   "tekst": "teksty/aotmit/2023/143/SRP_f196c626ca.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/143_SRP_f196c626_U_401_3_7_15012024_s_5_Isoleucine_2050_import_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 5/2024 do zlecenia 143/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/143/REK/2024%2001%2026%20BP.410.5.2024.MZ_Isoleucine_50_publikacja_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "e13d48d7428031e47e489bdce75bd884ffaf16f93b5e357b259e692c241a34a0",
+   "rozmiar": 350876,
+   "tekst": "teksty/aotmit/2023/143/REK_e13d48d742.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/143_REK_e13d48d7_2024_2001_2026_20BP.410.5.2024.MZ_Isoleucine_50_publikacja_BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-12-15 11:21:06",
+ "poprawiono": "2024-01-30 17:17:01",
+ "data_wplyniecia": "2023-11-20",
+ "nr": "143/2023",
+ "lp": 143,
+ "rok": 2023,
+ "produkt_lista": "Isoleucine 50, proszek doustny",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

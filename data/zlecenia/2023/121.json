@@ -1,0 +1,110 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8236-121-2023-zlc",
+ "pola": {
+  "produkt": "Mizetam, Ezetimibum Atorvastatinum, tabl., 10 mg 10 mg, 30 szt., GTIN: 05909991421601Mizetam, Ezetimibum Atorvastatinum, tabl., 10 mg 20 mg, 30 szt., GTIN: 05909991421564Mizetam, Ezetimibum Atorvastatinum, tabl., 10 mg 40 mg, 30 szt., GTIN: 05909991421526",
+  "wskazanie": "Zapobieganie zdarzeniom sercowo-naczyniowym, tj. jako leczenie substytucyjne u pacjentów z chorobą niedokrwienną serca (ang. CHD, Coronary Heart Disease) i ostrym zespołem wieńcowym (ang. ACS, Acute Coronary Syndrome) w wywiadzie, u których uzyskano kontrolę choroby stosując jednocześnie pojedyncze substancje czynne w osobnych produktach leczniczych, ale w takich samych dawkach, jak w produkcie złożonym)",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1735.2023.3.DŻY PLR.4500.1736.2023.2.DŻY PLR.4500.1737.2023.2.DŻY; 05.10.2023",
+  "dotyczy": "przygotowanie materiałów analitycznych, wydanie opinii Rady Przejrzystości",
+  "termin_uwag": "15.12.2023r. BIP – 121/2022 analiza OT.423.0.23.2023 Wniosek o objęcie refundacją produktu leczniczego: Mizetam (ezetymib + atorwastatyna) we wskazaniu: zapobieganie zdarzeniom sercowo-naczyniowym tj. jako leczenie substytucyjne u pacjentów z chorobą niedokrwienną serca (ang. CHD, Coronary Heart Disease) i ostrym zespołem wieńcowym (ang. ACS, Acute Coronary Syndrome) w wywiadzie, u których uzyskano kontrolę choroby stosując jednocześnie pojedyncze substancje czynne w osobnych produktach leczniczych, ale w takich samych dawkach, jak w produkcie złożonym). Aneta Dymańska – Zakłady Farmaceutyczne POLPHARMA S.A. Rozdział 5.4. str. 43 oraz rozdział 10, str. 57/58 Uwaga dot. komentarza Agencji wskazującego, że ze względu na brak dowodów na równoważność ocenianej technologii i komparatora we wnioskowanym wskazaniu, jako podstawowa technika analityczna powinna zostać przeprowadzona analiza kosztów konsekwencji. Należy podkreślić, iż nie przedstawiono wyników zdrowotnych opartych na dowodach z badań spełniających zdefiniowane kryteria włączenia do AKL. Zgodnie z wytycznymi HTA: Analizę ekonomiczną można ograniczyć do analizy konsekwencji kosztów w następujących przypadkach: − braku wiarygodnych danych umożliwiających porównanie skuteczności i bezpieczeństwa interwencji ocenianej z komparatorami bądź niejednoznacznych wyników analizy klinicznej (…) Wybór jednej techniki (typu analizy) nie wyklucza użycia innej, jako uzupełniającej. Uwaga nie wpływa na wnioskowanie z AWA. Rozdział 11, str. 59, tabl. 34 Uwaga odnosi się do komentarza Agencji dotyczącego nieuwzględnienia w APD wnioskodawcy wszystkich wytycznych klinicznych. Analitycy Agencji pozostają na stanowisku, iż w analizie problemu decyzyjnego powinny zostać opisane w sposób szczegółowy wszystkie dokumenty dot. zaleceń postępowania terapeutycznego w analizowanym wskazaniu również w przypadku, gdy wnioskowana technologia nie jest wymieniana przez analizowane wytyczne. Uwaga nie wpływa na wnioskowanie z AWA. Rozdział 11, str.59, tabl. 34 Dotyczy uwagi analityków Agencji dot. braku przedstawienia w ramach analizy wpływu na budżet wyników z perspektywy wspólnej. Analitycy Agencji podkreślają i pozostają przy stanowisku, że w ramach oceny technologii lekowych obowiązują wytyczne HTA z 2016 r., które jednoznacznie wskazują na konieczność przedstawienia w ramach BIA wyników z perspektywy wspólnej, jeżeli występuje dopłata po stronie pacjenta. Wytyczne HTA z 2021 r. na które powołuje się wnioskodawca, odnoszą się do wyrobów medycznych, a nie technologii lekowych. Oszacowania z perspektywy wspólnej dają pełny obraz wydatków ponoszonych zarówno przez płatnika publicznego, jak i pacjenta, co jest istotne przy ocenie zmiany sposobu finansowania leków, które dotychczas dostępne były dla pacjentów za pełną odpłatnością. Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 121/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/121/AW/121_AW_OT.423.0.23.2023_Mizetam_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "63ad7a081831d305854435c1f11ab5652501ef0d099bd03806ced7ae9f502de8",
+   "rozmiar": 9733130,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/121_AW_63ad7a08_121_AW_OT.423.0.23.2023_Mizetam_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 121/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/121/AW/121_AW_OT.423.0.23.2023_Mizetam_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "a23548201314e05be3f3e48ef8a534fe1b327473f63a964752ff91ef523d9b19",
+   "rozmiar": 13669042,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/121_AW_a2354820_121_AW_OT.423.0.23.2023_Mizetam_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 121/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/121/AW/121_AW_OT.423.0.23.2023_Mizetam_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "c7cc7ceb0a9b3649e1045a00c3285bf019da6e00260866ecefeac31fbff51f76",
+   "rozmiar": 4564460,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/121_AW_c7cc7ceb_121_AW_OT.423.0.23.2023_Mizetam_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 121/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/121/AW/121_AW_OT.423.0.23.2023_Mizetam_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "fac238fdc4a28b31b94d903fd8376c453b720a3553cdb82673826d8a8246dfa8",
+   "rozmiar": 3505763,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/121_AW_fac238fd_121_AW_OT.423.0.23.2023_Mizetam_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 121/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/121/AW/121_AW_OT.423.0.23.2023_Mizetam_Uzupelnienia.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "b90757871cea65b36180d37b531cf7daeb614813db7768256976c8e6cb65f7f8",
+   "rozmiar": 2543186,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/121_AW_b9075787_121_AW_OT.423.0.23.2023_Mizetam_Uzupelnienia.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 121/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/121/AWA/121%20AWA%20OT.423.0.23.2023%20Mizetam%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "f179e369361d84e0b63f7265ba0acabe6a949f05e401fe88d9f82cfc2587b89e",
+   "rozmiar": 962819,
+   "tekst": "teksty/aotmit/2023/121/AWA_f179e36936.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/121_AWA_f179e369_121_20AWA_20OT.423.0.23.2023_20Mizetam_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 121/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/121/UW/121_UW_FORM_OT.423.0.23.2023_Mizetam.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "f33e4bbbbaf65068940bb24bbe244ed46b729affe0359fa6622fb7ecd4bbaace",
+   "rozmiar": 53250,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/121_UW_f33e4bbb_121_UW_FORM_OT.423.0.23.2023_Mizetam.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 146/2023 do zlecenia 121/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/121/SRP/U_401_50_346_18122023_s_146_Mizetam_w%20ref.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "370aa250a49eefd680d1e911257dfbe340e0eaf5886bd868fb2e51092bed9dc9",
+   "rozmiar": 290764,
+   "tekst": "teksty/aotmit/2023/121/SRP_370aa250a4.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/121_SRP_370aa250_U_401_50_346_18122023_s_146_Mizetam_w_20ref.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 147/2023 do zlecenia 121/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/121/REK/2023%2012%2021%20BP%20Rekomendacja%20nr%20147_2023%20Mizetam_publikacja_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "1c2f335f383ef0d2b9c6032d8bfd3df20b6bb4b367e3cf67cb22e8ce36770029",
+   "rozmiar": 348918,
+   "tekst": "teksty/aotmit/2023/121/REK_1c2f335f38.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/121_REK_1c2f335f_2023_2012_2021_20BP_20Rekomendacja_20nr_20147_2023_20Mizetam_publikacja_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Aneta Dymańska – Zakłady Farmaceutyczne POLPHARMA S.A."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego: Mizetam (ezetymib + atorwastatyna) we wskazaniu: zapobieganie zdarzeniom sercowo-naczyniowym tj. jako leczenie substytucyjne u pacjentów z chorobą niedokrwienną serca (ang. CHD, Coronary Heart Disease) i ostrym zespołem wieńcowym (ang. ACS, Acute Coronary Syndrome) w wywiadzie, u których uzyskano kontrolę choroby stosując jednocześnie pojedyncze substancje czynne w osobnych produktach leczniczych, ale w takich samych dawkach, jak w produkcie złożonym).",
+ "awa_nr": "BIP – 121/2022 analiza OT.423.0.23.2023",
+ "utworzono": "2023-10-27 22:02:28",
+ "poprawiono": "2024-01-12 16:33:45",
+ "data_wplyniecia": "2023-10-05",
+ "nr": "121/2023",
+ "lp": 121,
+ "rok": 2023,
+ "produkt_lista": "Mizetam, Ezetimibum Atorvastatinum, tabl., 10 mg 10 mg, 30 szt., GTIN: 05909991421601Mizetam, Ezetimibum Atorvastatinum, tabl., 10 mg 20 mg, 30 szt., GTIN: 05909991421564Mizetam, Ezetimibum Atorvastatinum, tabl., 10 mg 40 mg, 30 szt., GTIN: 05909991421526",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

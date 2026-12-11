@@ -1,0 +1,278 @@
+
+Analiza Problemu Decyzyjnego. Toksyna botulinowa typu A (Dysport®) w leczeniu dorosłych pacjentów ze spastycznością kończyn o etiologii nieudarowej 
+ HTA Consulting 2023 (www hta pl) Strona 2 
+HTA Consulting 
+ul. Starowiślna 17/3 
+31-038 Kraków 
+Tel.: +48 (0) 12 421-88-32 
+www.hta.pl 
+ 
+Projekt zakończono:  7 listopada 2022 r. 
+ 
+W dniu 17 marca 2023 r. analiza została uzupełniona zgodnie z pismem OT.423.1.3.2023.2.BLu, 
+dotyczącym minimalnych wymagań, jakie muszą spełniać analizy dołączone do wniosku 
+refundacyjnego. Ponadto w rozdziale dotyczącym wytycznych praktyki klinicznej (Rozdz. 3) 
+przedstawiono nowe, polskie rekomendacje interdyscyplinarnej grupy ekspertów, opublikowane po 
+dacie złożenia wniosku refundacyjnego. 
+ 
+ 
+    
+ 
+           
+        
+          
+     
+       
+     
+         
+       
+    
+ 
+ 
+Zgodnie z procedurami firmy HTA Consulting analizę poddano wewnętrznej kontroli jakości 
+w następujących obszarach: 
+ 
+        
+ 
+ 
+Powielanie tego dokumentu w całości, w częściach, jak również wykorzystywanie całości tekstu lub jego 
+fragmentów wymaga zgody właściciela praw majątkowych oraz podania źródła. 
+ 
+ 
+Analiza została sfinansowana i przeprowadzona na zlecenie: 
+     
+   
+  
+ 
+    
+  
+Analiza Problemu Decyzyjnego. Toksyna botulinowa typu A (Dysport®) w leczeniu dorosłych pacjentów ze spastycznością kończyn o etiologii nieudarowej 
+ HTA Consulting 2023 (www hta pl) Strona 3 
+Spis treści 
+SPIS TREŚCI .................................................................. BŁĄD! NIE ZDEFINIOWANO ZAKŁADKI. 
+INDEKS SKRÓTÓW ................................................................................................................. 5 
+STRESZCZENIE....................................................................................................................... 6 
+1. WSTĘP ............................................................................................................................. 8 
+1.1. Cel analizy problemu decyzyjnego ........................................................................................................ 8 
+1.2. Uzasadnienie celu analizy ..................................................................................................................... 8 
+2. PROBLEM ZDROWOTNY ................................................................................................. 11 
+2.1. Definicja ................................................................................................................................................11 
+2.2. Epidemiologia .......................................................................................................................................11 
+2.2.1. Dane epidemiologiczne ........................................................................................................... 11 
+2.2.2. Epidemiologia z perspektywy społeczno-ekonomicznej .......................................................... 14 
+2.2.3. Liczebność populacji docelowej [dane poufne] ....................................................................... 16 
+2.3. Etiopatogeneza .....................................................................................................................................16 
+2.4. Rozpoznanie i ocena stopnia zaawansowania .....................................................................................19 
+2.5. Obraz kliniczny i rokowanie ..................................................................................................................21 
+2.6. Leczenie spastyczności ........................................................................................................................23 
+2.6.1. Dostępne metody leczenia ...................................................................................................... 23 
+2.6.2. Toksyna botulinowa typu A ..................................................................................................... 25 
+2.6.3. Ocena skuteczności leczenia .................................................................................................. 26 
+3. WYTYCZNE PRAKTYKI KLINICZNEJ................................................................................ 28 
+4. AKTUALNA PRAKTYKA KLINICZNA ................................................................................ 33 
+5. FINANSOWANIE POSZCZEGÓLNYCH OPCJI TERAPEUTYCZNYCH .................................. 36 
+5.1. Aktualny status rejestracyjny i refundacyjny .........................................................................................36 
+5.2. Rekomendacje finansowe ....................................................................................................................39 
+5.3. Proponowany program lekowy [dane poufne] ......................................................................................41 
+6. UZASADNIENIE WYBORU KOMPARATORÓW .................................................................. 44 
+7. DEFINIOWANIE PROBLEMU DECYZYJNEGO ................................................................... 45 
+8. CHARAKTERYSTYKA INTERWENCJI I KOMPARATORÓW ............................................... 46 
+8.1. Toksyna botulinowa typu A (Dysport®) .................................................................................................46 
+8.2. Najlepsza terapia standardowa (BSC) ..................................................................................................48 
+9. ZAKRES ANALIZ ............................................................................................................. 49 
+9.1. Analiza kliniczna ...................................................................................................................................49 
+9.2. Analiza ekonomiczna ............................................................................................................................49 
+Analiza Problemu Decyzyjnego. Toksyna botulinowa typu A (Dysport®) w leczeniu dorosłych pacjentów ze spastycznością kończyn o etiologii nieudarowej 
+ HTA Consulting 2023 (www hta pl) Strona 4 
+9.3. Analiza wpływu na system ochrony zdrowia .........................................................................................50 
+9.4. Podsumowanie .....................................................................................................................................51 
+10. BIBLIOGRAFIA ............................................................................................................... 53 
+11. SPIS TABEL, WYKRESÓW I RYSUNKÓW ......................................................................... 57 
+11.1. Spis tabel ..............................................................................................................................................57 
+11.2. Spis rysunków ......................................................................................................................................57 
+11.3. Spis wykresów ......................................................................................................................................57 
+ 
+ 
+Analiza Problemu Decyzyjnego. Toksyna botulinowa typu A (Dysport®) w leczeniu dorosłych pacjentów ze spastycznością kończyn o etiologii nieudarowej 
+ HTA Consulting 2023 (www hta pl) Strona 5 
+Indeks skrótów 
+AEs Działania niepożądane 
+(Adverse events) 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+ASH Skala do oceny napięcia mięśniowego 
+(Ashworth Scale) 
+BSC Najlepsza terapia standardowa 
+(Best Standard Care) 
+BTX-A Toksyna botulinowa typu A 
+(Botulinum toxin type A) 
+CADTH Kanadyjska agencja HTA 
+(Canadian Agency for Drugs and Technologies in Health) 
+ChPL Charakterystyka produktu leczniczego 
+EMA Europejska Agencja ds. Leków 
+(European Agency for the Evaluation of Medicinal Products) 
+FDA Amerykańska Agencja ds. Żywności i Leków 
+(Food and Drug Administration) 
+HAS Francuska agencja HTA 
+(Haute Autorité de Santé) 
+HTA Ocena technologii medycznych 
+(Health Technology Assessment) 
+MAS Skala do oceny napięcia mięśniowego 
+(Modified Ashworth Scale) 
+NICE Brytyjska agencja HTA 
+(National Institute for Health and Clinical Excellence) 
+OUN Ośrodkowy układ nerwowy 
+PBAC Australijska agencja HTA 
+(Pharmaceutical Benefits Advisory Committee) 
+SAEs Ciężkie działania niepożądane 
+(Serious adverse events) 
+SMC Szkocka agencja HTA 
+(Scottish Medicine Consortium) 
+URPL Urząd Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych 
+WHO Światowa Organizacja Zdrowia 
+(World Health Organization) 
+ 
+Analiza Problemu Decyzyjnego. Toksyna botulinowa typu A (Dysport®) w leczeniu dorosłych pacjentów ze spastycznością kończyn o etiologii nieudarowej 
+ HTA Consulting 2023 (www hta pl) Strona 6 
+Streszczenie 
+ Cel 
+Celem analizy problemu decyzyjnego było zaplanowanie procesu zmierzającego do przygotowania analiz oceny 
+technologii medycznych, które będą częścią wniosku o finansowanie toksyny botulinowej typu A (Dysport®, BTX-
+A) w leczeniu spastyczności ogniskowej kończyn u dorosłych pacjentów ze spastycznością o etiologii innej niż udar 
+(tj. wskutek stwardnienia rozsianego – ICD-10: G35, porażenia mózgowego – ICD-10: G80, paraplegii spastycznej 
+– ICD-10: G82, G83 lub urazowego uszkodzenia ośrodkowego układu nerwowego – ICD-10: T90, T91, zgodnie z 
+kryteriami proponowanego programu lekowego). 
+ Problem zdrowotny 
+Spastyczność jest objawem wzmożonego napięcia mięśniowego, skutkującego ograniczoną ruchomością kończyn, 
+mimowolnymi skurczami oraz silnym bólem, utrudniającym codzienne funkcjonowanie. Z upływem czasu może ona 
+prowadzić do znaczących trudności w chodzeniu, wykonywaniu ruchów celowych i podstawowych codziennych 
+czynności, a w skrajnych przypadkach – do całkowitego unieruchomienia i zależności od opiekuna. Bezpośrednią 
+przyczyną spastyczności jest uszkodzenie górnego neuronu ruchowego, które może być wywołane zdarzeniem 
+nagłym, takim jak udar lub uraz ośrodkowego układu nerwowego, lub być wynikiem toczącego się procesu 
+chorobowego, np. w przebiegu porażenia mózgowego, stwardnienia rozsianego, czy dziedzicznej paraplegii 
+spastycznej. 
+ Aktualne standardy postępowania 
+W leczeniu spastyczności zastosowanie mają rehabilitacja, farmakoterapia z wykorzystaniem doustnych, 
+miejscowych lub dokanałowych leków przeciwspastycznych (np. baklofen, tizanidyna, benzodiazepiny, 
+kannabinoidy, BTX-A, fenol) oraz leczenie chirurgiczne. Zgodnie z wytycznymi praktyki klinicznej, dla pacjentów 
+z ogniskową spastycznością kończyn, niezależnie od jej przyczyny, rekomendowana jest w pierwszej kolejności 
+rehabilitacja, a w przypadku jej niepowodzenia – iniekcje BTX-A. Inne opcje terapeutyczne, a w szczególności 
+pompa baklofenowa oraz zabiegi chirurgiczne przeznaczone są dla pacjentów z ciężkimi postaciami spastyczności 
+uogólnionej.  
+ Aktualna praktyka kliniczna 
+Zebrane w analizach weryfikacyjnych Agencji Oceny Technologii Medycznych i Taryfikacji dla terapii ubiegających 
+się o refundację w leczeniu spastyczności opinie ekspertów wskazują, że w przypadku braku dostępności BTX-A, 
+u pacjentów ze spastycznością ogniskową stosowana jest rehabilitacja z/bez doustnych leków 
+przeciwspastycznych. Terapię tę należy uznać za najlepszą terapię standardową (BSC, best standard care) i jest 
+ona refundowana ze środków publicznych w Polsce. 
+ Uzasadnienie wyboru komparatorów 
+Jako komparator w analizach HTA wybrano najlepszą terapię standardową, definiowaną jako rehabilitację z/bez 
+doustnych środków przeciwspastastycznych. Pozostałe opcje terapeutyczne, możliwe do zastosowania w Polsce 
+nie są refundowane (kannabinoidy) lub wykorzystywane w aktualnej praktyce klinicznej (fenol), lub przeznaczone 
+
+Analiza Problemu Decyzyjnego. Toksyna botulinowa typu A (Dysport®) w leczeniu dorosłych pacjentów ze spastycznością kończyn o etiologii nieudarowej 
+ HTA Consulting 2023 (www hta pl) Strona 8 
+1. Wstęp 
+1.1. Cel analizy problemu decyzyjnego 
+Celem analizy problemu decyzyjnego jest zaplanowanie procesu zmierzającego do przygotowania 
+analiz oceny technologii medycznych, które będą częścią wniosku o finansowanie toksyny botulinowej 
+typu A (Dysport®, BTX-A) w leczeniu spastyczności ogniskowej kończyn u dorosłych pacjentów ze 
+spastycznością o etiologii innej niż udar (tj. wskutek stwardnienia rozsianego – ICD-10: G35, porażenia 
+mózgowego – ICD-10: G80, paraplegii spastycznej – ICD-10: G82, G83 lub urazowego uszkodzenia 
+ośrodkowego układu nerwowego – ICD-10: T90, T91, zgodnie z kryteriami proponowanego programu 
+lekowego). Dla uproszczenia zapisu definicji populacji docelowej w ramach analiz HTA populacja ta 
+będzie opisywana jako dorośli pacjenci ze spastycznością kończyn o etiologii nieudarowej.  
+W ramach analizy problemu decyzyjnego uwzględniono następujące aspekty: 
+1. opis problemu zdrowotnego, 
+2. aktualne standardy postepowania we wskazaniu (practice guidelines) w Polsce i na świecie, 
+3. opcje terapeutyczne dostępne i aktualnie stosowane w Polsce, 
+4. aktualny status rejestracyjny i refundacyjny poszczególnych opcji terapeutycznych w Polsce, 
+5. analizę rekomendacji dotyczących finansowania terapii BTX-A, wydanych przez agencję HTA 
+w Polsce i na świecie, 
+6. wybór opcji terapeutycznych, z którymi należy porównać terapię BTX-A w analizach oceny 
+technologii medycznych wraz z uzasadnieniem. 
+1.2. Uzasadnienie celu analizy 
+Spastyczność jest schorzeniem polegającym na wzmożonym napięciu mięśni, której efektem jest 
+ograniczona ruchomość kończyn, mimowolne skurcze oraz silny ból utrudniający codzienne 
+funkcjonowanie. Z czasem, nasilająca się spastyczność powoduje znaczne trudności w chodzeniu, 
+wykonywaniu ruchów celowych i podstawowych czynności życiowych, w tym związanych 
+z utrzymywaniem higieny czy zakładaniem ubrań, a w skrajnych przypadkach prowadzi do całkowitego 
+unieruchomienia i zależności od opiekuna [1, 2]. Rozpowszechnienie spastyczności w populacji ogólnej 
+jest trudne do oszacowania, ze względu na mnogość przyczyn pierwotnych wywołujących ten objaw. 
+W przypadku spastyczności o etiologii innej niż udar, dostępne dane literaturowe wskazują na obecność 
+tego objawu po wypisie ze szpitala u ok. 30% z urazowym uszkodzeniem mózgu i 46% po urazie rdzenia 
+[3] oraz u ok. 40–60% osób ze stwardnieniem rozsianym [2, 4], 93% dorosłych z porażeniem mózgowym 
+[5] oraz zasadniczo u wszystkich objawowych pacjentów z dziedziczną paraplegią spastyczną [6].  
+Analiza Problemu Decyzyjnego. Toksyna botulinowa typu A (Dysport®) w leczeniu dorosłych pacjentów ze spastycznością kończyn o etiologii nieudarowej 
+ HTA Consulting 2023 (www hta pl) Strona 9 
+Wszystkie objawy spastyczności, jak również jej następstwa jak trwałe przykurcze czy odleżyny, 
+przyczyniają się do znacznego obniżenia jakości życia pacjentów oraz wzrostu kosztów opieki nad 
+chorymi [7]. Ma to szczególne znaczenie zwłaszcza ze względu na fakt, że spastyczność dotyczy także 
+osób młodych, w wieku produkcyjnym i pragnących pozostać aktywnymi zawodowo jak najdłużej, 
+pomimo choroby. Skuteczne leczenie spastyczności powinno poprawiać utracone funkcje, jak również 
+zapobiegać wtórnym powikłaniom, stąd też zazwyczaj stosowana jest terapia wielokierunkowa 
+i indywidulanie dostosowywana do potrzeb pacjenta, lokalizacji i nasilenia wzmożonego napięcia 
+mięśniowego. W leczeniu spastyczności zastosowanie mają przede wszystkim rehabilitacja i fizjoterapia 
+oraz farmakoterapia, a w skrajnych przypadkach – leczenie chirurgiczne [8].  
+Zgodnie z obowiązującymi wytycznymi praktyki klinicznej, u pacjentów ze spastycznością ogniskową, 
+tj. obejmującą wybrane grupy mięśniowe, np. kończyny dolnej i/lub górnej zalecane jest miejscowe 
+stosowanie iniekcji BTX-A [7]. Jej działanie polega na obniżeniu napięcia mięśniowego, które utrzymuje 
+się przez kilkanaście tygodni. Skuteczność i bezpieczeństwo BTX-A w leczeniu spastyczności zostały 
+dobrze udokumentowane w badaniach klinicznych dla wielu schorzeń, w przebiegu których dochodzi 
+do rozwoju spastyczności, w tym najwięcej badań prowadzono z udziałem pacjentów z udarem mózgu, 
+ale dostępne są również dane dla chorych z m.in. urazowym uszkodzeniem mózgu i rdzenia, 
+porażeniem mózgowym, czy stwardnieniem rozsianym [9–12].  
+Terapia BTX-A w leczeniu spastyczności, bez względu na etiologię, stosowana jest zagranicą 
+w praktyce klinicznej od wielu lat, na co wskazuje szereg opublikowanych badań obserwacyjnych, 
+zarówno jednoośrodkowych, jak i pochodzących z dużych rejestrów [13–17]. Niestety u polskich 
+pacjentów, u których przyczyna spastyczności jest inna niż udar, leczenie objawowe z wykorzystaniem 
+BTX-A nie jest obecnie refundowane ze środków publicznych. Dotychczasowe ograniczenie refundacji 
+do etiologii udarowej nie ma jednak uzasadnienia klinicznego, gdyż zarówno patomechanizm 
+powstawania spastyczności, jak i mechanizm działania BTX-A w jej leczeniu, są niezależne od 
+rodzaju choroby pierwotnej wywołującej spastyczność i brak jest podstaw sądzić, że 
+skuteczność kliniczna BTX-A różni się pomiędzy spastycznością udarową i nieudarową [18]. 
+W konsekwencji polscy pacjenci ze spastycznością kończyn o etiologii innej niż udar mózgu pozbawieni 
+są dostępu do jedynej, miejscowej, farmakologicznej opcji terapeutycznej, dedykowanej leczeniu 
+spastyczności ogniskowej i pozostają w stanie niezaspokojonych potrzeb terapeutycznych. Ma to 
+niekorzystny wpływ na polskich pacjentów, gdyż brak odpowiedniej farmakoterapii u pacjentów 
+z nasiloną spastycznością znacząco utrudnia lub wręcz uniemożliwia prowadzenie prawidłowej 
+rehabilitacji, utrwalając niepełnosprawność. 
+Odpowiedzią na ww. niezaspokojone potrzeby pacjentów ze spastycznością może być objęcie 
+finansowaniem ze środków publicznych produktu leczniczego Dysport® (toksyna botulinowa typu A), 
+który wskazany jest w leczeniu spastyczności ogniskowej kończyn górnych i dolnych u osób dorosłych 
+(niezależnie od rodzaju schorzenia wywołującego spastyczność) [19]. Refundacja tego preparatu 
+pozwoli pacjentom na zmniejszenie objawów wzmożonego napięcia mięśni kończyn, zapobiegając 
+dalszemu nasilaniu się spastyczności i pogłębianiu niepełnosprawności, co przyczyni się do 
+Analiza Problemu Decyzyjnego. Toksyna botulinowa typu A (Dysport®) w leczeniu dorosłych pacjentów ze spastycznością kończyn o etiologii nieudarowej 
+ HTA Consulting 2023 (www hta pl) Strona 10 
+złagodzenia dolegliwości bólowych, poprawy jakości ich życia, ułatwienia w wykonywaniu codziennych 
+czynności oraz sprawowaniu opieki przez opiekunów – w przypadku niesamodzielnych chorych. 
+Analiza Problemu Decyzyjnego. Toksyna botulinowa typu A (Dysport®) w leczeniu dorosłych pacjentów ze spastycznością kończyn o etiologii nieudarowej 
+ HTA Consulting 2023 (www hta pl) Strona 11 
+2. Problem zdrowotny 
+2.1. Definicja 
+Spastyczność, inaczej zwiększone napięcie mięśniowe, to objaw uszkodzenia ośrodkowego układu 
+nerwowego (OUN), które obejmuje górne neurony ruchowe [20]. Pierwotnie spastyczność definiowano 
+jako zaburzenie ruchowe, charakteryzujące się wzmożeniem tonicznych odruchów na rozciąganie 
+w zależności od szybkości rozciągania, wynikającym z odhamowania odruchu rozciągowego wskutek 
+uszkodzenia górnych neuronów ruchowych. Definicja ta z biegiem lat została uznana za niedoskonałą 
+i opisującą raczej patomechanizm spastyczności aniżeli jednostkę chorobową, wobec powyższego 
+aktualnie przyjmuje się, że spastyczność to zaburzenie czuciowo-ruchowe, powstałe na skutek 
+uszkodzenia górnego neuronu ruchowego, objawiające się mimowolną, okresową lub stałą, 
+aktywnością mięśni [21, 22]. Ze względu na lokalizację i rozległość uszkodzenia górnych 
+motoneuronów można wyróżnić spastyczność: 
+ ogniskową (segmentalną) – ograniczoną do wybranych grup mięśniowych, w szczególności 
+w obrębie kończyn górnych lub dolnych, 
+ uogólnioną – obejmującą większość grup mięśniowych ciała [7, 23]. 
+Uszkodzenie górnego neuronu ruchowego, będące przyczyną spastyczności może nastąpić nagle np. 
+wskutek udaru mózgu czy urazowego uszkodzenia mózgu (TBI, traumatic brain injury) lub rdzenia 
+kręgowego (SCI, spinal cord injury), być wynikiem porażenia mózgowego (CP, cerebral palsy) lub 
+konsekwencją chorób neurodegeneracyjnych OUN, takich jak np. stwardnienie rozsiane (MS, multiple 
+sclerosis) lub chorób o podłożu genetycznym (HSP, hereditary spastic paraplegia) [1]. 
+2.2. Epidemiologia 
+2.2.1. Dane epidemiologiczne 
+W dostępnej literaturze brak jest szczegółowych danych epidemiologicznych dla populacji docelowej, 
+w tym wskaźników chorobowości i zapadalności. W opisie poniżej uwzględniono najlepsze dostępne 
+dane epidemiologiczne dotyczące spastyczności. 
+CHOROBOWOŚĆ 
+Chorobowość spastyczności, w tym ogniskowej, w populacji ogólnej jest trudna do oszacowania, ze 
+względu na mnogość przyczyn pierwotnych wywołujących ten objaw, brak spójnej definicji 

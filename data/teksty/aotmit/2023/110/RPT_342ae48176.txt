@@ -1,0 +1,694 @@
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Badanie kompleksowego profilowania genomowego  
+metodą wysokoprzepustowego sekwencjonowania następnej 
+generacji (NGS) w diagnostyce molekularnej pacjentów  
+z nowotworami złośliwymi 
+– ocena zasadności kwalifikacji świadczenia do wykazu świadczeń 
+gwarantowanych z zakresu leczenia szpitalnego  
+oraz ambulatoryjnej opieki specjalistycznej 
+  
+ 
+Raport w sprawie oceny świadczenia opieki zdrowotnej 
+Nr: WS.420.13.2023 
+ 
+ 
+ 
+ 
+ 
+ 
+Data ukończenia: 21.09.2023 r.  
+Agencja Oceny Technologii Medycznych i Taryfikacji 
+Wydział Świadczeń Opieki Zdrowotnej 
+
+Kompleksowe profilowanie genomowe (CGP) metodą wysokoprzepustowego sekwencjonowania 
+następnej generacji (NGS) w diagnostyce molekularnej pacjentów z nowotworami złośliwymi 
+WS.420.3.2023 
+ 
+ 
+2 
+KARTA NIEJAWNOŚCI 
+Dane zakreślone kolorem żółtym stanowią informacje publiczne podlegające wyłączeniu ze względu na tajemnicę 
+przedsiębiorcy: nie dotyczy 
+Zakres wyłączenia jawności: dane objęte oświadczeniem (dane kosztowe) o zakresie tajemnicy przedsiębiorcy 
+Podstawa prawna wyłączenia jawności: art. 5 ust. 2 ustawy z dnia 6 września 2001 r. o dostępie do informacji 
+publicznej Dz. U. z 2016 poz.1764) w zw. z art. 11 ust. 4 ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej 
+konkurencji (Dz. U. z 2003 r., Nr 153, poz. 1503 z późn. zm.) 
+Organ dokonujący wyłączenia jawności: Agencja Oceny Technologii Medycznych i Taryfikacji 
+Podmiot, w interesie którego dokonano wyłączenia jawności:  
+Dane zakreślone kolorem czerwonym stanowią informacje publiczne podlegające wyłączeniu ze względu 
+na prywatność osoby fizycznej 
+Zakres wyłączenia jawności: dane osobowe. 
+Podstawa prawna wyłączenia jawności: art. 5 ust.1 ustawy z dnia 6 września 2001 r. o dostępie do informacji 
+publicznej (Dz. U. z 2016, poz.1764 z późn. zm. w zw. z art. 1 ust. 1 oraz art. 23 ust.1 ustawy z dnia 29 sierpnia 
+1997 r. o ochronie danych osobowych (Dz. U. z 2016. poz. 922 z późn. zm.) 
+Organ dokonujący wyłączenia jawności: Agencja Oceny Technologii Medycznych i Taryfikacji 
+Podmiot, w interesie którego dokonano wyłączenia jawności: osoba fizyczna 
+Dane zakreślone kolorem czarnym stanowią informacje publiczne podlegające wyłączeniu ze względu na tajemnicę 
+przedsiębiorcy: nie dotyczy 
+Zakres wyłączenia jawności: dane objęte oświadczeniem o zakresie tajemnicy przedsiębiorcy. 
+Podstawa prawna wyłączenia jawności: art. 5 ust.1 ustawy z dnia 6 września 2001 r. o dostępie do informacji 
+publicznej (Dz. U. z 2016, poz.1764) w zw. z art. 11 ust. 4 ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu 
+nieuczciwej konkurencji (Dz. U. z 2003 r., Nr 153, poz. 1503 z późn. zm.). 
+Organ dokonujący wyłączenia jawności: Agencja Oceny Technologii Medycznych i Taryfikacji. 
+Podmiot, w interesie którego dokonano wyłączenia jawności: nie dotyczy 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Kompleksowe profilowanie genomowe (CGP) metodą wysokoprzepustowego sekwencjonowania 
+następnej generacji (NGS) w diagnostyce molekularnej pacjentów z nowotworami złośliwymi 
+WS.420.3.2023 
+ 
+ 
+3 
+Wykaz wybranych skrótów 
+Agencja /AOTMiT  Agencja Oceny Technologii Medycznych i Taryfikacji 
+ALK gen kodujący transbłonowy receptor kinazy tyrozynowej 
+AOS ambulatoryjna opieka specjalistyczna 
+APD Analiza Problemu Decyzyjnego 
+AUD  dolar australijski 
+BRAF gen kodujący białko będące enzymem należącym do grupy kinaz biorących udział w przekazywaniu sygnału do wzrostu i podziału komórki 
+BRCA 1/2 geny supresowe nowotworu; mutacja charakterystyczna m.in. w raku piersi, jajnika 
+bTMB próbka krwi obwodowej (ang. blood Tumor Mutational Burden) 
+CA-125 antygen nowotworowy 125 (ang. cancer antygen 125) 
+CDKN2A Gen supresorowy w raku trzustki, czerniaka lub raka płuc 
+CGP kompleksowe profilowanie genomowe (ang. Comprehensive Genomic Profiling) 
+CR całkowita odpowiedź na leczenie (ang. complete response) 
+CT dopuszczenie obrotu 
+ctDNA Krążące we krwi DNA pochodzenia nowotworowego (ang. circulating tumor DNA) 
+DNA kwas deoksyrybonukleinowy 
+EGFR czynnik wzrostu o aktywności kinazy tyrozynowej 
+ERBB2 (HER2) onkogen kodujący transbłonową glikoproteinę p185 
+FIGO Międzynarodowa Federacja Ginekologii i Położnictwa (ang. The International Federation of Gynecology and Obstetrics) 
+FISH fluorescencyjna hybrydyzacja in situ (fluorescence in situ hybridization) 
+HRD ocena deficytu rekombinacji homologicznej (ang. homologous recombination deficiency) 
+HRQoL zależna od zdrowia jakość życia (ang. health related quality of life) 
+HTA ocena technologii medycznej (ang. Health Technology Assessment) 
+ICD-10 Międzynarodowa Statystyczna Klasyfikacja Chorób i Problemów Zdrowotnych 
+ICD-9 Międzynarodowa Klasyfikacja Procedur Medycznych 
+ICER inkrementalny współczynnik efektywności kosztów (ang. incremental cost-efectiveness ratio) 
+IHC Immunohistochemia 
+JGP Jednorodna Grupa Pacjentów 
+JPY Jen japoński 
+KE4 Antygen nowotworowy (ang. human epidymal protein 4) 
+KK Konsultant Krajowy 
+Komparator interwencja alternatywna, opcjonalna wobec interwencji ocenianej 
+KRAS protoonkogen kodujący białko z nadrodziny GTPaz 
+KŚOZ Karta Świadczenia Opieki Zdrowotnej (dokument zawierający elementy, o których mowa w art. 31c ust. 2 ustawy o świadczeniach) 
+LOH utrata heterozygotyczności (ang. loss heterozygosity) 
+LSz leczenie szpitalne 
+MET gen kodujący receptorową kinazę tyrozynową, warunkującą przejście mezenchymalno- epitelialne (ang.mesenchymal to epithelial transition) 
+mOS median overall survival, mediana przeżycia całkowitego 
+Kompleksowe profilowanie genomowe (CGP) metodą wysokoprzepustowego sekwencjonowania 
+następnej generacji (NGS) w diagnostyce molekularnej pacjentów z nowotworami złośliwymi 
+WS.420.3.2023 
+ 
+ 
+4 
+mPFS mediana przeżycia wolnego od progresji (ang. median progression-free survival) 
+MSI niestabilność mikrosatelitarna (ang. micro-satellite instability) 
+MZ Ministerstwo Zdrowia 
+NBP Narodowy Bank Polski 
+NFZ Narodowy Fundusz Zdrowia 
+NGS sekwencjonowaniE następnej generacji (ang. Next-Generation Sequencing) 
+NICE National Institute for Health and Care Excellence 
+NSCLC Niedrobnokomórkowy rak płuc 
+NTRK1/2/3 geny odpowiadające za produkcję białek z rodziny TRK, rearanżacje w tych genach mogą skutkować niekontrolowanym wzrostem komórek. 
+OR iloraz szans (ang. odds ratio) 
+ORR overall response rate; obiektywna odpowiedź na leczenie (PR + CR) 
+p poziom istotności 
+PARPi inhibitory polimerazy poli(ADP-rybozy) 
+PFS przeżycie wolne od progresji 
+PFTC Pierwotny rak jajnika (ang. primary fallopian tube carcinoma) 
+PLN  polski złoty 
+PPSC Pierwotny surowiczy rak otrzewnej (ang. primary peritoneal serous carcinoma) 
+PR partial response; częściowa odpowiedź na leczenie 
+qPCR reakcja łańcuchowej polimerazy w czasie rzeczywistym 
+RCT randomizowane badanie kontrolne (ang. randomized controlled trial) 
+RET gen kodujący receptor błonowy o aktywności kinazy tyrozynowej 
+RNA kwas rybonukleinowy 
+ROS1 gen kodujący białko pełniące funkcję kinazy tyrozynowej 
+Rozporządzenie 
+MZ AOS 
+Rozporządzenie Ministra Zdrowia z dnia 6 listopada 2013 r. w sprawie świadczeń 
+gwarantowanych z zakresu ambulatoryjnej opieki specjalistycznej (Dz.U. 2013 poz. 1413) 
+Rozporządzenie 
+MZ LSz 
+Rozporządzenie Ministra Zdrowia z dnia 22 listopada 2013 r. w sprawie świadczeń 
+gwarantowanych z zakresu leczenia szpitalnego (Dz.U. 2013 poz. 1520) 
+SOK świadczenia zdrowotne kontraktowane odrębnie 
+Technologia 
+Technologia medyczna w rozumieniu art. 5 pkt 42 b ustawy o świadczeniach lub środek 
+spożywczy specjalnego przeznaczenia żywieniowego lub wyrób medyczny w rozumieniu art. 2 
+pkt 21 i 28 ustawy z dnia 12 maja 2011 r. o refundacji leków, środków spożywczych specjalnego 
+przeznaczenia żywieniowego oraz wyrobów medycznych (Dz. U. z 2019 r poz. 784 z późn. zm.) 
+TKI Inhibitor kinazy tyrozynowej 
+TMB ocena ładunku mutacyjnego guza (ang. tumour mutational burden) 
+Ustawa 
+o świadczeniach 
+Ustawa z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych 
+ze środków publicznych (Dz.U. 2021 poz. 1285 z późn. zm.) 
+VHL choroba von Hippel-Lindau 
+WES sekwencjonowanie całoeksomowe (ang. whole exome sequencing) 
+WGS sekwencjonowanie całogenomowe (ang. whole genome sequencing) 
+WHO Światowa Organizacja Zdrowia (ang. World Health Organization) 
+WOK Wojewódzki Ośrodek Koordynujący 
+Wytyczne 
+AOTMiT  Wytyczne oceny technologii medycznych (HTA); Wersja 3.0; Warszawa, sierpień 2016  
+Kompleksowe profilowanie genomowe (CGP) metodą wysokoprzepustowego sekwencjonowania 
+następnej generacji (NGS) w diagnostyce molekularnej pacjentów z nowotworami złośliwymi 
+WS.420.3.2023 
+ 
+ 
+5 
+Spis treści 
+1. Przedmiot i historia zlecenia ................................................................................................................. 8 
+2. Streszczenie ........................................................................................................................................... 9 
+3. Problem decyzyjny .............................................................................................................................. 14 
+3.1 Weryfikacja wskazań klinicznych wg KŚOZ ................................................................................ 14 
+3.2 Problem zdrowotny ...................................................................................................................... 15 
+3.3 Oceniana interwencja .................................................................................................................. 19 
+3.4 Wytyczne kliniczne ...................................................................................................................... 20 
+3.5 Aktualny stan finansowania i dostępności ................................................................................... 21 
+3.5.1 Świadczenia gwarantowane ......................................................................................... 21 
+3.5.1.1 Rozporządzenia Ministra Zdrowia .............................................................. 21 
+3.5.1.2 Zarządzenia Prezesa NFZ ......................................................................... 23 
+3.5.2 Programy lekowe .......................................................................................................... 26 
+3.6 Opinie ekspertów klinicznych....................................................................................................... 26 
+3.7 Podsumowanie diagnostyki i leczenia nowotworów .................................................................... 28 
+3.7.1 Ścieżki pacjenta ........................................................................................................... 28 
+3.7.1. Wytyczne kliniczne vs. dostępne opcje leczenia w Polsce .......................................... 30 
+3.7.1.1. Rak płuca ..................................................................................................................... 30 
+3.7.1.2. Rak jajnika, jajowodu i otrzewnej ................................................................................. 33 
+3.8. Alternatywne technologie medyczne ........................................................................................... 35 
+3.9. Punkty końcowe istotne dla problemu zdrowotnego ................................................................... 35 
+3.10. Wcześniejsze oceny Agencji związane merytorycznie z przedmiotowym zleceniem ................. 36 
+4. Analiza skuteczności i bezpieczeństwa ............................................................................................ 37 
+4.1. Metodyka analizy ......................................................................................................................... 37 
+4.2. Opis ocenianych punktów końcowych ......................................................................................... 38 
+4.3. Charakterystyka badań i ekstrakcja danych z badań włączonych do przeglądu ........................ 38 
+4.3.1. Badania włączone do przeglądu systematycznego ..................................................... 38 
+4.4. Podsumowanie dowodów naukowych ......................................................................................... 39 
+4.4.1. Zdolność wykrywania mutacji (Detection Capability) ................................................... 39 
+4.4.2. Skuteczność kliniczna .................................................................................................. 39 
+4.5. Nieopublikowane badania kliniczne ............................................................................................. 40 
+5. Przegląd analiz ekonomicznych ......................................................................................................... 41 
+6. Rozwiązania organizacyjne i refundacyjne przyjęte w innych krajach .......................................... 42 
+7. Analiza wpływu finansowania świadczenia opieki zdrowotnej ze środków publicznych na 
+system ochrony zdrowia ..................................................................................................................... 44 
+7.1. Stanowisko Prezesa NFZ ............................................................................................................ 44 
+7.2. Skutki finansowe dla systemu ochrony zdrowia .......................................................................... 46 
+7.2.1. Oszacowanie wg Karty Świadczenia Opieki Zdrowotnej ............................................. 46 
+7.2.2. Oszacowanie własne AOTMIT ..................................................................................... 47 
+Kompleksowe profilowanie genomowe (CGP) metodą wysokoprzepustowego sekwencjonowania 
+następnej generacji (NGS) w diagnostyce molekularnej pacjentów z nowotworami złośliwymi 
+WS.420.3.2023 
+ 
+ 
+6 
+7.2.2.1 Metodyka ...................................................................................................................... 47 
+7.2.2.2 Populacja docelowa ..................................................................................................... 47 
+7.2.2.3 Koszt świadczenia ........................................................................................................ 48 
+7.2.2.4 Wyniki ........................................................................................................................... 49 
+7.2.2.5 Ograniczenia ................................................................................................................ 50 
+8. Proponowane w KŚOZ warunki realizacji świadczenia ................................................................... 51 
+9. Bibliografia ........................................................................................................................................... 54 
+10. Załączniki .............................................................................................................................................. 56 
+10.1. Strategia wyszukiwania ............................................................................................................... 56 
+10.1.1. MEDLINE przez PubMed ............................................................................................. 56 
+10.1.2. Embase przez OVID ..................................................................................................... 57 
+10.1.3. Selekcja badań PRISMA .............................................................................................. 59 
+10.2. Opis metodyki i ekstrakcja danych z badań ................................................................................ 59 
+10.3. Ocena ryzyka błędu systematycznego ........................................................................................ 61 
+10.4. Wytyczne praktyki klinicznej ........................................................................................................ 61 
+10.5. Wyniki wyszukiwania w clinicaltrials.gov ..................................................................................... 63 
+10.6. Pełna treść opinii eksperckich ..................................................................................................... 64 
+10.7. Inne świadczenia obejmujące diagnostykę genetyczną .............................................................. 73 
+ 
+Kompleksowe profilowanie genomowe (CGP) metodą wysokoprzepustowego sekwencjonowania 
+następnej generacji (NGS) w diagnostyce molekularnej pacjentów z nowotworami złośliwymi 
+WS.420.3.2023 
+ 
+ 
+7 
+Data wpłynięcia zlecenia do AOTMiT (DD-MM-RRRR) i znak pisma zlecającego: 
+zlecenie Ministra Zdrowia z 31.07.2023 r. znak: DLG.741.45.2023.AT  
+Pełna nazwa świadczenia opieki zdrowotnej (z pisma zlecającego): 
+„Badanie kompleksowego profilowania genomowego (CGP), wykonywane metodą 
+wysokoprzepustowego sekwencjonowania następnej generacji (NGS) w diagnostyce 
+molekularnej pacjentów z nowotworami złośliwymi” 
+Typ zlecenia: 
+☒ zakwalifikowanie jako świadczenia gwarantowanego, wraz z określeniem poziomu 
+finansowania w sposób kwotowy albo procentowy lub sposobu jego finansowania, lub warunków 
+jego realizacji (art. 31c ustawy o świadczeniach) 
+☐ usunięcie świadczenia opieki zdrowotnej z wykazu świadczeń gwarantowanych albo dokonanie 
+zmiany poziomu lub sposobu finansowania, lub warunków realizacji świadczenia gwarantowanego 
+(art. 31e–f ustawy o świadczeniach) 
+☐ realizacja innych zadań zleconych przez ministra właściwego do spraw zdrowia  
+(art. 31n pkt 5 ustawy o świadczeniach) 
+Zlecenie dotyczy świadczenia gwarantowanego z zakresu: 
+☐ podstawowej opieki zdrowotnej 
+☒ ambulatoryjnej opieki specjalistycznej 
+☒ leczenia szpitalnego 
+☐ opieki psychiatrycznej i leczenia uzależnień 
+☐ rehabilitacji leczniczej 
+☐ świadczeń pielęgnacyjnych i opiekuńczych w ramach opieki długoterminowej 
+☐ leczenia stomatologicznego 
+☐ lecznictwa uzdrowiskowego 
+☐ ratownictwa medycznego 
+☐ opieki paliatywnej i hospicyjnej 
+☐ świadczeń wysokospecjalistycznych 
+☐ programów zdrowotnych 
+Wnioskodawca (pierwotny): 
+Ministerstwo Zdrowia na podstawie wniosku: 
+Prof. dr hab. nauk med. Piotr Rutkowski Prezes (Przewodniczący) Polskiego Towarzystwa 
+Onkologicznego oraz Prof. dr hab. nauk med. Anna Latos-Bieleńska – Konsultant Krajowa w 
+dziedzinie Genetyki klinicznej 
+Producent / podmiot odpowiedzialny dla ocenianego świadczenia: 
+Nie dotyczy 
+ 
+Kompleksowe profilowanie genomowe (CGP) metodą wysokoprzepustowego sekwencjonowania 
+następnej generacji (NGS) w diagnostyce molekularnej pacjentów z nowotworami złośliwymi 
+WS.420.3.2023 
+ 
+ 
+8 
+1. Przedmiot i historia zlecenia 
+Podstawa prawna i historia zlecenia: Pismem znak DLG.741.45.2023.AT z 31 lipca 2023 r., Minister 
+Zdrowia, działając na mocy art. 31c ust. 1 ustawy o świadczeniach opieki zdrowotnej finansowanych 
+ze środków publicznych (Dz. U. z 2020 r., poz. 1398, ze zm.) zlecił Prezesowi AOTMiT przygotowanie 
+rekomendacji w sprawie zakwalifikowania świadczenia opieki zdrowotnej „Badanie kompleksowego 
+profilowania genomowego (CGP), wykonywane metodą wysokoprzepustowego sekwencjonowania 
+następnej generacji (NGS) w diagnostyce molekularnej pacjentów z nowotworami złośliwymi” jako 
+świadczenia gwarantowanego z zakresu ambulatoryjnej opieki specjalistycznej oraz leczenia szpitalnego 
+w terminie do 30 września 2023 r. Wraz z pismem przewodnim Minister Zdrowia przekazał Kartę 
+Świadczenia Opieki Zdrowotnej. 
+Historia korespondencji 
+Prezes NFZ. Agencja, działając na podstawie art. 31c ust. 3 pkt. 2 ustawy o świadczeniach, pismem znak 
+WS.420.13.2023 z 25 sierpnia 2023 r. wystąpiła do Prezesa NFZ z prośbą o przekazanie opinii w sprawie 
+zasadności zakwalifikowania wyżej opisanego świadczenia opieki zdrowotnej jako świadczenia 
+gwarantowanego. Odpowiedź otrzymano 13 września 2023 r. (znak NFZ-DSOZ-WLS.421.11.2023 
+2023.283373.AUO). 
+Eksperci kliniczni. W toku prac analitycznych wystąpiono do ekspertów klinicznych oraz konsultantów 
+krajowych w odpowiednich dziedzinach dla wnioskowanego świadczenia z prośbą o przekazanie opinii 
+eksperckiej, zgodnie z art. 31c ust.3 pkt 1 ustawy o świadczeniach, w sprawie zasadności zakwalifikowania 
+ww. świadczenia opieki zdrowotnej jako świadczenia gwarantowanego z zakresu leczenia szpitalnego. 
+O ocenę zasadności finansowania ww. świadczenia ze środków publicznych poproszeni zostali następujący 
+eksperci: 
+1. Prof. dr hab. n. med. Mariusz Bidziński - Konsultant Krajowy w dziedzinie ginekologii onkologicznej 
+2. Prof. dr hab. Barbara Dołęgowska - Konsultant Krajowy w dziedzinie diagnostyki laboratoryjnej 
+3. Prof. dr hab. n. med. Maciej Krzakowski - Konsultant Krajowy w dziedzinie onkologii klinicznej 
+4. Prof. dr hab. n. med. Anna Latos-Bieleńska - Konsultant Krajowy w dziedzinie genetyki klinicznej 
+5. Prof. dr hab. Andrzej Marszałek - Konsultant Krajowy w dziedzinie w patomorfologii 
+               
+          
+              
+        
+                
+  
+9. Prof. dr hab. nauk med. Piotr Rutkowski - Kierownik Kliniki Nowotworów Tkanek Miękkich, Kości 
+i Czerniaków NIO-PIB 
+10. Prof. dr hab. Marek Sanak - Kierownik Zakładu Biologii Molekularnej i Genetyki Klinicznej II Katedra 
+Chorób Wewnętrznych Uniwersytetu Jagiellońskiego Collegium Medicum 
+             
+      
+12. Krystyna Wechmann - Prezes Zarządu Fundacji Polska Koalicja Pacjentów Onkologicznych 
+13. Prof. dr hab. nauk med. Piotr Wysocki - Kierownik Katedry i Kliniki Onkologii Uniwersytet Jagielloński 
+– Collegium Medicum 
+Kompleksowe profilowanie genomowe (CGP) metodą wysokoprzepustowego sekwencjonowania 
+następnej generacji (NGS) w diagnostyce molekularnej pacjentów z nowotworami złośliwymi 
+WS.420.3.2023 
+ 
+ 
+9 
+2. Streszczenie 
+Problem decyzyjny 
+Diagnostyka onkologiczna oparta o badania molekularne ma na celu diagnostykę typu nowotworu, ocenę 
+czynników predykcyjnych dla doboru terapii ukierunkowanej molekularnie, ocenę czynników 
+prognostycznych i monitorowanie choroby resztkowej lub mutacji warunkujących oporność na prowadzoną 
+terapię. 
+Wprowadzenie terapii celowanych, dobieranych na podstawie wyników oznaczeń molekularnych na etapie 
+diagnostyki chorób nowotworowych, ma istotny wpływ na poprawę wyników leczenia pacjentów 
+z nowotworami, m.in. na wydłużenie przeżycia całkowitego, czy przeżycia wolnego od progresji choroby 
+(Tysarowski 2023). 
+Wnioskowane badanie genetyczne, polegające na kompleksowym profilowaniu genomowym (CGP) 
+wykonywanym metodą wysokoprzepustowego sekwencjonowania następnej generacji (NGS) przeznaczone 
+jest do kompleksowej diagnostyki genomowej pacjentów chorych na nowotwory złośliwe. CGP NGS pozwala 
+na przeprowadzenie jednoczasowej oceny wielu regionów genomu.  
+CGP NGS stanowi grupę technik diagnostycznych o zróżnicowanej czułości, specyficzności, zakresie 
+sekwencjonowanych genów, które pozwalają na jednoczasową ocenę wielu regionów genomu (od kilkuset 
+do kilku tysięcy genów). CGP NGS to zwykle panel badający geny i mutacje o znanym powiązaniu 
+z procesami nowotworowymi (nie jest ograniczony do poszczególnych typów nowotworów). Badanie 
+to umożliwia wykrywanie czterech głównych klas zmian genomowych o znanym związku z rozwojem 
+nowotworów złośliwych: substytucji, insercji i delecji oraz zmian liczby kopii genów, a także wybranych 
+rearanżacji genowych i sygnatur genomowych w DNA lub DNA/RNA wyizolowanym z próbki guza 
+(utrwalonej w parafinie i zatopionej w bloczku parafinowym) lub w krążącym we krwi DNA pochodzenia 
+nowotworowego (ctDNA). Profilowanie genetyczne z wykorzystaniem ctDNA może odzwierciedlać całkowity 
+profil mutacji całej masy guza, w tym nowych subklonów odpowiedzialnych za przerzuty. Tego typu badania 
+mają zasadność jedynie w określonych przypadkach klinicznych wybranych nowotworów. 
+Zgodnie z KŚOZ wnioskowane badanie dotyczy diagnostyki molekularnej pacjentów onkologicznych 
+z rozpoznaniem raka płuca (ICD-10 C34); raka jajnika, jajowodu lub otrzewnej (ICD-10, C56, C57, C48), 
+lub innymi nowotworami.  
+Zaproponowane w KŚOZ warunki kwalifikacji pacjentów z innymi nowotworami, uwzględniają warunek 
+uzyskania pozytywnej decyzji Wojewódzkiego Ośrodka Koordynującego” (dalej: WOK). Warunkowanie 
+udzielania świadczeń od decyzji WOK nie jest standardową praktyką opisu warunków świadczeń 
+gwarantowanych. Może to powodować uznaniowość przyznawania świadczeń i nierówny dostęp 
+do świadczenia. Opis świadczenia gwarantowanego wymaga jednoznacznego opisu stanów i sytuacji 
+klinicznych, u których wnioskowana technologia przyniesie wymierną korzyść zdrowotną.  
+Opis stanu faktycznego 
+Na podstawie obecnych rozwiązań zawartych w rozporządzeniu Ministra Zdrowia w sprawie świadczeń 
+gwarantowanych z zakresu ambulatoryjnej opieki specjalistycznej (AOS; Dz. U. z 2016 r. poz. 357, z późn. 
+zm.), badania metodami biologii molekularnej (PCR i jej modyfikacje, RFLP, SSCP, HD, sekwencjonowanie 
+i inne) można wnioskować, że technika NGS została ujęta jako sekwencjonowanie w wykazie świadczeń 
+gwarantowanych dotyczących badań diagnostycznych w załączniku nr 2 do rozporządzenia, lit. M. Badania 
+genetyczne, l.p. 915 Badania metodami biologii molekularnej. W przepisach ww. rozporządzenia brak jest 
+aktualnie precyzyjnego określenia rodzajów, zakresu i metod sekwencjonowania oraz wskazań 
+do stosowania, w szczególności w kompleksowej diagnostyce genetycznej chorób nowotworowych.  
+Dotychczasowe zapisy regulujące zastosowanie i finansowanie badań genetycznych skonstruowano 
+w oparciu o klasyczne metody biologii molekularnej i małe panele genowe NGS. Nie uwzględniają one 
+możliwości wykorzystania i finansowania technologii CGP do zaawansowanych diagnostycznych badań 
+genetycznych, rozliczanych w umowie na lecznictwo szpitalne jako kompleksowa diagnostyka genetyczna 
+w chorobach nowotworowych 
+Kompleksowe profilowanie genomowe (CGP) metodą wysokoprzepustowego sekwencjonowania 
+następnej generacji (NGS) w diagnostyce molekularnej pacjentów z nowotworami złośliwymi 
+WS.420.3.2023 
+ 
+ 
+10 
+W wykazie badań genetycznych finansowanych w ramach lecznictwa szpitalnego, stanowiącym załącznik 
+Nr 7 do zarządzenia Nr 1/2022/DSOZ Prezesa NFZ z dnia 3 stycznia 2022 w sprawie określenia warunków 
+zawierania i realizacji umów w rodzaju leczenie szpitalne oraz leczenie szpitalne – świadczenia 
+wysokospecjalistyczne, sekwencjonowanie NGS zostało wyszczególnione w kategorii: Zaawansowane 
+badanie genetyczne w chorobach nowotworowych. Finansowanie diagnostycznych badań genetycznych 
+w chorobach nowotworowych dotyczy wybranych rozpoznań (wg kodu ICD-10), które obejmują 
+m.in. wskazania wnioskowane, tj.: rak płuca (ICD-10 C34), rak jajnika, jajowodu i otrzewnej (ICD-10, C56, 
+C57, C48). 
+W przypadku kwalifikacji wnioskowanego badania/świadczenia do wykazu świadczeń gwarantowanych, 
+należy rozważyć wydzielenie CGP NGS jako osobnego badania diagnostycznego z wyszczególnieniem 
+wskazań oraz warunków realizacji. 
+W niniejszym raporcie zastosowanie CGP NGS do diagnostyki nowotworów złośliwych, m.in. raka płuca, 
+raka jajnika, jajowodu i otrzewnej, analizowano pod kątem wykorzystania tej metody do kompleksowej 
+diagnostyki molekularnej w aspekcie klinicznym i finansowym.  
+Wpływ potencjalnego finansowania CGP NGS na ścieżkę diagnostyczno-terapeutyczną pacjenta 
+Aktualnie badania genetyczne finansowane są w ramach świadczeń gwarantowanych w ramach AOS oraz 
+leczenia szpitalnego, a także w niektórych programach lekowych. 
+W praktyce klinicznej stosowane mogą być różne strategie diagnostyczne profilowania genetycznego, 
+obejmujące, m.in. diagnostykę sekwencyjną jedno- lub wielogenową, małe panele celowane lub ich 
+kombinację.  
+W przypadku wprowadzenia świadczenia gwarantowanego obejmującego diagnostykę CGP NGS możliwe 
+będzie jednorazowe, szerokie badanie molekularne w kierunku wszystkich mutacji, podobnie jak 
+w przypadku małego panelu NGS celowanego w mutacje charakterystyczne dla danego nowotworu. 
+W konsekwencji proces diagnostyczny, w szczególności na etapie interpretacji wyniku badania 
+genetycznego, wymagać będzie coraz większej interdyscyplinarności, przede wszystkim w zakresie 
+współpracy lekarzy różnych specjalności, diagnostów laboratoryjnych z dziedziny laboratoryjnej genetyki 
+medycznej oraz bioinformatyków. 
+Zastosowanie CGP NGS ze względu na szeroki zakres badania będzie wiązało się z identyfikacją mutacji, 
+których leczenie nie jest obecnie finansowane w Polsce, lub nie jest obecnie zarejestrowane w Polsce 
+(potencjalny udział w badaniach klinicznych).  
+Zagrożenia związane z kwalifikacją świadczenia CGP NGS 
+Oprócz relatywnie wysokich kosztów diagnostyki molekularnej z zastosowaniem CGP NGS, kwalifikacja 
+świadczenia może nieść za sobą zagrożenia i dylematy etyczne: 
+• wykrycie potencjalnych celów terapeutycznych (mutacji genetycznych), dla których nie są dostępne 
+terapie celowane finansowane ze środków publicznych (brak refundacji), 
+• wzrost częstości stosowania terapii off-label w przypadku rzadszych nowotworów dzielących 
+mutacje z nowotworami występującymi powszechnie (brak rejestracji), 
+• brak powszechnej umiejętności interpretacji wyników CGP NGS, 
+• nadużycia związane z wykorzystaniem świadczenia do celów innych niż diagnostyczne lub w innych 
+populacjach (m.in. w monitorowaniu postępu choroby, we wczesnych stadiach choroby, itp.). 
+Problem zdrowotny 
+Epidemiologia 
+Nowotwory są drugą w kolejności przyczyną zgonów w Polsce (po chorobach układu krążenia), 
+odpowiadając za około ¼ zgonów. Najczęściej występującymi nowotworami złośliwymi u mężczyzn w 2020 
+roku były: nowotwory złośliwe gruczołu krokowego (19,6%), płuca (15,9%), okrężnicy (6,9%) i pęcherza 
+moczowego (6,6%). U kobiet w 2020 roku najczęściej rejestrowane były: nowotwory złośliwe piersi (23,8%), 
+płuca (9,9%), trzonu macicy (7,4%), okrężnicy (5,9%), jajnika (4,1%), tarczycy (3,7%), odbytnicy (2,6%) 
+i szyjki macicy (2,6%) (Onkologia 2022; NIO, KRS 2022). 
+Kompleksowe profilowanie genomowe (CGP) metodą wysokoprzepustowego sekwencjonowania 
+następnej generacji (NGS) w diagnostyce molekularnej pacjentów z nowotworami złośliwymi 
+WS.420.3.2023 
+ 
+ 
+11 
+Wnioskowana populacja obejmuje pacjentów z nowotworami złośliwymi, u których mogą być stosowane 
+terapie celowane. W szczególności, pacjentów z zaawansowanym rakiem płuca oraz z rakiem jajnika, 
+jajowodu lub otrzewnej. 
+W populacji pacjentów z chorobami nowotworowym w Polsce rak płuca stanowi 15,9% zachorowań 
+w populacji mężczyzn i 9,9% zachorowań w populacji kobiet. Rak jajnika stanowi 4,1% zachorowań 
+na nowotwory w populacji kobiet. W zakresie śmiertelności, rak płuca stanowi główną przyczynę zgonów 
+wśród pacjentów z chorobami nowotworowymi w Polsce, zarówno w populacji kobiet, jak i mężczyzn. Rak 
+jajnika stanowi czwartą przyczynę zgonów wśród kobiet z chorobami nowotworowym w Polsce. 
+Diagnostyka i leczenie 
+Leczenie celowane we wnioskowanej populacji (pacjenci z rakiem płuca, raku jajnika, jajowodu 
+lub otrzewnej) dobierane jest na podstawie wyników molekularnych badań diagnostycznych i zależnie 
+od zidentyfikowanych u pacjenta mutacji genetycznych charakterystycznych dla danego nowotworu. W raku 
+płuca diagnostyka genetyczna może obejmować: mutację EGFR (dostępne leczenie w ramach chemioterapii 
+oraz programu lekowego B.6), MET, KRAS oraz dla rearanżacji genów ALK, ROS1 oraz NTRK1/2/3 
+(dostępne leczenie w ramach programu lekowego B.6). W raku jajnika: mutacji BRCA1/2 (dostępne leczenie 
+w ramach programu lekowego B.50). 
+Rekomendacje i wytyczne kliniczne 
+Rak płuca 
+• Diagnostyka molekularna za pomocą NGS zalecana jest u pacjentów z niedrobnokomórkowym rakiem 
+płuca (NSCLC) oraz obejmuje: eksony 18-21 (EGFR) oraz geny: ALK KRAS, ROS1, BRAF, NTRK1/2/3, 
+METex14, RET (SITC 2022), ERBB2 (NCCN 2023, ESMO 2023). 
+• Identyfikacja genów fuzyjnych (ALK, ROS1) powinna opierać się o badanie materiału RNA pacjenta 
+z użyciem NGS (NCCN 2023, ESMO 2023). 
+• Zalecane jest określenie ekspresji PD-L1 na drodze badania immunohistochemicznego w przypadku 
+NSCLC (NCCN 2023, ESMO 2023 oraz SITC 2022).  
+• W przypadku drobnokomórkowego raka płuca, diagnostyka molekularna zalecana jest u niepalących 
+(lub rzadko palących) pacjentów w zaawansowanym stadium raka płuc lub gdy potrzebne jest 
+uzupełnienie wyników patomorfologicznych o parametry molekularne (NCCN 2023). 
+Rak jajnika, rak jajowodu i pierwotny rak otrzewnej 
+• Wytyczne wskazują na możliwość zastosowania lub zalecają diagnostykę techniką NGS w raku jajnika, 
+raku jajowodu i pierwotnym raku otrzewnej. Żadne z wytycznych nie odnoszą się bezpośrednio do CGP 
+i wskazują jedynie zakres mutacji, który powinien być testowany w wariancie minimalnym (tj. zakres 
+mutacji charakterystycznych dla danego nowotworu) (NCCN 2023, ESMO 2023, ASCO 2020, ESMO-
+ESGO 2019, SITC 2023). 
+• Wytyczne zalecają analizę molekularną przed rozpoczęciem terapii zarówno w nowotworach 
+pierwotnych, jak i w przypadku nawrotu (NCCN 2023, ASCO 2020). 
+• W analizie molekularnej guza w raku jajnika, raku jajowodu i pierwotnym raku otrzewnej zaleca się 
+uwzględnienie przynajmniej mutacji BRCA1/2, statusu HR, MSI, MMR, TMB, FRa, RET i NTRK (NCCN 
+2023, ESMO 2023, ESMO-ESGO 2019) natomiast w przypadku braku mutacji BRCA zaleca się zbadanie 
+statusu HR (NCCN 2023, ESMO 2023). 
+• Zalecane jest, aby sekwencjonowanie germinalne BRCA1 i BRCA2 przeprowadzać w kontekście panelu 
+wielogenowego obejmującego co najmniej mutacje charakterystyczne dla raka jajnika (ASCO 2020). 
+Analiza skuteczności i bezpieczeństwa 
+W ramach przeglądu opublikowanych analiz HTA zidentyfikowano jeden raport (CADTH 2022), którego 
+metodyka i cel pokrywają się z celem przeglądu w niniejszym opracowaniu. Systematyczny przegląd 
+literatury (wyszukiwanie: 25.08.2023 r.) przeprowadzono zatem w formie aktualizacji wyszukiwania CADTH. 
+Przegląd ukierunkowany był na odnalezienie badań pierwotnych najwyższej jakości (tj. RCT) oraz 
+opublikowanych przeglądów systematycznych literatury (obejmujących RCT lub badania niższej jakości) 
+i wytycznych praktyki klinicznej.  
+Kompleksowe profilowanie genomowe (CGP) metodą wysokoprzepustowego sekwencjonowania 
+następnej generacji (NGS) w diagnostyce molekularnej pacjentów z nowotworami złośliwymi 
+WS.420.3.2023 
+ 
+ 
+12 
+Do raportu CADTH włączono jeden przegląd systematyczny literatury oraz pierwotne badania walidacyjne. 
+Aktualizacja wyszukiwania przez AOTMiT nie zidentyfikowała żadnych dodatkowych publikacji.  
+Zdolność detekcji CGP NGS w wykrywaniu mutacji oceniona została w pięciu badaniach komparatywnych. 
+Jakość badań oceniono na niską, a ryzyko popełnienia błędu systematycznego na wysokie. 
+Skuteczność terapii przeciwnowotworowej u pacjentów diagnozowanych z zastosowaniem CGP NGS 
+w porównaniu z pacjentami diagnozowanymi technikami standardowymi została oceniona tylko w jednym 
+jednoośrodkowym badaniu bez randomizacji, do którego włączono 55 pacjentów z zaawansowanym 
+NSCLC. Jakość badania oceniono na krytycznie niską, a ryzyko popełnienia błędu systematycznego 
+na wysokie. 
+Tym samym nie odnaleziono żadnych dowodów skuteczności CGP NGS w populacjach pacjentów z innymi 
+nowotworami. Nie odnaleziono jakichkolwiek RCT. 
+Zdolność wykrywania mutacji (Detection Capability) 
+Sprawność diagnostyczną CGP NGS oceniano na podstawie czterech komparatywnych badań klinicznych 
+bez randomizacji jedynie w zakresie detekcji mutacji genu EGFR u pacjentów z rakiem płuca. CGP NGS 
+wykazało porównywalną skuteczność względem metody PCR (Kim 2013, Jenkins 2017a) i wyższą lub 
+porównywalną sprawność względem metody Sangera (De Biase 2013; Fernandes 2019). Szacuje się, że 
+diagnostyka z wykorzystaniem technologii NGS (ogółem nie tylko CGP) charakteryzuje się wysoką 
+zgodnością wyników w porównaniu z testowaniem celowanym (jednogenowym; CADTH 2022). 
+Skuteczność kliniczna  
+Do analizy włączono tylko jedno badanie (Lin 2019), w którym oceniano skuteczność kliniczną terapii 
+przeciwnowotworowej wśród pacjentów diagnozowanych z użyciem CGP NGS vs. diagnozowanych 
+standardowymi metodami diagnostyki molekularnej (FISH, IHC). Z uwagi na zastosowanie wielu technik 
+diagnostycznych u tego samego pacjenta, wyniki skuteczności dla części pacjentów raportowane były 
+w więcej niż jednym ramieniu badania. 
+Analiza krzywych przeżycia wolnego od progresji choroby (PFS), odpowiedzi na leczenie (ORR) oraz 
+wskaźnika kontroli choroby (DCR) wykazała porównywalną skuteczność terapii przeciwnowotworowej 
+niezależnie od zastosowanej metody diagnostyki molekularnej. 
+Przegląd analiz ekonomicznych 
+Nie odnaleziono analiz ekonomicznych oceniających efektywność kosztową CGP NGS. Z uwagi na niską 
+dostępność oraz niską jakość dowodów klinicznych, ewentualne analizy ekonomiczne charakteryzowałaby 
+się dużą niepewnością wyników. 
+Efektywność kosztowa małych paneli celowanych została oceniona przez Agencję Australijską (MSAC 2022) 
+względem testowania sekwencyjnego dla pacjentów z NSCLC. W wariancie podstawowym analizy 
+porównującym mały panel NGS z testowaniem sekwencyjnym jednogenowym, ICER wyniósł ok. 20 500 PLN 
+(7 496 AUD). Wyniki analizy były wysoko wrażliwe na zmianę parametrów wejściowych, w analizie wrażliwości 
+ICER wyniósł od dominującego do ok. 58 900 PLN (21 530 AUD). 
+Rozwiązania organizacyjne i refundacyjne przyjęte w innych krajach 
+Odnaleziono informacje o finansowaniu NGS ze środków publicznych w sześciu krajach (Francja, Niemcy, 
+Włochy, Hiszpania, Japonia i Australia).  
+We Francji zwrot kosztów NGS jest proporcjonalny do wielkości panelu testowego i wynosi od 4 tys. zł 
+za mały panel (< 20 kb) do 10 tys. zł za duży panel (< 500 kb) i dotyczy ściśle określonych wskazań. 
+W Niemczech ubezpieczenie publiczne automatycznie pokrywa koszty NGS u pacjentów z rakiem płuc 
+do 13 tys. zł. W przypadku innych nowotworów refundacja jest możliwa na wniosek. We Włoszech refundacja 
+testów genetycznych ma charakter regionalny. NGS jest refundowany w Lombardii, a koszty pokrywane są 
+do 2 tys. zł. W Hiszpanii testy molekularne są refundowane w Katalonii, w ramach programu pilotażowego 
+w określonych wskazaniach, maksymalnie do 4 tys. zł 
+Kompleksowe profilowanie genomowe (CGP) metodą wysokoprzepustowego sekwencjonowania 
+następnej generacji (NGS) w diagnostyce molekularnej pacjentów z nowotworami złośliwymi 
+WS.420.3.2023 
+ 
+ 
+13 
+W Japonii CGP NGS jest refundowane w ramach leczenia szpitalnego do 16 tys. zł dla pacjentów 
+rozpoczynających drugą linię leczenia. W Australii ocena finansowania CGP została zawieszona. W 2022 r. 
+rozpoczęto nową ocenę dla małego panelu w zaawansowanym NSCLC, który otrzymał pozytywną 
+rekomendację refundacyjną i jest finansowany w 75% (max koszt testu 3,5 tys. zł).  
+Analiza wpływu finansowania świadczenia opieki zdrowotnej ze środków publicznych na system 
+ochrony zdrowia 
+Przygotowano dwa warianty oszacowań: 
+• Analiza podstawowa: założono, że diagnostyka genetyczna CGP NGS dostępna będzie dla wszystkich 
+pacjentów z zaawansowanym rakiem płuca oraz rakiem jajnika, jajowodu i otrzewnej, tj. pacjentów, którzy 
+potencjalnie mogliby być kwalifikowani do leczenia w ramach programów lekowych.  
+• Analiza wrażliwości: założono, że diagnostyka genetyczna będzie dostępna wyłącznie dla pacjentów 
+z zaawansowanym NSCLC (zgodnie z wytycznymi klinicznymi) i wyłącznie w zakresie mutacji 
+charakterystycznych dla NSCLC (mały panel NGS, na wzór rozwiązań w Australii). 
+W analizie podstawowej koszty inkrementalne wprowadzenia CGP NGS wyniosły od 64 mln zł do 71 mln zł. 
+W analizie wrażliwości koszty inkrementalne wprowadzenia małego panelu NGS celowanego dla NSCLC 
+wyniosły od 3,9 mln zł do 4,3 mln zł. 
+Opinie ekspertów klinicznych 
+Według opinii eksperckich propozycja wprowadzenia CGP NGS pozwala na rozwiązanie obecnych 
+problemów związanych z diagnostyką molekularną nowotworów, takich jak: 
+• „brak lub opóźnienie kwalifikacji chorych do nowoczesnych terapii już w I linii leczenia i negatywnym 
+wpływem na rokowanie” (komentarz analityków: kwalifikacja do terapii celowanych zależy od stopnia 
+zaawansowania nowotworu w momencie diagnozy i wykrytych mutacji), 
+• niekompletność (ocena tylko pojedynczych biomarkerów, niewystarczających do podjęcia 
+optymalnej decyzji o wyborze leczenia),  
+• ograniczenia w dostępności materiału do badania (skąpy materiał biopsyjny i nieadekwatna jakość 
+próbek, niepozwalające na przeprowadzenie pełnej sekwencji odrębnych testów), 
+• brak kompleksowości i długi czas oceny (ocena poszczególnych biomarkerów w różnych 
+pracowniach diagnostycznych). 
+• jeden z ekspertów wskazuję, że diagnostyka CGP NGS ma sens, jeśli jej koszt nie jest wielokrotnie 
+wyższy niż koszt małego panelu NGS 
+Wnioski 
+Ocena skuteczności CGP NGS wskazuje na niewystarczającą dostępność i niską jakość dowodów 
+naukowych. Nie odnaleziono jakichkolwiek RCT, a skuteczność leczenia przeciwnowotworowego zależna 
+od zastosowanej metody diagnostycznej została oceniona tylko w jednym niskiej jakości badaniu klinicznym 
+do którego włączono 55 pacjentów.  
+Biorąc pod uwagę potencjalne korzyści płynące z zastosowania CGP NGS, tj. oszczędność próbki biopsji 
+tkankowej, możliwość wykonania badania z biopsji płynnej czy relatywnie szybszy czas uzyskania wyniku 
+w porównaniu z testowaniem sekwencyjnym, wydaje się, że podobne cele terapeutyczne przy wielokrotnie 
+niższym koszcie można uzyskać stosując mały panel NGS celowany dla mutacji w danym nowotworze. 
+Analiza wytycznych klinicznych wskazuje na zasadność diagnostyki NGS w populacji pacjentów 
+z zaawansowanym NSCLC.  
+ 
+Kompleksowe profilowanie genomowe (CGP) metodą wysokoprzepustowego sekwencjonowania 
+następnej generacji (NGS) w diagnostyce molekularnej pacjentów z nowotworami złośliwymi 
+WS.420.3.2023 
+ 
+ 
+14 
+3. Problem decyzyjny 
+Wprowadzenie terapii celowanych, dobieranych na podstawie wyników oznaczeń molekularnych na etapie 
+diagnostyki, wpłynęło na istotną poprawę wyników leczenia pacjentów z nowotworami, m.in. na wydłużenie 
+przeżycia całkowitego, czy przeżycia wolnego od progresji choroby (Tysarowski 2023). 
+Opis stanu faktycznego 
+Na podstawie obecnych rozwiązań zawartych w rozporządzeniu Ministra Zdrowia w sprawie świadczeń 
+gwarantowanych z zakresu ambulatoryjnej opieki specjalistycznej (Dz. U. z 2016 r. poz. 357, z późn. zm.), 
+badania metodami biologii molekularnej (PCR i jej modyfikacje, RFLP, SSCP, HD, sekwencjonowanie 
+i inne) można wnioskować, że technika NGS została ujęta jako sekwencjonowanie w wykazie świadczeń 
+gwarantowanych dotyczących badań diagnostycznych w załączniku nr 2 do rozporządzenia, lit. M. Badania 
+genetyczne, l.p. 915 Badania metodami biologii molekularnej. W przepisach ww. rozporządzenia brak jest 
+precyzyjnego określenia rodzajów, zakresu i metod sekwencjonowania oraz wskazań do stosowania, 
+w szczególności w kompleksowej diagnostyce genetycznej chorób nowotworowych. 
+W związku z powyższym, w przypadku kwalifikacji świadczenia do wykazu świadczeń 
+gwarantowanych będzie istniała potrzeba wydzielenie badania NGS CGP, jako osobnej metody 
+z podaniem wskazań oraz warunków realizacji. 
+Propozycja wnioskodawcy 
+Zgodnie z KŚOZ świadczenie będzie miało zastosowanie w diagnostyce pacjentów onkologicznych 
+z rozpoznaniem raka płuca (ICD-10 C34), raka jajnika, jajowodu i otrzewnej (ICD-10, C56, C57, C48). KŚOZ 
+wskazuje, że u pacjentów z rozpoznaniem innego nowotworu złośliwego będzie mogło być stosowane pod 
+warunkiem uzyskania pozytywnej decyzji Wojewódzkiego Ośrodka Koordynującego. Pełne warunki 
+przedstawione w KŚOZ wraz z komentarzem analityków przedstawiono w rozdziale 7. 
+W niniejszym raporcie z uwagi na wnioskowane wydzielenie metody NGS do diagnostyki nowotworów 
+złośliwych, m.in. raka płuca, raka jajnika, jajowodu i otrzewnej, poddano analizie wykorzystanie tej metody 
+w aspekcie klinicznym i finansowym. 
+Prace nad zleceniem ukierunkowane były na: 
+1) weryfikację wskazań klinicznych wg KŚOZ, w których zasadne jest profilowanie genetyczne 
+z zastosowaniem CGP NGS; 
+2) analiza innych wskazań klinicznych, w których zasadne jest profilowanie genetyczne 
+z zastosowaniem CGP NGS; 
+3) ocenę zakresu profilowania genetycznego dostępnego aktualnie w ramach świadczeń 
+gwarantowanych; 
+4) analizę wytycznych praktyki klinicznej i ocenę zasadności stosowania CGP NGS w diagnostyce 
+nowotworów; 
+5) przegląd systematyczny literatury i ocenę skuteczności terapii przeciwnowotworowej u pacjentów 
+diagnozowanych z użyciem CGP NGS;  
+6) ocenę efektywności kosztowej zastosowania CGP NGS w diagnostyce nowotworów; 
+7) analizę rozwiązań refundacyjnych w innych krajach; 
+8) ocenę wpływu finansowania świadczenia na system ochrony zdrowia. 
+3.1 Weryfikacja wskazań klinicznych wg KŚOZ 
+Zaproponowane warunki kwalifikacji pacjenta do badania, uwzględniają dla części populacji warunek 
+określony jako „uzyskanie pozytywnej decyzji Wojewódzkiego Ośrodka Koordynującego (dalej: WOK)”. 
+Należy wskazać, iż warunkowość udzielania świadczeń uzależnionych od decyzji WOK nie jest standardową 
+praktyką stosowaną w warunkach świadczeń gwarantowanych. Powoduje to uznaniowość przyznawania 
+świadczeń, co implikuje ryzyko realizacji świadczeń na nierównym poziomie dostępności 
+dla świadczeniobiorców. Należy określić stany i sytuację kliniczne, u których wnioskowana technologia 
+Kompleksowe profilowanie genomowe (CGP) metodą wysokoprzepustowego sekwencjonowania 
+następnej generacji (NGS) w diagnostyce molekularnej pacjentów z nowotworami złośliwymi 
+WS.420.3.2023 
+ 
+ 
+15 
+przyniesie wymierną korzyść ze stosowania. W ramach prac na niniejszym raportem, prace zostały 
+ukierunkowane na ocenę zasadności w populacjach wskazanych we wniosku, tj. rak płuca (ICD-10 C34), rak 
+jajnika, jajowodu i otrzewnej (ICD-10, C56, C57, C48) oraz podjęto próbę identyfikacji dodatkowych populacji, 
+u których zasadnym byłoby rozważenie wprowadzenia diagnostyki z wykorzystaniem CGP NGS. 
+Identyfikację wykonano na podstawie analizy obecnego finansowania terapii celowanych w ramach 
+programów lekowych onkologicznych oraz zakresu badań, które według wytycznych praktyki klinicznej 
+powinny zostać przeprowadzone przed wdrożeniem leczenia celowego.  
+3.2 Problem zdrowotny 
+Wnioskowane świadczenie ma na celu usprawnienie procesu diagnostyczno-terapeutycznego i wsparcie 
+decyzji klinicznych w zakresie doboru opcji terapeutycznych/leczenia farmakologicznego pacjentów 
+z chorobami onkologicznymi. Świadczenie polegałoby na kompleksowym profilowaniu genomowym (CGP) 
+pacjentów z chorobą nowotworową z wykorzystaniem wysokoprzepustowego NGS. 
+Technika NGS to narzędzie biologii molekularnej, dedykowane kompleksowej diagnostyce genetycznej, 
+które umożliwia analizę wielu genów jednocześnie, identyfikację znanych, jak również scharakteryzowanie 
+nowych zmian genetycznych istotnych do różnicowania i weryfikacji rozpoznania. Umożliwia jednoczasową 
+detekcję wielu markerów molekularnych oraz wielu klas zmian genetycznych (zmiany punktowe, małe 
+delecje/insercje, duże delecje, amplifikacja, fuzje genowe) w tym tzw. sygnatur genomowych, takich jak 
+niestabilność mikrosatelitarna (MSI), ocena ładunku mutacyjnego guza (TMB), ocena deficytu rekombinacji 
+homologicznej (HRD) (Tysarowski 2023). 
+NGS pozwala uniknąć sekwencyjnego wykonywania pojedynczych testów genetycznych, zużywa mniej, co 
+zużywa mniej próbki tkanek oraz może skracać czas oczekiwania pacjentów na wynik. W rzeczywistości 
+NGS to grupa technik o zróżnicowanej czułości, specyficzności, rozmiaru analizowanych fragmentów oraz 
+liczby sekwencjonowanych genów. 
+Pojęcie CGP odnosi się do testów badających szeroki zakres, obejmujący od kilkuset do kilku tysięcy genów. 
+Zakres profilowania zależny jest od producenta danej technologii. Zwykle obejmuje panel badający geny 
+i mutacje o znanym powiązaniu z procesami nowotworowymi (nie są ograniczone do poszczególnych typów 
+nowotworów). CGP może wykrywać biomarkery z rozdzielczością na poziomie nukleotydów i zazwyczaj 
+obejmuje wszystkie główne klasy wariantów genomowych (warianty pojedynczego nukleotydu, wcięcia, 
+warianty liczby kopii, fuzje i warianty splicingu). Dodatkowo, CGP może wykrywać sygnatury genomowe, 
+takie jak TMB i MSI. Podsumowując, CGP można określić szerokim, aczkolwiek kierunkowym 
+sekwencjonowaniem, obejmującym najczęściej geny powiązane z procesami nowotworowymi (w zależności 
+od panelu przygotowanego przez producenta). CGP stanowi rozwiązanie pośrednie pomiędzy 
+sekwencjonowaniem całogenomowym/całoeksonowym, a panelami celowanymi. 
+Celowane panele (small panel) posiadają analogiczną zasadę działania, niemniej jednak ukierunkowane są 
+na sekwencjonowanie węższego zakresu genów (najczęściej od kilkudziesięciu do kilkuset), powiązanych 
+z określonym rodzajem nowotworu (np. rak szyjki macicy lub niedrobnokomórkowy rak płuca (NSCLC)). 
+Zakres sekwencjonowania mniejszych paneli również zależny jest od zakresu panelu przygotowanego przez 
+producenta technologii. 
+Na poniższym schemacie przedstawiono zakres możliwego sekwencjonowania z wykorzystaniem NGS. 

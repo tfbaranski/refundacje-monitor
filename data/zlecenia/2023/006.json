@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/7961-6-2023-zlc",
+ "pola": {
+  "produkt": "Welireg, Belzutifan, tabletki 40 mg",
+  "wskazanie": "zespół von Hippel-Lindau (VHL), zespół von Hippel-Lindau (VHL) w przypadku wysokiego ryzyka radioterapii oraz leczenia operacyjnego guzów",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.120.2023.1.KB; 31.01.2023",
+  "dotyczy": "zbadanie zasadności wydawania zgody na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "OT.4211.3.2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/006/RPT/6_OT.4211.3.2023_Welireg_[belzutifan]_VHL_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "4fa232e46a566bcdf74a5c791de71425e336c6ff8de65a595a833fbfa7f3fd7c",
+   "rozmiar": 1336441,
+   "tekst": "teksty/aotmit/2023/006/RPT_4fa232e46a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/006_RPT_4fa232e4_6_OT.4211.3.2023_Welireg__belzutifan__VHL_BIP.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 50/2023 do zlecenia 6/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/006/SRP/U_18_122_08052023_s_50_Welireg_belzutifan_import.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "c014f7d921feb4ff6f01e6a6d277dfd9e9c6ed9a2676cefc1e0bda54fec2d18e",
+   "rozmiar": 261352,
+   "tekst": "teksty/aotmit/2023/006/SRP_c014f7d921.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/006_SRP_c014f7d9_U_18_122_08052023_s_50_Welireg_belzutifan_import.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 50/2023 do zlecenia 6/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/006/REK/RP_50_2023_Welireg_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "ec4674b2c49391acec9dd698562a2499b61f2aef8a88f34a232d3a798aa96f0b",
+   "rozmiar": 363851,
+   "tekst": "teksty/aotmit/2023/006/REK_ec4674b2c4.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/006_REK_ec4674b2_RP_50_2023_Welireg_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-02-06 14:21:43",
+ "poprawiono": "2023-10-27 10:37:01",
+ "data_wplyniecia": "2023-01-31",
+ "nr": "6/2023",
+ "lp": 6,
+ "rok": 2023,
+ "produkt_lista": "Welireg, Belzutifan, tabletki 40 mg",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

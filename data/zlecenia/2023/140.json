@@ -1,0 +1,121 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8275-140-2023-zlc",
+ "pola": {
+  "produkt": "Keytruda, Pembrolizumabum, Koncentrat do sporządzania roztworu do infuzji, 25 mg/ml, 1, fiol. 4 ml, GTIN: 05901549325126",
+  "wskazanie": "leczenie chorych na raka szyjki macicy (ICD-10: C53)",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1231.2023.24.MKO; 18.11.2023",
+  "dotyczy": "Przygotowanie analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji.",
+  "termin_uwag": "02.02.2024r.",
+  "REK": "423.1.44.2023 Wniosek o objęcie refundacją leku Keytruda (pembrolizumabum) w ramach nowego programu lekowego: „Leczenie chorych na raka szyjki macicy (ICD-10: C53)” Alicja Wójcik W uwadze zwrócono uwagę na ograniczenia przeprowadzonych w ramach obliczeń własnych oszacowań BIA. Oszacowania uwzględniły informacje przedstawione przez eksperta klinicznego, dotyczące potencjalnej populacji docelowej przedmiotowego wniosku. W AWA przedstawiono wyniki oszacowań przeprowadzonych na podstawie założeń wnioskodawcy i zdaniem Agencji są one prawidłowe. Jednocześnie należy zwrócić uwagę, na brak wysokiej jakości danych epidemiologicznych dotyczących przedmiotowej jednostki chorobowej, w związku z czym istnieje duża niepewność uzyskiwanych wyników. Uwaga nie wpływa na wnioskowanie z AWA. Włodzimierz Mieczysław Sawicki Uwaga 1 W uwadze wskazano, iż w ramach prac nad analizą Agencja nie skorzystała z opinii ekspertów klinicznych z dziedziny ginekologii onkologicznej. Komentarz Agencji: w ramach praz nad przedmiotową AWA zwrócono się o opinie do 5 ekspertów klinicznych, w tym 3 specjalistów od ginekologii onkologicznej, jednak do dnia zakończenia prac nad raportem nie otrzymano od nich odpowiedzi. Uwaga nie wpływa na wnioskowanie. Uwagi 2-5 W uwagach przedstawiono szereg argumentów, wskazujących na ograniczenia, przedstawionych w AWA obliczeń własnych BIA, w których uwzględniono dane przekazane przez eksperta klinicznego. Na końcu autor uwag przedstawił własne stanowisko i argumenty za refundacją ocenianej technologii medycznej. Komentarz Agencji: W AWA przedstawiono wyniki oszacowań przeprowadzonych na podstawie założeń wnioskodawcy i zdaniem Agencji są one prawidłowe. Jednocześnie należy zwrócić uwagę, na brak wysokiej jakości danych epidemiologicznych dotyczących przedmiotowej jednostki chorobowej, w związku z czym istnieje duża niepewność uzyskiwanych wyników. Uwaga nie wpływa na wnioskowanie."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 140/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/140/AW/140_AW_OT.423.1.44_Keytruda_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "698a34367c5b0b5393d2694a8d4059db4db00dc5bee3245c99940fdffa008c2e",
+   "rozmiar": 13426999,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/140_AW_698a3436_140_AW_OT.423.1.44_Keytruda_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 140/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/140/AW/140_AW_OT.423.1.44_Keytruda_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "21aa165dc44c72d12bf37ffe9e4cbdf3806f70cd09a143e0aba65cca34e2e767",
+   "rozmiar": 15403248,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/140_AW_21aa165d_140_AW_OT.423.1.44_Keytruda_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 140/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/140/AW/140_AW_OT.423.1.44_Keytruda_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "90417144abc78748ca111a3ce0266415efe3c515e69049dc2a1ba65e4b48cb90",
+   "rozmiar": 10349165,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/140_AW_90417144_140_AW_OT.423.1.44_Keytruda_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 140/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/140/AW/140_AW_OT.423.1.44_Keytruda_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "989061a8e2142be262c071ae83254fcb46a4439e7c92139271f17058f2216612",
+   "rozmiar": 12875604,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/140_AW_989061a8_140_AW_OT.423.1.44_Keytruda_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 140/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/140/AW/140_AW_OT.423.1.44_Keytruda_AR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "8935db7fefe99aadeb9987062ea4cb94ada5f4c7e50dbfdb73859181fa04cc92",
+   "rozmiar": 1150448,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/140_AW_8935db7f_140_AW_OT.423.1.44_Keytruda_AR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 140/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/140/AW/140_AW_OT.423.1.44_Keytruda_minimalne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "bfdc665d13166cb24767323c28f83300432bb17e8435f7dfd3b7d9c30744fcb9",
+   "rozmiar": 1229667,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/140_AW_bfdc665d_140_AW_OT.423.1.44_Keytruda_minimalne.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 140/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/140/AWA/140_AWA_OT.423.1.44.2023_Keytruda_25.01.24_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "6ec22ec6ee5506a2c841ba14d4009e326933dbe546ed5a9c10f2f2e0396164a9",
+   "rozmiar": 1120196,
+   "tekst": "teksty/aotmit/2023/140/AWA_6ec22ec6ee.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/140_AWA_6ec22ec6_140_AWA_OT.423.1.44.2023_Keytruda_25.01.24_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 140/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/140/UW/140_UW_FORM_OT.423.1.44.2023_Keytruda.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "a7acb8021e5e4643e87114fecf28f7d94a344f3f04288d9a2a0caa7564e3c7ed",
+   "rozmiar": 53983,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/140_UW_a7acb802_140_UW_FORM_OT.423.1.44.2023_Keytruda.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 11/2024 do zlecenia 140/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/140/SRP/U_401_6_19_05022024_s_11_Keytruda_w%20ref_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "651f380cac6fb769ea084a9b5ac2276766ace68763311ffcec319500f4f71cb7",
+   "rozmiar": 300004,
+   "tekst": "teksty/aotmit/2023/140/SRP_651f380cac.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/140_SRP_651f380c_U_401_6_19_05022024_s_11_Keytruda_w_20ref_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 12/2024 do zlecenia 140/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/140/REK/2024%2002%2007%20BP%20RP%2012_Keytruda%20Wnioskodawca%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "c709a03de4bd192003d606862185bb0d470d485a55d021c72c9d956e178cf60b",
+   "rozmiar": 413452,
+   "tekst": "teksty/aotmit/2023/140/REK_c709a03de4.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/140_REK_c709a03d_2024_2002_2007_20BP_20RP_2012_Keytruda_20Wnioskodawca_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Alicja Wójcik",
+  "Włodzimierz Mieczysław Sawicki"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Keytruda (pembrolizumabum) w ramach nowego programu lekowego: „Leczenie chorych na raka szyjki macicy (ICD-10: C53)”",
+ "awa_nr": "423.1.44.2023",
+ "utworzono": "2023-12-14 10:09:09",
+ "poprawiono": "2024-09-04 16:16:09",
+ "data_wplyniecia": "2023-11-18",
+ "nr": "140/2023",
+ "lp": 140,
+ "rok": 2023,
+ "produkt_lista": "Keytruda, Pembrolizumabum, Koncentrat do sporządzania roztworu do infuzji, 25 mg/ml, 1, fiol. 4 ml, GTIN: 05901549325126",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

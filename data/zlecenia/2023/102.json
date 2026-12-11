@@ -1,0 +1,43 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8191-102-2023-zlc",
+ "pola": {
+  "produkt": "Valcyte, Valganciclovirum, proszek do sporządzania roztworu doustnego 50 mg/ml",
+  "wskazanie": "zakażenie wirusem cytomegalii",
+  "podstawa": "art. 39 ust. 3g ust. ref.",
+  "znak": "PLD.45340.1571.2023.2.KSz; 26.07.2023",
+  "dotyczy": "zbadanie zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "OT.4211.13.2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/102/RPT/OT.4211.13.2023_Valcyte_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "785f5a9110426c096e148227642094f520c6746d36f937372fcf02c6680dad28",
+   "rozmiar": 1179451,
+   "tekst": "teksty/aotmit/2023/102/RPT_785f5a9110.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/102_RPT_785f5a91_OT.4211.13.2023_Valcyte_BIP.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 121/2023 do zlecenia 102/2023./2022 do zlecenia 102/2022",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/102/REK/2023%2010%2027%20BP%20Rekomendacja_nr_121_2023_Valcyte_egz%20do%20podpisu%20RTM.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "6cf7cf3fa997384fa44534f6fbd2c61f5ba5fda2ed4d4cac5309421c481a3883",
+   "rozmiar": 437227,
+   "tekst": "teksty/aotmit/2023/102/REK_6cf7cf3fa9.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/102_REK_6cf7cf3f_2023_2010_2027_20BP_20Rekomendacja_nr_121_2023_Valcyte_egz_20do_20podpisu_20RTM.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-08-08 15:16:20",
+ "poprawiono": "2023-12-14 12:15:25",
+ "data_wplyniecia": "2023-07-26",
+ "nr": "102/2023",
+ "lp": 102,
+ "rok": 2023,
+ "produkt_lista": "Valcyte, Valganciclovirum, proszek do sporządzania roztworu doustnego 50 mg/ml",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

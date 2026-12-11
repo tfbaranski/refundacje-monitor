@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/7957-5-2023-zlc",
+ "pola": {
+  "produkt": "Mytelase, Ambenonii chloridum, tabletki 10 mg, Podmiot odpowiedzialny: Sanofi-Aventis France",
+  "wskazanie": "miastenia ciężka rzekomoporaźna",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.3595.2022.2.AD; 24.01.2023",
+  "dotyczy": "zbadanie zasadności wydawania zgody na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/005/RPT/OT_4211.1.2023_Mytelase_30.03.2023_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "e3a8448663f5fa8b0c37d382651a98f0b5c83d295cc4a00d77a2a2d19a923dc5",
+   "rozmiar": 832304,
+   "tekst": "teksty/aotmit/2023/005/RPT_e3a8448663.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/005_RPT_e3a84486_OT_4211.1.2023_Mytelase_30.03.2023_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 40/2023 do zlecenia 5/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/005/SRP/U_14_97_3042023_s_40_Mytelase_ambenonii%20chloridum_import%20docelowy_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "4fb0715ebc0ca434e761ae5aeaae01dd80488a5f892a7ed6673af5408d836601",
+   "rozmiar": 255890,
+   "tekst": "teksty/aotmit/2023/005/SRP_4fb0715ebc.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/005_SRP_4fb0715e_U_14_97_3042023_s_40_Mytelase_ambenonii_20chloridum_import_20docelowy_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 40/2023 do zlecenia 5/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/005/REK/2023_04_24_BP_Rekomendacja_nr_40_2023%20Mytelase_publikacj_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "09dce352f440ef86b67b3dece76b9624e0f8bc6454d54681c5379efefe2ef390",
+   "rozmiar": 388024,
+   "tekst": "teksty/aotmit/2023/005/REK_09dce352f4.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/005_REK_09dce352_2023_04_24_BP_Rekomendacja_nr_40_2023_20Mytelase_publikacj_BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-02-03 13:11:18",
+ "poprawiono": "2023-04-25 13:06:11",
+ "data_wplyniecia": "2023-01-24",
+ "nr": "5/2023",
+ "lp": 5,
+ "rok": 2023,
+ "produkt_lista": "Mytelase, Ambenonii chloridum, tabletki 10 mg, Podmiot odpowiedzialny: Sanofi-Aventis France",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

@@ -1,0 +1,129 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8025-24-2023-zlc",
+ "pola": {
+  "produkt": "Koselugo, Selumetinibum, Kapsułki twarde, 10 mg, 60, kaps., GTIN: 05000456070058Koselugo, Selumetinibum, Kapsułki twarde, 25 mg, 60, kaps., GTIN: 05000456070065",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2282.2022.25.DŻY; PLR.4500.2283.2022.22.DŻY; 23.03.2023",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej AOTMiT; stanowiska Rady Przejrzystości; rekomendacji Prezesa Agencji",
+  "termin_uwag": "08.06.2023r. BIP – 24/2023 analiza OT.423.1.8.2023 Wniosek o objęcie refundacją produktu leczniczego: Koselugo (selumetynib) w ramach programu lekowego: „Leczenie chorych z nerwiakowłókniakami splotowatymi w przebiegu neurofibromatozy typu 1 (NF1) (ICD-10: Q85.0)” 1. Krzysztof Kornas Pełnomocnik AstraZeneca Pharma Poland Sp. z o.o. Rozdz. 4.1.3.2, str. 54, 55; rozdz. 4.3 str. 69; rozdz. 11, str. 103-104 Uwaga odnosi się do komentarza analityków dot. ograniczeń analizy klinicznej, w szczególności braku uwzględnienia w zestawieniu wyników z badania SPRINT i badania dot. naturalnego przebiegu choroby danych z najdłuższego okresu obserwacji. Podkreślono, iż wyniki dla 5-letniego okresu obserwacji zostały dodatkowo przedstawione w analizie wnioskodawcy. Przywołano również dane z odnalezionej i uwzględnionej dodatkowo przez analityków Agencji w AWA publikacji Gross 2023. Podkreślono także, że wnioskowane wskazanie dot. choroby rzadkiej oraz brak jest alternatywnych metod leczenia, co uzasadnia dostępność jedynie badania jednoramiennego. W pozostałej części uwagi powtórzono informacje z wytycznych klinicznych i refundacyjnych oraz wnioski z analizy klinicznej wnioskodawcy. Uwaga nie wpływa na wnioskowanie."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 24/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/024/AW/24_AW_OT.423.1.8.2023_Koselugo_APD_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "fc1d292d8d3af4c09c27e8b86d83b6af988c49858420a5fc34845aae19d8c328",
+   "rozmiar": 13929240,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/024_AW_fc1d292d_24_AW_OT.423.1.8.2023_Koselugo_APD_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 24/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/024/AW/24_AW_OT.423.1.8.2023_Koselugo_AKL_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "5418d4091fe9dee370ccd1616aab969fb3d8f9f2d677d0722e482cfe703a13e6",
+   "rozmiar": 14943337,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/024_AW_5418d409_24_AW_OT.423.1.8.2023_Koselugo_AKL_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 24/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/024/AW/24_AW_OT.423.1.8.2023_Koselugo_AE_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "03519bc3cad691d6abce31641dc50d01d693c4564658bb7d19d38a9c44d989c3",
+   "rozmiar": 13053921,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/024_AW_03519bc3_24_AW_OT.423.1.8.2023_Koselugo_AE_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 24/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/024/AW/24_AW_OT.423.1.8.2023_Koselugo_BIA_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "a685d391a8561e71e07c1a6f0c53b69eef4bf3ecbe8ff73c4c858c386d50e3f0",
+   "rozmiar": 12743818,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/024_AW_a685d391_24_AW_OT.423.1.8.2023_Koselugo_BIA_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 24/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/024/AW/24_AW_OT.423.1.8.2023_Koselugo_AR_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "5fbbc4a023cfdb0b8b005a12ab5d3c33e12ffd856dad9ad756522d5542f8b2c0",
+   "rozmiar": 2050844,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/024_AW_5fbbc4a0_24_AW_OT.423.1.8.2023_Koselugo_AR_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 24/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/024/AW/24_AW_OT.423.1.8.2023_Koselugo_Uzupelnienia_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "abe29fd00797b0e2bdbcf225a787310b65ca3f18b4d993ed3ac660e5334f621a",
+   "rozmiar": 10923212,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/024_AW_abe29fd0_24_AW_OT.423.1.8.2023_Koselugo_Uzupelnienia_REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 24/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/024/AWA/24_AWA_OT.423.1.8.2023_Koselugo_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "464d24b97f4558e087a73ea8d2f77fcaae693b2a32b33d131657d1da3cd90af4",
+   "rozmiar": 1769198,
+   "tekst": "teksty/aotmit/2023/024/AWA_464d24b97f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/024_AWA_464d24b9_24_AWA_OT.423.1.8.2023_Koselugo_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 24/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/024/UW/24_UW_FORM_OT.423.1.8.2023_Koselugo.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "37b3394e866f9b23bac0784facf4e49aa88ea5a68c3ffb9ea1163dfdd254a5c8",
+   "rozmiar": 39540,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/024_UW_37b3394e_24_UW_FORM_OT.423.1.8.2023_Koselugo.docx"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "24_UW_01_Kornas.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/024/UW/24_UW_01_Kornas.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "00d89d8bc3122704209ec7cd5b81904b7622541f7c26a08d9da69e18f76621b7",
+   "rozmiar": 949215,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/024_UW_00d89d8b_24_UW_01_Kornas.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 62/2023 do zlecenia 24/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/024/SRP/U_23_171_s_62_Koselugo_selumetynib_w%20ref_prop_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "a5124d3fa76e9463f3fb4ae2386156546fae9cd18cebc807020623112ac676ad",
+   "rozmiar": 271374,
+   "tekst": "teksty/aotmit/2023/024/SRP_a5124d3fa7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/024_SRP_a5124d3f_U_23_171_s_62_Koselugo_selumetynib_w_20ref_prop_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 63/2023 do zlecenia 24/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/024/REK/2023%2006%2012%20BP%20Rekomendacja%20nr%2063_2023_Koselugo_egz_do_publikacji_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "48da06034ea0092652dacdd71dbeedb1bc9dfd2e1c1da31990b9841ec599247e",
+   "rozmiar": 445811,
+   "tekst": "teksty/aotmit/2023/024/REK_48da06034e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/024_REK_48da0603_2023_2006_2012_20BP_20Rekomendacja_20nr_2063_2023_Koselugo_egz_do_publikacji_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Lp.",
+  "1."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego: Koselugo (selumetynib) w ramach programu lekowego: „Leczenie chorych z nerwiakowłókniakami splotowatymi w przebiegu neurofibromatozy typu 1 (NF1) (ICD-10: Q85.0)”",
+ "awa_nr": "BIP – 24/2023 analiza OT.423.1.8.2023",
+ "utworzono": "2023-04-04 12:44:59",
+ "poprawiono": "2023-06-13 15:05:26",
+ "data_wplyniecia": "2023-03-23",
+ "nr": "24/2023",
+ "lp": 24,
+ "rok": 2023,
+ "produkt_lista": "Koselugo, Selumetinibum, Kapsułki twarde, 10 mg, 60, kaps., GTIN: 05000456070058Koselugo, Selumetinibum, Kapsułki twarde, 25 mg, 60, kaps., GTIN: 05000456070065",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

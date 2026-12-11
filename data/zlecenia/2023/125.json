@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8244-125-2023-zlc",
+ "pola": {
+  "produkt": "Deltyba, Delamanidum, tabletki powlekane 50 mg,",
+  "wskazanie": "gruźlica płuc wielolekooporna",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.2308.2023.1.KB; 09.10.2023",
+  "dotyczy": "zbadanie zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "OT.4211.24.2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/125/RPT/125%20OT.4211.24.2023_Deltyba%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "7299b5e73f465dead9cc018144b1512de6d4d8d41a2cd2f502eb0b3b0a8ded8c",
+   "rozmiar": 692217,
+   "tekst": "teksty/aotmit/2023/125/RPT_7299b5e73f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/125_RPT_7299b5e7_125_20OT.4211.24.2023_Deltyba_20BIP.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 133/2023 do zlecenia 125/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/125/SRP/U_401_46_320_20112023_s_133_Deltyba_import.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "0fa17deb7a56a07ea7d8c3cee95dc79573021839bf6bfd6e27cde5853f51ca3e",
+   "rozmiar": 260423,
+   "tekst": "teksty/aotmit/2023/125/SRP_0fa17deb7a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/125_SRP_0fa17deb_U_401_46_320_20112023_s_133_Deltyba_import.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 134/2023 do zlecenia 125/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/125/REK/2023%2012%2012%20BP%20RP%20nr%20134_2023%20Deltyba%20do%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "5d26f91ba9c375f96621b51315bc0d90f262da39cbd3522e40814d9e0253cefb",
+   "rozmiar": 393874,
+   "tekst": "teksty/aotmit/2023/125/REK_5d26f91ba9.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/125_REK_5d26f91b_2023_2012_2012_20BP_20RP_20nr_20134_2023_20Deltyba_20do_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-10-31 11:45:50",
+ "poprawiono": "2024-01-16 16:18:18",
+ "data_wplyniecia": "2023-10-09",
+ "nr": "125/2023",
+ "lp": 125,
+ "rok": 2023,
+ "produkt_lista": "Deltyba, Delamanidum, tabletki powlekane 50 mg,",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

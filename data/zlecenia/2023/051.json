@@ -1,0 +1,104 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8083-51-2023-zlc",
+ "pola": {
+  "produkt": "Ocena zasadności włączenia Hemlibry do modułu PPZ „Narodowy Program Leczenia Chorych na Hemofilię i Pokrewne Skazy Krwotoczne na lata 2024 - 2028”, we wskazaniu do stosowania w rutynowej profilaktyce epizodów krwawienia u pacjentów z ciężką hemofilią A bez inhibitora czynnika VIII wraz z wskazaniem kryteriów włączenia (w przypadku zasadności włączenia)",
+  "wskazanie": "hemofilia i pokrewne sakazy krwotoczne",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "DLT.405.1.2023.NK; 09.01.2023",
+  "dotyczy": "Wydania opinii w sprawie włączenia Hemlibry do modułu PPZ „Narodowy Program Leczenia Chorych na Hemofilię i Pokrewne Skazy Krwotoczne na lata 2024 - 2028”, we wskazaniu do stosowania w rutynowej profilaktyce epizodów krwawienia u pacjentów z ciężką hemofilią A bez inhibitora czynnika VIII wraz z wskazaniem kryteriów włączenia (w przypadku zasadności włączenia)",
+  "termin_uwag": "09.06.2023 r.r.",
+  "RPT": "OT.422.0.1.2023a Ocena zasadności włączenia produktu leczniczego Hemlibra (emicizumab) do modułu programu polityki zdrowotnej „Narodowy Program Leczenia Chorych na Hemofilię i Pokrewne Skazy Krwotoczne na lata 2024-2028” we wskazaniu: w profilaktyce krwawień u chorych na ciężką hemofilię A bez inhibitorów czynnika VIII. 1. dr hab. n med. Andrzej Mital Brak uwag do raportu AOTMiT. Przedstawiono opinię nt. skuteczności i bezpieczeństwa produktu leczniczego Hemlibra (emicizumab). 2. lek. Julia Radoń-Proskura Wskazano na możliwość wystąpienia zakrzepicy żylnej związanej z cewnikiem oraz sepsy odcewnikowej u pacjentów, u których założono port naczyniowy. Biorąc po uwagę powyższe, a także obawy opiekunów dzieci, zaproponowano uściślenie kryteriów włączenia do leczenia emicizumabem."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 51/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/051/AW/51_AW_OT.422.0.1.2023a_skrocony_raport_HTA_Hemlibra.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "91b11642a2a09a8dbe07d8f6c55006d96433690ee24dcc6e35488436b4ad46e7",
+   "rozmiar": 1910987,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/051_AW_91b11642_51_AW_OT.422.0.1.2023a_skrocony_raport_HTA_Hemlibra.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 51/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/051/AW/51_AW_OT.422.0.1.2023a_uzupelnienie_raportu_Hemlibra.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "fcdd9e3b35c559b3b5268e45fbff5ef53ffe40ed88a6ef3e5840e975e0711ddd",
+   "rozmiar": 2438750,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/051_AW_fcdd9e3b_51_AW_OT.422.0.1.2023a_uzupelnienie_raportu_Hemlibra.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 51/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/051/UW/51_RPT_FORM_OT.422.0.1.2023a_Hemlibra.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "8ed6cae5f05a430ad3b08b81959f3f8739bdb6c5132b0d2d058fb99b5d90aa89",
+   "rozmiar": 39020,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/051_UW_8ed6cae5_51_RPT_FORM_OT.422.0.1.2023a_Hemlibra.docx"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "RPT do zlecenia 51/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/051/RPT/51_RPT_OT.422.0.1.2023a_Hemlibra_02.06.2023_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "10b9f5150e8013a6c8b2b81a3db7b42e488911b9e45102306488863467ea631d",
+   "rozmiar": 2350116,
+   "tekst": "teksty/aotmit/2023/051/RPT_10b9f5150e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/051_RPT_10b9f515_51_RPT_OT.422.0.1.2023a_Hemlibra_02.06.2023_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "051_UW_01_A.Mital.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/051/UW/051_UW_01_A.Mital.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "5de6cd16d517473de0732e7e69a5e7874fcc00bee11477a7c8c5d4e12da9cc5d",
+   "rozmiar": 2375700,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/051_UW_5de6cd16_051_UW_01_A.Mital.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "051_UW_02_J.Radon-Proskura.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/051/UW/051_UW_02_J.Radon-Proskura.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "00d434013afea6c48244412aeeb480719b0f033d6405d3e68d51e149c2b67faf",
+   "rozmiar": 317456,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/051_UW_00d43401_051_UW_02_J.Radon-Proskura.pdf"
+  },
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 108/2023 do zlecenia 51/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/051/ORP/U_23_169_o_108_Hemlibra_emicizumab_31s_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "677603b7ca72c47a02649d868bf88aa551f396e12b90a352ae11013dc20595d1",
+   "rozmiar": 377271,
+   "tekst": "teksty/aotmit/2023/051/ORP_677603b7ca.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/051_ORP_677603b7_U_23_169_o_108_Hemlibra_emicizumab_31s_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Opinia BP.422.34.2023.MZ/2023 do zlecenia 51/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/051/REK/2023%2006%2030%20Opinia%20BP.422.34.2023.MZ%20Hemlibra_wniosek_inf_publ_4552_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "703d67344144689caf47a8efbd094f5854fe5ef18443ecfabbc9d8479bcd3388",
+   "rozmiar": 242657,
+   "tekst": "teksty/aotmit/2023/051/REK_703d673441.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/051_REK_703d6734_2023_2006_2030_20Opinia_20BP.422.34.2023.MZ_20Hemlibra_wniosek_inf_publ_4552_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Lp.",
+  "1.",
+  "2."
+ ],
+ "awa_tytul": "Ocena zasadności włączenia produktu leczniczego Hemlibra (emicizumab) do modułu programu polityki zdrowotnej „Narodowy Program Leczenia Chorych na Hemofilię i Pokrewne Skazy Krwotoczne na lata 2024-2028” we wskazaniu: w profilaktyce krwawień u chorych na ciężką hemofilię A bez inhibitorów czynnika VIII.",
+ "awa_nr": "OT.422.0.1.2023a",
+ "utworzono": "2023-06-02 12:52:18",
+ "poprawiono": "2023-07-17 15:12:56",
+ "data_wplyniecia": "2023-01-09",
+ "nr": "51/2023",
+ "lp": 51,
+ "rok": 2023,
+ "produkt_lista": "Ocena zasadności włączenia Hemlibry do modułu PPZ „Narodowy Program Leczenia Chorych na Hemofilię i Pokrewne Skazy Krwotoczne na lata 2024 - 2028”, we wskazaniu do stosowania w rutynowej profilaktyce epizodów krwawienia u pacjentów z ciężką hemofilią A bez inhibitora czynnika VIII wraz z wskazaniem kryteriów włączenia (w przypadku zasadności włączenia)",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

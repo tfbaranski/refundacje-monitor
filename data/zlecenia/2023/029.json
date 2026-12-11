@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8037-29-2023-zlc",
+ "pola": {
+  "produkt": "Calcort, deflazakort ,tabletki 6 mg",
+  "wskazanie": "zespół nerczycowy.",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.3408.2022.5.AB; 03.04.2023",
+  "dotyczy": "zbadanie zasadności wydawania zgody na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 74/2023 do zlecenia 29/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/029/SRP/U_26_190_03072023_s_74_Calcort_deflazakort_import%20docelowy_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "dee3cb6c4617e77b1d04d6e7ab515bc947780839405507a1cad7e8f3528e82e3",
+   "rozmiar": 255055,
+   "tekst": "teksty/aotmit/2023/029/SRP_dee3cb6c46.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/029_SRP_dee3cb6c_U_26_190_03072023_s_74_Calcort_deflazakort_import_20docelowy_zacz.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "OT.4211.7.2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/029/RPT/OT.4211.7.2023_Calcort_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "93ab1ddd2ce0fa8be8cc59bdcd6a13b5fc805cffd7055fbac450ff4d75c05051",
+   "rozmiar": 628826,
+   "tekst": "teksty/aotmit/2023/029/RPT_93ab1ddd2c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/029_RPT_93ab1ddd_OT.4211.7.2023_Calcort_BIP.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 75/2023 do zlecenia 29/2023/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/029/REK/RP_nr_75_2023_Calcort_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "91f08b6ed35a4010731a7ced2d2d6f54bff2079b8e6e0acf1904658522563bbc",
+   "rozmiar": 359607,
+   "tekst": "teksty/aotmit/2023/029/REK_91f08b6ed3.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/029_REK_91f08b6e_RP_nr_75_2023_Calcort_BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-04-06 15:38:10",
+ "poprawiono": "2023-11-30 19:07:04",
+ "data_wplyniecia": "2023-04-03",
+ "nr": "29/2023",
+ "lp": 29,
+ "rok": 2023,
+ "produkt_lista": "Calcort, deflazakort ,tabletki 6 mg",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

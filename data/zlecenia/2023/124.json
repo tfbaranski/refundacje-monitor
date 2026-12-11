@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8240-124-2023-zlc",
+ "pola": {
+  "produkt": "Afrezza, insulin human, proszek do inhalacji",
+  "wskazanie": "cukrzyca insulinozależna u pacjentów z lipodystrofią",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.2288.2023.1.AB; 04.10.2023",
+  "dotyczy": "zbadanie zasadności wydawania zgody na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Plik raportu",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/124/RPT/124_RPT_OT.4211.23.2023_Afrezza_23112023_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "60e3e4aa882ef0a62aefa61e903b0aefe0c5e74560fa88c7dfba8a9b5b8758a6",
+   "rozmiar": 886046,
+   "tekst": "teksty/aotmit/2023/124/RPT_60e3e4aa88.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/124_RPT_60e3e4aa_124_RPT_OT.4211.23.2023_Afrezza_23112023_BIP.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 137/2023 do zlecenia 124/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/124/SRP/U_401_47_329_27112023_s_137_Afrezza_import_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "86341e113c8d73c339732b0b69997f5cf4a217698f578c1ac2a6f39baccbf3be",
+   "rozmiar": 269670,
+   "tekst": "teksty/aotmit/2023/124/SRP_86341e113c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/124_SRP_86341e11_U_401_47_329_27112023_s_137_Afrezza_import_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 138/2023 do zlecenia 124/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/124/REK/RP%20nr%20138_2023%20Afrezza%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "6ece52cce22227c969100528aa714d72bb3ffa2040da609144744d786eff679a",
+   "rozmiar": 405444,
+   "tekst": "teksty/aotmit/2023/124/REK_6ece52cce2.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/124_REK_6ece52cc_RP_20nr_20138_2023_20Afrezza_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-10-27 22:07:00",
+ "poprawiono": "2024-01-15 18:16:25",
+ "data_wplyniecia": "2023-10-04",
+ "nr": "124/2023",
+ "lp": 124,
+ "rok": 2023,
+ "produkt_lista": "Afrezza, insulin human, proszek do inhalacji",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

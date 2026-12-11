@@ -1,0 +1,33 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8143-76-2023-zlc",
+ "pola": {
+  "produkt": "Przygotowanie we współpracy z przedstawicielami ekspertów i Narodowego Funduszu Zdrowia, założeń projektu rozporządzenia wraz z OSR sprawie programu pilotażowego w zakresie oceny postępowania terapeutycznego i klinicznych kryteriów kwalifikacji do przezskórnej krioablacji i termoablacji we wskazaniach określonych w przekazanych rekomendacjach Prezesa Agencji.",
+  "wskazanie": "guzy złośliwe kości, guzy nowotworowe klatki piersiowej, guzy nowotworowe nadnerczy, guzy złośliwe płuca",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "MMI.7802.1.2023.MMIL; 12.01.2023",
+  "dotyczy": "Przygotowanie projektu rozporządzenia oraz oceny skutków regulacji w sprawie programu pilotażowego w zakresie oceny postepowania terapeutycznego i klinicznych kryteriów kwalifikacji do przezskórnej krioablacji i termoablacji."
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/076/RPT/WS.422.3.2023.ZZK%20WS%20Raport%20Projekt%20pilotazu%20termoablacja%20krioablacja_zakreslenia_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "558359d41379054df4df98cbab222a2ebed45e5b586132a176bf3628a122e685",
+   "rozmiar": 1717024,
+   "tekst": "teksty/aotmit/2023/076/RPT_558359d413.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/076_RPT_558359d4_WS.422.3.2023.ZZK_20WS_20Raport_20Projekt_20pilotazu_20termoablacja_20krioablacja_zakreslenia_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-08-01 13:12:07",
+ "poprawiono": "2024-09-04 16:08:09",
+ "data_wplyniecia": "2023-01-12",
+ "nr": "76/2023",
+ "lp": 76,
+ "rok": 2023,
+ "produkt_lista": "Przygotowanie we współpracy z przedstawicielami ekspertów i Narodowego Funduszu Zdrowia, założeń projektu rozporządzenia wraz z OSR sprawie programu pilotażowego w zakresie oceny postępowania terapeutycznego i klinicznych kryteriów kwalifikacji do przezskórnej krioablacji i termoablacji we wskazaniach określonych w przekazanych rekomendacjach Prezesa Agencji.",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

@@ -1,0 +1,700 @@
+Warszawa, 30.06.2023 r. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Ocena efektywności klinicznej testu FIT 
+oraz propozycja modelu jego wdrożenia  
+do systemu badań przesiewowych 
+ 
+ 
+ 
+ 
+Raport analityczny (art. 31n pkt. 5 Ustawy)  
+Raport nr: OT.422.0.7.2023 / 
+WS.422.19.2023 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+Ocena efektywności klinicznej testu FIT oraz propozycja modelu jego wdrożenia  
+do systemu badań przesiewowych 
+OT.422.0.7.2023 
+WS.422.19.2023 
+ 
+ 
+  2/161 
+Zastosowane skróty: 
+µg/g mikrogram/gram 
+AAFP ang. American Academy of Family Physicians 
+ACG ang. American College of Gastroenterology 
+ACP ang. American College of Physicians 
+ACPGBI ang. Association of Coloproctology of Great Britain & Ireland 
+ACS ang. American Cancer Society 
+ADR wskaźnik wykrywalności gruczolaków ang. adenoma detection rates 
+AOS Ambulatoryjna Opieka Specjalistyczna 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+ASCO ang. American Society of Clinical Oncology 
+ASGE ang. American Society for Gastrointestinal Endoscopy 
+BCG ang. British Columbia Guidelines 
+CCA ang. Cancer Council Australia 
+CEA antygen rakowo-płodowy 
+CeZ Centrum e-Zdrowia 
+CI przedział ufności, ang. confidence interval 
+CIR wskaźniki intubacji kątnicy ang. cecal intubation rates 
+COX-2 cyklooksygenaza 2 
+CRC Rak jelita grubego ang. colorectal cancer 
+CT kolonografia za pomocą tomografii komputerowej, ang. computer tomography 
+CTFPHC ang. Canadian Task Force on Preventive Health Care 
+DiLO Karta Diagnostyki i Leczenia Onkologicznego 
+DRE badanie fizykalne z cyfrowym badaniem per rectum, ang. digital rectal examination 
+Dz. U.  Dziennik Ustaw 
+EBR Rekomendacja oparta o dowody, ang. Evidence-based recommendation 
+EDM elektroniczna dokumentacja medyczna 
+FAP zespół polipowatości rodzinnej gruczolakowatej 
+FIT badanie kału metodą immuno-chemiczną ang. fecal immunochemical test 
+FOBT badanie kału na obecność krwi utajonej, ang. fecal occult blood test 
+FS sigmoidoskopia, ang. Flexible Sigmoidoscopy 
+g gramów 
+GGPO ang. German Guideline Program in Oncology 
+GRADE ang. The Grading of Recommendations Assessment, Development and Evaluation 
+HR  współczynnik ryzyka, ang. hazard ratio 
+HSgFOBT gwajakowy test wysokiej czułości na krew utajoną w kale, ang. High Sensitivity guaiac Fecal Occult Blood Test 
+ICD-10 Międzynarodowa Klasyfikacja Chorób ICD-10 
+ICER inkrementalny współczynnik efektywności kosztowej, ang. incremental cost-effectiveness ratio 
+kg/m2 kilogram na metr kwadratowy 
+mg/g miligram na gram 
+MR Rezonans magnetyczny 
+MSI-L niestabilność mikrosatelitarną niskiego stopnia, ang. low microsatellite instability 
+MSS stabilność mikrosatelitarną, ang. microsatellite stability 
+MUTYH Zespół polipowatości, ang. MUTYH-associated polyposis 
+MZ Ministerstwo Zdrowia 
+NCCN ang. National Comprehensive Cancer Network 
+Ocena efektywności klinicznej testu FIT oraz propozycja modelu jego wdrożenia  
+do systemu badań przesiewowych 
+OT.422.0.7.2023 
+WS.422.19.2023 
+ 
+ 
+  3/161 
+NFZ Narodowy Fundusz Zdrowia 
+NIH ang. National Cancer Institute 
+NIK Najwyższa Izba Kontroli 
+NLR negatywny współczynnik wiarygodności 
+NSO Narodowa Strategia Onkologiczna 
+OR iIoraz szans ang. odds ratio 
+PBP Program Badań Przesiewowych Raka Jelita Grubego 
+PET pozytronowa tomografia emisyjna 
+PKB Produkt Krajowy Brutto 
+PLR pozytywny współczynnik wiarygodności 
+POZ Podstawowa Opieka Zdrowotna 
+PP Zalecenie dobrej praktyki, ang. Practice point 
+PPV Wartość predykcyjna dodatnia, ang. positive predictive value 
+PPZ Program Polityki Zdrowotnej 
+PZ Program Zdrowotny 
+QALY Długość życia skorygowana o jakość, ang. quality-adjusted life year 
+RCT randomizowane kontrolowane badania kliniczne ang. randomized controlled trial 
+RD ang. risk difference 
+RJG Rak Jelita Grubego 
+RR ryzyko względne ang. relative risk 
+RTG zdjęcie rentgenowskie 
+SEPT9 testy oparte na surowicy 
+SIMP System Informatyczny Monitorowania Profilaktyki 
+SSP polipami gruczolakowatymi, siedzącymi zmianami ząbkowanymi, ang. sessile serrated polyp) 
+TC kolonoskopia całkowita, ang. Total Colonoscopy 
+TK Tomografia komputerowa 
+UK NSC ang. United Kingdom National Screening Committee 
+USA Stany Zjednoczone 
+USG ultrasonografia 
+USMSTF ang. U.S. Multi-Society Task Force on Colorectal Cancer 
+USPSTF ang. U.S Preventive Services Task Force 
+WHO Światowa Organizacja Zdrowia, ang. World Health Organization 
+WT czas wycofania, ang. withdrawal time 
+WZJG Wrzodziejące zapalenie jelita grubego 
+ZM Zdarzenia medyczne 
+ 
+Ocena efektywności klinicznej testu FIT oraz propozycja modelu jego wdrożenia  
+do systemu badań przesiewowych 
+OT.422.0.7.2023 
+WS.422.19.2023 
+ 
+ 
+  4/161 
+Spis treści 
+1. Przedmiot i historia zlecenia ....................................................................................................................... 5 
+2. Streszczenie i kluczowe wnioski ................................................................................................................ 6 
+3. Wnioski z pilotażu PICCOLINO (1,2,3) .................................................................................................... 15 
+4. Aktualne postępowanie w profilaktyce raka jelita grubego – wskazanie dostępnych technologii 
+medycznych i stan ich finansowania ........................................................................................................ 18 
+4.1. Realizacja testów FIT w ramach badań profilaktycznych i stan finansowania  ze środków 
+publicznych w Polsce ..................................................................................................................... 18 
+4.2. Postępowanie w profilaktyce raka jelita grubego i stan finansowania ze środków publicznych w 
+innych krajach ................................................................................................................................ 28 
+5. Rekomendacje kliniczne i finansowe – opis odnalezionych rekomendacji w ocenianym wskazaniu ...... 47 
+6. Analiza kliniczna ....................................................................................................................................... 85 
+6.1. Metodologia wyszukiwania dowodów naukowych ......................................................................... 85 
+6.2. Wyniki analizy skuteczności i bezpieczeństwa .............................................................................. 86 
+6.2.1. Charakterystyka i wyniki badań włączonych do analizy skuteczności ................................ 86 
+6.2.2. Charakterystyka i wyniki badań włączonych do analizy bezpieczeństwa ......................... 126 
+6.2.3. Przegląd analiz ekonomicznych ........................................................................................ 133 
+6.3. Ograniczenia analizy klinicznej .................................................................................................... 135 
+7. Potencjalne modele wdrożenia testu FIT do systemu badań przesiewowych – korzyści i ryzyka ........ 136 
+7.1. Założenia podstawowe ................................................................................................................ 136 
+7.2. Model polegający na realizacji testu FIT w ramach programu profilaktycznego na poziomie 
+podstawowej opieki zdrowotnej ................................................................................................... 136 
+7.3. Model polegający na zmianie funkcjonującego programu zdrowotnego „Program badań 
+przesiewowych raka jelita grubego” ............................................................................................ 138 
+7.4. Model polegający na utworzeniu nowego Programu Polityki Zdrowotnej (PPZ) ......................... 140 
+8. Podsumowanie propozycji rozwiązań związanych z wdrożeniem testu FIT do badań profilaktycznych 141 
+8.1. Główne argumenty i wnioski przemawiające za wdrożeniem testu FIT w ramach programu 
+profilaktycznego na poziomie podstawowej opieki zdrowotnej ................................................... 141 
+8.2. Ograniczenia organizacyjne, informatyczne i systemowe ........................................................... 142 
+8.3. Symulacja liczbowa i kosztowa badań przesiewowych ............................................................... 148 
+9. Piśmiennictwo ......................................................................................................................................... 151 
+10. Załączniki ................................................................................................................................................ 155 
+11. Spis tabel i rycin ..................................................................................................................................... 160 
+ 
+ 
+ 
+ 
+Ocena efektywności klinicznej testu FIT oraz propozycja modelu jego wdrożenia  
+do systemu badań przesiewowych 
+OT.422.0.7.2023 
+WS.422.19.2023 
+ 
+ 
+  5/161 
+1. Przedmiot i historia zlecenia 
+Podjęcie prac na przedmiotowym opracowaniem analitycznym wynika ze zlecenia Ministra Zdrowia z dnia 
+12.02.2023 r., znak DLG.761.4.2022.AT (data wpływu do AOTMiT 01.03.2023 r.), przekazanego w trybie 
+art. 31n pkt 5 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków 
+publicznych (Dz.U. 2022 poz. 2561 z późn. zm.), dotyczącego „wypracowania modelu wdrożenia do systemu 
+ochrony zdrowia przy ustaleniu i uwzględnieniu ścieżki kompleksowej – testu FIT w powiązaniu 
+z profilaktyczną kolonoskopią przy jednoczesnym wskazaniu ograniczeń organizacyjnych, informatycznych, 
+systemowych”. 
+Do zlecenia dołączonych zostało szereg załączników z dotychczasową korespondencją prowadzoną 
+w Ministerstwie Zdrowia. Przesłano także założenia reformy systemu badań przesiewowych z września 
+2021 r. pn. „PROgram Badań Przesiewowych Raka Jelita Grubego (PBP) z użyciem testu FIT (PRO-FIT) 
+i kolonoskopii dla osób z dodatnimi wywiadami rodzinnymi raka jelita grubego (PBP FH+)” przygotowane przez 
+przedstawicieli Narodowego Instytutu Onkologii–Państwowego Instytutu Badawczego im. Marii Skłodowskiej-
+Curie w Warszawie. 
+Przedmiotem niniejszego opracowana jest przedstawienie propozycji wdrożenia do systemu ochrony zdrowia 
+testu FIT w powiązaniu z profilaktyczną kolonoskopią, w tym w oparciu o analizę założeń reformy systemu 
+badań przesiewowych przygotowanych przez przedstawicieli Narodowego Instytutu Onkologii–Państwowego 
+Instytutu Badawczego im. Marii Skłodowskiej-Curie w Warszawie.  
+Dodatkowo, w związku z funkcjonowaniem programu zdrowotnego „Program badań przesiewowych raka jelita 
+grubego”, w ramach którego wykonuje się badanie przesiewowe polegające na realizacji pełnej kolonoskopii, 
+celem proponowanych rozwiązań, jest przedstawienie założeń połączenia systemowego profilaktycznej 
+kolonoskopii z realizacją testu FIT oraz wskazaniu ograniczeń organizacyjnych, informatycznych, 
+systemowych. 
+ 
+Ocena efektywności klinicznej testu FIT oraz propozycja modelu jego wdrożenia  
+do systemu badań przesiewowych 
+OT.422.0.7.2023 
+WS.422.19.2023 
+ 
+ 
+  6/161 
+2. Streszczenie i kluczowe wnioski 
+Aktualne postępowanie w zakresie profilaktyki raka jelita grubego 
+Obecnie w ramach świadczeń gwarantowanych z zakresu programów zdrowotnych funkcjonuje „Programu 
+badań przesiewowych raka jelita grubego”, który przewiduje możliwość wykonania badania polegającego 
+na realizacji pełnej kolonoskopii z uwidocznieniem dna kątnicy i proksymalnego fałdu zastawki Bauhina u osób 
+w wieku 50-65 lat oraz dodatkowo u osób w wieku 40-49 lat, które posiadają krewnego pierwszego stopnia, 
+u którego rozpoznano nowotwór jelita grubego. Kryteriami wykluczenia stanowi kolonoskopia wykonana 
+w okresie ostatniej 10 lat oraz objawy kliniczne sugerujące nowotwór jelita grubego. 
+Dodatkowo, na poziomie podstawowej opieki zdrowotnej w ramach programu pilotażowego „Profilaktyka 
+40PLUS” - w zakresie profilaktyki raka jelita grubego pacjent ma możliwość wykonania badania kału 
+w kierunku obecności krwi utajonej testem FIT, jeżeli występują czynniki ryzyka.  
+Poza ww. badaniami profilaktycznymi, na poziomie POZ, AOS i leczenia szpitalnego w ramach prowadzonej 
+diagnostyki raka jelita grubego, realizowane są świadczenia obejmujące m.in. badanie kału na krew utajoną 
+(metodą immunochemiczną), kolonoskopię diagnostyczną, diagnostykę obrazową: TK, RM, PET i in. 
+Rekomendacje kliniczne 
+W ramach wyszukiwania rekomendacji klinicznych odnaleziono 17 dokumentów odnoszących się 
+do profilaktyki raka jelita grubego z zastosowaniem FIT. Autorzy odnalezionych rekomendacji są zgodni, 
+że głównym sposobem zapobiegania skutkom raka jelita grubego jest prowadzenie badań przesiewowych 
+nacelowanych na wczesne wykrycie tego problemu zdrowotnego. Metodą przesiewową uznawaną za złoty 
+standard diagnostyki RJG jest kolonoskopia (ACG 2021, NCCN 2021, ACS 2020, GGPO 2019, ASGE 2017, 
+USMSTF 2017a). W niektórych wytycznych kolonoskopię uznaje się za badanie potwierdzające diagnozę RJG 
+w przypadku uzyskania pozytywnego wyniku badań przesiewowych z zastosowaniem badań 
+immunochemicznych kału lub testu na krew utajoną w kale (BCG 2022, NCCN 2021, ASCO 2019, USMSTF 
+2017b). Niektóre rekomendacje zaznaczając ryzyko szkód związanych z badaniami kolonoskopowymi 
+wskazują badania FIT i FOBT jako preferowane badania przesiewowe w populacji osób bezobjawowych (BCG 
+2022, ASCO 2019, CCA 2018a, CCA 2018b, UK NSC 2018, USMSTF 2017b, CTFPHC 2016). 
+Działania polegające na prowadzeniu badań przesiewowych w kierunku RJG powinny w głównej mierze 
+skupiać się na osobach starszych. Docelowa grupa, w której należy realizować skrining, zależna jest 
+od występujących czynników ryzyka. Wiele odnalezionych wytycznych rekomenduje prowadzenie 
+badań przesiewowych u osób w wieku 50-75 (AAFP 2021, ACG 2021, USPSTF 2021, ACP 2019, ASCO 2019) 
+lub w 50-74 lat (BCG 2022, CCA 2018A, CCA 2018b, UK NSC 2018). Część rekomendacji wskazuje jedynie 
+dolną granicę wieku populacji docelowej przesiewu jako 50 rok życia (GGPO 2019, ASGE 2017, USMSTF 
+2017a, CTFPHC 2016). Trzy towarzystwa naukowe dopuszczają rozpoczęcie skriningu u osób średniego 
+ryzyka w wieku 45-49 lat (ACG 2021, USPSTF 2021, ACS 2020). NCCN 2021 zaleca by badania przesiewowe 
+w kierunku raka jelita grubego, w grupie osób średniego ryzyka, były prowadzone regularnie od 45 r.ż. ACS 
+2020 wskazuje, że osoby o zwiększonym lub wysokim ryzyku zachorowania na raka jelita grubego mogą 
+wymagać rozpoczęcia badań przesiewowych przed 45 r.ż. W przypadku osób w wieku 76-85 lat, zgodnie 
+z odnalezionymi rekomendacjami, decyzja o przeprowadzeniu badań przesiewowych powinna być 
+zindywidualizowana i obejmować omówienie ryzyka oraz korzyści płynących z przesiewu przy jednoczesnym 
+uwzględnieniu stanu zdrowia pacjenta, obecnych chorób współistniejących oraz przewidywanej długości życia 
+(BCG 2022, AAFP 2021, ACG 2021, NCCN 2021, USPSTF 2021, ACS 2020). 
+Część rekomendacji wskazuje na potrzebę przedstawienia pacjentowi wszystkich dostępnych metod 
+przesiewowych, omówienie bilansu szkód i korzyści związanych z badaniami oraz poinformowanie o objawach 
+RJG (NCCN 2021, CCA 2018b). Rekomendacje wskazują również na potrzebę realizacji działań mających 
+na celu zwiększenie uczestnictwa w programach przesiewowych. Do działań tych należą m.in.: nawigowanie 
+pacjenta oraz mailowe, listowne i telefoniczne przypomnienia o badaniu (ACG 2021, CCA 2018b)..  
+Analiza kliniczna 
+Celem analizy klinicznej była identyfikacja oraz ocena skuteczności i bezpieczeństwa interwencji 
+profilaktycznych nakierowanych na raka jelita grubego z zastosowaniem badania immunochemicznego kału 
+(ang. fecal immunochemical test, FIT). 
+Ocena efektywności klinicznej testu FIT oraz propozycja modelu jego wdrożenia  
+do systemu badań przesiewowych 
+OT.422.0.7.2023 
+WS.422.19.2023 
+ 
+ 
+  7/161 
+Na potrzeby przygotowania analizy przeprowadzono również wyszukiwanie systematyczne badań, którego 
+celem była identyfikacja oraz ocena skuteczności i bezpieczeństwa interwencji profilaktycznych 
+nakierowanych na raka jelita grubego z zastosowaniem FIT. 
+W ramach metaanaliz: Meklin 2020, Stonestreet 2019 oraz Katsoula 2017 określono precyzję diagnostyczną 
+FIT w wykrywaniu RJG, wykazując czułość i swoistość na poziomie odpowiednio: 
+• 0.86 [95%Cl: (0.78; 0.93)] oraz 0.85 [95%Cl: (0.81; 0.88)] (Meklin 2020), 
+• 0.69 [95%CI: (0.54; 0.81)] oraz 0.94 [95%CI: (0.94; 0.95)] (Stonestreet 2019), 
+• 0.93 [95%CI: (0.53; 0.99)] oraz 0.91 [95%CI: (0.59; 0.99)] (Katsoula 2017). 
+W metaanalizie Lin 2021 określono precyzję diagnostyczną FIT zależnie od użytego rodzaju testu w ramach 
+przesiewu prowadzonego w populacji bezobjawowych osób w wieku ≥40 lat, obciążonych ogólnym ryzykiem 
+zachorowania na RJG. Czułość testu OC-Sensor w zakresie wykrycia RJG wynosi 0.74 [95%CI: (0.64; 0.83)], 
+a swoistość 0.94 [95%CI: (0.93; 0.96)]. Natomiast precyzja testu OC-Light wyniosła 0.81 [95%CI: (0.70; 0.91)] 
+– czułość oraz 0.93 [95%CI: (0.91; 0.96)] – swoistość (Lin 2021).  
+W ramach metaanalizy Niedermaier 2020 określono precyzję FIT wśród osób, u których wcześniej 
+przeprowadzono kolonoskopię. Omawiana publikacja przedstawia wyniki czułości oraz swoistości badań FIT 
+zależnie od badanej populacji oraz stadium RJG określonego w ramach kolonoskopii diagnostycznej. Zgodnie 
+z wynikami metaanalizy ogólna czułość omawianego testu w wykryciu poszczególnych stadiów 
+zaawansowania RJG wynosi 0.73 [95%Cl: (0.65; 0.79)] (stadium I/A), 0.80 [95%Cl: (0.74; 0.84)] (stadium II/B), 
+0.82 [95%Cl: (0.77; 0.87)] (stadium III/C), 0.79 [95%Cl: (0.70; 0.86)] (stadium IV/D). Swoistość badania 
+na podstawie wszystkich pacjentów, u których wykonano kolonoskopię wyliczono na 0.89 [95%Cl: (0.85; 0.92)] 
+(Niedermaier 2020). 
+W metaanalizie Imperiale 2019 określono precyzję diagnostyczną FIT w wykrywaniu RJG dla różnych wartości 
+progu diagnostycznego. Wykazano, że przy progu diagnostycznym <10 µg/g czułość wynosi 0.78 [95%CI: 
+(0.63; 0.88)] a swoistość 0.90 [95%CI: (0.81; 0.95)]. Przy progu diagnostycznym 10 µg/g określono czułość 
+na poziomie 0.91 [95%CI: (0.84; 0.95)] oraz swoistość wynoszącą 0.90 [95%CI: (0.86; 0.93)]. Próg 
+diagnostyczny >10-<20 µg/g wykazał czułość 0.82 [95%CI: (0.63; 0.92)] oraz swoistość 0.93 [95%CI: (0.91; 
+0.95)]. Z kolei przy progu diagnostycznym 20 µg/g określono czułość na poziomie 0.75 [95%CI: (0.61; 0.86)], 
+a swoistość 0.95 [95%CI: 0.92; 0.96)]. Przy progu diagnostycznym >20 µg/g wykazano czułość wynoszącą 
+0.71 [95%CI: 0.56; 0.83)] oraz swoistość na poziomie 0.95 [95%CI: (0.94; 0.96)] (Imperiale 2019). 
+W publikacji Zhong 2020 porównano zgłaszalność oraz wykrywalność FIT i kolonoskopii w populacji średniego 
+ryzyka. Wykazano, że poziom uczestnictwa w badaniu przesiewowym wykorzystującym FIT było istotnie 
+statystycznie wyższe w porównaniu do badania przesiewowego z wykorzystaniem kolonoskopii RR=1.73 
+[95%CI: (1.29; 2.34)].  
+W wyszukiwaniu systematycznym przeprowadzonym w ramach publikacji Lin 2021, autorzy zidentyfikowali 
+również jedno badanie kohortowe oceniające wpływ wykonania przesiewowego FIT na ryzyko zgonu z powodu 
+RJG. Zgodnie z jej wynikami, powyższa interwencja w sześcioletnim okresie obserwacji, w porównaniu 
+z brakiem badań przesiewowych istotnie statystycznie obniża wspomniane ryzyko o 10% – RR=0.90 [95%Cl: 
+(0,84; 0,95)] (Lin 2021). Z kolei na podstawie metaanalizy Zhang 2017 wykazano, że przesiew 
+z wykorzystaniem testu FIT determinuje istotne statystycznie zmniejszenie ryzyka zgonu z powodu RJG o 59% 
+(RR=0.41 [95%CI: (0.29; 0.59)]) (Zhang 2017). 
+W przeglądzie systematycznym Issaka 2019 określono skuteczność interwencji mających na celu poprawę 
+zgłaszalności na badanie FIT. Mediana różnicy zgłaszalności w grupie badanej i kontrolnej (standardowa 
+opieka tj. rozmowy z pacjentem w klinice w klinice, udzielanie informacji o zaplanowanej wizycie w celu 
+omówienia badań, zaproszenie zachęcające pacjentów do odebrania zestawu FIT od lekarza pierwszego 
+kontaktu, brak zaproszenia/przypomnienia o badaniu) wyniosła: 
+• 21,5% (IQR=13,6%-29,0%), w przypadku wysyłania mailowych zaproszeń na badanie FIT; 
+• 4,1% (IQR=3,6%-6,7%), w przypadku listownych lub telefonicznych przypomnień o badaniu FIT (pre-FIT) 
+bądź listownych, telefonicznych lub mailowych przypomnień o konieczności dostarczenia przez pacjenta 
+zestawu z materiałem do badania FIT (post-FIT), 
+• 15,9% (IQR=15,6%-16,3%), w przypadku wykonania badania FIT na wizycie obejmującej szczepienie 
+przeciwko grypie (Issaka 2019). 
+Dostosowane komunikaty do pacjentów istotnie statystycznie zwiększają zgłaszalność na badanie 
+przesiewowe w kierunku RJG – OR=1,58 [95%CI: (1,18; 2,12)]. W omawianym przeglądzie wykazano, 
+że przekazywanie/przesyłanie alertów od świadczeniodawcy do pacjentów wpływają istotnie statystycznie 
+Ocena efektywności klinicznej testu FIT oraz propozycja modelu jego wdrożenia  
+do systemu badań przesiewowych 
+OT.422.0.7.2023 
+WS.422.19.2023 
+ 
+ 
+  8/161 
+na zwiększenie zgłaszalności na badanie przesiewowe w kierunku RJG – MD=24,8% [95%CI: (23,4%; 26,2%)] 
+(Issaka 2019). 
+W metaanalizie Jager 2019 oceniano skuteczność i wpływ aktywnej dystrybucji zestawów do badania krwi 
+w stolcu, na ukończenie przesiewu w kierunku RJG. Wykazano, że aktywna dystrybucja (ang. mailed 
+outreach) zestawów do badania w krwi w kale istotnie statystycznie zwiększa ponad 2,5-krotnie 
+prawdopodobieństwo ukończenia badania przesiewowego w kierunku RJG – RR=2,65 [95%CI: (2,03; 3,45)] 
+(Jager 2019). 
+Propozycje rozwiązań 
+Biorąc pod uwagę: 
+• wyniki analizy skuteczności i bezpieczeństwa oraz analizy ekonomicznej,  
+• wytyczne kliniczne oraz rozwiązania przyjęte w innych krajach, 
+• wnioski z programu pilotażowego PICCOLINO 1, 2, 3 dot. zastosowania immunochemicznego testu 
+na krew utajoną w stolcu (FIT) w Programie Badań Przesiewowych raka jelita grubego 
+oraz proponowanej strategii przesiewowej: PROgram Badań Przesiewowych Raka Jelita Grubego 
+(PBP) z użyciem testu FIT (PRO-FIT) i kolonoskopia dla osób z dodatnimi wywiadami rodzinnymi raka 
+jelita grubego (PBP FH+), 
+• wnioski z analizy obecnie funkcjonujących rozwiązań związanych z programami profilaktycznymi 
+na różnych poziomach opieki, 
+proponuje się rozważenie wdrożenia testu FIT w powiązaniu z profilaktyczną kolonoskopią do systemu 
+ochrony zdrowia w następującym modelu: 
+1. Model polegający na realizacji testu FIT w ramach programu profilaktycznego na poziomie podstawowej 
+opieki zdrowotnej, w zakresie: 
+• „Profilaktyka 40PLUS” po zakończeniu programu pilotażowego (31.12.2023 r.) i włączenia jej 
+do wykazu świadczeń gwarantowanych  
+− w tym przypadku do rozważenia pozostaje opcja realizacji testu FIT u osób z czynnikami ryzyka 
+od 40 r.ż., lub powyżej 50 r.ż. – zgodnie z wytycznymi klinicznymi.  
+lub opcjonalnie w zakresie nowego świadczenia gwarantowanego: 
+• „Profilaktyka onkologiczna w podstawowej opiece zdrowotnej” obejmująca realizację testu FIT 
+powyżej 50 lat - w przypadku braku decyzji o włączeniu Profilaktyki 40PLUS do wykazu świadczeń 
+gwarantowanych  
+− w tym przypadku istnieje możliwość poszerzania zakresu świadczenia o kolejne programy 
+profilaktyczne w dziedzinie onkologii. 
+Wdrożenie systemowe związane z realizacją testu FIT w ramach POZ powinno być powiązane 
+z koordynacją opieki – konieczne dookreślenie roli i zadań koordynatora. 
+Główne argumenty i wnioski przemawiające za przyjęciem takiego rozwiązania: 
+1) Realizacja profilaktyki w POZ jest elementem strategii zawartej w Ustawie z dnia 26 kwietnia 2019 r. 
+o Narodowej Strategii Onkologicznej (Dz. U. poz. 969) oraz Ustawie z dnia 9 marca 2023 r. o Krajowej 
+Sieci Onkologicznej (Dz. U. poz. 650) 
+W ramach KSO ośrodki będące wojewódzkim ośrodkiem monitorującym mają za zadanie 
+współpracować ze świadczeniodawcami udzielającymi świadczeń opieki zdrowotnej w zakresie POZ 
+w ramach opieki onkologicznej w procesie organizacji profilaktyki, diagnostyki i opieki po zakończonym 
+leczeniu onkologicznym. 
+2) POZ posiada doświadczenie w zakresie realizacji innych programów czy świadczeń profilaktycznych 
+m.in.: profilaktyki chorób układu krążenia (CHUK), programu profilaktyki gruźlicy, profilaktyki raka 
+szyjki macicy – etap podstawowy: wykonywanie pobrania przez położną POZ materiału z szyjki 
+macicy do przesiewowego badania cytologicznego czy szczepień przeciwko HPV. 
+3) Program pilotażowy „Profilaktyka 40PLUS” realizowany obecnie w ramach POZ, testuje rozwiązania 
+organizacyjne i informatyczne, które mogą zostać wykorzystane do wdrożenia świadczeń związanych 
+z testami FIT. 
+Ocena efektywności klinicznej testu FIT oraz propozycja modelu jego wdrożenia  
+do systemu badań przesiewowych 
+OT.422.0.7.2023 
+WS.422.19.2023 
+ 
+ 
+  9/161 
+Obsługa informatyczna programu pilotażowego odbywa się w systemie e-zdrowie (P1), natomiast 
+kontynuacja realizacji testu FIT po programie pilotażowym „Profilaktyka 40PLUS” może pozytywnie 
+wpłynąć na stopień informatyzacji systemu ochrony zdrowia w ramach P1, poprzez dostosowanie 
+SI do potrzeb działań profilaktycznych, w tym digitalizacji wielu zadań związanych z realizacją testu 
+FIT i profilaktycznej kolonoskopii. 
+Potencjale związanym z możliwością realizacji testu FIT na poziomie POZ mogą świadczyć dostępne 
+dane z programu pilotażowego „Profilaktyka 40PLUS, z których wynika że 47% wszystkich pacjentów 
+(ok. 940 tys.) miało wykonany test FIT. 
+4) Możliwe jest wykorzystanie funkcji koordynatora w POZ do realizacji zadań w ramach profilaktyki raka 
+jelita grubego za pomocą testu FIT. 
+Głównym zadaniem koordynatora powinna być aktywne uczestniczenie w procesie profilaktyki, w tym 
+m.in.: skutecznej dystrybucji testów FIT, monitorowaniu realizacji profilaktyki czy obsługi 
+informatycznej badań. 
+Profilaktyczna kolonoskopia 
+Modyfikacji powinny ulec warunki włączenia do „Programu badań przesiewowych raka jelita grubego”, 
+polegające na kwalifikacji do badania za pomocą kolonoskopii pacjentów w przedziale wieku 50-65 lat 
+po dodatnim wyniku testu FIT.  
+Dla pacjentów w przedziale wiekowym 40-49 lat, którzy posiadają krewnego pierwszego stopnia, u którego 
+rozpoznano RJG, warunki kwalifikacji pozostają bez zmian. 
+ 
+2. Model polegający na zmianie obecnie funkcjonującego programu zdrowotnego „Program badań 
+przesiewowych raka jelita grubego”, który zakłada przeprowadzenie kolonoskopii u bezobjawowych osób 
+w wieku 50-65 lat i o osób w wieku 40-49 lat, które posiadają krewnego pierwszego stopnia z rozpoznanym 
+nowotworem jelita grubego.  
+Zmiana polegałby na możliwości wyboru wykonania: 
+a) testu FIT na krew utajoną w kale dla osób w wieku 50-65 lat (co 2 lata), lub 
+b) kolonoskopii dla osób w wieku 50-65 lat i dla osób w wieku 40-49 lat, które posiadają krewnego 
+pierwszego stopnia, u którego rozpoznano RJG. 
+ 
+W odniesieniu do proponowanej strategii przesiewowej: PROgram Badań Przesiewowych Raka Jelita 
+Grubego (PBP) z użyciem testu FIT (PRO-FIT) i kolonoskopia dla osób z dodatnimi wywiadami rodzinnymi 
+raka jelita grubego (PBP FH+), w ramach nowego Programu Polityki Zdrowotnej (PPZ), należy wskazać 
+na ograniczenia: 
+a) organizacyjno-systemowe – związane z brakiem profilaktycznej ścieżki kompleksowej - powstanie 
+dwóch odrębnych, niepołączonych programów w zakresie profilaktyki raka jelita grubego (programu 
+świadczeń gwarantowanych obejmujących wykonanie kolonoskopii i programu PPZ obejmującego 
+wykonie testu FIT 
+b) informatyczne – związane z koniecznością przygotowania spójnej i jednolitej platformy 
+do sprawozdawania danych dotyczącej udzielonych świadczeń profilaktycznych (FIT i kolonoskopii) 
+z możliwością weryfikacji czy dana osoba wykonywała jakiekolwiek z tych badań i w jakim czasie. 
+ 
+Podsumowując powyższe, optymalnym modelem wdrożenia testu FIT do polskiego systemu ochrony zdrowia 
+wydaje się być model 1 - polegający na realizacji testu FIT w ramach programu profilaktycznego na poziomie 
+podstawowej opieki zdrowotnej. 
+Ograniczenia organizacyjne, informatyczne i systemowe 
+A. Ograniczenia organizacyjne 
+1. Obecnie laboratoria analityczne nie muszą spełniać żadnych kryteriów jakościowych w zawiązku 
+z realizacją testów FIT. 
+Propozycje: 
+Ocena efektywności klinicznej testu FIT oraz propozycja modelu jego wdrożenia  
+do systemu badań przesiewowych 
+OT.422.0.7.2023 
+WS.422.19.2023 
+ 
+ 
+  10/161 
+Wprowadzenie wymagań dla laboratorium medycznego: 
+• posiadanie certyfikatu ISO 15189:2012 (certyfikację oraz akredytacje określone przez grupę roboczą 
+Komisji Europejskiej zajmującej się europejskimi zaleceniami dotyczącymi testowania kału na krew 
+utajoną w ramach populacyjnych programów przesiewowych GISCoR), 
+• posiadanie co najmniej 3-letniego doświadczenia w wykonywaniu testów FIT,  
+• wykazanie co najmniej jednego specjalisty diagnostyki laboratoryjnej oraz co najmniej jednego 
+diagnosty laboratoryjnego, 
+• wykazanie szkolenia oraz posiadania certyfikatu z obsługi analizatora do testowania kału na krew 
+utajoną ilościową metodą immunochemiczną, 
+• możliwość utylizacji materiału biologicznego. 
+2. Rodzaje i zasady wykonywania testów FIT wykorzystywanych w profilaktyce raka jelita grubego nie 
+są wystandaryzowane w zakresie parametrów diagnostycznych czy dystrybucji. 
+Propozycje  
+a) wprowadzenie do realizacji testów FIT charakteryzujących się: 
+• najwyższą czułością i swoistością (minimum 85-90%), 
+• optymalną wartością punktu odcięcia FIT – 10µg/g, 
+b) wprowadzenie alternatywnej dystrybucji testów FIT – drogą korespondencji pocztowej. 
+ 
+3. Realizacja profilaktycznej kolonoskopii w ramach „Programu badań przesiewowych raka jelita grubego” 
+nie podlega monitorowaniu pod względem jakości i efektów zdrowotnych. 
+Propozycje  
+Podnoszenie kompetencji lekarzy endoskopistów np. poprzez prowadzenie szkoleń przez Wojewódzkie 
+Ośrodki Monitorujące w ramach realizacji zadań wskazanych w ustawie o KSO.  
+B.  Ograniczenia informatyczne 
+System informatyczny e-zdrowie (P1), w ramach którego obsługiwany jest program „Profilaktyka 40PLUS”: 
+1) podlega stałym zmianom celem zoptymalizowania procesów sprawozdawczych w programie, 
+2) wymaga modyfikacji funkcjonalności systemu pod kątem wykorzystania do m.in. wprowadzanie 
+i rejestrowania wyniku testu (obecnie brak informacji o wynikach badań testu FIT w programie), nadzoru 
+czy koordynacji działań profilaktycznych nad populacją, 
+3) wymaga modyfikacji pod katem kompatybilności z innymi systemami NFZ (SWIAD czy SIMP) – celem:  
+• efektywnego przepływu informacji o pacjencie między poszczególnymi elementami systemu – 
+w ramach kompleksowej ścieżki przejścia pacjenta z dodatnim wynikiem FIT na profilaktyczną 
+kolonoskopię czy weryfikacji uprawnień do tych badań, 
+• możliwości rozliczeń z NFZ, 
+• monitorowania jakości i efektów zdrowotnych profilaktyki. 
+ Propozycje 
+Modyfikacja sytemu informatycznego pod kątem wdrożenia testu FIT do systemu ochrony zdrowia, 
+powinna prowadzić do kompatybilności z innymi systemami NFZ (SWIAD czy SIMP), w celu efektywnego 
+przepływu informacji o pacjencie między poszczególnymi elementami systemu. 
+Zmiana funkcjonalności systemu informatycznego, powinna polegać na obsłudze elementów czy 
+komunikatów sprawozdawczych mających zastosowanie m.in. do:  
+• obsługi zaproszeń, aktualizacji danych teleadresowych, weryfikacji wysyłki testów, planowania 
+ponownego zaproszenia (np. po 2 latach od uzyskania ujemnego wyniku testu FIT), 
+Ocena efektywności klinicznej testu FIT oraz propozycja modelu jego wdrożenia  
+do systemu badań przesiewowych 
+OT.422.0.7.2023 
+WS.422.19.2023 
+ 
+ 
+  11/161 
+• zarządzania testami FIT, zbieranie wszelkich danych medycznych związanych z testem – system 
+powinien umożliwiać wprowadzanie wyników testu FIT żeby były dostępne w IKP dla pacjenta, lekarza 
+POZ i specjalisty oraz płatnika w celu weryfikacji, monitorowania skuteczności, 
+• wprowadzania wyników badań przesiewowych, rejestrowania wyniku testu, 
+• rozliczenia badań z NFZ, 
+• nadzoru nad badaną populacją: weryfikacji pacjentów kwalifikujących się do badania, gromadzenia 
+i edycji danych (w tym teleadresowych i kontaktowych) uczestników badań przesiewowych: testów FIT 
+i kolonoskopii. 
+C. Ograniczenia systemowe 
+Proponowane propozycje rozwiązań dotyczących wdrożenia do systemu ochrony zdrowia testu FIT 
+w powiązaniu z profilaktyczną kolonoskopią wymaga: 
+1) przeprowadzenia jednoczesnego procesu legislacyjnego dotyczącego zmiany aktów prawnych czy 
+modyfikacji SI w NFZ i CeZ, 
+Propozycje 
+Proponowane modele dotyczące wdrożenia testu FIT do systemu badań przesiewowych w ramach 
+publicznej ochrony zdrowia wymagają zmian systemowych polegających na zmianie obowiązujących 
+aktów prawnych lub SI: 
+• rozporządzeniu MZ z dnia 24 września 2013 r. w sprawie świadczeń gwarantowanych z zakresu 
+podstawowej opieki zdrowotnej (Dz. U. 2021 poz. 540 z późn. zm.), lub 
+• rozporządzeniu MZ z dnia 6 listopada 2013 r. w sprawie świadczeń gwarantowanych z zakresu 
+programów zdrowotnych (Dz.U. 2023 poz. 916), lub 
+• utworzeniu nowego Programu Polityki Zdrowotnej oraz 
+• rozporządzeniu MZ z dnia 23 marca 2006 r. w sprawie standardów jakości dla medycznych 
+laboratoriów diagnostycznych i mikrobiologicznych (Dz. U. 2019 r. poz. 1923 z późn. zm.), oraz 
+• zmiany systemów Informatycznych: Monitorowania Profilaktyki (SIMP) czy SWIAD w NFZ, system 
+informatyczny e-zdrowie (P1) obsługiwany przez CeZ. 
+2) dookreślenia zadań Wojewódzkich Ośrodków Monitorujących w zakresie monitorowanie przebiegu, 
+jakości i efektów programów zdrowotnych dotyczących profilaktyki onkologicznej czy współpracy z POZ 
+w ramach profilaktyki, co jest zgodne z zapisami ustawy z dnia 9 marca 2023 r. o Krajowej Sieci 
+Onkologicznej (Dz.U. 2023 poz. 650). 
+ Propozycje 
+Opracowanie nowych aktów prawnych (np. rozporządzanie Ministra Zdrowia) w zakresie określenia zadań 
+wynikających z zapisów ustawy z dnia 9 marca 2023 r. o Krajowej Sieci Onkologicznej (Dz.U. 2023 
+poz. 650).  
+Ocena efektywności klinicznej testu FIT oraz propozycja modelu jego wdrożenia  
+do systemu badań przesiewowych 
+OT.422.0.7.2023 
+WS.422.19.2023 
+ 
+ 
+        12/161 
+Rycina 1. Ścieżka pacjenta w profilaktyce raka jelita grubego – test FIT w powiązaniu z profilaktyczną kolonoskopią 
+ 
+Źródło: Opracowanie własne AOTMiT 
+
+Ocena efektywności klinicznej testu FIT oraz propozycja modelu jego wdrożenia  
+do systemu badań przesiewowych 
+OT.422.0.7.2023 
+WS.422.19.2023 
+ 
+ 
+  13/161 
+Symulacja liczbowa i kosztowa na populację 10 tys. pacjentów korzystających z badań 
+przesiewowych 
+W celu zobrazowania skutków przeprowadzenia przesiewu pod kątem wykrycia raka jelita grubego, 
+w populacji najczęściej zalecanej w rekomendacjach (osoby powyżej 50 r.ż.), została przeprowadzona 
+symulacja liczbowa (Rycina 5poniżej). Autorzy publikacji Lin 2021 podjęli próbę oszacowania precyzji 
+diagnostycznej ww. metody przesiewowej z uwagi na jej potencjał we wczesnym wykrywaniu raka jelita 
+grubego.  
+Przy grupie 10 000 uczestników PPZ objętych testami FIT należy spodziewać się około 754 osób z wynikiem 
+pozytywnym. Jest to około 7,5% uczestników poddanych badaniu przesiewowemu. Należy się spodziewać, 
+że rak jelita grubego zostanie wykryty u około 59 osób, co stanowić będzie ok. 7,8% wszystkich osób 
+z wynikiem pozytywnym.  
+Wynik negatywny badania przesiewowego uzyskałoby około 92,3% wszystkich uczestników. Około 14 osób 
+(ok. 0,15% wszystkich uczestników z wynikiem negatywnym) w rzeczywistości będzie dotknięta rakiem jelita 
+grubego. Uczestnicy z wynikiem negatywnym, u których ta jednostka chorobowa faktycznie nie występuje, 
+stanowiliby ok. 99,8% wszystkich osób z wynikiem negatywnym. 
+Symulacja opiera się na danych liczbowych dotyczących czułości (81%), swoistości (93%) (Lin 2021) oraz 
+prawdopodobieństwa wystąpienia raka jelita grubego w polskiej populacji osób między 50 a 69 r.ż. (0,73%), 
+pochodzących z danych dostępnych w ramach bazy danych GBD 2021. 
+ 
+Źródło: Opracowanie własne AOTMiT 
+Analiza kosztowa na populację 10 tys. pacjentów korzystających ze świadczeń 
+1. Kolonoskopia w ramach „Programu badań przesiewowych raka jelita grubego”  
+Prezentowane dane w poniższej tabeli obejmują koszty ponoszone na pacjentów jeden raz na 10 lat – 
+zgodnie z kryteriami określonymi w rozporządzeniu Ministra Zdrowia z dnia 6 listopada 2013 r. w sprawie 
+świadczeń gwarantowanych z zakresu programów zdrowotnych (Dz.U. 2023 poz. 916). 
+liczba pacjentów 
+Koszt kolonoskopii w ramach „Programu badań przesiewowych raka jelita grubego” 
+jednostkowy* sumaryczny 
+min max min max 
+10 000 893 zł 1 882 zł 8 930 000 zł 18 820 000 zł 
+Źródło: opracowanie własne AOTMiT/* Zarządzenie Nr 111/2022/DSOZ Prezesa Narodowego Funduszu Zdrowia z dnia 2 września 2022 
+r. w sprawie określenia warunków zawierania i realizacji umów o udzielanie świadczeń opieki zdrowotnej w rodzaju programy zdrowotne 
+- w zakresach: profilaktyczne programy zdrowotne/ cena za punkt: 12,74 zł/ https://aplikacje.nfz.gov.pl/umowy dostęp: 28.06.2023 r./ min 
+obejmuje koszty kolonoskopii, znieczulenia i konsultacji; max obejmuje koszty kolonoskopii z polipektomią, znieczulenia i konsultacji 
+
+Ocena efektywności klinicznej testu FIT oraz propozycja modelu jego wdrożenia  
+do systemu badań przesiewowych 
+OT.422.0.7.2023 
+WS.422.19.2023 
+ 
+ 
+  14/161 
+ 
+2. Test FIT w połączeniu z profilaktyczną kolonoskopią 
+Prezentowane dane w poniższej tabeli obejmują koszty badania testem FIT co 2 lata oraz kolonoskopię 
+przesiewową (przy występowaniu 7,5% wyników pozytywnych dla testu FIT). 
+Lata badań 
+koszt testu FIT koszt kolonoskopii przesiewowej (po + FIT) 
+liczba 
+pacjentów 
+jednostkowy* sumaryczny liczba 
+pacjentów 
+jednostkowy** sumaryczny 
+min max min max min max min max 
+1 rok 10 000 15,10 zł 70 zł 151 000 zł 700 000 zł 754 893 zł 1 882 zł 673 322 zł 1 419 028 zł 
+3 rok 9 246 15,10 zł 70 zł 139 615 zł 647 220 zł 697 893 zł 1 882 zł 622 554 zł 1 312 033 zł 
+5 rok 8 549 15,10 zł 70 zł 129 088 zł 598 420 zł 645 893 zł 1 882 zł 575 613 zł 1 213 106 zł 
+7 rok 7 904 15,10 zł 70 zł 119 354 zł 553 299 zł 596 893 zł 1 882 zł 532 212 zł 1 121 638 zł 
+9 rok 7 308 15,10 zł 70 zł 110 355 zł 511 580 zł 551 893 zł 1 882 zł 492 083 zł 1 037 066 zł 
+Razem po 10 latach 649 412 zł 3 010 518 zł    2 895 783 zł 6 102 871 zł 
+Źródło: opracowanie własne AOTMiT/*cena jednostkowa min – to cena testu w ramach Profilaktyki 40PLUS, max - przykładowa 
+odnaleziona cena komercyjna dla testu FOB-Gold (Sentinel)/ ** Zarządzenie Nr 111/2022/DSOZ Prezesa Narodowego Funduszu Zdrowia 
+z dnia 2 września 2022 r. w sprawie określenia warunków zawierania i realizacji umów o udzielanie świadczeń opieki zdrowotnej w rodzaju 
+programy zdrowotne - w zakresach: profilaktyczne programy zdrowotne/ cena za punkt: 12,74 zł https://aplikacje.nfz.gov.pl/umowy dostęp: 
+28.06.2023 r./ min obejmuje koszty kolonoskopii, znieczulenia i konsultacji; max obejmuje koszty kolonoskopii z polipektomią, znieczulenia 
+i konsultacji 
+ 
+Podsumowanie szacunkowych kosztów badań przesiewowych na populację 10 tys. pacjentów 
+Badania przesiewowe Liczba 
+pacjentów 
+Koszty sumarycznie 
+min max 
+Kolonoskopia w ramach „Programu badań przesiewowych 
+raka jelita grubego” 10 000 8 930 000 zł 18 820 000 zł  
+Test FIT w połączeniu z profilaktyczną kolonoskopią 10 000 3 545 195 zł 9 113 390 zł 
+Źródło: opracowanie własne AOTMiT 
+ 
+Podsumowanie szacunkowych kosztów badań przesiewowych przy założeniu 90%, 47%, 40% oraz 30% 
+zgłaszalności na badania osób, u których występują czynniki ryzyka i spełniają kryterium wiekowe 50-
+65 lat. 
+Przyjęto następujące procentowe progi zgłaszalności na badania: 90%, 47% – na podstawie dostępnych 
+danych z realizacji pilotażu Profilaktyka 40PLUS, ale także 40% i 32% – na podstawie wyników pilotażu oraz 
+proponowanej strategii przesiewowej: PROgram Badań Przesiewowych Raka Jelita Grubego (PBP) z użyciem 
+testu FIT (PRO-FIT) i kolonoskopia dla osób z dodatnimi wywiadami rodzinnymi raka jelita grubego (PBP FH+). 
+% 
+zgłaszalność 
+na badania 
+liczba 
+pacjentów* 
+koszt  kolonoskopii w ramach 
+„Programu badań przesiewowych raka 
+jelita grubego” w zł 
+koszt testu FIT i kolonoskopii 
+przesiewowej w zł 
+sumaryczny sumaryczny 
+min max min max 
+90% 6 315 148 5 639 427 075 zł 11 885 108 348 zł 2 230 920 336 zł 5 739 370 440 zł 
+47% 3 297 911 2 945 034 139 zł 6 206 667 693 zł 1 165 036 175 zł 2 997 226 786 zł 
+40% 2 806 732 2 506 412 033 zł 5 282 270 377 zł 991 520 149 zł 2 550 831 307 zł 
+32% 2 105 049 1 879 809 025 zł 3 961 702 783 zł 818 004 123 zł 2 104 435 828 zł 
+Źródło: opracowanie własne AOTMiT/* Populacja pacjentów w Polsce w 2022 r. w wieku 50-64 wyniosła 7 016 831 osób./ (źródło: 
+https://bdl.stat.gov.pl/bdl/dane/podgrup/tablica / dostęp: 30.06.2023) 
+ 
+Ocena efektywności klinicznej testu FIT oraz propozycja modelu jego wdrożenia  
+do systemu badań przesiewowych 
+OT.422.0.7.2023 
+WS.422.19.2023 
+ 
+ 
+  15/161 
+3. Wnioski z pilotażu PICCOLINO (1,2,3) 
+Od roku 2018 r. w ramach Programu Badań Przesiewowych (PBP) raka jelita grubego prowadzona jest 
+ewaluacja alternatywnej do kolonoskopii metody badania przesiewowego raka jelita grubego - 
+immunochemicznego testu na krew utajoną w stolcu (ang. Faecal immunochemical test - FIT). Ewaluacja 
+wymienionych powyżej aspektów została przeprowadzona w ramach pilotażu o nazwie PICCOLINO 
+(ang. Participation In Competing Strategies for COLorectal Cancer ScreenINg: A RandOmized Health 
+Services Study). Pilotaż składa się z trzech części o nazwach: PICCOLINO 1, PICCOLINO 2, PICCOLINO 3.  
+W PICCOLINO 1 wysyłano listowne zaproszenie na kolonoskopię, po braku odpowiedzi ponownie zapraszano 
+na kolonoskopię. 
+W PICCOLINO 2 kierowano 3x listowne zaproszenie z wyznaczoną datą badania kolonoskopowego wraz 
+z gotowym zestawem do wykonania i odesłania testu na krew utajoną w kale. 
+W PICCOLINO 3 wysyłano listowne zaproszenie na kolonoskopię po braku odpowiedzi. w ciągu 6 tygodni 
+od wysłania pierwszego zaproszenia ponowne zapraszano na kolonoskopię. 
+Wnioski z realizacji Programu pilotażowego 2018-2021 
+1. Zwiększenie o 60-70% zgłaszalności na badania przesiewowe RJG w przypadku złożonych strategii 
+przesiewowych tj.: kolonoskopia i test na krew utajoną w kale (FIT), w porównaniu ze strategią oferującą 
+jedynie kolonoskopię. 
+2. Osoby, które nie odpowiadają na pierwsze zaproszenie na kolonoskopię mogą zdecydować się 
+na wykonanie badania przesiewowego RJG za pomocą testu na krew utajoną w kale. 
+3. Test FIT może stanowić alternatywę dla kolonoskopii. 
+4. W dobie pandemii strategie oparte na FIT mogły być preferowane przez uczestników względem pierwotnej 
+kolonoskopii. 
+5. Zgłaszalność do strategii oferującej test FIT (III) była istotnie wyższa od zgłaszalności w strategii kontrolnej 
+(I) oraz sekwencyjnej (II). 
+6. Niemal 32% zgłaszalność osiągnięta w strategii oferującej FIT (III) jest najwyższą dotychczas odnotowaną 
+zgłaszalnością na badanie przesiewowe w kierunku raka jelita grubego w Polsce od ponad 10 lat. 
+7. Nie wykazano istotnych różnic w wykrywalności istotnych zmian przedrakowych oraz raka jelita grubego 
+w porównywanych strategiach. 
+8. Utrzymującym się problemem jest zgłaszalność na kolonoskopię po dodatnim teście FIT, co stanowi 
+kluczowy element diagnostyki pogłębionej. 
+Analiza wykrywalności RJG oraz istotnych zmian prekrursorowych RJG w poszczególnych grupach 
+badania – drugorzędowy punkt końcowy badania  
+W analizie populacji zgodnej z zamiarem skryningu odsetek zaawansowanej neoplazji był podobny 
+we wszystkich grupach badania. W grupie kontrolnej zaawansowaną neoplazję wykryto u 44 osób (1,1 na 100 
+zaproszonych), w grupie sekwencyjnej u 42 osób (1,1 na 100 zaproszonych) oraz u 47 osób w grupie wyboru 
+(1,2 na 100 zaproszonych). W grupie kontrolnej nie wyryto RJG u żadnego uczestnika. W grupie sekwencyjnej 
+oraz wyboru zdiagnozowano odpowiednio 2 oraz 4 osoby z RJG. 
+W analizie populacji zgodnej z protokołem odsetki zaawansowanej neoplazji wynosiły: 6,5% w grupie 
+kontrolnej, 4,2% w grupie sekwencyjnej oraz 4,4% w grupie wyboru. Uczestnicy, u których wykryto 
+zaawansowaną neoplazję podczas kolonoskopii diagnostycznej wykonywanej po dodatnim wyniku testu FIT 
+stanowili 1,0% wykrytej zaawansowanej neoplazji w grupie sekwencyjnej oraz 1,7% w grupie wyboru. 
+Analiza wykrywalności wszystkich gruczolaków jelita grubego w poszczególnych grupach 
+W analizie populacji zgodnej z zamiarem skryningu liczba osób z wykrytym gruczolakiem (niezależnie 
+od wielkości i budowy) jelita grubego była równa w grupie kontrolnej oraz sekwencyjnej (5,6 na 100 
+zaproszonych dla obu grup). W grupie wyboru liczba osób z wykrytym gruczolakiem była istotnie niższa 
+i wynosiła 3,9 na 100 zaproszonych (P< 0,001). 
+Za pomocą pierwotnej kolonoskopii zdiagnozowano 200 uczestników z gruczolakami jelita grubego w grupie 
+kontrolnej, 200 uczestników w grupie sekwencyjnej oraz 125 uczestników w grupie wyboru. Za pomocą testu 

@@ -1,0 +1,128 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8072-46-2023-zlc",
+ "pola": {
+  "produkt": "Epidyolex, Cannabidiolum, Roztwór doustny, 100 mg/ml, 1, butelka 100 ml 2 strzykawki 1 ml 2 strzykawki 5 ml, GTIN: 05055813900103",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.45.2023.18.JWI; 15.05.2023",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej AOTMiT; stanowiska Rady Przejrzystości; rekomendacji Prezesa Agencji",
+  "termin_uwag": "27.07.2023r. BIP – 46/2023, analiza nr OT.423.1.23.2023 Epidyolex (kannabidiol) w leczeniu napadów padaczkowych u pacjentów z zespołem stwardnienia guzowatego (ICD-10 G40.4) Michał Opuchlik Uwaga 1 dotyczy możliwości zastosowania ewerolimusu u pacjentów z TSC. Uwaga nie wpływa na wnioskowanie. Uwaga 2 dotyczy mediany liczby leków stosowanych przed randomizacją i w trakcie badania. Wnioskodawca doprecyzował, że zmiana leków wystąpiła przed okresem 4 tygodni poprzedzających badanie kliniczne, a nie w momencie rozpoczęcia terapii kannabidiolem. Uwaga nie wpływa na wnioskowanie. Uwaga 3 dotyczy dawki kannabidiolu przyjętej w modelu dla analizy ekonomicznej i wpływu na budżet. Ad 1. Oceniany projekt programu lekowego dopuszcza zastosowanie dobowej dawki kannabidiolu u pacjentów z TSC pomiędzy 10 a 25 mg/kg masy ciała pacjenta. Jednak w jedynym randomizowanym badaniu klinicznym przeprowadzonym w ocenianej populacji, GWPCARE6, kannabidiol był podawany w dawce 25 mg/kg/dobę. Nie odnaleziono dowodów wystarczającej jakości, które jednoznacznie pozwoliłyby wnioskować, iż niższe dawki (i jakie niższe dawki) pozwolą uzyskać efekty zdrowotne, które uzyskano w badaniu GWPCARE6, co opisano w AWA. Ad 2. Przedstawione dowody powinny odnosić się wyłącznie do populacji pacjentów z TSC, ponieważ skuteczność i bezpieczeństwo tych samych leków stosowanych w innych jednostkach chorobowych może być inna. Szczegółowe uzasadnienie przedstawiono w AWA. Ponadto, jeżeli wnioskodawca korzysta z danych nieopublikowanych, dane te powinny zostać przekazane Agencji, czego pomimo skierowanej prośby nie zrobiono. Ad 3. Przegląd badań RWE wskazuje jedynie, że nie ma danych pozwalających jednoznacznie stwierdzić, jaka dawka kannabidiolu była stosowana u pacjentów z TSC, co opisano w AWA. Nie ma podstaw do wysuwania innych wniosków. Ad 4. Prawdą jest, że celem analizy ekonomicznej oraz wpływu na budżet jest modelowanie wyników ekonomicznych w warunkach rzeczywistej praktyki klinicznej. Jednakże analiza ekonomiczna opiera się na udowodnionej skuteczności leku. Nie odnaleziono wiarygodnych danych pozwalających stwierdzić, że dawki niższe (i jakie dawki) będą równie skuteczne jak dawka zastosowana w badaniu klinicznym GWPCARE6. Uwaga nie wpływa na wnioskowanie. Uwaga 4 dotyczy znacznego obciążenia chorobą. Wnioskodawca wskazuje, że oceniana jednostka chorobowa jest chorobą rzadką i ciężką, a liczebność populacji niewielka, co może stanowić uzasadnienie dla przekroczenia progu opłacalności. Uwaga nie wpływa na wnioskowanie. Uwaga 5 dotyczy diagnostyki TSC Wnioskodawca wskazuje właściwe kryteria diagnostyczne dla TSC. Uwaga nie wpływa na wnioskowanie. Uwaga 6 dotyczy produktów leczniczych refundowanych u pacjentów z TSC. Uwaga nie wpływa na wnioskowanie. Uwaga 7 dotyczy biomarkerów pozwalających na monitorowanie stanu pacjentów. Uwaga nie wpływa na wnioskowanie. Uwaga 8 dotyczy uwzględnienia opiekunów w analizie Wnioskodawca wskazuje, że w przypadku padaczki w przebiegu TSC zasadne jest uwzględnienie spadku w zakresie jakości życia opiekunów. Analitycy Agencji zwracali jedynie uwagę w AWA, że brak uwzględniania opiekunów powoduje znaczną zmianę wyników. Uwaga nie wpływa na wnioskowanie."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 46/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/046/AW/APD_Epidyolex_TSC_final_zaczernione_print_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "a289fd67e28044a1bbd57db3e12c88413c19e9b53c3101aeb5501bd466ec6b56",
+   "rozmiar": 10433844,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/046_AW_a289fd67_APD_Epidyolex_TSC_final_zaczernione_print_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 46/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/046/AW/Analiza_kliniczna_Epidolex_TSC_final_zaczernione_print_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "b2f30d8fefd2e9dca1a979e833b3558908722c375269591e4bac0d0dc4705c0c",
+   "rozmiar": 10837594,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/046_AW_b2f30d8f_Analiza_kliniczna_Epidolex_TSC_final_zaczernione_print_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 46/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/046/AW/CUA_Epidyolex_TSC_final_zaczernione_print_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "c1665334d4774a5ed68e83fe145f50dbbb5f78271a19bdbb510aaff681c456f7",
+   "rozmiar": 6915077,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/046_AW_c1665334_CUA_Epidyolex_TSC_final_zaczernione_print_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 46/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/046/AW/BIA_Epidyolex_TSC_final_zaczernione_print_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "c5e593ffc334a75dddeb54b21f9bab0400652a510a3a8c03e19e89175405932a",
+   "rozmiar": 6185637,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/046_AW_c5e593ff_BIA_Epidyolex_TSC_final_zaczernione_print_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 46/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/046/AW/AR_Epidyolex_TSC_final_zaczernione_print_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "7436feb005ba1705dd95b5b2d9245c5acbd0ccbe77f369de028ad851f293a11b",
+   "rozmiar": 992283,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/046_AW_7436feb0_AR_Epidyolex_TSC_final_zaczernione_print_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Aneks do zlecenia 46/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/046/AW/Aneks_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "5f9f9a2b268cae2ab1355a3611aa0c21f5d673ddb6866eaec36891ea31ee1a9f",
+   "rozmiar": 7810052,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/046_AW_5f9f9a2b_Aneks_REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 46/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/046/AWA/2023%2007%2019%20OT%20AWA%20Epidyolex%20MZ%20954%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "586e0586f43d26fe2f3ba613cee829008217fffc0d58f9060e8f0918ef730195",
+   "rozmiar": 1561850,
+   "tekst": "teksty/aotmit/2023/046/AWA_586e0586f4.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/046_AWA_586e0586_2023_2007_2019_20OT_20AWA_20Epidyolex_20MZ_20954_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 46/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/046/UW/46_UW_FORM_OT.423.1.23.2023_Epidyolex_TSC.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "32cad3a0b244602ac170bbcac068e060ca02ed401a3be86c683ae57836a0b632",
+   "rozmiar": 39785,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/046_UW_32cad3a0_46_UW_FORM_OT.423.1.23.2023_Epidyolex_TSC.docx"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Uwagi",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/046/UW/2023%2007%2027%20Opuchlik%20uwagi.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "c2f147eedba6ed90a53a2e9aea5eca192e5671f9f75203cb05a364bfeb2bdc8e",
+   "rozmiar": 457830,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/046_UW_c2f147ee_2023_2007_2027_20Opuchlik_20uwagi.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 84/2023 do zlecenia 46/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/046/SRP/U_30_216_31072023_s_84_Epidyolex_cannabidiolum_sg_w%20ref_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "f92077d85c07240e826c6a8fd8e1326f2d767dccd658c49e8a9a452655d35a99",
+   "rozmiar": 269121,
+   "tekst": "teksty/aotmit/2023/046/SRP_f92077d85c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/046_SRP_f92077d8_U_30_216_31072023_s_84_Epidyolex_cannabidiolum_sg_w_20ref_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 85/2023 do zlecenia MZ nr 46/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/046/REK/2023%2008%2004%20BP%20RP%20nr%2085_2023%20Epidyolex%20publikacja%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "2777286346c4e32e836f3e6d057160cafc09baf6857045c2996f005d28aecfae",
+   "rozmiar": 453595,
+   "tekst": "teksty/aotmit/2023/046/REK_2777286346.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/046_REK_27772863_2023_2008_2004_20BP_20RP_20nr_2085_2023_20Epidyolex_20publikacja_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Michał Opuchlik"
+ ],
+ "awa_tytul": "Epidyolex (kannabidiol) w leczeniu napadów padaczkowych u pacjentów z zespołem stwardnienia guzowatego (ICD-10 G40.4)",
+ "awa_nr": "BIP – 46/2023, analiza nr OT.423.1.23.2023",
+ "utworzono": "2023-05-16 18:13:32",
+ "poprawiono": "2023-08-30 11:24:38",
+ "data_wplyniecia": "2023-05-15",
+ "nr": "46/2023",
+ "lp": 46,
+ "rok": 2023,
+ "produkt_lista": "Epidyolex, Cannabidiolum, Roztwór doustny, 100 mg/ml, 1, butelka 100 ml 2 strzykawki 1 ml 2 strzykawki 5 ml, GTIN: 05055813900103",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

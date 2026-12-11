@@ -1,0 +1,63 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8224-115-2023-zlc",
+ "pola": {
+  "produkt": "Monogen, proszek, 400 g",
+  "wskazanie": "deficyt LCHAD, deficyt VLCAD, deficyt MTP, naczyniakowatość limfatyczna jelita cienkiego",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45341.995.2023.1.KB; 19.09.2023",
+  "dotyczy": "zbadanie zasadności wydawania zgód na refundację środka spożywczego specjalnego przeznaczenia żywieniowego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "OT.4211.18.2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/115/RPT/115_RPT_OT.4211.18.2023_Monogen_02112023_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "35be46324c478377aca7de953b9b8d3c4ac91967659703a263f51ec2788b8709",
+   "rozmiar": 712698,
+   "tekst": "teksty/aotmit/2023/115/RPT_35be46324c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/115_RPT_35be4632_115_RPT_OT.4211.18.2023_Monogen_02112023_BIP.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 128/2023 do zlecenia 115/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/115/SRP/U_401_44_308_06112023_s_128_Monogen_import%20docelowy.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "5c6e5fab121458621b2f553af4bb122ced98bc4f74d1a70cc867fbd7027b8f57",
+   "rozmiar": 320449,
+   "tekst": "teksty/aotmit/2023/115/SRP_5c6e5fab12.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/115_SRP_5c6e5fab_U_401_44_308_06112023_s_128_Monogen_import_20docelowy.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 129/2023 do zlecenia 115/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/115/REK/RP_129_2023%20Monogen%20PO%20KOREKCIE-sig.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "d2c11c1c50f20f20f9f39e490d81b37b024934686a80669a42b24974ec91d006",
+   "rozmiar": 491587,
+   "tekst": "teksty/aotmit/2023/115/REK_d2c11c1c50.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/115_REK_d2c11c1c_RP_129_2023_20Monogen_20PO_20KOREKCIE-sig.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "errata Monogen",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/115/REK/errata%20rekomendacji%20129_2023%20Monogen-sig.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "ec38881c7ba3dc192cee8c63367de419621e2c9bc416121c3d2f283cf222c989",
+   "rozmiar": 277588,
+   "tekst": "teksty/aotmit/2023/115/REK_ec38881c7b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/115_REK_ec38881c_errata_20rekomendacji_20129_2023_20Monogen-sig.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-10-04 11:56:02",
+ "poprawiono": "2024-01-31 20:37:27",
+ "data_wplyniecia": "2023-09-19",
+ "nr": "115/2023",
+ "lp": 115,
+ "rok": 2023,
+ "produkt_lista": "Monogen, proszek, 400 g",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

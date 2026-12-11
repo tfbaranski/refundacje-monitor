@@ -1,0 +1,130 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8102-57-2023-zlc",
+ "pola": {
+  "produkt": "Orgovyx, Relugolixum, Tabletki powlekane, 120 mg, 30, tabl., GTIN: 05055565785270",
+  "wskazanie": "osoby dorosłe z zaawansowaną postacią hormonozależnego raka gruczołu krokowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.414.2023.3.MKO; 05.06.2023",
+  "dotyczy": "Przygotowanie analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji w związku z wnioskiem o objęcie refundacją i ustalenie urzędowej ceny produktu leczniczego",
+  "termin_uwag": "18.08.2023 r. OT.423.0.12.2023 Wniosek o objęcie refundacją leku Orgovyx (relugoliks) we wskazaniu wynikającym ze złożonego wniosku w ramach listy aptecznej tj. leczenie zaawansowanej postaci hormonozależnego raka gruczołu krokowego. 1. Accord Healthcare S.L.U. - Marta Gromda Uwaga nr 1 Rozdział 4.1.4.1., str. 36 W ramach uwagi zawarto wyjaśnienie przedstawienia punktu końcowego związanego z przeżyciem pacjentów z badania HERO w postaci różnicy między interwencjami. Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 57/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/057/AW/57_AW_OT.423.0.12.2023_APD_Orgovyx.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "f8da1a85a61e71af0a17acd1a5f8591c63cc12b73c1076e42198f365e058f69a",
+   "rozmiar": 1024261,
+   "tekst": "teksty/aotmit/2023/057/AW_f8da1a85a6.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/057_AW_f8da1a85_57_AW_OT.423.0.12.2023_APD_Orgovyx.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 57/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/057/AW/57_AW_OT.423.0.12.2023_AKL_Orgovyx.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "8cf99a60b129dd25d61ee8f860abe3c6c28cdbb6fcb7d4ef0f33e591675951ed",
+   "rozmiar": 3601323,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/057_AW_8cf99a60_57_AW_OT.423.0.12.2023_AKL_Orgovyx.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 57/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/057/AW/57_AW_OT.423.0.12.2023_AE_Orgovyx.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "d35e8dae571b22a4a444228aee0241a800456185a65e2b087ed53b5c102cbaf1",
+   "rozmiar": 2646487,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/057_AW_d35e8dae_57_AW_OT.423.0.12.2023_AE_Orgovyx.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 57/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/057/AW/57_AW_OT.423.0.12.2023_BIA_Orgovyx.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "6e597082a16ab94736cff0d549a55f4abd7672b965d92673cf1339155e22f319",
+   "rozmiar": 770385,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/057_AW_6e597082_57_AW_OT.423.0.12.2023_BIA_Orgovyx.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 57/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/057/AW/57_AW_OT.423.0.12.2023_AR_Orgovyx.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "3be3199fe50a0a0d62d9ee301f253362892ca6bbc2539b5f164f5e35684c5790",
+   "rozmiar": 261830,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/057_AW_3be3199f_57_AW_OT.423.0.12.2023_AR_Orgovyx.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 57/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/057/AW/57_AW_OT.423.0.12.2023_uzupelnienia_Orgovyx.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "3cfee3ffe082546db751985ab7eb4d639563e1020b6721cb013cbb0f4b837fd2",
+   "rozmiar": 216890,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/057_AW_3cfee3ff_57_AW_OT.423.0.12.2023_uzupelnienia_Orgovyx.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 57/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/057/AWA/57_AWA_OT.423.0.12.2023_Orgovyx_10.08.2023_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "764ec25fa93a67872b4357de9c27fac87a89a2f390239a690492b2f756760430",
+   "rozmiar": 1625061,
+   "tekst": "teksty/aotmit/2023/057/AWA_764ec25fa9.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/057_AWA_764ec25f_57_AWA_OT.423.0.12.2023_Orgovyx_10.08.2023_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 57/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/057/UW/57_UW_FORM_OT.423.0.12.2023_Orgovyx.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "7cb5d54f330fd9851841c8d70ebb784f37d4d2f31ff38a465e5230d1e058e0e0",
+   "rozmiar": 39787,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/057_UW_7cb5d54f_57_UW_FORM_OT.423.0.12.2023_Orgovyx.docx"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "057_UW_01_M.Gromada.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/057/UW/057_UW_01_M.Gromada.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "22ae771efa483314fbc25ac37f802a693e65ca833e396fd2c711d1af9d10b9e1",
+   "rozmiar": 475186,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/057_UW_22ae771e_057_UW_01_M.Gromada.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 90/2023 do zlecenia 57/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/057/SRP/U_33_232_21082023_s_90_Orgovyx_relugolixum_w%20ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "ecd11a3bc060f4a5cde4b21cd20188aff4df8723a75c2a85fa6be24ca5c6c7db",
+   "rozmiar": 351964,
+   "tekst": "teksty/aotmit/2023/057/SRP_ecd11a3bc0.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/057_SRP_ecd11a3b_U_33_232_21082023_s_90_Orgovyx_relugolixum_w_20ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 91/2023 do zlecenia 57/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/057/REK/2023%2008%2025%20BP%20RP%20nr%2091_2023%20Orgovyx%20publikacja_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "b2f3c7f735bc1376a682673f8f8d61e7da22cf919163446e2acec24b5d83ca09",
+   "rozmiar": 392054,
+   "tekst": "teksty/aotmit/2023/057/REK_b2f3c7f735.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/057_REK_b2f3c7f7_2023_2008_2025_20BP_20RP_20nr_2091_2023_20Orgovyx_20publikacja_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Lp.",
+  "1."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Orgovyx (relugoliks) we wskazaniu wynikającym ze złożonego wniosku w ramach listy aptecznej tj. leczenie zaawansowanej postaci hormonozależnego raka gruczołu krokowego.",
+ "awa_nr": "OT.423.0.12.2023",
+ "utworzono": "2023-07-18 10:54:52",
+ "poprawiono": "2023-09-22 14:40:09",
+ "data_wplyniecia": "2023-06-05",
+ "nr": "57/2023",
+ "lp": 57,
+ "rok": 2023,
+ "produkt_lista": "Orgovyx, Relugolixum, Tabletki powlekane, 120 mg, 30, tabl., GTIN: 05055565785270",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

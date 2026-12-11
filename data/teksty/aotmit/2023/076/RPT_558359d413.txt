@@ -1,0 +1,867 @@
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Projekt programu pilotażowego w zakresie oceny 
+postępowania terapeutycznego i klinicznych 
+kryteriów kwalifikacji do przezskórnej krioablacji 
+i termoablacji w wybranych guzach nowotworowych 
+Opracowanie na potrzeby Ministra Zdrowia  
+art. 31 n pkt 5 ustawy 
+ 
+Nr: WS. 422.3.2023 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Data ukończenia: 3.03.2023 
+ 
+
+Projekt programu pilotażowego  WS.422.3.2023 
+ 
+   
+Opracowanie Agencji Oceny Technologii Medycznych i Taryfikacji 2/111 
+ 
+Spis treści 
+1. Podstawowe informacje o zleceniu ..............................................................................................3 
+2. Przedmiot i historia zlecenia .........................................................................................................5 
+3. Ocena zasadności pilotażu ............................................................................................................7 
+3.1. Analiza problemu decyzyjnego ..................................................................................................... 7 
+3.1.1. Problem zdrowotny .......................................................................................................... 7 
+3.1.2. Interwencje ...................................................................................................................... 9 
+3.2. Dotychczasowe postępowanie ................................................................................................... 11 
+3.3. Ocena dojrzałości technologii ..................................................................................................... 17 
+4. Projekt programu pilotażowego ................................................................................................. 25 
+4.1. Cel ............................................................................................................................................... 25 
+4.2. Założenia .................................................................................................................................... 26 
+4.3. Populacja .................................................................................................................................... 28 
+4.4. Interwencja i warunki realizacji ................................................................................................... 30 
+4.4.1. Warunki realizacji świadczeń ............................................................................................... 31 
+4.4.2. Zakres świadczeń................................................................................................................. 42 
+4.5. Umiejscowienie w systemie ........................................................................................................ 53 
+4.6. Czas trwania pilotażu .................................................................................................................. 58 
+4.7. Realizatorzy ................................................................................................................................ 58 
+5. Monitorowanie i ewaluacja ......................................................................................................... 61 
+5.1. Wskaźniki jakości ........................................................................................................................ 61 
+6. Opinie ekspertów klinicznych .................................................................................................... 68 
+7. Sposób organizacji opieki w kontekście finasowania świadczeń .......................................... 86 
+7.1. Koszty pilotażu – założenia ........................................................................................................ 86 
+7.1.1. Koszty zabiegów ablacji ................................................................................................ 86 
+7.1.2. Koszt cementoplastyki ................................................................................................... 88 
+7.1.3. Koszty programu pilotażowego ..................................................................................... 90 
+7.2. Wpływ na budżet płatnika publicznego ....................................................................................... 92 
+7.1.4. Szacowany wpływ na budżet płatnika realizacji zabiegów ablacji w ramach programu 
+pilotażowego .................................................................................................................................. 92 
+7.1.5. Szacowany wpływ na budżet płatnika realizacji całego programu pilotażowego .......... 94 
+8. Załączniki ...................................................................................................................................... 99 
+Załącznik 1. Koszty produktów leczniczych, wyrobów medycznych badań obrazowych oraz badań 
+laboratoryjnych i biochemicznych zabiegów krioablacji ..................................................................... 99 
+Załącznik 2. Koszty produktów leczniczych, wyrobów medycznych badań obrazowych oraz badań 
+laboratoryjnych i biochemicznych zabiegów termoablacji ............................................................... 104 
+9. Piśmiennictwo ............................................................................................................................ 108 
+Projekt programu pilotażowego  WS.422.3.2023 
+ 
+   
+Opracowanie Agencji Oceny Technologii Medycznych i Taryfikacji 3/111 
+ 
+1. Podstawowe informacje o zleceniu 
+Pełna nazwa zlecenia: 
+Przygotowanie, we współpracy z przedstawicielami ekspertów i Narodowego Funduszu Zdrowia, założeń projektu 
+rozporządzenia wraz z OSR w sprawie programu pilotażowego w zakresie oceny postępowania terapeutycznego i klinicznych 
+kryteriów kwalifikacji do przezskórnej krioablacji i termoablacji we wskazaniach określonych w przekazanych rekomendacjach 
+Prezesa Agencji: 
+1) Rekomendacja nr 125/2022 z 30 grudnia 2022 r. Prezesa Agencji Oceny Technologii Medycznych i Taryfikacji w sprawie 
+zasadności zakwalifikowania świadczenia opieki zdrowotnej „Przezskórna termoablacja przy użyciu prądu o częstotliwości 
+radiowej (RFA) lub mikrofal (MWA) pod kontrolą tomografii komputerowej we wskazaniu pierwotne guzy złośliwe płuca (ICD-10: 
+C34.0, C34.1, C34.2, C34.3, C34.8, C34.9), wtórne guzy złośliwe płuca (ICD-10: C78.0)” jako świadczenia gwarantowanego, 
+2) Rekomendacja nr 126/2022 z 30 grudnia 2022 r. Prezesa Agencji Oceny Technologii Medycznych i Taryfikacji w sprawie 
+zasadności zakwalifikowania świadczenia opieki zdrowotnej „Przezskórna termoablacja przy użyciu prądu o częstotliwości 
+radiowej (RFA) lub mikrofal (MWA) pod kontrolą tomografii komputerowej lub rezonansu magnetycznego we wskazaniu wtórne 
+guzy złośliwe kości (ICD-10: C79.5), kostniak kostninowy (ICD-10: D16.1, D16.2, D16.3, D16.4, D16.5, D16.6, D16.7, D16.8, 
+D16.9), pierwotne guzy złośliwe kości (ICD-10: C40, C41)” )” jako świadczenia gwarantowanego z zakresu leczenia szpitalnego, 
+3) Rekomendacja nr 127/2022 z 30 grudnia 2022 r. Prezesa Agencji Oceny Technologii Medycznych i Taryfikacji w sprawie 
+zasadności zakwalifikowania świadczenia opieki zdrowotnej „Przezskórna termoablacja przy użyciu prądu o częstotliwości 
+radiowej (RFA) lub mikrofal (MWA) pod kontrolą tomografii komputerowej lub rezonansu magnetycznego lub fluoroskopii 
+rentgenowskiej z cementoplastyką we wskazaniu wtórne guzy złośliwe kości (ICD-10: C79.5), kostniak kostninowy (ICD-10: 
+D16.1, D16.2, D16.3, D16.4, D16.5, D16.6, D16.7, D16.8, D16.9), pierwotne guzy złośliwe kości (ICD-10: C40, C41)” jako 
+świadczenia gwarantowanego z zakresu leczenia szpitalnego, 
+4) Rekomendacja nr 128/2022 z 30 grudnia 2022 r. Prezesa Agencji Oceny Technologii Medycznych i Taryfikacji w sprawie 
+zasadności zakwalifikowania świadczenia opieki zdrowotnej „Przezskórna termoablacja przy użyciu prądu o częstotliwości 
+radiowej (RFA) lub mikrofal (MWA) pod kontrolą tomografii komputerowej we wskazaniu guzy nowotworowe nadnerczy (ICD-
+10: C74, C79.7, D35.0)” jako świadczenia gwarantowanego z zakresu leczenia szpitalnego, 
+ 
+5) Rekomendacja nr 129/2022 z 30 grudnia 2022 r. Prezesa Agencji Oceny Technologii Medycznych i Taryfikacji w sprawie 
+zasadności zakwalifikowania świadczenia opieki zdrowotnej „Przezskórna krioablacja pod kontrolą tomografii komputerowej lub 
+rezonansu magnetycznego we wskazaniu wtórne guzy złośliwe kości (ICD-10: C79.5)” jako świadczenia gwarantowanego 
+z zakresu leczenia szpitalnego, 
+ 
+6) Rekomendacja nr 130/2022 z 30 grudnia 2022 r. Prezesa Agencji Oceny Technologii Medycznych i Taryfikacji w sprawie 
+zasadności zakwalifikowania świadczenia opieki zdrowotnej „Przezskórna krioablacja pod kontrolą tomografii komputerowej lub 
+rezonansu magnetycznego z cementoplastyką we wskazaniu wtórne guzy złośliwe kości (ICD-10: C79.5)” jako świadczenia 
+gwarantowanego z zakresu leczenia szpitalnego, 
+ 
+7) Rekomendacja nr 131/2022 z 30 grudnia 2022 r. Prezesa Agencji Oceny Technologii Medycznych i Taryfikacji w sprawie 
+zasadności zakwalifikowania świadczenia opieki zdrowotnej „Przezskórna krioablacja pod kontrolą tomografii komputerowej we 
+wskazaniu złośliwe guzy nowotworowe klatki piersiowej (ICD-10: C34, C38, C78.0, C78.1, C78.2)” jako świadczenia 
+gwarantowanego 
+ 
+na podstawie art. 31n pkt 5 ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2021 
+r. poz. 1285 z późn. zm.). 
+ 
+Tryb zlecenia: 
+☐ zakwalifikowanie jako świadczenia gwarantowanego, wraz z określeniem poziomu finansowania w sposób kwotowy albo procentowy lub sposobu jego finansowania, lub warunków jego realizacji (art. 31 c ustawy o świadczeniach) 
+☐ usunięcie świadczenia opieki zdrowotnej z wykazu świadczeń gwarantowanych albo dokonanie zmiany poziomu lub sposobu finansowania, lub warunków realizacji świadczenia gwarantowanego (art. 31 e-f ustawy o świadczeniach) 
+☒ realizacja innych zadań zleconych przez Ministra właściwego do spraw zdrowia (art. 31 n pkt 5 ustawy o świadczeniach) 
+Zlecenie dotyczy świadczenia gwarantowanego z zakresu: 
+☒ zlecenie Ministra Zdrowia złożone z urzędu 
+☐ zlecenie Ministra Zdrowia na wniosek konsultanta krajowego z dziedziny medycyny odpowiedniej dla danego świadczenia opieki zdrowotnej 
+☐ zlecenie Ministra Zdrowia na wniosek stowarzyszenia będącego zgodnie z postanowieniami statutu towarzystwem 
+Projekt programu pilotażowego  WS.422.3.2023 
+ 
+   
+Opracowanie Agencji Oceny Technologii Medycznych i Taryfikacji 4/111 
+ 
+naukowym o zasięgu krajowym – za pośrednictwem konsultanta krajowego z dziedziny medycyny odpowiedniej dla 
+danego świadczenia opieki zdrowotnej 
+☐ zlecenie Ministra Zdrowia na wniosek Prezesa Narodowego Funduszu Zdrowia 
+☐ 
+zlecenie Ministra Zdrowia na wniosek stowarzyszenia lub fundacji, których celem statutowym jest ochrona praw 
+pacjenta– za pośrednictwem konsultanta krajowego z dziedziny medycyny odpowiedniej dla danego świadczenia 
+opieki zdrowotnej 
+Wnioskodawca: 
+Minister Zdrowia 
+ 
+ 
+Projekt programu pilotażowego  WS.422.3.2023 
+ 
+   
+Opracowanie Agencji Oceny Technologii Medycznych i Taryfikacji 5/111 
+ 
+2. Przedmiot i historia zlecenia 
+Przedmiot zlecenia 
+Podstawę podjęcia przedmiotowych prac stanowi zlecenie Ministra Zdrowia dnia 12.01.2023 r. (znak 
+pisma: MMI.7802.1.2023.MMIL) na podstawie art. 31n pkt 5 ustawy o świadczeniach opieki zdrowotnej 
+finansowanych ze środków publicznych (tj. Dz. U. z 2022 r. poz. 2561 z późn. zm.) w sprawie 
+przygotowania we współpracy z przedstawicielami ekspertów i Narodowego Funduszu Zdrowia, 
+założeń projektu rozporządzenia wraz z OSR w sprawie programu pilotażowego w zakresie oceny 
+postępowania terapeutycznego i klinicznych kryteriów kwalifikacji do przezskórnej krioablacji 
+i termoablacji we wskazaniach określonych w przekazanych rekomendacjach Prezesa Agencji: 
+1) Rekomendacja nr 125/2022 z 30 grudnia 2022 r. Prezesa Agencji Oceny Technologii Medycznych 
+i Taryfikacji w sprawie zasadności zakwalifikowania świadczenia opieki zdrowotnej „Przezskórna 
+termoablacja przy użyciu prądu o częstotliwości radiowej (RFA) lub mikrofal (MWA) pod kontrolą 
+tomografii komputerowej we wskazaniu pierwotne guzy złośliwe płuca (ICD-10: C34.0, C34.1, C34.2, 
+C34.3, C34.8, C34.9), wtórne guzy złośliwe płuca (ICD-10: C78.0)” jako świadczenia gwarantowanego, 
+2) Rekomendacja nr 126/2022 z 30 grudnia 2022 r. Prezesa Agencji Oceny Technologii Medycznych 
+i Taryfikacji w sprawie zasadności zakwalifikowania świadczenia opieki zdrowotnej „Przezskórna 
+termoablacja przy użyciu prądu o częstotliwości radiowej (RFA) lub mikrofal (MWA) pod kontrolą 
+tomografii komputerowej lub rezonansu magnetycznego we wskazaniu wtórne guzy złośliwe kości (ICD-
+10: C79.5), kostniak kostninowy (ICD-10: D16.1, D16.2, D16.3, D16.4, D16.5, D16.6, D16.7, D16.8, 
+D16.9), pierwotne guzy złośliwe kości (ICD-10: C40, C41)” jako świadczenia gwarantowanego 
+z zakresu leczenia szpitalnego, 
+3) Rekomendacja nr 127/2022 z 30 grudnia 2022 r. Prezesa Agencji Oceny Technologii Medycznych 
+i Taryfikacji w sprawie zasadności zakwalifikowania świadczenia opieki zdrowotnej „Przezskórna 
+termoablacja przy użyciu prądu o częstotliwości radiowej (RFA) lub mikrofal (MWA) pod kontrolą 
+tomografii komputerowej lub rezonansu magnetycznego lub fluoroskopii rentgenowskiej 
+z cementoplastyką we wskazaniu wtórne guzy złośliwe kości (ICD-10: C79.5), kostniak kostninowy 
+(ICD-10: D16.1, D16.2, D16.3, D16.4, D16.5, D16.6, D16.7, D16.8, D16.9), pierwotne guzy złośliwe 
+kości (ICD-10: C40, C41)” jako świadczenia gwarantowanego z zakresu leczenia szpitalnego, 
+4) Rekomendacja nr 128/2022 z 30 grudnia 2022 r. Prezesa Agencji Oceny Technologii Medycznych 
+i Taryfikacji w sprawie zasadności zakwalifikowania świadczenia opieki zdrowotnej „Przezskórna 
+termoablacja przy użyciu prądu o częstotliwości radiowej (RFA) lub mikrofal (MWA) pod kontrolą 
+tomografii komputerowej we wskazaniu guzy nowotworowe nadnerczy (ICD-10: C74, C79.7, D35.0)” 
+jako świadczenia gwarantowanego z zakresu leczenia szpitalnego, 
+5) Rekomendacja nr 129/2022 z 30 grudnia 2022 r. Prezesa Agencji Oceny Technologii Medycznych 
+i Taryfikacji w sprawie zasadności zakwalifikowania świadczenia opieki zdrowotnej „Przezskórna 
+krioablacja pod kontrolą tomografii komputerowej lub rezonansu magnetycznego we wskazaniu wtórne 
+guzy złośliwe kości (ICD-10: C79.5)” jako świadczenia gwarantowanego z zakresu leczenia szpitalnego, 
+6) Rekomendacja nr 130/2022 z 30 grudnia 2022 r. Prezesa Agencji Oceny Technologii Medycznych 
+i Taryfikacji w sprawie zasadności zakwalifikowania świadczenia opieki zdrowotnej „Przezskórna 
+krioablacja pod kontrolą tomografii komputerowej lub rezonansu magnetycznego z cementoplastyką we 
+wskazaniu wtórne guzy złośliwe kości (ICD-10: C79.5)” jako świadczenia gwarantowanego z zakresu 
+leczenia szpitalnego, 
+7) Rekomendacja nr 131/2022 z 30 grudnia 2022 r. Prezesa Agencji Oceny Technologii Medycznych 
+i Taryfikacji w sprawie zasadności zakwalifikowania świadczenia opieki zdrowotnej „Przezskórna 
+krioablacja pod kontrolą tomografii komputerowej we wskazaniu złośliwe guzy nowotworowe klatki 
+piersiowej (ICD-10: C34, C38, C78.0, C78.1, C78.2)” )” jako świadczenia gwarantowanego z zakresu 
+leczenia szpitalnego. 
+Projekt programu pilotażowego  WS.422.3.2023 
+ 
+   
+Opracowanie Agencji Oceny Technologii Medycznych i Taryfikacji 6/111 
+ 
+Historia korespondencji 
+W dniu 30 grudnia 2022 r. pismem znak BP.410.125.2022.MWJ, BP.410.126.2022.JJ, 
+BP.410.127.2022.JJ, BP.410.128.2022.MZ, BP.410.129.2022.JJ, BP.410.130.2022.JJ, 
+BP.410.131.2022.MWJ Agencja przekazała do Ministra Zdrowia rekomendacje Prezesa AOTMiT wraz 
+ze stanowiskami Rady Przejrzystości oraz raportami analitycznymi dotyczącymi zasadności 
+zakwalifikowania 7 świadczeń opieki zdrowotnej w zakresie przezskórnej termoablacji i krioablacji pod 
+kontrolą badania obrazowego w wyżej wymienionych nowotworach, jako świadczeń gwarantowanych 
+(zlecenie Ministra Zdrowia z dnia 19.10.2022 r., znak pisma: DLG.742.91.2021.GK, znak sprawy: 
+WS.420.11.2022).  
+W przedmiotowych rekomendacjach (nr rekomendacji: 125/2022, 126/2022, 127/2022, 128/2022, 
+129/2022, 130/2022, 131/2022) Prezes Agencji wskazał na zasadność zakwalifikowania ocenianych 
+świadczeń jako świadczeń gwarantowanych z zakresu leczenia szpitalnego po przeprowadzeniu 
+programu pilotażowego. 
+Pismem z dnia 12.01.2023 r. (znak pisma: MMI.7802.1.2023.MMIL), na podstawie art. 31n pkt 5 ustawy 
+o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2021 r. poz. 1285 
+z późn. zm.), Minister Zdrowia zlecił przygotowanie, we współpracy z ekspertami oraz 
+przedstawicielami Narodowego Funduszu Zdrowia, założeń projektu rozporządzenia wraz z OSR 
+dotyczących programu pilotażowego w zakresie oceny postępowania terapeutycznego i klinicznych 
+kryteriów kwalifikacji do przezskórnej krioablacji i termoablacji we wskazaniach określonych w 
+przekazanych rekomendacjach Prezesa Agencji. 
+Data Opinie eksperckie 
+20.01.2023 
+– 
+31.01.2023 
+Agencja wystosowała pismo (znak: WS.422.3.2023.ZZK.MKo) do 10 ekspertów (8 Konsultantów Krajowych 
+oraz 2 ekspertów klinicznych niebędących konsultantami) w następujących dziedzinach medycyny: radiologia 
+i diagnostyka obrazowa, onkologia kliniczna, choroby płuc, chirurgia klatki piersiowej, chirurgia onkologiczna, 
+ortopedia i traumatologia narządu ruchu, urologia oraz medycyna paliatywna. Pismo zawierało prośbę dot. 
+zaproszenia do współpracy w zakresie współtworzenia i konsultacji założeń do projektu programu 
+pilotażowego tj. określenia kryteriów kwalifikacji pacjentów do programu, warunków realizacji świadczeń w 
+ramach programu, szacowaną populację kwalifikującą się do poszczególnych świadczeń w ramach programu 
+oraz wytypowanie ośrodków, które w opinii ekspertów kwalifikują się do realizacji programu pilotażu w oparciu 
+o proponowane warunki realizacji. Do dnia 31.01.2023 r. otrzymano 6 odpowiedzi od następujących 
+ekspertów: Konsultanta Krajowego w dziedzinie radiologii i diagnostyki obrazowej – prof. dr hab. n. med. 
+Jerzego Waleckiego, Konsultanta Krajowego w dziedzinie chirurgii klatki piersiowej – prof. dr hab. n. med. 
+Marcina Zielińskiego, Konsultanta Krajowego w dziedzinie ortopedii i traumatologii narządu ruchu – prof. dr 
+hab. n. med. Jarosława Czubaka, Konsultanta Krajowego w dziedzinie onkologii klinicznej – prof. dr hab. n. 
+med. Marcina Krzakowskiego, eksperta w dziedzinie radiologii –    oraz Prezesa 
+Polskiego Lekarskiego Towarzystwa Radiologicznego –       . Od 
+pozostałych ekspertów w dziedzinie: chirurgia onkologiczna, medycyna paliatywna, urologia i choroby płuc 
+nie otrzymano odpowiedzi zwrotnych. 
+1.02.2023 Zorganizowano spotkanie on-line z Konsultantem Krajowym w dziedzinie radiologii i diagnostyki obrazowej – 
+prof. dr hab. Jerzym Waleckim, Konsultantem Krajowym w dziedzinie ortopedii i traumatologii narządu ruchu 
+– prof. dr hab. n. med. Jarosławem Czubakiem oraz ekspertem w dziedzinie radiologii –   
+ celem doprecyzowania uwag zgłoszonych w ramach pierwszej rundy konsultacji. 
+1.02.2023-
+10.02.2023 
+Agencja drogą mailową prowadziła konsultacje z ekspertami, którzy uprzednio wyrazili chęć współpracy w 
+zakresie: kontynuacji definiowania warunków realizacji, zakresu świadczeń, typowania ośrodków oraz wyboru 
+wskaźników jakości dotyczących opieki i efektów leczenia wraz ze sposobem pomiaru. 
+10.02.2023 Do Narodowego Funduszu Zdrowia przesłano celem zaopiniowania założenia do projektu pilotażu, 
+opracowane we współpracy z ekspertami klinicznymi kryteria kwalifikacji pacjentów do programu, warunki 
+realizacji świadczeń w ramach programu, zakres świadczeń, wskaźniki jakości dotyczące opieki i efektów 
+leczenia wraz ze sposobem pomiaru. 
+16.02.2023 Do Narodowego Funduszu Zdrowia przekazano pismem znak WS.422.3.2023.ZZK.MaK projekt 
+rozporządzenia dot., pilotażu wraz z uaktualnionymi (w związku z przekazanymi przez ekspertów uwagami) 
+kryteriami kwalifikacji pacjentów do programu, warunkami realizacji świadczeń, zakresem świadczeń oraz 
+wskaźnikami jakości opieki i efektów leczenia. Dnia 22.02.2023 r. otrzymano odpowiedź z uwagami pismem 
+znak NFZ-DSOZ-DSKP.420.1.2023 2023.63931.MEM. 
+28.02.2023 Zorganizowano spotkanie on-line z przedstawicielami Centrali Narodowego Funduszu Zdrowia celem 
+omówienia uwag przekazanych przez NFZ oraz przedstawienia przez analityków założeń projektu programu 
+pilotażu wraz z uzasadnieniem. 
+ 
+Projekt programu pilotażowego  WS.422.3.2023 
+ 
+   
+Opracowanie Agencji Oceny Technologii Medycznych i Taryfikacji 7/111 
+ 
+3. Ocena zasadności pilotażu  
+3.1. Analiza problemu decyzyjnego 
+3.1.1. Problem zdrowotny 
+Projekt pilotażu obejmuje zastosowanie przezskórnej termoablacji pod kontrolą tomografii 
+komputerowej/rezonansu magnetycznego/fluoroskopii rentgenowskiej w następujących wskazaniach: 
+• pierwotne guzy złośliwe płuca (ICD-10: C34.0, C34.1, C34.2, C34.3, C34.8, C34.9); 
+• wtórne guzy złośliwe płuca (ICD-10: C78.0); 
+• wtórne guzy złośliwe kości (ICD-10: C79.5);  
+• kostniak kostninowy (ICD-10: D16.1, D16.2, D16.3, D16.4, D16.5, D16.6, D16.7, D16.8, D16.9); 
+• pierwotne guzy złośliwe kości (ICD-10: C40, C41); 
+• guzy nowotworowe nadnerczy (ICD-10: C74, C79.7, D35.0). 
+Drugim rodzajem świadczenia, które obejmuje projekt pilotażu jest przezskórna krioablacja pod kontrolą 
+tomografii komputerowej/rezonansu magnetycznego w następujących wskazaniach: 
+• złośliwe guzy nowotworowe klatki piersiowej (ICD-10: C34, C38, C78.0, C78.1, C78.2); 
+• wtórne guzy złośliwe kości (ICD-10: C79.5). 
+U wybranych pacjentów we wskazaniu pierwotne i wtórne guzy kości projekt pilotażu zapewnia 
+realizację  jednoczasowej lub następczej cementoplastyki. 
+Guzy nowotworowe klatki piersiowej, w tym pierwotne i wtórne guzy płuca 
+Guzy nowotworowe klatki piersiowej mogą mieć charakter pierwotny lub wtórny. Wśród nowotworów 
+pierwotnych w tym obszarze można wymienić nowotwory płuc, śródpiersia lub opłucnej. Klatka 
+piersiowa jest również miejscem częstych przerzutów nowotworów o pierwotnej lokalizacji w innych 
+częściach ciała – przede wszystkim raka jelita grubego, raka piersi, raka nerki, czerniaka, mięsaka oraz 
+raka głowy i szyi. Nowotwory płuc są główną przyczyną zachorowalności i umieralności na całym 
+świecie. Ze względu na pochodzenie komórek nowotworowych wyróżnia się 2 typy raka płuc: 
+drobnokomórkowy (ang. small-cell lung cancer ,SCLC) i niedrobnokomórkowy (ang. non-small-cell lung 
+cancer, NSCLC). NSCLC stanowi ok. 80–85% wszystkich nowotworów płuc. Pierwotny rak płuca 
+pochodzi z komórek nabłonkowych natomiast przerzuty lokalizują się najczęściej w regionalnych 
+węzłach chłonnych, a w dalszej kolejności w wątrobie, mózgu, drugim płucu, kościach, nadnerczach, 
+tkance podskórnej i szpiku kostnym). 
+Wskaźniki przeżycia po pięciu latach wynoszą >50% u osób z pierwotnym występowaniem guza i ok. 
+5% u pacjentów z wtórnym przebiegiem. Standardem leczenia pacjentów z niewielką liczbą przerzutów 
+do płuc i ściany klatki piersiowej jest obecnie operacja chirurgiczna często połączona z pooperacyjną 
+radioterapią. Wielu pacjentów nie może jednak być leczonych operacyjnie lub nie wyraża zgody na taką 
+formę terapii. U tych pacjentów możliwe do zastosowania są sterowane obrazem metody ablacyjne lub 
+różne formy radioterapii (przede wszystkim radioterapia stereotaktyczna). Inne metody leczenia 
+obejmują leczenie farmakologiczne: chemioterapię, leki ukierunkowane molekularnie i immunoterapię1. 
+Według danych NFZ z 2021 r. łączna liczba pacjentów pierwszorazowych leczonych ze wskazaniem 
+złośliwe guzy nowotworowe klatki piersiowej (ICD-10: C34, C38, C78.0, C78.1 lub C78.2) wynosi 
+33 764 rocznie. Uwzględniając wyłącznie pierwotne i wtórne guzy złośliwe płuca (ICD-10: C34.0, C34.1, 
+ 
+1 AOTMiT. (2022). Przezskórna krioablacja pod kontrolą tomografii komputerowej we wskazaniu złośliwe guzy nowotworowe 
+klatki piersiowej (ICD-10: C34, C38, C78.0, C78.1, C78.2). Raport w sprawie oceny świadczenia opieki zdrowotnej. Nr: 
+WS.420.11.2022.  
+ 
+Projekt programu pilotażowego  WS.422.3.2023 
+ 
+   
+Opracowanie Agencji Oceny Technologii Medycznych i Taryfikacji 8/111 
+ 
+C34.2, C34.3, C34.8, C34.9, C78.0) jednorazowo leczonych jest wg danych NFZ jest 32 858 pacjentów 
+rocznie, spośród których 724 pacjentów leczonych teleradioterapią stereotaktyczną, bez zabiegu 
+operacyjnego2. 
+Pierwotne i wtórne guzy złośliwe kości 
+Rak kości może występować w postaci pierwotnej i wtórnej. Wyróżnia się dwa główne rodzaje 
+nowotworu kości: osteolityczny oraz osteoblastyczny. Wtórny rak kości występuje częściej niż 
+pierwotny, ponieważ kość jest jednym z najczęstszych miejsc rozprzestrzeniania się nowotworu. 
+Pierwotne nowotwory kości są również znane jako mięsaki kości, do których należą kostniakomięsak, 
+osteosarcoma, mięsak Ewinga, chrzęstniakomięsak, guz olbrzymiokomórkowy kości oraz struniaki. 
+Nowotwór kości może rozwinąć się w każdej kości, ale większość przypadków dotyczy kości długich 
+rąk i nóg. Pierwotne nowotwory złośliwe kości są stosunkowo rzadkie (zaledwie 0,2% wszystkich 
+nowotworów u dorosłych i 5–7% u dzieci), dużo istotniejszym problemem klinicznym są przerzuty raka 
+do kości, które dotyczą blisko połowy chorych na nowotwory złośliwe. Bóle kostne w przebiegu 
+zaawansowanej choroby nowotworowej są powodowane uszkodzeniem kości w wyniku naciekania 
+tkanki kostnej przez rosnący nowotwór lub mogą być spowodowane zniszczeniem kości wywołanym 
+przez przerzuty. Przerzuty do kości są niekorzystnym czynnikiem rokowniczym. Niemal zawsze są 
+mnogie i obejmują szkielet osiowy. Najczęściej są zlokalizowane w kręgosłupie (ok. 62% wszystkich 
+przerzutów). 5-letnie przeżycie całkowite od momentu postawienia diagnozy wynosi 60%. Brak 
+przerzutów znacznie zwiększa szanse na całkowite wyleczenie. Występowanie pierwotnego nowotworu 
+kości jest stosunkowo rzadkie i stanowi 0,2% wszystkich nowotworów złośliwych i 5% nowotworów dot. 
+populacji pediatrycznej. Wybór strategii leczenia (leczenie chirurgiczne, farmakoterapia, radioterapia 
+stereotaktyczna, napromienianie wiązką zewnętrzną, terapia radionuklidowa) jest zależne od takich 
+aspektów jak: stopień rozprzestrzenienia choroby (zlokalizowana czy z przerzutami – w tym poza 
+układem szkieletowym), rodzaj nowotworu, wcześniejsza historia leczenia, objawy i ogólny stan 
+zdrowia3,4.  
+Według danych NFZ z 2021 r. łączna liczba pacjentów pierwszorazowych leczonych ze wskazaniem 
+pierwotne i wtórne guzy złośliwe kości i kostniak kostninowy (ICD-10: (C79.5, C40, C41 lub D16) wynosi 
+17 817 rocznie. Natomiast liczba pacjentów leczonych pierwszorazowo wyłącznie z wtórnym 
+nowotworem złośliwym kości i szpiku kostnego (ICD-10: C79,5) wynosi 4 111 rocznie5. 
+Kostniak kostninowy 
+Kostniak kostninowy to łagodny nowotwór kości, występujący od 5. do 40. rok życia, częściej u płci 
+męskiej. Typowym objawem kostniaka jest ból, który nasila się zwykle po wysiłku fizycznym. 
+Standardem leczenia kostniaka kostninowego u pacjentów jest chirurgiczne usunięcie zmiany. 
+W przypadku wznowy może się okazać ponowna resekcja z lub bez profilaktycznej stabilizacji kości 
+w celu ochrony przez złamaniem. 
+ 
+ 
+ 
+2 Dane otrzymane od NFZ. 
+3 AOTMiT. (2022). Przezskórna termoablacja przy użyciu prądu o częstotliwości radiowej (RFA) lub mikrofal (MWA) pod kontrolą 
+tomografii komputerowej lub rezonansu magnetycznego we wskazaniu wtórne guzy złośliwe kości (ICD-10: C79.5), kostniak 
+kostninowy (ICD-10: D16.1, D16.2, D16.3, D16.4, D16.5, D16.6, D16.7, D16.8, D16.9), pierwotne guzy złośliwe kości (ICD-10: 
+C40, C41). Przezskórna termoablacja przy użyciu prądu o częstotliwości radiowej (RFA) lub mikrofal (MWA) pod kontrolą 
+tomografii komputerowej lub rezonansu magnetycznego lub fluoroskopii rentgenowskiej z cementoplastyką we wskazaniu wtórne 
+guzy złośliwe kości (ICD-10: C79.5), kostniak kostninowy (ICD-10: D16.1, D16.2, D16.3, D16.4, D16.5, D16.6, D16.7, D16.8, 
+D16.9), pierwotne guzy złośliwe kości (ICD-10: C40, C41). Raport w sprawie oceny świadczenia opieki zdrowotnej. Nr: 
+WS.420.11.2022. 
+4 AOTMiT. (2022). Przezskórna krioablacja pod kontrolą tomografii komputerowej lub rezonansu magnetycznego z lub bez 
+cementoplastyki we wskazaniu wtórne guzy złośliwe kości (ICD-10: C79.5). Raport w sprawie oceny świadczenia opieki 
+zdrowotnej. Nr: WS.420.11.2022. 
+5 Dane otrzymane od NFZ. 
+Projekt programu pilotażowego  WS.422.3.2023 
+ 
+   
+Opracowanie Agencji Oceny Technologii Medycznych i Taryfikacji 9/111 
+ 
+Guzy nowotworowe nadnerczy 
+Wśród typów guza nadnerczy wyróżnia się gruczolaka, guza chromochłonnego nadnerczy oraz raka 
+kory nadnerczy. Rak kory nadnerczy może pojawiać się sporadycznie lub być częścią zespołu 
+nowotworowego. Większość guzów kory nadnerczy (zarówno łagodnych, jak i złośliwych) to zmiany 
+monoklonalne. Obecność miejscowego lub odległego rozprzestrzenienia guzów nadnerczy określa ich 
+złośliwość. Guz nadnerczy może powodować różne objawy. U ok. 50% chorych z rakiem nadnerczy 
+objawy powodują hormony wytwarzane przez guz. U drugiej połowy chorych objawy są spowodowane 
+przez wzrost guza. Wykrycie choroby na wczesnym etapie umożliwia całkowite wyleczenie, ale tylko u 
+ok. 30% pacjentów. Oznacza to, że u 70% chorych rak nadnerczy rozprzestrzenił się już na inne części 
+ciała (jamę brzuszną, płuca, wątrobę i kości) zanim został wykryty, co znacznie zmniejsza szanse na 
+całkowite wyleczenie. Mediana przeżycia w przypadku obecności przerzutów (stadium IV) w momencie 
+rozpoznania wynosi <1 rok. Spośród tych, którzy przeszli leczenie, 5-letnie przeżycie całkowite 
+występuje u ok. 30–60%. Zalecanym leczeniem guzów nadnerczy jest resekcja. U pacjentów, którzy 
+nie mogą być operowani wykorzystuje się inne techniki leczenia miejscowego, np. radioterapię 
+stereotaktyczną. Obecnie, refundowanymi świadczeniami szpitalnymi w leczeniu guzów nadnerczy są 
+adrenalektomia, radioterapia stereotaktyczna i farmakoterapia (np. spironolakton u pacjentów z 
+hiperaldosteronizmem) 6. 
+Według danych NFZ z 2021 r. łączna liczba pacjentów pierwszorazowych leczonych ze wskazaniem 
+guzy nowotworowe nadnerczy (ICD-10: C74, C79.7, D35.0) wynosi 9 0637. 
+3.1.2. Interwencje 
+Ablacje zmian nowotworowych klasyfikuje się ze względu na temperaturę uzyskiwaną podczas zabiegu 
+na krioablację (niska temperatura) i termoablację (wysoka temperatura), przy czym ostatnią różnicuje 
+się ze względu na źródło wysokiej temperatury jakim mogą być fale radiowe (RFA) lub mikrofale (MWA). 
+Wybór źródła wysokiej temperatury wynika z posiadanego przez świadczeniodawcę termoablatora, 
+przy czym termoablacja mikrofalowa umożliwia skrócenie czasu trwania procedury oraz zapewnia 
+możliwość wytworzenia dużego pola termicznego (o średnicy do 6 cm)8. 
+3.1.2.1. Krioablacja 
+Zabieg krioablacji polega na niszczeniu tkanki guza za pomocą niskiej temperatury. Wykorzystując 
+nawigację za pomocą tomografii komputerowej lub rezonansu magnetycznego do wnętrza guza 
+wprowadza się kriosondy (tj. igły ablacyjne, mające postać metalowych prętów). Liczba użytych 
+kriosond zależy od wielkości oraz morfologii zmiany poddawanej ablacji – zazwyczaj podczas zabiegu 
+wykorzystuje się kilka igieł ablacyjnych. Najczęściej są one umieszczane w obrębie guza w odległości 
+1–2 cm od siebie.  
+Istotą krioablacji jest zamrożenie komórek nowotworu prowadzące do powstania w nich kryształów 
+lodu, zniszczenia struktur wewnątrzkomórkowych i rozpadu komórek wskutek pękania błony 
+komórkowej związanego z rozszerzalnością cieplną zawartości komórki. Krioablację guzów kości 
+można wykonywać pod kontrolą TK lub MR, ale nie pod kontrolą USG. USG może być pomocne przy 
+umieszczaniu igieł wewnątrz guza, ale nie powinno być metodą monitorowania kuli lodowej. Zarówno 
+TK jak i MR mogą być skuteczne w monitorowaniu zabiegów krioablacji.  
+ 
+6 AOTMiT. (2022). Przezskórna termoablacja przy użyciu prądu o częstotliwości radiowej (RFA) lub mikrofal (MWA) pod kontrolą 
+tomografii komputerowej we wskazaniu guzy nowotworowe nadnerczy (ICD-10: C74, C79.7, D35.0). Raport w sprawie oceny 
+świadczenia opieki zdrowotnej. Nr: WS.420.11.2022. 
+7 Dane otrzymane od NFZ. 
+8             
+Projekt programu pilotażowego  WS.422.3.2023 
+ 
+   
+Opracowanie Agencji Oceny Technologii Medycznych i Taryfikacji 10/111 
+ 
+Zabieg krioablacji wykonywany jest w pracowni TK lub MR, w znieczuleniu ogólnym. W wyjątkowych 
+sytuacjach (przeciwwskazania do znieczulenia ogólnego) może być on wykonany w sedacji. 
+Kwalifikacja do zabiegu odbywa się na podstawie wcześniej wykonanych badań TK i MR.  
+Zabieg krioablacji wykonuje się w kilku etapach:  
+• Planowanie (obejmujące badanie „przeglądowe” TK/MR w przypadku guzów kości lub TK dla 
+guzów w obrębie klatki piersiowej oraz wybór optymalnego miejsca wkłucia).  
+• Wprowadzenie igieł ablacyjnych do guza pod kontrolą TK/MR (po każdym przemieszczeniu igły 
+wykonuje się krótkie, kontrolne, badania TK/MR obejmujące igłę i guz - podczas zabiegu 
+wykonuje się zwykle około 20–30 takich badań) i wykonanie krioablacji.  
+• Kontrolne badanie TK/MR po usunięciu igieł (ocena doszczętności zabiegu i obecności 
+ewentualnych powikłań).  
+• Odległa kontrola miejscowej skuteczności ablacji (TK w co najmniej dwóch fazach (bez 
+kontrastu i z kontrastem) po 6 tygodniach od zabiegu, a następnie co 3 miesiące przez pierwszy 
+rok i co 6 miesięcy w roku kolejnym9. 
+3.1.2.2. Termoablacja 
+Powszechnie stosowane techniki termoablacji to ablacja o częstotliwości radiowej (RFA) oraz ablacja 
+mikrofalowa (MWA). RFA wykorzystuje energię cieplną, która jest wytwarzana przez prądy przemienne 
+o wysokiej częstotliwości, aby spowodować uszkodzenie tkanki i martwicę koagulacyjną. Uszkodzenie 
+tkanki zależy od przewodnictwa elektrycznego tkanki. MWA wykorzystuje ciepło generowane przez fale 
+elektromagnetyczne o częstotliwości 900-2500 MHz, aby spowodować śmierć komórki. Energia 
+elektromagnetyczna jest mniej zależna od charakterystyki tkanki niż RFA tym samym może prowadzić 
+do dokładniejszych i większych stref ablacji. Termoablacja nowotworów jest małoinwazyjną terapią 
+leczenia dla pacjentów u których występują przeciwwskazania do zastosowania innych technik. 
+Termoablacja umożliwia leczenie pacjentów z kilkoma guzkami.  
+Wytyczne praktyki klinicznej rekomendują wykonywanie przezskórnej termoablacji pod kontrolą badań 
+obrazowych. W przypadku guzów nowotworowych kości zalecanymi badaniami są: następujące 
+techniki obrazowania: fluoroskopia z TK z wiązką stożkową, TK (z fluoroskopią lub bez), MRI w 
+połączeniu lub bez systemów nawigacji 3D albo fuzji obrazów oraz PET-CT10. W przypadku 
+pierwotnych lub wtórnych guzów płuca termoablacja może być wykonywana pod kontrolą TK11. 
+3.1.2.3. Cementoplastyka 
+Cementoplastyka to zabieg polegający na wypełnieniu ubytków kostnych cementem i może być 
+wykonywany samodzielnie lub w połączeniu z innymi procedurami, takimi jak radioterapia, ablacja 
+falami radiowymi czy krioterapia. Jest zwykle wykonywana w celu zmniejszenia bólu w przypadku 
+ 
+9 AOTMiT. (2022). Przezskórna krioablacja pod kontrolą tomografii komputerowej lub rezonansu magnetycznego z lub bez 
+cementoplastyki we wskazaniu wtórne guzy złośliwe kości (ICD-10: C79.5). Raport w sprawie oceny świadczenia opieki 
+zdrowotnej. Nr: WS.420.11.2022. 
+10 AOTMiT. (2022). Przezskórna termoablacja przy użyciu prądu o częstotliwości radiowej (RFA) lub mikrofal (MWA) pod kontrolą 
+tomografii komputerowej lub rezonansu magnetycznego we wskazaniu wtórne guzy złośliwe kości (ICD-10: C79.5), kostniak 
+kostninowy (ICD-10: D16.1, D16.2, D16.3, D16.4, D16.5, D16.6, D16.7, D16.8, D16.9), pierwotne guzy złośliwe kości (ICD-10: 
+C40, C41). Przezskórna termoablacja przy użyciu prądu o częstotliwości radiowej (RFA) lub mikrofal (MWA) pod kontrolą 
+tomografii komputerowej lub rezonansu magnetycznego lub fluoroskopii rentgenowskiej z cementoplastyką we wskazaniu wtórne 
+guzy złośliwe kości (ICD-10: C79.5), kostniak kostninowy (ICD-10: D16.1, D16.2, D16.3, D16.4, D16.5, D16.6, D16.7, D16.8, 
+D16.9), pierwotne guzy złośliwe kości (ICD-10: C40, C41). Raport w sprawie oceny świadczenia opieki zdrowotnej. Nr: 
+WS.420.11.2022. 
+11 AOTMiT. (2022). Przezskórna termoablacja przy użyciu prądu o częstotliwości radiowej (RFA) lub mikrofal (MWA) pod kontrolą 
+tomografii komputerowej we wskazaniu pierwotne guzy złośliwe płuca (ICD-10: C34.0, C34.1, C34.2, C34.3, C34.8, C34.9), 
+wtórne guzy złośliwe płuca (ICD-10: C78.0). Raport w sprawie oceny świadczenia opieki zdrowotnej. Nr: WS.420.11.2022. 
+Projekt programu pilotażowego  WS.422.3.2023 
+ 
+   
+Opracowanie Agencji Oceny Technologii Medycznych i Taryfikacji 11/111 
+ 
+przerzutów zlokalizowanych w kręgosłupie i miednicy. Może być również stosowana do stabilizacji kości 
+w przypadku przerzutów osteolitycznych lub mieszanych, ograniczając ryzyko złamań patologicznych. 
+Najczęstszymi wskazaniami dla cementoplastyki są przerzuty do kręgosłupa (tzw. wertebroplastyka) 
+i do panewki stawowej (wymagające acetabuloplastyki). Można ją przy tym wykonać, w dowolnym 
+miejscu, w którym występują przerzuty do kości12,13. 
+Optymalnie cementoplastykę wykonuje się w znieczuleniu ogólnym, w przypadku przeciwwskazań 
+możliwe jest także jej przeprowadzenie w głębokiej sedacji. Podczas zabiegu wymagana jest kontrola 
+technikami obrazowymi, przy czym w przypadku prostszych zmian może być zastosowana 
+fluoroskopia, a dla bardziej złożonych przypadków wskazane jest zastosowanie TK14. 
+W niniejszym projekcie programu pilotażowego cementoplastyka może być zastosowana wraz 
+z krioablacją lub termoablacją we wskazaniu pierwotne i wtórne guzy kości. Cementoplastykę można 
+wykonać jednoczasowo z zabiegiem ablacji lub w krótkim okresie po zabiegu, jeśli istnieje ku temu 
+wskazanie. 
+3.2. Dotychczasowe postępowanie  
+Wnioskowane do oceny w ramach programu pilotażowego świadczenia opieki zdrowotnej były poddane 
+ocenie w zakresie zasadności ich kwalifikacji jako świadczenia gwarantowane z zakresu leczenia 
+szpitalnego. Poniżej w tabeli przedstawiono treść Stanowisk Rady Przejrzystości oraz Rekomendacji 
+Prezesa AOTMiT. Oceniane świadczenia opieki zdrowotnej nie były poddane wycenie we 
+wnioskowanych wskazaniach. 
+Tabela 1. Dotychczasowe stanowiska Rady Przejrzystości oraz rekomendacje i obwieszczenia Prezesa 
+Agencji 
+Stanowisko Rady 
+Przejrzystości, oraz 
+Rekomendacja Prezesa 
+AOTMiT 
+Treść stanowiska/rekomendacji wraz z uzasadnieniem 
+Stanowiska Rady Przejrzystości 
+Stanowisko Rady 
+Przejrzystości nr 
+122/2022 z dnia 
+19.12.2022 r.15 
+Rada Przejrzystości uznaje za zasadne zakwalifikowanie świadczenia opieki zdrowotnej 
+„Przezskórna termoablacja przy użyciu prądu o częstotliwości radiowej (RFA) lub mikrofal 
+(MWA) pod kontrolą tomografii komputerowej we wskazaniu pierwotne guzy złośliwe płuca 
+(ICD-10: C34.0, C34.1, C34.2, C34.3, C34.8, C34.9), wtórne guzy złośliwe płuca (ICD-10: 
+C78.0)”, jako świadczenia gwarantowanego, po przeprowadzeniu programu pilotażowego, 
+realizowanego w kilku ośrodkach zajmujących się kompleksowym leczeniem chorych na raka 
+płuca lub w ramach współpracy międzyośrodkowej, pod warunkiem kwalifikacji do zabiegu 
+przez zespół obejmujący m.in. onkologa klinicznego, radioterapeutę, torakochirurga i operatora 
+wykonującego zabieg. Ośrodek zajmujący się realizacją programu powinien raportować wyniki 
+ 
+12 Deschamps, F., & de Baere, T. (2012). Cementoplasty of bone metastases. Diagnostic and interventional imaging, 93(9), 685–
+689. https://doi.org/10.1016/j.diii.2012.06.009  
+13 Walecki, J., Konsultant Krajowy ds. Radiologii i Diagnostyki Obrazowej. (2021). Karta Świadczenia Opieki Zdrowotnej 
+dotycząca przezskórnej krioablacji guzów nowotworowych kości pod kontrolą tomografii komputerowej lub rezonansu 
+magnetycznego z opcjonalną cementoplastyką  
+14 AOTMiT. (2022). Przezskórna termoablacja przy użyciu prądu o częstotliwości radiowej (RFA) lub mikrofal (MWA) pod kontrolą 
+tomografii komputerowej lub rezonansu magnetycznego we wskazaniu wtórne guzy złośliwe kości (ICD-10: C79.5), kostniak 
+kostninowy (ICD-10: D16.1, D16.2, D16.3, D16.4, D16.5, D16.6, D16.7, D16.8, D16.9), pierwotne guzy złośliwe kości (ICD-10: 
+C40, C41). Przezskórna termoablacja przy użyciu prądu o częstotliwości radiowej (RFA) lub mikrofal (MWA) pod kontrolą 
+tomografii komputerowej lub rezonansu magnetycznego lub fluoroskopii rentgenowskiej z cementoplastyką we wskazaniu wtórne 
+guzy złośliwe kości (ICD-10: C79.5), kostniak kostninowy (ICD-10: D16.1, D16.2, D16.3, D16.4, D16.5, D16.6, D16.7, D16.8, 
+D16.9), pierwotne guzy złośliwe kości (ICD-10: C40, C41). Raport w sprawie oceny świadczenia opieki zdrowotnej. Nr: 
+WS.420.11.2022. 
+15 AOTMiT. (2022). Stanowisko Rady Przejrzystości nr 122/2022 z dnia 19 grudnia 2022 roku w sprawie oceny zasadności 
+zakwalifikowania świadczenia opieki zdrowotnej „Przezskórna termoablacja przy użyciu prądu o częstotliwości radiowej (RFA) 
+lub mikrofal (MWA) pod kontrolą tomografii komputerowej we wskazaniu pierwotne guzy złośliwe płuca (ICD-10: C34.0, C34.1, 
+C34.2, C34.3, C34.8, C34.9), wtórne guzy złośliwe płuca (ICD-10: C78.0)” jako świadczenia gwarantowanego. Pozyskano z: 
+https://bipold.aotm.gov.pl/assets/files/zlecenia mz/2022/123/SRP/U 50 316 s 122 Przezskorna termoablacja pluco art 31c
+.pdf, dostęp z 13.02.2023. 
+Projekt programu pilotażowego  WS.422.3.2023 
+ 
+   
+Opracowanie Agencji Oceny Technologii Medycznych i Taryfikacji 12/111 
+ 
+Stanowisko Rady 
+Przejrzystości, oraz 
+Rekomendacja Prezesa 
+AOTMiT 
+Treść stanowiska/rekomendacji wraz z uzasadnieniem 
+Stanowiska Rady Przejrzystości 
+kliniczne i koszty udzielanych świadczeń. Wynikiem powyższego programu powinno być 
+stworzenie ogólnopolskich zaleceń terapeutycznych oraz organizacyjnych dla ww. metod 
+leczenia. 
+Stanowisko Rady 
+Przejrzystości nr 
+123/2022 z dnia 
+19.12.2022 r.16 
+Rada Przejrzystości uznaje za zasadne zakwalifikowanie świadczenia opieki zdrowotnej 
+„Przezskórna termoablacja przy użyciu prądu o częstotliwości radiowej (RFA) lub mikrofal 
+(MWA) pod kontrolą tomografii komputerowej lub rezonansu magnetycznego we wskazaniu 
+wtórne guzy złośliwe kości (ICD-10: C79.5), kostniak kostninowy (ICD-10: D16.1, D16.2, D16.3, 
+D16.4, D16.5, D16.6, D16.7, D16.8, D16.9), pierwotne guzy złośliwe kości (ICD-10: C40, C41), 
+jako świadczenia gwarantowanego, po przeprowadzeniu programu pilotażowego, 
+realizowanego w kilku ośrodkach onkologicznych lub w ramach współpracy międzyośrodkowej, 
+pod warunkiem kwalifikacji do zabiegu przez zespół obejmujący m.in. onkologa klinicznego, 
+radioterapeutę, ortopedę i operatora wykonującego zabieg. Ośrodek zajmujący się realizacją 
+programu powinien raportować wyniki kliniczne i koszty udzielanych świadczeń. Wynikiem 
+powyższego programu powinno być stworzenie ogólnopolskich zaleceń terapeutycznych oraz 
+organizacyjnych dla ww. metod leczenia. 
+Stanowisko Rady 
+Przejrzystości nr 
+124/2022 z dnia 
+19.12.2022 r.17 
+Rada Przejrzystości uznaje za niezasadne zakwalifikowanie świadczenia opieki 
+zdrowotnej „Przezskórna termoablacja przy użyciu prądu o częstotliwości radiowej (RFA) lub 
+mikrofal (MWA) pod kontrolą tomografii komputerowej lub rezonansu magnetycznego lub 
+fluoroskopii rentgenowskiej z cementoplastyką we wskazaniu wtórne guzy złośliwe kości (ICD-
+10: C79.5), kostniak kostninowy (ICD-10: D16.1, D16.2, D16.3, D16.4, D16.5, D16.6, D16.7, 
+D16.8, D16.9), pierwotne guzy złośliwe kości (ICD-10: C40, C41)”, jako świadczenia 
+gwarantowanego. 
+Uzasadnienie: 
+Wobec niskiej jakości dowodów naukowych nie można wiarygodnie określić wskazań do 
+stosowania jednoczasowego cementoplastyki z termoablacją. Resorpcja tkanek po 
+termoablacji następuje stopniowo i zazwyczaj obejmuje małe obszary. Nie zawsze zatem jest 
+konieczna cementoplastyka, a wiążą się z nią powikłania. 
+Stanowisko Rady 
+Przejrzystości nr 
+125/2022 z dnia 
+19.12.2022 r.18 
+Rada Przejrzystości uznaje za zasadne zakwalifikowanie świadczenia opieki zdrowotnej 
+„Przezskórna termoablacja przy użyciu prądu o częstotliwości radiowej (RFA) lub mikrofal 
+(MWA) pod kontrolą tomografii komputerowej we wskazaniu guzy nowotworowe nadnerczy 
+(ICD-10: C74, C79.7, D35.0)”, jako świadczenia gwarantowanego, po przeprowadzeniu 
+programu pilotażowego, realizowanego w kilku ośrodkach onkologicznych lub w ramach 
+współpracy międzyośrodkowej, pod warunkiem kwalifikacji do zabiegu przez zespół obejmujący 
+m.in. onkologa klinicznego, radioterapeutę, chirurga operującego guzy nadnerczy i operatora 
+wykonującego zabieg. Ośrodek zajmujący się realizacją programu powinien raportować wyniki 
+kliniczne i koszty udzielanych świadczeń. Wynikiem powyższego programu powinno być 
+stworzenie ogólnopolskich zaleceń terapeutycznych oraz organizacyjnych dla ww. metod 
+leczenia. 
+ 
+16 AOTMiT. (2022). Stanowisko Rady Przejrzystości nr 123/2022 z dnia 19 grudnia 2022 roku w sprawie oceny zasadności 
+zakwalifikowania świadczenia opieki zdrowotnej „Przezskórna termoablacja przy użyciu prądu o częstotliwości radiowej (RFA) 
+lub mikrofal (MWA) pod kontrolą tomografii komputerowej lub rezonansu magnetycznego we wskazaniu wtórne guzy złośliwe 
+kości (ICD-10: C79.5), kostniak kostninowy (ICD-10: D16.1, D16.2, D16.3, D16.4, D16.5, D16.6, D16.7, D16.8, D16.9), pierwotne 
+guzy złośliwe kości (ICD-10: C40, C41)” jako świadczenia gwarantowanego. Pozyskano z: 
+https://bipold.aotm.gov.pl/assets/files/zlecenia_mz/2022/124/SRP/U_50_317_s_123_Przezskorna_termoablacja_kosci_art_31c
+.pdf, dostęp z 13.02.2023. 
+17 AOTMiT. (2022). Stanowisko Rady Przejrzystości nr 124/2022 z dnia 19 grudnia 2022 roku w sprawie oceny zasadności 
+zakwalifikowania świadczenia opieki zdrowotnej „Przezskórna termoablacja przy użyciu prądu o częstotliwości radiowej (RFA) 
+lub mikrofal (MWA) pod kontrolą tomografii komputerowej lub rezonansu magnetycznego lub fluoroskopii rentgenowskiej z 
+cementoplastyką lub fluoroskopii rentgenowskiej z cementoplastyką we wskazaniu wtórne guzy złośliwe kości (ICD-10: C79.5), 
+kostniak kostninowy (ICD-10: D16.1, D16.2, D16.3, D16.4, D16.5, D16.6, D16.7, D16.8, D16.9), pierwotne guzy złośliwe kości 
+(ICD-10: C40, C41)” jako świadczenia gwarantowanego. Pozyskano z: 
+https://bipold.aotm.gov.pl/assets/files/zlecenia_mz/2022/125/SRP/U_50_318_s_124_Przezskorna_termoablacja_cementoplast
+yka_kosci_art_31c.pdf, dostęp z 13.02.2023. 
+18 AOTMiT. (2022). Stanowisko Rady Przejrzystości nr 125/2022 roku w sprawie oceny zasadności zakwalifikowania świadczenia 
+opieki zdrowotnej „ Przezskórna termoablacja przy użyciu prądu o częstotliwości radiowej (RFA) lub mikrofal (MWA) pod kontrolą 
+tomografii komputerowej we wskazaniu guzy nowotworowe nadnerczy (ICD-10: C74, C79.7, D35.0), jako świadczenia 
+gwarantowanego. Pozyskano z: 
+https://bipold.aotm.gov.pl/assets/files/zlecenia mz/2022/126/SRP/U 50 319 s 125 Przezskorna termoablacja nadnercza ar
+t 31c.pdf, dostęp z 13.02.2023. 
+Projekt programu pilotażowego  WS.422.3.2023 
+ 
+   
+Opracowanie Agencji Oceny Technologii Medycznych i Taryfikacji 13/111 
+ 
+Stanowisko Rady 
+Przejrzystości, oraz 
+Rekomendacja Prezesa 
+AOTMiT 
+Treść stanowiska/rekomendacji wraz z uzasadnieniem 
+Stanowiska Rady Przejrzystości 
+Stanowisko Rady 
+Przejrzystości nr 
+126/2022 z dnia 
+19.12.2022 r.19 
+Rada Przejrzystości uznaje za zasadne zakwalifikowanie świadczenia opieki zdrowotnej 
+obejmującego przezskórną krioablację pod kontrolą tomografii komputerowej we wskazaniu 
+wtórne guzy złośliwe kości (ICD-10: C79.5), jako świadczenia gwarantowanego, po 
+przeprowadzeniu programu pilotażowego, realizowanego w kilku ośrodkach onkologicznych 
+lub w ramach współpracy międzyośrodkowej, pod warunkiem kwalifikacji do zabiegu przez 
+zespół obejmujący m.in. onkologa klinicznego, radioterapeutę, ortopedę i operatora 
+wykonującego zabieg. Ośrodek zajmujący się realizacją programu powinien raportować wyniki 
+kliniczne i koszty udzielanych świadczeń. Wynikiem powyższego programu powinno być 
+stworzenie ogólnopolskich zaleceń terapeutycznych oraz organizacyjnych dla ww. metod 
+leczenia. 
+Stanowisko Rady 
+Przejrzystości nr 
+127/2022 z dnia 
+19.12.2022 r.20 
+Rada Przejrzystości uznaje za niezasadne zakwalifikowanie świadczenia opieki zdrowotnej 
+„Przezskórna krioablacja pod kontrolą tomografii komputerowej lub rezonansu magnetycznego 
+z cementoplastyką we wskazaniu wtórne guzy złośliwe kości (ICD-10: C79.5)”, jako 
+świadczenia gwarantowanego. 
+Uzasadnienie: 
+Alternatywną metodą leczenia jest zastosowane samej krioablacji. Wobec niskiej jakości 
+dowodów naukowych nie można wiarygodnie określić wskazań do stosowania jednoczasowego 
+cementoplastyki z krioablacją. Resorpcja tkanek po krioablacji następuje stopniowo i zazwyczaj 
+obejmuje małe obszary. Nie zawsze zatem jest konieczna cementoplastyka, a wiążą się z nią 
+powikłania. 
+Stanowisko Rady 
+Przejrzystości nr 
+128/2022 z dnia 
+19.12.2022 r.21 
+Rada Przejrzystości uznaje za zasadne zakwalifikowanie świadczenia opieki zdrowotnej 
+„Przezskórna krioablacja pod kontrolą tomografii komputerowej we wskazaniu złośliwe guzy 
+nowotworowe klatki piersiowej (ICD-10: C34, C38, C78.0, C78.1, C78.2)”, jako świadczenia 
+gwarantowanego, po przeprowadzeniu programu pilotażowego, realizowanego w kilku 
+ośrodkach zajmujących się kompleksowym leczeniem chorych na raka płuca lub w ramach 
+współpracy międzyośrodkowej, pod warunkiem kwalifikacji do zabiegu przez zespół obejmujący 
+m.in. onkologa klinicznego, radioterapeutę, torakochirurga i operatora wykonującego zabieg. 
+Ośrodek zajmujący się realizacją programu powinien raportować wyniki kliniczne i koszty 
+udzielanych świadczeń. Wynikiem powyższego programu powinno być stworzenie 
+ogólnopolskich zaleceń terapeutycznych oraz organizacyjnych dla ww. metod leczenia. 
+Rekomendacje Prezesa AOTMiT 
+Rekomendacja nr 
+125/2022 z dnia 
+30.12.2022 r. Prezesa 
+AOTMiT22 
+Prezes Agencji nie rekomenduje zakwalifikowania świadczenia opieki zdrowotnej: 
+„Przezskórna termoablacja przy użyciu prądu o częstotliwości radiowej (RFA) lub mikrofal 
+(MWA) pod kontrolą tomografii komputerowej we wskazaniu pierwotne guzy złośliwe płuca 
+(ICD-10: C34.0, C34.1, C34.2, C34.3, C34.8, C34.9), wtórne guzy złośliwe płuca (ICD-10: 
+ 
+19 AOTMiT. (2022). Stanowisko Rady Przejrzystości nr 126/2022 z dnia 19 grudnia 2022 roku w sprawie oceny zasadności 
+zakwalifikowania świadczenia opieki zdrowotnej „Przezskórna krioablacja pod kontrolą tomografii komputerowej lub rezonansu 
+magnetycznego we wskazaniu wtórne guzy złośliwe kości (ICD-10: C79.5)” jako świadczenia gwarantowanego. Pozyskano z: 
+https://bipold.aotm.gov.pl/assets/files/zlecenia_mz/2022/127/SRP/U_50_320_s_126_Przezskorna_krioablacja_kosci_art_31c.p
+df, dostęp z 13.02.2023. 
+20 AOTMiT. (2022). Stanowisko Rady Przejrzystości nr 127/2022 z dnia 19 grudnia 2022 roku w sprawie oceny zasadności 
+zakwalifikowania świadczenia opieki zdrowotnej „Przezskórna krioablacja pod kontrolą tomografii komputerowej lub rezonansu 
+magnetycznego z cementoplastyką we wskazaniu wtórne guzy złośliwe kości (ICD-10: C79.5)” jako świadczenia 
+gwarantowanego. Pozyskano z: 
+https://bipold.aotm.gov.pl/assets/files/zlecenia_mz/2022/128/SRP/U_50_321_s_127_Przezskorna_krioablacja_cementoplastyk
+a_kosci_art_31c.pdf, dostęp z 13.02.2023. 
+21 AOTMiT. (2022). Stanowisko Rady Przejrzystości nr 128/2022 z dnia 19 grudnia 2022 roku w sprawie oceny zasadności 
+zakwalifikowania świadczenia opieki zdrowotnej „Przezskórna krioablacja pod kontrolą tomografii komputerowej we wskazaniu 
+złośliwe guzy nowotworowe klatki piersiowej (ICD-10: C34, C38, C78.0, C78.1, C78.2)” jako świadczenia gwarantowanego. 
+Pozyskano z: 
+https://bipold.aotm.gov.pl/assets/files/zlecenia_mz/2022/129/SRP/U_50_322_s_128_Przezskorna_krioablacja_klatka_piersiow
+a_art_31c.pdf, dostęp z 13.02.2023. 
+22 AOTMiT. (2022). Rekomendacja Prezesa nr 125/2022 z dnia 30 grudnia 2022 roku w sprawie oceny zasadności 
+zakwalifikowania świadczenia opieki zdrowotnej „Przezskórna termoablacja przy użyciu prądu o częstotliwości radiowej (RFA) 
+lub mikrofal (MWA) pod kontrolą tomografii komputerowej we wskazaniu pierwotne guzy złośliwe płuca (ICD-10: C34.0, C34.1, 
+C34.2, C34.3, C34.8, C34.9), wtórne guzy złośliwe płuca (ICD-10: C78.0” jako świadczenia gwarantowanego. Pozyskano z: 
+https://bipold.aotm.gov.pl/assets/files/zlecenia_mz/2022/123/REK/2022%2012%2030%20BP%20RP%20125-
+2022%20termoablacja_pluco%20publikacja%20BIP.pdf, dostęp z 13.02.2023. 
+Projekt programu pilotażowego  WS.422.3.2023 
+ 
+   
+Opracowanie Agencji Oceny Technologii Medycznych i Taryfikacji 14/111 
+ 
+Stanowisko Rady 
+Przejrzystości, oraz 
+Rekomendacja Prezesa 
+AOTMiT 
+Treść stanowiska/rekomendacji wraz z uzasadnieniem 
+Stanowiska Rady Przejrzystości 
+C78.0)” jako świadczenia gwarantowanego z zakresu leczenia szpitalnego w 
+zaproponowanym brzmieniu. 
+Prezes Agencji rekomenduje zakwalifikowanie świadczenia opieki zdrowotnej: „Przezskórna 
+termoablacja przy użyciu prądu o częstotliwości radiowej (RFA) lub mikrofal (MWA) pod kontrolą 
+tomografii komputerowej we wskazaniu pierwotne guzy złośliwe płuca (ICD-10: C34.0, C34.1, 
+C34.2, C34.3, C34.8, C34.9), wtórne guzy złośliwe płuca (ICD-10: C78.0)” jako świadczenia 
+gwarantowanego z zakresu leczenia szpitalnego po przeprowadzeniu programu 
+pilotażowego. 
+Uzasadnienie: 
+Prezes Agencji, mając na uwadze niepewność wnioskowania na podstawie przeprowadzonych 
+analiz w szczególności w zakresie wielkości populacji i kosztów proponowanej interwencji, a 
+także ogólny sposób przedstawienia wnioskowanego świadczenia w przekazanej wraz ze 
+zleceniem Karcie Świadczenia Opieki Zdrowotnej, w ślad za sugestią zawartą w stanowisku 
+Rady Przejrzystości, uważa za zasadne zakwalifikowanie świadczenia opieki zdrowotnej 
+obejmującego przezskórną termoablację przy użyciu RFA lub MWA pod kontrolą tomografii 
+komputerowej we wskazaniu pierwotne i wtórne guzy złośliwe płuca, po wcześniejszym 
+przeprowadzeniu programu pilotażowego, w efekcie którego zostanie dokonana wycena 
+świadczenia, a także zostaną wypracowane ogólnopolskie zalecenia terapeutyczne i optymalne 
+rozwiązania organizacyjne. Program pilotażowy powinien być realizowany w ośrodkach 
+zajmujących się kompleksowym leczeniem chorych na raka płuca lub w ramach współpracy 
+międzyośrodkowej. Kwalifikację do zabiegu sugeruje się przeprowadzać przez zespół 
+obejmujący m.in. onkologa klinicznego, radioterapeutę, torakochirurga i operatora 
+wykonującego zabieg. Ośrodek zajmujący się realizacją programu powinien raportować wyniki 
+kliniczne i koszty udzielanych świadczeń. Ponadto kwalifikacja do leczenia powinna być 
+ograniczona do pacjentów, u których występują pierwotne lub wtórne zmiany nowotworowe płuc 
+z maksymalną wielkością guzów ok. 3 cm; niewielką liczbą zmian przerzutowych, a w 
+szczególności pacjentów, u których brak jest możliwości zastosowania leczenia chirurgicznego 
+lub którzy nie wyrażają zgody na leczenie chirurgiczne. 
+Rekomendacja nr 
+126/2022 z dnia 
+30.12.2022 r. Prezesa 
+AOTMiT23 
+Prezes Agencji nie rekomenduje zakwalifikowania świadczenia opieki zdrowotnej 
+„Przezskórna termoablacja przy użyciu prądu o częstotliwości radiowej (RFA) lub mikrofal 
+(MWA) pod kontrolą tomografii komputerowej lub rezonansu magnetycznego we wskazaniu 
+wtórne guzy złośliwe kości (ICD-10: C79.5), kostniak kostninowy (ICD-10: D16.1, D16.2, D16.3, 
+D16.4, D16.5, D16.6, D16.7, D16.8, D16.9), pierwotne guzy złośliwe kości (ICD-10: C40, C41)” 
+jako świadczenia gwarantowanego w proponowanym brzmieniu.  
+Prezes Agencji rekomenduje zakwalifikowanie świadczenia opieki zdrowotnej „Przezskórna 
+termoablacja przy użyciu prądu o częstotliwości radiowej (RFA) lub mikrofal (MWA) pod kontrolą 
+tomografii komputerowej lub rezonansu magnetycznego we wskazaniu wtórne guzy złośliwe 
+kości (ICD-10: C79.5), kostniak kostninowy (ICD-10: D16.1, D16.2, D16.3, D16.4, D16.5, D16.6, 
+D16.7, D16.8, D16.9), pierwotne guzy złośliwe kości (ICD-10: C 40, C41)” jako świadczenia 
+gwarantowanego po przeprowadzeniu programu pilotażowego. 
+Uzasadnienie: 
+Prezes Agencji, mając na uwadze niepewność wnioskowania na podstawie przeprowadzonych 
+analiz w szczególności w zakresie wielkości populacji i kosztów proponowanej interwencji, a 
+także ogólny sposób przedstawienia wnioskowanego świadczenia w przekazanej wraz ze 
+zleceniem Karcie Świadczenia Opieki Zdrowotnej, w ślad za sugestią zawartą w stanowisku 
+Rady Przejrzystości, uważa za zasadne zakwalifikowanie świadczenia opieki zdrowotnej 
+obejmującego przezskórną termoablację przy użyciu prądu o częstotliwości radiowej (RFA) lub 
+mikrofal (MWA) pod kontrolą tomografii komputerowej we wskazaniach: wtórne guzy złośliwe 
+kości (ICD-10: C79.5), kostniak kostninowy (ICD-10: D16.1, D16.2, D16.3, D16.4, D16.5, D16.6, 
+D16.7, D16.8, D16.9) oraz pierwotne guzy złośliwe kości, po wcześniejszym przeprowadzeniu 
+programu pilotażowego, w efekcie którego zostanie dokonana wycena świadczenia, a także 
+zostaną wypracowane ogólnopolskie zalecenia terapeutyczne i optymalne rozwiązania 
+organizacyjne. 
+Rekomendacja nr 
+127/2022 z dnia 
+Prezes Agencji nie rekomenduje zakwalifikowania świadczenia opieki zdrowotnej 
+„Przezskórna termoablacja przy użyciu prądu o częstotliwości radiowej (RFA) lub mikrofal 
+ 
+23 AOTMiT. (2022). Rekomendacja Prezesa nr 126/2022 z dnia 30 grudnia 2022 roku w sprawie oceny zasadności 
+zakwalifikowania świadczenia opieki zdrowotnej „Przezskórna termoablacja przy użyciu prądu o częstotliwości radiowej (RFA) 
+lub mikrofal (MWA) pod kontrolą tomografii komputerowej lub rezonansu magnetycznego we wskazaniu wtórne guzy złośliwe 
+kości (ICD-10: C79.5), kostniak kostninowy (ICD-10: D16.1, D16.2, D16.3, D16.4, D16.5, D16.6, D16.7, D16.8, D16.9), pierwotne 
+guzy złośliwe kości (ICD-10: C40, C41)” jako świadczenia gwarantowanego. Pozyskano z: 
+https://bipold.aotm.gov.pl/assets/files/zlecenia_mz/2022/124/REK/2022_12_30_BP_RP_126-
+2022_termoablacja_kosci_BIP.pdf, dostęp z 13.02.2023. 
+Projekt programu pilotażowego  WS.422.3.2023 
+ 
+   
+Opracowanie Agencji Oceny Technologii Medycznych i Taryfikacji 15/111 
+ 
+Stanowisko Rady 
+Przejrzystości, oraz 
+Rekomendacja Prezesa 
+AOTMiT 
+Treść stanowiska/rekomendacji wraz z uzasadnieniem 
+Stanowiska Rady Przejrzystości 
+30.12.2022 r. Prezesa 
+AOTMiT24 (MWA) pod kontrolą tomografii komputerowej lub rezonansu magnetycznego lub fluoroskopii rentgenowskiej z cementoplastyką we wskazaniu wtórne guzy złośliwe kości (ICD-10: C79.5), 
+kostniak kostninowy (ICD-10: D16.1, D16.2, D16.3, D16.4, D16.5, D16.6, D16.7, D16.8, D16.9), 
+pierwotne guzy złośliwe kości (ICD-10: C40, C41)” jako świadczenia gwarantowanego w 
+proponowanym brzmieniu.  
+Prezes Agencji rekomenduje zakwalifikowanie świadczenia opieki zdrowotnej „Przezskórna 
+termoablacja przy użyciu prądu o częstotliwości radiowej (RFA) lub mikrofal (MWA) pod kontrolą 
+tomografii komputerowej lub rezonansu magnetycznego lub fluoroskopii rentgenowskiej z 
+cementoplastyką we wskazaniu wtórne guzy złośliwe kości (ICD-10: C79.5), kostniak 
+kostninowy (ICD-10: D16.1, D16.2, D16.3, D16.4, D16.5, D16.6, D16.7, D16.8, D16.9), 
+pierwotne guzy złośliwe kości (ICD-10: C40, C41)” jako świadczenia gwarantowanego po 
+przeprowadzeniu programu pilotażowego. 
+Uzasadnienie: 
+Prezes Agencji, mając na uwadze stanowisko Rady Przejrzystości oraz niepewność 
+wnioskowania na podstawie przeprowadzonych analiz w szczególności w zakresie wielkości 
+populacji i kosztów proponowanej interwencji, a także ogólny sposób przedstawienia 
+wnioskowanego świadczenia w przekazanej wraz ze zleceniem Karcie Świadczenia Opieki 
+Zdrowotnej, uważa za zasadne zakwalifikowanie świadczenia opieki zdrowotnej obejmującego 
+przezskórną termoablację przy użyciu prądu o częstotliwości radiowej (RFA) lub mikrofal 
+(MWA) pod kontrolą tomografii komputerowej lub rezonansu magnetycznego lub fluoroskopii 
+rentgenowskiej z cementoplastyką we wskazaniu wtórne guzy złośliwe kości (ICD-10: C79.5), 
+kostniak kostninowy (ICD-10: D16.1, D16.2, D16.3, D16.4, D16.5, D16.6, D16.7, D16.8, D16.9), 
+pierwotne guzy złośliwe kości (ICD-10: C40, C41), po wcześniejszym przeprowadzeniu 
+programu pilotażowego, w efekcie którego zostanie dokonana wycena świadczenia, a także 
+zostaną wypracowane ogólnopolskie zalecenia terapeutyczne i optymalne rozwiązania 
+organizacyjne. 
+Rekomendacja nr 
+128/2022 z dnia 
+30.12.2022 r. Prezesa 
+AOTMiT25 
+Prezes Agencji nie rekomenduje zakwalifikowania świadczenia opieki zdrowotnej 
+„Przezskórna termoablacja przy użyciu prądu o częstotliwości radiowej (RFA) lub mikrofal 
+(MWA) pod kontrolą tomografii komputerowej we wskazaniu guzy nowotworowe nadnerczy 
+(ICD-10: C74, C79.7, D35.0)” jako świadczenia gwarantowanego w zaproponowanym 
+brzmieniu.  
+Prezes Agencji rekomenduje zakwalifikowanie świadczenia opieki zdrowotnej „Przezskórna 
+termoablacja przy użyciu prądu o częstotliwości radiowej (RFA) lub mikrofal (MWA) pod kontrolą 
+tomografii komputerowej we wskazaniu guzy nowotworowe nadnerczy (ICD-10: C74, C79.7, 
+D35.0)” jako świadczenia gwarantowanego po przeprowadzeniu programu pilotażowego. 
+Uzasadnienie: 
+Prezes Agencji, mając na uwadze niepewność wnioskowania na podstawie przeprowadzonych 
+analiz w szczególności w zakresie wielkości populacji i kosztów proponowanej interwencji, a 
+także ogólny sposób przedstawienia wnioskowanego świadczenia w przekazanej wraz ze 
+zleceniem Karcie Świadczenia Opieki Zdrowotnej, w ślad za sugestią zawartą w stanowisku 
+Rady Przejrzystości, uważa za zasadne zakwalifikowanie świadczenia opieki zdrowotnej 
+obejmującego przezskórną termoablację przy użyciu prądu o częstotliwości radiowej (RFA) lub 
+mikrofal (MWA) pod kontrolą tomografii komputerowej we wskazaniu guzy nowotworowe 
+nadnerczy, po wcześniejszym przeprowadzeniu programu pilotażowego, w efekcie którego 
+zostanie dokonana wycena świadczenia, a także zostaną wypracowane ogólnopolskie 
+zalecenia terapeutyczne i optymalne rozwiązania organizacyjne. 
+Rekomendacja nr 
+129/2022 z dnia 
+Prezes Agencji nie rekomenduje zakwalifikowania świadczenia opieki zdrowotnej 
+„Przezskórna krioablacja pod kontrolą tomografii komputerowej lub rezonansu magnetycznego 
+we wskazaniu wtórne guzy złośliwe kości (ICD-10: C79.5)” jako świadczenia gwarantowanego 
+w proponowanym brzmieniu.  
+ 
+24 AOTMiT. (2022). Rekomendacja Prezesa nr 127/2022 z dnia 30 grudnia 2022 roku w sprawie oceny zasadności 
+zakwalifikowania świadczenia opieki zdrowotnej „Przezskórna termoablacja przy użyciu prądu o częstotliwości radiowej (RFA) 
+lub mikrofal (MWA) pod kontrolą tomografii komputerowej lub rezonansu magnetycznego lub fluoroskopii rentgenowskiej z 
+cementoplastyką we wskazaniu wtórne guzy złośliwe kości (ICD-10: C79.5), kostniak kostninowy (ICD-10: D16.1, D16.2, D16.3, 
+D16.4, D16.5, D16.6, D16.7, D16.8, D16.9), pierwotne guzy zośliwe kości (ICD-10: C40, C41” jako świadczenia gwarantowanego. 
+Pozyskano z: https://bipold.aotm.gov.pl/assets/files/zlecenia mz/2022/125/REK/2022 12 30 BP RP 127-
+2022 termoablacja z cementoplastyka kosci BIP.pdf, dostęp z 13.02.2023. 
+25 AOTMiT. (2022). Rekomendacja Prezesa nr 128/2022 z dnia 30 grudnia 2022 roku w sprawie oceny zasadności 
+zakwalifikowania świadczenia opieki zdrowotnej „Przezskórna termoablacja przy użyciu prądu o częstotliwości radiowej (RFA) 
+lub mikrofal (MWA) pod kontrolą tomografii komputerowej we wskazaniu guzy nowotworowe nadnerczy (ICD-10: C74, C79.7, 
+D35.0” jako świadczenia gwarantowanego. Pozyskano z zasobów wewnętrznych Agencji. Brak publikacji na BIP na dzień 
+13.02.2023.  

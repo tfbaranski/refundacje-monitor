@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8206-108-2023-zlc",
+ "pola": {
+  "produkt": "Calcort, deflazacort, tabletki 6 mg",
+  "wskazanie": "miastenia",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.1996.2023.1.AD; 29.08.2023",
+  "dotyczy": "zbadanie zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "OT.4211.14.2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/108/RPT/OT.4211.14.2023_Calcort_BIP_reoptr.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "e36bce1a2a8ca2c6493415a2e5e0311046b0546c5a20c0b554593d6e4d100a63",
+   "rozmiar": 568872,
+   "tekst": "teksty/aotmit/2023/108/RPT_e36bce1a2a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/108_RPT_e36bce1a_OT.4211.14.2023_Calcort_BIP_reoptr.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 127/2023 do zlecenia 108/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/108/SRP/U_401_44_307_06112023_s_127_Calcort_import%20docelowy.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "f4d4e54a8f40103a6d004ce5ebd95ea93291f79811e710b4a91e944f2b688fef",
+   "rozmiar": 256969,
+   "tekst": "teksty/aotmit/2023/108/SRP_f4d4e54a8f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/108_SRP_f4d4e54a_U_401_44_307_06112023_s_127_Calcort_import_20docelowy.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 128/2023 do zlecenia 108/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/108/REK/RP_nr_128_2023_Calcort%20_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "5fa185fc75f94076009fb8805e614851a1e771bb8bbd9a9d9cb6ab0875033789",
+   "rozmiar": 433956,
+   "tekst": "teksty/aotmit/2023/108/REK_5fa185fc75.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/108_REK_5fa185fc_RP_nr_128_2023_Calcort_20_BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2023-09-18 12:47:50",
+ "poprawiono": "2023-12-04 12:01:14",
+ "data_wplyniecia": "2023-08-29",
+ "nr": "108/2023",
+ "lp": 108,
+ "rok": 2023,
+ "produkt_lista": "Calcort, deflazacort, tabletki 6 mg",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

@@ -1,0 +1,110 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8167-90-2023-zlc",
+ "pola": {
+  "produkt": "Veltassa, Patiromer calcium, proszek do sporządzania zawiesiny doustnej, 8,4 mg, 30 sasz.,GTIN: 07640166811459",
+  "wskazanie": "w leczeniu hiperkaliemii w przebiegu przewlekłej choroby nerek u pacjentów stosujących RAASi",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1031.2023.2.ELA; 25.07.2023",
+  "dotyczy": "przygotowanie materiałów analitycznych, wydanie opinii Rady Przejrzystości",
+  "termin_uwag": "06.10.2023r. OT.423.0.18.2023 Wniosek o objęcie refundacją produktu leczniczego Veltassa (patiromer calcium) we wskazaniu: patiromer stosowany w leczeniu hiperkaliemii w przebiegu przewlekłej choroby nerek u pacjentów stosujących RAASi. Michał Opuchlik, Vifor Fresenius Medical Care Renal Pharma France Rozdz. 11 Kluczowe informacje i wnioski dotyczące analizy klinicznej (s. 67). W uwadze wnioskodawca wskazał, iż jego zdaniem ograniczenia analizy klinicznej, takie jak różnorodność populacji oraz dawkowania leku w badaniach: „mogą być rozważane jako cechy, które dostarczają cennych informacji na temat zastosowania patiromeru w praktyce klinicznej”. Uwaga nie wpływa na wnioskowanie z AWA. Rozdz. 11 Kluczowe informacje i wnioski dotyczące analizy ekonomicznej (s. 68). W uwadze wnioskodawca wskazał, że w ramach analizy wrażliwości testowano scenariusz min-max związany z liczebnością populacji. Należy podkreślić, że w scenariuszach min-max analizy wrażliwości testowano jedynie odsetki udziałów w rynku, które przejmie wnioskowana technologia, natomiast nie testowano szacunków liczebności populacji z wnioskowanym wskazaniem (co zostało wskazane w AWA), stąd analitycy Agencji podtrzymują zasadność powyższego ograniczenia. Uwaga nie wpływa na wnioskowanie z AWA"
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 90/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/090/AW/90_AW_OT.423.0.18.2023_Veltassa_APD_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "686383dc226605353092fd0013579c3ea38bf4b968952dccfc63a10b229a3cc5",
+   "rozmiar": 3155259,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/090_AW_686383dc_90_AW_OT.423.0.18.2023_Veltassa_APD_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 90/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/090/AW/90_AW_OT.423.0.18.2023_Veltassa_AKL_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "d3dc349114fb7cfaddfc73c604fa348c09014fcedd8b2f85e703d76abb9fb7d5",
+   "rozmiar": 9522582,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/090_AW_d3dc3491_90_AW_OT.423.0.18.2023_Veltassa_AKL_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 90/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/090/AW/90_AW_OT.423.0.18.2023_Veltassa_AE_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "cd04b8ac0ca72dd6be26ea2dd59c7ccf3074a71e061e6fc9f5aa237631573068",
+   "rozmiar": 6882997,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/090_AW_cd04b8ac_90_AW_OT.423.0.18.2023_Veltassa_AE_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 90/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/090/AW/90_AW_OT.423.0.18.2023_Veltassa_BIA_AR_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "be0a2ca6de9462ae002155949c59186919849a035402bd9555cf26731be94fac",
+   "rozmiar": 2172631,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/090_AW_be0a2ca6_90_AW_OT.423.0.18.2023_Veltassa_BIA_AR_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Aneks do zlecenia 90/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/090/AW/90_AW_OT.423.0.18.2023_Veltassa_odp_wym_min_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "907830f2be68f2e8ab2db31f725391a65b3a268159a386449f95d63c19703c89",
+   "rozmiar": 953881,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/090_AW_907830f2_90_AW_OT.423.0.18.2023_Veltassa_odp_wym_min_REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 90/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/090/AWA/90_AWA_OT.423.0.18.2023_Veltassa_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "faefe94d913684d54272e0fdfe8514a9c8f72d127788d2ad241481c81191bf8b",
+   "rozmiar": 1361758,
+   "tekst": "teksty/aotmit/2023/090/AWA_faefe94d91.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/090_AWA_faefe94d_90_AWA_OT.423.0.18.2023_Veltassa_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 90/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/090/UW/90_UW_FORM_423.0.18.2023_Veltassa_BIP.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "b36a6493f22bd8aac354732af226b5864bb2e4c4388cafdbd1d2e6c11bfb01e2",
+   "rozmiar": 31876,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/090_UW_b36a6493_90_UW_FORM_423.0.18.2023_Veltassa_BIP.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 118/2023 do zlecenia 90/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/090/SRP/U_40_287_09102023_s_118_Veltassa_w_ref_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "f5daaa435a8d955cb5a06b095ce985a4158cd04f04edb75b925cf71f64fabad9",
+   "rozmiar": 270741,
+   "tekst": "teksty/aotmit/2023/090/SRP_f5daaa435a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/090_SRP_f5daaa43_U_40_287_09102023_s_118_Veltassa_w_ref_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 119/2023 do zlecenia 90/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/090/REK/RP_119_2023_Veltassa_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "22d2c966d803e69e4843babd7ffd19ff7c77787b1e59ae5b0f7898b830a6dcdb",
+   "rozmiar": 354171,
+   "tekst": "teksty/aotmit/2023/090/REK_22d2c966d8.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/090_REK_22d2c966_RP_119_2023_Veltassa_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Michał Opuchlik, Vifor Fresenius Medical Care Renal Pharma France"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Veltassa (patiromer calcium) we wskazaniu: patiromer stosowany w leczeniu hiperkaliemii w przebiegu przewlekłej choroby nerek u pacjentów stosujących RAASi.",
+ "awa_nr": "OT.423.0.18.2023",
+ "utworzono": "2023-08-07 09:57:17",
+ "poprawiono": "2023-10-27 10:47:12",
+ "data_wplyniecia": "2023-07-25",
+ "nr": "90/2023",
+ "lp": 90,
+ "rok": 2023,
+ "produkt_lista": "Veltassa, Patiromer calcium, proszek do sporządzania zawiesiny doustnej, 8,4 mg, 30 sasz.,GTIN: 07640166811459",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}

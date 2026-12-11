@@ -1,0 +1,129 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2023/1005-materialy-2023/8017-20-2023-zlc",
+ "pola": {
+  "produkt": "Lonsurf, Trifluridinum Tipiracilum, Tabletki powlekane, 20 mg 8,19 mg, 60, tabl., GTIN: 05901571320649,Lonsurf, Trifluridinum Tipiracilum, Tabletki powlekane, 15 mg 6,14 mg, 20, tabl., GTIN: 05901571320618,Lonsurf, Trifluridinum Tipiracilum, Tabletki powlekane, 15 mg 6,14 mg, 60, tabl., GTIN: 05901571320625,Lonsurf, Trifluridinum Tipiracilum, Tabletki powlekane, 20 mg 8,19 mg, 20, tabl., GTIN: 05901571320632",
+  "wskazanie": "we wskazaniu wynikającym ze złożonych wniosków i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2331.2022.15.PTO; PLR.4500.2332.2022.14.PTO; PLR.4500.2333.2022.15.PTO; PLR.4500.2334.2022.14.PTO; 22.02.2023",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej AOTMiT; stanowiska Rady Przejrzystości; rekomendacji Prezesa Agencji",
+  "termin_uwag": "02.06.2023r. OT.423.1.4.2023 Wniosek o objęcie refundacją produktu leczniczego Lonsurf (triflurydyna + typiracyl) w ramach programu lekowego: Leczenie chorych na zaawansowanego raka przełyku i żołądka (ICD-10: C15-C16) 1. Dominik Golicki HealthQuest Uwaga nr 1 rozpatrzona W uwadze odniesiono się do uwag analityków Agencji dotyczących doboru technologii alternatywnych. Agencja podtrzymuje swoje stanowisko w tej sprawie. Uwaga nie wpływa na wnioskowanie Uwaga nr 2 rozpatrzona Uwaga dotyczy oszacowania ceny progowej w zaproponowanych wariantach. Uwaga nie wpływa na wnioskowanie Uwaga nr 3 rozpatrzona W uwadze podsumowano informacje dotyczące produktu Lonsurf w krajach EU/EFTA. Uwaga nie wpływa na wnioskowanie."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 20/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/020/AW/20_AW_OT.423.1.4.2023_Lonsurf_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "adf92e0e6748a9e8544bc06835f6d713bbde1edf587654b0e1f62a9b549cb479",
+   "rozmiar": 12875740,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/020_AW_adf92e0e_20_AW_OT.423.1.4.2023_Lonsurf_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 20/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/020/AW/20_AW_OT.423.1.4.2023_Lonsurf_AK.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "266336e3761396d87414b3213e969ce3f889c04e30fa7a41e9ef337f8096d024",
+   "rozmiar": 12607228,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/020_AW_266336e3_20_AW_OT.423.1.4.2023_Lonsurf_AK.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 20/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/020/AW/20_AW_OT.423.1.4.2023_Lonsurf_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "d2251dead70a03acd7f7c1280aabf724b3b61f78dea0433671d6ff5c4a08b10a",
+   "rozmiar": 9249735,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/020_AW_d2251dea_20_AW_OT.423.1.4.2023_Lonsurf_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 20/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/020/AW/20_AW_OT.423.1.4.2023_Lonsurf_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "166a685a6d6da3d03d3113f614e540d77ff5bb751196396289ef82b097372443",
+   "rozmiar": 7035875,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/020_AW_166a685a_20_AW_OT.423.1.4.2023_Lonsurf_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 20/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/020/AW/20_AW_OT.423.1.4.2023_Lonsurf_AR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "a81cbfa8b594b63190a357f13689aebb3047266d49936a3bca36eb536ee510c1",
+   "rozmiar": 1267695,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/020_AW_a81cbfa8_20_AW_OT.423.1.4.2023_Lonsurf_AR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 20/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/020/AW/20_AW_OT.423.1.4.2023_Lonsurf_odp_minimalne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "dedbe77bc1d7d97f8922772f649314afb2ad7367c19036f53c28c5f3ee4db25c",
+   "rozmiar": 2143937,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/020_AW_dedbe77b_20_AW_OT.423.1.4.2023_Lonsurf_odp_minimalne.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 20/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/020/AWA/20_AWA_OT.423.1.4.2023_Lonsurf_BIP_v1.1_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "bb2de2b267d04b8ddd4631fe74ca9bd2d1a887a5021ec15307e243fa9eda46f7",
+   "rozmiar": 860729,
+   "tekst": "teksty/aotmit/2023/020/AWA_bb2de2b267.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/020_AWA_bb2de2b2_20_AWA_OT.423.1.4.2023_Lonsurf_BIP_v1.1_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 20/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/020/UW/020_UW_FORM_OT_423.1.4.2023_Lonsurf_BIP.docx",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "7a10c68b08dd6ae5d27f462f8c21d9e99f3459d0a2e60f84a0e7b1610498d078",
+   "rozmiar": 31288,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/020_UW_7a10c68b_020_UW_FORM_OT_423.1.4.2023_Lonsurf_BIP.docx"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "020_UW_1_Lonsurf_Golicki_HealthQuest.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/020/UW/020_UW_1_Lonsurf_Golicki_HealthQuest.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "a54f7fa90c03ffa41e7b958038f485c9d1d95e84ebc6732e13c14778d2aa274b",
+   "rozmiar": 279309,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/020_UW_a54f7fa9_020_UW_1_Lonsurf_Golicki_HealthQuest.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 59/2022 do zlecenia 20/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/020/SRP/U_22_163_s_59_Lonsurf_triflurydyna%20+%20typiracy_w%20ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "20e5bbf5d7410171133fa1f6ae1bee8a7a55bc814d79ad51b4fc0b760814f3d9",
+   "rozmiar": 360729,
+   "tekst": "teksty/aotmit/2023/020/SRP_20e5bbf5d7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/020_SRP_20e5bbf5_U_22_163_s_59_Lonsurf_triflurydyna_20_20typiracy_w_20ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 60/2023 do zlecenia 20/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2023/020/REK/2023%2006%2006%20BP%20Rekomendacja%20nr%2060_2023_Lonsurf_egz%20do%20publikacji_1265_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00",
+   "sha": "08094488ed9e664869e331f73517262cc8221c3f9cf02800fb2589cb8f0ce707",
+   "rozmiar": 409420,
+   "tekst": "teksty/aotmit/2023/020/REK_08094488ed.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2023/020_REK_08094488_2023_2006_2006_20BP_20Rekomendacja_20nr_2060_2023_Lonsurf_egz_20do_20publikacji_1265_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Lp.",
+  "1."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Lonsurf (triflurydyna + typiracyl) w ramach programu lekowego: Leczenie chorych na zaawansowanego raka przełyku i żołądka (ICD-10: C15-C16)",
+ "awa_nr": "OT.423.1.4.2023",
+ "utworzono": "2023-04-04 12:43:43",
+ "poprawiono": "2023-06-07 13:48:44",
+ "data_wplyniecia": "2023-02-22",
+ "nr": "20/2023",
+ "lp": 20,
+ "rok": 2023,
+ "produkt_lista": "Lonsurf, Trifluridinum Tipiracilum, Tabletki powlekane, 20 mg 8,19 mg, 60, tabl., GTIN: 05901571320649,Lonsurf, Trifluridinum Tipiracilum, Tabletki powlekane, 15 mg 6,14 mg, 20, tabl., GTIN: 05901571320618,Lonsurf, Trifluridinum Tipiracilum, Tabletki powlekane, 15 mg 6,14 mg, 60, tabl., GTIN: 05901571320625,Lonsurf, Trifluridinum Tipiracilum, Tabletki powlekane, 20 mg 8,19 mg, 20, tabl., GTIN: 05901571320632",
+ "pierwsze_wykrycie": "2026-12-11T12:00:20+00:00"
+}
