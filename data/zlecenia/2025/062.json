@@ -11,7 +11,7 @@
    "typ": "SRP",
    "nazwa": "SRP 52/2025 do zlecenia 62/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/062/SRP/U_125_20250505_s_52_opieka%20onkologiczna_kwalifikacja%20św_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b1aea58c956800d922e6978d30f2c44bad7b53878bc122869839ab7b9f9eb97d",
    "rozmiar": 273087,
    "tekst": "teksty/aotmit/2025/062/SRP_b1aea58c95.txt",
@@ -21,7 +21,7 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/062/RPT/2025%2004%2030%20WS%20RAPORT%20Lung%20Cancer%20Unit%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b77d0f55c08331e12b166bc178a79882017d7900689ac874c642dd3f96d6172c",
    "rozmiar": 1568130,
    "tekst": "teksty/aotmit/2025/062/RPT_b77d0f55c0.txt",
@@ -31,7 +31,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja 57/2025 do zlecenia 62/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/062/REK/BP%20RP_57_2025_Lung%20cancer%20unit.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e1ae97e964173c941b51e18bb4619a08935d5f0014a01799166068d72a3e82fe",
    "rozmiar": 387378,
    "tekst": "teksty/aotmit/2025/062/REK_e1ae97e964.txt",
@@ -48,5 +48,5 @@
  "lp": 62,
  "rok": 2025,
  "produkt_lista": "Kwalifikacja świadczenia kompleksowej opieki onkologicznej jako świadczenia gwarantowanego",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

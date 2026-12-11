@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 222/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/222/AW/Hympavzi%20(marstacymab)_APD_%201.1_wersja%20czarna.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "69b4e517163cdb6766d6bd69374924b8725b9c082e6c1f0aea763171a208a41d",
    "rozmiar": 1432819,
    "tekst": "teksty/aotmit/2025/222/AW_69b4e51716.txt",
@@ -23,7 +23,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 222/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/222/AW/Hympavzi%20(marstacymab)_AKL_1.1_wersja%20czarna.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b1d46ed720d5b47504a62ef08d981852c6097af0472d9f41c83d97cc26397a6b",
    "rozmiar": 3159579,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/222_AW_b1d46ed7_Hympavzi_20_marstacymab__AKL_1.1_wersja_20czarna.pdf"
@@ -32,7 +32,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 222/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/222/AW/Hympavzi%20(marstacymab)_AE_1.1_wersja%20czarna.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "6dac1e30f4f199f9aecf9b66d544a9591702d42087d51cba9aa613798529925a",
    "rozmiar": 2360054,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/222_AW_6dac1e30_Hympavzi_20_marstacymab__AE_1.1_wersja_20czarna.pdf"
@@ -41,7 +41,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 222/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/222/AW/Hympavzi%20(marstacymab)_BIA_1.1_wersja%20czarna.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "77f7c0a4248d9de824fe695417054b41db846b676d8b81bb3ccdab05c901ad17",
    "rozmiar": 1305060,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/222_AW_77f7c0a4_Hympavzi_20_marstacymab__BIA_1.1_wersja_20czarna.pdf"
@@ -50,7 +50,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 222/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/222/AWA/2026%2003%2004%20Analiza%20Hympavzi%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f3eb1f67e89840f6dc8ba0afe553e702ac3f7e14bf61af9abbea4f39d58ab95d",
    "rozmiar": 7696978,
    "tekst": "teksty/aotmit/2025/222/AWA_f3eb1f67e8.txt",
@@ -60,7 +60,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 222/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/222/UW/222_UW_FORM_OTAP.423.2.3.2025_Hympavzi.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a2e74a7d8221bb5824fa0e8d6696b0cc3088a90bedbd625209ff4d0a779276ab",
    "rozmiar": 47405,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/222_UW_a2e74a7d_222_UW_FORM_OTAP.423.2.3.2025_Hympavzi.docx"
@@ -69,7 +69,7 @@
    "typ": "SRP",
    "nazwa": "SRP 32/2026 do zlecenia: 222/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/222/SRP/260316.064.32%20Hympavzi%20artykuł%2035%20zacz%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "63035c3cc3dcb843e06b102113f0bd1f68c15211b77f8ee9b903511acb189417",
    "rozmiar": 403667,
    "tekst": "teksty/aotmit/2025/222/SRP_63035c3cc3.txt",
@@ -79,7 +79,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 36/2026 do zlecenia MZ 222/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/222/REK/Rekomendacja%20nr%2036_2026%20do%20zlecenia%20MZ%20nr%20222_2025_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a82014cd4af6c7291ea6fde02073039fa0f375f7c7166dc22bd3f21972fe3164",
    "rozmiar": 448658,
    "tekst": "teksty/aotmit/2025/222/REK_a82014cd4a.txt",
@@ -100,5 +100,5 @@
  "lp": 222,
  "rok": 2025,
  "produkt_lista": "Hympavzi, Marstacimabum, Roztwór do wstrzykiwań we wstrzykiwaczu, 150 mg/ml, 1 wstrzykiwacz, GTIN: 05415062127490",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

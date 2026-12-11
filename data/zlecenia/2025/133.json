@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 133/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/133/AW/133_AW_DAS.423.1.5.2025_Hetronifly_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "8e43fd417ee8a5112f5a543ba4735b6da0e88fa2e3fb46bc2a9073ff1e66d668",
    "rozmiar": 17015187,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/133_AW_8e43fd41_133_AW_DAS.423.1.5.2025_Hetronifly_APD.pdf"
@@ -22,7 +22,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 133/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/133/AW/133_AW_DAS.423.1.5.2025_Hetronifly_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "16399fe132dda3ce1853f5271cfdb64adfa13704b80874c1cb199783439177b6",
    "rozmiar": 31983011,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/133_AW_16399fe1_133_AW_DAS.423.1.5.2025_Hetronifly_AKL.pdf"
@@ -31,7 +31,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 133/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/133/AW/133_AW_DAS.423.1.5.2025_Hetronifly_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ad27409358d7552322dd45cedce8ba7721f94799ce8f195283ccc09bf3a6157a",
    "rozmiar": 12667792,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/133_AW_ad274093_133_AW_DAS.423.1.5.2025_Hetronifly_AE.pdf"
@@ -40,7 +40,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 133/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/133/AW/133_AW_DAS.423.1.5.2025_Hetronifly_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "3a0f8a704cf3a1064d8fe8f050634ee3a1270b678bcadbd9dd17cb540ccbf42d",
    "rozmiar": 9945729,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/133_AW_3a0f8a70_133_AW_DAS.423.1.5.2025_Hetronifly_BIA.pdf"
@@ -49,7 +49,7 @@
    "typ": "AW",
    "nazwa": "Uzupelnienie do zlecenia 133/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/133/AW/133_AW_DAS.423.1.5.2025_Hetronifly_Uzupelnienia.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c01841753322f47972d4d55193d1d696844779b5f6a6252e20891f6d7870d035",
    "rozmiar": 13939871,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/133_AW_c0184175_133_AW_DAS.423.1.5.2025_Hetronifly_Uzupelnienia.pdf"
@@ -58,7 +58,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 133/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/133/AWA/133_AWA_DAS.423.1.5.2025_Hetronifly_24.10.2025_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "73184cb30198e88e651240367f4dcaaa9278c424a4b060c792c0476997df9323",
    "rozmiar": 1482057,
    "tekst": "teksty/aotmit/2025/133/AWA_73184cb301.txt",
@@ -68,7 +68,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 133/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/133/UW/133%20Formularz%20uwag%20do%20analizy%20DAS.423.1.5.2025%20Hetronifly.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "91ac54e33a864b3a71c465476956af8e15d5df8579df3287dfe890037a27188c",
    "rozmiar": 44247,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/133_UW_91ac54e3_133_20Formularz_20uwag_20do_20analizy_20DAS.423.1.5.2025_20Hetronifly.docx"
@@ -77,7 +77,7 @@
    "typ": "SRP",
    "nazwa": "SRP 157/2025 do zlecenia 133/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/133/SRP/20251103%20uchwała%20354%20stanowisko%20157%20Hetronifly%20artykuł%2035_zacz_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "303e3e4412fa79a1222d1d1fd3addd239a98089a93fbbc4e180c6cc118b2ca94",
    "rozmiar": 413271,
    "tekst": "teksty/aotmit/2025/133/SRP_303e3e4412.txt",
@@ -87,7 +87,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 168/2025 do zlecenia MZ nr 133/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/133/REK/2025%2011%2006%20Rekomendacja%20168_2025%20Hetronifly%20Publikacja%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f487561ef16f67ede6e9933ec19789f870d6807c4e7b5e09045a0a99f955465e",
    "rozmiar": 417872,
    "tekst": "teksty/aotmit/2025/133/REK_f487561ef1.txt",
@@ -109,5 +109,5 @@
  "lp": 133,
  "rok": 2025,
  "produkt_lista": "Hetronifly, Serplulimabum, Koncentrat do sporządzania roztworu do infuzji, 10 mg/ml, 1 fiol. 10 ml, GTIN: 05055565798140",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

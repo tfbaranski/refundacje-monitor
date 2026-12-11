@@ -12,7 +12,7 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/203/RPT/DOWM.4211.1.2025%20Trulance%20Raport.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "5385be67eeba237beaaab0e8ad928dd0e404161d4a04d9808e7aa8298b8095db",
    "rozmiar": 716024,
    "tekst": "teksty/aotmit/2025/203/RPT_5385be67ee.txt",
@@ -22,7 +22,7 @@
    "typ": "SRP",
    "nazwa": "SRP 194/2025 do zlecenia: 203/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/203/SRP/20251222%20uchwała%20411%20stanowisko%20194%20Trulance%20artykuł%2039%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "36df3c7f1043c9a19def88ef0be5f12e6d32a6ac5a86aa2b36285d38a283e571",
    "rozmiar": 328441,
    "tekst": "teksty/aotmit/2025/203/SRP_36df3c7f10.txt",
@@ -32,7 +32,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja Prezesa nr 3/2026 do zlecenia 203/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/203/REK/2026%2001%2008%20Rekomendacja%203_2026%20Trulance%20Biuletyn.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "7dfe1ff09adfd50471f2f8f57edbb589c137a9af363737777632665ab7298b32",
    "rozmiar": 363846,
    "tekst": "teksty/aotmit/2025/203/REK_7dfe1ff09a.txt",
@@ -49,5 +49,5 @@
  "lp": 203,
  "rok": 2025,
  "produkt_lista": "Trulance, plecanatide, tabletki 3 mg",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

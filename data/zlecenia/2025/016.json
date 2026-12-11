@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 16/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/016/AW/FABHALTA%20raport%20APD%2009.09.2024%20zaczernione%2014.03.2025.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "cf7ee72b9f3a36fea54bbda6fee99b8fe09b0df1fa4612b65f10b0898b1baad4",
    "rozmiar": 1468697,
    "tekst": "teksty/aotmit/2025/016/AW_cf7ee72b9f.txt",
@@ -23,7 +23,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 16/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/016/AW/FABHALTA%20raport%20AKl%2009.09.2024%20zaczernione%2014.03.2025.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "42a7b882e6d94774d7dd6f101041c4817145d939d6bfee67dbe87fdc0a8c1375",
    "rozmiar": 3391180,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/016_AW_42a7b882_FABHALTA_20raport_20AKl_2009.09.2024_20zaczernione_2014.03.2025.pdf"
@@ -32,7 +32,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 16/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/016/AW/Fabhalta%20raport%20AE%2015.09.2024%20zaczernione%2018.03.2025.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "6b707e5e72a4a14035382b080cdc56a54937823dae898cbd440d6c426c39b78f",
    "rozmiar": 1943909,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/016_AW_6b707e5e_Fabhalta_20raport_20AE_2015.09.2024_20zaczernione_2018.03.2025.pdf"
@@ -41,7 +41,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 16/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/016/AW/Fabhalta%20raport%20BIA%2011.09.2024%20zaczernione%2018.03.2025.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "8749aade5f6d54853fc894bf241798a757ad753171929abad1c424b1d6a45cc1",
    "rozmiar": 1100642,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/016_AW_8749aade_Fabhalta_20raport_20BIA_2011.09.2024_20zaczernione_2018.03.2025.pdf"
@@ -50,7 +50,7 @@
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 16/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/016/AW/Fabhalta%20odpowiedzi%20na%20Minimalne%20wymogi%2013.03.2025%20zaczernione%2014.03.2025.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "257ee54f79c3a6ce8357aa301abd8584b4c0061d007add058e212d3a37e36fc8",
    "rozmiar": 507318,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/016_AW_257ee54f_Fabhalta_20odpowiedzi_20na_20Minimalne_20wymogi_2013.03.2025_20zaczernione_2014.03.2025.pdf"
@@ -59,7 +59,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 16/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/016/AWA/2025%2002%2027%20OT%20AWA%20Fabhalta%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a6891d61565b81819f6ffed4f519b293b6cd61fc8eb26c163409b71f9129d12b",
    "rozmiar": 8385997,
    "tekst": "teksty/aotmit/2025/016/AWA_a6891d6156.txt",
@@ -69,7 +69,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 16/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/016/UW/16_UW_FORM_Fabhalta.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "2bcf599d15fdffa00093b78b8625c4207ad9c85f4c4ea8dee8c76426ae8aa319",
    "rozmiar": 62748,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/016_UW_2bcf599d_16_UW_FORM_Fabhalta.docx"
@@ -78,7 +78,7 @@
    "typ": "SRP",
    "nazwa": "SRP 41/2025 do zlecenia 16/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/016/SRP/U_102_20250414_s_41_Fabhalta_w_ref_zacz_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "328ce2eb145097a24a7fcd1630c48c73c1107432dba24b0726cbaae6702a766a",
    "rozmiar": 494197,
    "tekst": "teksty/aotmit/2025/016/SRP_328ce2eb14.txt",
@@ -88,7 +88,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 45/2025 do zlecenia 16/2025",
    "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/016/REK/RP%20nr%2045%202025%20Fabhalta%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "eb8d276bae554a52d3805d0700c94e86ddbe93c4f2deda26c072777286ea3000",
    "rozmiar": 458701,
    "tekst": "teksty/aotmit/2025/016/REK_eb8d276bae.txt",
@@ -107,5 +107,5 @@
  "lp": 16,
  "rok": 2025,
  "produkt_lista": "Fabhalta, Iptacopan, Kapsułki twarde, 200 mg, 56 kaps., GTIN: 07613421171520",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

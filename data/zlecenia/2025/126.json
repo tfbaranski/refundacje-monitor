@@ -12,7 +12,7 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/126/RPT/OT.422.0.41.2025%20zmiany%20PL%20B.128FM%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a5d139e790bc4a3e42cc5d127e4fcff38048499388d091267acb7b480a97f822",
    "rozmiar": 674525,
    "tekst": "teksty/aotmit/2025/126/RPT_a5d139e790.txt",
@@ -22,7 +22,7 @@
    "typ": "ORP",
    "nazwa": "ORP 140/2025 do zlecenia 126/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/126/ORP/U_249_20250811_o_140_ostra%20porfiria%20wątrobowa_inna_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f41579014a8c61204d492e9ddd71eeef5bd0ce730209d1cbe39c86a35c450d6c",
    "rozmiar": 315737,
    "tekst": "teksty/aotmit/2025/126/ORP_f41579014a.txt",
@@ -32,7 +32,7 @@
    "typ": "OPZ",
    "nazwa": "Opinia 72/2025 do zlecenia 126/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/126/OPZ/BP.422.25.2025.MWJ%20zmiany%20w%20B.128%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a8bff90fec3c73c90d93d9318b12f5efb1e0b785c9146710b08abfe3300fe1eb",
    "rozmiar": 300371,
    "tekst": "teksty/aotmit/2025/126/OPZ_a8bff90fec.txt",
@@ -49,5 +49,5 @@
  "lp": 126,
  "rok": 2025,
  "produkt_lista": "Zasadność wprowadzenia zmian w ramach programu lekowego B.128.FM leczenie chorych na ostrą porfirię wątrobową (AHP) u dorosłych i młodzieży w wieku od 12 lat (ICD-10: E80.2)",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

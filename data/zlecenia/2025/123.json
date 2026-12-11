@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 123/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/123/AW/123_Rybrevant_Lazcluze_OT.423.1.43.2025_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "55ef6e11abf479613eccc4e1bb97e076bbf86200b0cc5f6550a560441ef8679e",
    "rozmiar": 8230533,
    "tekst": "teksty/aotmit/2025/123/AW_55ef6e11ab.txt",
@@ -23,7 +23,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 123/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/123/AW/123_Rybrevant_Lazcluze_OT.423.1.43.2025_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "39f6fcbb984f54e25359c82ff21560ee8f3afaca7041d8d6034d1ace1b75c117",
    "rozmiar": 13436608,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/123_AW_39f6fcbb_123_Rybrevant_Lazcluze_OT.423.1.43.2025_AKL.pdf"
@@ -32,7 +32,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 123/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/123/AW/123_Rybrevant_Lazcluze_OT.423.1.43.2025_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b6128ae12f435154d652301d466c4754d459e7b6a4da9dc4af4ec90c85d0d252",
    "rozmiar": 10208948,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/123_AW_b6128ae1_123_Rybrevant_Lazcluze_OT.423.1.43.2025_AE.pdf"
@@ -41,7 +41,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 123/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/123/AW/123_Rybrevant_Lazcluze_OT.423.1.43.2025_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "fb517e3889f28893f654892196174c5ada04361e14ee2e3f305ce5a197d1f6fc",
    "rozmiar": 7050664,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/123_AW_fb517e38_123_Rybrevant_Lazcluze_OT.423.1.43.2025_BIA.pdf"
@@ -50,7 +50,7 @@
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 123/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/123/AW/123_Rybrevant_Lazcluze_OT.423.1.43.2025_uzupełnienia.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b62f6eacd3a2e706facc1d8258d39702d3d532345844f67e66608e3469f3719f",
    "rozmiar": 514074,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/123_AW_b62f6eac_123_Rybrevant_Lazcluze_OT.423.1.43.2025_uzupenienia.pdf"
@@ -59,7 +59,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 123/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/123/AWA/123_AWA_OT.423.1.43.2025_Rybrevant%20Lazcluze%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "723187d95e92f001482410e5e9485b1a3fa0acde740807910677268ece4b59bd",
    "rozmiar": 909881,
    "tekst": "teksty/aotmit/2025/123/AWA_723187d95e.txt",
@@ -69,7 +69,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 123/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/123/UW/123_UW_OT.423.1.44.2025_%20Rybrevant_Lazcluze.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "87770c167a6464725f9cfb57dfdf7038c7b018d2a9ffc918aa1ddb6fd21399d1",
    "rozmiar": 41435,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/123_UW_87770c16_123_UW_OT.423.1.44.2025__20Rybrevant_Lazcluze.docx"
@@ -78,7 +78,7 @@
    "typ": "SRP",
    "nazwa": "SRP 130/2025 do zlecenia: 123/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/123/SRP/20250930%20uchwała%20311%20stanowisko%20130%20Rybrevant%20w%20skartykuł%2035_zacz_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9ff0566a6d3075d260d4e73655e9d3e8353c80fb934209ad08f49ac75986a5cc",
    "rozmiar": 414765,
    "tekst": "teksty/aotmit/2025/123/SRP_9ff0566a6d.txt",
@@ -88,7 +88,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 137/2025 do zlecenia 123/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/123/REK/BIP%20RP%20nr%20137_2025%20Rybrevant%20podskórnie%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "37d75b93f2df4e40aaf699d8de52de91039e7db4afebaef10ecddabe4a2aa43f",
    "rozmiar": 426502,
    "tekst": "teksty/aotmit/2025/123/REK_37d75b93f2.txt",
@@ -109,5 +109,5 @@
  "lp": 123,
  "rok": 2025,
  "produkt_lista": "Rybrevant, Amivantamabum, roztwór do wstrzykiwań, 1600 mg, 1 fiol. 10 ml, kod GTIN: 05413868125801, Rybrevant, Amivantamabum, roztwór do wstrzykiwań, 2240 mg, 1 fiol. 10 ml, kod GTIN: 05413868125818",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

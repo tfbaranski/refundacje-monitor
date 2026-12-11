@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 78/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/078/AW/78_AW_OT.423.1.33.2025_Pluvicto_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "447f988b87adca93da5cf8d713fcd061892c72ce9e2a7fbc75e63833aecd71ba",
    "rozmiar": 4405083,
    "tekst": "teksty/aotmit/2025/078/AW_447f988b87.txt",
@@ -23,7 +23,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 78/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/078/AW/78_AW_OT.423.1.33.2025_Pluvicto_AK.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ba4e4b0fd0a57f9bd192d4ee2fd71fbe475c7c0bafd0ebb26a3975c6a8fe40ac",
    "rozmiar": 9907059,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/078_AW_ba4e4b0f_78_AW_OT.423.1.33.2025_Pluvicto_AK.pdf"
@@ -32,7 +32,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 78/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/078/AW/78_AW_OT.423.1.33.2025_Pluvicto_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "8e20e4011ed609359d8e36a89ea2d875daf0e56465a62abd56459c3e6f630f06",
    "rozmiar": 5993419,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/078_AW_8e20e401_78_AW_OT.423.1.33.2025_Pluvicto_AE.pdf"
@@ -41,7 +41,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 78/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/078/AW/78_AW_OT.423.1.33.2025_Pluvicto_AWB.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c02ae48fe5d7ddc8a1c1da7d662f06e7c6ed7defd6c0ea2489f73d3f4b51b3db",
    "rozmiar": 4013047,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/078_AW_c02ae48f_78_AW_OT.423.1.33.2025_Pluvicto_AWB.pdf"
@@ -50,7 +50,7 @@
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 78/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/078/AW/78_AW_OT.423.1.33.2025_Pluvicto_odp_wym_min.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f90b833f6ab54b8bd9b478eb25635f6f3713984001dafbe7bf21a6eb833237de",
    "rozmiar": 1494861,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/078_AW_f90b833f_78_AW_OT.423.1.33.2025_Pluvicto_odp_wym_min.pdf"
@@ -59,7 +59,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 78/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/078/AWA/78_AWA_OT.423.1.33.2025_Pluvicto_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "edf71e33ccd037853b980e643c8d5b6c13317e4d152b1e52dad7673b1f1eedb0",
    "rozmiar": 2168706,
    "tekst": "teksty/aotmit/2025/078/AWA_edf71e33cc.txt",
@@ -69,7 +69,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 78/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/078/UW/78_UW_FORM_OT.423.1.33.2025_Pluvicto.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "698b91ee0927d135be71cfcadd8e0317b137638db5d58cb95df540ba0c13a6eb",
    "rozmiar": 40968,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/078_UW_698b91ee_78_UW_FORM_OT.423.1.33.2025_Pluvicto.docx"
@@ -78,7 +78,7 @@
    "typ": "SRP",
    "nazwa": "SRP 103/2025 do zlecenia 78/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/078/SRP/U_235_20250804_s_103_Pluvicto_w%20ref_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "5892bc9e8418561a0403c864013877e972e8901b5d22cfa8a589e88f04409462",
    "rozmiar": 318113,
    "tekst": "teksty/aotmit/2025/078/SRP_5892bc9e84.txt",
@@ -88,7 +88,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 110/2025 do zlecenia MZ nr 78/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/078/REK/2025%2008%2006%20BP%20Rekomendacja%20nr%20110%202025%20Pluvicto%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c1d04f99fdb61cf77f286380ff6fa5d7f0a8dfef12d01e23d3ea5a27499ea0f3",
    "rozmiar": 383698,
    "tekst": "teksty/aotmit/2025/078/REK_c1d04f99fd.txt",
@@ -109,5 +109,5 @@
  "lp": 78,
  "rok": 2025,
  "produkt_lista": "Pluvicto, Lutetii (177Lu) vipivotidi tetraxetanum, Roztwór do wstrzykiwań / do infuzji, 1000 MBq/ml, 1 fiol., GTIN: 05909991502836",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

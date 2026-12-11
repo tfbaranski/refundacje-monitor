@@ -12,7 +12,7 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/024/RPT/OT.4211.2.2025_Raxone_16.05.2025_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "fcb37f0d35e90effc81b56e20846402e7936c991bdae365042d14d346bc0ea1b",
    "rozmiar": 928165,
    "tekst": "teksty/aotmit/2025/024/RPT_fcb37f0d35.txt",
@@ -22,7 +22,7 @@
    "typ": "SRP",
    "nazwa": "SRP 63/2025 do zlecenia 24/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/024/SRP/U_147_20250519_s_63_Raxone_import_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "84a953b1f07fe7a5adb2b632ffa23c409fedc889bb7b2e9e2d9b26a4e5e9b934",
    "rozmiar": 277925,
    "tekst": "teksty/aotmit/2025/024/SRP_84a953b1f0.txt",
@@ -32,7 +32,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 66/2025 do zlecenia MZ nr 24/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/024/REK/2025%2005%2022%20BP%20Rekomendacja%20nr%2066_2025%20Raxone%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "2b7209fcdbd2a9c44d76ad884a66e9b71bbadd24babd8884caa2d9c83a09b616",
    "rozmiar": 337770,
    "tekst": "teksty/aotmit/2025/024/REK_2b7209fcdb.txt",
@@ -49,5 +49,5 @@
  "lp": 24,
  "rok": 2025,
  "produkt_lista": "Raxone, Idebenonum, tabletki powlekane 150 mg",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 194/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/194/AW/194_AW_OTOW.423.2.1.2025_Jemperli_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ec4588d9592c7de2ea7014b80be8526ccb60e117710b4c682b755a8e0b2978b5",
    "rozmiar": 2945220,
    "tekst": "teksty/aotmit/2025/194/AW_ec4588d959.txt",
@@ -23,7 +23,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 194/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/194/AW/194_AW_OTOW.423.2.1.2025_Jemperli_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "2531340187478dc009952a9ed714bfc66edcbba2c6bdeba7b688c526e0c58963",
    "rozmiar": 13269860,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/194_AW_25313401_194_AW_OTOW.423.2.1.2025_Jemperli_AKL.pdf"
@@ -32,7 +32,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 194/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/194/AW/194_AW_OTOW.423.2.1.2025_Jemperli_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "2f965fcfe0b75bc97deedb3894fcfed16e898581e733e37d201ac20d19a326c6",
    "rozmiar": 9434204,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/194_AW_2f965fcf_194_AW_OTOW.423.2.1.2025_Jemperli_AE.pdf"
@@ -41,7 +41,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 194/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/194/AW/194_AW_OTOW.423.2.1.2025_Jemperli_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "43145a7a857e9420528666301c3341652e46adbde6b1ef34d1b9fd39d79bbc10",
    "rozmiar": 8878270,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/194_AW_43145a7a_194_AW_OTOW.423.2.1.2025_Jemperli_BIA.pdf"
@@ -50,7 +50,7 @@
    "typ": "AW",
    "nazwa": "Aneks do zlecenia 194/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/194/AW/194_AW_OTOW.423.2.1.2025_Jemperli_ODP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b533b9479f030170bc373b7a54db0691a4b1cfd547e12565980a390e4adddea5",
    "rozmiar": 1231025,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/194_AW_b533b947_194_AW_OTOW.423.2.1.2025_Jemperli_ODP.pdf"
@@ -59,7 +59,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 194/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/194/AWA/194_Jemperli_OTOW.423.2.1.2025_AWA_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "5510d9d91a8fa7aaec4eefdc506204fd0ef583a089dcf91644693db557b279ec",
    "rozmiar": 1634377,
    "tekst": "teksty/aotmit/2025/194/AWA_5510d9d91a.txt",
@@ -69,7 +69,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 194/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/194/UW/194%20formularz%20do%20uwag%20OTOW.423.2.1.2025_Jemperli.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "942ef083d54a42369c7f078333224addedbb5e82b73b60f6b904dff3b458aee9",
    "rozmiar": 36897,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/194_UW_942ef083_194_20formularz_20do_20uwag_20OTOW.423.2.1.2025_Jemperli.docx"
@@ -78,7 +78,7 @@
    "typ": "SRP",
    "nazwa": "SRP 7/2026 do zlecenia: 194/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/194/SRP/260126.015.7%20Jemperli%20artykuł%2035_zacz%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b445ae4523ac0c0aec1301c82ee3bad5b0bc6b9654f884798892b89a110d7906",
    "rozmiar": 472600,
    "tekst": "teksty/aotmit/2025/194/SRP_b445ae4523.txt",
@@ -88,7 +88,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 11/2026 do zlecenia 194/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/194/REK/2026%2001%2027%20Rekomendacja%2011_2026%20Jemperli%20Publikacja_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "04ede0c30096e916a9c889e290e065f67d4290d7024826215382ff79a498bd22",
    "rozmiar": 424664,
    "tekst": "teksty/aotmit/2025/194/REK_04ede0c300.txt",
@@ -114,5 +114,5 @@
  "lp": 194,
  "rok": 2025,
  "produkt_lista": "Jemperli, Dostarlimabum, Koncentrat do sporządzania roztworu do infuzji, 50 mg/ml, 1 fiol., GTIN: 05909991449872",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

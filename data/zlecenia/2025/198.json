@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 198/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/198/AW/198_AW_Mektovi%20+%20Braftovi_OTAD.423.2.5.2025_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "34e2ce0e7d775ca3fce88111ddf65f45e87b33e9caa006c2bd6a04cb9e5bfe51",
    "rozmiar": 55438837,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/198_AW_34e2ce0e_198_AW_Mektovi_20_20Braftovi_OTAD.423.2.5.2025_APD.pdf"
@@ -22,7 +22,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 198/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/198/AW/198_AW_Mektovi%20+%20Braftovi_OTAD.423.2.5.2025_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f1518b6507f435ef0dfd5b58c093240a962581e493ba9897aac1a8861e36cd00",
    "rozmiar": 19042362,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/198_AW_f1518b65_198_AW_Mektovi_20_20Braftovi_OTAD.423.2.5.2025_AKL.pdf"
@@ -31,7 +31,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 198/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/198/AW/198_AW_Mektovi%20+%20Braftovi_OTAD.423.2.5.2025_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "7b8df7c2eb0333f73994cef7c66ce68cb214599298dbcdbee3fa475cc0549fc9",
    "rozmiar": 49148790,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/198_AW_7b8df7c2_198_AW_Mektovi_20_20Braftovi_OTAD.423.2.5.2025_AE.pdf"
@@ -40,7 +40,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 198/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/198/AW/198_AW_Mektovi%20+%20Braftovi_OTAD.423.2.5.2025_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f6829d139f3fc34b617893358030526bd81ac0ee2d4f08117c00a9729bb0b09b",
    "rozmiar": 7551335,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/198_AW_f6829d13_198_AW_Mektovi_20_20Braftovi_OTAD.423.2.5.2025_BIA.pdf"
@@ -49,7 +49,7 @@
    "typ": "AW",
    "nazwa": "Odpowiedź do zlecenia 198/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/198/AW/198_AW_Mektovi%20+%20Braftovi_OTAD.423.2.5.2025_odpowiedź%20minimalne.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "45bf3cb74d230e2b9933cbe38d6c7b258c8b1a974421d50750f429837faa072f",
    "rozmiar": 3519971,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/198_AW_45bf3cb7_198_AW_Mektovi_20_20Braftovi_OTAD.423.2.5.2025_odpowiedz_20minimalne.pdf"
@@ -58,7 +58,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 198/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/198/AWA/198_OTAD.423.2.5.2025_Mektovi%20+%20Braftovi_AWA_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "1d246760a4ed0c85b54186ed032d7f3646fc30c5b52f7a08af21aa9f5d21a50a",
    "rozmiar": 1258544,
    "tekst": "teksty/aotmit/2025/198/AWA_1d246760a4.txt",
@@ -68,7 +68,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 198/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/198/UW/198_UW_FORM_OTAD.423.2.5.2025_Mektovi%20+%20Braftovi.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b8779bca2c414309fe3bd9aaeb064c0c73718072da28c8eea66fd723d9a7470a",
    "rozmiar": 43979,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/198_UW_b8779bca_198_UW_FORM_OTAD.423.2.5.2025_Mektovi_20_20Braftovi.docx"
@@ -77,7 +77,7 @@
    "typ": "SRP",
    "nazwa": "SRP 9/2026 do zlecenia: 198/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/198/SRP/260126.017.9%20Mektovi%20artykuł%2035%20zacz%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "bd7be2eba58396205572f79971ea883e9c1e77f3dc0cbbeb32f481602659beae",
    "rozmiar": 438803,
    "tekst": "teksty/aotmit/2025/198/SRP_bd7be2eba5.txt",
@@ -87,7 +87,7 @@
    "typ": "SRP",
    "nazwa": "SRP 10/2026 do zlecenia: 198/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/198/SRP/260126.018.10%20Braftovi%20artykuł%2035%20zacz%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ac43f665946439712f7de6e85acdd819bb83c7144fc7cd626f8e6bc9e0a70c3c",
    "rozmiar": 440402,
    "tekst": "teksty/aotmit/2025/198/SRP_ac43f66594.txt",
@@ -97,7 +97,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 13/2026 do zlecenia MZ nr 198/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/198/REK/Rekomendacja%20nr%2013_2026%20do%20zlecenia%20MZ%20nr%20198_2025_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "17c28554b0921be4baadaec97bc3f05bf128496d3bd7305090b3eb6d23beb36e",
    "rozmiar": 429887,
    "tekst": "teksty/aotmit/2025/198/REK_17c28554b0.txt",
@@ -107,7 +107,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 14/2026 do zlecenia MZ nr 198/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/198/REK/Rekomendacja%20nr%2014_2026%20do%20zlecenia%20MZ%20nr%20198_2025_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "92d0fc72b68310006e931b1b4434b345ac30028a13b91f62c6976c6f62aa2261",
    "rozmiar": 426969,
    "tekst": "teksty/aotmit/2025/198/REK_92d0fc72b6.txt",
@@ -127,5 +127,5 @@
  "lp": 198,
  "rok": 2025,
  "produkt_lista": "Mektovi, Binimetinibum, tabl. powl., 45 mg, 28 szt., kod GTIN: 03573994008231, Mektovi, Binimetinibum, tabl. powl., 15 mg, 84 szt., kod GTIN: 03573994003922, Braftovi, Encorafenibum, kaps. twarde, 75 mg, 42 szt. kod GTIN: 03573994003946",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

@@ -13,7 +13,7 @@
    "typ": "RPT",
    "nazwa": "RPT",
    "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/045/RPT/OT.4211.7.2025_Edarabid.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "0bb3e7a1a7b5cdddd250524ad5ceb1f26d8670f9363f463b1f455097ecb07052",
    "rozmiar": 640200,
    "tekst": "teksty/aotmit/2025/045/RPT_0bb3e7a1a7.txt",
@@ -23,7 +23,7 @@
    "typ": "SRP",
    "nazwa": "SRP 71/2025 do zlecenia 45/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/045/SRP/U_167_20250609_s_71_Edarabid_import_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "2a7cbd724fe07a1634a7ad9bbf9d1a59ea8d89af1549880d8ba1627c139b905d",
    "rozmiar": 252473,
    "tekst": "teksty/aotmit/2025/045/SRP_2a7cbd724f.txt",
@@ -33,7 +33,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 77/2025 do zlecenia MZ nr 45/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/045/REK/2025%2006%2026%20BP%20Rekomendacja%20nr%2077_2025%20Edarabid%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "309038885cab6d6c25f1a41dd98e625e4b92db16153381f9c392477e8167d60f",
    "rozmiar": 322946,
    "tekst": "teksty/aotmit/2025/045/REK_309038885c.txt",
@@ -50,5 +50,5 @@
  "lp": 45,
  "rok": 2025,
  "produkt_lista": "Edarabid, Edaravone, iniekcje 30 mg/20 ml",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

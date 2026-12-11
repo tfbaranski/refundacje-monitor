@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 39/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/039/AW/39_AW_OT.423.1.21.2025_Livmarli_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "8c9fe555bf35cc3afb10a9418bd385d1a3656f95637ade4261da244b8f5ecabf",
    "rozmiar": 1199002,
    "tekst": "teksty/aotmit/2025/039/AW_8c9fe555bf.txt",
@@ -23,7 +23,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 39/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/039/AW/39_AW_OT.423.1.21.2025_Livmarli%20_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "388293437863d42209744c983f71235186e6ad1c8252aadbbf1437681d938efe",
    "rozmiar": 4460173,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/039_AW_38829343_39_AW_OT.423.1.21.2025_Livmarli_20_AKL.pdf"
@@ -32,7 +32,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 39/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/039/AW/39_AW_OT.423.1.21.2025_Livmarli%20_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "698d42d643467fe02dfda99771a28a632b3eaa2843cfaff1b182f5b9ed547a92",
    "rozmiar": 1534110,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/039_AW_698d42d6_39_AW_OT.423.1.21.2025_Livmarli_20_AE.pdf"
@@ -41,7 +41,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 39/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/039/AW/39_AW_OT.423.1.21.2025_Livmarli%20_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a78903de2b5d43630eb1afa38dcdd58560b676b14f23b0cbe5bc3845089d8cf1",
    "rozmiar": 1598163,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/039_AW_a78903de_39_AW_OT.423.1.21.2025_Livmarli_20_BIA.pdf"
@@ -50,7 +50,7 @@
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 39/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/039/AW/39_AW_OT.423.1.21.2025_Livmarli%20_Uzupelnienia.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "8673666764ceeb87637038db6e7a57caa7b9130edcd306df644d4311e96b1f24",
    "rozmiar": 261774,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/039_AW_86736667_39_AW_OT.423.1.21.2025_Livmarli_20_Uzupelnienia.pdf"
@@ -59,7 +59,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 39/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/039/AWA/39_AWA_OT.423.1.21.2025_Livmarli_30.04.2025_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e61fb38ec060d90f257f7d684dacbcb64cc58ab184144177e993e51164c8d2ec",
    "rozmiar": 1720476,
    "tekst": "teksty/aotmit/2025/039/AWA_e61fb38ec0.txt",
@@ -69,7 +69,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 39/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/039/UW/39_UW_FORM_OT.423.1.21.2025_Livmarli.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c47459945cee32d51b632665f9258cbb274de24b1d8c64172a8d7496f906ceac",
    "rozmiar": 50612,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/039_UW_c4745994_39_UW_FORM_OT.423.1.21.2025_Livmarli.docx"
@@ -78,7 +78,7 @@
    "typ": "SRP",
    "nazwa": "SRP 55/2025 do zlecenia 39/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/039/SRP/U_131_20250512_s_55_Livmarli_w%20ref_zacz_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "52e3389bf600c5385a91a82cafd9f286d5bdd697224ee58520998845787933b2",
    "rozmiar": 500677,
    "tekst": "teksty/aotmit/2025/039/SRP_52e3389bf6.txt",
@@ -88,7 +88,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 60/2025 do zlecenia MZ nr 39/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/039/REK/2025%2005%2014%20BP%20Rekomendacja%20nr%2060%202025%20Livmarli%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "273da8d79995a3c73d67b471da84289ce27313429a1662169ad89f669de2db91",
    "rozmiar": 357150,
    "tekst": "teksty/aotmit/2025/039/REK_273da8d799.txt",
@@ -107,5 +107,5 @@
  "lp": 39,
  "rok": 2025,
  "produkt_lista": "Livmarli, Maralixibatum, Roztwór doustny, 9,5 mg/ml, 30 ml, GTIN: 08720696500012",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

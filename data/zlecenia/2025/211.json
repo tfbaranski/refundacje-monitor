@@ -12,7 +12,7 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/211/RPT/Raport_Iwilfin_BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "2dc9755b16afdfecedc1844d118743e49a43a91ce6bfe01a7d85d7d75242a10b",
    "rozmiar": 836314,
    "tekst": "teksty/aotmit/2025/211/RPT_2dc9755b16.txt",
@@ -22,7 +22,7 @@
    "typ": "SRP",
    "nazwa": "SRP 18/2026 do zlecenia 211/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/211/SRP/260203.033.18%20Iwilfin%20artykuł%2039_zacz_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "140313ce34bf5757a748742295d61f78992b7601dd2f2d809b6739a230996673",
    "rozmiar": 308628,
    "tekst": "teksty/aotmit/2025/211/SRP_140313ce34.txt",
@@ -32,7 +32,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 22/2026 do zlecenia MZ nr 211/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/211/REK/2026%2002%2006%20Rekomendacja%2022_2026%20Iwilfin_Biuletyn_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "fe5bebe528167965de7518bae071350c5460cd7b6c3a32575382bffcd136ee0d",
    "rozmiar": 391624,
    "tekst": "teksty/aotmit/2025/211/REK_fe5bebe528.txt",
@@ -49,5 +49,5 @@
  "lp": 211,
  "rok": 2025,
  "produkt_lista": "Iwilfin, Eflornithine, tabletki",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

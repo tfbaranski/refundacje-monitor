@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 184/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/184/AW/184_OTOW.423.4.1.2025_Coatoris_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "23e4a472b97e7134c9505d5accc178478a3f99616af053d13bd90f71e9749cc9",
    "rozmiar": 1909793,
    "tekst": "teksty/aotmit/2025/184/AW_23e4a472b9.txt",
@@ -23,7 +23,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 184/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/184/AW/184_OTOW.423.4.1.2025_Coatoris_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "6a234da5125057f9338ea11e6eb57cda3df848fca45f081f98cd74236d9d582c",
    "rozmiar": 6941890,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/184_AW_6a234da5_184_OTOW.423.4.1.2025_Coatoris_AKL.pdf"
@@ -32,7 +32,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 184/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/184/AW/184_OTOW.423.4.1.2025_Coatoris_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a3b7aeb863e57b010f7525e7cc742782f8e2f41ba982498a8cc6ae792c83e125",
    "rozmiar": 718346,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/184_AW_a3b7aeb8_184_OTOW.423.4.1.2025_Coatoris_AE.pdf"
@@ -41,7 +41,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 184/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/184/AW/184_OTOW.423.4.1.2025_Coatoris_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "99ce14587c6cff7b52f5c6c7c4006b60bb0263491c3ac28d2a826668e19a397f",
    "rozmiar": 833663,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/184_AW_99ce1458_184_OTOW.423.4.1.2025_Coatoris_BIA.pdf"
@@ -50,7 +50,7 @@
    "typ": "AW",
    "nazwa": "Aneks do zlecenia 184/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/184/AW/184_OTOW.423.4.1.2025_Coatoris_ODP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "307dbeac9a26ec032f159c74a58ae4abc4dd3cb80a8b5376389613cf9aa1ab63",
    "rozmiar": 313507,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/184_AW_307dbeac_184_OTOW.423.4.1.2025_Coatoris_ODP.pdf"
@@ -59,7 +59,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 184/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/184/AWA/184_OTOW.423.4.1.2025_Coatoris_AWA_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e407af56f0d5422ed30734850164a1fb78a9e6d5fb4132cfeab1bd71ae9dc2e4",
    "rozmiar": 1021070,
    "tekst": "teksty/aotmit/2025/184/AWA_e407af56f0.txt",
@@ -69,7 +69,7 @@
    "typ": "AWA",
    "nazwa": "Errata do Analizy Weryfikacyjnej Agencji do zlecenia 184/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/184/AWA/184%20ERRATA%20OTOW.423.4.1.2025%20Coatoris_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "896d37e7983d24511e73ec745fb0823602c4712e0aed01150bbbac4f1d559c57",
    "rozmiar": 202350,
    "tekst": "teksty/aotmit/2025/184/AWA_896d37e798.txt",
@@ -79,7 +79,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 184/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/184/UW/184%20uwagi%20do%20analizy%20OTOW.423.4.1.2025%20Coatoris.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "73a0b064e652d7792cee52495a35802333cc7aeec088a5af42ce8cd83be1da83",
    "rozmiar": 37122,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/184_UW_73a0b064_184_20uwagi_20do_20analizy_20OTOW.423.4.1.2025_20Coatoris.docx"
@@ -88,7 +88,7 @@
    "typ": "SRP",
    "nazwa": "SRP 3/2026 do zlecenia: 184/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/184/SRP/260119.007.3%20Coatoris%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "cd2d3ae18123e39fcc1c32a73716fbd7ba275d1f135601b3822f5a16eb9e3249",
    "rozmiar": 482081,
    "tekst": "teksty/aotmit/2025/184/SRP_cd2d3ae181.txt",
@@ -98,7 +98,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/184/REK/2026%2001%2021%20Rekomendacja%207_2026%20Coatoris%20Biuletyn_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "dd70b20b44e5b2df1c9d4ab0107818eb492fab186619d0bdfa5e6813bb2f5f88",
    "rozmiar": 473164,
    "tekst": "teksty/aotmit/2025/184/REK_dd70b20b44.txt",
@@ -120,5 +120,5 @@
  "lp": 184,
  "rok": 2025,
  "produkt_lista": "Coatoris, Ezetimibum + Atorvastatinum, tabl. powl., 10 mg + 80 mg, 30 szt., kod GTIN: 03838989773410",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

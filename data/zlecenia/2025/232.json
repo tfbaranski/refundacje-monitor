@@ -12,7 +12,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 232/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/232/AW/APD_Concizumab_v_2_0_2026_zaczernione.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "2cdf4a2ab0edd9fac91de6caa47cae4a76b3e7d18a35b638abb2b8c011f5803b",
    "rozmiar": 6577047,
    "tekst": "teksty/aotmit/2025/232/AW_2cdf4a2ab0.txt",
@@ -22,7 +22,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 232/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/232/AW/AK_Concizumab_v_2_0_2026_zaczernione.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ca1c1b8095590699308d0cca8da49f995ad505d909cb4c4afeadd8dce96315a1",
    "rozmiar": 6187002,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/232_AW_ca1c1b80_AK_Concizumab_v_2_0_2026_zaczernione.pdf"
@@ -31,7 +31,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 232/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/232/AW/CUA_Concizumab_v_2_0_2026_zaczernione.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "1f7916e52193e4f09d4d928913815bc280baab2557b2cbea86057338f5a25164",
    "rozmiar": 5046218,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/232_AW_1f7916e5_CUA_Concizumab_v_2_0_2026_zaczernione.pdf"
@@ -40,7 +40,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 232/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/232/AW/BIA_Concizumab_v1.0_2025_zaczernione.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "1e71e28da6d98b7d77a1b54955470f08d7c335221af261b3f8ce3908b67b6047",
    "rozmiar": 2289060,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/232_AW_1e71e28d_BIA_Concizumab_v1.0_2025_zaczernione.pdf"
@@ -49,7 +49,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 232/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/232/AWA/2026%2003%2018%20Analiza%20Alhemo%20Narodowy%20Program%20Leczenia%20Hemofilii%20BIP_REOTRP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "cd7313dc719474f2a49aebeec2345eafee82e37e47d7eabc92a4ba8b5c0b71c4",
    "rozmiar": 1106377,
    "tekst": "teksty/aotmit/2025/232/AWA_cd7313dc71.txt",
@@ -59,7 +59,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 232/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/232/UW/232_UW_FORM_OTAP.422.2.2.2025_Alhemo.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "0367df40d5ca6faff143e7f1983f929970f18034547722dc5fc86c6a1a38b1df",
    "rozmiar": 48205,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/232_UW_0367df40_232_UW_FORM_OTAP.422.2.2.2025_Alhemo.docx"
@@ -68,7 +68,7 @@
    "typ": "ORP",
    "nazwa": "ORP 40/2026 do zlecenia: 232/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/232/ORP/260330.079.40%20Alhemo%20artykuł%2031s_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "7adc3e4f3dfb958f21c4da2bab4d8f1fe096d94a521cbaf6f23e2ff302c63e8d",
    "rozmiar": 340209,
    "tekst": "teksty/aotmit/2025/232/ORP_7adc3e4f3d.txt",
@@ -78,7 +78,7 @@
    "typ": "OPZ",
    "nazwa": "Opinia nr 21/2026 do zlecenia MZ nr 232/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/232/OPZ/2026%2004%2008%20Narodowy%20Program%20Opinia%20Alhemo%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "63c226e666743d9faa828e1c77883c366b763744fdc3b0fa76621560a247b8ea",
    "rozmiar": 335599,
    "tekst": "teksty/aotmit/2025/232/OPZ_63c226e666.txt",
@@ -97,5 +97,5 @@
  "lp": 232,
  "rok": 2025,
  "produkt_lista": "Zasadność włączenia do modułu programu polityki zdrowotnej pn. „Narodowy pogram leczenia chorych na hemofilię i pokrewne skazy krwotoczne na lata 2024-2028” produktu leczniczego Alhemo (concizumab) dla pacjentów z hemofilią A lub B powikłaną inhibitorem, wraz z wskazaniem kryteriów włączenia (w przypadku zasadności włączenia)",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

@@ -12,7 +12,7 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/241/RPT/OT.422.1.6.2025%20Telmis_%20Amlodi_Hydrochloro%20Raport_zakreślenia_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e583ce738d568753d0f9a3ab89f4e0e2f85a37dcdb77f6c70966b2201db8dcfc",
    "rozmiar": 1131021,
    "tekst": "teksty/aotmit/2025/241/RPT_e583ce738d.txt",
@@ -29,5 +29,5 @@
  "lp": 241,
  "rok": 2025,
  "produkt_lista": "Zastosowanie leków zawierających w składzie Telmisartanum + Amlodipini besilas + Hydrochlorothiazidum",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

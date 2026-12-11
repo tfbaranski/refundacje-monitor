@@ -11,7 +11,7 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/224/RPT/Raport%20Biopsja%20przytarczyc%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "abe3c68d036b7f90d39f1f7be3b043f90c55b805d16d8b7f1fd1c5d4d4957b7b",
    "rozmiar": 9138923,
    "tekst": "teksty/aotmit/2025/224/RPT_abe3c68d03.txt",
@@ -21,7 +21,7 @@
    "typ": "SRP",
    "nazwa": "SRP 21/2026 do zlecenia: 224/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/224/SRP/260216.040.21%20Biopsja%20przytarczyc%20artykuł%2031c_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c8b88eed28207dbc1c6d0b4da4d1e25ed6553fc2f00d22bea7d3c70dff8935db",
    "rozmiar": 333898,
    "tekst": "teksty/aotmit/2025/224/SRP_c8b88eed28.txt",
@@ -31,7 +31,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja Prezesa nr 25/2026 do zlecenia MZ 224/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/224/REK/Rekomendacja%2025%202026%20Biopsja%20przytarczyc.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9b3ac6cc273f182f9cda7c1e5bbfb82119286768d32cf2ce75b8398572dfdb5c",
    "rozmiar": 616518,
    "tekst": "teksty/aotmit/2025/224/REK_9b3ac6cc27.txt",
@@ -48,5 +48,5 @@
  "lp": 224,
  "rok": 2025,
  "produkt_lista": "Zasadność zakwalifikowania świadczenia „biopsja przytarczyc”, jako świadczenia gwarantowanego z zakresu ambulatoryjnej opieki specjalistycznej",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

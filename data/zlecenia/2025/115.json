@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 115/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/115/AW/115_AW_DRe.423.1.4.2025_Adcetris_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "63020094a5eab800d3923953b8078f259d0a430eeb2032b3c28e17c2d2a1023c",
    "rozmiar": 11008911,
    "tekst": "teksty/aotmit/2025/115/AW_63020094a5.txt",
@@ -23,7 +23,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 115/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/115/AW/115_AW_DRe.423.1.4.2025_Adcetris_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "7c1cae1e0b1b0b2eaedbd7493910a4eb2d6743569d32f02fad18b7425246145f",
    "rozmiar": 14152082,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/115_AW_7c1cae1e_115_AW_DRe.423.1.4.2025_Adcetris_AKL.pdf"
@@ -32,7 +32,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna CMA do zlecenia 115/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/115/AW/115_AW_DRe.423.1.4.2025_Adcetris_AE_CMA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "2b6d218cfbf0fae0d21159b27a0627aca8da74fc5056e48333629854d896d51f",
    "rozmiar": 3218593,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/115_AW_2b6d218c_115_AW_DRe.423.1.4.2025_Adcetris_AE_CMA.pdf"
@@ -41,7 +41,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna CUA do zlecenia 115/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/115/AW/115_AW_DRe.423.1.4.2025_Adcetris_AE_CUA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "d85983b5811663224f9194ac038cf8dc20fdd10b3ce909ae11966db938443105",
    "rozmiar": 6659368,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/115_AW_d85983b5_115_AW_DRe.423.1.4.2025_Adcetris_AE_CUA.pdf"
@@ -50,7 +50,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 115/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/115/AW/115_AW_DRe.423.1.4.2025_Adcetris_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "39088b828357e12e268bf6420bb07b5811f0476ec791e9c649b30eb91242c30b",
    "rozmiar": 4690552,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/115_AW_39088b82_115_AW_DRe.423.1.4.2025_Adcetris_BIA.pdf"
@@ -59,7 +59,7 @@
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 115/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/115/AW/115_AW_DRe.423.1.4.2025_Adcetris_ODP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "d0a02e627b5a9dfae446311d2eb80e3558123d692fa40b6625f7370008ef6ab2",
    "rozmiar": 15824965,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/115_AW_d0a02e62_115_AW_DRe.423.1.4.2025_Adcetris_ODP.pdf"
@@ -68,7 +68,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 115/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/115/AWA/115_AWA_DRe.423.1.4.2025_Adcetris_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "21631c2d29fce4e8fe7e4dd666ad1ea8f9b63836bb31fe839a75ef223f0c721d",
    "rozmiar": 1538494,
    "tekst": "teksty/aotmit/2025/115/AWA_21631c2d29.txt",
@@ -78,7 +78,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 115/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/115/UW/115_UW_FORM_DRe.423.1.4.2025_Adcetris.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "94edf1e4d4286d31ada5c1e8880226e7e38f4c8aa55b95a506a215d5368a9082",
    "rozmiar": 37437,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/115_UW_94edf1e4_115_UW_FORM_DRe.423.1.4.2025_Adcetris.docx"
@@ -87,7 +87,7 @@
    "typ": "SRP",
    "nazwa": "SRP 145/2025 do zlecenia 115/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/115/SRP/20251020%20uchwała%20336%20stanowisko%20145%20Adcetris%20artykuł%2035_zacz_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e6c43b13f3eb31b06696b748f6c28e6d62c34bca1f5509b1455334baf1ef45b8",
    "rozmiar": 477828,
    "tekst": "teksty/aotmit/2025/115/SRP_e6c43b13f3.txt",
@@ -97,7 +97,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 153/2025 do zlecenia 115/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/115/REK/BIP%20RP%20153%202025%20Adcetris_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "4777f537c23a252b573d2abffd5ad02bc00b340291dc5e81613952805ad59ae4",
    "rozmiar": 499527,
    "tekst": "teksty/aotmit/2025/115/REK_4777f537c2.txt",
@@ -114,5 +114,5 @@
  "lp": 115,
  "rok": 2025,
  "produkt_lista": "Adcetris, Brentuximabum vedotinum, proszek do sporządzania koncentratu roztworu do infuzji, 50 mg, 1 fiol., GTIN: 05909991004545",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

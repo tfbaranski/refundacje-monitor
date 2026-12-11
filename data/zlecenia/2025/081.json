@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 81/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/081/AW/Phesgo%20APD%20v_1.0%20(2025)%20(wersja%20czarna)_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "af5eb4df5d2e5161fb45be9563f8459efc60781df77f75288e257a33b1f4c1a5",
    "rozmiar": 1431538,
    "tekst": "teksty/aotmit/2025/081/AW_af5eb4df5d.txt",
@@ -23,7 +23,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 81/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/081/AW/Phesgo%20AKL%20v_1.0%20(2025)%20(wersja%20czarna)_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "d91dcfef2b2a3ba903fede6f608d155e4c85a3d751ed3a043bbce186f8a8d96a",
    "rozmiar": 2882825,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/081_AW_d91dcfef_Phesgo_20AKL_20v_1.0_20_2025_20_wersja_20czarna__REOPTR.pdf"
@@ -32,7 +32,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 81/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/081/AW/Phesgo%20AE%20v_1.1%20(2025)%20(wersja%20czarna)_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "024afc4201a96ee7e9ef10d6da7709607122e24241993d1eb2235106d208fdbb",
    "rozmiar": 1022615,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/081_AW_024afc42_Phesgo_20AE_20v_1.1_20_2025_20_wersja_20czarna__REOPTR.pdf"
@@ -41,7 +41,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 81/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/081/AW/Phesgo%20BIA%20v_1.1%20(2025)%20(wersja%20czarna)_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "72e49df67665b3fdf2884abc1a6b1e912e5b73bdb116f11c1c6ccbbcab9bc280",
    "rozmiar": 1432949,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/081_AW_72e49df6_Phesgo_20BIA_20v_1.1_20_2025_20_wersja_20czarna__REOPTR.pdf"
@@ -50,7 +50,7 @@
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 81/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/081/AW/Phesgo%202025%20odpowiedz%20na%20minimalne%202025%2006%2026%20(wersja%20czarna)_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e28abaecfa2b1aeba7d404fdb055897b198006b7b54c4890cc94a7ee0c0be5bf",
    "rozmiar": 447725,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/081_AW_e28abaec_Phesgo_202025_20odpowiedz_20na_20minimalne_202025_2006_2026_20_wersja_20czarna__REOPTR.pdf"
@@ -59,7 +59,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 81/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/081/AWA/81_OT.423.1.34.2025_Phesgo_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c6e59d7e22c57dc53bcfc33b17d7ffe7fdad7ce41448aee6bfbc51f2275b48b2",
    "rozmiar": 1186175,
    "tekst": "teksty/aotmit/2025/081/AWA_c6e59d7e22.txt",
@@ -69,7 +69,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 81/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/081/UW/81_UW_FORM_OT.423.1.34.2025_Phesgo.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "6f367c606545547e1a712af8ce5417775fc3421337f350efabf6071f358e497e",
    "rozmiar": 40762,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/081_UW_6f367c60_81_UW_FORM_OT.423.1.34.2025_Phesgo.docx"
@@ -78,7 +78,7 @@
    "typ": "SRP",
    "nazwa": "SRP 106/2025 do zlecenia 81/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/081/SRP/U_242_20250805_s_106_Phesgo_w%20ref_zacz_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "1138e2f083890aeefcb1b9ddf976417880d3e8d8e50de15c6736f0a0841bd3df",
    "rozmiar": 472142,
    "tekst": "teksty/aotmit/2025/081/SRP_1138e2f083.txt",
@@ -88,7 +88,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja 113/2025 do zlecenia 81/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/081/REK/2025%2008%2007%20BP%20Rekomendacja%20nr%20113%202025%20Phesgo%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "39502d7b3bf263ebd75364245d74c9dea992fd1d3586c7471f951395c6f9fbc0",
    "rozmiar": 340202,
    "tekst": "teksty/aotmit/2025/081/REK_39502d7b3b.txt",
@@ -123,5 +123,5 @@
  "lp": 81,
  "rok": 2025,
  "produkt_lista": "Phesgo, Trastuzumabum + Pertuzumabum, Roztwór do wstrzykiwań, 600 mg + 1200 mg, 1 fiol. 10 ml, GTIN: 07613326036023, Phesgo, Trastuzumabum + Pertuzumabum, Roztwór do wstrzykiwań, 600 mg + 600 mg, 1 fiol. 10ml, GTIN: 07613326036191",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

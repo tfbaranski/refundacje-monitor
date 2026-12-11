@@ -11,7 +11,7 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/018/RPT/WS.420.4.2025%20RAPORT%20cholangiopankreatoskopia_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "712ca6dd689cc26bd16fb307faf0ad3ff172892295c80f6b29581b289b5575b8",
    "rozmiar": 3444525,
    "tekst": "teksty/aotmit/2025/018/RPT_712ca6dd68.txt",
@@ -21,7 +21,7 @@
    "typ": "SRP",
    "nazwa": "SRP 109/2025 do zlecenia 18/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/018/SRP/U_248_20250811_s_109_drogi%20żółciowe_trzustkowe_kw%20św_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "d57ee4cf877308d661d9a37106961821e0fafb502381fcb352a16a0a0a1ae11d",
    "rozmiar": 310924,
    "tekst": "teksty/aotmit/2025/018/SRP_d57ee4cf87.txt",
@@ -31,7 +31,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 116/2025 do zlecenia 18/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/018/REK/RP_116_2025_cholangiopankreatoskopia%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "0f02c7a27a7ce6fa5b306363001d288cec8a3a6d1d08c79cc13120ba2716ffd5",
    "rozmiar": 524515,
    "tekst": "teksty/aotmit/2025/018/REK_0f02c7a27a.txt",
@@ -48,5 +48,5 @@
  "lp": 18,
  "rok": 2025,
  "produkt_lista": "Zasadność zakwalifikowania świadczenia diagnostyczno-leczniczego dróg żółciowych/trzustkowych z zastosowaniem systemu do bezpośredniej wizualizacji jako świadczenia gwarantowanego z zakresu leczenia szpitalnego",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

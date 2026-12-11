@@ -12,7 +12,7 @@
    "typ": "SRP",
    "nazwa": "SRP 132/2025 do zlecenia: 82/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/082/SRP/20250930%20uchwała%20313%20stanowisko%20132%20EAA%20artykuł%2039_zacz_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9d1f7ece99d9446f5c19d1dd196d112a4781a7828505d3645fe8da869e49a939",
    "rozmiar": 296551,
    "tekst": "teksty/aotmit/2025/082/SRP_9d1f7ece99.txt",
@@ -22,7 +22,7 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/082/RPT/OT.4211.11.2025_EAA%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9833c15ef5212a9cfce29e19380af8caaade364b645fce129fb5189affc29441",
    "rozmiar": 585412,
    "tekst": "teksty/aotmit/2025/082/RPT_9833c15ef5.txt",
@@ -32,7 +32,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 139/2025 do zlecenia 82/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/082/REK/2025%2010%2014%20BP%20RP%20nr%20139_2025%20EAA%20ZEW%20PAK.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "d9cd445309b2d9f3c7e1359486817927da81e52788fcc987441b1b852e31ec52",
    "rozmiar": 368212,
    "tekst": "teksty/aotmit/2025/082/REK_d9cd445309.txt",
@@ -49,5 +49,5 @@
  "lp": 82,
  "rok": 2025,
  "produkt_lista": "Zasadność wydawania zgód na refundację środka spożywczego specjalnego przeznaczenia żywieniowego: EAA, proszek do sporządzania zawiesiny doustnej, saszetki 12,5 g",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

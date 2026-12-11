@@ -11,7 +11,7 @@
    "typ": "ORP",
    "nazwa": "ORP 146/2025 do zlecenia 128/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/128/ORP/U_255_20250811_o_146_rytuksymab%20B.135_off-label_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "6f46fba67f4d2fdcaf225c5198c81c495814908b2b5ce6441e238f9be70c31ba",
    "rozmiar": 319549,
    "tekst": "teksty/aotmit/2025/128/ORP_6f46fba67f.txt",
@@ -28,5 +28,5 @@
  "lp": 128,
  "rok": 2025,
  "produkt_lista": "Zastosowanie substancji czynnej Rituximabum we wskazaniu pozarejestracyjnym w ramach programu lekowego B.135. leczenie pacjentów z chorobą śródmiąższową płuc (ICD-10: D86, J67.0-J67.9, J84.1, J84.8, J84.9, J99.0, J99.1, M34)",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

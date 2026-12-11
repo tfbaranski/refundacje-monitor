@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 28/2025",
    "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/028/AW/028_AW_OT.423.1.13.2025_Balversa_APD_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "6b5d895fee696ad567da7247d6bb72abb5aad566b19bad43191a63a8fb9750de",
    "rozmiar": 1706944,
    "tekst": "teksty/aotmit/2025/028/AW_6b5d895fee.txt",
@@ -23,7 +23,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 28/2025",
    "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/028/AW/028_AW_OT.423.1.13.2025_Balversa_AKL_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "126610aceea72b5119a2f2ea542b0c7ea523af97e91bd1a61296a0104bbac09a",
    "rozmiar": 2892984,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/028_AW_126610ac_028_AW_OT.423.1.13.2025_Balversa_AKL_REOPTR.pdf"
@@ -32,7 +32,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 28/2025",
    "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/028/AW/028_AW_OT.423.1.13.2025_Balversa_AE_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "97002be1cef5ec584c6a7d8720d57c6b95846d8e09ba784a7d1a36c6d6f747ab",
    "rozmiar": 1716831,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/028_AW_97002be1_028_AW_OT.423.1.13.2025_Balversa_AE_REOPTR.pdf"
@@ -41,7 +41,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 28/2025",
    "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/028/AW/028_AW_OT.423.1.13.2025_Balversa_BIA_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "08bbe08d6832e7fe57fb198ba3feb0ab23a3c9af80ebb7ff19b4d51d5768c72c",
    "rozmiar": 1345598,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/028_AW_08bbe08d_028_AW_OT.423.1.13.2025_Balversa_BIA_REOPTR.pdf"
@@ -50,7 +50,7 @@
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 28/2025",
    "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/028/AW/028_AW_OT.423.1.13.2025_Balversa_ODP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ec2eb14a1fb09052d5b3f880cc0476f2660f4cf3d6ee7c7898f617bff85284ba",
    "rozmiar": 567780,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/028_AW_ec2eb14a_028_AW_OT.423.1.13.2025_Balversa_ODP_REOPTR.pdf"
@@ -59,7 +59,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 28/2025",
    "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/028/AWA/028_AWA_OT.423.1.13.2025_Balversa_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "0cc674481d4d6f2966d689555ced419faf5932c166a9512e063833aeab74944f",
    "rozmiar": 1743247,
    "tekst": "teksty/aotmit/2025/028/AWA_0cc674481d.txt",
@@ -69,7 +69,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 28/2025",
    "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/028/UW/028_UW_FORM_OT.423.1.13.2025_Balversa.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "0293f597d4dccfd4c099340d90607ff0164bd393fab38fe4b6b35d3b64fb185d",
    "rozmiar": 52368,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/028_UW_0293f597_028_UW_FORM_OT.423.1.13.2025_Balversa.docx"
@@ -78,7 +78,7 @@
    "typ": "SRP",
    "nazwa": "SRP 51/2025 do zlecenia 28/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/028/SRP/U_121_20250505_s_51_Balversa_w%20ref_zacz_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "1e42ac2b701456ade646b2c5d4c743b13e75ece8e70cb5ab88ca0c5349ec30a4",
    "rozmiar": 392870,
    "tekst": "teksty/aotmit/2025/028/SRP_1e42ac2b70.txt",
@@ -88,7 +88,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja 55/2025 do zlecenia 28/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/028/REK/BP%20RP%2055_2025%20Balversa%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ee421ccad755d1944d78832a535e7b68dce6aca99f449ea421b7be14c6a62191",
    "rozmiar": 398468,
    "tekst": "teksty/aotmit/2025/028/REK_ee421ccad7.txt",
@@ -107,5 +107,5 @@
  "lp": 28,
  "rok": 2025,
  "produkt_lista": "Balversa, Erdafitinibum, tabl. powl., 4 mg, 28 szt., GTIN: 05413868125863; Balversa, Erdafitinibum, tabl. powl., 5 mg, 28 szt., GTIN: 05413868125757; Balversa, Erdafitinibum, tabl. powl., 3 mg, 84 szt., GTIN: 05413868125771; Balversa, Erdafitinibum, tabl. powl., 3 mg, 56 szt., GTIN: 05413868125870; Balversa, Erdafitinibum, tabl. powl., 4 mg, 56 szt., GTIN: 05413868125764",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

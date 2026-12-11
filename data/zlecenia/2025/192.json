@@ -12,7 +12,7 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/192/RPT/Renastep_Raport_BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ecb81764cb680eaa657678ed0a8ac152c3cce22fbabec1ad0f93a50b860d0c1c",
    "rozmiar": 348317,
    "tekst": "teksty/aotmit/2025/192/RPT_ecb81764cb.txt",
@@ -22,7 +22,7 @@
    "typ": "SRP",
    "nazwa": "SRP 171/2025 do zlecenia 192/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/192/SRP/20251124%20uchwała%20378%20stanowisko%20171%20Renastep%20artykuł%2039_zcz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "528587329cbc2f49207084dd5c512d620bd1193f7ce08a75936f2e53491af64c",
    "rozmiar": 316400,
    "tekst": "teksty/aotmit/2025/192/SRP_528587329c.txt",
@@ -32,7 +32,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja Prezesa nr 185/2025 do zlecenia 192/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/192/REK/2025%2011%2027%20Rekomendacja%20185_2025%20Renastep%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "54a4326bc4ac17fa23633e5e0515d142424bb764389774b52e5618b26e815652",
    "rozmiar": 322974,
    "tekst": "teksty/aotmit/2025/192/REK_54a4326bc4.txt",
@@ -49,5 +49,5 @@
  "lp": 192,
  "rok": 2025,
  "produkt_lista": "Renastep, roztwór doustny, butelka, 125 ml",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

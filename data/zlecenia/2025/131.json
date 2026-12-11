@@ -11,7 +11,7 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/131/RPT/OT.422.1.8.2025_RTX_off_B.150_BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "92d7d4dafb399eff5710547a332d5f8c8d8a252330b9c02f5b78c461483ded91",
    "rozmiar": 1720180,
    "tekst": "teksty/aotmit/2025/131/RPT_92d7d4dafb.txt",
@@ -28,5 +28,5 @@
  "lp": 131,
  "rok": 2025,
  "produkt_lista": "Zastosowanie rytuksymabu we wskazaniu pozarejestracyjnym w ramach programulekowego B.150 leczenie chorych z toczniem rumieniowatym układowym (TRU, SLE) (ICD-10: M32)",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 234/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/234/AW/234_Spevigo_DOWM.423.1.1.2025_APD_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e993ba2d7c615232ec8de760aca913c59fcc96e4e6f1cbf61b30ffe98eef81c6",
    "rozmiar": 1958301,
    "tekst": "teksty/aotmit/2025/234/AW_e993ba2d7c.txt",
@@ -23,7 +23,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 234/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/234/AW/234_Spevigo_DOWM.423.1.1.2025_AKL_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "40c3485f0d2cf8ee206de3ddb6e2cffad531c88ba5f7a0d037d9ea420ead3956",
    "rozmiar": 1947439,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/234_AW_40c3485f_234_Spevigo_DOWM.423.1.1.2025_AKL_REOPTR.pdf"
@@ -32,7 +32,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 234/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/234/AW/234_Spevigo_DOWM.423.1.1.2025_AE_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c972189d38fb350ec0cc98a6b1c753620767e8c5ec5c76cd6baa5209b00ed28d",
    "rozmiar": 1641506,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/234_AW_c972189d_234_Spevigo_DOWM.423.1.1.2025_AE_REOPTR.pdf"
@@ -41,7 +41,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 234/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/234/AW/234_Spevigo_DOWM.423.1.1.2025_BIA_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "5b50a6550b733f38c3968bdaaa457a9afd9c0f0045cb13cf3de20684c2dba4b0",
    "rozmiar": 983738,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/234_AW_5b50a655_234_Spevigo_DOWM.423.1.1.2025_BIA_REOPTR.pdf"
@@ -50,7 +50,7 @@
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 234/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/234/AW/234_Spevigo_DOWM.423.1.1.2025_odp_wym_min_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "998f2499befd02f6de07f285351c65a8e1a60cacdb879a104f7cc57347f01748",
    "rozmiar": 277618,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/234_AW_998f2499_234_Spevigo_DOWM.423.1.1.2025_odp_wym_min_REOPTR.pdf"
@@ -59,7 +59,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 234/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/234/AWA/234_Spevigo_DOWM.423.1.1.2025_AWA_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "030aec93a33d2b599e0dcfa5c166d72c43544b21555c0b336643dca412d370e3",
    "rozmiar": 1697688,
    "tekst": "teksty/aotmit/2025/234/AWA_030aec93a3.txt",
@@ -69,7 +69,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 234/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/234/UW/234%20formularz%20uwag%20DOWM.423.1.1.2025%20Spevigo%20leczenie.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b7f01e752156733961ac9d8e6684362ff9083fad584102046453fd1089e51102",
    "rozmiar": 46710,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/234_UW_b7f01e75_234_20formularz_20uwag_20DOWM.423.1.1.2025_20Spevigo_20leczenie.docx"
@@ -78,7 +78,7 @@
    "typ": "SRP",
    "nazwa": "SRP 14/2026 do zlecenia 234/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/234/SRP/260203.029.14%20Spevigo%20koncentrat%20-%20leczenie%20artykuł%2035_zacz_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9dfb444fe793cc14ccc8d54af01effd48f698c00357b61f870a686a7d2015154",
    "rozmiar": 473930,
    "tekst": "teksty/aotmit/2025/234/SRP_9dfb444fe7.txt",
@@ -88,7 +88,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 18/2026 do zlecenia MZ nr 234/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/234/REK/234_REK_20260206_Rekomendacja_18_2026_Spevigo_leczenie_Biuletyn_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "849b15fad6cda2c4f0c66389b1eecb232daa6a16503ef7b09ff32425203db9b4",
    "rozmiar": 537386,
    "tekst": "teksty/aotmit/2025/234/REK_849b15fad6.txt",
@@ -107,5 +107,5 @@
  "lp": 234,
  "rok": 2025,
  "produkt_lista": "Spevigo, Spesolimabum, Koncentrat do sporządzania roztworu do infuzji, 450 mg, 2 fiolki, GTIN: 05909991498924",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

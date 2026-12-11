@@ -13,7 +13,7 @@
    "typ": "SRP",
    "nazwa": "SRP 83/2025 do zlecenia 70/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/070/SRP/U_201_20250714_s_83_Bimzelx_w%20ref_zacz_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "04046b085111989567394dbca83ae0aadd0bcff20086abcb966e829da76db2cb",
    "rozmiar": 404243,
    "tekst": "teksty/aotmit/2025/070/SRP_04046b0851.txt",
@@ -23,7 +23,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 77/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/070/AW/70_AW_Bimzelx_OT.423.1.31.2025_APD_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "49863ecf3ec3f76a4b73c59a8cad9688135d90e53bc65b7ab0f6da298ee8cb77",
    "rozmiar": 2258987,
    "tekst": "teksty/aotmit/2025/070/AW_49863ecf3e.txt",
@@ -33,7 +33,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 77/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/070/AW/70_AW_Bimzelx_OT.423.1.31.2025_AKL_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "8b3124ecc6ef43da642536120c5fcd93778b5ad344fcb1e0e9d0a02b6b9e86ce",
    "rozmiar": 6632501,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/070_AW_8b3124ec_70_AW_Bimzelx_OT.423.1.31.2025_AKL_REOPTR.pdf"
@@ -42,7 +42,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 77/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/070/AW/70_AW_Bimzelx_OT.423.1.31.2025_AE_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "fadfac94d0db82e82d99dbf9044cb085adc55ce40c780cda4cfc126e0d5303f8",
    "rozmiar": 3451845,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/070_AW_fadfac94_70_AW_Bimzelx_OT.423.1.31.2025_AE_REOPTR.pdf"
@@ -51,7 +51,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 77/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/070/AW/70_AW_Bimzelx_OT.423.1.31.2025_BIA_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "55e17ef33ab2d0640177e9d12b325f91bfa92f3670b1c613ad7a379b1cb60db7",
    "rozmiar": 1013214,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/070_AW_55e17ef3_70_AW_Bimzelx_OT.423.1.31.2025_BIA_REOPTR.pdf"
@@ -60,7 +60,7 @@
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 77/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/070/AW/70_AW_Bimzelx_OT.423.1.31.2025_odp%20wym%20min_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "5771063c1850682591a585502fefea96921f677ecb9ab322be81b282bdd26398",
    "rozmiar": 294185,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/070_AW_5771063c_70_AW_Bimzelx_OT.423.1.31.2025_odp_20wym_20min_REOPTR.pdf"
@@ -69,7 +69,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 77/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/070/AWA/70_OT.423.1.31.2025_Bimzelx_AWA_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "8178a946640cc0413274dbd96c4acb0562a2d3e888f73f7a0abe2de5de265151",
    "rozmiar": 1123702,
    "tekst": "teksty/aotmit/2025/070/AWA_8178a94664.txt",
@@ -79,7 +79,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 77/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/070/UW/70_UW_FORM_OT.423.1.31.2025_Bimzelx.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "2c92b54bcbd7445885cb80e5fc3414fcfd28a9bb4b983d8c85ea697a78c238df",
    "rozmiar": 45406,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/070_UW_2c92b54b_70_UW_FORM_OT.423.1.31.2025_Bimzelx.docx"
@@ -88,7 +88,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 90/2025 do zlecenia MZ nr 70/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/070/REK/2025%2007%2016%20BP%20RP%20nr%2090_2025%20Bimzelx%20publikacja_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a306a70f61ca9bbf0a229929c3c588477644d6d62b219aae72f326f129042ee4",
    "rozmiar": 387326,
    "tekst": "teksty/aotmit/2025/070/REK_a306a70f61.txt",
@@ -107,5 +107,5 @@
  "lp": 70,
  "rok": 2025,
  "produkt_lista": "Bimzelx, Bimekizumabum, Roztwór do wstrzykiwań we wstrzykiwaczu, 320 mg, 1 wstrzykiwacz 2 ml półautomatyczny napełniony, GTIN: 05413787222957",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 98/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/098/AW/98_AW_DRe.423.1.1.2025_Tevimbra_B.58_GC_GEJC_I_linia_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "67b3e53831185678810355a303f7a530d6b49bc7224af317e3a1e9868c0c7d1f",
    "rozmiar": 7644211,
    "tekst": "teksty/aotmit/2025/098/AW_67b3e53831.txt",
@@ -23,7 +23,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 98/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/098/AW/98_AW_DRe.423.1.1.2025_Tevimbra_B.58_GC_GEJC_I_linia_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "cf723af3a9c499103566b2c7bf0da2cd1875ef3c0cedbcf60913e785c7ed14f9",
    "rozmiar": 12372949,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/098_AW_cf723af3_98_AW_DRe.423.1.1.2025_Tevimbra_B.58_GC_GEJC_I_linia_AKL.pdf"
@@ -32,7 +32,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 98/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/098/AW/98_AW_DRe.423.1.1.2025_Tevimbra_B.58_GC_GEJC_I_linia_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c5a482939ba357954275ae9ce081a6989b7d6266f64bb7db2eeae448589f10df",
    "rozmiar": 6441632,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/098_AW_c5a48293_98_AW_DRe.423.1.1.2025_Tevimbra_B.58_GC_GEJC_I_linia_AE.pdf"
@@ -41,7 +41,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 98/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/098/AW/98_AW_DRe.423.1.1.2025_Tevimbra_B.58_GC_GEJC_I_linia_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "d84bdb402d71eec278eef970631e5a105244eca6c19da2f665d39c29cd8a8a25",
    "rozmiar": 10213498,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/098_AW_d84bdb40_98_AW_DRe.423.1.1.2025_Tevimbra_B.58_GC_GEJC_I_linia_BIA.pdf"
@@ -50,7 +50,7 @@
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 98/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/098/AW/98_AW_DRe.423.1.1.2025_Tevimbra_B.58_GC_GEJC_I_linia_odp_wym_min.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "58a09a1489897ea5061f761afb32d888166f40e21eb47b9c560d90d342d1a7f7",
    "rozmiar": 215904,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/098_AW_58a09a14_98_AW_DRe.423.1.1.2025_Tevimbra_B.58_GC_GEJC_I_linia_odp_wym_min.pdf"
@@ -59,7 +59,7 @@
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 98/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/098/AW/98_AW_DRe.423.1.1.2025_Tevimbra_B.58_GC_GEJC_I_linia_uzup.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "956844c10a2d605e5d57e58f3561e4277fe8d2415ab54277d361d85b32c7d1df",
    "rozmiar": 1196515,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/098_AW_956844c1_98_AW_DRe.423.1.1.2025_Tevimbra_B.58_GC_GEJC_I_linia_uzup.pdf"
@@ -68,7 +68,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 98/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/098/AWA/98_AWA_DRe.423.1.1.2025%20AWA%20Tevimbra%20B.58%20I%20linia%20GC%20GEJC%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "d180750648c797eba163289040c897a36e45c5863815081d42a2bfadea3c8923",
    "rozmiar": 1520945,
    "tekst": "teksty/aotmit/2025/098/AWA_d180750648.txt",
@@ -78,7 +78,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 98/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/098/UW/98_UW_FORM_DRe.423.1.1.2025_Tevimbra.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c889993b787402a7614f4849cb15f94828471b104e81a14083d2f86a723566d4",
    "rozmiar": 36856,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/098_UW_c889993b_98_UW_FORM_DRe.423.1.1.2025_Tevimbra.docx"
@@ -87,7 +87,7 @@
    "typ": "SRP",
    "nazwa": "SRP 137/2025 do zlecenia: 98/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/098/SRP/20251006%20uchwała%20320%20stanowisko%20137%20Tevimbra%20I%20linia%20żołądek%20artykuł%2035%20zacz%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "7a296822247cac19492e5a44b75a20d8bd9ebb19ed53e9abedc2486c92db4666",
    "rozmiar": 423654,
    "tekst": "teksty/aotmit/2025/098/SRP_7a29682224.txt",
@@ -97,7 +97,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 143/2025 do zlecenia MZ nr 98/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/098/REK/2025%2010%2009%20Rekomendacja%20143_2025%20Tevimbra%20HER-2_I%20linia%20GC%20GEJC%20publikacja%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a0f1ec5f3186a6a0eedffec1d6ccfdd5b0ce41d9c872d628d76babd8dcdb8813",
    "rozmiar": 378921,
    "tekst": "teksty/aotmit/2025/098/REK_a0f1ec5f31.txt",
@@ -116,5 +116,5 @@
  "lp": 98,
  "rok": 2025,
  "produkt_lista": "Tevimbra, Tislelizumabum, Koncentrat do sporządzania roztworu do infuzji, 100 mg, GTIN: 08720598340280",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

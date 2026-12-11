@@ -11,7 +11,7 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/106/RPT/2025%2010%2023%20RAPORT%20Porada%20optometryczna%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ab463572fb06f61aadf1f0de71aaecc1561f3e442939e6ec1e2c0b21a2c48de6",
    "rozmiar": 1788405,
    "tekst": "teksty/aotmit/2025/106/RPT_ab463572fb.txt",
@@ -21,7 +21,7 @@
    "typ": "SRP",
    "nazwa": "SRP 148/2025 do zlecenia: 106/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/106/SRP/20251027%20uchwała%20345%20stanowisko%20148%20porada%20optometrysty%20artykuł%2031c%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c8da44506b7c79dc0dcaea726572283ad88f294bb936bbae8a6c14c843422a0c",
    "rozmiar": 332852,
    "tekst": "teksty/aotmit/2025/106/SRP_c8da44506b.txt",
@@ -31,7 +31,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 156/2025 do zlecenia 106/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/106/REK/Rekomendacja%20nr%20156_2025%20Porada%20optometrysty%20-%20kwalifikacja%20świadczenia.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c1365affb86e9fa7f0be6a981fa13b9a727d4ea9b96d9fe99784057379af9376",
    "rozmiar": 201921,
    "tekst": "teksty/aotmit/2025/106/REK_c1365affb8.txt",
@@ -48,5 +48,5 @@
  "lp": 106,
  "rok": 2025,
  "produkt_lista": "Zasadność zakwalifikowania świadczenia „Porada optometrysty” jako świadczenia gwarantowanego z zakresu ambulatoryjnej opieki specjalistycznej",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

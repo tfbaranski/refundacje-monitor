@@ -11,7 +11,7 @@
    "typ": "ORP",
    "nazwa": "ORP 145/2025 do zlecenia 132/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/132/ORP/U_254_20250811_o_145_rytuksymab%20B.150_off-label_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b5b1b913341f56074b2e5e46fe1593c1df6224f53d4a1ed27767e752edabbbfc",
    "rozmiar": 316919,
    "tekst": "teksty/aotmit/2025/132/ORP_b5b1b91334.txt",
@@ -28,5 +28,5 @@
  "lp": 132,
  "rok": 2025,
  "produkt_lista": "Zastosowanie rytuksymabu we wskazaniu pozarejestracyjnym w ramach programulekowego B.150 leczenie chorych z toczniem rumieniowatym układowym (TRU, SLE) (ICD-10: M32)",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

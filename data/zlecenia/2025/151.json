@@ -11,7 +11,7 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/151/RPT/Transtuzumab_Raport_BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "56ef3546b8f6c5c05e47ea7da37c6fe67cc3507af25068aa671b75b6735349c5",
    "rozmiar": 628072,
    "tekst": "teksty/aotmit/2025/151/RPT_56ef3546b8.txt",
@@ -21,7 +21,7 @@
    "typ": "ORP",
    "nazwa": "OPR 193/2025 do zlecenia 151/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/151/ORP/20251020%20uchwała%20340%20opinia%20193%20trastuzumab%20pertuzumab%20artykuł%2040_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "7ab7c2d76b00cc0f0f4003647ed724cd844a1fe33ddce7ecb1b8152679276fb1",
    "rozmiar": 307950,
    "tekst": "teksty/aotmit/2025/151/ORP_7ab7c2d76b.txt",
@@ -38,5 +38,5 @@
  "lp": 151,
  "rok": 2025,
  "produkt_lista": "Zastosowanie terapii skojarzonej trastuzumab i.v. z pertuzumabem we wskazaniu pozarejestracyjnym: leczenie dorosłych pacjentów z miejscowozaawansowanym lub przerzutowym gruczolakorakiem dróg żółciowych, z nadekspresją receptora HER2 w komórkach raka lub amplifikacją genu HER2, po udokumentowanej nieskuteczności, zastosowanej w zaawansowanym stadium, chemioterapii z udziałem cisplatyny i gemcytabiny lub cisplatyny i gemcytabiny w skojarzeniu z durwalumabem (2 lub kolejne linie leczenia)",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

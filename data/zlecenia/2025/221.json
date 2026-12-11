@@ -13,37 +13,37 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 221/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/221/AW/221_AW_Alyftrek_OTAD.423.2.9.2025_APDh.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 221/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/221/AW/221_AW_Alyftrek_OTAD.423.2.9.2025_AKLh.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 221/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/221/AW/221_AW_Alyftrek_OTAD.423.2.9.2025_AEh.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 221/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/221/AW/221_AW_Alyftrek_OTAD.423.2.9.2025_BIAh.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
   },
   {
    "typ": "AW",
    "nazwa": "Aneks do zlecenia 221/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/221/AW/221_AW_Alyftrek_OTAD.423.2.9.2025_odpowiedz_minimalneh.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 221/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/221/AWA/221_OTAD.423.2.9.2025_AWA_Alyftrek_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9658fbafa9f8faa64dcf4e9ad883e1843c7735ef67b54d4cbbfd778e33ff2462",
    "rozmiar": 1353440,
    "tekst": "teksty/aotmit/2025/221/AWA_9658fbafa9.txt",
@@ -53,7 +53,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 221/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/221/UW/221_UW_Alyftrek_OTAD.423.2.9.2025.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "47d7eb06ca0f1fa05a70ceec0d5449e8eceff6c4290252eb9b08bf8875b7bfe4",
    "rozmiar": 46257,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/221_UW_47d7eb06_221_UW_Alyftrek_OTAD.423.2.9.2025.docx"
@@ -62,7 +62,7 @@
    "typ": "SRP",
    "nazwa": "SRP 20/2026 do zlecenia 221/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/221/SRP/260209.036.20%20Alyftrek%20artykuł%2035%20zacz%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "700314236096f312c0d69898c2f00204b289dad31516c13d753d2448b75a1d81",
    "rozmiar": 465170,
    "tekst": "teksty/aotmit/2025/221/SRP_7003142360.txt",
@@ -72,7 +72,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 24/2026 do zlecenia 221/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/221/REK/2026%2002%2017%20Rekomendacja%2024_2026%20Alyftrek%20Publikacja_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "d6e6e71d342fe4eab78edf50e4f6479cc44452b25973c9063430ccab1273ae93",
    "rozmiar": 433324,
    "tekst": "teksty/aotmit/2025/221/REK_d6e6e71d34.txt",
@@ -91,5 +91,5 @@
  "lp": 221,
  "rok": 2025,
  "produkt_lista": "Alyftrek, Deutivacaftor + Tezacaftorum + Vanzacaftor, tabl. powl., 50 + 20 + 4 mg, 84 szt., GTIN: 00351167179000; Alyftrek, Deutivacaftor + Tezacaftorum + Vanzacaftor, tabl. powl., 125 + 50 + 10 mg, 56 szt., GTIN: 00351167178904",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

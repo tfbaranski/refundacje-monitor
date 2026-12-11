@@ -12,7 +12,7 @@
    "typ": "ORP",
    "nazwa": "ORP 63/2026 do zlecenia: 238/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/238/ORP/260413.107.63%20Mycophenolas%20mofetil%20zapalenia%20płuc%20artykuł%2040_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "84bcb8be2f608fcb700f953c8a4af11ab73b0fa8f84c72bb108aa42802bf4a33",
    "rozmiar": 334604,
    "tekst": "teksty/aotmit/2025/238/ORP_84bcb8be2f.txt",
@@ -29,5 +29,5 @@
  "lp": 238,
  "rok": 2025,
  "produkt_lista": "Zastosowanie substancji czynnej Mycophenolas mofetil",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

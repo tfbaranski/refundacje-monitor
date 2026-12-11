@@ -14,7 +14,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 229/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/229/AW/229_AW_OTAD.423.2.10.2025_Kinpeygo_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "89ad659a7f839cd6e761c0eba1d0d5df51cc8ce2b861ed0486c34d68f1a470c2",
    "rozmiar": 11489274,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/229_AW_89ad659a_229_AW_OTAD.423.2.10.2025_Kinpeygo_APD.pdf"
@@ -23,7 +23,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 229/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/229/AW/229_AW_OTAD.423.2.10.2025_Kinpeygo_AK.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "34dfdd0010fa3189adac0788a23744f8e5baa0c5390cbcfa3f7ede136028680a",
    "rozmiar": 34130981,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/229_AW_34dfdd00_229_AW_OTAD.423.2.10.2025_Kinpeygo_AK.pdf"
@@ -32,7 +32,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 229/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/229/AW/229_AW_OTAD.423.2.10.2025_Kinpeygo_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "86a67ff7618e6478eb5687d2df13658386e0d43e220cd70a09015cec0aaa74d1",
    "rozmiar": 18550211,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/229_AW_86a67ff7_229_AW_OTAD.423.2.10.2025_Kinpeygo_AE.pdf"
@@ -41,7 +41,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 229/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/229/AW/229_AW_OTAD.423.2.10.2025_Kinpeygo_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "26345be597de1aa53d33e363001832a3227b20d35db124c7f2e4a56e94a7f998",
    "rozmiar": 13108057,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/229_AW_26345be5_229_AW_OTAD.423.2.10.2025_Kinpeygo_BIA.pdf"
@@ -50,7 +50,7 @@
    "typ": "AW",
    "nazwa": "Aneks do zlecenia 229/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/229/AW/229_AW_OTAD.423.2.10.2025_Kinpeygo_ODP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "3706168d964d51010518484909844266db38f42d82d82aa850c0ca8bd7408834",
    "rozmiar": 5478348,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/229_AW_3706168d_229_AW_OTAD.423.2.10.2025_Kinpeygo_ODP.pdf"
@@ -59,7 +59,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 229/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/229/AWA/229_AWA_OTAD.423.2.10.2025_Kinpeygo_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "81fd5a3090e93a363ec384c9979e4cb6779facbd03c9163e340500f4c4fc7652",
    "rozmiar": 5462546,
    "tekst": "teksty/aotmit/2025/229/AWA_81fd5a3090.txt",
@@ -69,7 +69,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 229/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/229/UW/229_UW_FORM_OTAD.423.2.10.2025_Kinpeygo.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "6717d9a56446143e6d14b87cc850652a7be4e32dbde5849d88e62ecb97f7db1c",
    "rozmiar": 43927,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/229_UW_6717d9a5_229_UW_FORM_OTAD.423.2.10.2025_Kinpeygo.docx"
@@ -78,7 +78,7 @@
    "typ": "SRP",
    "nazwa": "SRP 30/2026 do zlecenia 229/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/229/SRP/260309.058.30%20Kinpeygo%20artykuł%2035%20zacz%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "d7696994d4b267e1f6dd745c29d38c2c424b71c08810ab7f4e291dd1a9d3a85a",
    "rozmiar": 420733,
    "tekst": "teksty/aotmit/2025/229/SRP_d7696994d4.txt",
@@ -88,7 +88,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 34/2026 do zlecenia MZ 229/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/229/REK/2026%2003%2016%20Rekomendacja%2034_2026%20Kinpeygo_Publikacja_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "cc0829d1d29353b850acde47f30203ba7fb7cafc0c85df3ffe13d11000ca07db",
    "rozmiar": 417690,
    "tekst": "teksty/aotmit/2025/229/REK_cc0829d1d2.txt",
@@ -108,5 +108,5 @@
  "lp": 229,
  "rok": 2025,
  "produkt_lista": "Kinpeygo, Budesonidum, kapsułki o zmodyfikowanym uwalnianiu, twarde, 4 mg, 120 szt., GTIN: 04011548044179",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

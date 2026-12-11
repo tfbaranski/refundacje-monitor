@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 104/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/104/AW/104_AW_DAS.423.1.2.2025_Hemlibra_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "2d96490a58b78bf4e8f05c365839a1b08f9e0879c3757d1fa7cbed7cc827fcd5",
    "rozmiar": 975623,
    "tekst": "teksty/aotmit/2025/104/AW_2d96490a58.txt",
@@ -23,7 +23,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 104/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/104/AW/104_AW_DAS.423.1.2.2025_Hemlibra_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "5e47c6aaa46b07166e30d31f5b488286d084ea221c9485fda3b70c3be34a0567",
    "rozmiar": 2720673,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/104_AW_5e47c6aa_104_AW_DAS.423.1.2.2025_Hemlibra_AKL.pdf"
@@ -32,7 +32,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 104/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/104/AW/104_AW_DAS.423.1.2.2025_Hemlibra_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f52bb1de180fa96a704f6df20ae18de64f34315bdf689c855288f6030c764a9e",
    "rozmiar": 1373172,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/104_AW_f52bb1de_104_AW_DAS.423.1.2.2025_Hemlibra_AE.pdf"
@@ -41,7 +41,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 104/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/104/AW/104_AW_DAS.423.1.2.2025_Hemlibra_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "5409284d14e9fc9c8deb114709e0d21c8f39decf5e5ac174afdd9b91e47d066f",
    "rozmiar": 957579,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/104_AW_5409284d_104_AW_DAS.423.1.2.2025_Hemlibra_BIA.pdf"
@@ -50,7 +50,7 @@
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 104/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/104/AW/104_AW_DAS.423.1.2.2025_Hemlibra_Uzupelnienia.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "aa9cc122fd40a5567ed42198f164726275352419efa9fdcbd3eea167a691412a",
    "rozmiar": 931178,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/104_AW_aa9cc122_104_AW_DAS.423.1.2.2025_Hemlibra_Uzupelnienia.pdf"
@@ -59,7 +59,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 104/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/104/AWA/104_AWA_DAS.423.1.2.2025_Hemlibra_31.07.2025_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "8ca8f1cbcb363bf80ef35b32f67c40b13651d663348079e6efd58ce8d085858b",
    "rozmiar": 2020606,
    "tekst": "teksty/aotmit/2025/104/AWA_8ca8f1cbcb.txt",
@@ -69,7 +69,7 @@
    "typ": "AWA",
    "nazwa": "Errata do Analiza weryfikacyjna Agencji do zlecenia 104/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/104/AWA/DAS.423.1.2.2025_AWA_Hemlibra_errata_do%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "5c8f35f02df904ac4c1d6fb99e10d9f59d77e2d635163d37c6ff7756556f1366",
    "rozmiar": 565318,
    "tekst": "teksty/aotmit/2025/104/AWA_5c8f35f02d.txt",
@@ -79,7 +79,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 104/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/104/UW/104_UW_FORM_DAS.423.1.2.2025_Hemlibra.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "aae26165bd3e693f699c0166dc2948badbb11441f2f515a89b45ec01301fc2fe",
    "rozmiar": 34543,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/104_UW_aae26165_104_UW_FORM_DAS.423.1.2.2025_Hemlibra.docx"
@@ -88,7 +88,7 @@
    "typ": "SRP",
    "nazwa": "SRP 108/2025 do zlecenia 104/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/104/SRP/U_247_20250811_s_108_Hemliba_w%20ref_zacz_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "05a01a1c439f420b5cc9d6b2360fbd07241511d6bfd1fbd0c792bd6468557d14",
    "rozmiar": 427802,
    "tekst": "teksty/aotmit/2025/104/SRP_05a01a1c43.txt",
@@ -98,7 +98,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 115/2025 do zlecenia MZ nr 104/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/104/REK/2025%2008%2012%20BP%20RP%20nr%20115_2025%20Hemlibra%20publikacja%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "76fe5f074d10734d3b96c35b914345ed2ea2c55d15ea5720ba18d803fbcd5355",
    "rozmiar": 399271,
    "tekst": "teksty/aotmit/2025/104/REK_76fe5f074d.txt",
@@ -119,5 +119,5 @@
  "lp": 104,
  "rok": 2025,
  "produkt_lista": "Hemlibra, Emicizumabum, Roztwór do wstrzykiwań, 30 mg/ml, 1 fiol. 0,4 ml, GTIN: 07613326059008 Hemlibra, Emicizumabum, Roztwór do wstrzykiwań, 150 mg/ml, 1, fiol. 1 ml, GTIN: 07613326004763, Hemlibra, Emicizumabum, Roztwór do wstrzykiwań, 30 mg/ml, 1, fiol. 1 ml, GTIN: 07613326004756, Hemlibra, Emicizumabum, Roztwór do wstrzykiwań, 150 mg/ml, 1, fiol. 0,7 ml, GTIN: 07613326004534, Hemlibra, Emicizumabum, Roztwór do wstrzykiwań, 150 mg/ml, 1, fiol. 0,4 ml, GTIN: 07613326004442",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

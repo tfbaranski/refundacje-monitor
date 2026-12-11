@@ -11,7 +11,7 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/223/RPT/2026%2001%2014%20RAPORT%20Wskaźnik%20kostka%20ramię%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e7f52fd19961ab434dea3d6be08272163d8dfa0a65a1335342fb3a9c7bee066d",
    "rozmiar": 2059447,
    "tekst": "teksty/aotmit/2025/223/RPT_e7f52fd199.txt",
@@ -21,7 +21,7 @@
    "typ": "SRP",
    "nazwa": "SRP 2/2026 do zlecenia: 223/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/223/SRP/260119.006.2%20ABI%20artykuł%2031c_zacz_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "d220b3f192d7c5e47f2a20cf9f34db4ae4645f274c94405e5ec4bde6d1501318",
    "rozmiar": 303289,
    "tekst": "teksty/aotmit/2025/223/SRP_d220b3f192.txt",
@@ -31,7 +31,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/223/REK/Rekomendacja%206%202026%20Oznaczenie%20wskaźnika%20kostka-ramię%20-%20kwalifikacja%20świadczenia.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "35dc191929bae04a1afd55d8aba86258ceb72c459389bfbac2a6f9fff5c9a3db",
    "rozmiar": 659080,
    "tekst": "teksty/aotmit/2025/223/REK_35dc191929.txt",
@@ -48,5 +48,5 @@
  "lp": 223,
  "rok": 2025,
  "produkt_lista": "Zakwalifikowanie świadczenia „ABI – pomiar wskaźnika kostkaramię – badanie nieinwazyjne”, jako świadczenia gwarantowanego z zakresu ambulatoryjnej opieki specjalistycznej",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

@@ -11,7 +11,7 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/141/RPT/2025.08.19%20WS.420.11.2025%20M-CHAT%20do%20zabezpieczenia_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "fbddaecd0598136d5678463bba54ebbd7c523f0657976c1cb509606113eb67f9",
    "rozmiar": 1893324,
    "tekst": "teksty/aotmit/2025/141/RPT_fbddaecd05.txt",
@@ -21,7 +21,7 @@
    "typ": "SRP",
    "nazwa": "SRP 113/2025 do zlecenia: 141/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/141/SRP/U_273_20250825_s_113_M-Chat_spektrum%20autyzmu_kw%20śwad_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "1b94827c7da9eadbcd5b34e3e7c5cfcf7fc1e939b3f1a34b0c0817e8d95f8066",
    "rozmiar": 293212,
    "tekst": "teksty/aotmit/2025/141/SRP_1b94827c7d.txt",
@@ -31,7 +31,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja 120/2025 do zlecenia 141/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/141/REK/2025%2008%2028%20BP%20Rekomendacja%20nr%20120%202025%20M-CHAT%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "92fddca3a8bcea624118f28cdf40dca26ac570440f602ce0dc719a4116dabc94",
    "rozmiar": 368378,
    "tekst": "teksty/aotmit/2025/141/REK_92fddca3a8.txt",
@@ -48,5 +48,5 @@
  "lp": 141,
  "rok": 2025,
  "produkt_lista": "Badanie przesiewowe za pomocą kwestionariusza M-Chat, do diagnozowania nieprawidłowości ze spektrum autyzmu",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

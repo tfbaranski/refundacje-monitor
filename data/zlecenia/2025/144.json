@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 144/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/144/AW/144_AW_%20Crysvita_DPL.423.1.2.2025_APD_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9ae34ac2ed0bba40b8167ecc515869e44a1ad21fafd393d9917452c196f5214a",
    "rozmiar": 1000201,
    "tekst": "teksty/aotmit/2025/144/AW_9ae34ac2ed.txt",
@@ -23,7 +23,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 144/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/144/AW/144_AW_%20Crysvita_DPL.423.1.2.2025_AKL_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ddd8ec8841db574e3bdbdec6773790c49d420089cb963f7c8480671794eeba62",
    "rozmiar": 6935021,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/144_AW_ddd8ec88_144_AW__20Crysvita_DPL.423.1.2.2025_AKL_REOPTR.pdf"
@@ -32,7 +32,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 144/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/144/AW/144_AW_%20Crysvita_DPL.423.1.2.2025_AE_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "2b1e00ea19a6f87962e79b41ce0f53b175123892eef5492eb4607ab0ec1ac1f2",
    "rozmiar": 1550205,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/144_AW_2b1e00ea_144_AW__20Crysvita_DPL.423.1.2.2025_AE_REOPTR.pdf"
@@ -41,7 +41,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 144/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/144/AW/144_AW_%20Crysvita_DPL.423.1.2.2025_BIA_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "63e0b9adcde7f3edc83410ffaab76f72d6d2765c4008c87540894cbab607c64f",
    "rozmiar": 711101,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/144_AW_63e0b9ad_144_AW__20Crysvita_DPL.423.1.2.2025_BIA_REOPTR.pdf"
@@ -50,7 +50,7 @@
    "typ": "AW",
    "nazwa": "Odpowiedź do zlecenia 144/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/144/AW/144_AW_%20Crysvita_DPL.423.1.2.2025_odpowiedz_minimalne_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "118f01194656270dfc0ca1149c1530cbb2a178d1ded3c9a72a65b0f070ec28ff",
    "rozmiar": 171734,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/144_AW_118f0119_144_AW__20Crysvita_DPL.423.1.2.2025_odpowiedz_minimalne_REOPTR.pdf"
@@ -59,7 +59,7 @@
    "typ": "AW",
    "nazwa": "Aneks do analiz do zlecenia 144/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/144/AW/144_AW_%20Crysvita_DPL.423.1.2.2025_aneks_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "4b709c75e44e35e2bd9661c7f312b04a7bd15df2f99c70d33ada4afeb08ceaa5",
    "rozmiar": 329681,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/144_AW_4b709c75_144_AW__20Crysvita_DPL.423.1.2.2025_aneks_REOPTR.pdf"
@@ -68,7 +68,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 144/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/144/AWA/144_DPL.423.1.2.2025_Crysvita_AWA_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c8661302150438635ace1eba1e48c92ffa7d753526b45699a6656299ff81a55b",
    "rozmiar": 1069978,
    "tekst": "teksty/aotmit/2025/144/AWA_c866130215.txt",
@@ -78,7 +78,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 144/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/144/UW/144_UW_FORM_DPL.423.1.2.2025_Crysvita.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9fa912b1cc5b16e94fa2ffe88ace6c7c7313f2b76f2dc438cf9f648be23599fc",
    "rozmiar": 44207,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/144_UW_9fa912b1_144_UW_FORM_DPL.423.1.2.2025_Crysvita.docx"
@@ -87,7 +87,7 @@
    "typ": "SRP",
    "nazwa": "SRP 153/2025 do zlecenia 144/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/144/SRP/20251027%20uchwała%20350%20stanowisko%20153%20CRYSVITA%20artykuł%2035_zacz%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9de47b1105e66b7ed9700baa7656c9135ec3b26d377455d0019a5903d9102afc",
    "rozmiar": 423692,
    "tekst": "teksty/aotmit/2025/144/SRP_9de47b1105.txt",
@@ -97,7 +97,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 161/2025 do zlecenia 144/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/144/REK/BIP%20RP%20161_2025%20Crysvita_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "27ea86177440ff336b5e114483eb276bf415b57801838d905a0519d4af8b55b8",
    "rozmiar": 369613,
    "tekst": "teksty/aotmit/2025/144/REK_27ea861774.txt",
@@ -116,5 +116,5 @@
  "lp": 144,
  "rok": 2025,
  "produkt_lista": "CRYSVITA, Burosumabum, roztwór do wstrzykiwań, 10 mg, 1 fiol., GTIN: 05038903003915, CRYSVITA, Burosumabum, roztwór do wstrzykiwań, 20 mg, 1 fiol., GTIN: 05038903003922, CRYSVITA, Burosumabum, roztwór do wstrzykiwań, 30 mg, 1 fiol., GTIN: 05038903003939",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

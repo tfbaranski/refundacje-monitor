@@ -12,7 +12,7 @@
    "typ": "SRP",
    "nazwa": "SRP 65/2025 do zlecenia 38/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/038/SRP/U_152_20250526_s_65_Vistogard_import_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b56a86eaf7b98c25942fc2db2a4b4a38426a18825a7e10f141811005af068f18",
    "rozmiar": 259683,
    "tekst": "teksty/aotmit/2025/038/SRP_b56a86eaf7.txt",
@@ -22,7 +22,7 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/038/RPT/OT.4211.6.2025%20Vistogard.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f97606973284529c355f0c18ea1e14c31e402bd0e0ab0bd45bacff365806b5de",
    "rozmiar": 615712,
    "tekst": "teksty/aotmit/2025/038/RPT_f976069732.txt",
@@ -32,7 +32,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 68/2025 do zlecenia MZ nr 38/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/038/REK/2025%2006%2004%20BP%20Rekomendacja%20nr%2068_2025%20Vistogard%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f2ccf45549acc3f6f9e080c4db1d5338a7b81abde14e63d86cbdbc5982ed37ab",
    "rozmiar": 347673,
    "tekst": "teksty/aotmit/2025/038/REK_f2ccf45549.txt",
@@ -49,5 +49,5 @@
  "lp": 38,
  "rok": 2025,
  "produkt_lista": "Vistogard, uridine triacetate granulat doustny, saszetki 10 g",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

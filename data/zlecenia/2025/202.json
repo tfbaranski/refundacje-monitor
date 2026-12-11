@@ -11,7 +11,7 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/202/RPT/2025%2011%2012%20%20WS%20Raport%20Programowanie%20i%20monitorowanie%20wewnątrzczaszkowego%20neurostymulatora%20mózgu%20BIP_REOPTR%201.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "d62366d13218fefc47549a201e976d8155c100b3e71f455ce85af59d21cf8870",
    "rozmiar": 1025797,
    "tekst": "teksty/aotmit/2025/202/RPT_d62366d132.txt",
@@ -21,7 +21,7 @@
    "typ": "SRP",
    "nazwa": "SRP 168/2025 do zlecenia: 202/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/202/SRP/20251117%20uchwała%20368%20stanowisko%20168%20neurostymulatory%20artykuł%2031c_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "3229402d0aa39a55ff89ee552998265bbbdefd13f9b261ecf2d9879eec3a0f01",
    "rozmiar": 305768,
    "tekst": "teksty/aotmit/2025/202/SRP_3229402d0a.txt",
@@ -31,7 +31,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja Prezesa nr 182/2025 do zlecenia 202/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/202/REK/Rekomendacja%20182%202025%20Programowanie%20oraz%20monitorowanie%20pacjentów%20ze%20wszczepionym%20wewnątrzczaszkowym%20neurostymulatorem%20mózgu.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "2debbfc6bef9a1aef842599a4af3bdf27a5051e144a8c720871421d5047bf00c",
    "rozmiar": 196899,
    "tekst": "teksty/aotmit/2025/202/REK_2debbfc6be.txt",
@@ -48,5 +48,5 @@
  "lp": 202,
  "rok": 2025,
  "produkt_lista": "Zakwalifikowanie do wykazu świadczeń gwarantowanych procedury programowania wewnątrzczaszkowego neurostymulatora mózgu oraz monitorowania pacjentów z wszczepionym wewnątrzczaszkowym neurostymulatorem mózgu, wraz z określeniem warunków realizacji tego świadczenia",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

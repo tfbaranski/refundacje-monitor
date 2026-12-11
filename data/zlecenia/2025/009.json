@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 9/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/009/AW/9_AW_OT.423.0.4.2025_Mibrex_APD_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "7c0a7fc4fd2fb335e23a8035e0b52bcff2e4bfdaff082069edb7a17f42c8f141",
    "rozmiar": 2055379,
    "tekst": "teksty/aotmit/2025/009/AW_7c0a7fc4fd.txt",
@@ -23,7 +23,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 9/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/009/AW/9_AW_OT.423.0.4.2025_Mibrex_AKL_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "987c6c53ca2420d14a40688297f9a47dcfb8d833a9baa02504812fef8ee93f7d",
    "rozmiar": 13413570,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/009_AW_987c6c53_9_AW_OT.423.0.4.2025_Mibrex_AKL_REOPTR.pdf"
@@ -32,7 +32,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 9/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/009/AW/9_AW_OT.423.0.4.2025_Mibrex_AE_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f21f74f577fdbd5ff27172122c16922b27c18c63d646ea58cee665ebdda6e363",
    "rozmiar": 1889470,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/009_AW_f21f74f5_9_AW_OT.423.0.4.2025_Mibrex_AE_REOPTR.pdf"
@@ -41,7 +41,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 9/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/009/AW/9_AW_OT.423.0.4.2025_Mibrex_BIA_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "451325e7a8e6a0299099f09afd975d5d5ac4cdb3a17e592e2e6ab1afb330348e",
    "rozmiar": 912385,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/009_AW_451325e7_9_AW_OT.423.0.4.2025_Mibrex_BIA_REOPTR.pdf"
@@ -50,7 +50,7 @@
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 9/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/009/AW/9_AW_OT.423.0.4.2025_Mibrex_ODP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "1e5b68077ede3e887625879c98344b4d2d6ff7f1d1e144f2cb38567251b7b7a2",
    "rozmiar": 178222,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/009_AW_1e5b6807_9_AW_OT.423.0.4.2025_Mibrex_ODP_REOPTR.pdf"
@@ -59,7 +59,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 9/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/009/AWA/9_AWA_OT.423.0.4.2025_Mibrex_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "1bc5d16307f0c8d1b0abe3debfd8426ca8be6b8db60333abb6bce6f3f5af00b4",
    "rozmiar": 1913925,
    "tekst": "teksty/aotmit/2025/009/AWA_1bc5d16307.txt",
@@ -69,7 +69,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 9/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/009/UW/9_UW_FORM_OT.423.0.4.2025_Mibrex.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "190f9952681abd5685016b65ed3d376e58627b81efe02c294165886d0431cc2a",
    "rozmiar": 56253,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/009_UW_190f9952_9_UW_FORM_OT.423.0.4.2025_Mibrex.docx"
@@ -78,7 +78,7 @@
    "typ": "SRP",
    "nazwa": "SRP 49/2025 do zlecenia 9/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/009/SRP/U_119_20250428_s_49_Mibrex_w_ref_zacz_BIP_REOPTR%201.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "023588b19d1414b90f03e4b40a9452249912caf71057adcaf3d83120f741d313",
    "rozmiar": 494177,
    "tekst": "teksty/aotmit/2025/009/SRP_023588b19d.txt",
@@ -88,7 +88,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja 53/2025 do zlecenia 9/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/009/REK/BP%20RP%2053_2025%20Mibrex%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9a7815c4ebc004f2f29c2773ab0a432f05c6221b64a07c664937abd91243f29e",
    "rozmiar": 406965,
    "tekst": "teksty/aotmit/2025/009/REK_9a7815c4eb.txt",
@@ -107,5 +107,5 @@
  "lp": 9,
  "rok": 2025,
  "produkt_lista": "Mibrex, Rivaroxabanum, Tabletki powlekane, 2,5 mg, 28 tabl., GTIN: 05909991440350",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

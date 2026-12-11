@@ -11,7 +11,7 @@
    "typ": "RPT",
    "nazwa": "RPT",
    "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/046/RPT/OT.422.0.17.2025%20zmiany%20PL%20B.23%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "847afdfbb60a43c44454e4a239ac8e9327857c56911e403cf1f2051f2a0da3b0",
    "rozmiar": 660265,
    "tekst": "teksty/aotmit/2025/046/RPT_847afdfbb6.txt",
@@ -28,5 +28,5 @@
  "lp": 46,
  "rok": 2025,
  "produkt_lista": "Zasadność wprowadzenia zmian w ramach programu lekowego B.23. LECZENIE CHOROBY GAUCHERA TYPU I ORAZ TYPU III (ICD-10 E 75.2)",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

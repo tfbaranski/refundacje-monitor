@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 30/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/030/AW/30_AW_Kisqali_WS_423%203%202025%20APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "78498d015e11b01f2f6c0b125eafff4e8de684f9698a039b19371e4bb4cccd98",
    "rozmiar": 2992906,
    "tekst": "teksty/aotmit/2025/030/AW_78498d015e.txt",
@@ -23,7 +23,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 30/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/030/AW/30_AW_Kisqali_WS_423%203%202025%20AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9eb678cc42d100235f88dfc91703d3ccf3f0bb14fe0b066b73ade337cc46d9e5",
    "rozmiar": 3467061,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/030_AW_9eb678cc_30_AW_Kisqali_WS_423_203_202025_20AKL.pdf"
@@ -32,7 +32,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 30/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/030/AW/30_AW_Kisqali_WS_423%203%202025%20AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "7edcc6069e245b69f9fcb80743d9933d4ec70146b12a38df19e5f7cc01044c9e",
    "rozmiar": 7972244,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/030_AW_7edcc606_30_AW_Kisqali_WS_423_203_202025_20AE.pdf"
@@ -41,7 +41,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 30/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/030/AW/30_AW_Kisqali_WS_423%203%202025%20BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "85da8a08ef2adfefe96f202253fa963d5b3267928088b2295b6b14bf07eb82ab",
    "rozmiar": 5206633,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/030_AW_85da8a08_30_AW_Kisqali_WS_423_203_202025_20BIA.pdf"
@@ -50,7 +50,7 @@
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 30/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/030/AW/30_AW_Kisqali_WS_423%203%202025%20Uzupełnienie.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9e30fb989b1dbceb6207ce36a25457507df2660e0407c4d610f8f8986cb23391",
    "rozmiar": 946678,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/030_AW_9e30fb98_30_AW_Kisqali_WS_423_203_202025_20Uzupenienie.pdf"
@@ -59,7 +59,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 30/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/030/AWA/30_WS%20423%203%202025%20Kisqali%20AWA%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "fe002de2a73b846d2d722a0486ac7a09681fd34976e86c07d1f66d018735bd5b",
    "rozmiar": 1574789,
    "tekst": "teksty/aotmit/2025/030/AWA_fe002de2a7.txt",
@@ -69,7 +69,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 30/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/030/UW/30_UW_FORM_WS%20423%203%202025_Kisqali.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "06a02b586f152d4a1e146bb8f69c89660948e2a9b62fb9b9c92b2533a78f6e56",
    "rozmiar": 62473,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/030_UW_06a02b58_30_UW_FORM_WS_20423_203_202025_Kisqali.docx"
@@ -78,7 +78,7 @@
    "typ": "SRP",
    "nazwa": "SRP 62/2025 do zlecenia 30/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/030/SRP/U_146_20250519_s_62_Kisqali_w_ref_zacz_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "057864cafc12a9f4fbb1add38188807fb4f4aa3bcc9f943c474eee485e86dc66",
    "rozmiar": 403929,
    "tekst": "teksty/aotmit/2025/030/SRP_057864cafc.txt",
@@ -88,7 +88,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 65/2024 do zlecenia 30/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/030/REK/2025%2005%2021%20BP%20Rekomendacja%20nr%2065%202025%20Kisqali%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "3cdeef75859287b434ec1b414bd11c332f4aca2359e9e82a47babc6ec59418a8",
    "rozmiar": 320196,
    "tekst": "teksty/aotmit/2025/030/REK_3cdeef7585.txt",
@@ -109,5 +109,5 @@
  "lp": 30,
  "rok": 2025,
  "produkt_lista": "Kisqali, Ribociclibum, tabl. powl., 200 mg, 42 tabl., GTIN: 07613421186548",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

@@ -11,7 +11,7 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/235/RPT/Raport_zmiany_PL_B31_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "035ffbcaa9d3c3a79566def4d8f9aff1dda0247e2f126eb06c7c9aa825466e4e",
    "rozmiar": 5078334,
    "tekst": "teksty/aotmit/2025/235/RPT_035ffbcaa9.txt",
@@ -28,5 +28,5 @@
  "lp": 235,
  "rok": 2025,
  "produkt_lista": "Zmiany treści programu lekowego pn. Leczenie tętniczego nadciśnienia płucnego (ICD-10 I27, I27.0)",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

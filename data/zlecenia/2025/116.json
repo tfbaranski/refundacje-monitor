@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 116/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/116/AW/116_Columvi_DPL.423.1.1.2025_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "06c5e5f202c729203bb5b5b8d9a980a4b98c47eb2fe9ee5fd1c70d2dfc26cef4",
    "rozmiar": 46331526,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/116_AW_06c5e5f2_116_Columvi_DPL.423.1.1.2025_APD.pdf"
@@ -22,7 +22,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 116/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/116/AW/116_Columvi_DPL.423.1.1.2025_AK.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "5afcb3e12255f9a57ba1c5a82b04008f927346d112c073d10d53123cf38f4a7b",
    "rozmiar": 45415378,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/116_AW_5afcb3e1_116_Columvi_DPL.423.1.1.2025_AK.pdf"
@@ -31,7 +31,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 116/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/116/AW/116_Columvi_DPL.423.1.1.2025_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b8e80f44a80ac6869fd58938af298a1faf3569954549c671c09afedd313f4ea9",
    "rozmiar": 31665608,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/116_AW_b8e80f44_116_Columvi_DPL.423.1.1.2025_AE.pdf"
@@ -40,7 +40,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 116/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/116/AW/116_Columvi_DPL.423.1.1.2025_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "8eed5576823bf9b28809e765ac9d9971321a1427be1018d3e4ea41f86996df48",
    "rozmiar": 15513725,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/116_AW_8eed5576_116_Columvi_DPL.423.1.1.2025_BIA.pdf"
@@ -49,7 +49,7 @@
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 116/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/116/AW/116_Columvi_DPL.423.1.1.2025_odpowiedz_wym_min.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "69f11cd12674ff39e7962c96d0d1d5236c99f14eece94222a2d160a72ca030c2",
    "rozmiar": 864522,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/116_AW_69f11cd1_116_Columvi_DPL.423.1.1.2025_odpowiedz_wym_min.pdf"
@@ -58,7 +58,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 116/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/116/AWA/116_Columvi_DPL.423.1.1.2025_AWA_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "36ab6abe83ed7fbf8d8dbd1a9bcd60300d7c5f882d639f271831f46e13c58f0c",
    "rozmiar": 852319,
    "tekst": "teksty/aotmit/2025/116/AWA_36ab6abe83.txt",
@@ -68,7 +68,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 116/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/116/UW/116_UW_FORM_DPL.423.1.1.2025_Columvi.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "265848dec83b3cef2be1e7fc4d4e58060663f67d66414bd0dc705086a498f5fd",
    "rozmiar": 43985,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/116_UW_265848de_116_UW_FORM_DPL.423.1.1.2025_Columvi.docx"
@@ -77,7 +77,7 @@
    "typ": "SRP",
    "nazwa": "SRP 149/2025 do zlecenia 116/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/116/SRP/20251027%20uchwała%20346%20stanowisko%20149%20Columvi%20artykuł%2035%20zacz%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "66101f43cedb8a19f829e0bc5e96efabd2cd0bc379fb262a56960308c15ed704",
    "rozmiar": 415371,
    "tekst": "teksty/aotmit/2025/116/SRP_66101f43ce.txt",
@@ -87,7 +87,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 157/2025 do zlecenia 116/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/116/REK/2025%2010%2031%20Rekomendacja%20157_2025%20Columvi%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "dec49449faa241104c02a1498e2a715c67be69b2551de4966a7135a8d8317747",
    "rozmiar": 436283,
    "tekst": "teksty/aotmit/2025/116/REK_dec49449fa.txt",
@@ -111,5 +111,5 @@
  "lp": 116,
  "rok": 2025,
  "produkt_lista": "Columvi, Glofitamabum, koncentrat do sporządzania roztworu do infuzji, 10 mg, 1 fiol., GTIN: 07613326068468; Columvi, Glofitamabum, koncentrat do sporządzania roztworu do infuzji, 2,5 mg, 1 fiol., GTIN: 07613326068871",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

@@ -12,7 +12,7 @@
    "typ": "RPT",
    "nazwa": "Raport - choroby rzadkie",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/205/RPT/Panele%20celowane%20Raport%20choroby%20rzadkie%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ee19bc6b27f4cc3418d93ebaafcf1b777e1a4928aaabed762f5f8a4dfd10acd4",
    "rozmiar": 4642835,
    "tekst": "teksty/aotmit/2025/205/RPT_ee19bc6b27.txt",
@@ -22,7 +22,7 @@
    "typ": "RPT",
    "nazwa": "Raport - hipercholesterolemia",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/205/RPT/Panele%20celowane%20Raport%20Hipercholesterolemia%20rodzinna%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "2342ceaa1821c0d607a40fda653e57966ffde9e08643e6fcfa6ab6b5c924f14b",
    "rozmiar": 2072773,
    "tekst": "teksty/aotmit/2025/205/RPT_2342ceaa18.txt",
@@ -32,7 +32,7 @@
    "typ": "SRP",
    "nazwa": "SRP 37/2026 do zlecenia: 205/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/205/SRP/260323.074.37%20Badanie%20genomu%20człowieka%20artykuł%2031c.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ec06eb418a73e1d1d675f4d069766d9f1e63885483e0329397a6d7dbaa90dfb1",
    "rozmiar": 332357,
    "tekst": "teksty/aotmit/2025/205/SRP_ec06eb418a.txt",
@@ -42,7 +42,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 41/2026 do zlecenia 205/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/205/REK/Rekomendacja%2041%202026%20małe%20i%20średnie%20panele%20celowane%20sekwencjonowanie%20nowej%20generacji.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "32bfa6d8564beb7051abe7b686c7925018f9d8b45b57839ec054fcc7973fd322",
    "rozmiar": 200195,
    "tekst": "teksty/aotmit/2025/205/REK_32bfa6d856.txt",
@@ -59,5 +59,5 @@
  "lp": 205,
  "rok": 2025,
  "produkt_lista": "Zasadność zakwalifikowania świadczeń: Badanie genomuczłowieka metodą sekwencjonowania następnej generacji (NGS) – małe panele celowane NGS w diagnostyce chorób rzadkich spowodowanych mutacjami germinalnymi oraz Badanie genomuczłowieka metodą sekwencjonowania następnej generacji (NGS) - średnie panele celowane NGS w diagnostyce chorób rzadkich spowodowanych mutacjami germinalnymi jako świadczenia gwarantowane z zakresu ambulatoryjnej opieki specjalistycznej",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

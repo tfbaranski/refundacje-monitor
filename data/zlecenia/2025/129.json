@@ -11,7 +11,7 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/129/RPT/OT.422.1.10.2025_Tocilizumabum%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e6d3b8789d8aff5a70192a1b0eefbd1c3326f4586cdca3a8ee2230700d778893",
    "rozmiar": 765721,
    "tekst": "teksty/aotmit/2025/129/RPT_e6d3b8789d.txt",
@@ -28,5 +28,5 @@
  "lp": 129,
  "rok": 2025,
  "produkt_lista": "Zastosowanie substancji czynnej Tocilizumabum we wskazaniu pozarejestracyjnym w ramach programu lekowego B.135. leczenie pacjentów z chorobą śródmiąższową płuc (ICD-10: D86, J67.0-J67.9, J84.1, J84.8, J84.9, J99.0, J99.1, M34)",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

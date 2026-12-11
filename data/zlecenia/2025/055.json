@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 55/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/055/AW/55_AW_OT.423.1.29.2025_Blincyto_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b5f39af8a517d0e8cff12ffb7ebf2c0b821c3c4c2333298792fa4cd0f17bc1c7",
    "rozmiar": 2118436,
    "tekst": "teksty/aotmit/2025/055/AW_b5f39af8a5.txt",
@@ -23,7 +23,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 55/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/055/AW/55_AW_OT.423.1.29.2025_Blincyto_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "3bac9a816f8f127695a1c1ee1928a4037e586098f0c611ab7f46f70a2f6ace96",
    "rozmiar": 2131266,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/055_AW_3bac9a81_55_AW_OT.423.1.29.2025_Blincyto_AKL.pdf"
@@ -32,7 +32,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 55/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/055/AW/55_AW_OT.423.1.29.2025_Blincyto_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9e4ca3d3a2643ee6e42e0aecd1332bef4252f19ce685c3e60d2ecf936548b914",
    "rozmiar": 2072142,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/055_AW_9e4ca3d3_55_AW_OT.423.1.29.2025_Blincyto_AE.pdf"
@@ -41,7 +41,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 55/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/055/AW/55_AW_OT.423.1.29.2025_Blincyto_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "2563d59741325978791d6acd517154eb0a80f25b5f73acea42ce182ab06f475d",
    "rozmiar": 1297177,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/055_AW_2563d597_55_AW_OT.423.1.29.2025_Blincyto_BIA.pdf"
@@ -50,7 +50,7 @@
    "typ": "AW",
    "nazwa": "Odpowiedzi do zlecenia 55/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/055/AW/55_AW_OT.423.1.29.2025_Blincyto_Uzupelnienia.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e02fda2547128c59607ab6ec4fed41a07f45e8ae83766e5abf32fd1f1163c7c0",
    "rozmiar": 1073700,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/055_AW_e02fda25_55_AW_OT.423.1.29.2025_Blincyto_Uzupelnienia.pdf"
@@ -59,7 +59,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 55/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/055/AWA/55_AWA_OT.423.1.29.2025_Blincyto_23.07.2025_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f5af67e48172c96720cf6fb8302129b69125bcb20f350ab6dca3e8cdb25d631b",
    "rozmiar": 2411473,
    "tekst": "teksty/aotmit/2025/055/AWA_f5af67e481.txt",
@@ -69,7 +69,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 55/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/055/UW/55_UW_FORM_OT.423.1.29.2025_Blincyto.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "3b23746a174ca83dcd93e89a3f8dcb0de6307170539c5a91bed75990a404a441",
    "rozmiar": 34580,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/055_UW_3b23746a_55_UW_FORM_OT.423.1.29.2025_Blincyto.docx"
@@ -78,7 +78,7 @@
    "typ": "SRP",
    "nazwa": "SRP 107/2025 do zlecenia 55/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/055/SRP/U_243_20250805_s_107_Blincyto_w%20ref_zacz_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "56f37eaa09be15e018042a98a9ef704f11db9e0ba6f31dca583c5849c8d9d627",
    "rozmiar": 441235,
    "tekst": "teksty/aotmit/2025/055/SRP_56f37eaa09.txt",
@@ -88,7 +88,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 114/2025 do zlecenia 55/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/055/REK/BP%20RP%20nr%20114_2025%20Blincyto%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "157e2bd89eeeff6683d73bde39ae6b24eb30ae02bc18c4e9fe94766b6961de93",
    "rozmiar": 503173,
    "tekst": "teksty/aotmit/2025/055/REK_157e2bd89e.txt",
@@ -108,5 +108,5 @@
  "lp": 55,
  "rok": 2025,
  "produkt_lista": "Blincyto, Blinatumomabum, Proszek do koncentratu i roztwór, do sporządzania roztworu do infuzji, 38,5 mcg, 1 fiol. proszku + 1 fiol. roztworu stabilizującego 10 ml, kod GTIN: 05909991256371",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

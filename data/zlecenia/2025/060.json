@@ -12,7 +12,7 @@
    "typ": "SRP",
    "nazwa": "SRP 72/2025 do zlecenia 60/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/060/SRP/U_168_20250609_s_72_Synacthen_import_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "2314296a0ee8eb9ef977ccd16313350e3e2a1c25255cfe04d895eae57044a8a8",
    "rozmiar": 276620,
    "tekst": "teksty/aotmit/2025/060/SRP_2314296a0e.txt",
@@ -22,7 +22,7 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/060/RPT/OT.4211.10.2025_Synacthen_raport_BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "67817eb8c14eb00afa70139c5cc164dc20a82d3fa6beb1cd7027598c573d8374",
    "rozmiar": 811873,
    "tekst": "teksty/aotmit/2025/060/RPT_67817eb8c1.txt",
@@ -32,7 +32,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 78/2025 do zlecenia 60/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/060/REK/BP%20RP%20nr%2078%202025%20Synacthen%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "bbe77a13c84988aff8195097f37943cbb50553a20167f346be78ce381bc0138b",
    "rozmiar": 308903,
    "tekst": "teksty/aotmit/2025/060/REK_bbe77a13c8.txt",
@@ -49,5 +49,5 @@
  "lp": 60,
  "rok": 2025,
  "produkt_lista": "Synacthen; Synacthen Depot (tetrakozaktyd)",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

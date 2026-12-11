@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 19/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/019/AW/19_AW_Minjuvi_WS.423.1.2025_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f76b9110f267a328f68015a36fc73c5f4af17dd7ccc5c1b05f555e9e6d00e7ad",
    "rozmiar": 1379347,
    "tekst": "teksty/aotmit/2025/019/AW_f76b9110f2.txt",
@@ -23,7 +23,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 19/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/019/AW/19_AW_Minjuvi_WS.423.1.2025_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "20d098247a787606a83bfa3ad714df2fe2c82a16cf303cccf1260bf4d563f272",
    "rozmiar": 6820550,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/019_AW_20d09824_19_AW_Minjuvi_WS.423.1.2025_AKL.pdf"
@@ -32,7 +32,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 19/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/019/AW/19_AW_Minjuvi_WS.423.1.2025_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f01ff64fa42a5b643bec5765fac0db745b834b1d75d8e2718a0dc61a1e2e936a",
    "rozmiar": 4205457,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/019_AW_f01ff64f_19_AW_Minjuvi_WS.423.1.2025_AE.pdf"
@@ -41,7 +41,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 19/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/019/AW/19_AW_Minjuvi_WS.423.1.2025_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9bc31667dd163195bc064d84425b6dc86588e092a2e4768003909aeb077441af",
    "rozmiar": 762084,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/019_AW_9bc31667_19_AW_Minjuvi_WS.423.1.2025_BIA.pdf"
@@ -50,7 +50,7 @@
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 19/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/019/AW/19_AW_Minjuvi_WS.423.1.2025_odp_wym_min.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "47c2b8d199701721f3a7971d267c8a6dab089837932f170cc8ae219d20999a33",
    "rozmiar": 147618,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/019_AW_47c2b8d1_19_AW_Minjuvi_WS.423.1.2025_odp_wym_min.pdf"
@@ -59,7 +59,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 19/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/019/AWA/19_WS.423.1.2025_Minjuvi_AWA_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "d132727391fa38dd6c20120a65b2efc478eddc14e7820f95039ca0b495bbe29d",
    "rozmiar": 1229608,
    "tekst": "teksty/aotmit/2025/019/AWA_d132727391.txt",
@@ -69,7 +69,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 19/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/019/UW/19_UW_WS.423.1.2025_Minjuvi.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "8fdc2823b8546dbf7fd99b0ada60422cd76e9d0440615822c991dfc7796ce1f6",
    "rozmiar": 63076,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/019_UW_8fdc2823_19_UW_WS.423.1.2025_Minjuvi.docx"
@@ -78,7 +78,7 @@
    "typ": "SRP",
    "nazwa": "SRP SRP 47/2025 do zlecenia 19/2025",
    "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/019/SRP/U_114_20250422_s_47_Minjuvi_w_ref_zacz_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "d8184d08fbd6e3e851cde4606218ed1d4f536767e124f16140d797887e739909",
    "rozmiar": 375323,
    "tekst": "teksty/aotmit/2025/019/SRP_d8184d08fb.txt",
@@ -88,7 +88,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 51/2025 do zlecenia MZ nr 19/2025",
    "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/019/REK/2025%2004%2025%20BP%20RP%20nr%2051%202025%20Minjuvi_publikacja_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "23cbe7b9e1bd50f2c1e0da2218dc7f907e9ad38a485cb8374175597468865a79",
    "rozmiar": 393146,
    "tekst": "teksty/aotmit/2025/019/REK_23cbe7b9e1.txt",
@@ -107,5 +107,5 @@
  "lp": 19,
  "rok": 2025,
  "produkt_lista": "Minjuvi, Tafasitamabum, Proszek do sporządzania koncentratu roztworu do infuzji, 200 mg, 1 fiol., kod GTIN: 09088885500694",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 187/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/187/AW/187_AW_DIPOTM.423.1.3.2025_Oxlumo_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b0009826f9ba7a9a406922a1d4392297260de765fa78de0737fe2a55fb2b1a5a",
    "rozmiar": 1292846,
    "tekst": "teksty/aotmit/2025/187/AW_b0009826f9.txt",
@@ -23,7 +23,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 187/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/187/AW/187_AW_DIPOTM.423.1.3.2025_Oxlumo_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "01538a6c7ef66722febc0f7b143579f90046873385aa767576d345eff27ecaee",
    "rozmiar": 6257638,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/187_AW_01538a6c_187_AW_DIPOTM.423.1.3.2025_Oxlumo_AKL.pdf"
@@ -32,7 +32,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 187/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/187/AW/187_AW_DIPOTM.423.1.3.2025_Oxlumo_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "5a09ae329adb1abec55744920fe89d75a2b040d93eb66e8ec17753b8d9610df6",
    "rozmiar": 1621018,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/187_AW_5a09ae32_187_AW_DIPOTM.423.1.3.2025_Oxlumo_AE.pdf"
@@ -41,7 +41,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 187/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/187/AW/187_AW_DIPOTM.423.1.3.2025_Oxlumo_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "223d177006da2ad6ad2d8e219cf2d3c4d0e787106d51b202726b0b6a0b9ecee9",
    "rozmiar": 690199,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/187_AW_223d1770_187_AW_DIPOTM.423.1.3.2025_Oxlumo_BIA.pdf"
@@ -50,7 +50,7 @@
    "typ": "AW",
    "nazwa": "Aneks do zlecenia 187/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/187/AW/187_AW_DIPOTM.423.1.3.2025_Oxlumo_AE_aneks.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "74853cb51a914f973e4face3d252601e760b4fc10ccbbe68e28294b0a6e1a430",
    "rozmiar": 183744,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/187_AW_74853cb5_187_AW_DIPOTM.423.1.3.2025_Oxlumo_AE_aneks.pdf"
@@ -59,7 +59,7 @@
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 187/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/187/AW/187_AW_DIPOTM.423.1.3.2025_Oxlumo_odp_wym_min.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "374aa102491a642ed174d815073cab788f9f38be12971b9b60732e270de0f643",
    "rozmiar": 172940,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/187_AW_374aa102_187_AW_DIPOTM.423.1.3.2025_Oxlumo_odp_wym_min.pdf"
@@ -68,7 +68,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 187/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/187/AWA/187_AWA_DIPOTM.423.1.3.2025_Oxlumo_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e889c134fffc55594564d1d552ee7a11814d1217db298e7a8d186bbbbc391da5",
    "rozmiar": 9575147,
    "tekst": "teksty/aotmit/2025/187/AWA_e889c134ff.txt",
@@ -78,7 +78,7 @@
    "typ": "AWA",
    "nazwa": "ERRATA do Analizy weryfikacyjnej Agencji do zlecenia 187/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/187/AWA/187.DIPOTM.423.1.3.2025_ERRATA_OXLUMO_AWA_BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "785f14409acf58d6af798c78fe95ec0fa6cfdd2160f658bd5db222d4ed34a41c",
    "rozmiar": 165377,
    "tekst": "teksty/aotmit/2025/187/AWA_785f14409a.txt",
@@ -88,7 +88,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 187/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/187/UW/187_UW_FORM_DIPOTM.423.1.3.2025_Oxlumo.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "54256a0b766384ac91ef34192a3608f05b0d2d5a490246bfc2323cc1899fe246",
    "rozmiar": 44207,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/187_UW_54256a0b_187_UW_FORM_DIPOTM.423.1.3.2025_Oxlumo.docx"
@@ -97,7 +97,7 @@
    "typ": "SRP",
    "nazwa": "SRP 184/2025 do zlecenia 187/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/187/SRP/20251215%20uchwała%20397%20stanowisko%20184%20Oxlumo%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "488c3f7c01086ad06a611f14cb0f39cdae0ddbb64fa653cb9f5b82ec69ed7b71",
    "rozmiar": 429882,
    "tekst": "teksty/aotmit/2025/187/SRP_488c3f7c01.txt",
@@ -107,7 +107,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 200/2025 do zlecenia MZ nr 187/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/187/REK/Rekomendacja%20nr%20200_2025%20do%20zlecenia%20MZ%20nr%20187_2025_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "87a750406e929b62c5007a942f005c1b0f35d6aba3e99bad1ad030b42961fdf3",
    "rozmiar": 412009,
    "tekst": "teksty/aotmit/2025/187/REK_87a750406e.txt",
@@ -126,5 +126,5 @@
  "lp": 187,
  "rok": 2025,
  "produkt_lista": "Oxlumo, Lumasiranum, Roztwór do wstrzykiwań, 94,5 mg/0,5 ml, 1 fiol., GTIN: 08720165814138",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

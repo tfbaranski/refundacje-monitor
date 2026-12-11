@@ -11,13 +11,13 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/064/RPT/OT.422.0.34.2025%20zmiany%20PL%20B.113%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
   },
   {
    "typ": "ORP",
    "nazwa": "ORP 77/2025 do zlecenia 64/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/064/ORP/U_133_20250512_o_77_zmiany%20w%20PL%20B.113._inna.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "6e27defc89c7d2b9195b865dec5b64f196c6e7e69944f551e644bbc15114b3e2",
    "rozmiar": 299737,
    "tekst": "teksty/aotmit/2025/064/ORP_6e27defc89.txt",
@@ -34,5 +34,5 @@
  "lp": 64,
  "rok": 2025,
  "produkt_lista": "Zasadność wprowadzenia zmian w ramach programu lekowego. B.113. LECZENIE PACJENTÓW Z CHOROBAMI NEREK (ICD-10 N.18)",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

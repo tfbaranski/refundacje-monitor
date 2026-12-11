@@ -12,7 +12,7 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/215/RPT/OTAP.4211.1.2025%20Milupa%20Basic-P%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c869587aa505d5c6338ba065bdfbeb7dd433d01f93ead781ef04d6e5d613f69a",
    "rozmiar": 710516,
    "tekst": "teksty/aotmit/2025/215/RPT_c869587aa5.txt",
@@ -22,7 +22,7 @@
    "typ": "SRP",
    "nazwa": "SRP 27/2026 do zlecenia: 215/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/215/SRP/260223.048.27%20Milupa%20Basic-P%20artykuł%2039%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "80c41281299688f4e90863dbfca9c1cd06746682b40ef86e3395d9c60a44ba68",
    "rozmiar": 289498,
    "tekst": "teksty/aotmit/2025/215/SRP_80c4128129.txt",
@@ -32,7 +32,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 31/2026 do zlecenia MZ 215/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/215/REK/2026%2002%2026%20Rekomendacja%2031_2026%20Milupa%20Basic%20-P_Biuletyn.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "8982ce576ae81bfedd64683a4625ab2460c97f7c5bc2af4b0bd38f9d7bd78d8a",
    "rozmiar": 400146,
    "tekst": "teksty/aotmit/2025/215/REK_8982ce576a.txt",
@@ -49,5 +49,5 @@
  "lp": 215,
  "rok": 2025,
  "produkt_lista": "Milupa Basic-P",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

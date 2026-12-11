@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 56/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/056/AW/56_AW_OT.423.1.30.2025_Elmiron_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "cc4a63411fc0c2e99ff3076cb6307481dd822d3c0afcd9b5fdf0710910e0eb6a",
    "rozmiar": 5057760,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/056_AW_cc4a6341_56_AW_OT.423.1.30.2025_Elmiron_APD.pdf"
@@ -22,7 +22,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 56/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/056/AW/56_AW_OT.423.1.30.2025_Elmiron_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f6cee550e6428580e05d8ba223076992d1accce69e232ca0981e7431b99fcb8e",
    "rozmiar": 2452749,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/056_AW_f6cee550_56_AW_OT.423.1.30.2025_Elmiron_AKL.pdf"
@@ -31,7 +31,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 56/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/056/AW/56_AW_OT.423.1.30.2025_Elmiron_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "83d00300e756819b33391bc5cda8556d89a62c1d432de9110c8c410060055b00",
    "rozmiar": 15788255,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/056_AW_83d00300_56_AW_OT.423.1.30.2025_Elmiron_AE.pdf"
@@ -40,7 +40,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 56/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/056/AW/56_AW_OT.423.1.30.2025_Elmiron_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "d73a274c53d27fdd5bb35894fef5f2e125ea31128750fc66d8779a2ab44c503b",
    "rozmiar": 2065111,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/056_AW_d73a274c_56_AW_OT.423.1.30.2025_Elmiron_BIA.pdf"
@@ -49,7 +49,7 @@
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 56/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/056/AW/56_AW_OT.423.1.30.2025_Elmiron_ODP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "d066675a2e3062a44187ed12f229ddd0d30d067cc2774ea41ad91603820b3d8c",
    "rozmiar": 6533147,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/056_AW_d066675a_56_AW_OT.423.1.30.2025_Elmiron_ODP.pdf"
@@ -58,7 +58,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 56/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/056/AWA/56_AWA_OT.423.1.30.2025_Elmiron_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "033da0554854022bcfbc487cc7246a2c72f98db3ad6f0a783b7c3092a23fdfe6",
    "rozmiar": 1451677,
    "tekst": "teksty/aotmit/2025/056/AWA_033da05548.txt",
@@ -68,7 +68,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 56/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/056/UW/056_UW_FORM_OT.423.1.30.2025_Elmiron.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ecfe2da9227fa91a998198d24dc7e8697e06e0f54c05613b5cd10b200097a7da",
    "rozmiar": 36639,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/056_UW_ecfe2da9_056_UW_FORM_OT.423.1.30.2025_Elmiron.docx"
@@ -77,7 +77,7 @@
    "typ": "SRP",
    "nazwa": "SRP 98/2025 do zlecenia 56/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/056/SRP/U_227_20250728_s_98_Elmiron_w%20ref_zacz_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9c64848f9949c7b9e2edb855578a84cf7a66c4e2c6b9777c20476e156607e818",
    "rozmiar": 358698,
    "tekst": "teksty/aotmit/2025/056/SRP_9c64848f99.txt",
@@ -87,7 +87,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 105/2025 do zlecenia MZ nr 56/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/056/REK/2025%2007%2030%20BP%20Rekomendacja%20nr%20105%202025%20Elmiron%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e1771d2c3ed1da6c984db58c9f2861765f6b3540e93ef42482c57c4a9f25a505",
    "rozmiar": 382514,
    "tekst": "teksty/aotmit/2025/056/REK_e1771d2c3e.txt",
@@ -106,5 +106,5 @@
  "lp": 56,
  "rok": 2025,
  "produkt_lista": "Elmiron, Pentozanu wielosiarczan sodowy, kapsułki twarde, 100 mg, 90 kaps., GTIN: 04260078520176",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 4/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/004/AW/Danikopan%20raport%20APD%2016.09.2024%20zaczernione.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "fe989407ed774d1307067701cca5328abeafe5119980983c53d69a71b2296cb8",
    "rozmiar": 1621105,
    "tekst": "teksty/aotmit/2025/004/AW_fe989407ed.txt",
@@ -23,7 +23,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 4/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/004/AW/Danikopan%20raport%20AKl%2016.09.2024%20zaczernione.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "4b5135a9dd32d04b94eacbaf6cca32ac63d1d986a023ba902333c72aa37699f8",
    "rozmiar": 2561243,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/004_AW_4b5135a9_Danikopan_20raport_20AKl_2016.09.2024_20zaczernione.pdf"
@@ -32,7 +32,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 4/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/004/AW/Danikopan%20raport%20AE%2023.09.2024%20zaczernione.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ffb08042e10d456446e9b7ba033bc9659017e7528cb11d1dc477694e0059380c",
    "rozmiar": 1501559,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/004_AW_ffb08042_Danikopan_20raport_20AE_2023.09.2024_20zaczernione.pdf"
@@ -41,7 +41,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 4/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/004/AW/Danikopan%20raport%20BIA%2007.10.2024%20zaczernione.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "1f7080b07e80686aec4fd060c4fb7b93725dbaed7c4021f9c07d227f7723a53e",
    "rozmiar": 1182470,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/004_AW_1f7080b0_Danikopan_20raport_20BIA_2007.10.2024_20zaczernione.pdf"
@@ -50,7 +50,7 @@
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 4/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/004/AW/Danikopan%20uzupełnienie%20danych%20klinicznych%20Voydeya%2004.03.2025%20zaczernione.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c495af9e2c0dd984fdc3c33f0eb3249897dfff25f66717678d17fba7c6904377",
    "rozmiar": 1024193,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/004_AW_c495af9e_Danikopan_20uzupenienie_20danych_20klinicznych_20Voydeya_2004.03.2025_20zaczernione.pdf"
@@ -59,7 +59,7 @@
    "typ": "AW",
    "nazwa": "Odpowiedźna minimalne wymogi do zlecenia 4/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/004/AW/Danikopan%20odpowiedzi%20na%20minimalne%20wymogi%2004.03.2025%20zaczernione.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ef33987fb0c971b102eb45640d4a229370e4a537b5e00e4d0ea776ad72550193",
    "rozmiar": 335751,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/004_AW_ef33987f_Danikopan_20odpowiedzi_20na_20minimalne_20wymogi_2004.03.2025_20zaczernione.pdf"
@@ -68,7 +68,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 4/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/004/AWA/2025%2003%2019%20OT%20AWA%20Voydeya%20BIP%201_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "4de4cb53cef18879fe5d27e3c4fcddb5bf9e7c3d78de16b987023209f2e8dc27",
    "rozmiar": 8204050,
    "tekst": "teksty/aotmit/2025/004/AWA_4de4cb53ce.txt",
@@ -78,7 +78,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 4/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/004/UW/4_2025_UW_FORM_Voydeya.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "30a0f3a36cfafba29c79ce417a9017e7af5b258fd540e86350767e4e8a59d65f",
    "rozmiar": 58218,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/004_UW_30a0f3a3_4_2025_UW_FORM_Voydeya.docx"
@@ -87,7 +87,7 @@
    "typ": "SRP",
    "nazwa": "SRP 38/2025 do zlecenia 4/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/004/SRP/U_89_20250331_s_38_Voydeya_w%20ref_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c4acd814985d09296fff00b4a2aa63f854b280bf9e1d3126c960f8378f46fa70",
    "rozmiar": 419225,
    "tekst": "teksty/aotmit/2025/004/SRP_c4acd81498.txt",
@@ -97,7 +97,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 38/2025 do zlecenia 4/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/004/REK/2025%2004%2002%20BP%20Rekomendacja%20nr%2038%202025%20Voydeya%20BIP_REOPTR%201.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a2732495353c2718212d13cbaf17ca747f95462f1a24e505b4e4399b121db0cf",
    "rozmiar": 446206,
    "tekst": "teksty/aotmit/2025/004/REK_a273249535.txt",
@@ -114,5 +114,5 @@
  "lp": 4,
  "rok": 2025,
  "produkt_lista": "Voydeya, Danicopanum, Tabletki powlekane, 50 mg; 100 mg, 90 tabl., GTIN:05391527740919, Voydeya, Danicopanum, Tabletki powlekane, 100 mg, 180 tabl., GTIN: 05391527740902",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

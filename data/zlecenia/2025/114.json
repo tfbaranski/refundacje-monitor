@@ -11,7 +11,7 @@
    "typ": "ORP",
    "nazwa": "ORP 127/2025 do zlecenia 114/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/114/ORP/U_215_20250721_o_127_PL%20B.101_inna%20zacz%20(2)_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e46bab64c739d77bcebca2b40c11f773e615cc522b4e11ae27e37e89eef19c2b",
    "rozmiar": 454706,
    "tekst": "teksty/aotmit/2025/114/ORP_e46bab64c7.txt",
@@ -21,7 +21,7 @@
    "typ": "OPZ",
    "nazwa": "Opinia Prezesa nr 65/2025 do zlecenia nr 114/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/114/OPZ/2025%2007%2025%20BP%20zmiany%20w%20PL%20B.101%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "0431c0cf57537c11cc0e720fbb41ce5a79d81225c74b1337497b281746f5cba7",
    "rozmiar": 354282,
    "tekst": "teksty/aotmit/2025/114/OPZ_0431c0cf57.txt",
@@ -38,5 +38,5 @@
  "lp": 114,
  "rok": 2025,
  "produkt_lista": "Ujednolicenie zapisów programu lekowego B.101. leczenie pacjentów z zaburzeniami lipidowymi (ICD-10: E78.01, I21, I22, I25)",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

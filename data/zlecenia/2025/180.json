@@ -12,7 +12,7 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/180/RPT/Fycompa_Raport_BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f7b9b8c70bce3f235717fe87412923af35dd48a57669fa827d868f6b03e4b0ce",
    "rozmiar": 1052269,
    "tekst": "teksty/aotmit/2025/180/RPT_f7b9b8c70b.txt",
@@ -22,7 +22,7 @@
    "typ": "SRP",
    "nazwa": "SRP 156/2025 do zlecenia: 180/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/180/SRP/20251027%20uchwała%20353%20stanowisko%20156%20Fycompa%20artykuł%2039%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "8cc811b63e782014ad367d50834402335e74f8c32f1cbc54b659c82bb5841923",
    "rozmiar": 304000,
    "tekst": "teksty/aotmit/2025/180/SRP_8cc811b63e.txt",
@@ -32,7 +32,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja 164/2025 do zlecenia 180/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/180/REK/2025%2010%2031%20Rekomendacja%20164%202025%20Fycompa%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c3e30266e72d36fe3003091105a1b098ee4dcdfdc146dbf55285034bd5d75e6e",
    "rozmiar": 355505,
    "tekst": "teksty/aotmit/2025/180/REK_c3e30266e7.txt",
@@ -49,5 +49,5 @@
  "lp": 180,
  "rok": 2025,
  "produkt_lista": "Fycompa, Perampanelum",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

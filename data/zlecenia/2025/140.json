@@ -11,7 +11,7 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/140/RPT/2025.08.20_DOZKiWJ.420.1.2025%20KAOS%20do%20zabezpieczenia_REOPTR%201.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "732fe4ce1c12f54c4aea3e06f0bafe2a8e0c3dd7a32cea6724ef879a676c7043",
    "rozmiar": 1316985,
    "tekst": "teksty/aotmit/2025/140/RPT_732fe4ce1c.txt",
@@ -21,7 +21,7 @@
    "typ": "SRP",
    "nazwa": "SRP 116/2025 do zlecenia: 140/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/140/SRP/U_276_20250825_s_116_KAOS_przeszczep%20nerki_kw%20świad_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a86f49bd691a9d90f6ae05c05058d96e29005fb2359b3a89def187224dcc9595",
    "rozmiar": 314781,
    "tekst": "teksty/aotmit/2025/140/SRP_a86f49bd69.txt",
@@ -31,7 +31,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 123/2025 do zlecenia MZ nr 140/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/140/REK/2025%2008%2029%20Rekomendacja%20123_2025%20kwalifikacja%20do%20przeszczepienia%20nerki%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "cb23ed3dea6b828b945a3e370e50193cc33010495440da5c2a66ed1942ce2a13",
    "rozmiar": 408284,
    "tekst": "teksty/aotmit/2025/140/REK_cb23ed3dea.txt",
@@ -48,5 +48,5 @@
  "lp": 140,
  "rok": 2025,
  "produkt_lista": "Kompleksowa Ambulatoryjna Opieka Specjalistyczna (KAOS) nad pacjentem kwalifikowanym do przeszczepu nerki",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

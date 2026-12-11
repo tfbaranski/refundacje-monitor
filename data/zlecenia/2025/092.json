@@ -11,7 +11,7 @@
    "typ": "SRP",
    "nazwa": "SRP 78/2025 do zlecenia 92/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/092/SRP/U_190_20250630_s_78_nerwy%20czaszkowe_zm.%20technologii_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "8b0c4b7398166866528e4859a202ec5815fd6f3df2e2ca7be2ac0bb8392d6fb6",
    "rozmiar": 342580,
    "tekst": "teksty/aotmit/2025/092/SRP_8b0c4b7398.txt",
@@ -21,7 +21,7 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/092/RPT/2025%2006%2025%20Raport%20ZTM%20zniszczenie%20nerwów.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a33f31f721e886704cf9cc2f712c0f3ee1dd1eec59f955b747390a1822128edb",
    "rozmiar": 1723146,
    "tekst": "teksty/aotmit/2025/092/RPT_a33f31f721.txt",
@@ -31,7 +31,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 85/2025 do zlecenia 92/2025.",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/092/REK/BIP%20RP%2085%202025%20zniszczenie%20nerwów.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "200f19c625d666df97abc42dc6da6757ab575fd03996a1ba1c1ab59acc44e165",
    "rozmiar": 394661,
    "tekst": "teksty/aotmit/2025/092/REK_200f19c625.txt",
@@ -48,5 +48,5 @@
  "lp": 92,
  "rok": 2025,
  "produkt_lista": "Zmiana technologii medycznej w zakresie następujących świadczeń z zakresu ambulatoryjnej opieki specjalistycznej: 04.21- zniszczenie nerwów czaszkowych lub obwodowych przez wstrzyknięcie czynnika neurolitycznego, 04.25 - zniszczenie nerwów czaszkowych i obwodowych przez znieczulenie wywołane wysoką temperaturą (termolezja), 04.24 - zniszczenie nerwów czaszkowych lub obwodowych przez znieczuleniewywołane niską temperaturą (kriolezja, krioneuroablacja)",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

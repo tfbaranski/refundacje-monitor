@@ -11,7 +11,7 @@
    "typ": "ORP",
    "nazwa": "ORP 21/2026 do zlecenia: 236/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/236/ORP/260223.047.21%20tętnicze%20nadciśnienie%20płucne%20artykuł%2031s%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "bee817ed5bb9eee6f60139fcfa34bcba35e9ba241a263bf245e7ba1539178276",
    "rozmiar": 292926,
    "tekst": "teksty/aotmit/2025/236/ORP_bee817ed5b.txt",
@@ -21,7 +21,7 @@
    "typ": "REK",
    "nazwa": "Opinia nr 10/2026 do zlecenia MZ nr 236/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/236/REK/Opinia%20nr%2010_2026%20do%20zlecenia%20MZ%20nr%20236_2025_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "879c9f432feacb7beab1354f0897d1cf94066080c24ca1e99d398ee629358d91",
    "rozmiar": 269998,
    "tekst": "teksty/aotmit/2025/236/REK_879c9f432f.txt",
@@ -38,5 +38,5 @@
  "lp": 236,
  "rok": 2025,
  "produkt_lista": "Zmiany treści programu lekowego pn. Leczenie tętniczego nadciśnienia płucnego (ICD-10 I27, I27.0)",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

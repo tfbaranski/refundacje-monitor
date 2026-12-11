@@ -12,7 +12,7 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/213/RPT/DOWM.4211.2.2025%20Xuriden%20raport.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "45b3f73df767b5e289f96391270ef17d39b5335b78779e5ff5418679ce930604",
    "rozmiar": 764982,
    "tekst": "teksty/aotmit/2025/213/RPT_45b3f73df7.txt",
@@ -22,7 +22,7 @@
    "typ": "SRP",
    "nazwa": "SRP 195/2025 do zlecenia: 213/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/213/SRP/20251222%20uchwała%20412%20stanowisko%20195%20Xuriden%20artykuł%2039%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "66b435f67c7461761af7f775fbc19e49456dfd4594082cb492aef88568543beb",
    "rozmiar": 307713,
    "tekst": "teksty/aotmit/2025/213/SRP_66b435f67c.txt",
@@ -32,7 +32,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja Prezesa nr 4/2026 do zlecenia 213/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/213/REK/2026%2001%2008%20Rekomendacja%204_2026%20Xuriden%20Biuletyn.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f37847203406d9976e9a0e6005857ac1fe85ad33c2a56d5663fb90cb4d41597c",
    "rozmiar": 401331,
    "tekst": "teksty/aotmit/2025/213/REK_f378472034.txt",
@@ -49,5 +49,5 @@
  "lp": 213,
  "rok": 2025,
  "produkt_lista": "Xuriden, uridine triacetate, granulat do sporządzania zawiesiny doustnej 2 g",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

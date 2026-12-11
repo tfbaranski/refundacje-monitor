@@ -307,7 +307,7 @@
     "url": "https://www.gov.pl/attachment/eb595eb4-54d6-4fbf-bde0-83d0ed6a7c55"
    }
   ],
-  "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+  "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
   "klucz": "obwieszczenie_2025-10-01",
   "tekst": "teksty/obwieszczenia/obwieszczenie_2025-10-01_podsumowanie.txt",
   "gtin_plik": "obwieszczenia/obwieszczenie_2025-10-01.v2.json"
@@ -366,7 +366,7 @@
     "url": "https://www.gov.pl/attachment/8a82fe3b-f245-4810-8085-9444c799e6a4"
    }
   ],
-  "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+  "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
   "klucz": "obwieszczenie_2025-07-01",
   "tekst": "teksty/obwieszczenia/obwieszczenie_2025-07-01_podsumowanie.txt",
   "gtin_plik": "obwieszczenia/obwieszczenie_2025-07-01.v2.json"
@@ -611,7 +611,7 @@
     "url": "https://www.gov.pl/attachment/ba47dda0-3112-4bf6-8646-c3daeaf2a1d1"
    }
   ],
-  "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+  "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
   "klucz": "projekt_2025-10-01",
   "tekst": "teksty/obwieszczenia/projekt_2025-10-01_podsumowanie.txt",
   "gtin_plik": "obwieszczenia/projekt_2025-10-01.v2.json"
@@ -660,7 +660,7 @@
     "url": "https://www.gov.pl/attachment/2e2f9f38-a5cc-4ed1-9a14-3b7e143e5bcb"
    }
   ],
-  "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+  "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
   "klucz": "projekt_2025-07-01",
   "tekst": "teksty/obwieszczenia/projekt_2025-07-01_podsumowanie.txt",
   "gtin_plik": "obwieszczenia/projekt_2025-07-01.v2.json"
@@ -709,7 +709,7 @@
     "url": "https://www.gov.pl/attachment/c8f870cf-52a0-4a16-8a4d-7708ee3999da"
    }
   ],
-  "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+  "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
   "klucz": "projekt_2025-04-01",
   "tekst": "teksty/obwieszczenia/projekt_2025-04-01_podsumowanie.txt",
   "gtin_plik": "obwieszczenia/projekt_2025-04-01.v2.json"
@@ -758,7 +758,7 @@
     "url": "https://www.gov.pl/attachment/ec9cb85c-1b59-48f2-b70b-4370d6e2a37d"
    }
   ],
-  "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+  "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
   "klucz": "projekt_2025-01-01",
   "tekst": "teksty/obwieszczenia/projekt_2025-01-01_podsumowanie.txt",
   "gtin_plik": "obwieszczenia/projekt_2025-01-01.v2.json"
@@ -777,7 +777,7 @@
     "url": "https://www.gov.pl/attachment/d0aef035-c146-4d23-9a64-0e5123cd5eb5"
    }
   ],
-  "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+  "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
   "klucz": "projekt_2025-01-01",
   "gtin_plik": "obwieszczenia/projekt_2025-01-01.v2.json"
  }

@@ -12,7 +12,7 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/090/RPT/OT.4211.14.2025_K.Vita_4618_BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ecdad54b8c73b666e4b9d1055d425a49e8aa59069567df3ecd0a79a256e2c0af",
    "rozmiar": 712901,
    "tekst": "teksty/aotmit/2025/090/RPT_ecdad54b8c.txt",
@@ -22,7 +22,7 @@
    "typ": "SRP",
    "nazwa": "SRP 142/2025 do zlecenia: 90/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/090/SRP/20251013%20uchwała%20329%20stanowisko%20142%20K.Vita%20artykuł%2031h_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9b7ff54aa75b88fe0c665bed80a0c6862cb2e388a5f889926169a32a6d161a46",
    "rozmiar": 304800,
    "tekst": "teksty/aotmit/2025/090/SRP_9b7ff54aa7.txt",
@@ -32,7 +32,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 149/2025 do zlecenia 90/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/090/REK/2025%2010%2017%20BP%20RP%20nr%20149_2025%20K.Vita%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "82ff56f622b767d451ec8ac773d85ce32ad1728cea8eb15e66f95a0235a63df4",
    "rozmiar": 374855,
    "tekst": "teksty/aotmit/2025/090/REK_82ff56f622.txt",
@@ -49,5 +49,5 @@
  "lp": 90,
  "rok": 2025,
  "produkt_lista": "K.Vita, płyn 120 ml",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

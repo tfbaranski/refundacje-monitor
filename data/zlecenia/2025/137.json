@@ -12,7 +12,7 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/137/RPT/Raport%20import%20Aquipta.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "52d7f34f2fd10b98f6b24257bfeabf491cf9301ad539d9c45d83a91cf0902794",
    "rozmiar": 687341,
    "tekst": "teksty/aotmit/2025/137/RPT_52d7f34f2f.txt",
@@ -22,7 +22,7 @@
    "typ": "SRP",
    "nazwa": "SRP 147/2025 do zlecenia 137/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/137/SRP/20251020%20uchwała%20339%20stanowisko%20147%20Aquipta%20artykuł%2039%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9aa30ea607629737d73f51f936a2ad53ca93a0e786f286cc107f5090b4119d07",
    "rozmiar": 307244,
    "tekst": "teksty/aotmit/2025/137/SRP_9aa30ea607.txt",
@@ -32,7 +32,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 155/2025 do zlecenia 137/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/137/REK/Rekomendacja%20Aquipta%20155_2025.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "7d51be42ad747b840dd9994743550eb976212a9c62bf71a602fec4e651e54e03",
    "rozmiar": 199519,
    "tekst": "teksty/aotmit/2025/137/REK_7d51be42ad.txt",
@@ -49,5 +49,5 @@
  "lp": 137,
  "rok": 2025,
  "produkt_lista": "Aquipta, atogepantum, tabletki, nazwa podmiotu odpowiedzialnego: AbbVie Deutschland GmbH & Co. KG",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

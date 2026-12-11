@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 158/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/158/AW/158_AW_DRe.423.1.6.2025_Calquence_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "8db179f1271e6852374a7c7ec8e30e413bb818c68af4b00352617a87a4f64bbb",
    "rozmiar": 1463649,
    "tekst": "teksty/aotmit/2025/158/AW_8db179f127.txt",
@@ -23,7 +23,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 158/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/158/AW/158_AW_DRe.423.1.6.2025_Calquence_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "6b9bf0d0301046333798b4b43e19323cbc63621b281882d20891d8207dd9970c",
    "rozmiar": 4029126,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/158_AW_6b9bf0d0_158_AW_DRe.423.1.6.2025_Calquence_AKL.pdf"
@@ -32,7 +32,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 158/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/158/AW/158_AW_DRe.423.1.6.2025_Calquence_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "18bcc79d4476e0e33b7e580247163ffbfd3061ebe21b3890a029774a4710240c",
    "rozmiar": 1612801,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/158_AW_18bcc79d_158_AW_DRe.423.1.6.2025_Calquence_AE.pdf"
@@ -41,7 +41,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 158/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/158/AW/158_AW_DRe.423.1.6.2025_Calquence_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e8799789984bebde1f76adc5f5d1dfbb0771fc95d67736ff38bf5afaa9f84b05",
    "rozmiar": 1501198,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/158_AW_e8799789_158_AW_DRe.423.1.6.2025_Calquence_BIA.pdf"
@@ -50,7 +50,7 @@
    "typ": "AW",
    "nazwa": "Aneks do zlecenia 158/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/158/AW/158_AW_DRe.423.1.6.2025_Calquence_ODP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e1f8e40eda81182c5e6841233e2b61bdba013b7cfd84e7e9c14c24e0f8ab34ca",
    "rozmiar": 396641,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/158_AW_e1f8e40e_158_AW_DRe.423.1.6.2025_Calquence_ODP.pdf"
@@ -59,7 +59,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 158/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/158/AWA/158_Calquence_DRe.423.1.6.2025_AWA_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "90eb710428d343a221f82d7c2febff5f01b448cebc30ec2f7ff577141fd900f2",
    "rozmiar": 1199771,
    "tekst": "teksty/aotmit/2025/158/AWA_90eb710428.txt",
@@ -69,7 +69,7 @@
    "typ": "AWA",
    "nazwa": "ERRATA do Analizy weryfikacyjnej Agencji do zlecenia 158/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/158/AWA/158%20ERRATA%20DRe.423.1.6.2025%20Calquence_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "0265aa25b9b9c713165503004d853be2983df62ebec6c5384ea45b4095c70342",
    "rozmiar": 186071,
    "tekst": "teksty/aotmit/2025/158/AWA_0265aa25b9.txt",
@@ -79,13 +79,13 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 158/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/158/UW/158%20uwagi%20do%20analizy%20DRe.423.1.6.2025%20Calquence.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 171/2025 do zlecenia 158/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/158/REK/2025%2011%2014%20Rekomendacja%20171_2025%20Calquence%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "3b97b2401256bd40b9348268045bf07a20aa283c92058ee533c257aa15051a6d",
    "rozmiar": 467594,
    "tekst": "teksty/aotmit/2025/158/REK_3b97b24012.txt",
@@ -95,7 +95,7 @@
    "typ": "SRP",
    "nazwa": "SRP 162/2025 do zlecenia: 158/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/158/SRP/20251112%20uchwała%20361%20stanowisko%20162%20Calquence%20artykuł%2035_zacz_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "2ff2a94b7f8bd2cbba7a51a41d2b3e798b07d58211297970d8864b80d98dec95",
    "rozmiar": 499611,
    "tekst": "teksty/aotmit/2025/158/SRP_2ff2a94b7f.txt",
@@ -115,5 +115,5 @@
  "lp": 158,
  "rok": 2025,
  "produkt_lista": "Calquence, Acalabrutinibum, tabl. powl., 100 mg, 60 szt., GTIN: 05000456071116",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

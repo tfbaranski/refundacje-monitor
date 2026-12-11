@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 135/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/135/AW/135_AW_DIPOTM.423.1.2.2025_Padcev_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "5072a5358c667d534bbee340fafb41ca6eb3aa7f92a2a19c50e7b25b0c9a67e1",
    "rozmiar": 1869913,
    "tekst": "teksty/aotmit/2025/135/AW_5072a5358c.txt",
@@ -23,7 +23,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 135/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/135/AW/135_AW_DIPOTM.423.1.2.2025_Padcev_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "5d3cf447a9627332710575fd07e2cddba47adfad95676080e2ed35c58af70d65",
    "rozmiar": 5883940,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/135_AW_5d3cf447_135_AW_DIPOTM.423.1.2.2025_Padcev_AKL.pdf"
@@ -32,7 +32,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 135/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/135/AW/135_AW_DIPOTM.423.1.2.2025_Padcev_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "0bd644039437de774128027750282604aa1780a3ee6e9d1bc9955d67b22dab01",
    "rozmiar": 1689705,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/135_AW_0bd64403_135_AW_DIPOTM.423.1.2.2025_Padcev_AE.pdf"
@@ -41,7 +41,7 @@
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 135/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/135/AW/135_AW_DIPOTM.423.1.2.2025_Padcev_odp_wym_min.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "1d462e7fd2d726bace1577502e1d2b3fa7ee30f3c3ddc4723eb4792d25d9ff28",
    "rozmiar": 582798,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/135_AW_1d462e7f_135_AW_DIPOTM.423.1.2.2025_Padcev_odp_wym_min.pdf"
@@ -50,7 +50,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 135/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/135/AWA/135_AWA_DIPOTM.423.1.2.2025_Padcev_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f09f36a9a2ebf8e035c83c248535ff8cb6d518f5c3f0b75556f7d05cdaa0118f",
    "rozmiar": 1073797,
    "tekst": "teksty/aotmit/2025/135/AWA_f09f36a9a2.txt",
@@ -60,7 +60,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 135/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/135/UW/135_UW_FORM_DIPOTM.423.1.2.2025_Padcev.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "79a9025af6d1c58fbddb1d9a77e9bf139ddcf95483be646b4f1758319da65fa5",
    "rozmiar": 41734,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/135_UW_79a9025a_135_UW_FORM_DIPOTM.423.1.2.2025_Padcev.docx"
@@ -69,7 +69,7 @@
    "typ": "SRP",
    "nazwa": "SRP 144/2025 do zlecenia 135/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/135/SRP/20251020%20uchwała%20335%20stanowisko%20144%20Padacev%20artukuł%2035%20zacz%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f721c96a16778f759ef6b205f649d6963037d2074eed0071c0f841a55c41bbb1",
    "rozmiar": 429226,
    "tekst": "teksty/aotmit/2025/135/SRP_f721c96a16.txt",
@@ -79,7 +79,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 152/2025 do zlecenia 135/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/135/REK/BIP%20RP%20nr%20152%202025%20Padcev%20_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "99991372c4253ee7013477f0c78704bb9b3c010fd160c76e0f4073cbf23c7b79",
    "rozmiar": 476012,
    "tekst": "teksty/aotmit/2025/135/REK_99991372c4.txt",
@@ -101,5 +101,5 @@
  "lp": 135,
  "rok": 2025,
  "produkt_lista": "Padcev, Enfortumabum vedotini, Proszek do sporządzania koncentratu roztworu do infuzji, 30 mg, 1 fiol. proszku, GTIN: 05909991487447, Padcev, Enfortumabum vedotini, Proszek do sporządzania koncentratu roztworu do infuzji, 20 mg, 1 fiol. proszku, GTIN: 05909991487430",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

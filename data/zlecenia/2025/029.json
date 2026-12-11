@@ -13,7 +13,7 @@
    "typ": "SRP",
    "nazwa": "SRP 66/2025 do zlecenia 29/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/029/SRP/U_155_20250602_s_66_Winrevair_w%20ref_zacz_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "1ae429d189dcb4780c857e520cb53b0388ca654cc1afb6a8e6ee3e47a8219084",
    "rozmiar": 318411,
    "tekst": "teksty/aotmit/2025/029/SRP_1ae429d189.txt",
@@ -23,7 +23,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 29/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/029/AW/029_AW_Winrevair_OT.423.1.14.2025_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "4ba20ebe2886763173d5472e1c23dfed8a82c5c690eae09d1b58972ab5eb9f90",
    "rozmiar": 15123286,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/029_AW_4ba20ebe_029_AW_Winrevair_OT.423.1.14.2025_APD.pdf"
@@ -32,7 +32,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 29/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/029/AW/029_AW_Winrevair_OT.423.1.14.2025_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "bbcd103ab3d19e17e29ba5319149e52c0113f1661eb9efe6eec1f5400402ff59",
    "rozmiar": 14143947,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/029_AW_bbcd103a_029_AW_Winrevair_OT.423.1.14.2025_AKL.pdf"
@@ -41,7 +41,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 29/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/029/AW/029_AW_Winrevair_OT.423.1.14.2025_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e792933693ecb2f8812a0cc2d16515ac9b1534ee12092bf6c86d200d596789a9",
    "rozmiar": 11253827,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/029_AW_e7929336_029_AW_Winrevair_OT.423.1.14.2025_AE.pdf"
@@ -50,7 +50,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 29/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/029/AW/029_AW_Winrevair_OT.423.1.14.2025_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ab871ca29808cfbf8abd8fa0b870a16a5504a5b4cf37b67fae527fd15694a60e",
    "rozmiar": 7380410,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/029_AW_ab871ca2_029_AW_Winrevair_OT.423.1.14.2025_BIA.pdf"
@@ -59,7 +59,7 @@
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 29/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/029/AW/029_AW_Winrevair_OT.423.1.14.2025_odp%20wym%20min.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "4b4dab2be802350964063b44e4dcfdd9a4ade933dc8e2e68017414a650da515b",
    "rozmiar": 856457,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/029_AW_4b4dab2b_029_AW_Winrevair_OT.423.1.14.2025_odp_20wym_20min.pdf"
@@ -68,7 +68,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 29/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/029/AWA/029_AWA_Winrevair_OT.423.1.14.2025.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "5e7321d71bb306458c36acf4c11c6d8879409ddaafccd97483985be37ecbfaf2",
    "rozmiar": 1211351,
    "tekst": "teksty/aotmit/2025/029/AWA_5e7321d71b.txt",
@@ -78,7 +78,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 29/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/029/UW/029_UW_FORM_OT.423.1.14.2025_Winrevair.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "04f3a512354ba5f063e63a90ad093f5de6abf8fa82f7ad55e565d335f764a0b4",
    "rozmiar": 61738,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/029_UW_04f3a512_029_UW_FORM_OT.423.1.14.2025_Winrevair.docx"
@@ -87,7 +87,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 69/2025 do zlecenia MZ nr 29/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/029/REK/2025%2006%2004%20BP%20RP%20nr%2069_2025%20Winrevair%20publikacja_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "6edbf4c47ff8d61b6fa1aac296cd2762fe73e7c983c06bb8491856548167181f",
    "rozmiar": 307790,
    "tekst": "teksty/aotmit/2025/029/REK_6edbf4c47f.txt",
@@ -109,5 +109,5 @@
  "lp": 29,
  "rok": 2025,
  "produkt_lista": "Winrevair, sotatercept, Proszek i rozpuszczalnik do sporządzania roztworu do wstrzykiwań, 60 mg, 2 amp.-strzyk., GTIN: 00191778024401, Winrevair, sotatercept, Proszek i rozpuszczalnik do sporządzania roztworu do wstrzykiwań, 60 mg, 1 fiol., GTIN: 00191778024388, Winrevair, sotatercept, Proszek i rozpuszczalnik do sporządzania roztworu do wstrzykiwań, 45 mg, 2 fiol., GTIN: 00191778024395, Winrevair, sotatercept, Proszek i rozpuszczalnik do sporządzania roztworu do wstrzykiwań, 45 mg, 1 amp.-strzyk., GTIN: 00191778024371",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

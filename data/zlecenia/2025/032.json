@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 32/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/032/AW/32_AW_OT.423.1.16.2025_Keytruda_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "d274bfb0b99c309b75ea059c21126638f3b875fb0aff35e3db2e4b2b94e56d2f",
    "rozmiar": 20057478,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/032_AW_d274bfb0_32_AW_OT.423.1.16.2025_Keytruda_APD.pdf"
@@ -22,7 +22,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 32/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/032/AW/32_AW_OT.423.1.16.2025_Keytruda_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f64d44777d294388890aa00da65c507862952224d59051a83b3151c56bbf554d",
    "rozmiar": 24036162,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/032_AW_f64d4477_32_AW_OT.423.1.16.2025_Keytruda_AKL.pdf"
@@ -31,7 +31,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 32/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/032/AW/32_AW_OT.423.1.16.2025_Keytruda_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "926268d97c0e33800b98cf60601b96a57641442ccdc140f406e5b26caffe79a3",
    "rozmiar": 10766278,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/032_AW_926268d9_32_AW_OT.423.1.16.2025_Keytruda_AE.pdf"
@@ -40,7 +40,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 32/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/032/AW/32_AW_OT.423.1.16.2025_Keytruda_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "50f79d25521287a800a0353e3f0321f2e49412dffd99b93158042b455d26d2a2",
    "rozmiar": 13075008,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/032_AW_50f79d25_32_AW_OT.423.1.16.2025_Keytruda_BIA.pdf"
@@ -49,7 +49,7 @@
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 32/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/032/AW/32_AW_OT.423.1.16.2025_Keytruda_ODP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "4202ded2ecb95b4f3ffdc389758a3369970784623e1d7a7f83ccefd4beea9650",
    "rozmiar": 7467446,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/032_AW_4202ded2_32_AW_OT.423.1.16.2025_Keytruda_ODP.pdf"
@@ -58,7 +58,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 32/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/032/AWA/32_AWA_OT.423.1.16.2025_Keytruda_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "370a9b0804b9dcc75ffa80eae94c72b383caabe82bcc26a44d67f3b6ca9b1fc3",
    "rozmiar": 1518336,
    "tekst": "teksty/aotmit/2025/032/AWA_370a9b0804.txt",
@@ -68,7 +68,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 32/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/032/UW/032_UW_FORM_OT.423.1.16.2025_Keytruda.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "517c7eda1dd17d56687c40628daca3a5ab4faec8ff52258ba1004d56fb5ef898",
    "rozmiar": 52305,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/032_UW_517c7eda_032_UW_FORM_OT.423.1.16.2025_Keytruda.docx"
@@ -77,7 +77,7 @@
    "typ": "SRP",
    "nazwa": "SRP 69/2025 do zlecenia 32/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/032/SRP/U_165_20250609_s_69_Keytruda_w%20ref_zacz_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "850230d88a50161bb95e003f30618f5cbd63668835d8a8f083ac6036c5e09b2d",
    "rozmiar": 454603,
    "tekst": "teksty/aotmit/2025/032/SRP_850230d88a.txt",
@@ -87,7 +87,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 75/2025 do zlecenia 32/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/032/REK/BP%20RP%2075_2025%20Keytruda%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f0129e67684c807a890fc2c4991343cfb28ad464b0c7a515ed878ba353e273a8",
    "rozmiar": 412125,
    "tekst": "teksty/aotmit/2025/032/REK_f0129e6768.txt",
@@ -109,5 +109,5 @@
  "lp": 32,
  "rok": 2025,
  "produkt_lista": "Keytruda, Pembrolizumabum, Koncentrat do sporządzania roztworu do infuzji, 25 mg/ml, 4 ml, GTIN: 05901549325126",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

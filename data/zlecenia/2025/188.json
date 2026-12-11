@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 188/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/188/AW/Tecentriq%20IPSOS%20APD%20v_1.0%20(wersja%20czarna).pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "71f12c66067d81b8d9727eeed3fb532c1cfbd2e78b54d0a2da6b87dc7e3541d6",
    "rozmiar": 6509708,
    "tekst": "teksty/aotmit/2025/188/AW_71f12c6606.txt",
@@ -23,7 +23,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 188/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/188/AW/Tecentriq%20IPSOS%20AKL%20v_1.0%20(wersja%20czarna).pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "dea1ba9669ba445eb9d35ef3dc9f060360c39bab20fbc2752fda3f03e21ad681",
    "rozmiar": 2993099,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/188_AW_dea1ba96_Tecentriq_20IPSOS_20AKL_20v_1.0_20_wersja_20czarna_.pdf"
@@ -32,7 +32,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 188/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/188/AW/Zał%202.%20Tecentriq%20IPSOS%20AE%20v_1.1%20(wersja%20czarna).pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "1a26782b14016606844aa00544461868df942a290597295c0ad6774eb0e65eb8",
    "rozmiar": 3077335,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/188_AW_1a26782b_Za_202._20Tecentriq_20IPSOS_20AE_20v_1.1_20_wersja_20czarna_.pdf"
@@ -41,7 +41,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 188/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/188/AW/Zał%203.%20Tecentriq%20IPSOS%20BIA%20v_1.1%20(wersja%20czarna).pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "76e013a656e413a7406abe9f9cc5ab61677bfc4d604b5c2263747af69a16ef22",
    "rozmiar": 1565013,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/188_AW_76e013a6_Za_203._20Tecentriq_20IPSOS_20BIA_20v_1.1_20_wersja_20czarna_.pdf"
@@ -50,7 +50,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 188/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/188/AWA/2025%2012%2003%20Analiza%20Tecentriq%20BIP%20s.c._REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "2851591baae28de6f7ad787fbf8417afc1a05a9a5950682093ea53269179dccc",
    "rozmiar": 6528563,
    "tekst": "teksty/aotmit/2025/188/AWA_2851591baa.txt",
@@ -60,7 +60,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 188/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/188/UW/188_UW_FORM_DAS.423.1.9.2025_Tecentriq%20s.c..docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "48d4871320881e5cb9b9496d6a7b5dbdc62d328db0e8a26bf1e11c3aedac5870",
    "rozmiar": 47361,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/188_UW_48d48713_188_UW_FORM_DAS.423.1.9.2025_Tecentriq_20s.c..docx"
@@ -69,7 +69,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 199_2025 do zlecenia Tecentriq 188_2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/188/REK/Rekomendacja%20nr%20199_2025%20do%20zlecenia%20Tecentriq%20188_2025_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a6b842c09643ada81ebea681a9f3d785b7e8de11ff789ea8f8690299bdb16009",
    "rozmiar": 451859,
    "tekst": "teksty/aotmit/2025/188/REK_a6b842c096.txt",
@@ -79,7 +79,7 @@
    "typ": "SRP",
    "nazwa": "SRP 183/2025 do zlecenia 188/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/188/SRP/20251215%20uchwała%20396%20stanowisko%20183%20Tecentriq%20s.c.%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9fe5c704010efb06e1b76af57b7fd77d452392e9c5933cdd2e93c37e5c91456c",
    "rozmiar": 421092,
    "tekst": "teksty/aotmit/2025/188/SRP_9fe5c70401.txt",
@@ -109,5 +109,5 @@
  "lp": 188,
  "rok": 2025,
  "produkt_lista": "Tecentriq, Atezolizumabum, koncentrat do sporządzania roztworu do infuzji, 1200 mg, 1 fiol.a 20 ml, GTIN: 05902768001167, Tecentriq, Atezolizumabum, koncentrat do sporządzania roztworu do infuzji, 840 mg, 1 fiol.a 14 ml, GTIN: 07613326025546, Tecentriq, Atezolizumabum, roztwór do wstrzykiwań, 1875 mg, 1 fiol. , GTIN: 07613326061872",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 53/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/053/AW/53_AW_OT.423.0.10.2025_Ryeqo_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b55c7e879ff37a36f75a7bf14797c2e37e3c6c8680f2ae38b38a6f77168d8896",
    "rozmiar": 17515318,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/053_AW_b55c7e87_53_AW_OT.423.0.10.2025_Ryeqo_APD.pdf"
@@ -22,7 +22,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 53/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/053/AW/53_AW_OT.423.0.10.2025_Ryeqo_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "7891edc39e7cf13837adfe362700249c43ce8d0c7daf191d02c9b20d7db607b3",
    "rozmiar": 44882417,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/053_AW_7891edc3_53_AW_OT.423.0.10.2025_Ryeqo_AKL.pdf"
@@ -31,7 +31,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 53/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/053/AW/53_AW_OT.423.0.10.2025_Ryeqo_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "4e52298ecb6c6f9c2c775b8ce8d971198f86988a3cc8f81a509edde20b417993",
    "rozmiar": 43012195,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/053_AW_4e52298e_53_AW_OT.423.0.10.2025_Ryeqo_AE.pdf"
@@ -40,7 +40,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 53/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/053/AW/53_AW_OT.423.0.10.2025_Ryeqo_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "4efdb7826a74ef3202516e2f48aa4303c5675590bec4faf0849eed3984329c63",
    "rozmiar": 11474988,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/053_AW_4efdb782_53_AW_OT.423.0.10.2025_Ryeqo_BIA.pdf"
@@ -49,7 +49,7 @@
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 53/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/053/AW/53_AW_OT.423.0.10.2025_Ryeqo_ODP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "6b89788eb8f58fc51a615105cbd379305dc8348b6ad8c277f8bbcfa53dee209d",
    "rozmiar": 4181881,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/053_AW_6b89788e_53_AW_OT.423.0.10.2025_Ryeqo_ODP.pdf"
@@ -58,7 +58,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 53/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/053/AWA/053_AWA_OT.423.0.10.2025_Ryeqo_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "49864a80f430c2f060d464224d85da0b70fe7b411b77c6ad23d121501076a6d9",
    "rozmiar": 1560045,
    "tekst": "teksty/aotmit/2025/053/AWA_49864a80f4.txt",
@@ -68,7 +68,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 53/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/053/UW/053_UW_FORM_OT.423.0.10.2025_Ryeqo.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "5c39dc029828dedabd38217dbc493853c0487f8e65e8f120aa2c45aecab82907",
    "rozmiar": 37186,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/053_UW_5c39dc02_053_UW_FORM_OT.423.0.10.2025_Ryeqo.docx"
@@ -77,7 +77,7 @@
    "typ": "SRP",
    "nazwa": "SRP 81/2025 do zlecenia 53/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/053/SRP/U_195_20250707_s_81_Ryego_w_ref_zacz_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "7e89044d5c8a592f7f7d64351be0757dca8b3e9850d33c10299503f5bfa21951",
    "rozmiar": 371395,
    "tekst": "teksty/aotmit/2025/053/SRP_7e89044d5c.txt",
@@ -87,7 +87,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 88/2025 do zlecenia 53/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/053/REK/RP%2088_2025%20Ryeqo%20BIP%20REOPTR%201.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e9878dff5aa7f8ce34b174799edac79618715c0ffe0cdf9078c480e91d7f3e35",
    "rozmiar": 400862,
    "tekst": "teksty/aotmit/2025/053/REK_e9878dff5a.txt",
@@ -109,5 +109,5 @@
  "lp": 53,
  "rok": 2025,
  "produkt_lista": "Ryeqo, Relugolixum + Estradiolum + Norethisterone acetate, tabl. powl., 40 mg + 1 mg + 0,5 mg, 28 tabl., GTIN: 05997001377949",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

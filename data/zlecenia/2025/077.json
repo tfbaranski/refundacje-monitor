@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 77/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/077/AW/77_AW_OT.423.0.12.2025_Staloral_pylki_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "0ca989c7fff8a2ac67ce4ea0db59e161ee2d8feb689d11e3a1edd59f0528f17b",
    "rozmiar": 2515157,
    "tekst": "teksty/aotmit/2025/077/AW_0ca989c7ff.txt",
@@ -23,7 +23,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 77/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/077/AW/77_AW_OT.423.0.12.2025_Staloral_pylki_AKL_REOPTR%202.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a5e16a6a9157a02c6517e7893a5961aadedbc82f0d56eb76587833dc5cafc3c4",
    "rozmiar": 3851409,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/077_AW_a5e16a6a_77_AW_OT.423.0.12.2025_Staloral_pylki_AKL_REOPTR_202.pdf"
@@ -32,7 +32,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 77/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/077/AW/77_AW_OT.423.0.12.2025_Staloral_pylki_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "d985e9ea0383886189e79eaa535d97795a5a92ec0b625a87536afbd9184a761f",
    "rozmiar": 14450190,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/077_AW_d985e9ea_77_AW_OT.423.0.12.2025_Staloral_pylki_AE.pdf"
@@ -41,13 +41,13 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 77/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/077/AW/77_AW_OT.423.0.12.2025_Staloral_pylki_BIA_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 77/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/077/AWA/77_AWA_OT.423.0.12.2025_Staloral_pylki_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "286746ee74c70387927cdfe8e0be4d161473100e4c856be17a1c20b44087a3e7",
    "rozmiar": 2016072,
    "tekst": "teksty/aotmit/2025/077/AWA_286746ee74.txt",
@@ -57,7 +57,7 @@
    "typ": "AWA",
    "nazwa": "Errata do Analizy weryfikacyjnej Agencji do zlecenia 77/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/077/AWA/77%20ERRATA%20OT.423.0.12.2025%20Staloral%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ec09ad54f43b19076dad6e9a7a69f73d95e371d58ad1a7b72c5ccece297e082f",
    "rozmiar": 170705,
    "tekst": "teksty/aotmit/2025/077/AWA_ec09ad54f4.txt",
@@ -67,7 +67,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 77/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/077/UW/77_UW_OT.423.0.12.2025_Staloral_pylki.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "db50ba669c32726ec1feda3e6732697138d2e191b5c21c4497c39de692aa04de",
    "rozmiar": 34766,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/077_UW_db50ba66_77_UW_OT.423.0.12.2025_Staloral_pylki.docx"
@@ -76,7 +76,7 @@
    "typ": "SRP",
    "nazwa": "SRP 102/2025 do zlecenia 77/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/077/SRP/U_234_20250804_s_102_Staloral%20300_w%20ref_zacz_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "7ee65884ae699c7b5bec44d1c096e954f06fafcfdc5d012debcfb4b617de37c7",
    "rozmiar": 439569,
    "tekst": "teksty/aotmit/2025/077/SRP_7ee65884ae.txt",
@@ -86,7 +86,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 109/2025 do zlecenia MZ nr 77/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/077/REK/2025%2008%2006%20BP%20RP%20nr%20109_2025%20Staloral%20300%20PYŁKI%20publikacja%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b495d5fd13c9df55401383151621ec22c4af38e52ddec4003ffb6c8fc6584299",
    "rozmiar": 390972,
    "tekst": "teksty/aotmit/2025/077/REK_b495d5fd13.txt",
@@ -105,5 +105,5 @@
  "lp": 77,
  "rok": 2025,
  "produkt_lista": "Staloral 300, Mieszanki wyciągów alergenowych, Roztwór do stosowania podjęzykowego, (10 IR lub 300 IR) nie więcej niż 40 mg, 3 fiol., GTIN: 05909991524593; Staloral 300, Mieszanki wyciągów alergenowych, Roztwór do stosowania podjęzykowego, (10 IR lub 300 IR) nie więcej niż 40 mg, 2 fiol., GTIN: 05909991524609; Staloral 300, Wyciągi alergenowe pochodzenia roślinnego (pyłki roślin), Roztwór do stosowania podjęzykowego, (10 IR lub 300 IR) nie więcej niż 40 mg, 3 fiol., GTIN: 05909991061913; Staloral 300, Wyciągi alergenowe pochodzenia roślinnego (pyłki roślin), Roztwór do stosowania podjęzykowego, (10 IR lub 300 IR) nie więcej niż 40 mg, 2 fiol., GTIN: 05909991061920",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

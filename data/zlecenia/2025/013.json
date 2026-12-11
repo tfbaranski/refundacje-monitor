@@ -12,7 +12,7 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/013/RPT/OT.4211.1.2025_Xyrem.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ed68aa17b5c29c70e67922416e8a40c6e34eba66240e5a3e8b24787b7472ca81",
    "rozmiar": 583481,
    "tekst": "teksty/aotmit/2025/013/RPT_ed68aa17b5.txt",
@@ -22,7 +22,7 @@
    "typ": "SRP",
    "nazwa": "SRP 43/2025 do zlecenia 13/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/013/SRP/U_104_20250414_s_43_Xyrem_import_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "4e8351e8b3e8477c9d57c93e84689cfd847803545005bf0516d2cb352ed675fd",
    "rozmiar": 254994,
    "tekst": "teksty/aotmit/2025/013/SRP_4e8351e8b3.txt",
@@ -32,7 +32,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja 47/2025 do zlecenia 13/2025/2023",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/013/REK/2025%2004%2025%20BP%20Rekomendacja%20nr%2047_2025%20Xyrem%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "98cbb3ecf79237a27567aaf00073ab774bcfa9d5dec80cd5a77e220073d10d43",
    "rozmiar": 384987,
    "tekst": "teksty/aotmit/2025/013/REK_98cbb3ecf7.txt",
@@ -49,5 +49,5 @@
  "lp": 13,
  "rok": 2025,
  "produkt_lista": "Xyrem, Natrii hydroxybutyras, roztwór doustny 500 mg/ml",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

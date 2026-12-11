@@ -11,7 +11,7 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/120/RPT/OT.422.1.7.2025_PL_NIV+IPI_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "bbac86bf604d40b4708c4c509909f15bf4539f7ab611acf7195bc9edeae7bb0f",
    "rozmiar": 1213589,
    "tekst": "teksty/aotmit/2025/120/RPT_bbac86bf60.txt",
@@ -28,5 +28,5 @@
  "lp": 120,
  "rok": 2025,
  "produkt_lista": "Zasadność wprowadzenia zmian w programie lekowym B.59 Leczenie chorych na czerniaka skóry lub błon śluzowych (ICD-10: C43)",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

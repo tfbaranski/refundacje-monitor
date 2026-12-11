@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 101/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/101/AW/101_AW_Tevimbra_2L_OT.423.1.42.2025_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "2fbe9e48165b380acecce931ece5edfef8f2bdec47fc31e01d84521719ed7127",
    "rozmiar": 5396541,
    "tekst": "teksty/aotmit/2025/101/AW_2fbe9e4816.txt",
@@ -23,7 +23,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 101/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/101/AW/101_AW_Tevimbra_2L_OT.423.1.42.2025_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c516a619b56b62c26ef3e4d81225d71bee7b961dd5b65c10501fe901aa127462",
    "rozmiar": 10995842,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/101_AW_c516a619_101_AW_Tevimbra_2L_OT.423.1.42.2025_AKL.pdf"
@@ -32,7 +32,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 101/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/101/AW/101_AW_Tevimbra_2L_OT.423.1.42.2025_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "fad2c52dfe9df491238542ba53b9126c77a11373596e63620ca96120092abefd",
    "rozmiar": 10824212,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/101_AW_fad2c52d_101_AW_Tevimbra_2L_OT.423.1.42.2025_AE.pdf"
@@ -41,7 +41,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 101/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/101/AW/101_AW_Tevimbra_2L_OT.423.1.42.2025_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "1bb5b76620795ddd1c323112d3aa7470ed58115f3fd8c52650bcbd8a42f4f093",
    "rozmiar": 5772881,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/101_AW_1bb5b766_101_AW_Tevimbra_2L_OT.423.1.42.2025_BIA.pdf"
@@ -50,7 +50,7 @@
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 101/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/101/AW/101_AW_Tevimbra_2L_OT.423.1.42.2025_odp_wym_min.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "d224003b2645b0037d4270cdb2d498799f5400548e2a63796a062fe372028474",
    "rozmiar": 416832,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/101_AW_d224003b_101_AW_Tevimbra_2L_OT.423.1.42.2025_odp_wym_min.pdf"
@@ -59,7 +59,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 101/2025",
    "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/101/AWA/101%20OT.423.1.42.2025_Tevimbra_2L_AWA_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "50be3cf0275fb3143f74237861ce605c55c6f7715119517bf7b6f4902099cd89",
    "rozmiar": 857049,
    "tekst": "teksty/aotmit/2025/101/AWA_50be3cf027.txt",
@@ -69,7 +69,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 101/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/101/UW/101_UW_FORM_OT.423.1.42.2025_Tevimbra.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "776625cd14c2966b823faeb7b0286e5b24483f84cc2f8fb1f16820b8dd16683a",
    "rozmiar": 36973,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/101_UW_776625cd_101_UW_FORM_OT.423.1.42.2025_Tevimbra.docx"
@@ -78,7 +78,7 @@
    "typ": "SRP",
    "nazwa": "SRP 124/2025 do zlecenia: 101/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/101/SRP/20250929%20u%20305%20s%20124%20Tevimbra%20kolejna%20linia%20zacz%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f2ec4154463385c5a9e87216d53c11726c21c1462565cefcb017fda109070c80",
    "rozmiar": 467315,
    "tekst": "teksty/aotmit/2025/101/SRP_f2ec415446.txt",
@@ -88,7 +88,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 132/2025 do zlecenia 101/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/101/REK/BIP%20RP%20nr%20132_2025%20Tevimbra%20II%20wnioskodawca%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "4db0350ea63ae705cbaee4c5ceaec8d4e9d5dc772fc5128620becb10e465bb83",
    "rozmiar": 441937,
    "tekst": "teksty/aotmit/2025/101/REK_4db0350ea6.txt",
@@ -107,5 +107,5 @@
  "lp": 101,
  "rok": 2025,
  "produkt_lista": "Tevimbra, Tislelizumabum, Koncentrat do sporządzania roztworu do infuzji, 100, 100 mg, GTIN: 08720598340280",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

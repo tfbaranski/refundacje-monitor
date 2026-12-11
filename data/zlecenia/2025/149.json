@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 149/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/149/AW/149_AW_Evrysdi_DPL.423.1.3.2025_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a20893356e5d501b0b0f8d4aa71a6f922733bdae590cd45b8610605d04bb40cf",
    "rozmiar": 1091260,
    "tekst": "teksty/aotmit/2025/149/AW_a20893356e.txt",
@@ -23,7 +23,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 149/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/149/AW/149_AW_Evrysdi_DPL.423.1.3.2025_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "6d3bc2260aeb0ddb936fd19ef2a07b9ff720d176c29ade05d8d4bca0c5b23c66",
    "rozmiar": 2340359,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/149_AW_6d3bc226_149_AW_Evrysdi_DPL.423.1.3.2025_AKL.pdf"
@@ -32,7 +32,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 149/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/149/AW/149_AW_Evrysdi_DPL.423.1.3.2025_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "18c448ac96266517b7b5cf8e7cd0d1645742a9047c43e02a6e239e9e22ee20f3",
    "rozmiar": 646359,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/149_AW_18c448ac_149_AW_Evrysdi_DPL.423.1.3.2025_AE.pdf"
@@ -41,7 +41,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 149/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/149/AW/149_AW_Evrysdi_DPL.423.1.3.2025_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "defbb794d5797ec0caf2ac157273e3b672899e6360d0ada1d0351b26dfe6fd93",
    "rozmiar": 884629,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/149_AW_defbb794_149_AW_Evrysdi_DPL.423.1.3.2025_BIA.pdf"
@@ -50,7 +50,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 149/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/149/AWA/149_DPL.423.1.3.2025_AWA_Evrysdi_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b83e0e0018e680ce33d31831a0c3722f2a13adb365acee0df7901e510ce465f5",
    "rozmiar": 939475,
    "tekst": "teksty/aotmit/2025/149/AWA_b83e0e0018.txt",
@@ -60,7 +60,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 149/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/149/UW/149_UW_FORM_DPL.423.1.3.2025_Evrysdi.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b5ad8149da608eb088b41c8fdab827fec56b51db09b44d03eaca46980f47eef1",
    "rozmiar": 44262,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/149_UW_b5ad8149_149_UW_FORM_DPL.423.1.3.2025_Evrysdi.docx"
@@ -69,7 +69,7 @@
    "typ": "SRP",
    "nazwa": "SRP 141/2025 do zlecenia: 149/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/149/SRP/20251013%20uchwała%20325%20stanowisko%20141%20Evrysdi%20artykuł%2035_zacz_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "524ea73ac6a8cc32865466a8767e20cc3a7e65062afec8098787cd4201780604",
    "rozmiar": 415991,
    "tekst": "teksty/aotmit/2025/149/SRP_524ea73ac6.txt",
@@ -79,7 +79,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja 148/2025 do zlecenia 149/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/149/REK/2025%2010%2016%20Rekomendacja%20148_2025%20Evryzsdi%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "d189037c30d5c3ead40587c138c6d6cbe56ba9868f840894dd1716b27a795eee",
    "rozmiar": 421012,
    "tekst": "teksty/aotmit/2025/149/REK_d189037c30.txt",
@@ -101,5 +101,5 @@
  "lp": 149,
  "rok": 2025,
  "produkt_lista": "Evrysdi, Risdiplamum, Tabletki powlekane, 5 mg, 28 tabl., GTIN: 07613326078528",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

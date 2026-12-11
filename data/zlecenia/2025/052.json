@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 52/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/052/AW/52_Abecma%20APD%20v_1.0%20(wersja%20czarna).pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "244a94048dfb22f23d225bbe70a762428db28895eea9f0e2f63e8bcd4b277954",
    "rozmiar": 3331799,
    "tekst": "teksty/aotmit/2025/052/AW_244a94048d.txt",
@@ -23,7 +23,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 52/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/052/AW/52_Abecma%20AKL%20v_1.0%20(wersja%20czarna).pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "6df1f86b664b984d94d50ff65b9e2255e3df96d362cdd75f0bd4027dd18ba693",
    "rozmiar": 7790615,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/052_AW_6df1f86b_52_Abecma_20AKL_20v_1.0_20_wersja_20czarna_.pdf"
@@ -32,7 +32,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 52/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/052/AW/52_Abecma%20AE%20v_1.01%20(wersja%20czarna).pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "36eb10f189f75f3a05179c1c1dac8399e600216b3c6fff710c400443138457d7",
    "rozmiar": 2031385,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/052_AW_36eb10f1_52_Abecma_20AE_20v_1.01_20_wersja_20czarna_.pdf"
@@ -41,7 +41,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 52/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/052/AWA/52_AWA%20Abecma%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "8a1245e749bc59bfe623dc0667825e70895c5072b347c15e05a14234533ee324",
    "rozmiar": 8055155,
    "tekst": "teksty/aotmit/2025/052/AWA_8a1245e749.txt",
@@ -51,7 +51,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 52/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/052/UW/52_UW_FORM_Abecma.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "cb31d1ca526f2d0dbbc5788800107f77ba9d9de8acd0339316af52e32857df14",
    "rozmiar": 47056,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/052_UW_cb31d1ca_52_UW_FORM_Abecma.docx"
@@ -60,7 +60,7 @@
    "typ": "SRP",
    "nazwa": "SRP 99/2025 do zlecenia 52/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/052/SRP/U_228_20250728_s_99_Abecma_w%20ref_zacz_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e7d8bec6a09bc6355d5afe01f1a35acbb468a0288b04a08ff06dbe6dd7366bbc",
    "rozmiar": 393342,
    "tekst": "teksty/aotmit/2025/052/SRP_e7d8bec6a0.txt",
@@ -70,7 +70,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 106/2025 do zlecenia 52/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/052/REK/BP%20RP%20nr%20106_2025%20Abecma%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "339015a468af6a1603a8523c0c2d575b8443773b36b5449b3152ca51566dbf8c",
    "rozmiar": 490747,
    "tekst": "teksty/aotmit/2025/052/REK_339015a468.txt",
@@ -96,5 +96,5 @@
  "lp": 52,
  "rok": 2025,
  "produkt_lista": "Abecma, Idecabtagenum vicleucelum, Dyspersja do infuzji, 260 – 500 x 106 komórek,1 worek, kod GTIN: 08027950801800",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

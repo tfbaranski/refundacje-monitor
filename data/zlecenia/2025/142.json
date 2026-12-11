@@ -11,7 +11,7 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/142/RPT/2025%2008%2026%20WS%20RAPORT%20Badanie%20fosforu%20i%20parathormonu%20_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e62f0dbde49258db3fd12a8a9a3072a456d4e385aec613c657b216208812bf41",
    "rozmiar": 688580,
    "tekst": "teksty/aotmit/2025/142/RPT_e62f0dbde4.txt",
@@ -21,7 +21,7 @@
    "typ": "SRP",
    "nazwa": "SRP 117/2025 do zlecenia 142/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/142/SRP/U_278_20250901_s_117_fosfor%20i%20parathormon_kw%20świad_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "161dacfa876007dd0acc3bf5135a82330ce60b76c3d0784f19f2004e569274e3",
    "rozmiar": 325934,
    "tekst": "teksty/aotmit/2025/142/SRP_161dacfa87.txt",
@@ -31,7 +31,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja 124/2025 do zlecenia 142/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/142/REK/RP%20124__2025_fosfor%20parathormon%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a0e04c792ea08d505aee01de64d4d6169d4fc86a8ba2bbaad986f48d917f9360",
    "rozmiar": 423993,
    "tekst": "teksty/aotmit/2025/142/REK_a0e04c792e.txt",
@@ -48,5 +48,5 @@
  "lp": 142,
  "rok": 2025,
  "produkt_lista": "Badanie fosforu organicznego i parathormonu jako świadczenie gwarantowane z zakresu podstawowej opieki zdrowotnej, w opiece koordynowanej z zakresu diagnostyki i leczenia przewlekłej choroby nerek",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

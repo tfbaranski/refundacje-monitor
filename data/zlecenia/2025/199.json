@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 199/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/199/AW/199_DAS.422.2.3.2025_Hemlibra_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e88c07c32cc8d4ae83725bf0214133721c450582bb29166585408232f297f7c5",
    "rozmiar": 901457,
    "tekst": "teksty/aotmit/2025/199/AW_e88c07c32c.txt",
@@ -23,7 +23,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 199/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/199/AW/199_DAS.422.2.3.2025_Hemlibra_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "8a81beeff1fc0010774cd1ee9f8af393e303b4a1155347b79e03b233ba2c13c6",
    "rozmiar": 2357803,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/199_AW_8a81beef_199_DAS.422.2.3.2025_Hemlibra_AKL.pdf"
@@ -32,7 +32,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 199/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/199/AW/199_DAS.422.2.3.2025_Hemlibra_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "7454266ecb1c16c228bfd47f2d0ecc4ee0a086262b05206cefb997ce0e75edf4",
    "rozmiar": 1200105,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/199_AW_7454266e_199_DAS.422.2.3.2025_Hemlibra_AE.pdf"
@@ -41,7 +41,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 199/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/199/AW/199_DAS.422.2.3.2025_Hemlibra_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "bbc4fa7e943f4f9e0a4f084f7a02eac63b373ac0637374c61e0e2ea5fd29015b",
    "rozmiar": 842336,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/199_AW_bbc4fa7e_199_DAS.422.2.3.2025_Hemlibra_BIA.pdf"
@@ -50,7 +50,7 @@
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 199/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/199/AW/199_DAS.422.2.3.2025_Hemlibra_Uzupelnienia.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "81845db27f2d11dce25e8649a3fe751e53b951584cd6fc71e4317ad76cc6e17b",
    "rozmiar": 406289,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/199_AW_81845db2_199_DAS.422.2.3.2025_Hemlibra_Uzupelnienia.pdf"
@@ -59,7 +59,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 199/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/199/AWA/199_RPT_DAS.422.2.3.2025_Hemlibra_07.11.2025_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c388d1eee5c32463f2d7995e1d5a02051ab5537daf8128328de7256ddd188928",
    "rozmiar": 1884906,
    "tekst": "teksty/aotmit/2025/199/AWA_c388d1eee5.txt",
@@ -69,7 +69,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 199/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/199/UW/199%20Formularz%20uwag%20do%20analizy%20DAS.422.2.3.2025%20Hemlibra.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ea0e9a2bfbf86cc59409ac3596798f7b5480a2fdd2809c1176b53bd84d3b8d08",
    "rozmiar": 44431,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/199_UW_ea0e9a2b_199_20Formularz_20uwag_20do_20analizy_20DAS.422.2.3.2025_20Hemlibra.docx"
@@ -78,7 +78,7 @@
    "typ": "ORP",
    "nazwa": "ORP 201/2025 do zlecenia: 199/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/199/ORP/20251117%20uchwała%20369%20opinia%20201%20Hemlibra%20artykuł%2031s_zacz%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "4563851eca73e8c1e8497697e03047700de9bfdead50023ef6fe421ccdb21425",
    "rozmiar": 440953,
    "tekst": "teksty/aotmit/2025/199/ORP_4563851eca.txt",
@@ -88,7 +88,7 @@
    "typ": "OPZ",
    "nazwa": "Opinia nr 107/2025 do zlecenia MZ nr 199/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/199/OPZ/2025%2011%2021%20Hemlibra%20Narodowy%20Program%20Opinia%20Publikacja%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "5f2acc1e1c93028bf15cac0856f3c838c227ec825753b595a28ace81ce7d45f5",
    "rozmiar": 274088,
    "tekst": "teksty/aotmit/2025/199/OPZ_5f2acc1e1c.txt",
@@ -108,5 +108,5 @@
  "lp": 199,
  "rok": 2025,
  "produkt_lista": "Zasadność włączenia do modułu programu polityki zdrowotnej pn. „Narodowy pogram leczenia chorych na hemofilię i pokrewne skazy krwotoczne na lata 2024-2028” produktu leczniczego Hemlibra (emicizumab) dla pacjentów z ciężką lub umiarkowaną postacią hemofilii A bez inhibitora, wraz z wskazaniem kryteriów włączenia (w przypadku zasadności włączenia)",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

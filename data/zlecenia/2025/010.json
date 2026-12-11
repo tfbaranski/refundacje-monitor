@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 10/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/010/AW/Remsima%20(infliksymab)_APD_wersja%201.1_na%20czarno.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c962c22aabdc09d2aa02fe11a45fdd7589e34fe72f81765d95697dc7828d0e74",
    "rozmiar": 2227548,
    "tekst": "teksty/aotmit/2025/010/AW_c962c22aab.txt",
@@ -23,7 +23,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 10/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/010/AW/Remsima%20(infliksymab)_AKL_wersja%201.1_na%20czarno.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "949e94f211404d2ef85d36a232d06017f9a7e7b1445c088884dab8fa5f1ecae8",
    "rozmiar": 3313638,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/010_AW_949e94f2_Remsima_20_infliksymab__AKL_wersja_201.1_na_20czarno.pdf"
@@ -32,7 +32,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 10/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/010/AW/Remsima%20(infliksymab)_AE_wersja%201.1_na%20czarno.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "8e8a8dbf2f6ade95af2a6d131faf36a668f133d927e9acb67768e1fb263a786f",
    "rozmiar": 1114270,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/010_AW_8e8a8dbf_Remsima_20_infliksymab__AE_wersja_201.1_na_20czarno.pdf"
@@ -41,7 +41,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 10/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/010/AW/Remsima%20(infliksymab)_BIA_wersja%201.1_na%20czarno.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "36bcea844506cb12a5047e0f9871fc25b0d6d92bde38bc00314682b8652c2383",
    "rozmiar": 1240210,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/010_AW_36bcea84_Remsima_20_infliksymab__BIA_wersja_201.1_na_20czarno.pdf"
@@ -50,7 +50,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 10/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/010/AWA/2025%2002%2011%20OT%20AWA%20Remsima%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "519da119d20f3af2c5819f470afdf68ebe346e9b87cd1c018b5fc16b75c1fb40",
    "rozmiar": 2531061,
    "tekst": "teksty/aotmit/2025/010/AWA_519da119d2.txt",
@@ -60,13 +60,13 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 10/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/010/UW/UW_FORM_OT.423.1.69-72.2024_OT.423.1.4-5.2025_Remsima.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 27/2025 do zlecenia 10/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/010/SRP/U_61_20250224_s_27_Remsima%20B.32._w%20ref_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "75da040c309d89113555efe149869dc37c86fdd8c3c9db8be86fe476ec8cd0b0",
    "rozmiar": 274063,
    "tekst": "teksty/aotmit/2025/010/SRP_75da040c30.txt",
@@ -76,7 +76,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 27/2025 do zlecenia MZ nr 10/2025",
    "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/010/REK/2025%2002%2028%20BP%20Rekomendacja%20nr%2027_2025%20Remsima%20ChLC_publikacja%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "92208b363a51c7b43cd95736c0ca8105de4046d822434876bf327cdda3366488",
    "rozmiar": 367461,
    "tekst": "teksty/aotmit/2025/010/REK_92208b363a.txt",
@@ -93,5 +93,5 @@
  "lp": 10,
  "rok": 2025,
  "produkt_lista": "Remsima, Infliximabum, Roztwór do wstrzykiwań we wstrzykiwaczu, 120 mg, 1 ml, GTIN: 05996537011259",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

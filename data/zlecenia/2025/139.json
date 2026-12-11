@@ -12,7 +12,7 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/139/RPT/139_DIPOTM.4211.1.2025_Revuforj_BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "74c1c9026b801bc6759fc8ee591ce1075ef3f47f0d1af5f663eaa6d75c6e93fe",
    "rozmiar": 926978,
    "tekst": "teksty/aotmit/2025/139/RPT_74c1c9026b.txt",
@@ -22,7 +22,7 @@
    "typ": "SRP",
    "nazwa": "SRP 139/2025 do zlecenia: 139/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/139/SRP/20251006%20uchwała%20322%20stanowisko%20139%20Revuforj%20artykuł%2039%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c2455af8435bc4f9f7c9802e08727b050c5b8b1514187ba7cfdcea378900f278",
    "rozmiar": 322034,
    "tekst": "teksty/aotmit/2025/139/SRP_c2455af843.txt",
@@ -32,7 +32,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 146/2025 do zlecenia 139/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/139/REK/BIP%20Rekomendacja%20nr%20146_2025%20Import%20docelowy%20Revuforj.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "de42f283c1f839e7033c0f8e533321e403792783e5a84893ff235ea39a6ded24",
    "rozmiar": 200290,
    "tekst": "teksty/aotmit/2025/139/REK_de42f283c1.txt",
@@ -49,5 +49,5 @@
  "lp": 139,
  "rok": 2025,
  "produkt_lista": "Revuforj, Revumenib, tabletki",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

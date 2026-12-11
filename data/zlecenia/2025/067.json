@@ -11,7 +11,7 @@
    "typ": "RPT",
    "nazwa": "RPT",
    "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/067/RPT/OT.422.0.21.2025_Toujeo_raport%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e1f20092a5457df7c2021dbe57030b7ffa5919069b0d79b03a356d678d3d186b",
    "rozmiar": 4450734,
    "tekst": "teksty/aotmit/2025/067/RPT_e1f20092a5.txt",
@@ -21,7 +21,7 @@
    "typ": "ORP",
    "nazwa": "ORP 74/2025 do zlecenia 67/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/067/ORP/U_126_20250505_o_74_Toujeo_inna_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "dbb3555a9e7a942882516aa41f367a3596ed3ac169c399bd5c8a996ecd1ac783",
    "rozmiar": 283671,
    "tekst": "teksty/aotmit/2025/067/ORP_dbb3555a9e.txt",
@@ -38,5 +38,5 @@
  "lp": 67,
  "rok": 2025,
  "produkt_lista": "Zmiana brzmienia wskazania refundacyjnego dla produktu leczniczego Toujeo, Insulinum glarginum, roztwór do wstrzykiwań we wstrzykiwaczu, 300 j.m./ml, 10 wkł. po 3 ml, GTIN 05909991231538 z „Leczenie cukrzycy u dorosłych” na „Leczenie cukrzycy u dorosłych, młodzieży i dzieci wwieku powyżej 6 roku życia” oraz umieszczenia tego produktu w wykazie leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych przysługujących świadczeniobiorcom, o których mowa w art. 43a ust. 1 pkt 1 ustawy o świadczeniach",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

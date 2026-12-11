@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 111/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/111/AW/111_AW_DIPOTM.423.1.1.2025_Givlaari_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "aaa731870d8cff9a908a3f1028d178c57e65483f647976b2a7f44ee542906a39",
    "rozmiar": 1048748,
    "tekst": "teksty/aotmit/2025/111/AW_aaa731870d.txt",
@@ -23,7 +23,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 111/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/111/AW/111_AW_DIPOTM.423.1.1.2025_Givlaari_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "6a6e91e503a0914d67513f0879cb7528f93b86f2a086fdb4f0f83923c96a05eb",
    "rozmiar": 4206727,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/111_AW_6a6e91e5_111_AW_DIPOTM.423.1.1.2025_Givlaari_AKL.pdf"
@@ -32,7 +32,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 111/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/111/AW/111_AW_DIPOTM.423.1.1.2025_Givlaari_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "37709d62f0db669ee9c4ab29c4c796117e9687420edcf8b7883aa0f1bcbbeec1",
    "rozmiar": 2089533,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/111_AW_37709d62_111_AW_DIPOTM.423.1.1.2025_Givlaari_AE.pdf"
@@ -41,7 +41,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 111/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/111/AW/111_AW_DIPOTM.423.1.1.2025_Givlaari_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e98db7f373f48a4b02a5d45daf381f4a8e8db3d81978b44d7af8ebca9b337812",
    "rozmiar": 700686,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/111_AW_e98db7f3_111_AW_DIPOTM.423.1.1.2025_Givlaari_BIA.pdf"
@@ -50,7 +50,7 @@
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 111/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/111/AW/111_AW_DIPOTM.423.1.1.2025_Givlaari_ODP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "5aad4ccebb33bfdacbc7a586055444970135ae61d54d543910470f71535680ee",
    "rozmiar": 201408,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/111_AW_5aad4cce_111_AW_DIPOTM.423.1.1.2025_Givlaari_ODP.pdf"
@@ -59,7 +59,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 111/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/111/AWA/111_AWA_DIPOTM.423.1.1.2025_Givlaari_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "76de12681b3eea45b199bf831be75d23cf9a705f7ef0d20d4c957a33cf0486df",
    "rozmiar": 751079,
    "tekst": "teksty/aotmit/2025/111/AWA_76de12681b.txt",
@@ -69,7 +69,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 111/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/111/UW/111_UW_FORM_DIPOTM.423.1.1.2025_Givlaari.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a3b883b86c3aaedc766d2e2ec455dd142aea106d44bb60fadb09b90f37ea9e88",
    "rozmiar": 41647,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/111_UW_a3b883b8_111_UW_FORM_DIPOTM.423.1.1.2025_Givlaari.docx"
@@ -78,7 +78,7 @@
    "typ": "SRP",
    "nazwa": "SRP 122/2025 do zlecenia: 111/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/111/SRP/20250929%20uchwała%20295%20stanowisko%20122%20Givlaari%20artykuł%2035_zacz_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "74a3449b6f51c1a0bc0a1022d9add737379c712ab7230b0632c9453540e9b183",
    "rozmiar": 456231,
    "tekst": "teksty/aotmit/2025/111/SRP_74a3449b6f.txt",
@@ -88,7 +88,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja 129/2025 do zlecenia 111/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/111/REK/2025%2009%2029%20Rekomendacja%20129_2025%20Givlaari%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "04bfff7391f67e05ba0285ccd78280928bdf683463549a79d643c2e4667375e2",
    "rozmiar": 464383,
    "tekst": "teksty/aotmit/2025/111/REK_04bfff7391.txt",
@@ -105,5 +105,5 @@
  "lp": 111,
  "rok": 2025,
  "produkt_lista": "Givlaari, Givosiranum, Roztwór do wstrzykiwań, 189 mg/ml, 1 fiol., GTIN: 08720165814046",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

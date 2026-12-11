@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 168/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/168/AW/168_AW_DRe.423.3.3.2025_Flutixon%20Nasal_APD_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c8c0578f939db04d44581dae9d2b03467219d95afb92fc2bc38971c2e98d9426",
    "rozmiar": 1834062,
    "tekst": "teksty/aotmit/2025/168/AW_c8c0578f93.txt",
@@ -23,7 +23,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 168/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/168/AW/168_AW_DRe.423.3.3.2025_Flutixon%20Nasal_AKL_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "4204d0c0d200803f0358627aca86b3552cf96360e31f07272b7abe52f2088461",
    "rozmiar": 4550128,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/168_AW_4204d0c0_168_AW_DRe.423.3.3.2025_Flutixon_20Nasal_AKL_REOPTR.pdf"
@@ -32,7 +32,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 168/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/168/AW/168_AW_DRe.423.3.3.2025_Flutixon%20Nasal_AE_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9a09a94af9ee9d402cb3ccc77027f38de025230175e9a9c741db79a3a0823b25",
    "rozmiar": 1116754,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/168_AW_9a09a94a_168_AW_DRe.423.3.3.2025_Flutixon_20Nasal_AE_REOPTR.pdf"
@@ -41,7 +41,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 168/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/168/AW/168_AW_DRe.423.3.3.2025_Flutixon%20Nasal_BIA_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e90bad33fca05e79dbc483a86ba3f8b97f7d2e67019e83fb496591bdff7a8204",
    "rozmiar": 1183697,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/168_AW_e90bad33_168_AW_DRe.423.3.3.2025_Flutixon_20Nasal_BIA_REOPTR.pdf"
@@ -50,7 +50,7 @@
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 168/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/168/AW/168_AW_DRe.423.3.3.2025_Flutixon%20Nasal_Uzupelnienie_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "1c6c6994cc546cec9016e58d701c168f2845e18771d8ec6579603997eab92ba7",
    "rozmiar": 419826,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/168_AW_1c6c6994_168_AW_DRe.423.3.3.2025_Flutixon_20Nasal_Uzupelnienie_REOPTR.pdf"
@@ -59,7 +59,7 @@
    "typ": "AW",
    "nazwa": "Aneks do zlecenia 168/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/168/AW/168_AW_DRe.423.3.3.2025_Flutixon%20Nasal_Aneks_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "1bf10a5965d17353e94786a33fdd65c013c30ba93225c3d9794446ebc17162f4",
    "rozmiar": 286428,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/168_AW_1bf10a59_168_AW_DRe.423.3.3.2025_Flutixon_20Nasal_Aneks_REOPTR.pdf"
@@ -68,7 +68,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 168/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/168/AWA/168_Flutixon%20Nasal_DRe.423.3.3.2025_AWA_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b675f6c8d9ae043646fa04d932facbb6a18a8ef02784866885ff1956100336d9",
    "rozmiar": 1126209,
    "tekst": "teksty/aotmit/2025/168/AWA_b675f6c8d9.txt",
@@ -78,7 +78,7 @@
    "typ": "inne",
    "nazwa": "ERRATA do zlecenia 168/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/168/168%20ERRATA%20DRe.423.3.3.2025%20Flutixon%20Nasal_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "056a4a5a435c35a976afd81a4dda8a430e6f9dd6544932b411ea8914c5d7866a",
    "rozmiar": 103374,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/168_inne_056a4a5a_168_20ERRATA_20DRe.423.3.3.2025_20Flutixon_20Nasal_REOPTR.pdf"
@@ -87,7 +87,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 168/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/168/UW/168_UW_FORM_DRe.423.3.3.2025_Flutixon%20Nasal.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "6f78b5caeb1f41c5caaa97c9717e896da5dc474330b4c92bc46d374e3698f64e",
    "rozmiar": 36991,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/168_UW_6f78b5ca_168_UW_FORM_DRe.423.3.3.2025_Flutixon_20Nasal.docx"
@@ -96,7 +96,7 @@
    "typ": "SRP",
    "nazwa": "SRP 188/2025 do zlecenia: 168/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/168/SRP/20251222%20uchwała%20405%20stanowisko%20188%20Flutixon%20Nasal%20artykuł%2035%20zacz%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "345818c4b0fbd5f7b687e63478244293434ff547e5f84d1c1c5d7927644558cd",
    "rozmiar": 418635,
    "tekst": "teksty/aotmit/2025/168/SRP_345818c4b0.txt",
@@ -106,7 +106,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja Prezesa 204/2025 do zlecenia MZ 168/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/168/REK/2025%2012%2023%20Rekomendacja%20204_2025%20Flutixon%20Nasal%20Biuletyn_REOTPR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9b004ee375dc2c93e3d3f6f757be47fb653d55bb0301c46e31eb1d2a57dc1260",
    "rozmiar": 435488,
    "tekst": "teksty/aotmit/2025/168/REK_9b004ee375.txt",
@@ -125,5 +125,5 @@
  "lp": 168,
  "rok": 2025,
  "produkt_lista": "Flutixon Nasal, Azelastini hydrochloridum + Fluticasoni propionas, Aerozol do nosa, zawiesina, (137 mcg + 50 mcg)/dawkę donosową, 1 butelka, GTIN: 05900411013222",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

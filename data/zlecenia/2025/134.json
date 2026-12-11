@@ -13,7 +13,7 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 134/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/134/AW/APD_Imfinzi_DRP_FV_zaczerniona%201_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "cc749c416a7f0453594d2f7b19de227aa1d445f266aa6c14da0a6a0ff27b7dfe",
    "rozmiar": 17341825,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/134_AW_cc749c41_APD_Imfinzi_DRP_FV_zaczerniona_201_REOPTR.pdf"
@@ -22,7 +22,7 @@
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 134/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/134/AW/AKL_Imfinzi_DRP_FV_zaczerniona_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9429e2541383fcd42ff48bb3f9b29feea9e054a62d916403881a986d153c3f10",
    "rozmiar": 25150122,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/134_AW_9429e254_AKL_Imfinzi_DRP_FV_zaczerniona_REOPTR.pdf"
@@ -31,7 +31,7 @@
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 134/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/134/AW/AE_Imfinzi_DRP_FV_zaczerniona_po%20MW.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "8583098cc98f2e9f20d9b11c28e33101d27e6db5b66ab438f979659f1326042c",
    "rozmiar": 12412867,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/134_AW_8583098c_AE_Imfinzi_DRP_FV_zaczerniona_po_20MW.pdf"
@@ -40,7 +40,7 @@
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 134/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/134/AW/BIA_Imfinzi_DRP_FV_zaczerniona_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "cee934a962ae293ca2a6644363e629efd96589024f0df6694c98477acfba93b0",
    "rozmiar": 9815044,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/134_AW_cee934a9_BIA_Imfinzi_DRP_FV_zaczerniona_REOPTR.pdf"
@@ -49,7 +49,7 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 134/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/134/AWA/2025%2010%2001%20OT%20AWA%20Imfinzi%20BIP%201_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "494ea4da132e215d4f220b63c7ef14dae2960bb3ddd0890e8cc8ab598bcbce71",
    "rozmiar": 4927552,
    "tekst": "teksty/aotmit/2025/134/AWA_494ea4da13.txt",
@@ -59,7 +59,7 @@
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 134/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/134/UW/134_UW_FORM_Imfinzi.docx",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f7c8368ad4ccf06eb9ed034357ea5f40a1461c03acdb26964e2d72855e6d5065",
    "rozmiar": 47145,
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/134_UW_f7c8368a_134_UW_FORM_Imfinzi.docx"
@@ -68,7 +68,7 @@
    "typ": "SRP",
    "nazwa": "SRP 140/2025 do zlecenia: 134/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/134/SRP/20251013%20uchwała%20324%20stanowisko%20140%20Imfinzi%20artykuł%2035_zacz_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "00d9ec388a7de76e8e0a3ee89406e242e9cfb351cf9e58683248a84664be699b",
    "rozmiar": 423085,
    "tekst": "teksty/aotmit/2025/134/SRP_00d9ec388a.txt",
@@ -78,7 +78,7 @@
    "typ": "REK",
    "nazwa": "Rekomendacja nr 147/2025 do zlecenia MZ nr 134/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/134/REK/2025%2010%2016%20Rekomendacja%20147_2025%20Imfinzi%20publikacja%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "466c998d36ce2dac71315de4f45ce00bb39316742c920361ff58faad30f67ab3",
    "rozmiar": 344163,
    "tekst": "teksty/aotmit/2025/134/REK_466c998d36.txt",
@@ -100,5 +100,5 @@
  "lp": 134,
  "rok": 2025,
  "produkt_lista": "Imfinzi, Durvalumabum, Koncentrat do sporządzania roztworu do infuzji, 50 mg/ml, 1 fiol., GTIN: 05000456031493",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

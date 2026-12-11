@@ -11,7 +11,7 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/127/RPT/127_RPT_OT.422.1.9.2025_Rytuksymab_B.135_BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c6517c63dadbdbe1c4d1d533097c824400bd251aa262c5e402f8f3db7a7835df",
    "rozmiar": 2694987,
    "tekst": "teksty/aotmit/2025/127/RPT_c6517c63da.txt",
@@ -28,5 +28,5 @@
  "lp": 127,
  "rok": 2025,
  "produkt_lista": "Zastosowanie substancji czynnej Rituximabum we wskazaniu pozarejestracyjnym w ramach programu lekowego B.135. leczenie pacjentów z chorobą śródmiąższową płuc (ICD-10: D86, J67.0-J67.9, J84.1, J84.8, J84.9, J99.0, J99.1, M34)",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }

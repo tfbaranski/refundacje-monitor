@@ -11,7 +11,7 @@
    "typ": "OPZ",
    "nazwa": "Opinia nr 99/2025 do zlecenia 183/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/183/OPZ/BIP%20zmiana%20w%20PL%20B.129.FM.pdf",
-   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "31ffa91e0cb254dabae03898ebba3817805e61b4fc1096d51132edde12f1098c",
    "rozmiar": 291129,
    "tekst": "teksty/aotmit/2025/183/OPZ_31ffa91e0c.txt",
@@ -28,5 +28,5 @@
  "lp": 183,
  "rok": 2025,
  "produkt_lista": "Zasadność wprowadzenia zmian w ramach programu lekowego B.129.FM leczenie chorych na pierwotną hiperoksalurię typu 1 (ICD-10:E74.8)",
- "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+ "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00"
 }
