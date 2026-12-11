@@ -14,8 +14,11 @@ on:
         description: "1 = kopiuj nowe dokumenty do wydania archiwum"
         default: "1"
       tylko:
-        description: "aotmit,rp,ke,obw (puste = wszystko)"
+        description: "aotmit,rp,ke,obw,rpl (puste = wszystko)"
         default: ""
+      zmiany:
+        description: "1 = zapisuj zmiany do maila; 0 = przebieg porządkowy bez powiadomień"
+        default: "1"
 permissions:
   contents: write
 concurrency:
@@ -40,6 +43,8 @@ jobs:
           python scraper/run.py ${T:+--tylko $T}
       - name: Analiza
         if: always()
+        env:
+          ZAPISZ_ZMIANY: ${{ github.event.inputs.zmiany || '1' }}
         run: python analysis/build.py
       - name: Zapis danych
         if: always()

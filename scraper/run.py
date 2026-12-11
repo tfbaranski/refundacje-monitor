@@ -1,9 +1,10 @@
-"""Przebieg scrapera: python scraper/run.py [--lata 2026] [--bez-plikow]
+"""Przebieg scrapera: python scraper/run.py [--lata 2025,2026] [--bez-plikow] [--tylko aotmit,rp,ke,obw,rpl]
 
 Zapisuje:
   data/zlecenia/<rok>/<lp>.json  karty zleceń AOTMiT (z listą dokumentów i ich sha)
   data/teksty/...                tekst dokumentów potrzebnych do analizy (REK, SRP, AWA, APD, protokoły RP, KE, obwieszczenia)
   data/zrodla/*.json             plan RP, protokoły RP, dokumenty KE, obwieszczenia
+  data/zrodla/rpl.json           podmioty odpowiedzialne (MAH) z Rejestru Produktów Leczniczych dla GTIN-ów i nazw ze zleceń
   data/stan.json                 stan przebiegu (czasy, błędy per źródło)
 Potem analysis/build.py składa data/procesy.json i dziennik zmian.
 """
@@ -16,7 +17,7 @@ import aotmit, mz, archive  # noqa: E402
 
 NOW = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
 ARGS = sys.argv[1:]
-YEARS = [int(a) for a in (ARGS[ARGS.index("--lata") + 1].split(",") if "--lata" in ARGS else ["2026"])]
+YEARS = [int(a) for a in (ARGS[ARGS.index("--lata") + 1].split(",") if "--lata" in ARGS else ["2025", "2026"])]
 NO_FILES = "--bez-plikow" in ARGS
 stan = load(DATA / "stan.json", {}) or {}
 stan.setdefault("zrodla", {})
@@ -246,8 +247,55 @@ def run_obwieszczenia():
         mark("obwieszczenia", False, err=repr(e)[:300])
 
 
+RPL_CSV = "https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/public-pl-report/get-csv"
+
+
+def run_rpl():
+    """Podmiot odpowiedzialny (MAH) z Rejestru Produktów Leczniczych – zapasowy „wnioskodawca”, gdy dokumenty go nie podają.
+    Zapisuje tylko GTIN-y i nazwy handlowe występujące w zleceniach (plik rejestru ma ~17 MB)."""
+    import csv
+    try:
+        gt, names = set(), set()
+        for f in (DATA / "zlecenia").glob("*/*.json"):
+            r = load(f) or {}
+            prod = (r.get("pola") or {}).get("produkt") or r.get("produkt_lista") or ""
+            gt |= {g.zfill(14) for g in re.findall(r"\b\d{13,14}\b", prod)}
+            for part in re.split(r"[;\n]", prod):
+                n = norm(part.split(",")[0]).lower()
+                if n:
+                    names.add(n)
+        raw = get(RPL_CSV, timeout=300).content.decode("utf-8-sig", "replace")
+        rows = csv.reader(io.StringIO(raw), delimiter=";")
+        head = next(rows)
+        ix = {h: i for i, h in enumerate(head)}
+        out = {"gtin": {}, "nazwa": {}}
+        n = 0
+        for row in rows:
+            if len(row) < len(head) or row[ix["Rodzaj preparatu"]] != "Ludzki":
+                continue
+            n += 1
+            mah, nazwa = norm(row[ix["Podmiot odpowiedzialny"]]), norm(row[ix["Nazwa Produktu Leczniczego"]])
+            if not mah:
+                continue
+            for g in re.findall(r"\b\d{13,14}\b", row[ix["Opakowanie"]]):
+                g = g.zfill(14)
+                if g in gt:
+                    out["gtin"][g] = {"podmiot": mah, "nazwa": nazwa}
+            if nazwa.lower() in names:
+                lst = out["nazwa"].setdefault(nazwa.lower(), [])
+                if mah not in lst:
+                    lst.append(mah)
+        if n < 1000:
+            raise RuntimeError(f"za mało pozycji w rejestrze ({n})")
+        save(DATA / "zrodla" / "rpl.json", out)
+        mark("rpl", True, {"gtin": len(out["gtin"]), "nazwy": len(out["nazwa"])})
+    except Exception as e:
+        traceback.print_exc()
+        mark("rpl", False, err=repr(e)[:300])
+
+
 if __name__ == "__main__":
-    only = ARGS[ARGS.index("--tylko") + 1].split(",") if "--tylko" in ARGS else ["aotmit", "rp", "ke", "obw"]
+    only = ARGS[ARGS.index("--tylko") + 1].split(",") if "--tylko" in ARGS else ["aotmit", "rp", "ke", "obw", "rpl"]
     t0 = time.time()
     if "rp" in only:
         run_rp()
@@ -257,6 +305,8 @@ if __name__ == "__main__":
         run_obwieszczenia()
     if "aotmit" in only:
         run_zlecenia()
+    if "rpl" in only:
+        run_rpl()
     stan["ostatni_przebieg"] = NOW
     stan["czas_s"] = round(time.time() - t0)
     save(DATA / "stan.json", stan)

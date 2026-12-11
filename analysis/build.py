@@ -5,7 +5,7 @@ Reguły (ustalone z Tomaszem 2026-12-10):
 - docelowy horyzont procesu = 12 miesięcy od daty wniosku,
 - wskazanie / program lekowy z dokumentów; gdy brak – szacunek albo wyraźne „nie da się oszacować”.
 """
-import datetime as dt, json, re, sys
+import datetime as dt, json, os, re, sys
 from pathlib import Path
 from urllib.parse import unquote
 
@@ -90,7 +90,20 @@ def _clean_company(s):
     return s[:120]
 
 
-def wnioskodawca(rec, texts):
+def mah(gtins, brands, rpl):
+    """Podmiot odpowiedzialny z Rejestru Produktów Leczniczych – gdy wnioskodawca nie jest jeszcze odczytany z dokumentów."""
+    for g in gtins:
+        x = rpl.get("gtin", {}).get(g.zfill(14))
+        if x:
+            return {"nazwa": x["podmiot"], "zrodlo": "podmiot odpowiedzialny (MAH) – Rejestr Produktów Leczniczych", "mah": True}
+    for b in brands:
+        lst = rpl.get("nazwa", {}).get(b.lower())
+        if lst and len(lst) == 1:
+            return {"nazwa": lst[0], "zrodlo": "podmiot odpowiedzialny (MAH) – Rejestr Produktów Leczniczych, wg nazwy", "mah": True}
+    return None
+
+
+def wnioskodawca(rec, texts, docs_only=False):
     for src, t in texts:
         if not t:
             continue
@@ -102,6 +115,8 @@ def wnioskodawca(rec, texts):
                 c = _clean_company(m.group(1))
                 if COMPANY.search(c) and len(c) > 4:
                     return {"nazwa": c, "zrodlo": src}
+    if docs_only:
+        return None
     # uwagi do AWA – podmiot z sufiksem spółki (zwykle wnioskodawca składa uwagi jako pierwszy)
     for z in rec.get("zglaszajacy", []):
         m = COMPANY.search(z)
@@ -222,6 +237,7 @@ def main():
     rp_prot = load(DATA / "zrodla" / "rp_protokoly.json", []) or []
     ke = load(DATA / "zrodla" / "ke.json", []) or []
     obw = load(DATA / "zrodla" / "obwieszczenia.json", []) or []
+    rpl = load(DATA / "zrodla" / "rpl.json", {}) or {}
     for d in rp_prot + ke + obw:
         d["_t"] = txt(d.get("tekst"))
     ke_by_gtin = {}
@@ -394,7 +410,8 @@ def main():
         last = max(done, key=lambda e: ETAP_IDX[e["etap"]]) if done else None
         nxt = next((e for e in ev if e.get("plan") and e["data"] >= iso(TODAY)), None)
         status = last["etap"] if last else "zlecenie"
-        wnio = next(({"nazwa": e["wnioskodawca"], "zrodlo": "Komisja Ekonomiczna"} for e in ke_e if e.get("wnioskodawca")), None) or wnioskodawca(rec, texts)
+        wnio = next(({"nazwa": e["wnioskodawca"], "zrodlo": "Komisja Ekonomiczna"} for e in ke_e if e.get("wnioskodawca")), None) or wnioskodawca(rec, texts, docs_only=True) \
+            or mah(gtins, brands, rpl) or wnioskodawca(rec, texts)
         ke_last = next((e for e in reversed(ev) if e["etap"] == "ke_wynik"), None)
         flags = []
         if rek and rek["wynik"]:
@@ -428,7 +445,7 @@ def main():
             "awa_tytul": rec.get("awa_tytul") if rec.get("awa_tytul") and any(b.lower() in rec["awa_tytul"].lower() for b in brands + subs) else None,
             "wnioskodawca": wnio, "wskazanie": wsk, "program": prog, "program_nazwa": PROG_BY_CODE.get(prog, {}).get("name") if prog else None,
             "obszar": PROG_BY_CODE.get(prog, {}).get("cat") if prog else None,
-            "data_wplyniecia": iso(wpl), "data_wniosku": iso(wniosek), "termin_12m": iso(termin),
+            "data_wplyniecia": iso(wpl), "data_wniosku": iso(wniosek), "rok_wniosku": wniosek.year if wniosek else int(rec["rok"]), "termin_12m": iso(termin),
             "dni_od_wniosku": elapsed, "po_terminie": bool(termin and TODAY > termin and status != "obwieszczenie"),
             "status": status, "status_opis": dict(ETAPY)[status], "nastepny": nxt, "flagi": flags,
             "rekomendacja": rek, "stanowisko_rp": srp, "zalecenia": zal, "powody": pow_, "zdarzenia": ev,
@@ -439,12 +456,13 @@ def main():
         })
     procesy.sort(key=lambda p: (-p["rok"], -p["lp"]))
     old = {p["id"]: p for p in (load(DATA / "procesy.json", {}) or {}).get("procesy", [])}
-    changes = diff(old, procesy)
+    old_years = {p.get("rok") for p in old.values()}
+    changes = [c for c in diff(old, procesy) if c["id"].split("/")[-1] in {str(y) for y in old_years}]  # dociągnięty nowy rok to nie „zmiany”
     out = {"wygenerowano": NOW.isoformat(timespec="minutes"), "etapy": ETAPY, "slownik_zalecen": [{"kod": k, "etykieta": l, "grupa": g} for k, l, g, _ in Z.SLOWNIK],
            "slownik_powodow": [{"kod": k, "etykieta": l, "znak": g} for k, l, g, _ in Z.POWODY],
            "procesy": procesy, "zrodla": {"rp_plan": len(rp_plan), "rp_protokoly": len(rp_prot), "ke": len(ke), "obwieszczenia": len(obw)}}
     save(DATA / "procesy.json", out)
-    if changes and old:  # pierwszy przebieg nie generuje „zmian”
+    if changes and old and os.environ.get("ZAPISZ_ZMIANY", "1") != "0":  # pierwszy przebieg nie generuje „zmian”
         p = DATA / "zmiany" / f"{NOW:%Y-%m}.json"
         cur = load(p, []) or []
         save(p, cur + changes)

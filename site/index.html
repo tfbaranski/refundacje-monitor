@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Procesy refundacyjne 2026</title>
+<title>Procesy refundacyjne leków</title>
 <link rel="stylesheet" href="assets/theme.css">
 <style>
 /* Wygląd zgodny z programylekowe.info.pl (assets/theme.css). Kolory etapów: neutralne → miedź (AOTMiT) → zieleń (refundacja); negatywne = --bad. */
@@ -17,15 +17,12 @@ a{color:inherit}
 .title{font-size:clamp(22px,2.8vw,30px);font-weight:650;letter-spacing:-.01em;line-height:1.2;margin:4px 0}
 .sub{color:var(--muted);margin:0;font-size:14px;max-width:900px}
 .kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:16px}
-.kpi{all:unset;box-sizing:border-box;cursor:pointer;background:var(--panel);border:1px solid var(--line);border-radius:var(--r-card);padding:12px 14px;transition:border-color .15s,transform .15s}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-card);padding:12px 14px}
 .kpi b{display:block;font-size:clamp(24px,2.6vw,32px);font-weight:650;line-height:1.1;font-variant-numeric:tabular-nums}
 .kpi span{color:var(--muted);font-size:13px}
-.kpi:hover,.kpi.on{border-color:var(--accent);transform:translateY(-1px)}
-.kpi.on{box-shadow:inset 0 0 0 1px var(--accent)}
 @media(max-width:900px){.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .funnel{display:flex;height:30px;border-radius:6px;overflow:hidden;margin:14px 0 4px;border:1px solid var(--line)}
-.funnel button{all:unset;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:11.5px;color:#fff;white-space:nowrap;overflow:hidden;font-variant-numeric:tabular-nums}
-.funnel button:hover{filter:brightness(1.12)}
+.funnel span{display:flex;align-items:center;justify-content:center;font-size:11.5px;color:#fff;white-space:nowrap;overflow:hidden;font-variant-numeric:tabular-nums}
 .legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12.5px;color:var(--muted)}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
 /* filtry */
@@ -37,8 +34,18 @@ a{color:inherit}
 select,.fbtn{font:inherit;font-size:13.5px;min-height:40px;padding:6px 10px;border:1px solid var(--line);border-radius:var(--r-ctl);background:var(--panel);color:var(--ink);cursor:pointer;max-width:230px}
 select:focus-visible,.search input:focus-visible,.fbtn:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
 .fbtn.on{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
-.count{font-size:13px;color:var(--muted);margin-top:8px}
-.count button{all:unset;cursor:pointer;text-decoration:underline;margin-left:8px}
+#sort{flex:0 0 auto}
+/* zakładki lat (rok złożenia wniosku) */
+.years{display:flex;gap:6px;margin-top:10px;overflow-x:auto;scrollbar-width:none}
+.years::-webkit-scrollbar{display:none}
+.yr{all:unset;cursor:pointer;flex:0 0 auto;font-size:14px;padding:6px 14px;border-radius:99px;border:1px solid var(--line);background:var(--panel);white-space:nowrap}
+.yr span{margin-left:8px;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.yr.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.yr.on span{color:inherit;opacity:.85}
+.yr:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+.pager{display:flex;justify-content:space-between;gap:10px;margin-top:6px}
+.pager button{all:unset;cursor:pointer;padding:9px 14px;border:1px solid var(--line);border-radius:var(--r-ctl);background:var(--panel);font-size:14px}
+.pager button:hover{border-color:var(--accent)}
 /* lista */
 .layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:18px;margin-top:14px;align-items:start}
 @media(max-width:1100px){.layout{grid-template-columns:minmax(0,1fr)}}
@@ -123,7 +130,35 @@ select:focus-visible,.search input:focus-visible,.fbtn:focus-visible{outline:3px
 .empty{padding:30px;text-align:center;color:var(--muted)}
 .more{all:unset;cursor:pointer;display:block;text-align:center;padding:10px;border:1px dashed var(--line);border-radius:var(--r-card);color:var(--muted)}
 .src-ok{color:var(--good)}.src-bad{color:var(--bad)}
-footer{margin:30px 0;color:var(--muted);font-size:12.5px}
+footer{margin:30px 0;color:var(--muted);font-size:12.5px;border-top:1px solid var(--line);padding-top:12px;max-width:980px}
+footer p{margin:0 0 8px}
+/* telefon */
+@media(max-width:640px){
+  .wrap{padding:0 12px}
+  .band{padding:12px 0 4px}
+  .title{font-size:20px;margin:0}
+  .kpis{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:10px}
+  .kpi{padding:7px 9px;border-radius:8px}
+  .kpi b{font-size:20px}
+  .kpi span{font-size:11px;line-height:1.25;display:block}
+  .funnel{height:22px;margin:10px 0 2px}
+  .legend{display:none}
+  .filters{padding:8px 0 8px}
+  .search{flex:1 1 0}
+  .search input{font-size:16px;min-height:38px}
+  select{min-height:38px;font-size:13px;max-width:150px;padding:4px 6px}
+  .years{margin-top:8px}
+  .yr{font-size:13px;padding:5px 12px}
+  .layout{margin-top:10px;gap:12px}
+  .row{padding:10px 12px;gap:8px}
+  .nm{font-size:15px}
+  .side{position:static;max-height:none}
+  .det{padding:14px 14px 30px}
+  .big-tl{margin:10px 26px 4px}
+  .tlist li{grid-template-columns:14px 78px minmax(0,1fr);gap:8px;font-size:13.5px}
+  .docs li{flex-wrap:wrap}
+  .hubbar .src{display:none}
+}
 </style>
 </head>
 <body>
@@ -135,8 +170,7 @@ footer{margin:30px 0;color:var(--muted);font-size:12.5px}
 </header>
 
 <section class="band"><div class="wrap">
-  <p class="title">Procesy refundacyjne leków – <span id="yr">2026</span></p>
-  <p class="sub">Wnioski refundacyjne od zlecenia MZ do AOTMiT do obwieszczenia: analiza weryfikacyjna, Rada Przejrzystości, rekomendacja Prezesa, negocjacje z Komisją Ekonomiczną i lista refundacyjna. Data wniosku = data wpłynięcia zlecenia do AOTMiT minus 30 dni roboczych; oś czasu obejmuje 12 miesięcy od wniosku.</p>
+  <p class="title">Procesy refundacyjne leków</p>
   <div class="kpis" id="kpis"></div>
   <div class="funnel" id="funnel" aria-label="Procesy według etapu"></div>
   <div class="legend" id="legend"></div>
@@ -146,24 +180,14 @@ footer{margin:30px 0;color:var(--muted);font-size:12.5px}
   <div class="frow">
     <div class="search" role="search">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
-      <input id="q" type="search" autocomplete="off" placeholder="Szukaj: lek, substancja, wnioskodawca, program (B.50), nr zlecenia" aria-label="Szukaj procesu">
+      <input id="q" type="search" autocomplete="off" placeholder="Szukaj: lek, substancja, wnioskodawca, program, nr" aria-label="Szukaj procesu">
     </div>
-    <select id="f-status" aria-label="Etap"><option value="">Etap: wszystkie</option></select>
-    <select id="f-rek" aria-label="Rekomendacja"><option value="">Rekomendacja: każda</option><option value="pozytywna">pozytywna</option><option value="warunkowa">warunkowa</option><option value="negatywna">negatywna</option><option value="-">jeszcze brak</option></select>
-    <select id="f-ke" aria-label="Komisja Ekonomiczna"><option value="">KE: wszystkie</option><option value="ke">były negocjacje</option><option value="pozytywna">uchwała pozytywna</option><option value="negatywna">uchwała negatywna</option><option value="ponowne negocjacje">skierowano do ponownych negocjacji</option><option value="odroczono">odroczono uchwałę</option><option value="-">bez KE</option></select>
-    <select id="f-prog" aria-label="Program lekowy"><option value="">Program: wszystkie</option></select>
-    <select id="f-obszar" aria-label="Obszar"><option value="">Obszar: wszystkie</option><option value="onkologiczne">onkologiczne</option><option value="nieonkologiczne">nieonkologiczne</option></select>
-    <select id="f-wsk" aria-label="Pewność wskazania"><option value="">Wskazanie: każde</option><option value="potwierdzone">potwierdzone</option><option value="szacunek">szacunek</option><option value="brak">nie da się oszacować</option></select>
-    <select id="f-zal" aria-label="Zalecenie"><option value="">Zalecenie / powód: każde</option></select>
-    <select id="f-wn" aria-label="Wnioskodawca"><option value="">Wnioskodawca: każdy</option></select>
-    <select id="f-typ" aria-label="Rodzaj zlecenia"></select>
-    <button class="fbtn" id="f-late" aria-pressed="false" title="Ponad 12 miesięcy od wniosku i bez obwieszczenia">Po terminie 12 mies.</button>
     <select id="sort" aria-label="Sortowanie">
-      <option value="wniosek">Sortuj: najnowsze wnioski</option><option value="wniosek_asc">najstarsze wnioski</option>
-      <option value="etap">najdalszy etap</option><option value="ruch">ostatnia zmiana</option><option value="nazwa">nazwa A–Z</option><option value="nr">nr zlecenia</option>
+      <option value="wniosek">Najnowsze wnioski</option><option value="wniosek_asc">Najstarsze wnioski</option>
+      <option value="etap">Najdalszy etap</option><option value="ruch">Ostatnia zmiana</option><option value="nazwa">Nazwa A–Z</option><option value="nr">Nr zlecenia</option>
     </select>
   </div>
-  <div class="count" id="count"></div>
+  <nav class="years" id="years" aria-label="Rok złożenia wniosku"></nav>
 </div></div>
 
 <main class="wrap">
@@ -175,7 +199,10 @@ footer{margin:30px 0;color:var(--muted);font-size:12.5px}
       <div class="panel"><h2>Źródła</h2><div id="sources" class="note"></div></div>
     </aside>
   </div>
-  <footer>Źródła: BIP AOTMiT (zlecenia MZ, analizy, stanowiska RP, rekomendacje, protokoły RP), AOTMiT (plan pracy Rady Przejrzystości), Ministerstwo Zdrowia (harmonogramy i raporty Komisji Ekonomicznej, obwieszczenia refundacyjne i ich projekty). Wskazania, wnioskodawcy, wyniki i zalecenia są odczytywane automatycznie z treści dokumentów; oznaczenie „szacunek” lub „nie da się oszacować” mówi, gdzie informacja nie jest pewna. Dopasowanie dokumentów KE i RP odbywa się po nazwie handlowej.</footer>
+  <footer>
+    <p>Wnioski refundacyjne od zlecenia MZ do AOTMiT do obwieszczenia: analiza weryfikacyjna, Rada Przejrzystości, rekomendacja Prezesa, negocjacje z Komisją Ekonomiczną i lista refundacyjna. Data wniosku = data wpłynięcia zlecenia do AOTMiT minus 30 dni roboczych; oś czasu obejmuje 12 miesięcy od wniosku. Lata na zakładkach to rok złożenia wniosku.</p>
+    <p>Źródła: BIP AOTMiT (zlecenia MZ, analizy, stanowiska RP, rekomendacje, protokoły RP), AOTMiT (plan pracy Rady Przejrzystości), Ministerstwo Zdrowia (harmonogramy i raporty Komisji Ekonomicznej, obwieszczenia refundacyjne i ich projekty), Rejestr Produktów Leczniczych (podmiot odpowiedzialny). Wskazania, wnioskodawcy, wyniki i zalecenia są odczytywane automatycznie z treści dokumentów; oznaczenie „szacunek” lub „nie da się oszacować” mówi, gdzie informacja nie jest pewna. Gdy wnioskodawca nie jest jeszcze znany z dokumentów, podany jest podmiot odpowiedzialny (MAH).</p>
+  </footer>
 </main>
 
 <div class="shade" id="shade"></div>
@@ -186,37 +213,31 @@ const $=s=>document.querySelector(s), esc=s=>String(s??'').replace(/[&<>"]/g,c=>
 const COL={wniosek:'var(--c8)',zlecenie:'var(--c5)',awa:'var(--c4)',rp_plan:'var(--c6)',srp:'var(--c7)',rek:'var(--c2)',ke:'var(--c3)',ke_wynik:'var(--c3)',projekt:'color-mix(in srgb,var(--good) 55%,var(--c8))',obwieszczenie:'var(--good)'};
 const fmt=d=>d?d.slice(8,10)+'.'+d.slice(5,7)+'.'+d.slice(0,4):'–', fmtS=d=>d?d.slice(8,10)+'.'+d.slice(5,7)+'.'+d.slice(2,4):'';
 const today=new Date().toISOString().slice(0,10);
-let D,P=[],ETAP={},IDX={},view=[],shown=60;
-const F={q:'',status:'',rek:'',ke:'',prog:'',obszar:'',wsk:'',zal:'',wn:'',typ:'Wniosek refundacyjny',late:false,kpi:''};
+let D,P=[],ETAP={},IDX={},view=[],shown=60,YEARS=[];
+const F={q:'',rok:null};
+const TYP_WIDOK='Wniosek refundacyjny';
 
 fetch('data.json?t='+Date.now()).then(r=>r.json()).then(init).catch(e=>{$('#list').innerHTML='<p class="empty">Nie udało się wczytać danych.</p>'});
 
+const rokW=p=>p.rok_wniosku||(p.data_wniosku?+p.data_wniosku.slice(0,4):+p.rok);
 function init(d){
-  D=d;P=d.procesy;d.etapy.forEach(([k,l],i)=>{ETAP[k]=l;IDX[k]=i});
+  D=d;d.etapy.forEach(([k,l],i)=>{ETAP[k]=l;IDX[k]=i});
+  P=d.procesy.filter(p=>p.typ===TYP_WIDOK);
   $('#src').textContent='Dane: '+(d.ostatni_przebieg?new Date(d.ostatni_przebieg).toLocaleString('pl-PL',{dateStyle:'short',timeStyle:'short'}):'–');
-  const yrs=[...new Set(P.map(p=>p.rok))].sort();$('#yr').textContent=yrs.join('–')||'2026';
-  d.etapy.forEach(([k,l])=>$('#f-status').insertAdjacentHTML('beforeend',`<option value="${k}">${esc(l)}</option>`));
-  const progs={};P.forEach(p=>{if(p.program)progs[p.program]=p.program_nazwa||''});
-  Object.keys(progs).sort((a,b)=>parseFloat(a.slice(2))-parseFloat(b.slice(2))).forEach(c=>$('#f-prog').insertAdjacentHTML('beforeend',`<option value="${c}">${c} ${esc(progs[c].slice(0,60))}</option>`));
-  $('#f-prog').insertAdjacentHTML('beforeend','<option value="-">bez programu / nieustalony</option>');
-  $('#f-zal').insertAdjacentHTML('beforeend','<optgroup label="Warunki i zalecenia">'+d.slownik.map(z=>`<option value="${z.kod}">${esc(z.etykieta)}</option>`).join('')+'</optgroup>');
-  $('#f-zal').insertAdjacentHTML('beforeend','<optgroup label="Uzasadnienie">'+(d.slownik_powodow||[]).map(z=>`<option value="${z.kod}">${esc(z.etykieta)}</option>`).join('')+'</optgroup>');
-  const wn={};P.forEach(p=>{const n=p.wnioskodawca?.nazwa;if(n)wn[n]=(wn[n]||0)+1});
-  Object.keys(wn).sort((a,b)=>a.localeCompare(b,'pl')).forEach(n=>$('#f-wn').insertAdjacentHTML('beforeend',`<option>${esc(n)}</option>`));
-  const typy={};P.forEach(p=>typy[p.typ]=(typy[p.typ]||0)+1);
-  $('#f-typ').innerHTML='<option value="">Rodzaj: wszystkie zlecenia</option>'+Object.keys(typy).sort().map(t=>`<option ${t===F.typ?'selected':''}>${esc(t)}</option>`).join('');
-  if(!typy[F.typ])F.typ='';
-  for(const [id,key] of [['#f-status','status'],['#f-rek','rek'],['#f-ke','ke'],['#f-prog','prog'],['#f-obszar','obszar'],['#f-wsk','wsk'],['#f-zal','zal'],['#f-wn','wn'],['#f-typ','typ']])
-    $(id).addEventListener('change',e=>{F[key]=e.target.value;F.kpi='';apply()});
+  YEARS=[...new Set(P.map(rokW))].sort((a,b)=>b-a);
+  const u=+new URLSearchParams(location.search).get('rok');
+  F.rok=YEARS.includes(u)?u:YEARS[0];
   $('#q').addEventListener('input',e=>{F.q=e.target.value.trim().toLowerCase();apply()});
-  $('#f-late').addEventListener('click',e=>{F.late=!F.late;e.target.classList.toggle('on',F.late);e.target.setAttribute('aria-pressed',F.late);apply()});
   $('#sort').addEventListener('change',apply);
   $('#shade').addEventListener('click',closeDet);
   document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDet()});
   window.addEventListener('hashchange',fromHash);
   legend();sidebar();apply();fromHash();
 }
-const base=()=>P.filter(p=>!F.typ||p.typ===F.typ);
+function setYear(y){F.rok=y;const u=new URL(location);u.searchParams.set('rok',y);history.replaceState(null,'',u);apply();
+  window.scrollTo({top:Math.min(window.scrollY,$('.filters').offsetTop),behavior:'smooth'})}
+const minYear=()=>YEARS[YEARS.length-1];
+const base=()=>P.filter(p=>rokW(p)===F.rok);
 const keRes=p=>{const e=[...p.zdarzenia].reverse().find(e=>e.etap==='ke_wynik');return e?.wynik||(e?'?':null)};
 const KPIS=[
   ['all','Procesy',p=>true],
@@ -227,39 +248,25 @@ const KPIS=[
   ['late','Ponad 12 mies. bez refundacji',p=>p.po_terminie],
 ];
 function match(p){
-  if(F.kpi){const k=KPIS.find(k=>k[0]===F.kpi);if(k&&!k[2](p))return false}
-  if(F.status&&p.status!==F.status)return false;
-  if(F.rek){const w=p.rekomendacja?.wynik||'-';if(w!==F.rek)return false}
-  if(F.ke){const has=p.zdarzenia.some(e=>e.etap==='ke'||e.etap==='ke_wynik'),r=keRes(p);
-    if(F.ke==='ke'&&!has)return false;if(F.ke==='-'&&has)return false;if(!['ke','-'].includes(F.ke)&&r!==F.ke)return false}
-  if(F.prog){if(F.prog==='-'?p.program:p.program!==F.prog)return false}
-  if(F.obszar&&p.obszar!==F.obszar)return false;
-  if(F.wsk&&p.wskazanie?.pewnosc!==F.wsk)return false;
-  if(F.zal&&!p.zalecenia.some(z=>z.kod===F.zal)&&!(p.powody||[]).some(z=>z.kod===F.zal))return false;
-  if(F.wn&&p.wnioskodawca?.nazwa!==F.wn)return false;
-  if(F.late&&!p.po_terminie)return false;
-  if(F.q){const h=[p.id,p.produkt,p.marki.join(' '),p.substancje.join(' '),p.wnioskodawca?.nazwa,p.program,p.program_nazwa,p.wskazanie?.tekst,p.awa_nr,p.gtin.join(' ')].join(' ').toLowerCase();
-    if(!F.q.split(/\s+/).every(w=>h.includes(w)))return false}
-  return true;
+  if(!F.q)return true;
+  const h=[p.id,p.produkt,p.marki.join(' '),p.substancje.join(' '),p.wnioskodawca?.nazwa,p.program,p.program_nazwa,p.wskazanie?.tekst,p.awa_nr,p.gtin.join(' '),p.status_opis].join(' ').toLowerCase();
+  return F.q.split(/\s+/).every(w=>h.includes(w));
 }
 const lastMove=p=>p.zdarzenia.filter(e=>!e.plan&&e.data).map(e=>e.data).sort().pop()||'';
 function apply(){
   const b=base();
-  $('#kpis').innerHTML=KPIS.map(([k,l,f])=>`<button class="kpi ${F.kpi===k?'on':''}" data-k="${k}"><b>${b.filter(f).length}</b><span>${l}</span></button>`).join('');
-  $('#kpis').querySelectorAll('.kpi').forEach(x=>x.onclick=()=>{F.kpi=F.kpi===x.dataset.k||x.dataset.k==='all'?'':x.dataset.k;apply()});
+  $('#kpis').innerHTML=KPIS.map(([k,l,f])=>`<div class="kpi"><b>${b.filter(f).length}</b><span>${l}</span></div>`).join('');
   const cnt={};b.forEach(p=>cnt[p.status]=(cnt[p.status]||0)+1);
-  $('#funnel').innerHTML=D.etapy.filter(([k])=>cnt[k]).map(([k,l])=>`<button style="flex:${cnt[k]};background:${COL[k]}" title="${esc(l)}: ${cnt[k]}" data-s="${k}">${cnt[k]}</button>`).join('');
-  $('#funnel').querySelectorAll('button').forEach(x=>x.onclick=()=>{F.status=F.status===x.dataset.s?'':x.dataset.s;$('#f-status').value=F.status;apply()});
+  $('#funnel').innerHTML=D.etapy.filter(([k])=>cnt[k]).map(([k,l])=>`<span style="flex:${cnt[k]};background:${COL[k]}" title="${esc(l)}: ${cnt[k]}">${cnt[k]}</span>`).join('');
+  $('#years').innerHTML=YEARS.map(y=>{const n=P.filter(p=>rokW(p)===y&&match(p)).length;
+    return `<button class="yr ${y===F.rok?'on':''}" data-y="${y}" aria-current="${y===F.rok}" ${y===minYear()&&YEARS.length>1?'title="Tylko wnioski, których zlecenie trafiło do AOTMiT w kolejnym roku"':''}>Wnioski ${y}<span>${n}</span></button>`}).join('');
+  $('#years').querySelectorAll('.yr').forEach(x=>x.onclick=()=>setYear(+x.dataset.y));
   view=b.filter(match);
   const s=$('#sort').value;
   const by={wniosek:(a,b)=>(b.data_wniosku||'').localeCompare(a.data_wniosku||''),wniosek_asc:(a,b)=>(a.data_wniosku||'9').localeCompare(b.data_wniosku||'9'),
     etap:(a,b)=>IDX[b.status]-IDX[a.status]||lastMove(b).localeCompare(lastMove(a)),ruch:(a,b)=>lastMove(b).localeCompare(lastMove(a)),
     nazwa:(a,b)=>(a.marka||'').localeCompare(b.marka||'','pl'),nr:(a,b)=>b.rok-a.rok||b.lp-a.lp}[s];
   view.sort(by);shown=60;
-  const act=Object.entries(F).filter(([k,v])=>v&&k!=='typ').length;
-  $('#count').innerHTML=`${view.length} z ${b.length} procesów`+(act?`<button id="clr">wyczyść filtry</button>`:'');
-  $('#clr')?.addEventListener('click',()=>{Object.assign(F,{q:'',status:'',rek:'',ke:'',prog:'',obszar:'',wsk:'',zal:'',wn:'',late:false,kpi:''});
-    ['#f-status','#f-rek','#f-ke','#f-prog','#f-obszar','#f-wsk','#f-zal','#f-wn'].forEach(i=>$(i).value='');$('#q').value='';$('#f-late').classList.remove('on');apply()});
   render();
 }
 function pills(p){
@@ -276,6 +283,7 @@ function pills(p){
   if(p.zalecenia.length>3)out.push(['','+'+(p.zalecenia.length-3)+' zal.']);
   return out.map(([c,t])=>`<span class="pill ${c}">${esc(t)}</span>`).join('');
 }
+const lab=x=>`left:${x}%;transform:translateX(${x<12?-8:x>88?-92:-50}%)`;
 function pos(d,a,b){return Math.max(0,Math.min(100,(new Date(d)-new Date(a))/(new Date(b)-new Date(a))*100))}
 function miniTL(p){
   if(!p.data_wniosku)return '<div class="note">brak daty zlecenia</div>';
@@ -292,31 +300,38 @@ function wskHTML(p,full){
 }
 function render(){
   const L=$('#list');
-  if(!view.length){L.innerHTML='<p class="empty">Brak procesów dla wybranych filtrów.</p>';return}
+  if(!view.length){L.innerHTML=`<p class="empty">${F.q?'Brak wyników w '+F.rok+' r. – sprawdź liczby przy pozostałych latach.':'Brak procesów.'}</p>`+pager();bindPager();return}
   L.innerHTML=view.slice(0,shown).map(p=>{
     const days=p.dni_od_wniosku!=null?`${Math.floor(p.dni_od_wniosku/30.4)} mies.`:'';
     return `<div class="row" tabindex="0" data-id="${esc(p.id)}">
       <div><div class="nm">${esc(p.marka||p.produkt?.slice(0,60))}<small>${esc(p.id)}</small></div>
         <div class="meta">${esc(p.substancje.join(', '))}</div>
-        <div class="meta"><b>${esc(p.wnioskodawca?.nazwa||'wnioskodawca nieustalony')}</b></div></div>
+        <div class="meta"><b>${esc(p.wnioskodawca?.nazwa||'wnioskodawca nieustalony')}</b>${p.wnioskodawca?.mah?' <span class="pw" title="Podmiot odpowiedzialny z Rejestru Produktów Leczniczych – wnioskodawca nie jest jeszcze znany z dokumentów">MAH</span>':''}</div></div>
       <div>${wskHTML(p)}<div class="pills">${pills(p)}</div></div>
       <div><div class="st">${esc(p.status_opis)}<span>${days}</span></div>${miniTL(p)}
         ${p.nastepny?`<div class="meta">Następnie: ${esc(ETAP[p.nastepny.etap])} · ${fmt(p.nastepny.data)}</div>`:''}</div>
-    </div>`}).join('')+(view.length>shown?`<button class="more" id="more">Pokaż kolejne (${view.length-shown})</button>`:'');
+    </div>`}).join('')+(view.length>shown?`<button class="more" id="more">Pokaż kolejne (${view.length-shown})</button>`:'')+pager();
+  bindPager();
   L.querySelectorAll('.row').forEach(r=>{r.onclick=()=>location.hash='id='+encodeURIComponent(r.dataset.id);r.onkeydown=e=>{if(e.key==='Enter')r.click()}});
   $('#more')?.addEventListener('click',()=>{shown+=60;render()});
 }
+function pager(){
+  const i=YEARS.indexOf(F.rok),nw=YEARS[i-1],od=YEARS[i+1];
+  if(!nw&&!od)return '';
+  return `<div class="pager">${od?`<button data-y="${od}">← Wnioski ${od}</button>`:'<span></span>'}${nw?`<button data-y="${nw}">Wnioski ${nw} →</button>`:'<span></span>'}</div>`;
+}
+function bindPager(){document.querySelectorAll('.pager button').forEach(x=>x.onclick=()=>setYear(+x.dataset.y))}
 function legend(){
   $('#legend').innerHTML=D.etapy.filter(([k])=>k!=='ke_wynik').map(([k,l])=>`<span><i style="background:${COL[k]}"></i>${esc(l)}</span>`).join('')+'<span><i style="border:2px dashed var(--ink2)"></i>zaplanowane</span>';
 }
 function sidebar(){
   const lim=new Date(Date.now()+60*864e5).toISOString().slice(0,10),up=[];
-  base().forEach(p=>p.zdarzenia.forEach(e=>{if(e.data&&e.data>today&&e.data<=lim&&e.etap!=='wniosek'&&(e.plan||e.data>today))up.push([e,p])}));
+  P.forEach(p=>p.zdarzenia.forEach(e=>{if(e.data&&e.data>today&&e.data<=lim&&e.etap!=='wniosek'&&(e.plan||e.data>today))up.push([e,p])}));
   up.sort((a,b)=>a[0].data.localeCompare(b[0].data));
   $('#upcoming').innerHTML=up.length?up.slice(0,40).map(([e,p])=>`<div class="ev"><time>${fmtS(e.data)}</time><div><a href="#id=${encodeURIComponent(p.id)}"><b>${esc(p.marka)}</b></a> · ${esc(e.label||ETAP[e.etap])}${p.program?` <span class="bnr">${p.program}</span>`:''}</div></div>`).join(''):'<p class="note">Brak zaplanowanych zdarzeń w planie RP, harmonogramach KE i projektach obwieszczeń.</p>';
   const ch=D.zmiany||[];
   $('#changes').innerHTML=ch.length?ch.slice(0,30).map(c=>`<div class="ev"><time>${fmtS(c.czas.slice(0,10))}</time><div><a href="#id=${encodeURIComponent(c.id)}"><b>${esc(c.produkt||c.id)}</b></a> · ${esc(c.opis)}</div></div>`).join(''):'<p class="note">Zmiany pojawią się po kolejnych przebiegach (porównanie z poprzednim dniem).</p>';
-  const NAMES={aotmit_zlecenia_2026:'AOTMiT – zlecenia MZ 2026',rp_protokoly:'RP – protokoły',rp_plan:'RP – plan pracy',rp_posiedzenia:'RP – komunikaty',ke:'Komisja Ekonomiczna',obwieszczenia:'Obwieszczenia i projekty'};
+  const NAMES={aotmit_zlecenia_2025:'AOTMiT – zlecenia MZ 2025',aotmit_zlecenia_2026:'AOTMiT – zlecenia MZ 2026',rpl:'Rejestr Produktów Leczniczych (MAH)',rp_protokoly:'RP – protokoły',rp_plan:'RP – plan pracy',rp_posiedzenia:'RP – komunikaty',ke:'Komisja Ekonomiczna',obwieszczenia:'Obwieszczenia i projekty'};
   $('#sources').innerHTML=Object.entries(D.zrodla||{}).map(([k,v])=>`<div>${v.blad?'<span class="src-bad">●</span>':'<span class="src-ok">●</span>'} ${esc(NAMES[k]||k)}: ${v.ok?fmtS(v.ok.slice(0,10)):'brak'}${v.info?' · '+Object.entries(v.info).map(([a,b])=>b+' '+a).join(', '):''}${v.blad?`<br><span class="src-bad">${esc(v.blad.slice(0,120))}</span>`:''}</div>`).join('');
 }
 function fromHash(){
@@ -335,8 +350,8 @@ function openDet(p){
   if(lo&&hi){
     const mk=ev.map(e=>`<span class="mk ${e.plan?'plan':''}" style="left:${pos(e.data,lo,hi)}%;background:${COL[e.etap]}" title="${fmt(e.data)} · ${esc(e.opis)}"></span>`).join('');
     big=`<div class="big-tl"><div class="track"></div>${mk}<div class="today" style="left:${pos(today,lo,hi)}%" title="dziś"></div>
-      <span class="lab" style="left:${pos(a,lo,hi)}%;top:0">wniosek ${fmtS(a)}</span><span class="lab" style="left:${pos(b,lo,hi)}%;top:52px">12 mies. ${fmtS(b)}</span>
-      <span class="lab" style="left:${pos(today,lo,hi)}%;top:${Math.abs(pos(today,lo,hi)-pos(a,lo,hi))<12?52:0}px">dziś</span></div>`;
+      <span class="lab" style="${lab(pos(a,lo,hi))};top:0">wniosek ${fmtS(a)}</span><span class="lab" style="${lab(pos(b,lo,hi))};top:52px">12 mies. ${fmtS(b)}</span>
+      <span class="lab" style="${lab(pos(today,lo,hi))};top:${Math.abs(pos(today,lo,hi)-pos(a,lo,hi))<25?52:0}px">dziś</span></div>`;
   }
   const w=p.wskazanie||{};
   const rek=p.rekomendacja, srp=p.stanowisko_rp;
