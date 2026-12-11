@@ -232,31 +232,10 @@ def ke_result(snip):
     return None
 
 
-def main():
-    rp_plan = load(DATA / "zrodla" / "rp_plan.json", []) or []
-    rp_prot = load(DATA / "zrodla" / "rp_protokoly.json", []) or []
-    ke = load(DATA / "zrodla" / "ke.json", []) or []
-    obw = load(DATA / "zrodla" / "obwieszczenia.json", []) or []
-    rpl = load(DATA / "zrodla" / "rpl.json", {}) or {}
-    for d in rp_prot + ke + obw:
-        d["_t"] = txt(d.get("tekst"))
-    ke_by_gtin = {}
-    for k in ke:
-        k["_e"] = KE.entries(k["_t"]) if k.get("_t") and k["rodzaj"] in ("harmonogram", "raport") else []
-        for e in k["_e"]:
-            for g in e["gtin"]:
-                ke_by_gtin.setdefault(g, []).append((k, e))
-    gtin_maps = {o["klucz"]: (load(DATA / o["gtin_plik"], {}) if o.get("gtin_plik") else {}) for o in obw if o.get("klucz")}
-    # substancja -> programy (z najnowszego finalnego obwieszczenia)
-    obw_subst = {}
-    finals = sorted([o for o in obw if o["rodzaj"] == "obwieszczenie" and o.get("gtin_plik")], key=lambda o: o["wejscie"])
-    if finals:
-        for g, rows in gtin_maps.get(finals[-1]["klucz"], {}).items():
-            for r in rows:
-                if r.get("program") and r.get("substancja"):
-                    obw_subst.setdefault(r["substancja"].lower(), set()).add(r["program"])
-    obw_subst = {k: sorted(v) for k, v in obw_subst.items()}
-
+def collect(ctx, deny):
+    """Składa procesy; deny = {(id, etap, url, data)} – zdarzenia, które należą do nowszego wniosku tego samego leku."""
+    rp_plan, rp_prot, ke, obw, rpl = ctx["rp_plan"], ctx["rp_prot"], ctx["ke"], ctx["obw"], ctx["rpl"]
+    ke_by_gtin, gtin_maps, obw_subst = ctx["ke_by_gtin"], ctx["gtin_maps"], ctx["obw_subst"]
     procesy = []
     for f in sorted((DATA / "zlecenia").glob("*/*.json")):
         rec = load(f)
@@ -371,12 +350,15 @@ def main():
                 if m:
                     ev.append({"etap": "rp_plan", "data": p["data"], "opis": f"Protokół z posiedzenia RP nr {p['nr']}", "url": p["url"], "label": "Protokół Rady Przejrzystości",
                                "fragment": window(p["_t"], m), "protokol": True})
+        if deny:
+            ev = [e for e in ev if (rec["nr"], e["etap"], e.get("url"), e.get("data")) not in deny]
         # obwieszczenia: po GTIN, a w projekcie także po nazwie w „podsumowaniu i nowościach”
         before = None  # obwieszczenie obowiązujące w chwili zlecenia – co już było refundowane
         for o in sorted([o for o in obw if o["rodzaj"] == "obwieszczenie"], key=lambda o: o["wejscie"]):
             if wpl and o["wejscie"] <= iso(wpl):
                 before = gtin_maps.get(o.get("klucz"), {})
         had = {(g, r.get("program")) for g in gtins for r in (before or {}).get(g, [])}
+        ext_done = set()
         # refundacja nie może poprzedzać oceny AOTMiT (chroni przed brakiem bazowego obwieszczenia sprzed zlecenia)
         hta_d = max((e["data"] for e in ev if e["etap"] in ("srp", "rek") and e.get("data")), default=None)
         for o in sorted(obw, key=lambda o: o["wejscie"]):
@@ -385,20 +367,28 @@ def main():
             if hta_d and o["wejscie"] < hta_d:
                 continue
             ke_d = min((e["data"] for e in ev if e["etap"] in ("ke", "ke_wynik") and e.get("data")), default=None)
-            if ke_d and o["wejscie"] < ke_d:
+            if ke_d and o["wejscie"] < ke_d and (hta_d or "") >= KE_OD:  # KE publikuje dokumenty od 06.2024 – starsze negocjacje są niewidoczne
                 continue  # decyzja refundacyjna zapada po negocjacjach z KE
+            et = "projekt" if o["rodzaj"] == "projekt" else "obwieszczenie"
+            if deny and (rec["nr"], et, o["url"], o.get("publikacja") or o["wejscie"]) in deny:
+                continue
             gm = gtin_maps.get(o.get("klucz"), {})
             rows = [(g, r) for g in gtins for r in gm.get(g, []) if (g, r.get("program")) not in had]
             if prog:
                 rows = [(g, r) for g, r in rows if r.get("program") in (prog, None)] if any(r.get("program") == prog for _, r in rows) else []
             m = rx.search(o["_t"]) if (rx and o.get("_t")) else None
-            if not rows and not (m and not had and not gtins):
+            # rozszerzenie wskazań w programie, w którym GTIN już był: lek w tabeli nowości „podsumowania” z kodem tego programu
+            ext = bool(et == "obwieszczenie" and m and prog and not rows and had and (et, prog) not in ext_done
+                       and prog in o["_t"][o["_t"].rfind("\n", 0, m.start()) + 1:(o["_t"].find("\n", m.end()) + 1 or len(o["_t"]))])
+            if not rows and not ext and not (m and not had and not gtins):
                 continue
-            et = "projekt" if o["rodzaj"] == "projekt" else "obwieszczenie"
+            if ext:
+                ext_done.add((et, prog))
             row = rows[0][1] if rows else None
             ev.append({"etap": et, "data": o.get("publikacja") or o["wejscie"],
                        "opis": ("Projekt obwieszczenia" if et == "projekt" else "Obwieszczenie") + f" – refundacja od {parse_date(o['wejscie']):%d.%m.%Y}"
-                       + (f" ({len({g for g, _ in rows})}/{len(gtins)} GTIN" + (f", {row['program']}" if row and row.get('program') else "") + ")" if rows else " (nazwa w podsumowaniu)"),
+                       + (f" ({len({g for g, _ in rows})}/{len(gtins)} GTIN" + (f", {row['program']}" if row and row.get('program') else "") + ")" if rows
+                          else f" (nowe wskazanie w {prog} wg podsumowania)" if ext else " (nazwa w podsumowaniu)"),
                        "url": o["url"], "wejscie": o["wejscie"], "program": (row or {}).get("program"), "fragment": window(o["_t"], m) if m else None})
             if row and row.get("program") and not prog:
                 wsk = {**wsk, "kod": row["program"], "pewnosc": "potwierdzone", "zrodlo": "obwieszczenie (kod programu przy GTIN)"}
@@ -457,6 +447,67 @@ def main():
             "zglaszajacy_uwagi": rec.get("zglaszajacy", []),
             "pierwsze_wykrycie": (rec.get("pierwsze_wykrycie") or "")[:10], "poprawiono_bip": rec.get("poprawiono"),
         })
+    return procesy
+
+
+KE_OD = "2024-06-01"
+SHARED = ("rp_plan", "ke", "ke_wynik", "projekt", "obwieszczenie")
+
+
+def claims(procesy):
+    """Plan RP, KE i obwieszczenia dopasowane do kilku wniosków tego samego leku (po marce/GTIN) zostają przy
+    najnowszym wniosku, który wpłynął do AOTMiT przed datą zdarzenia; starsze wnioski ich nie dostają."""
+    by = {}
+    for p in procesy:
+        if p["typ"] != "Wniosek refundacyjny" or not p.get("data_wplyniecia"):
+            continue
+        for e in p["zdarzenia"]:
+            if e["etap"] in SHARED and e.get("data"):
+                by.setdefault(((p["marka"] or "").lower(), e["etap"], e.get("url"), e["data"]), []).append(p)  # ten sam dokument dotyczy wielu leków
+    deny = set()
+    for (_, et, url, d), ps in by.items():
+        if len(ps) < 2:
+            continue
+        ok = [p for p in ps if p["data_wplyniecia"] <= d]
+        keep = max(ok, key=lambda p: p["data_wplyniecia"]) if ok else None
+        for p in ps:
+            if p is not keep:
+                deny.add((p["id"], et, url, d))
+    return deny
+
+
+
+def main():
+    rp_plan = load(DATA / "zrodla" / "rp_plan.json", []) or []
+    rp_prot = load(DATA / "zrodla" / "rp_protokoly.json", []) or []
+    ke = load(DATA / "zrodla" / "ke.json", []) or []
+    obw = load(DATA / "zrodla" / "obwieszczenia.json", []) or []
+    rpl = load(DATA / "zrodla" / "rpl.json", {}) or {}
+    for d in rp_prot + ke + obw:
+        d["_t"] = txt(d.get("tekst"))
+    ke_by_gtin = {}
+    for k in ke:
+        k["_e"] = KE.entries(k["_t"]) if k.get("_t") and k["rodzaj"] in ("harmonogram", "raport") else []
+        for e in k["_e"]:
+            for g in e["gtin"]:
+                ke_by_gtin.setdefault(g, []).append((k, e))
+    gtin_maps = {o["klucz"]: (load(DATA / o["gtin_plik"], {}) if o.get("gtin_plik") else {}) for o in obw if o.get("klucz")}
+    # substancja -> programy (z najnowszego finalnego obwieszczenia)
+    obw_subst = {}
+    finals = sorted([o for o in obw if o["rodzaj"] == "obwieszczenie" and o.get("gtin_plik")], key=lambda o: o["wejscie"])
+    if finals:
+        for g, rows in gtin_maps.get(finals[-1]["klucz"], {}).items():
+            for r in rows:
+                if r.get("program") and r.get("substancja"):
+                    obw_subst.setdefault(r["substancja"].lower(), set()).add(r["program"])
+    obw_subst = {k: sorted(v) for k, v in obw_subst.items()}
+
+    ctx = dict(rp_plan=rp_plan, rp_prot=rp_prot, ke=ke, obw=obw, rpl=rpl, ke_by_gtin=ke_by_gtin, gtin_maps=gtin_maps, obw_subst=obw_subst)
+    procesy = collect(ctx, set())
+    deny = claims(procesy)
+    if deny:
+        procesy = collect(ctx, deny)
+        print(f"Zdarzenia przypisane do nowszych wniosków tego samego leku: {len(deny)}")
     procesy.sort(key=lambda p: (-p["rok"], -p["lp"]))
     old = {p["id"]: p for p in (load(DATA / "procesy.json", {}) or {}).get("procesy", [])}
     old_years = {p.get("rok") for p in old.values()}
