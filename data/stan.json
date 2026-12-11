@@ -1,27 +1,39 @@
 {
  "zrodla": {
-  "rp_protokoly": {
+  "aotmit_zlecenia_2023": {
    "ostatnia_proba": "2026-12-11T12:00:20+00:00",
    "ok": "2026-12-11T12:00:20+00:00",
    "blad": null,
    "info": {
-    "protokoly": 48
+    "zlecenia": 148,
+    "odczytane": 147
    }
   },
-  "rp_plan": {
-   "ostatnia_proba": "2026-12-11T12:00:20+00:00",
-   "ok": "2026-12-11T12:00:20+00:00",
+  "aotmit_zlecenia_2024": {
+   "ostatnia_proba": "2026-12-11T10:38:34+00:00",
+   "ok": "2026-12-11T10:38:34+00:00",
    "blad": null,
    "info": {
-    "pozycje": 1523
+    "zlecenia": 242,
+    "odczytane": 241
    }
   },
-  "rp_posiedzenia": {
-   "ostatnia_proba": "2026-12-11T12:00:20+00:00",
-   "ok": "2026-12-11T12:00:20+00:00",
+  "aotmit_zlecenia_2025": {
+   "ostatnia_proba": "2026-12-11T07:31:12+00:00",
+   "ok": "2026-12-11T07:31:12+00:00",
    "blad": null,
    "info": {
-    "komunikaty": 3
+    "zlecenia": 242,
+    "odczytane": 242
+   }
+  },
+  "aotmit_zlecenia_2026": {
+   "ostatnia_proba": "2026-12-11T07:31:12+00:00",
+   "ok": "2026-12-11T07:31:12+00:00",
+   "blad": null,
+   "info": {
+    "zlecenia": 236,
+    "odczytane": 236
    }
   },
   "ke": {
@@ -41,22 +53,28 @@
     "projekty": 19
    }
   },
-  "aotmit_zlecenia_2026": {
-   "ostatnia_proba": "2026-12-11T07:31:12+00:00",
-   "ok": "2026-12-11T07:31:12+00:00",
+  "rp_plan": {
+   "ostatnia_proba": "2026-12-11T12:00:20+00:00",
+   "ok": "2026-12-11T12:00:20+00:00",
    "blad": null,
    "info": {
-    "zlecenia": 236,
-    "odczytane": 236
+    "pozycje": 1523
    }
   },
-  "aotmit_zlecenia_2025": {
-   "ostatnia_proba": "2026-12-11T07:31:12+00:00",
-   "ok": "2026-12-11T07:31:12+00:00",
+  "rp_posiedzenia": {
+   "ostatnia_proba": "2026-12-11T12:00:20+00:00",
+   "ok": "2026-12-11T12:00:20+00:00",
    "blad": null,
    "info": {
-    "zlecenia": 242,
-    "odczytane": 242
+    "komunikaty": 3
+   }
+  },
+  "rp_protokoly": {
+   "ostatnia_proba": "2026-12-11T12:00:20+00:00",
+   "ok": "2026-12-11T12:00:20+00:00",
+   "blad": null,
+   "info": {
+    "protokoly": 48
    }
   },
   "rpl": {
@@ -66,15 +84,6 @@
    "info": {
     "gtin": 383,
     "nazwy": 239
-   }
-  },
-  "aotmit_zlecenia_2023": {
-   "ostatnia_proba": "2026-12-11T12:00:20+00:00",
-   "ok": "2026-12-11T12:00:20+00:00",
-   "blad": null,
-   "info": {
-    "zlecenia": 148,
-    "odczytane": 147
    }
   }
  },
