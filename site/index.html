@@ -17,7 +17,13 @@ a{color:inherit}
 .title{font-size:clamp(22px,2.8vw,30px);font-weight:650;letter-spacing:-.01em;line-height:1.2;margin:4px 0}
 .sub{color:var(--muted);margin:0;font-size:14px;max-width:900px}
 .kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:16px}
-.kpi{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-card);padding:12px 14px}
+.kpi{font:inherit;color:inherit;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation;background:var(--panel);border:1px solid var(--line);border-radius:var(--r-card);padding:12px 14px;transition:border-color .15s}
+.kpi:hover{border-color:var(--accent)}
+.kpi.on{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.kpi:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+.stats .kpi{cursor:default}
+.stats .kpi:hover{border-color:var(--line)}
+.yr.chip{border-style:dashed;color:var(--ink2)}
 .kpi b{display:block;font-size:clamp(24px,2.6vw,32px);font-weight:650;line-height:1.1;font-variant-numeric:tabular-nums}
 .kpi span{color:var(--muted);font-size:13px}
 @media(max-width:900px){.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -231,7 +237,7 @@ const COL={wniosek:'var(--c8)',zlecenie:'var(--c5)',awa:'var(--c4)',rp_plan:'var
 const fmt=d=>d?d.slice(8,10)+'.'+d.slice(5,7)+'.'+d.slice(0,4):'–', fmtS=d=>d?d.slice(8,10)+'.'+d.slice(5,7)+'.'+d.slice(2,4):'';
 const today=new Date().toISOString().slice(0,10);
 let D,ALL=[],P=[],A=[],ETAP={},IDX={},view=[],shown=60,YEARS=[];
-const F={q:'',rok:null,arch:false};
+const F={q:'',rok:null,arch:false,kpi:''};
 const TYP_WIDOK='Wniosek refundacyjny';
 
 fetch('data.json?t='+Date.now()).then(r=>r.json()).then(init).catch(e=>{$('#list').innerHTML='<p class="empty">Nie udało się wczytać danych.</p>'});
@@ -269,6 +275,7 @@ const KPIS=[
   ['late','Ponad 12 mies. bez refundacji',p=>p.po_terminie],
 ];
 function match(p){
+  if(F.kpi){const k=KPIS.find(k=>k[0]===F.kpi);if(k&&!k[2](p))return false}
   if(!F.q)return true;
   const h=[p.id,p.produkt,p.marki.join(' '),p.substancje.join(' '),p.wnioskodawca?.nazwa,p.program,p.program_nazwa,p.wskazanie?.tekst,p.awa_nr,p.gtin.join(' '),p.status_opis].join(' ').toLowerCase();
   return F.q.split(/\s+/).every(w=>h.includes(w));
@@ -276,13 +283,18 @@ function match(p){
 const lastMove=p=>p.zdarzenia.filter(e=>!e.plan&&e.data).map(e=>e.data).sort().pop()||'';
 function apply(){
   const b=base();
-  $('#kpis').innerHTML=KPIS.map(([k,l,f])=>`<div class="kpi"><b>${b.filter(f).length}</b><span>${l}</span></div>`).join('');
+  $('#kpis').innerHTML=KPIS.map(([k,l,f])=>`<button type="button" class="kpi ${F.kpi===k||(!F.kpi&&k==='all')?'on':''}" data-k="${k}" aria-pressed="${F.kpi===k}"><b>${b.filter(f).length}</b><span>${l}</span></button>`).join('');
+  $('#kpis').querySelectorAll('.kpi').forEach(x=>x.addEventListener('click',()=>{const k=x.dataset.k;F.kpi=(k==='all'||F.kpi===k)?'':k;apply();
+    if(F.kpi)window.scrollTo({top:$('.filters').getBoundingClientRect().top+window.scrollY-4,behavior:'smooth'})}));
   const cnt={};b.forEach(p=>cnt[p.status]=(cnt[p.status]||0)+1);
   $('#funnel').innerHTML=D.etapy.filter(([k])=>cnt[k]).map(([k,l])=>`<span style="flex:${cnt[k]};background:${COL[k]}" title="${esc(l)}: ${cnt[k]}">${cnt[k]}</span>`).join('');
   $('#years').innerHTML=YEARS.map(y=>{const n=P.filter(p=>rokW(p)===y&&match(p)).length;
-    return `<button class="yr ${y===F.rok?'on':''}" data-y="${y}" aria-current="${y===F.rok}" ${y===minYear()&&YEARS.length>1?'title="Tylko wnioski, których zlecenie trafiło do AOTMiT w kolejnym roku"':''}>Wnioski ${y}<span>${n}</span></button>`}).join('');
+    return `<button type="button" class="yr ${y===F.rok?'on':''}" data-y="${y}" aria-current="${y===F.rok}" ${y===minYear()&&YEARS.length>1?'title="Tylko wnioski, których zlecenie trafiło do AOTMiT w kolejnym roku"':''}>Wnioski ${y}<span>${n}</span></button>`}).join('');
   $('#years').querySelectorAll('.yr').forEach(x=>x.onclick=()=>setYear(+x.dataset.y));
   view=b.filter(match);
+  const kl=KPIS.find(k=>k[0]===F.kpi);
+  $('#years').insertAdjacentHTML('afterbegin',kl?`<button type="button" class="yr chip" id="kpi-x">${kl[1]} ✕</button>`:'');
+  $('#kpi-x')?.addEventListener('click',()=>{F.kpi='';apply()});
   const s=$('#sort').value;
   const by={wniosek:(a,b)=>(b.data_wniosku||'').localeCompare(a.data_wniosku||''),wniosek_asc:(a,b)=>(a.data_wniosku||'9').localeCompare(b.data_wniosku||'9'),
     etap:(a,b)=>IDX[b.status]-IDX[a.status]||lastMove(b).localeCompare(lastMove(a)),ruch:(a,b)=>lastMove(b).localeCompare(lastMove(a)),
@@ -361,7 +373,7 @@ function renderStats(){
     <p class="note">${[ob('onkologiczne'),ob('nieonkologiczne')].filter(Boolean).join(' · ')}${Object.keys(byY).length>1?' · '+Object.keys(byY).sort().map(y=>`refundacja w ${y}: mediana ${mies(med(byY[y].sort((a,b)=>a-b)))} (${byY[y].length})`).join(' · '):''}</p>`;
 }
 function renderArch(){
-  const v=A.filter(match);
+  const k0=F.kpi;F.kpi='';const v=A.filter(match);F.kpi=k0;  // archiwum: tylko wyszukiwarka
   $('#arch-n').textContent=F.q?`${v.length} z ${A.length}`:A.length;
   if(!F.arch){$('#arch-list').innerHTML='';return}
   $('#arch-list').innerHTML=v.length?v.map(rowHTML).join(''):'<p class="empty">Brak procesów w archiwum dla tego wyszukiwania.</p>';
