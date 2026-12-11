@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8556-104-2024-zlc",
+ "pola": {
+  "produkt": "Veoza, Fezolinetantum, tabletki powlekane, 45 mg",
+  "wskazanie": "leczenie umiarkowanych do ciężkich objawów naczynioruchowych (ang. vasomotor symptom, VMS) związanych z menopauzą",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.1180.2024.AD; 12.06.2024",
+  "dotyczy": "zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport Agencji",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/104/RPT/104_OT.4211.21.2024_Veoza_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "1fa550562292ded4ab944da4947fc7492f91b5dbaac6fe56154293b012fadc08",
+   "rozmiar": 526203,
+   "tekst": "teksty/aotmit/2024/104/RPT_1fa5505622.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/104_RPT_1fa55056_104_OT.4211.21.2024_Veoza_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 88/2024 do zlecenia 104/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/104/SRP/U_231_20240902_s_88_Veoza_import.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "54248503428d30d6edf37af94eab2ce51b9e98be8ad18306e362ec73e2a86be3",
+   "rozmiar": 307309,
+   "tekst": "teksty/aotmit/2024/104/SRP_5424850342.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/104_SRP_54248503_U_231_20240902_s_88_Veoza_import.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 091/2024 do zlecenia 104/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/104/REK/2024%2009%2006%20%20BP%20RP%20nr%2091_2024%20Veoza%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "895911fa2c73f93f67bccdd52b5ebb39b5f0418f9a4d1401fb0238459018ed2c",
+   "rozmiar": 441279,
+   "tekst": "teksty/aotmit/2024/104/REK_895911fa2c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/104_REK_895911fa_2024_2009_2006_20_20BP_20RP_20nr_2091_2024_20Veoza_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-06-21 10:02:32",
+ "poprawiono": "2024-12-05 12:37:20",
+ "data_wplyniecia": "2024-06-12",
+ "nr": "104/2024",
+ "lp": 104,
+ "rok": 2024,
+ "produkt_lista": "Veoza, Fezolinetantum, tabletki powlekane, 45 mg",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

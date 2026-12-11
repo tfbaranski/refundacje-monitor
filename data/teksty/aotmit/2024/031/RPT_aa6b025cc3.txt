@@ -1,0 +1,774 @@
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Opracowanie dotyczące zastosowania pembrolizumabu 
+we wskazaniach pozarejestracyjnych,  
+opisanych w projekcie programu lekowego:  
+,,Leczenie chorych na czerniaka skóry lub błon 
+śluzowych (ICD-10: C43)” 
+Opracowanie nr: OT.422.1.10.2024  
+ 
+ 
+ 
+ 
+Data ukończenia: 11.04.2024 
+
+pembrolizumab  OT.422.1.10.2024 
+ 
+ 
+Opracowanie na potrzeby Rady Przejrzystości 2/22 
+Wykaz skrótów 
+Agencja, 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+AEs zdarzenia niepożądane (adverse events) 
+ChPL Charakterystyka Produktu Leczniczego 
+HR iloraz hazardów (hazard ratio) 
+HTA ocena technologii medycznych (health technology assessment) 
+Komparator interwencja alternatywna, opcjonalna wobec interwencji ocenianej 
+NICE National Institute for Health and Care Excellence 
+OS Przeżycie całkowite (overall  
+RCT badanie kliniczne z randomizacją (randomized clinical trial) 
+Technologia 
+technologia medyczna w rozumieniu art. 5 pkt 42 b ustawy o świadczeniach lub środek spożywczy 
+specjalnego przeznaczenia żywieniowego lub wyrób medyczny w rozumieniu art. 2 pkt 21 i 28 ustawy 
+o refundacji 
+URPL Urząd Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych 
+Ustawa o 
+refundacji 
+ustawa z dnia 12 maja 2011 r. o refundacji leków, środków spożywczych specjalnego przeznaczenia 
+żywieniowego oraz wyrobów medycznych (Dz.U. z 2023 r. poz. 826, z późn. zm.) 
+Ustawa o 
+świadczeniach 
+ustawa z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków 
+publicznych (Dz.U. z 2024 r. poz. 146, z późn. zm.) 
+Wytyczne 
+AOTMiT 
+Wytyczne przeprowadzania Oceny Technologii Medycznych (HTA). Załącznik do Zarządzenia 
+nr 40/2016 Prezesa Agencji Oceny Technologii Medycznych i Taryfikacji z dnia 13 września 2016 r. w 
+sprawie wytycznych oceny świadczeń opieki zdrowotnej.  
+NCCN National Comprehensive Cancer Network 
+ASCO American Society of Clinical Oncology 
+ESMO European Society for Medical Oncology 
+PTOK Polskie Towarzystwo Onkologii Klinicznej 
+PD-1 receptor programowanej śmierci komórkowej 
+PD-L1 Ligand receptora programowanej śmierci 
+TLND Terapeutyczna limfadenektomia węzłów chłonnych 
+SLNB biopsja węzła wartowniczego 
+ICI inhibitor immunologicznych punktów kontrolnych 
+EFS Przeżycie wolne od zdarzeń  (Event-free survival) 
+IFN Interferony 
+NEOADJ grupa neoadjuwantowo-adjuwantowa 
+ADJ grupa adjuwantowa 
+ITT  
+MZ Ministerstwo Zdrowia 
+NFZ Narodowy Fundusz Zdrowia 
+RWD Real world data 
+pembrolizumab  OT.422.1.10.2024 
+ 
+ 
+Opracowanie na potrzeby Rady Przejrzystości 3/22 
+Spis treści 
+1. Przedmiot i historia zlecenia ........................................................................................................................ 4 
+2. Rekomendacje kliniczne ............................................................................................................................... 5 
+3. Opinie ekspertów klinicznych .................................................................................................................... 11 
+4. Wskazanie dowodów naukowych .............................................................................................................. 13 
+4.1. Wyszukiwanie dowodów naukowych .................................................................................................. 13 
+4.2. Opis badań włączonych do analizy ..................................................................................................... 13 
+4.3. Wyniki badań włączonych do przeglądu ............................................................................................. 14 
+4.4. Podsumowanie .................................................................................................................................... 17 
+5. Wpływ na wydatki podmiotu zobowiązanego do finansowania świadczeń ze środków publicznych 
+i świadczeniobiorców .................................................................................................................................. 18 
+6. Źródła ............................................................................................................................................................ 19 
+7. Załączniki...................................................................................................................................................... 20 
+7.1. Wykaz leków zawierających ocenianą substancję czynną finansowanych ze środków publicznych w 
+ramach ocenianego wskazania ........................................................................................................... 20 
+7.2. Strategia wyszukiwania publikacji ....................................................................................................... 20 
+pembrolizumab  OT.422.1.10.2024 
+ 
+ 
+Opracowanie na potrzeby Rady Przejrzystości 4/22 
+1. Przedmiot i historia zlecenia 
+Minister Zdrowia pismem nr: PLR2.4504.179.2024.EB z dnia 27 lutego 2024 r., na podstawie art. 31n pkt 5 ustawy 
+z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych  
+(Dz.U. z 2024 r. poz. 146), zlecił Agencji przygotowanie materiałów analitycznych, zgodnych z wytycznymi HTA, 
+dotyczących zastosowania pembrolizumabu (Keytruda) we wskazaniach pozarejestracyjnych opisanych 
+w projekcie programu lekowego. 
+Na podstawie art. 40 ustawy z dnia 12 maja 2011 r. o refundacji leków, środków spożywczych specjalnego 
+przeznaczenia żywieniowego oraz wyrobów medycznych (Dz.U. z 2023 r. poz. 826, z późn. zm.), w związku 
+z art. 31s ust. 6 pkt 5 ustawy o świadczeniach, MZ zleca Radzie Przejrzystości przygotowanie opinii w sprawie 
+ww. substancji czynnej we wskazaniach pozarejestracyjnych, w terminie wynikającym z ustawy o refundacji. 
+Oceniana zmiana polega na wprowadzeniu do programu możliwości zastosowania pembrolizumabu w leczeniu 
+neoadjuwantowym czerniaka w stopniu zaawansowania IIIB, IIIC, IIID. Zmiany nie będą prowadziły 
+do poszerzenia populacji, w której oceniana substancja czynna będzie stosowana. 
+pembrolizumab  OT.422.1.10.2024 
+ 
+ 
+Opracowanie na potrzeby Rady Przejrzystości 5/22 
+2. Rekomendacje kliniczne 
+W dniu 13 marca 2024 r. przeprowadzono wyszukiwanie, którego celem było odnalezienie wytycznych klinicznych 
+odnoszących się do zmian przedstawionych w zaproponowanym programie lekowym. 
+Przeszukano następujące źródła: 
+▪ Guidlines International Network (GIN; http://www.g-i-n.net); 
+▪ Agency for Healthcare Research and Quality (AHRQ; http://www.ahrq.gov/professionals/clinicians-
+providers/guidelines-recommendations/index.html); 
+▪ National Institute for Health and Care Excellence (NICE; https://www.nice.org.uk/guidance); 
+▪ https://www.tripdatabase.com; 
+▪ Alberta Health Services (AHS; https://www.albertahealthservices.ca/);  
+▪ European Society For Medical Oncology (ESMO; https://www.esmo.org/);  
+▪ National Comprehensive Cancer Network (NCCN; https://www.nccn.org/);  
+▪ Polskie Towarzystwo Onkologii Klinicznej (PTOK; https://ptok.pl/aktualne-zalecenia-i-standardy); 
+▪ American Society of Clinical Oncology (ASCO; https://asco.org/);  
+▪ Society for Immunotherapy of Cancer (SITC; https://www.sitcancer.org/);  
+▪ bazę informacji naukowej PubMed (zastosowano słowa kluczowe dotyczące wnioskowanej populacji 
+i typu publikacji: guideline, recommendation, consensus). 
+Dodatkowo przeprowadzono niesystematyczne wyszukiwanie przy użyciu wyszukiwarki internetowej 
+z zastosowaniem słów kluczowych: guidelines, melanoma. 
+Zalecenia do zastosowania neoadjuwantowej terapii pembrolizumabem we wnioskowanym wskazaniu, znajdują 
+się w wytycznych: NCCN 2024, ASCO 2023 i SITC 2023. W wytycznej ESMO 2023 jedynie wymienia się możliwe 
+zastosowania terapii neoadjuwantowej w ramach prowadzonych badań klinicznych, w wytycznej Garbe 2022 
+wspomina się o prowadzonych badaniach klinicznych, oceniających skuteczność stosowania terapii 
+neoadjuwantowej. W wytycznej NCCN 2024 dodatkowo wskazuje się na możliwość zastosowania: niwolumab + 
+ipilimumab, niwolumab w monoterapii, niwolumab + relatlimab oraz dabrafenib/trametinib - w przypadku 
+obecności mutacji BRAF V600. 
+Najważniejsze informacje zawarte w odnalezionych wytycznych przedstawiono w tabeli poniżej. Rekomendacje 
+odnoszą się do populacji wnioskowanej, tj. resekcyjny rak w stadium IIIB-D, chyba że w opisie wskazano inaczej. 
+Tabela 1. Przegląd interwencji wg wytycznych praktyki klinicznej 
+Organizacja, rok 
+(kraj/region) Rekomendowane interwencje 
+PTOK 2022 
+(Polska) 
+Wytyczna dotyczy leczenia chorych na czerniaka skóry w różnych stadiach choroby 
+Należy zwrócić uwagę, że w wytycznej opisano zalecenia dla stopni I–III (operacyjnych): 
+• U wszystkich chorych jest zalecane doszczętne wycięcie blizny po wykonanej biopsji wycinającej zmiany 
+pierwotnej z odpowiednimi marginesami (czerniak in situ - margines 5 mm, czerniak grubości ≤ 2 mm - 
+margines 1 cm, czerniak grubości >2 mm - margines 2 cm) (I, 1). 
+• Biopsja węzła wartowniczego jest zalecana, jeśli grubość nacieku Breslowa ≥0,8 mm lub z (mikro-) 
+owrzodzeniem na powierzchni czerniaka niezależnie od grubości nacieku (pT1b–T4b) (I, 1). 
+• Biopsję węzłów wartowniczych należy wykonywać jednoczasowo z radykalnym wycięciem blizny 
+po biopsji wycinającej czerniaka. 
+• Limfadenektomia po dodatnim węźle wartowniczym nie jest rutynowo zalecana (I, 2A). 
+• Limfadenektomia jest wskazana w przypadku obecności przerzutów czerniaka w klinicznie jawnych 
+węzłach chłonnych (II, 2A). 
+• Systemowe leczenie uzupełniające immunoterapią (anty-PD-1: niwolumab lub pembrolizumab) lub 
+terapią ukierunkowaną molekularnie (dabrafenib z trametynibem, jeśli obecna mutacja BRAF) jest 
+wskazane u wszystkich chorych po wycięciu przerzutów w stopniu III lub po resekcji zmian w stopniu IV 
+(niwolumab) (I, 1). 
+• Radioterapia jako leczenie uzupełniające nie jest zalecana (II, 1). 
+ 
+W wytycznej dodatkowo wskazano, że: „Trwają badania nad zastosowaniem systemowego leczenia 
+przedoperacyjnego (neoadjuwantowego) w grupie chorych na czerniaki z klinicznymi przerzutami lokoregionalnymi”. 
+pembrolizumab  OT.422.1.10.2024 
+ 
+ 
+Opracowanie na potrzeby Rady Przejrzystości 6/22 
+Organizacja, rok 
+(kraj/region) Rekomendowane interwencje 
+ 
+Poziom dowodów: 
+I – Dowody z co najmniej jednego dużego randomizowanego kontrolowanego badania klinicznego (RCT) o wysokiej 
+jakości metodologicznej (niskie ryzyko błędu systematycznego) lub metaanalizy poprawnie zaprojektowanych badań 
+RCT bez istotnej heterogeniczności; 
+II – Małe badania RCT lub duże badania RCT z ryzykiem błędu systematycznego (niższa jakość metodologiczna) 
+lub metaanalizy takich badań lub badań RCT z istotną heterogenicznością; 
+III – Prospektywne badania kohortowe; 
+IV – Retrospektywne badania kohortowe lub badania kliniczno-kontrolne; 
+V — Badania bez grupy kontrolnej, opisy przypadków, opinie ekspertów. 
+Siła rekomendacji: 
+1 – Zalecenie oparte na materiale dowodowym wysokiej jakości, w stosunku do którego osiągnięto jednomyślność 
+lub wysoki poziom konsensusu zespołu eksperckiego; 
+2A – Zalecenie oparte na materiale dowodowym niższej jakości, w stosunku do którego osiągnięto jednomyślność 
+lub wysoki poziom konsensusu zespołu eksperckiego; 
+2B – Zalecenie oparte na materiale dowodowym niższej jakości, w stosunku do którego osiągnięto umiarkowany 
+poziom konsensusu zespołu eksperckiego. 
+NCCN 2024 
+(USA) 
+Wytyczna dotyczy leczenia chorych na czerniaka skóry w różnych stadiach choroby 
+Wszystkie zalecenia należą do kategorii 2A, pod warunkiem, że nie wskazano inaczej. 
+W przypadku stwierdzenia resekcyjnego czerniaka w stadium III, z zajętym co najmniej jednym węzłem chłonnym 
+zalecane są:  
+• Terapia neoadjuwantowa – opcje: 
+o Preferowane: 
+• Pembrolizumab 
+• Niwolumab/ipilimumab 
+o Inne zalecane: 
+• Niwolumab 
+• Niwolumab i relatlimab 
+o Użyteczne w określonych okolicznościach: 
+• Dabrafenib/trametinib w przypadku obecności mutacji BRAF V600. 
+A następnie wykonanie resekcji raka (kategoria 1) + terapeutyczna limfadenektomia węzłów chłonnych 
+(ang. therapeutic lymph node dissection, TLND) 
+LUB 
+• Rozległa resekcja guza pierwotnego (kategoria 1) + TLND 
+A następnie terapia adjuwantowa: 
+• Terapia systemowa – opcje: 
+o Preferowane: 
+• Niwolumab (kategoria 1) 
+• Pembrolizumab (kategoria 1) 
+• Dabrafenib/trametinib w przypadku obecności mutacji BRAF V600 (kategoria 1) 
+I/LUB 
+• Terapia lokoregionalna – opcje: 
+o Zaleca się rozważenie radioterapii grupy węzłów chłonnych u wybranych pacjentów z wysokim 
+ryzykiem ponownego zajęcia węzłów chłonnych, w oparciu o lokalizację, rozmiar i liczbę węzłów 
+oraz całkowite i/lub histologiczne rozszerzenie pozatorebkowe (ang. extracapsular extension) 
+(kategoria 2B) 
+LUB 
+• Obserwacja. 
+Informacje dot. wprowadzenia terapii neoadjuwantowej do leczenia czerniaka: 
+• Immunoterapia neoadjuwantowa (pojedyncza dawka anty-PD-1) poprawia przeżycie wolne od zdarzeń 
+(EFS) w porównaniu z wcześniejszą operacją, po której następuje immunoterapia adjuwantowa, bez 
+niekorzystnego wpływu na ryzyko wystąpienia powikłań pooperacyjnych; 
+• Nie udowodniono korzyści w zakresie OS w porównaniu z wcześniejszym zabiegiem chirurgicznym, 
+po którym następuje immunoterapia adjuwantowa (lub terapia celowana BRAF/MEK); 
+• Istnieje możliwość progresji choroby lub wystąpienia znaczącej toksyczności uniemożliwiającej 
+przeprowadzenie zabiegu chirurgicznego. Ścisłe monitorowanie grup węzłów chłonnych jest uzasadnione 
+podczas terapii neoadjuwantowej, z rozważeniem przyspieszenia operacji, jeśli jest to konieczne 
+w przypadku postępującej choroby; 
+• Pacjenci kwalifikujący się do terapii: 
+o Klinicznie widoczny resekcyjny czerniak w stadium III z zajęciem węzłów chłonnych lub 
+przerzutami in-transit; 
+o Rozległe przerzuty do węzłów chłonnych, jeśli resekcja wstępna jest zbyt obciążająca; 
+pembrolizumab  OT.422.1.10.2024 
+ 
+ 
+Opracowanie na potrzeby Rady Przejrzystości 7/22 
+Organizacja, rok 
+(kraj/region) Rekomendowane interwencje 
+• W celu określenia statusu odpowiedzi patologicznej wymagane jest pełne usunięcie węzłów chłonnych, 
+co zwiększa ryzyko wystąpienia obrzęku limfatycznego z nieznanymi długoterminowymi implikacjami 
+prognostycznymi; 
+• Niejednorodność guza/nieodpowiednie pobieranie próbek może wpływać na interpretację odpowiedzi; 
+• W badaniu SWOG S1801 przydzielono pacjentów do ukończenia łącznie jednego roku leczenia 
+pembrolizumabem, niezależnie od statusu odpowiedzi patologicznej. Wstrzymanie leczenia 
+uzupełniającego nie było testowane w tym badaniu i nie jest rutynowo zalecane. 
+• W przypadku pacjentów otrzymujących terapię neoadjuwantową, obrazowanie przekrojowe jest zalecane 
+po 6 do 12 tygodniach w celu wykluczenia choroby resztkowej lub przerzutowej i oceny pod kątem 
+planowania chirurgicznego. 
+ 
+Poziom dowodów: 
+1 – w oparciu o dowody wysokiego poziomu istnieje jednolity konsensus NCCN, że interwencja jest odpowiednia; 
+2A – w oparciu o dowody niższego poziomu istnieje jednolity konsensus NCCN, że interwencja jest odpowiednia; 
+2B – opierając się na dowodach niższego poziomu, NCCN zgadza się, że interwencja jest odpowiednia; 
+3 – opierając się na jakimkolwiek poziomie dowodów, NCCN nie zgadza się, że interwencja jest odpowiednia. 
+ASCO 2023 
+(USA) 
+Wytyczna dotyczy leczenia chorych na czerniaka skóry w różnych stadiach choroby 
+Leczenie pacjentów z rakiem resekcyjnym w stadium IIIB-IV: 
+• Zalecane jest stosowanie pembrolizumabu w ramach terapii neoadjuwantowej, a następnie 
+przeprowadzenie operacji i kontynuacja leczenia pembrolizumabem w ramach terapii adjuwantowej (silna 
+rekomendacja); 
+• Zalecane jest zastosowanie terapii neoadjuwantowej w ramach przeprowadzanych badań klinicznych 
+(silna rekomendacja). 
+Poniżej opisano zalecenia dla stopni IIIA–D (operacyjnych): 
+• W przypadku pacjentów z rakiem resekcyjnym w stadium lllA-D, bez mutacji BRAF, należy zaproponować 
+następujące opcje terapii adjuwantowej (w dowolnej kolejności) (jakość dowodów wysoka, silna 
+rekomendacja):  
+o niwolumab x 52 tygodnie  
+LUB 
+o pembrolizumab x 52 tygodnie 
+• W przypadku pacjentów z rakiem resekcyjnym w stadium lllA-D, z obecną mutacją BRAF (V600E/K*), 
+należy zaproponować następujące opcje terapii adjuwantowej (w dowolnej kolejności) (jakość dowodów 
+wysoka, silna rekomendacja): 
+o niwolumab x 52 tygodnie 
+LUB  
+o pembrolizumab x 52 tygodnie  
+LUB  
+• dabrafenib + trametynib x 52 tygodnie  
+ 
+Poziom dowodów:  
+Wysoka - wysoka pewność, że dostępne dowody odzwierciedlają prawdziwą wielkość i kierunek wnioskowania 
+efektywności technologii, z bardzo niewielką szansą na zmianę; 
+Umiarkowana – umiarkowana pewność, że dostępne dowody odzwierciedlają prawdziwą wielkość i kierunek 
+wnioskowania efektywności technologii, z niewielką szansą na zmianę; 
+Niska – niewielka pewność, że dostępne dowody odzwierciedlają prawdziwą wielkość i kierunek wnioskowania 
+efektywności technologii, a dalsze badania mogą zmienić wielkość i/lub kierunek; 
+Niewystarczająca - dowody są niewystarczające, aby określić rzeczywistą wielkość i kierunek wnioskowania 
+efektywności technologii, a dalsze badania mogą dostarczyć dokładniejszych informacji w tym zakresie. Poleganie 
+na zgodnej opinii ekspertów może być uzasadnione, w celu zapewnienia wytycznych na dany temat do czasu 
+uzyskania bardziej wiarygodnych dowodów. 
+Siła rekomendacji: 
+Silna - istnieje duża pewność, że zalecenie odzwierciedla najlepsze praktyki; 
+Umiarkowana - istnieje umiarkowana pewność, że zalecenie odzwierciedla najlepsze praktyki; 
+Słaba – istnieje pewne przekonanie, że zalecenie oferuje najlepsze aktualne wytyczne dotyczące postępowania. 
+NICE 2022 
+(Wielka Brytania) 
+Wytyczna dotyczy leczenia chorych na czerniaka skóry w różnych stadiach choroby 
+Leczenie czerniaka w III stopniu zaawansowania 
+Całkowite usunięcie węzłów chłonnych w przypadku czerniaka w stadium III: 
+• Nie należy rutynowo oferować całkowitego wycięcia węzłów chłonnych osobom z czerniakiem w stadium 
+III i mikroprzerzutową chorobą węzłową wykrytą za pomocą SLNB (biopsja węzła wartowniczego, ang. 
+sentinel lymph node biopsy), z wyjątkiem: 
+o Gdy istnieją czynniki, które mogą utrudniać leczenie ponownie zajętych węzłów chłonnych; 
+o Po odbyciu wywiadu z pacjentem i specjalistycznym zespołem multidyscyplinarnym. 
+TLND w stadium III: 
+pembrolizumab  OT.422.1.10.2024 
+ 
+ 
+Opracowanie na potrzeby Rady Przejrzystości 8/22 
+Organizacja, rok 
+(kraj/region) Rekomendowane interwencje 
+• Zalecane jest oferowanie TLND osobom z wyczuwalnym palpacyjnie czerniakiem w stadium IIIB-D, lub 
+cytologicznie, bądź histologicznie potwierdzonym za pomocą obrazowania zajęciem węzłów chłonnych. 
+Leczenie adjuwantowe resekcyjnego czerniaka w stadium III: 
+Systemowa terapia adjuwantowa: 
+• Dabrafenib z trametynibem w leczeniu uzupełniającym resekcyjnego czerniaka z mutacją BRAF V600; 
+• Pembrolizumabu w leczeniu uzupełniającym całkowicie resekcyjnego czerniaka w stadium III; 
+• NIwolumab w leczeniu uzupełniającym całkowicie resekcyjnego czerniaka z zajęciem węzłów chłonnych 
+lub przerzutami.  
+Adjuwantowa radioterapia: 
+• Nie należy oferować radioterapii uzupełniającej osobom z czerniakiem w stadium IIIA. 
+• Nie należy oferować radioterapii uzupełniającej osobom z resekcyjnym czerniakiem w stadium III-D, 
+z wyjątkiem jeśli oszacowano, że zmniejszenie ryzyka nawrotu miejscowego przewyższa ryzyko 
+wystąpienia istotnych działań niepożądanych. 
+Leczenie przerzutów in-transit w stadiach III i IV czerniaka: 
+• Należy zaproponować operację jako leczenie pierwszego wyboru. [Komentarz analityka Agencji: 
+w przypadku braku możliwości wykonania operacji, w wytycznej przedstawiono inne opcje postepowania. 
+Nie jest to jednak populacja docelowa]. 
+ 
+Siła rekomendacji i poziom dowodów: nie podano. 
+ESMO 2020 
+konsensus 
+ekspertów w 
+trakcie 
+konferencji 
+(Europa) 
+Wytyczna dotyczy leczenia chorych na czerniaka skóry z lokoregionalnymi przerzutami 
+Leczenie przerzutów satelitarnych/in-transit w przypadku raka resekcyjnego: 
+• W przypadku przerzutów in-transit, które można uznać za nieliczne, małe i nienawracające szybko zmiany, 
+zaleca się resekcję z wyraźnymi marginesami, ale bez dodatkowych marginesów bezpieczeństwa. Należy 
+unikać rozległych i wielokrotnych powtarzanych resekcji i zabiegów rekonstrukcyjnych. [IVB] 
+Leczenie neoadjuwantowe: 
+• W przypadku łatwej do resekcji choroby w stadium III z akceptowalnym ryzykiem powikłań związanych 
+z operacją, terapie neoadjuwantowe powinny być rozważane wyłącznie w ramach przeprowadzanych 
+badań klinicznych. [IIIB] 
+• Zastosowanie terapii neoadjuwantowej poza badaniami klinicznymi powinno być rozważane w przypadku 
+choroby resekcyjnej przy rozległych przerzutach do węzłów chłonnych i/lub przerzutach in-transit, 
+wyłącznie gdy operacja miałaby wiązać się z: 
+o Wysokim ryzykiem powikłań pooperacyjnych lub z 
+o Dużym prawdopodobieństwem, że stwierdzony zostanie pozytywny margines chirurgiczny (ang. 
+positive resection margin), lub 
+o Wymagana będzie radioterapia pooperacyjna. [IIIB] 
+• Kontynuację leczenia po operacji należy rozważyć na podstawie oceny odpowiedzi patologicznej 
+materiału pobranego podczas zabiegu chirurgicznego. [IIIC] 
+• Standardowe podejście chirurgiczne powinno być stosowane po leczeniu neoadjuwantowym, dopóki 
+badania nie wykażą, że pominięcie lub zmodyfikowanie zabiegu chirurgicznego jest bezpieczne. Można 
+rozważyć dostosowanie skali zabiegu chirurgicznego w przypadku wystąpienia znacznej radiologicznej 
+lub patologicznej odpowiedzi na chorobę, która wykracza poza obszar węzłów chłonnych. [VB] 
+Radykalne wycięcie węzłów chłonnych: 
+• Radykalne wycięcie węzłów chłonnych jest zalecane w przypadku guza w stadium III, resekcyjnego, 
+z klinicznie wykrytymi przerzutami do węzłów chłonnych, po ocenie patologicznej (cytologia lub histologia 
+zmiany przed operacją) i odpowiednim określeniu stopnia zaawansowania. [IVB] 
+• Gdy wskazana jest operacja węzłów chłonnych, zalecane jest ich radykalne wycięcie, a nie ”wybiórcze 
+usuwanie”. [IIIB] 
+Obszerne resekcje poprzez nacięcie: 
+• W kontekście resekcyjnej choroby w stadium III, pierwotne czerniaki powinny być usuwane z wyraźnymi 
+marginesami w celu zapewnienia kontroli lokalnej. Zaleca się obszerne resekcje poprzez nacięcie 
+pozwalające na gojenie się przez pierwotne zamknięcie rany, aby uniknąć potrzeby rekonstrukcji tkanki. 
+Należy zastosować 1 centymetrowy margines chirurgiczny, jeśli to możliwe. 
+ 
+W wytycznej zostały również opisane rekomendacje dot. operacji i terapii adjuwantowej. 
+ 
+Poziom dowodów: 
+I – dowody naukowe pochodzące z co najmniej jednego dużego badania RCT o dobrej jakości metodologicznej, lub 
+metaanalizy badań randomizowanych bez wykazanej heterogeniczności; 
+II – dowody naukowe pochodzące z małych badań randomizowanych lub dużych badań randomizowanych 
+z podejrzeniem niższej jakości metodologicznej, lub metaanaliz badań randomizowanych/badań, w których 
+wykazano heterogeniczność; 
+III – dowody naukowe pochodzące z prospektywnych badań kohortowych; 
+IV – dowody naukowe pochodzące z retrospektywnych badań kohortowych lub z badań kliniczno-kontrolnych; 
+pembrolizumab  OT.422.1.10.2024 
+ 
+ 
+Opracowanie na potrzeby Rady Przejrzystości 9/22 
+Organizacja, rok 
+(kraj/region) Rekomendowane interwencje 
+V – dowody naukowe pochodzące z badań niekontrolowanych, opisów przypadków lub opinii ekspertów. 
+Siła rekomendacji: 
+A – silna rekomendacja, na podstawie wykazanej skuteczności i dodatkowej korzyści klinicznej; 
+B – umiarkowana-pozytywna rekomendacja, na podstawie silnych lub umiarkowanych jakościowo dowodów 
+z  niewielką dodatkową korzyścią kliniczną; 
+C – warunkowa rekomendacja, na podstawie niewystarczających dowodów dotyczących przewagi skuteczności lub 
+korzyści nad ryzykiem stosowania interwencji; 
+D – umiarkowana-negatywna rekomendacja na podstawie średniej jakości dowodów naukowych wykazujących brak 
+skuteczności lub wykazania negatywnych skutków stosowania; 
+E – negatywna rekomendacja na podstawie silnych dowodów wykazujących brak skuteczności lub wykazujących 
+negatywne skutki stosowania. 
+SITC 2023 
+(USA) 
+Wytyczna dotyczy leczenia czerniaka za pomocą immunoterapii 
+Leczenie raka w stadium III i IV resekcyjnym: 
+• W przypadku pacjentów z wyciętym czerniakiem w stadium IIIB i wyższym bez przeciwwskazań należy 
+rozważyć adjuwantową terapię systemową za pomocą ICI anty-PD-1 (poziom dowodów: 2) lub terapii 
+ukierunkowanej na BRAF (poziom dowodów: 2). Dyskusja na temat potencjalnego ryzyka i korzyści 
+związanych z terapią adjuwantową w porównaniu do obserwacji jest zalecana jako część procesu 
+wspólnego podejmowania decyzji o terapii między pacjentem a klinicystą. 
+• W przypadku pacjentów z usuniętym czerniakiem w stadium III z mutacją BRAFV600, podczas gdy obie 
+metody leczenia wykazały podobną korzyść RFS, nie ma bezpośrednich danych prospektywnych 
+bezpośrednio porównujących początkową adjuwantową terapię anty-PD-1 ICI z terapią celowaną. 
+Bezpieczeństwo stosowania każdej z tych terapii jest inne, dlatego należy rozważyć potencjalne 
+długoterminowe/trwałe zdarzenia niepożądane związane z każdym z tych podejść w porównaniu 
+z bezwzględnymi korzyściami. 
+• W przypadku pacjentów z usuniętym czerniakiem w stadium III/IV, ipilimumab w dawce 10 mg/kg lub 
+terapia wysokimi dawkami IFN nie powinna być już stosowana jako leczenie uzupełniające. 
+• Dla pacjentów z resekcyjnym czerniakiem w stadium IIIB lub IV (bez przerzutów do mózgu) nie zostały 
+zarejestrowane żadne terapie neoadjuwantowe w momencie publikacji wytycznych. Stwierdzono 
+poprawę w wynikach EFS podczas stosowania pembrolizumabu w neoadjuwancie, a następnie 
+w adjuwancie w porównaniu do stosowania pembrolizumabu wyłącznie w adjuwancie (poziom 
+dowodu: 2). Terapia neoadjuwantowa może być rozważana po konsultacji z multidyscyplinarnym 
+zespołem u pacjentów w stadium III wysokiego ryzyka i resekcyjnym stadium IV. Preferowana jest 
+kwalifikacja i leczenie w ramach prowadzonych badań klinicznych. 
+• Dla pacjentów z resekcyjnym klinicznie lub obserwowalnym radiograficznie rakiem w stadium III terapię 
+standardową stanowi limfadenektomia węzłów chłonnych (poziom dowodów: 2). 
+ 
+Poziom dowodów: 
+1 – przeglądy systematyczne lub metaanalizy; 
+2 – badania randomizowane lub obserwacyjne, w których wykazano przełomowe efekty kliniczne; 
+3 – nierandomizowane, kontrolowane badania kohortowe lub badania obserwacyjne; 
+4 – serie przypadków, badania kliniczno-kontrolne lub z historyczną grupą kontrolną; 
+5 – badania oparte o mechanizm działania leków 
+Garbe 2022 
+Wytyczna dotyczy leczenia czerniaka w stadium III i IV 
+U pacjentów z wykrytymi klinicznie lub za pomocą obrazowania przerzutami do węzłów chłonnych, terapia 
+neoadjuwantowa jest obecnie: nowym, badanym i przynoszącym obiecujące wyniki podejściem, obserwowanym 
+w badaniach II fazy. Badania zmieniające praktykę kliniczną nie zostały jeszcze opublikowane, w związku z czym 
+leczeniem pierwszej linii pacjentów z przerzutami do węzłów chłonnych, jest obecnie TLND. 
+• W przypadku wykrytych klinicznie lub za pomocą obrazowania, makroprzerzutów w regionalnych węzłach 
+chłonnych, bez przerzutów in-transit i odległych, oferowana jest limfadenektomia (konsensus: 100%). 
+• U pacjentów z mikroprzerzutami do wartowniczych węzłów chłonnych, całkowita limfadenektomia nie 
+powinna być wykonywana. Istnieje wskazanie do adjuwantowej terapii systemowej (poziom dowodów: 1a, 
+siła rekomendacji: A). 
+Terapia adjuwantowa w stadium III: 
+• Terapia adjuwantowa (anty-PD-1 lub terapia celowana) powinna być oferowana wszystkim pacjentom 
+z rakiem resekcyjnym w stadium IIIA-D (poziom dowodów: 1b, siła rekomendacji: A); 
+• Terapia adjuwantowa anty-PD-1 powinna być oferowana pacjentom z rakiem resekcyjnym w stadium IIIA-
+D, niezależnie od obecności mutacji (poziom dowodów: 1b, siła rekomendacji: A). 
+• Terapia adjuwantowa inhibitorem BRAF/MEK będzie proponowana pacjentom z rakiem resekcyjnym 
+w stadium III-D z mutacją BRAFV600 E/K (poziom dowodów: 1b, siła rekomendacji: A). 
+ 
+Poziom dowodów:  
+1a – przegląd systematyczny (homogeniczny) badań RCT; 
+1b – pojedyncze badania RCT (z wąskim przedziałem ufności); 
+pembrolizumab  OT.422.1.10.2024 
+ 
+ 
+Opracowanie na potrzeby Rady Przejrzystości 10/22 
+Organizacja, rok 
+(kraj/region) Rekomendowane interwencje 
+1c – wszystko, albo nic (ang. all or none). Przed wprowadzeniem technologii wszyscy chorzy umierali na daną 
+chorobę, po wprowadzeniu technologii na rynek część chorych przeżywa, lub przed wprowadzeniem technologii 
+część chorych umierała na daną chorobę, po wprowadzeniu technologii na rynek wszyscy chorzy przeżywają; 
+2a – przegląd systematyczny (homogeniczny) badań kohortowych; 
+2b – pojedyncze badania kohortowe (w tym badania RCT o niskiej jakości); 
+2c - badania wynikowe; 
+3a – przegląd systematyczny badań kliniczno-kontrolnyvh; 
+3b - pojedyncze kontrolowane badania porównawcze; 
+4 - serie przypadków i niskiej jakości badania kohortowe oraz badania kliniczno-kontrolne; 
+5 - opinie ekspertów bez jednoznacznej oceny wartości klinicznej, albo oparte na fizjologii, badaniach podstawowych 
+lub ogólnych zasadach 
+Siła rekomendacji: 
+A – silna rekomendacja; 
+B – rekomendacja oparta na dowodach dobrej jakości; 
+C – rekomendacja oparta na niespójnych lub o ograniczonej jakości dowodach. 
+. 
+pembrolizumab  OT.422.1.10.2024 
+ 
+ 
+Opracowanie na potrzeby Rady Przejrzystości 11/22 
+3. Opinie ekspertów klinicznych 
+Agencja wystąpiła z prośba o opinie eksperckie do 4 ekspertów klinicznych. Otrzymano jedną odpowiedź: Pana prof. dr hab. n. med. Piotra Rutkowskiego, 
+Kierownika Kliniki Nowotworów Tkanek Miękkich, Kości i Czerniaków z Pododdz. Usług Medycznych Hospitalizacji Jednodniowej. 
+Tabela 2. Epidemiologia wskazana przez eksperta 
+Populacja Obecna liczba chorych w Polsce Liczba nowych zachorowań w ciągu roku w Polsce Źródło lub informacja, że dane są szacunkami własnymi 
+Pacjenci z czerniakiem i zaawansowanymi zmianami 
+przerzutowymi do węzłów chłonnych lub/i zmianami in-transit 
+potwierdzonymi w badaniu histologicznym (Stopień 
+zaawansowania według TNM : IIIB, IIIC, IIID), u których możliwe 
+będzie zastosowanie 3 cykli przedoperacyjnych 
+pembrolizumabu w dawce 200mg co 3 tygodnie, a następnie 
+kontynuacja leczenia (kolejne 13 cykli) w leczeniu 
+pooperacyjnym – populacja docelowa off-label 
+150 chorych 180 
+Dane dotyczą stopnia III zaawansowania 
+(około 75% chorych w stopniu III to chorzy 
+po dodatniej biopsji węzłów wartowniczych, 
+więc niekwalifikujący się do leczenia 
+przedoperacyjnego) 
+pembrolizumab  OT.422.1.10.2024 
+ 
+ 
+Opracowanie na potrzeby Rady Przejrzystości 12/22 
+Tabela 3. Przegląd interwencji stosowanych we wnioskowanym wskazaniu według opinii ekspertów klinicznych 
+Ekspert 
+prof. dr hab. n. med. Piotr Rutkowski 
+Kierownik Kliniki Nowotworów Tkanek Miękkich, Kości i Czerniaków z Pododdz. Usług 
+Medycznych Hospitalizacji Jednodniowej 
+Jakie są problemy związane 
+ze stosowaniem aktualnie dostępnych 
+opcji leczenia 
+[nie wskazano] 
+Jakie rozwiązania związane z systemem 
+ochrony zdrowia mogłyby poprawić 
+sytuację pacjentów w omawianym 
+wskazaniu? Proszę wskazać jakie 
+potencjalne problemy dostrzegają 
+Państwo w związku ze stosowaniem 
+ocenianej technologii 
+Leczenie przedoperacyjne w świetle badań klinicznych odgrywa coraz większą rolę 
+w przypadku granicznie resekcyjnych lub miejscowo zaawansowanych przerzutów 
+lokoregionalnych w III stopniu. Wyniki badań II fazy opublikowanych w latach 2018-2022 
+wskazują, że zastosowanie przedoperacyjnego leczenia skojarzoną immunoterapią anty-PD-
+1 z anty-CTLA-4 lub monoterapii anty-PD-1 prowadzi u istotnego odsetka chorych 
+do odpowiedzi na leczenie, a całkowite remisje patologiczne są związane z   lepszym 
+rokowaniem. 
+Jakie widzą Państwo możliwości 
+nadużyć/niewłaściwego zastosowania 
+związane z objęciem refundacją 
+ocenianej technologii 
+Ośrodki prowadzące program B.59 posiadają zespoły wielospecjalistyczne doświadczone 
+w leczeniu chorych na czerniaki, oceniana technologia nie zmienia długości i kosztów terapii 
+a jedynie poprzez przesunięcie części leczenia systemowego na okres przedoperacyjny 
+poprawia wyniki leczenia, nie widzę możliwości nadużyć. Dlatego Polskie Towarzystwo 
+Onkologiczne wnioskowała o tę terapię pozarejestracyjną, nie zmienia to liczby chorych 
+leczonych ani wydatków na program lekowy. 
+Czy istnieją grupy pacjentów 
+o specyficznej charakterystyce 
+(tj. subpopulacje), które mogą bardziej 
+skorzystać ze stosowania ocenianej 
+technologii? 
+Tak zgodnie z wnioskowaną zmianą dotyczy to przypadku zaawansowanych (klinicznych) 
+zmian przerzutowych do węzłów chłonnych lub/i zmian in-transit potwierdzonych w badaniu 
+histologicznym (Stopień zaawansowania według TNM wersja 8 AJCC: IIIB, IIIC, IIID). 
+Czy istnieją grupy pacjentów 
+o specyficznej charakterystyce 
+(tj. subpopulacje), które nie skorzystają 
+ze stosowania ocenianej technologii? 
+nie 
+Inne uwagi [nie przedstawiono] 
+ 
+pembrolizumab  OT.422.1.10.2024 
+ 
+ 
+Opracowanie na potrzeby Rady Przejrzystości 13/22 
+4. Wskazanie dowodów naukowych 
+4.1. Wyszukiwanie dowodów naukowych 
+Wyszukiwanie dowodów naukowych, dotyczących ocenianej technologii medycznej, przeprowadzono  
+w dn. 11.03.2024 r. w bazach medycznych Medline (via PubMed), Embase (via Ovid) i Cochrane Library. 
+Poniżej przedstawiono kryteria włączenia badań do analizy: 
+Populacja: dorośli pacjenci z czerniakiem skóry lub błon śluzowych z przerzutami do węzłów chłonnych lub/i 
+zmianami in-transit (stopień zaawansowania: IIIB-D). 
+Interwencja: pembrolizumab w neoadjuwancie, 3 cykle w dawce 200mg co 3 tygodnie. 
+Komparator: nie ograniczano. 
+Punkty końcowe: dotyczące skuteczności i bezpieczeństwa stosowania interwencji w analizowanych 
+populacjach pacjentów. 
+Typ badań: RCT, serie przypadków, RWD. 
+Inne: publikacje w języku angielskim i polskim, pełne teksty publikacji, abstrakty konferencyjne. 
+4.2. Opis badań włączonych do analizy 
+Odnaleziono jedno badanie randomizowane fazy II – SWOG 1801, spełniające kryteria włączenia do przeglądu. 
+Nie odnaleziono badań rzeczywistej praktyki klinicznej. Odnaleziono dodatkowo 2 badania, w których stosowano 
+pembrolizumab w ramach leczenia neoadjuwantowego w innym dawkowaniu. 
+pembrolizumab  OT.422.1.10.2024 
+ 
+ 
+Opracowanie na potrzeby Rady Przejrzystości 14/22 
+4.3. Wyniki badań włączonych do przeglądu 
+Charakterystyka i opis wyników odnalezionych badań klinicznych 
+Badanie Metodyka Kryteria Selekcji Wyniki i wnioski 
+Patel 2023 
+SWOG1801 
+Źródło 
+finansowania: 
+National Cancer 
+Institute i  
+Merck Sharp 
+and Dohme 
+Typ badania: 
+Badanie randomizowane II fazy, 
+otwarte, wieloośrodkowe (90 ośrodków 
+z USA). Wykonano stratyfikację pod 
+względem stadium choroby (IIIB, IIIC, 
+IIID lub IV) i poziomu dehydrogenazy 
+mleczanowej. 
+Cel: 
+Porównanie skuteczności klinicznej 
+stosowania pembrolizumabu w terapii 
+neoadjuwantowej do skuteczności 
+klinicznej stosowania leczenia 
+adjuwantowego pembrolizumabem. 
+Interwencje: 
+NEOADJ: 3 dawki 200 mg 
+neoadjuwantowego pembrolizumabu, 
+zabieg chirurgiczny i 15 dawek 200 mg 
+adjuwantowego pembrolizumabu 
+(grupa neoadjuwantowo-
+adjuwantowa). Założono, że odstęp 
+między ostatnią dawką 
+neoadjuwantowego pembrolizumabu 
+a operacją nie będzie dłuższy niż 
+5 tygodni. 
+ADJ: operacja, a następnie 
+adjuwantowy pembrolizumab (200 mg 
+dożylnie co 3 tygodnie przez łącznie 18 
+dawek) przez ok.1 rok lub do nawrotu 
+choroby lub wystąpienia 
+niedopuszczalnych działań 
+toksycznych (grupa adjuwantowa). 
+Punkty końcowe: 
+Pierwszorzędowym punktem 
+końcowym było przeżycie wolne 
+od zdarzeń w populacji ITT. Zdarzenia 
+definiowano jako: 
+Populacja: 
+Dorośli pacjenci włączani do 
+badania między lutym 2019 r. 
+a majem 2022 r., z potwierdzonym 
+czerniakiem skóry i błon śluzowych, 
+akralnym, możliwym do oceny 
+w skali RECIST, resekcyjnym, 
+w stadium IIIB-IV (M1a, M1b, M1c, 
+niewielka liczba przerzutów w 1-2 
+miejscach). 
+• Do badania włączano 
+pacjentów z przerzutami do 
+licznych regionalnych węzłów 
+chłonnych; 
+• Pacjenci po wcześniejszym 
+leczeniu adjuwantowym 
+(innym niż immunoterapia) 
+lub radioterapii, byli włączani 
+do badania; 
+• Do badania nie włączano 
+pacjentów z nawrotami 
+w miejscu resekcji; 
+• Do głównych kryteriów 
+wykluczenia z badania 
+należały: wcześniejsza 
+immunoterapia w leczeniu 
+czerniaka, aktywna choroba 
+autoimmunologiczna u 
+pacjentów, którzy otrzymali 
+terapię systemową w ciągu 
+2 lat przed rozpoczęciem 
+badania, czerniak błony 
+naczyniowej oka oraz 
+przerzuty do mózgu 
+potwierdzone w wywiadzie; 
+• Pacjenci z grupy 
+neoadjuwantowo-
+adjuwantowej, którzy nie 
+zostali poddani resekcji z 
+Wyniki: 
+Do grupy neoadjuwantowo-adjuwantowej (NEOADJ) przydzielono 154 pacjentów, a do grupy 
+adjuwantowej (ADJ) 159 pacjentów. Spośród wszystkich pacjentów kwalifikujących się 
+do badania, 2 przydzielonych do otrzymywania zarówno  NEOADJ pembrolizumabu oraz 
+7 przydzielonych do otrzymywania samego ADJ pembrolizumabu nie otrzymało żadnej 
+z przypisanych opcji leczenia, z powodu wycofania zgody na udział w badaniu. Wśród chorych 
+było 9 pacjentów z czerniakiem akralnym (4 w grupie NEOADJ i 5 w grupie ADJ) oraz 
+4 pacjentów z czerniakiem błon śluzowych (jedynie w grupie NEOADJ). Wszyscy pacjenci 
+z czerniakiem błon śluzowych pozostali przy życiu podczas ostatniej obserwacji,  
+a 2 z 9 pacjentów z czerniakiem akralnym zmarło (2 pacjentów w grupie ADJ). 
+Skuteczność: 
+Mediana czasu trwania obserwacji wyniosła 14,7 miesiąca. Odnotowano 105 przypadków 
+wystąpienia zdarzeń (nawrót, progresja choroby lub zgon) (38 w grupie NEOADJ i 67 w grupie 
+stosującej ADJ). Przeżycie wolne od zdarzeń było dłuższe w grupie NEOADJ, niż w grupie ADJ 
+(p=0,004). EFS po 2 latach wyniósł 72% (95% CI: 64-80) w grupie NEOADJ, a w grupie ADJ 
+49% (95%CI: 41-59). W momencie odcięcia danych, stwierdzono 14 zgonów w grupie NEOADJ 
+oraz 22 zgony w grupie ADJ. 
+ 
+Rysunek 1. EFS - NEOADJ vs. ADJ 
+
+pembrolizumab  OT.422.1.10.2024 
+ 
+ 
+Opracowanie na potrzeby Rady Przejrzystości 15/22 
+• Progresję choroby lub 
+zdarzenia niepożądane 
+związane z toksycznością, 
+które wykluczały operację, 
+niemożność całkowitej 
+resekcji; 
+• Progresję choroby; 
+• Powikłania chirurgiczne; 
+• Zdarzenia niepożądane 
+związane z toksycznością, 
+które wykluczały 
+rozpoczęcie terapii 
+adjuwantowej w ciągu 84 
+dni po operacji; 
+• Nawrót czerniaka po 
+operacji lub 
+• Zgon z jakiejkolwiek 
+przyczyny.  
+W badaniu oceniano również profil 
+bezpieczeństwa. 
+powodu uzyskania pełnej 
+odpowiedzi radiologicznej - 
+nie zostali włączeni do 
+analizy. Prowadzono ich 
+obserwacje w celu wykrycia 
+nawrotu choroby; 
+• Zgodnie z protokołem, ocenę 
+bezpieczeństwa 
+przeprowadzono u 
+pacjentów, który otrzymali co 
+najmniej jedną dawkę 
+badanego leku. 
+Spośród wszystkich randomizowanych pacjentów, u 10 nadal kontynuowano leczenie 
+neoadjuwantowe pembrolizumabem w czasie niniejszej analizy. Spośród pozostałych 
+pacjentów, 127 ze 144 (88%) w grupie NEOADJ i 151 ze 159 (95%) w grupie ADJ przeszło 
+operację.  
+Do przyczyn niepoddania się operacji w grupie NEOADJ należały: wycofanie zgody pacjenta 
+na udział w badaniu (po randomizacji; 2 pacjentów), toksyczność (1 pacjent), progresja choroby 
+(12 pacjentów) i choroby współistniejące (1 pacjent).  
+Pacjent, u którego wystąpiła całkowita odpowiedź na leczenie odmówił operacji i po 31,5 
+miesiącach bez objawów choroby, kontynuowano u niego obserwację. U pacjenta, który nie 
+został poddany operacji z powodu wystąpienia objawów toksycznych (w grupie NEOADJ) nie 
+zaobserwowano nawrotu po 65 dniach obserwacji. W grupie leczonej ADJ, 1 pacjent nie został 
+poddany operacji z powodu problemów z planem leczenia (czas), a 7 wycofało zgodę. 
+W grupie NEOADJ, 14 ze 127 pacjentów (11%), którzy przeszli operację, nie otrzymało 
+leczenia adjuwantowego z powodu wystąpienia zdarzeń zdefiniowanych jako EFS. Jeden 
+pacjent odmówił leczenia adjuwantowego. Innymi powodami były: objawy toksyczne po terapii 
+neoadjuwantowej u 3 pacjentów (zapalenie jelita grubego, zapalenie płuc i polimialgia 
+reumatyczna u 1 pacjenta), progresja choroby potwierdzona w badaniach obrazowych  
+u 9 pacjentów, choroba resztkowa u 1 pacjenta, badania kliniczne zamknięte z powodu Covid-
+19 - 1 pacjent, obawy dotyczące ekspozycji na Covid-19 - 1 pacjent i choroba inna niż czerniak, 
+zidentyfikowana podczas operacji u 2 pacjentów.  
+W grupie leczonej ADJ, 21 ze 151 pacjentów (14%) nie otrzymało terapii adjuwantowej. Dwóch 
+pacjentów odmówiło leczenia adjuwantowego. Do innych powodów należały: progresja 
+choroby potwierdzona w badaniach obrazowych (16 pacjentów), choroba resztkowa 
+(2 pacjentów) i opóźnienia związane z radioterapią (1 pacjent). Zastosowanie adjuwantowej 
+radioterapii przed adjuwantowym pembrolizumabem było podobne w obu badanych grupach 
+(2 pacjentów w grupie NEOADJ i 1 pacjent w grupie ADJ). 
+W momencie odcięcia danych, u 9 pacjentów w grupie NEOADJ i 41 pacjentów w grupie ADJ, 
+odnotowano nawrót choroby w trakcie lub po zakończeniu adjuwantowej części badania 
+z pembrolizumabem.  W grupie NEOADJ, 50 pacjentów ukończyło wszystkie cykle terapii 
+adjuwantowej i u żadnego z nich nie odnotowano późniejszego nawrotu choroby. W grupie 
+ADJ, 38 pacjentów ukończyło wszystkie cykle leczenia adjuwantowego i u 4 z nich (11%) 
+wystąpił późniejszy nawrót choroby. 
+Na podstawie obrazowania w grupie NEOADJ stwierdzono, że po zakończeniu 
+neoadjuwantowego etapu terapii, wśród ocenianych pacjentów 9 ze 142 (6%) uzyskało 
+całkowitą odpowiedź na leczenie, a 58 (41%) częściową odpowiedź na leczenie. Wykazano 
+również, że 28 ze 132 pacjentów (21%) miało pełną odpowiedź patologiczną (brak komórek 
+nowotworowych w miejscu po usunięciu guza). 
+Bezpieczeństwo: 
+Spośród 152 pacjentów w grupie NEOADJ, którzy otrzymali co najmniej jedną dawkę 
+pembrolizumabu, dla których dostępne były dane dotyczące zdarzeń niepożądanych,  
+u 11 (7%) wystąpiło co najmniej jedno zdarzenie niepożądane stopnia 3. lub 4. (uznane przez 
+badaczy za związane ze stosowaniem pembrolizumabu). Wśród 127 pacjentów, którzy przeszli 
+operację po leczeniu neoadjuwantowym, dla których dostępne były dane dotyczące zdarzeń 
+niepożądanych, u 9 (7%) wystąpiło co najmniej jedno zdarzenie niepożądane stopnia 3. lub 
+4. (uznane przez badaczy za związane z zabiegiem chirurgicznym).  
+Wśród 141 pacjentów z grupy ADJ, którzy przeszli operację, dla których dostępne były dane 
+dotyczące zdarzeń niepożądanych, u 5 (4%) wystąpiło co najmniej jedno zdarzenie 
+niepożądane stopnia 3. (uznane przez badaczy za związane z operacją). Nie odnotowano 

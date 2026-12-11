@@ -1,0 +1,33 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8441-49-2024-zlc",
+ "pola": {
+  "produkt": "Przygotowanie materiałów analitycznych, zgodnych z wytycznymi HTA, dotyczących zastosowania paliwizumabu we wskazaniach pozarejestracyjnych: „Profilaktyka zakażeń wirusem RS u dzieci: poniżej 2 roku życia z rozpoznaniem rdzeniowego zaniku mięśni SMA, poniżej 1 roku życia z rozpoznaniem mukowiscydozy CF, poniżej 2 roku życia z rozpoznaniem encefalopatii padaczkowych i rozwojowych uwarunkowanych genetycznie (w tym zespół Dravet)”, w ramach programu lekowego. B.40. „Profilaktyka zakażeń wirusem RS (ICD-10: P07.2, P07.3, P27.1, P07.0, P07.1, Q20-Q24, G12.0, G12.1, G40.4, E84.0)”",
+  "wskazanie": "Profilaktyka zakażeń wirusem RS u dzieci: poniżej 2 roku życia z rozpoznaniem rdzeniowego zaniku mięśni SMA, poniżej 1 roku życia z rozpoznaniem mukowiscydozy CF, poniżej 2 roku życia z rozpoznaniem encefalopatii padaczkowych i",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4506.3.20243..WM; 29.01.2024",
+  "dotyczy": "przygotowania materiałów analitycznych"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "OT.422.1.7.2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/049/RPT/OT.422.1.7.2024%20B.40%20RSV%20paliwizumab%20raport%20off-label%20BIP_REOPR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "ad473ec8c0ec8899251068d2abc627307265f0d3eb7eacd8e06e79707f7b90ee",
+   "rozmiar": 837475,
+   "tekst": "teksty/aotmit/2024/049/RPT_ad473ec8c0.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/049_RPT_ad473ec8_OT.422.1.7.2024_20B.40_20RSV_20paliwizumab_20raport_20off-label_20BIP_REOPR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-03-29 00:32:54",
+ "poprawiono": "2024-08-27 13:23:58",
+ "data_wplyniecia": "2024-01-29",
+ "nr": "49/2024",
+ "lp": 49,
+ "rok": 2024,
+ "produkt_lista": "Przygotowanie materiałów analitycznych, zgodnych z wytycznymi HTA, dotyczących zastosowania paliwizumabu we wskazaniach pozarejestracyjnych: „Profilaktyka zakażeń wirusem RS u dzieci: poniżej 2 roku życia z rozpoznaniem rdzeniowego zaniku mięśni SMA, poniżej 1 roku życia z rozpoznaniem mukowiscydozy CF, poniżej 2 roku życia z rozpoznaniem encefalopatii padaczkowych i rozwojowych uwarunkowanych genetycznie (w tym zespół Dravet)”, w ramach programu lekowego. B.40. „Profilaktyka zakażeń wirusem RS (ICD-10: P07.2, P07.3, P27.1, P07.0, P07.1, Q20-Q24, G12.0, G12.1, G40.4, E84.0)”",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

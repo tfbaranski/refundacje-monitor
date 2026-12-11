@@ -1,0 +1,286 @@
+
+Livtencity (maribawir) w leczeniu zakażenia wirusem cytomegalii u pacjentów po przeszczepieniu narządu litego lub krwiotwórczych komórek macierzystych 
+ HTA Consulting 2024 (www.hta.pl) Strona 2 
+HTA Consulting 
+ul. Starowiślna 17/3 
+31-038 Kraków 
+Tel.: +48 (0) 12 421-88-32 
+www.hta.pl 
+ 
+ 
+Projekt zakończono:  27.10.2023 
+Analiza została zaktualizowana do zapisów uzgodnionych przez Zamawiającego z MZ w finalnym 
+projekcie programu lekowego. Aktualizację zakończono dnia 28 maja 2024 roku. 
+W dniu 2 sierpnia 2024 roku analiza została uzupełniona zgodnie z pismem 
+nr OT.423.1.40.2024.11.DR dotyczącym minimalnych wymagań, jakie muszą spełniać analizy 
+dołączone do wniosku refundacyjnego. 
+ 
+Kierownik projektu:   
+Autorzy: 
+  problem zdrowotny, definiowanie problemu decyzyjnego 
+  opis wytycznych praktyki klinicznej, charakterystyka interwencji 
+i komparatorów 
+  problem zdrowotny, opis wytycznych praktyki klinicznej, finansowanie 
+poszczególnych opcji terapeutycznych, rekomendacje finansowe, 
+charakterystyka interwencji i komparatorów 
+  koordynowanie i nadzorowanie prac, problem zdrowotny 
+ 
+Nazwiska ekspertów biorących udział w opracowaniu analizy do wiadomości AOTM i ewentualnych 
+innych zainteresowanych urzędów dostępne u wykonawcy. Konflikt interesów ekspertów 
+zewnętrznych nieznany. 
+ 
+Zgodnie z procedurami firmy HTA Consulting analizę poddano wewnętrznej kontroli jakości 
+w następujących obszarach: 
+ 
+Kontrola merytoryczna:   
+ 
+Powielanie tego dokumentu w całości, w częściach, jak również wykorzystywanie całości tekstu lub 
+jego fragmentów wymaga zgody właściciela praw majątkowych oraz podania źródła. 
+ 
+Analiza została sfinansowana i przeprowadzona na zlecenie: 
+Takeda Pharma sp. z o.o. 
+ul. Prosta 68 
+00-838 Warszawa 
+ 
+Zamawiającego reprezentowała: 
+  
+Livtencity (maribawir) w leczeniu zakażenia wirusem cytomegalii u pacjentów po przeszczepieniu narządu litego lub krwiotwórczych komórek macierzystych 
+ HTA Consulting 2024 (www.hta.pl) Strona 3 
+Spis treści 
+1. HISTORIA WNIOSKU ......................................................................................................... 7 
+2. WSTĘP ............................................................................................................................. 8 
+2.1. Cel analizy problemu decyzyjnego ........................................................................................................ 8 
+2.2. Uzasadnienie celu analizy ..................................................................................................................... 8 
+3. PROBLEM ZDROWOTNY ................................................................................................... 9 
+3.1. Definicja i klasyfikacja ............................................................................................................................ 9 
+3.2. Etiologia i patogeneza ........................................................................................................................... 9 
+3.3. Czynniki ryzyka .....................................................................................................................................10 
+3.4. Obraz kliniczny, powikłania i rokowanie ...............................................................................................12 
+3.5. Rozpoznanie.........................................................................................................................................14 
+3.6. Leczenie i monitorowanie .....................................................................................................................16 
+3.7. Epidemiologia .......................................................................................................................................20 
+4. WYTYCZNE PRAKTYKI KLINICZNEJ................................................................................ 23 
+4.1. Populacja pacjentów po SOT ...............................................................................................................24 
+4.1.1. Definicja choroby CMV niereagującej lub opornej na leczenie ................................................ 24 
+4.1.2. Leczenie .................................................................................................................................. 26 
+4.2. Populacja pacjentów po HSCT .............................................................................................................34 
+4.2.1. Definicja choroby CMV niereagującej lub opornej na leczenie ................................................ 34 
+4.2.2. Leczenie .................................................................................................................................. 35 
+5. FINANSOWANIE POSZCZEGÓLNYCH OPCJI TERAPEUTYCZNYCH .................................. 41 
+5.1. Status refundacyjny w Polsce ...............................................................................................................41 
+5.2. Rekomendacje finansowe ....................................................................................................................43 
+6. DEFINIOWANIE PROBLEMU DECYZYJNEGO ................................................................... 45 
+6.1. Populacja ..............................................................................................................................................45 
+6.2. Interwencja ...........................................................................................................................................45 
+6.3. Komparatory .........................................................................................................................................45 
+6.4. Punkty końcowe ...................................................................................................................................46 
+6.5. Metodyka ..............................................................................................................................................47 
+7. CHARAKTERYSTYKA INTERWENCJI I KOMPARATORÓW ............................................... 48 
+7.1. Maribawir ..............................................................................................................................................48 
+7.2. Gancyklowir ..........................................................................................................................................50 
+7.3. Walgancyklowir .....................................................................................................................................53 
+Livtencity (maribawir) w leczeniu zakażenia wirusem cytomegalii u pacjentów po przeszczepieniu narządu litego lub krwiotwórczych komórek macierzystych 
+ HTA Consulting 2024 (www.hta.pl) Strona 4 
+7.4. Foskarnet..............................................................................................................................................56 
+7.5. Cydofowir..............................................................................................................................................58 
+8. BIBLIOGRAFIA ............................................................................................................... 61 
+9. SPIS TABEL I RYSUNKÓW .............................................................................................. 65 
+ANEKS A. LEKI FINANSOWANE W TERAPII ZAKAŻENIA CMV ...................................... 66 
+Livtencity (maribawir) w leczeniu zakażenia wirusem cytomegalii u pacjentów po przeszczepieniu narządu litego lub krwiotwórczych komórek macierzystych 
+ HTA Consulting 2024 (www.hta.pl) Strona 5 
+Indeks skrótów 
+AE Zdarzenia niepożądane 
+(Adverse Events) 
+AIFA Włoska agencja HTA 
+(L'Agenzia Italiana del Farmaco) 
+Allo-HSCT Allogeniczne przeszczepienie krwiotwórczych komórek macierzystych 
+(Allogeneic Hematopoietic Stem Cell Transplantation) 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+BID Dwa razy dziennie 
+(łac. Bis in die) 
+CADTH Kanadyjska agencja HTA 
+(Canadian Agency for Drugs and Technologies in Health) 
+ChPL Charakterystyka produktu leczniczego 
+CI Przedział ufności 
+(Confidence Interval) 
+CMV Wirus cytomegalii 
+(Cytomegalovirus) 
+D Dawca 
+(Donor) 
+DNA Kwas deoksyrybonukleinowy 
+(Deoxyribonucleic acid) 
+GvHD Choroba przeszczep przeciwko gospodarzowi 
+(Graft-versus-Host Disease) 
+HAS Francuska agencja HTA 
+(Haute Autorité de Santé) 
+HSCT Przeszczepienie krwiotwórczych komórek macierzystych 
+(Hematopoietic Stem Cell Transplantation) 
+HTA Ocena technologii medycznych 
+(Health Technology Assessment) 
+IAT Terapia zaordynowana pacjentowi (gancyklowir / walgancyklowir / foskarnet / cydofowir) 
+(Investigator-assigned therapy) 
+Livtencity (maribawir) w leczeniu zakażenia wirusem cytomegalii u pacjentów po przeszczepieniu narządu litego lub krwiotwórczych komórek macierzystych 
+ HTA Consulting 2024 (www.hta.pl) Strona 6 
+INESSS Kanadyjska agencja HTA 
+(l’Institut national d’excellence en santé et en services sociaux) 
+IQWiG Niemiecka agencja HTA 
+(Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen) 
+ITT Analiza zgodna z intencją leczenia 
+(Intention to Treat Analysis) 
+IV Podanie leku drogą dożylną 
+(łac. intravenosa) 
+MBV Maribawir 
+NICE Agencja Oceny Technologii Medycznych w Anglii i Walii 
+(National Institute for Clinical Excellence) 
+NZA Holenderska agencja HTA 
+(De Nederlandse Zorgautoriteit) 
+PBAC Australijska agencja HTA 
+(Pharmaceutical Benefits Advisory Committee) 
+PCR Reakcja łańcuchowa polimerazy 
+(Polymerase Chain Reaction)  
+p.o. Podanie leku drogą doustną 
+(per os) 
+R Biorca 
+(Recipient) 
+RCT Badanie kliniczne z randomizacją 
+(Randomised controlled trial) 
+SAE Ciężkie zdarzenia niepożądane 
+(Serious Adverse Events) 
+SMC Szkocka agencja HTA 
+(Scottish Medicine Consortium) 
+SOT Przeszczepienie narządu litego 
+(Solid Organ Transplantation)  
+TLV Szwedzka agencja HTA 
+(Tandvårds- och läkemedelsförmånsverket) 
+ 
+Livtencity (maribawir) w leczeniu zakażenia wirusem cytomegalii u pacjentów po przeszczepieniu narządu litego lub krwiotwórczych komórek macierzystych 
+ HTA Consulting 2024 (www.hta.pl) Strona 7 
+1. Historia wniosku 
+Złożone pierwotnie wersje analiz (wersja 1.0) przygotowano w październiku 2023 roku. Odpowiadały 
+one treściom programu lekowego ustalonym z klinicystami w czerwcu 2023 roku. Ostateczna wersja 
+programu lekowego zaakceptowana została przez wszystkie strony, w tym Ministerstwo Zdrowia, 
+w maju 2024 roku (Znak pisma PLR.4500.2177.2023.20.DGO z dnia 21.05.2024 r.). Zmiana treści 
+programu lekowego wiązała się z koniecznością aktualizacji analiz do wersji 2.0 w zakresie kosztów 
+diagnostyki i monitorowania, czasu trwania terapii oraz postępowania w przypadku nawrotu choroby. 
+Livtencity (maribawir) w leczeniu zakażenia wirusem cytomegalii u pacjentów po przeszczepieniu narządu litego lub krwiotwórczych komórek macierzystych 
+ HTA Consulting 2024 (www.hta.pl) Strona 8 
+2. Wstęp 
+2.1. Cel analizy problemu decyzyjnego 
+Celem analizy problemu decyzyjnego jest zaplanowanie procesu przygotowania analiz oceny 
+technologii medycznych, które będą częścią wniosku o finansowanie leku sierocego, którego 
+substancją czynną jest maribawir (produkt leczniczy Livtencity®) stosowanego w leczeniu zakażenia 
+wirusem cytomegalii (CMV) i (lub) choroby niereagującej (z opornością lub bez) na jedną lub więcej 
+terapii, w tym na gancyklowir, walgancyklowir, cydofowir lub foskarnet u dorosłych pacjentów, którzy 
+przeszli przeszczepienie krwiotwórczych komórek macierzystych (HSCT) lub przeszczepienie narządu 
+litego (SOT). 
+W ramach analizy problemu decyzyjnego uwzględniono następujące aspekty: 
+1. Opis problemu zdrowotnego;  
+2. Przedstawienie aktualnych standardów postępowania we wskazaniu (practice guidelines); 
+3. Prezentację opcji terapeutycznych dostępnych w Polsce; 
+4. Przedstawienie aktualnego statusu refundacyjnego maribawiru (MBV) w Polsce; 
+5. Analizę rekomendacji dotyczących finansowania MBV wydanych przez agencje HTA; 
+6. Wybór opcji terapeutycznych, z którymi należy porównać MBV w analizach oceny technologii 
+medycznych wraz z uzasadnieniem; 
+7. Proponowany zakres oraz metodykę analiz oceny technologii medycznych wymaganych do 
+wnioskowania o finansowanie MBV ze środków publicznych. 
+2.2. Uzasadnienie celu analizy 
+W populacji pacjentów po przeszczepieniu narządu lub szpiku, u których rozwinęło się zakażenie 
+CMV i którzy nie reagują na standardową terapię (wal)gancyklowirem, cydofowirem lub foskarnetem, 
+dostępne opcje terapeutyczne są znacząco ograniczone. Co więcej, działania niepożądane związane 
+z tymi lekami dodatkowo komplikują ich kliniczne zastosowanie. 
+Istnieje zatem potrzeba wdrożenia terapii charakteryzującej się skutecznością w mechanizmie 
+pozwalającym na ominięcie oporności – związanej z mutacją genu UL54, kodującego wirusową 
+polimerazę DNA, przeciwko której, skierowane są wszystkie aktualnie stosowane leki ukierunkowane 
+na eliminację wiremii CMV. Istotne jest również poszerzenie arsenału terapeutycznego o leki 
+o zoptymalizowanym profilu bezpieczeństwa. MBV stanowi zatem odpowiedź na te niezaspokojone 
+potrzeby medyczne. 
+Livtencity (maribawir) w leczeniu zakażenia wirusem cytomegalii u pacjentów po przeszczepieniu narządu litego lub krwiotwórczych komórek macierzystych 
+ HTA Consulting 2024 (www.hta.pl) Strona 9 
+3. Problem zdrowotny 
+3.1. Definicja i klasyfikacja 
+Zakażenia wirusowe stanowią częste powikłanie u pacjentów po przeszczepach, co jest 
+konsekwencją immunosupresji. Jednym z czynników infekcyjnych, na które szczególnie narażeni są 
+pacjenci po transplantacji, jest wirus cytomegalii (CMV).  
+Zakażenie CMV może manifestować się jako bezobjawowa wiremia, która zwykle poprzedza rozwój 
+postaci narządowej choroby [1]. Dlatego zakażenie CMV jest definiowane jako obecność replikacji 
+DNA wirusa, niezależnie od objawów klinicznych. Choroba CMV odnosi się do sytuacji, gdy 
+stwierdzona replikacja DNA wirusa CMV jest powiązana z objawami klinicznymi, takimi jak apatia, 
+gorączka, leukopenia i/lub trombocytopenia, lub z zajęciem narządów [2]. Zgodnie z klasyfikacją ICD-
+10, choroba wywołana przez CMV opisana jest kodem B25 [3]. 
+Zwiększenie poziomu DNA CMV lub antygenów >1 log10 we krwi (lub niepowodzenie w osiągnięciu 
+zmniejszenia ilości DNA wirusowego) pomiędzy szczytową wartością wiremii w 1. tygodniu leczenia, 
+a szczytową wiremią po upływie ≥2 tygodni leczenia przeciwwirusowego w odpowiednich dawkach, 
+niezależnie od identyfikacji mutacji w genomie wirusa, definiowane jest jako zakażenie CMV 
+nieodpowiadające na leczenie przeciwwirusowe (ang. refractory). Węższy zakres obejmuje pojęcie 
+– zakażenie CMV oporne na leczenie przeciwwirusowe (ang. resistant), które dotyczy pacjentów 
+z potwierdzoną mutacją w genomie wirusa [4]. 
+3.2. Etiologia i patogeneza 
+CMV to dwuniciowy wirus DNA należący do rodziny Herpesviridae. Rezerwuarem wirusa jest człowiek 
+– do przeniesienia wirusa dochodzi poprzez kontakt bezpośredni z osobą zakażoną lub jej 
+wydzielinami (mlekiem, śliną, moczem), drogą płciową, po przetoczeniu zakażonej krwi lub 
+przeszczepieniu zakażonych narządów [5].  
+Na cykl życiowy CMV, podobnie jak u wszystkich wirusów z rodziny Herpesviridae, składa się faza 
+lityczna, w której dochodzi do namnożenia i produkcji nowych cząsteczek wirusa oraz faza latentna, 
+w której wirus utrzymuje się w komórce w formie utajonej. CMV posiada długi cykl replikacyjny, 
+wynoszący około 96 dni, na który składają się następujące etapy: 
+ przyłączenie wirusa do komórki gospodarza; 
+ penetracja – następuje fuzja z błoną komórkową i uwolnienie wirusa z powłoki; 
+Livtencity (maribawir) w leczeniu zakażenia wirusem cytomegalii u pacjentów po przeszczepieniu narządu litego lub krwiotwórczych komórek macierzystych 
+ HTA Consulting 2024 (www.hta.pl) Strona 10 
+ migracja nukleokapsydu do jądra komórkowego; 
+ replikacja wirusowego DNA;  
+ dojrzewanie i enkapsydacja; 
+ uwolnienie kapsydów w procesie egzocytozy; 
+ zainfekowanie innych komórek [6]. 
+W fazie latentnej, genom wirusa utrzymuje się w formie kolistej w makrofagach, w subpopulacji CD8 
+limfocytów T oraz w komórkach gruczołów wydzielania wewnętrznego. Będąc w fazie latentnej wirus 
+posiada możliwość okresowej reaktywacji. Za reaktywację zakażenia odpowiada m.in. czynnik 
+martwicy nowotworów (TNF) wyzwalany np. w odpowiedzi na alloantygeny przeszczepu (tj. antygeny 
+obecne na powierzchni komórek dawcy przeszczepu, które są rozpoznawane jako obce przez układ 
+odpornościowy biorcy). TNF uruchamia mechanizmy prowadzące do rozpoczęcia replikacji CMV. 
+W normalnych warunkach, odpowiedź immunologiczna organizmu skutecznie eliminuje zakażenie, 
+głównie dzięki limfocytom T CD4+ i CD8+. Limfocyty T CD4+ stymulują produkcję czynników 
+hamujących rozwój wirusa, podczas gdy limfocyty T CD8+ atakują bezpośrednio zakażone komórki. 
+Jednak u pacjentów poddanych immunosupresji, naturalna odpowiedź organizmu jest hamowana, co 
+sprzyja namnażaniu się wirusa i rozwojowi choroby CMV [7, 8].  
+W przypadku transplantacji, istnieją różne scenariusze związane z zakażeniem CMV: 
+ Pierwotna infekcja CMV: Gdy seronegatywny biorca (czyli osoba, która wcześniej nie miała 
+kontaktu z wirusem CMV i nie posiada przeciwciał przeciwko niemu) otrzymuje narząd od 
+seropozytywnego dawcy (osoby, która miała kontakt z wirusem i posiada przeciwciała). Może też 
+dojść do pierwotnej infekcji, jeśli biorca zostanie zakażony wirusem CMV po transplantacji z innego 
+źródła niż przeszczep. 
+ Reaktywacja CMV: Gdy seropozytywny biorca (osoba, która wcześniej miała kontakt z wirusem 
+CMV) doświadcza reaktywacji latentnego wirusa w jego organizmie, co może być spowodowane 
+immunosupresją po transplantacji. 
+ Superinfekcja (nadkażenie) CMV: Gdy seropozytywny biorca zostaje zakażony innym szczepem 
+CMV, który może pochodzić od dawcy lub z innego źródła [7, 8]. 
+3.3. Czynniki ryzyka 
+Wśród pacjentów po SOT, ryzyko reaktywacji CMV wzrasta, gdy seronegatywny biorca przyjmuje 
+narząd od seropozytywnego dawcy. Odwrotnie z kolei, po HSCT – podwyższone ryzyko reaktywacji 
+CMV występuje, gdy seropozytywny biorca otrzymuje przeszczep od seronegatywnego dawcy [1]. 
+Oprócz stanu serologicznego biorcy (R) i dawcy (D), do czynników ryzyka zakażenia CMV 
+u pacjentów po przeszczepie należą: 
+ ładunek wirusa i wirulencja; 
+
+Livtencity (maribawir) w leczeniu zakażenia wirusem cytomegalii u pacjentów po przeszczepieniu narządu litego lub krwiotwórczych komórek macierzystych 
+ HTA Consulting 2024 (www.hta.pl) Strona 12 
+ Stan immunosupresji: Głęboka immunosupresja, zwłaszcza u pacjentów po przeszczepieniu, może 
+utrudniać skuteczne zwalczanie wirusa przez układ odpornościowy, co z kolei może prowadzić do 
+rozwijania się oporności [11–14]. 
+3.4. Obraz kliniczny, powikłania i rokowanie 
+Patogenność CMV uwarunkowana jest odpowiedzią immunologiczną osoby zakażonej. U większości 
+osób z prawidłowo funkcjonującym układem odpornościowym zakażenie ma przebieg bezobjawowy 
+lub z łagodnymi objawami grypopodobnymi – tzw. zespół mononukleozopodobny. U osób z obniżoną 
+odpornością lub poddawanych leczeniu immunosupresyjnemu – jak w przypadku pacjentów po 
+przeszczepieniu – zakażenie CMV może prowadzić do zespołu CMV (postać wiremiczna) i zmian 
+narządowych nazywanych chorobą CMV (Rysunek 1) [7].  
+Rysunek 1.   
+Zakażenie CMV – etapy oraz efekty kliniczne [10] 
+ 
+ 
+U pacjentów niepoddanych profilaktyce przeciwwirusowej objawy kliniczne zakażenia pojawiają się 
+zwykle pomiędzy 2. a 4. miesiącem od przeszczepienia. Mogą mieć różne nasilenie – od łagodnych 
+do bardzo ciężkich, zakończonych zgonem włączenie. W przypadku postaci wiremicznej – zespołu 
+CMV – do najczęstszych objawów należą: gorączka, bóle mięśniowo-stawowe, osłabienie, leukopenia 
+i trombocytopenia. W postaci inwazyjnej, narządowej, dochodzi do stanów zapalnych różnych układów 
+i narządów, w tym: 

@@ -1,0 +1,111 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8733-189-2024-zlc",
+ "pola": {
+  "produkt": "Skyclarys, Omaveloxolonum, Kapsułki twarde, 50 mg, 90 kaps., GTIN: 00373179500443",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2248.2024.16.JWI; 22.10.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "7.02.2025r. BIP – 189/2024 analiza OT.423.1.65.2024 Prof. Jarosław Sławek Zakład Pielęgniarstwa Neurologiczno-Psychiatrycznego Gdańskiego Uniwersytetu Medycznego Rozdział 4.1.4, str. 38 oraz Rozdział 3.1.2.2, Wnioskowane wskazanie, Tabela 4, strona 11 W uwadze odniesiono się do prośby MZ dot. wskaźników służących do oceny efektywności terapii podczas jej monitorowania. Podkreślono, że skala mFARS powinna być stosowana jako element oceny, ponieważ jedynie przy jej użyciu oceniano skuteczność w badaniu MOXIe. Dodatkowo, podkreślono, że nie należy określać wyjściowego wyniku mFARS w kryteriach włączenia do programu, ale zasadne jest pytanie o górną granicę, choć nie ma danych klinicznych czy chorzy leżący mogą skorzystać z tego leczenia. Dodatkowo, wskazano, że zmiana o 3 punkty rocznie byłaby lepszym (twardszym) punktem końcowym jako kryterium wyłączenia z programu. Podkreślono, że definicja braku skuteczności jako znacznej progresji choroby zdefiniowanej przez Zespół Koordynacyjny ds. Leczenia chorych na ataksję Friedreicha wydaje się zasadne. Komentarz nie wpływa na wnioskowanie z AWA. Rozdział 10. Strona 80 Kluczowe informacje i wnioski Ekspert w komentarzu wskazał, że w przypadku choroby rzadkiej dotyczącej ludzi młodych trudno jest odnosić się do opłacalności terapii. Zwrócił również uwagę, że punkty końcowe oceniane w badaniu MoXIE uzasadniają podjęcie terapii w celu spowolnienia przebiegu/postępu choroby. Komentarz nie wpływa na wnioskowanie z AWA. Agnieszka Głowacka Biogen Poland Sp. z o.o., przedstawiciel wnioskodawcy Tabela 9, str. 21 Uwaga dotyczy oczekiwanego przeżycia pacjentów z ataksją Friedreicha leczonych lekiem Skyclarys. Powołując się na modelowane wyniki dot. prognozowanego przeżycia wskazano, że pacjenci po zastosowaniu omaweloksolonu będą w stanie przeżyć dodatkowo 3,8 lat życia w pełnym zdrowiu w porównaniu z chorymi nieleczonymi omaweloksolonem. Uwaga nie wpływa na wnioskowanie z AWA. Tabela 19, str. 41 Komentarz dotyczy wyników badania MOXIE uzyskanych w subpopulacjach. Zwrócono uwagę, że ze względu na rzadki charakter choroby i niewielką populację badaną analizy subpopulacji są obarczone niepewnością, a uzyskane szerokie przedziały ufności powodują, że trudno jest uzyskać formalną istotność statystyczną wyników. Uwaga nie wpływa na wnioskowanie z AWA. Rozdział 5, str. 52 W komentarzu odniesiono się do zasadności wykorzystania analizy wielokryterialnej (ang. multiple-criteria decision analysis, MCDA) do kompleksowej oceny wartości leku w chorobach rzadkich. Zwrócono uwagę na złożoność oceny w Czechach polegającej na uwzględnieniu szczegółowych kryteriów (m.in.: skuteczność, opłacalność, jakość życia i wpływ społeczny, potrzeba opieki osób trzecich czy koszty pośrednie) oraz fakt, że lek Skyclarys spełnia kryterium rekomendujące priorytetowe traktowanie leków z wiarygodnymi dowodami najlepiej zmierzonymi w badaniach klinicznych. Zwrócono również uwagę na trudności z funkcjonowaniem pacjentów z FA i objawy choroby. Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 189/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/189/AW/189_AW_OT.423.1.65.2024_Skyclarys_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "8a7433378a6da2e93285f8fcf936c9ecf61f58b19de6eba07a9b9d047d4e1207",
+   "rozmiar": 16167114,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/189_AW_8a743337_189_AW_OT.423.1.65.2024_Skyclarys_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 189/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/189/AW/189_AW_OT.423.1.65.2024_Skyclarys_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "2e57c54e6ba59725b5326c81b091d2b2315048584f0bd9b7c2be36228c9d74e4",
+   "rozmiar": 18821231,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/189_AW_2e57c54e_189_AW_OT.423.1.65.2024_Skyclarys_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 189/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/189/AW/189_AW_OT.423.1.65.2024_Skyclarys_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "71cf6768c853afdd55db1b259b2438219724a47b8cadb462b1115e506a03069c",
+   "rozmiar": 12350151,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/189_AW_71cf6768_189_AW_OT.423.1.65.2024_Skyclarys_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 189/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/189/AW/189_AW_OT.423.1.65.2024_Skyclarys_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "d6e530e1e9fc0e0ea0dbded12de4bbaa0c69b3950dcf983e513ae7b4b732238b",
+   "rozmiar": 8379994,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/189_AW_d6e530e1_189_AW_OT.423.1.65.2024_Skyclarys_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 189/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/189/AW/189_AW_OT.423.1.65.2024_Skyclarys_ODP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "46db5c90174c03abe4886825821195e8cd2b6f68be44fb486c5a079c8d16f68f",
+   "rozmiar": 5753916,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/189_AW_46db5c90_189_AW_OT.423.1.65.2024_Skyclarys_ODP.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 189/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/189/AWA/2024%2001%2031%20OT%20AWA%20Skyclarys%20raport%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "91c93b18e9c33b23fb6b9f290e377730847a771638a1b3a724db4c9cea6f580c",
+   "rozmiar": 1479227,
+   "tekst": "teksty/aotmit/2024/189/AWA_91c93b18e9.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/189_AWA_91c93b18_2024_2001_2031_20OT_20AWA_20Skyclarys_20raport_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 189/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/189/UW/189_UW_FORM_OT.423.1.65.2024_Skyclarys.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "f4cea900c7604ba297ada4396862e0f4609ca6db118b64ac37c0681d383ed57b",
+   "rozmiar": 57112,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/189_UW_f4cea900_189_UW_FORM_OT.423.1.65.2024_Skyclarys.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 19/2025 do zlecenia 189/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/189/SRP/U_41_20250210_s_19_Skyclarys_w%20ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "3922a3fcb966c8f37cede84ac3a602d7e088c14d2e59aa619758f836763f1253",
+   "rozmiar": 460651,
+   "tekst": "teksty/aotmit/2024/189/SRP_3922a3fcb9.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/189_SRP_3922a3fc_U_41_20250210_s_19_Skyclarys_w_20ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 19/2025 do zlecenia 189/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/189/REK/2025%2002%2014%20BP%20RP%2019_2025%20Skyclarys%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "f6f86c65812574821e4d43c56874c4d1b7049eda02ebbfdd60d150eaa9d962de",
+   "rozmiar": 403294,
+   "tekst": "teksty/aotmit/2024/189/REK_f6f86c6581.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/189_REK_f6f86c65_2025_2002_2014_20BP_20RP_2019_2025_20Skyclarys_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Prof. Jarosław Sławek Zakład Pielęgniarstwa Neurologiczno-Psychiatrycznego Gdańskiego Uniwersytetu Medycznego",
+  "Agnieszka Głowacka Biogen Poland Sp. z o.o., przedstawiciel wnioskodawcy"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego: Skyclarys (omaweloksolon) w ramach programu lekowego: „Leczenie chorych na ataksję Friedreicha (ICD-10: G11.1)”",
+ "awa_nr": "BIP – 189/2024 analiza OT.423.1.65.2024",
+ "utworzono": "2024-10-28 14:14:30",
+ "poprawiono": "2025-02-24 12:25:44",
+ "data_wplyniecia": "2024-10-22",
+ "nr": "189/2024",
+ "lp": 189,
+ "rok": 2024,
+ "produkt_lista": "Skyclarys, Omaveloxolonum, Kapsułki twarde, 50 mg, 90 kaps., GTIN: 00373179500443",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

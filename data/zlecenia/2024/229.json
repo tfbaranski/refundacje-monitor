@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8815-229-2024-zlc",
+ "pola": {
+  "produkt": "Zbadanie zasadności wydawania zgód na refundację produktu leczniczego Chenodeoxycholic Acid Leadiant (kwas chenodeoksycholowy), kapsułki twarde, 250 mg, we wskazaniu: żółtakowatość mózgowo-ścięgnista (ang. cerebrotendinous xanthomatosis, dalej jako „CTX”)",
+  "wskazanie": "żółtakowatość mózgowo-ścięgnista (ang. cerebrotendinous xanthomatosis, dalej jako „CTX”)",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.394.2024.5.KSz; 28.11.2024",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/229/RPT/2024%2012%2009_WS.4211.12.2024_CDCA_CTX%20_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "00fab3e3fcef7ab960f4ad6f99764326706023f44ec4cc3df2bc75fdac39adb1",
+   "rozmiar": 796303,
+   "tekst": "teksty/aotmit/2024/229/RPT_00fab3e3fc.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/229_RPT_00fab3e3_2024_2012_2009_WS.4211.12.2024_CDCA_CTX_20_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 144/2024 do zlecenia 229/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/229/SRP/U_344_20241209_s_144_Chenodeoxycholic%20Acid%20Leadiant_import_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "0d2a98b461c106ead277a4a68e14e1f30d7484dc104b73ea44ff21babb63dd1a",
+   "rozmiar": 280833,
+   "tekst": "teksty/aotmit/2024/229/SRP_0d2a98b461.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/229_SRP_0d2a98b4_U_344_20241209_s_144_Chenodeoxycholic_20Acid_20Leadiant_import_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 149/2024 do zlecenia 229/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/229/REK/2024%2012%2010%20BP%20Rekomendacja%20nr%20149%202024%20CDCA_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "35d45a80abdb587ef771e86847cb479092f7cf9fff5ec42180b3f89e5086a6c2",
+   "rozmiar": 417720,
+   "tekst": "teksty/aotmit/2024/229/REK_35d45a80ab.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/229_REK_35d45a80_2024_2012_2010_20BP_20Rekomendacja_20nr_20149_202024_20CDCA_BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-12-12 10:32:03",
+ "poprawiono": "2025-02-27 16:52:07",
+ "data_wplyniecia": "2024-11-28",
+ "nr": "229/2024",
+ "lp": 229,
+ "rok": 2024,
+ "produkt_lista": "Zbadanie zasadności wydawania zgód na refundację produktu leczniczego Chenodeoxycholic Acid Leadiant (kwas chenodeoksycholowy), kapsułki twarde, 250 mg, we wskazaniu: żółtakowatość mózgowo-ścięgnista (ang. cerebrotendinous xanthomatosis, dalej jako „CTX”)",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

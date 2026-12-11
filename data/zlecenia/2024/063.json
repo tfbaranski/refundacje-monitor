@@ -1,0 +1,154 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8472-63-2024-zlc",
+ "pola": {
+  "produkt": "Vesoxx, Oxybutynini hydrochloridum, Roztwór do podawania do pęcherza moczowego, 1 mg/ml, 100, amp.-strzyk. 10 ml, GTIN: 05909991398705 we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1195.2023.24.ELA; 27.03.2024",
+  "termin_uwag": "14.06.2024r. przygotowania analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji OT.423.1.25.2024 Łukasz Herman Uwaga ogólna do całości dokumentu Wnioskodawca podkreśla, iż przedmiotowy wniosek dotyczy leczenia neurogennej nadreaktywności mięśnia wypieracza, stanowiącej oddzielną jednostkę chorobową względem wskazań pęcherz neurogenny oraz nadreaktywność pęcherza (wskazania szersze niż wnioskowane wskazanie). Uwaga nie wpływa na wnioskowanie z AWA. Uwaga dotyczy wskazanego w AWA dodatkowego komparatora – nadpęcherzowego odprowadzania moczu. Wnioskodawca wskazuje m.in., iż nadpęcherzowe odprowadzenie moczu stanowi wyłącznie metodę odprowadzania moczu z pęcherza moczowego, a nie metodę aktywnego leczenia, zatem nie spełnia ono kryteriów adekwatnego komparatora dla VESOXX. Analitycy Agencji biorąc pod uwagę uzyskane opinie eksperckie, pozostają przy stanowisku, iż nadpęcherzowe odprowadzanie moczu może stanowić jedną z możliwych opcji terapeutycznych do zastosowania u wybranych pacjentów z ocenianej populacji. Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 63/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/063/AW/63_AW_OT.423.1.25.2024_VESOXX_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "3789d80cddf5a601381503a00d037c8d3e5cc090a88f37f92b7e88e92f80b4bf",
+   "rozmiar": 13175756,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/063_AW_3789d80c_63_AW_OT.423.1.25.2024_VESOXX_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 63/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/063/AW/63_AW_OT.423.1.25.2024_VESOXX_AR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "d1b90ead892df2dfdaf0d43bc051721f4735f01c8e3998bf283703bac6f83d89",
+   "rozmiar": 2714899,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/063_AW_d1b90ead_63_AW_OT.423.1.25.2024_VESOXX_AR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 63/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/063/AW/63_AW_OT.423.1.25.2024_VESOXX_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "604eacf15b7c229f32c0bd7ac912a2196c490f70be88b822800426d73ebd9f06",
+   "rozmiar": 28052841,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/063_AW_604eacf1_63_AW_OT.423.1.25.2024_VESOXX_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 63/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/063/AW/63_AW_OT.423.1.25.2024_VESOXX_CMA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "3c250fbe515731a667259e296792c543d5e556e50d1d8f568d89f051ccb1f2f0",
+   "rozmiar": 8404274,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/063_AW_3c250fbe_63_AW_OT.423.1.25.2024_VESOXX_CMA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 63/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/063/AW/63_AW_OT.423.1.25.2024_VESOXX_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b7100610ee30d5c0ba9c99df86297cb4d90515c2d9678e4a8d9e8f67c3a2df72",
+   "rozmiar": 14809726,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/063_AW_b7100610_63_AW_OT.423.1.25.2024_VESOXX_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 63/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/063/AW/63_AW_OT.423.1.25.2024_VESOXX_odp_zal_6.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "03c49f76cae96c901f61eb9895b469eaa6be2795237ab5f2694510bc36764da5",
+   "rozmiar": 3504395,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/063_AW_03c49f76_63_AW_OT.423.1.25.2024_VESOXX_odp_zal_6.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 63/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/063/AW/63_AW_OT.423.1.25.2024_VESOXX_odp_zal_5.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "01f896735166382f10d9f69cff53c90e49b9ef75b6cfee72608beaa3ec44df17",
+   "rozmiar": 1168997,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/063_AW_01f89673_63_AW_OT.423.1.25.2024_VESOXX_odp_zal_5.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 63/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/063/AW/63_AW_OT.423.1.25.2024_VESOXX_odp_zal_4.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "8dbbd260b0c91daf8751ce3598643178722aa72f732e1ffb8cdb6896a619de4b",
+   "rozmiar": 1985447,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/063_AW_8dbbd260_63_AW_OT.423.1.25.2024_VESOXX_odp_zal_4.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 63/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/063/AW/63_AW_OT.423.1.25.2024_VESOXX_odp_zal_3.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "a6ea2d8c88c053142239d2713ee2db7252fcdb1bb15d752d7d036546c5fa42fc",
+   "rozmiar": 2696169,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/063_AW_a6ea2d8c_63_AW_OT.423.1.25.2024_VESOXX_odp_zal_3.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 63/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/063/AW/63_AW_OT.423.1.25.2024_VESOXX_odpowiedz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "dd7f76ee7b67037bd86bda1f61920ecc252cc6e4b11781a2502a4e00c3af7f36",
+   "rozmiar": 5042650,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/063_AW_dd7f76ee_63_AW_OT.423.1.25.2024_VESOXX_odpowiedz.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 63/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/063/AWA/63_AWA_OT.423.1.25.2024_VESOXX_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "add3ea9858883382a69fbc3641ae37f1d2ee0428562d5f43531bb67045921b08",
+   "rozmiar": 1537207,
+   "tekst": "teksty/aotmit/2024/063/AWA_add3ea9858.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/063_AWA_add3ea98_63_AWA_OT.423.1.25.2024_VESOXX_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 63/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/063/UW/63_UW_FORM_OT.423.1.25.2024_Vesoxx.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "40331d58fe1d79d9c4b6d8ffbd1145830273a153684ed3f5a252615969fc3d82",
+   "rozmiar": 56006,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/063_UW_40331d58_63_UW_FORM_OT.423.1.25.2024_Vesoxx.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 57/2024 do zlecenia 63/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/063/SRP/U_150_20240617_s_57_Vesoxx_w%20ref_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b2008591b7b870ee19d2e6cd5363d84f27b72b8cac2e189069d870784c07d1f4",
+   "rozmiar": 268716,
+   "tekst": "teksty/aotmit/2024/063/SRP_b2008591b7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/063_SRP_b2008591_U_150_20240617_s_57_Vesoxx_w_20ref_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 60/2024 do zlecenia MZ nr 63/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/063/REK/2024%2006%2017%20BP%20Rekomendacja%20nr%2060_2024%20Vesoxx_publikacja_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "39ce6afb7f768b62e36bcc28c0035f153e595162842faca65a944b2b07230665",
+   "rozmiar": 339484,
+   "tekst": "teksty/aotmit/2024/063/REK_39ce6afb7f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/063_REK_39ce6afb_2024_2006_2017_20BP_20Rekomendacja_20nr_2060_2024_20Vesoxx_publikacja_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Łukasz Herman"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Vesoxx (chlorowodorek oksybutyniny) w ramach programu lekowego: „Leczenie pacjentów z neurogenną nadreaktywnością wypieracza (ICD-10: N31)”",
+ "awa_nr": "OT.423.1.25.2024",
+ "utworzono": "2024-04-11 16:16:57",
+ "poprawiono": "2024-08-21 11:41:49",
+ "data_wplyniecia": "2024-03-27",
+ "nr": "63/2024",
+ "lp": 63,
+ "rok": 2024,
+ "produkt_lista": "Vesoxx, Oxybutynini hydrochloridum, Roztwór do podawania do pęcherza moczowego, 1 mg/ml, 100, amp.-strzyk. 10 ml, GTIN: 05909991398705 we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

@@ -1,0 +1,85 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8470-62-2024-zlc",
+ "pola": {
+  "produkt": "Ayvakyt, Avapritinibum, tabl. powl., 50 mg, 30 szt., kod GTIN: 08720165565153, Ayvakyt, Avapritinibum, tabl. powl., 100 mg, 30 szt., kod GTIN: 08720165565009, Ayvakyt, Avapritinibum, tabl. powl., 200 mg, 30 szt., kod GTIN: 08720165565016, Ayvakyt, Avapritinibum, tabl. powl., 25 mg, 30 szt., kod GTIN: 08720165565214 we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2345.2023.21.PRU PLR.4500.2346.2023.21.PRU PLR.4500.2347.2023.21.PRU PLR.4500.2348.2023.21.PRU; 27.03.2024",
+  "dotyczy": "przygotowania analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "02.08.2024r. BIP – 62/2024 analiza OT.423.1.24.2024 Michał Opuchlik, przedstawiciel podmiotu odpowiedzialnego Swixx Biopharma sp. z o.o. Rozdz. 4.3, str. 67, Rozdz. 11, str. 101 Uwaga dotyczy ograniczeń analizy klinicznej, tj. wiarygodności badań klinicznych dla awaprytynibu oraz porównań pośrednich. Wnioskodawca przedstawił skrótowo wynik badań rejestracyjnych dla produktu Ayvakyt. Odniósł się do jakości badań i porównań pośrednich, wskazując na zaakceptowanie powyższych dowodów przez EMA. Jednocześnie w ramach komentarza przytoczono informację na temat badań przedstawionych w ramach wniosku refundacyjnego dla midostauryny. Analitycy Agencji podtrzymują stanowisko dotyczące ograniczeń przedstawionych w analizie klinicznej porównań. Uwaga nie wpływa na wnioskowanie z AWA. Rozdz. 5.3, str. 81, Rozdz. 5.3.1, str. 83, Rozdz. 5.4. str. 85, Rozdz. 11, str. 102 Dotyczy braku porównania z pojedynczymi terapiami w analizie ekonomicznej (np. midostauryną finansowaną w programie lekowym B.115). Wnioskodawca powtórzył wyjaśnienia przedstawione w ramach odpowiedzi na wymagania minimalne wskazując, że w analizie klinicznej nie było możliwości przeprowadzenia porównań pośrednich z poszczególnymi komparatorami. Podkreślono również, że w skład komparatora określonego jako ST weszła midostauryna, która stanowiła ok. 50% ST. Wnioskodawca powtórzył również wyniki badania ankietowego, z którego wynika, że w pierwszej kolejności przez awaprytynib zastępowana będzie kladrybina. Uwaga nie wpływa na wnioskowanie z AWA. Rozdz. 6.3, str. 89, Rozdz. 6.3.1, str. 90, Rozdz. 11, str. 102 Dotyczy oszacowania liczebności populacji docelowej wskazanej we wniosku oraz przewidywanego rozpowszechnienia awaprytynibu. Komentarz Wnioskodawcy stanowi powtórzenie informacji przedstawionych w analizie wpływu na budżet oraz AWA. Wskazano, że do oszacowań wykorzystano najlepsze dostępne dane. Analitycy Agencji przyjmują wyjaśnienia, jednakże pozostają przy stanowisku zaprezentowanym w Analizie Weryfikacyjnej, w której wskazano na brak odpowiednich danych epidemiologicznych pozwalających na weryfikację przeprowadzonego oszacowania populacji docelowej. Uwaga nie wpływa na wnioskowanie z AWA. Rozdz. 10, str. 97 Dotyczy warunków objęcia refundacją awaprytynibu w innych państwach. Wnioskodawca przedstawił aktualizację danych dotyczących refundacji wnioskowanego leku w 3 państwach. Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 62/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/062/AW/62_AW_OT.423.1.24.2024_Ayvakyt_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "3ded20555992d8619ac82d65a0d8891447e4bfb4ca650a2a94d4387c4c498c0d",
+   "rozmiar": 6477992,
+   "tekst": "teksty/aotmit/2024/062/AW_3ded205559.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/062_AW_3ded2055_62_AW_OT.423.1.24.2024_Ayvakyt_APD.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 62/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/062/AWA/62_AWA_OT.423.1.24.2024_Ayvakyt_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "0750358df3342728315452c33c0a927d646952f79058a06d0337d82b062f57cc",
+   "rozmiar": 1790743,
+   "tekst": "teksty/aotmit/2024/062/AWA_0750358df3.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/062_AWA_0750358d_62_AWA_OT.423.1.24.2024_Ayvakyt_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Errata do Analizy weryfikacyjnej Agencji do zlecenia 62/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/062/AWA/62%20ERRATA%20OT.423.1.24.2024%20Ayvakyt%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "f8044e34a7637639ebcf16ab1859763a5d29ce4ec842c285c63c0f6ed681e6fc",
+   "rozmiar": 95061,
+   "tekst": "teksty/aotmit/2024/062/AWA_f8044e34a7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/062_AWA_f8044e34_62_20ERRATA_20OT.423.1.24.2024_20Ayvakyt_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 62/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/062/UW/62_UW_FORM_OT.423.1.24.2024_Ayvakyt.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "c6eafbad77874b875f5e5db04d1ecb7acb5581044ec5f7701d309c72ebacc4a4",
+   "rozmiar": 56010,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/062_UW_c6eafbad_62_UW_FORM_OT.423.1.24.2024_Ayvakyt.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 79/2024 do zlecenia 62/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/062/SRP/U_199_20240805_s_79_Ayvakyt_w_ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "6cf69226643f539f5b4e637f384a6046ec7049449965cd6d27e8dd7c35a21e54",
+   "rozmiar": 365774,
+   "tekst": "teksty/aotmit/2024/062/SRP_6cf6922664.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/062_SRP_6cf69226_U_199_20240805_s_79_Ayvakyt_w_ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 82/2024 do zlecenia 62/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/062/REK/2024%2008%2005%20BP%20Rekomendacja%20nr%2082%202024%20Ayvakyt%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b5714f47df6944e674e216921f3ea7ad29478ce2689b6143c9267c5ddf1d2a07",
+   "rozmiar": 398868,
+   "tekst": "teksty/aotmit/2024/062/REK_b5714f47df.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/062_REK_b5714f47_2024_2008_2005_20BP_20Rekomendacja_20nr_2082_202024_20Ayvakyt_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Michał Opuchlik, przedstawiciel podmiotu odpowiedzialnego Swixx Biopharma sp. z o.o."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Ayvakyt (awaprytynib) w ramach programu lekowego: „Leczenie chorych na zaawansowane postacie mastocytozy układowej (ICD-10: C96.2, C94.3, D47.9)”",
+ "awa_nr": "BIP – 62/2024 analiza OT.423.1.24.2024",
+ "utworzono": "2024-04-11 16:15:46",
+ "poprawiono": "2024-08-21 11:42:09",
+ "data_wplyniecia": "2024-03-27",
+ "nr": "62/2024",
+ "lp": 62,
+ "rok": 2024,
+ "produkt_lista": "Ayvakyt, Avapritinibum, tabl. powl., 50 mg, 30 szt., kod GTIN: 08720165565153, Ayvakyt, Avapritinibum, tabl. powl., 100 mg, 30 szt., kod GTIN: 08720165565009, Ayvakyt, Avapritinibum, tabl. powl., 200 mg, 30 szt., kod GTIN: 08720165565016, Ayvakyt, Avapritinibum, tabl. powl., 25 mg, 30 szt., kod GTIN: 08720165565214 we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

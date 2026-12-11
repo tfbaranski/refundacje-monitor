@@ -1,0 +1,114 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8725-185-2024-zlc",
+ "pola": {
+  "produkt": "Keytruda, Pembrolizumabum, Koncentrat do sporządzania roztworu do infuzji, 25 mg/ml, 4 ml, GTIN: 05901549325126",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2469.2024.20.MKO; 14.10.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "31.01.2025r. BIP – 185/2024 analiza OT.423.1.61.2024 Joanna Konarzewska-Król Fundacja Onkologiczna „NADZIEJA” W uwadze wskazano, że rak płuca stanowi bardzo poważny problem zdrowotny w Polsce, a zastosowanie wnioskowanego leczenia może przyczynić się do zmniejszenia ryzyka nawrotu choroby, w związku z czym jego refundacja jest zasadna i oczekiwana przez pacjentów. Uwaga nie wpływa na wnioskowanie z AWA. Elżbieta Kozik Stowarzyszenie Ruch Onkologiczny PARS W uwadze podkreślono, że rak płuca stanowi najczęstszą przyczynę zgonu z powodu nowotworu złośliwego w Polsce oraz, że w programie lekowym B.6. w ostatnich latach dokonano wielu pozytywnych zmian. Wskazano, że nadal istnieją niezaspokojone potrzeby pacjentów, dlatego też refundacja terapii pembrolizumabem jest zasadna. Uwaga nie wpływa na wnioskowanie z AWA. Tomasz Marjański Tabela 5, 6 Uwaga dotyczy źródeł danych wskazanych dla tabeli 5 i 6. Jako źródła tabel podano portal mp.pl. Zdaniem eksperta należy wskazać pierwotne źródło danych: Staging Manual in Thoracic Oncology, 2nd Edition, IASLC. Uwaga nie wpływa na wnioskowanie z AWA. Strona 21/88 Uwaga stanowi wskazanie możliwych przyczyn wysokiej liczebności populacji chorych na raka płuca raportowanych przez NFZ. Uwaga nie wpływa na wnioskowanie z AWA. Strona 22/88 Uwaga dotyczy sformułowań zamieszczonych w podsumowaniu opisu wytycznych (brak fragmentu „w połączeniu z chemioterapią” oraz sformułowanie „należy zastosować” zamiast „preferowana jest”). Analitycy przyjmują uwagę dotyczącą pominięcia fragmentu „w połączeniu z chemioterapią” – zapis stanowi omyłkę pisarską. Analitycy pozostają na stanowisku, że sformułowanie wskazujące, że terapię należy zastosować wg wytycznych zostało użyte poprawnie. Uwaga nie wpływa na wnioskowanie z AWA. Tabela 9 Uwaga dotyczy użytych w tabeli sformułowań (sformułowanie „leczenie indukcyjne” zamiast „neoadjuwantowe” oraz „należy zastosować” zamiast „preferowana jest”). Analitycy pozostają na stanowisku, że wskazane sformułowania zostały użyte poprawnie. Uwaga nie wpływa na wnioskowanie z AWA. Tabela 13 Uwaga dotyczy omyłek pisarskich w tabeli oraz pod nią. Uwaga wskazuje na błędną nazwę substancji przedstawioną w tabeli pochodzącej z uzupełnień wymagań minimalnych wnioskodawcy. Analitycy przyjmują uwagę dotyczącą opisu pod tabelą. Uwaga nie wpływa na wnioskowanie z AWA. Strony 40-42 i strona 78 Uwaga dotyczy ograniczeń analizy klinicznej wskazanych przez Analityków Agencji w zakresie wyników uzyskiwanych w badaniu w zależności od poziomu PD-L1. Ekspert wyraził zdanie, że ograniczanie wskazania do populacji PD-L1 ≥1% może powodować ograniczenie dostępności do leczenia dla innych grup chorych. Uwaga nie wpływa na wnioskowanie z AWA. Strona 78 Ekspert wyraził opinię, że do programu nie powinni kwalifikować się pacjenci wykluczani z badania KN671 – tj. pacjenci z rakiem wielkokomórkowym neuroendokrynnym i rakiem sarkomatoidalnym. Opinia nie wpływa na wnioskowanie z AWA. Pozostałe uwagi pozostawiono bez rozparzenia, ze względu na to, że odnoszą się do treści analiz wnioskodawcy przedstawionych w AWA. Anna Kupiecka Fundacja Onkocafe W sekcji dotyczącej analiz wnioskodawcy przedstawiono stanowisko własne w kwestii zasadności objęcia refundacją. Agata Nowicka Stowarzyszenie Walki z Rakiem Płuca Oddział Szczecin W uwadze przedstawiono pozytywne stanowisko dotyczące refundacji wnioskowanej terapii. Podkreślono, że terapie stosowane z zamiarem wyleczenia są szczególnie pożądane przez pacjentów."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 185/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/185/AW/185_AW_OT.423.1.61.2024_Keytruda_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "6fdd2a0adc987cd98cc9e2e04dcdf012cebc7599949fa98616c1ef0e31f5f47d",
+   "rozmiar": 26745621,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/185_AW_6fdd2a0a_185_AW_OT.423.1.61.2024_Keytruda_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 185/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/185/AW/185_AW_OT.423.1.61.2024_Keytruda_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "9353a6c12cb511457a85796ee3c24d50ed9bf04a4648ae66b901ad763259f035",
+   "rozmiar": 20053627,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/185_AW_9353a6c1_185_AW_OT.423.1.61.2024_Keytruda_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 185/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/185/AW/185_AW_OT.423.1.61.2024_Keytruda_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "f1e50076971eaa7857a54d2e712be7a90f098a0934a4396eb547a586c696d288",
+   "rozmiar": 13039252,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/185_AW_f1e50076_185_AW_OT.423.1.61.2024_Keytruda_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 185/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/185/AW/185_AW_OT.423.1.61.2024_Keytruda_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "8b95bfe26aa19a83607c8535e5217aa60c80b78716297a01ee952de1322476b8",
+   "rozmiar": 17501011,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/185_AW_8b95bfe2_185_AW_OT.423.1.61.2024_Keytruda_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 185/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/185/AW/185_AW_OT.423.1.61.2024_Keytruda_ODP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "9edef836fcc35c602e54feaa969ed5b5c4735865f9dbe51bcac94976791b75f3",
+   "rozmiar": 10608890,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/185_AW_9edef836_185_AW_OT.423.1.61.2024_Keytruda_ODP.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 185/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/185/AWA/185_AWA_OT.423.1.61.2024_Keytruda_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "5b6fe10549cfe41f2cce068b91d667677e67addd84fc421e6c7bd488cf6e233e",
+   "rozmiar": 1701315,
+   "tekst": "teksty/aotmit/2024/185/AWA_5b6fe10549.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/185_AWA_5b6fe105_185_AWA_OT.423.1.61.2024_Keytruda_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 185/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/185/UW/185_UW_KOM_%20OT.423.1.61.2024_Keytruda_BIP.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "f19876ad2a0f148a0fdfbe441ef9d3ba3997554cc9ff8cc1dd6d7f3c70b46aa0",
+   "rozmiar": 32438,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/185_UW_f19876ad_185_UW_KOM__20OT.423.1.61.2024_Keytruda_BIP.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 18/2025 do zlecenia 185/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/185/SRP/U_35_20250203_s_18_Keytruda_z%20chemioterapią_w_ref_zacz_REOPTR%201.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "cab2f4cc2e8cd3f32d144c27e061a3b4125c43b71e6df2f2c39cddb10dc71fbc",
+   "rozmiar": 405387,
+   "tekst": "teksty/aotmit/2024/185/SRP_cab2f4cc2e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/185_SRP_cab2f4cc_U_35_20250203_s_18_Keytruda_z_20chemioterapia_w_ref_zacz_REOPTR_201.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 18/2025 do zlecenia 185/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/185/REK/BIP%20RP%2018_2025%20Keytruda%20ChT%20%201_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b4e1e6e89cad43f42f25f44963a501c98fd076b6aee92223b89c0bba22f4f661",
+   "rozmiar": 448520,
+   "tekst": "teksty/aotmit/2024/185/REK_b4e1e6e89c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/185_REK_b4e1e6e8_BIP_20RP_2018_2025_20Keytruda_20ChT_20_201_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Joanna Konarzewska-Król Fundacja Onkologiczna „NADZIEJA”",
+  "Elżbieta Kozik Stowarzyszenie Ruch Onkologiczny PARS",
+  "Tomasz Marjański",
+  "Anna Kupiecka Fundacja Onkocafe",
+  "Agata Nowicka Stowarzyszenie Walki z Rakiem Płuca Oddział Szczecin"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego: Keytruda (pembrolizumab) we wskazaniu wynikającym ze złożonego wniosku i uzgodnionej treści programu lekowego B.6 „Leczenie chorych na raka płuca (ICD-10 C34) oraz międzybłoniaka opłucnej (ICD-10 C45)",
+ "awa_nr": "BIP – 185/2024 analiza OT.423.1.61.2024",
+ "utworzono": "2024-10-28 14:12:52",
+ "poprawiono": "2025-06-10 12:51:58",
+ "data_wplyniecia": "2024-10-14",
+ "nr": "185/2024",
+ "lp": 185,
+ "rok": 2024,
+ "produkt_lista": "Keytruda, Pembrolizumabum, Koncentrat do sporządzania roztworu do infuzji, 25 mg/ml, 4 ml, GTIN: 05901549325126",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

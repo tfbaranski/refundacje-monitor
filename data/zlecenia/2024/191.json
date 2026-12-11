@@ -1,0 +1,108 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8738-191-2024-zlc",
+ "pola": {
+  "produkt": "Verzenios, Abemaciclibum, tabl. powl., 50 mg, 70 szt., GTIN: 05014602500979; Verzenios, Abemaciclibum, tabl. powl., 100 mg, 70 szt., GTIN: 05014602500986; Verzenios, Abemaciclibum, tabl. powl., 150 mg, 70 szt., GTIN: 05014602500993",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1477.2024.19.MKO; PLR.4500.1478.2024.16.MKO; PLR.4500.1479.2024.18.MKO; 29.10.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "15.01.2025 r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 191/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/191/AW/191_AW_APD_Verzenios_czarne_bezpieczne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "a1ac7ca56f3517e67717503571d33b811a49737e29753dc166ef55cfd226fb88",
+   "rozmiar": 16200291,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/191_AW_a1ac7ca5_191_AW_APD_Verzenios_czarne_bezpieczne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 191/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/191/AW/191_AW_AKL_Verzenios_czarne_bezpieczne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "db5447da42f31627e66cc56bc3de54f2b899b2f645d3cab1c96b3d818f8d3a53",
+   "rozmiar": 16783117,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/191_AW_db5447da_191_AW_AKL_Verzenios_czarne_bezpieczne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 191/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/191/AW/191_AW_AE_Verzenios_czarne_bezpieczne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "d1d631ff077912c07f3ea5c0b196cc96875406e238c5f3b5042e2667ed47d01a",
+   "rozmiar": 12573317,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/191_AW_d1d631ff_191_AW_AE_Verzenios_czarne_bezpieczne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 191/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/191/AW/191_AW_BIA_Verzenios_czarne_bezpieczne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "61fc2a91b82121c2703bd23d09eef1d894dd7db7788bd897c657559c547bd2c9",
+   "rozmiar": 5144564,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/191_AW_61fc2a91_191_AW_BIA_Verzenios_czarne_bezpieczne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 191/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/191/AW/191_AW_Verzenios_odpowiedź_na_minimalne_czarne_bezpieczne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b29405fc79c76a055dd8560749e7805e4b4ce7a3c240c65296db1ff57b8e036a",
+   "rozmiar": 1365740,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/191_AW_b29405fc_191_AW_Verzenios_odpowiedz_na_minimalne_czarne_bezpieczne.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 191/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/191/AWA/191_AWA_OT.423.1.66.2024_Verzenios_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "35e13f6d48b3013c7245a4c5edb4fa9bcd690bc9482448a6404393a256cad276",
+   "rozmiar": 1606047,
+   "tekst": "teksty/aotmit/2024/191/AWA_35e13f6d48.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/191_AWA_35e13f6d_191_AWA_OT.423.1.66.2024_Verzenios_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 191/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/191/UW/191_UW_FORM_OT.423.1.66.2024_Verzenios.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "79b41b01f3d667535f02c26ce384a716a1d959595492686ff85faf663eabe1b3",
+   "rozmiar": 56082,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/191_UW_79b41b01_191_UW_FORM_OT.423.1.66.2024_Verzenios.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 8/2025 do zlecenia 191/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/191/SRP/U_21_20250720_s_8_Verzenios_w%20ref_zacz_BIP_REOPTR%201.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b39792c9f7ba0d1cbe498dc9124e8db71e9e92c2fa3901104db5857fcf1c2146",
+   "rozmiar": 383467,
+   "tekst": "teksty/aotmit/2024/191/SRP_b39792c9f7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/191_SRP_b39792c9_U_21_20250720_s_8_Verzenios_w_20ref_zacz_BIP_REOPTR_201.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 8/2025 do zlecenia 191/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/191/REK/2025%2001%2022%20BP%20RP%208_2025%20Verznios%20Wnioskodawca%20UIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "80e125873325263a40a441e92af67b04f55942c2e474d9825eaf5f148154070b",
+   "rozmiar": 405818,
+   "tekst": "teksty/aotmit/2024/191/REK_80e1258733.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/191_REK_80e12587_2025_2001_2022_20BP_20RP_208_2025_20Verznios_20Wnioskodawca_20UIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-11-07 09:34:44",
+ "poprawiono": "2025-02-06 11:55:44",
+ "data_wplyniecia": "2024-10-29",
+ "nr": "191/2024",
+ "lp": 191,
+ "rok": 2024,
+ "produkt_lista": "Verzenios, Abemaciclibum, tabl. powl., 50 mg, 70 szt., GTIN: 05014602500979; Verzenios, Abemaciclibum, tabl. powl., 100 mg, 70 szt., GTIN: 05014602500986; Verzenios, Abemaciclibum, tabl. powl., 150 mg, 70 szt., GTIN: 05014602500993",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

@@ -1,0 +1,52 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8793-218-2024-zlc",
+ "pola": {
+  "produkt": "Zasadność kwalifikacji - testu HPV HR z gentypowaniem hrHPV obejmującym co najmniej typy 16 i 18 do wykazu świadczeń gwarantowanych z zakresu programów zdrowotnych w Programie profilaktyki raka szyjki macicy",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "DLG.748.43.2024.EM; 25.11.2024",
+  "dotyczy": "Przygotowania rekomendacji"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/218/RPT/2024%2012%2012%20WS.420.17.2024%20genotypowanie%20hrHPV_do_zab_REOTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "99059349371b6f09eac20f79ce77f90f25851bf82091cdfc0873c9c3f0598144",
+   "rozmiar": 2023492,
+   "tekst": "teksty/aotmit/2024/218/RPT_9905934937.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/218_RPT_99059349_2024_2012_2012_20WS.420.17.2024_20genotypowanie_20hrHPV_do_zab_REOTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 149/2024 do zlecenia 218/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/218/SRP/U_351_20241216_s_149_HPV_HR_kw_sw_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "04f6e635f7a53e9a1dcde41430b5130ec335f0cc5082c7aa7122b5913b7c3aea",
+   "rozmiar": 274529,
+   "tekst": "teksty/aotmit/2024/218/SRP_04f6e635f7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/218_SRP_04f6e635_U_351_20241216_s_149_HPV_HR_kw_sw_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 156/2024 do zlecenia 218/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/218/REK/2024%2012%2020%20RP_156_2024_hrHPV%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "0242ce3401d3e65a9311bf76d16f11629c3329b9beddfda4772d093109d8d662",
+   "rozmiar": 398258,
+   "tekst": "teksty/aotmit/2024/218/REK_0242ce3401.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/218_REK_0242ce34_2024_2012_2020_20RP_156_2024_hrHPV_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-12-04 10:27:51",
+ "poprawiono": "2024-12-30 23:04:48",
+ "data_wplyniecia": "2024-11-25",
+ "nr": "218/2024",
+ "lp": 218,
+ "rok": 2024,
+ "produkt_lista": "Zasadność kwalifikacji - testu HPV HR z gentypowaniem hrHPV obejmującym co najmniej typy 16 i 18 do wykazu świadczeń gwarantowanych z zakresu programów zdrowotnych w Programie profilaktyki raka szyjki macicy",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

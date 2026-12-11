@@ -1,0 +1,49 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8878-241-2024-zlc",
+ "pola": {
+  "produkt": "Przygotowanie wykazu leków, o których mowa w art. 30a ust. 1. ustawy o refundacji - dla leków onkologicznych",
+  "podstawa": "----",
+  "znak": "PLR2.4504.729.2023.2.PR; 30.12.2024",
+  "dotyczy": "Przygotowania wykazu leków, o których mowa w art. 30a ust. 1. ustawy o refundacji - dla leków onkologicznych Na podstawie art. 30a ust. 2 ustawy z dnia 12 maja 2011 r. o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych (Dz. U. z 2023 r. poz. 826, z późn. zm.) opracowano i opublikowano wykaz dotyczący leków we wskazaniach onkologicznych, wymagających stosowania dłużej niż 30 dni w określonym stanie klinicznym i rekomendowanych w wytycznych postępowania klinicznego, w stosunku do których wnioskodawca nie złożył dotychczas wniosku o objęcie refundacją i ustalenie urzędowej ceny zbytu w danych wskazaniach oraz upłynęła wyłączność rynkowa. Dokumenty do pobrania:"
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Zasady tworzenia",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/241/AW/Zasady_tworzenia_wykazu_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "59662c4571823887437e5702387e2d7f8c201d26a79b343ba6164a8fc53ee63a",
+   "rozmiar": 541866,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/241_AW_59662c45_Zasady_tworzenia_wykazu_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Materiały analityczne",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/241/AW/Materiały_analityczne_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "362a639fc65070aae4f9591b677f0fd059dbec611d9f6337bfc16dc7a7cab6e2",
+   "rozmiar": 305381,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/241_AW_362a639f_Materiay_analityczne_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Wykaz z dnia 27 lutego 2025 r. dot. leków we wskazaniach onkologicznych",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/241/AW/2025%2002%2027%20Wykaz%20onkologia_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "c4fc6eb227f12abce4347551614ae0ba9b4b74886bc4e2123dd1c2fe088610b6",
+   "rozmiar": 227901,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/241_AW_c4fc6eb2_2025_2002_2027_20Wykaz_20onkologia_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-02-04 15:01:41",
+ "poprawiono": "2025-02-28 17:05:37",
+ "data_wplyniecia": "2024-12-30",
+ "nr": "241/2024",
+ "lp": 241,
+ "rok": 2024,
+ "produkt_lista": "Przygotowanie wykazu leków, o których mowa w art. 30a ust. 1. ustawy o refundacji - dla leków onkologicznych",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

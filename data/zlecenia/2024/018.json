@@ -1,0 +1,120 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8341-18-2024-zlc",
+ "pola": {
+  "produkt": "Lupkynis, Voclosporinum, Kapsułki miękkie, 7,9 mg, 180, kaps., GTIN: 05038256999927",
+  "wskazanie": "w kategorii „w aptece na receptę w całym zakresie zarejestrowanych wskazań i przeznaczeń”, we wskazaniu wynikającym ze złożonego wniosku refundacyjnego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2122.2023.10.RBO; 01.02.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "19.04.2024r. OT.423.0.1.2024 Michał Opuchlik Roz. 3.6, str. 27; Roz. 4.1.1, str. 29; Roz. 4.1., str. 40; Roz. 5.3, str. 75; Roz. 6.3, str. 84, 85, 86; Roz. 11, str. 94; Roz. 12, str. 98. Uwaga dotyczy komentarza analityków Agencji dot. braku uwzględnienia cyklsoporyny jako komparatora. Zaznaczono m.in., iż takrolimus i woklosporyna stanowią preferencyjne leki z grupy CNI wg wytycznych KDIGO 2024 stosowane w ocenianym wskazaniu. Przywołano również opinie eksperckie wskazujące, iż w przypadku pozytywnej decyzji refundacyjnej woklosporyna będzie przejmowała głównie rynek takrolimusu. Niemniej, według analityków Agencji biorąc pod uwagę status refundacyjny cyklosporyny (finansowanie ze środków publicznych) oraz wytyczne kliniczne, które nie wykluczają cyklosporyny z grona CNI możliwych do zastosowania w ocenianej populacji, pomimo niewielkiego udział w terapii spełnia ona formalne warunki komparatora. Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 18/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/018/AW/18_AW_OT.423.0.1.2024_Lupkynis_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "1b50ef56ea6e4e5ca397a69909360929a9bf7daa16001a08811bdfec94af68f6",
+   "rozmiar": 1440709,
+   "tekst": "teksty/aotmit/2024/018/AW_1b50ef56ea.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/018_AW_1b50ef56_18_AW_OT.423.0.1.2024_Lupkynis_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 18/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/018/AW/18_AW_OT.423.0.1.2024_Lupkynis_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "0eec588bfe52da1c1da3904dd8e71f13aeda75ab10156a2795dcb01a036dcf53",
+   "rozmiar": 4216584,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/018_AW_0eec588b_18_AW_OT.423.0.1.2024_Lupkynis_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 18/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/018/AW/18_AW_OT.423.0.1.2024_Lupkynis_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "2714033b742a3a881dd082f547d2ae200c82c2e5f7e743083b09d3808b910b95",
+   "rozmiar": 2540616,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/018_AW_2714033b_18_AW_OT.423.0.1.2024_Lupkynis_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 18/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/018/AW/18_AW_OT.423.0.1.2024_Lupkynis_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b7f795a1b170f1974ef51c0a4f7edc9cbf451bfb3f7f8c50ad1087c30604eeb0",
+   "rozmiar": 728345,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/018_AW_b7f795a1_18_AW_OT.423.0.1.2024_Lupkynis_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 18/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/018/AW/18_AW_OT.423.0.1.2024_Lupkynis_AR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "eb57716a32ea6b4d6f363d850564748d75c41ac047bff9074e77956de5c0f3e5",
+   "rozmiar": 208962,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/018_AW_eb57716a_18_AW_OT.423.0.1.2024_Lupkynis_AR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Aneks do zlecenia 18/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/018/AW/18_AW_OT.423.0.1.2024_Lupkynis_AKL_aneks.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "dbb74435afe7646857d21ef1c41744ada9ef8b1240d56a11ff4a6e365835566e",
+   "rozmiar": 475560,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/018_AW_dbb74435_18_AW_OT.423.0.1.2024_Lupkynis_AKL_aneks.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 18/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/018/AWA/18_AWA_OT.423.0.1.2024_Lupkynis_BIP_popr_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "7d056b294481dca33ec22430688e33857181e0a0145072bdd64e375ae4091249",
+   "rozmiar": 2036381,
+   "tekst": "teksty/aotmit/2024/018/AWA_7d056b2944.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/018_AWA_7d056b29_18_AWA_OT.423.0.1.2024_Lupkynis_BIP_popr_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 18/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/018/UW/18_UW_FORM_OT.423.0.1.2024_Lupkynis.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "bd13491d33b7ad204392a7b197de950f791e2ec2283b88921887c83d0ca8f5fe",
+   "rozmiar": 55687,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/018_UW_bd13491d_18_UW_FORM_OT.423.0.1.2024_Lupkynis.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 32/2024 do zlecenia 018/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/018/SRP/U_87_20240422_s_32_Lupkynis_w%20ref.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "447144082bc171ba2f217cd300f52623cb3795fe4c00f22da02f2a8d298deb31",
+   "rozmiar": 281371,
+   "tekst": "teksty/aotmit/2024/018/SRP_447144082b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/018_SRP_44714408_U_87_20240422_s_32_Lupkynis_w_20ref.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 34/2024 do zlecenia 18/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/018/REK/2024%2004%2022BP%20RP%2034_Lupkynis_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "360d2ecd590ebfbd675faae602510dfb3d3d34905a49b5725fd2791ccc0e1d26",
+   "rozmiar": 398782,
+   "tekst": "teksty/aotmit/2024/018/REK_360d2ecd59.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/018_REK_360d2ecd_2024_2004_2022BP_20RP_2034_Lupkynis_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Michał Opuchlik"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Lupkynis (woklosporyna) we wskazaniu: w połączeniu z mofetylu mykofenolanem w leczeniu dorosłych pacjentów z czynną nefropatią toczniową klasy III, IV lub V (w tym mieszaną klasą III/V i IV/V).",
+ "awa_nr": "OT.423.0.1.2024",
+ "utworzono": "2024-02-13 12:27:53",
+ "poprawiono": "2024-08-21 11:49:06",
+ "data_wplyniecia": "2024-02-01",
+ "nr": "18/2024",
+ "lp": 18,
+ "rok": 2024,
+ "produkt_lista": "Lupkynis, Voclosporinum, Kapsułki miękkie, 7,9 mg, 180, kaps., GTIN: 05038256999927",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

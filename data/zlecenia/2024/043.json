@@ -1,0 +1,126 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8404-43-2024-zlc",
+ "pola": {
+  "produkt": "Opdivo, Nivolumabum, koncentrat do sporządzania roztworu do infuzji, 10 mg/ml, 1 fiol. 10 ml, GTIN: 05909991220518,Opdivo, Nivolumabum, koncentrat do sporządzania roztworu do infuzji, 10 mg/ml, 1 fiol. 4 ml, GTIN: 05909991220501",
+  "wskazanie": "we wskazaniu obejmującym terapię skojarzoną składającą się z niwolumabu i kabozantynibu w leczeniu raka nerkowokomórkowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1947.2023.15.KKL PLR.4500.1946.2023.16.KKL; 25.03.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "12.07.2024r. BIP – 43/2024 analiza OT.423.1.23.2024 Pola Król W uwadze przedstawiono krótkie podsumowanie problemu zdrowotnego oraz opinię na temat zasadności refundacji skojarzenia niwolumabu i kabozatynibu w I linii leczenia zaawansowanego raka nerkowokomórkowego. Uwaga nie wpływa na wnioskowanie. . Joanna Konarzewska-Król W uwadze odniesiono się do kwestii wczesnego wdrożenia leczenia farmakologicznego w terapii raka nerki oraz podkreślono zasadność refundacji skojarzenia niwolumabu i kabozatynibu w I linii leczenia zaawansowanego raka nerkowokomórkowego. Uwaga nie wpływa na wnioskowanie. Agnieszka Chmielewska W uwadze zwrócono uwagę, iż w obecnym programie lekowym leczenia raka nerki brak jest dostępnej terapii będącej skojarzeniem immunoterapii z inhibitorem kinazy tyrozynowej. Podkreślono również zasadność refundacji ocenianje technologii w I linii leczenia zaawansowanego raka nerkowokomórkowego. Uwaga nie wpływa na wnioskowanie Szymon Chrostowski W uwadze podkreślono, iż oceniana technologia rekomendowana jest przez ekspertów klinicznych oraz międzynarodowe wytyczne kliniczne oraz wskazano zasadność refundacji skojarzenia niwolumabu i kabozatynibu w I linii leczenia zaawansowanego raka nerkowokomórkowego. Uwaga nie wpływa na wnioskowanie. Katarzyna Pawluczyk Uwaga 1 U uwadze odniesiono się do komentarza analityków Agencji dotyczącego wyboru komparatorów przez wnioskodawcę. Przytoczono argumenty podkreślające słuszność przyjętych założeń wnioskodawcy. Uwaga nie wpływa na wnioskowanie. Uwaga 2 W uwadze podkreślono, iż zgodnie z opinią ankietowanych przez wnioskodawcę ekspertów wprowadzenie refundacji ocenianej technologii pozostanie bez wpływu na udziały w rynku sunitynibu oraz pazopanibu. Uwaga nie wpływa na wnioskowanie. Uwaga 3 W uwadze odniesiono się do danych NFZ za II kwartał 2023 r., uzasadniających słuszność doboru wskazanych komparatorów. Uwaga nie wpływa na wnioskowanie. Uwaga 4 U uwadze odpowiedziano na komentarz analityków Agencji dotyczący braku włączenia w grono technologii alternatywnych sunitynibu. Podkreślono, że monoterapia sunitynibem stanowi komparator pomocniczy, czyli technologię medyczną umożliwiającą przeprowadzenie porównania pośredniego przez wspólną grupę referencyjną. Uwaga nie wpływa na wnioskowanie. Barbara Radecka Uwaga 1 W uwadze podkreślono zasadność refundacji skojarzenia niwolumabu i kabozatynibu w I linii leczenia zaawansowanego raka nerkowokomórkowego, również wśród pacjentów objawowych, z dużą dynamiką choroby. Uwaga nie wpływa na wnioskowanie. Uwaga 2 W uwadze odniesiono się do wyników badania klinicznego CheckMate 9ER, aby uzasadnić słuszność refundacji ocenianej technologii. Uwaga nie wpływa na wnioskowanie. Jacek Calik W uwadze przytoczone zostały wyniki badań klinicznych CheckMate 9ER oraz CheckMate 214 w celu podkreślenia skuteczności ocenianej technologii względem porównywanych terapii. Uwaga nie wpływa na wnioskowanie. Aleksandra Rudnicka W uwadze przedstawiono podsumowanie problemu zdrowotnego oraz opinię na temat zasadności refundacji skojarzenia niwolumabu i kabozatynibu w I linii leczenia zaawansowanego raka nerkowokomórkowego. Odniesiono się do wyników badania rejestracyjnego, opinii ekspertów oraz wytycznych klinicznych. Uwaga nie wpływa na wnioskowanie. Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 43/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/043/AW/43_AWA_OT.423.1.23.2024_Opdivo_APD_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "7dbda363ecbaf34a88484b8ae99d3fcb9454d0eafcd2adcc989248f8031dc97e",
+   "rozmiar": 11318930,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/043_AW_7dbda363_43_AWA_OT.423.1.23.2024_Opdivo_APD_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 43/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/043/AW/43_AWA_OT.423.1.23.2024_Opdivo_AKL_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "fa785262991fe8109ce0d86c76985cdea876dfe72ed77013b0c855f3dd1e39fb",
+   "rozmiar": 15260059,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/043_AW_fa785262_43_AWA_OT.423.1.23.2024_Opdivo_AKL_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 43/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/043/AW/43_AWA_OT.423.1.23.2024_Opdivo_AE_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e33420a1f2ec38d4e3b10129b6348f383c39138d3c4f2cbb768ea8f92a611f18",
+   "rozmiar": 10702066,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/043_AW_e33420a1_43_AWA_OT.423.1.23.2024_Opdivo_AE_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 43/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/043/AW/43_AWA_OT.423.1.23.2024_Opdivo_BIA_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "97fb8372ed9305a4e4c009dda60bce100080731f316225b786fb4dd71ddc4a76",
+   "rozmiar": 10941289,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/043_AW_97fb8372_43_AWA_OT.423.1.23.2024_Opdivo_BIA_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 43/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/043/AW/43_AWA_OT.423.1.23.2024_Opdivo_AR_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "658448828831ea141741a4f65b377ab2ab8c28c7b4a1c38609874f3ea3084096",
+   "rozmiar": 2068672,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/043_AW_65844882_43_AWA_OT.423.1.23.2024_Opdivo_AR_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Aneks do zlecenia 43/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/043/AW/43_AWA_OT.423.1.23.2024_Opdivo_ANEKS_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e6d1839f33d4ee7b6ac7a5537789cd7c68484e85f8bf6d64eeab2b95c1cda183",
+   "rozmiar": 4386033,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/043_AW_e6d1839f_43_AWA_OT.423.1.23.2024_Opdivo_ANEKS_REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 43/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/043/AWA/43_AWA_OT.423.1.23.2024_Opdivo%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "496a8693213aaaae090cb780092e6fd360435cb0d5fd21726b1ff275b124f956",
+   "rozmiar": 957906,
+   "tekst": "teksty/aotmit/2024/043/AWA_496a869321.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/043_AWA_496a8693_43_AWA_OT.423.1.23.2024_Opdivo_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 43/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/043/UW/43_UW_FORM_OT.423.1.23.2024_Opdivo_rak%20nerki.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "2607c6f2f66c6e5f1076f53b7b5a4fe783a9f1d1c34489424a345a734b12d22b",
+   "rozmiar": 60342,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/043_UW_2607c6f2_43_UW_FORM_OT.423.1.23.2024_Opdivo_rak_20nerki.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 67/2024 do zlecenia 43/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/043/SRP/U_175_2024015_s_67_Opdivo_nivolumabum_w%20ref_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "6458eadd13e3414e3728be530c4fa3a5a6db191d5ec05d914e160ba7ff75a287",
+   "rozmiar": 319815,
+   "tekst": "teksty/aotmit/2024/043/SRP_6458eadd13.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/043_SRP_6458eadd_U_175_2024015_s_67_Opdivo_nivolumabum_w_20ref_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 70/2024 do zlecenia 43/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/043/REK/2024%2007%2016%20BP%20Rekomendacja%20nr%2070%202024%20Opdivo%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "1bdd9408e3c1acd75fdf7d11f87395a68650f4a25c8d8cdc8b40a122710740e3",
+   "rozmiar": 426446,
+   "tekst": "teksty/aotmit/2024/043/REK_1bdd9408e3.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/043_REK_1bdd9408_2024_2007_2016_20BP_20Rekomendacja_20nr_2070_202024_20Opdivo_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Pola Król",
+  "Joanna Konarzewska-Król",
+  "Agnieszka Chmielewska",
+  "Szymon Chrostowski",
+  "Katarzyna Pawluczyk",
+  "Barbara Radecka",
+  "Jacek Calik",
+  "Aleksandra Rudnicka"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Opdivo (niwolumab) w ramach programu lekowego „Leczenie pacjentów z rakiem nerki (ICD-10: C64)” w skojarzeniu z kabozantynibem",
+ "awa_nr": "BIP – 43/2024 analiza OT.423.1.23.2024",
+ "utworzono": "2024-03-27 11:49:20",
+ "poprawiono": "2024-07-25 16:53:30",
+ "data_wplyniecia": "2024-03-25",
+ "nr": "43/2024",
+ "lp": 43,
+ "rok": 2024,
+ "produkt_lista": "Opdivo, Nivolumabum, koncentrat do sporządzania roztworu do infuzji, 10 mg/ml, 1 fiol. 10 ml, GTIN: 05909991220518,Opdivo, Nivolumabum, koncentrat do sporządzania roztworu do infuzji, 10 mg/ml, 1 fiol. 4 ml, GTIN: 05909991220501",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

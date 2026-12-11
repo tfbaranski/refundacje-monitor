@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8396-39-2024-zlc",
+ "pola": {
+  "produkt": "fentanyl w postaci tabletek, fentanyl w postaci aerozolu do nosa, fentanyl w postaci systemu transdermalnego, metadon, morfina doustna, oksykodon, oksykodon w połączeniu z naloksonem, tapentadol",
+  "wskazanie": "nowotwory złośliwe, umiarkowany lub silny ból, który nie może być skutecznie leczony nieopoidowymi lekami przeciwbólowymi, ból w przebiegu chorób nowotworowych i nienowotworowych – u pacjentów, u których występują zaparcia poopioidowe",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4506.11.2023.3.WM; 22.03.2024",
+  "dotyczy": "przygotowanie materiałów analitycznych oraz wydanie stanowiska Prezesa Agencji"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Plik",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/039/RPT/OT.422.0.9.2024_opioidy_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "687665976de3e77036466b92a8ffe1ad3d3f64d9c0d2ab4e4a73169deb67c35c",
+   "rozmiar": 1327503,
+   "tekst": "teksty/aotmit/2024/039/RPT_687665976d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/039_RPT_68766597_OT.422.0.9.2024_opioidy_BIP.pdf"
+  },
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 57/2024 do zlecenia 39/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/039/ORP/U_98_20240429_o_57_fentanyl_metadon_morfina_oksykodon_tapentadol_31s_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e25e8a6e56b7f3757e6ff8af9f5e9e27371d322ade0729e36e91ede1583ce284",
+   "rozmiar": 289802,
+   "tekst": "teksty/aotmit/2024/039/ORP_e25e8a6e56.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/039_ORP_e25e8a6e_U_98_20240429_o_57_fentanyl_metadon_morfina_oksykodon_tapentadol_31s_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Opinia Prezesa",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/039/REK/2024%2004%2030%20Opinia%20BP.422.9.2024.MKS%20opioidy%20egz%20do%20wysyłki%20PDR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "6b7a2f08c07593a7b50faadda4cdd9a6f5f8d5950bb9bbd3891ffa083d66d42c",
+   "rozmiar": 319035,
+   "tekst": "teksty/aotmit/2024/039/REK_6b7a2f08c0.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/039_REK_6b7a2f08_2024_2004_2030_20Opinia_20BP.422.9.2024.MKS_20opioidy_20egz_20do_20wysyki_20PDR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-03-27 11:47:53",
+ "poprawiono": "2024-08-27 13:10:48",
+ "data_wplyniecia": "2024-03-22",
+ "nr": "39/2024",
+ "lp": 39,
+ "rok": 2024,
+ "produkt_lista": "fentanyl w postaci tabletek, fentanyl w postaci aerozolu do nosa, fentanyl w postaci systemu transdermalnego, metadon, morfina doustna, oksykodon, oksykodon w połączeniu z naloksonem, tapentadol",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

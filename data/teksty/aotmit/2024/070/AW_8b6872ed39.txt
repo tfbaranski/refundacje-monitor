@@ -1,0 +1,442 @@
+  
+Omvoh® (mirikizumab) w leczeniu dorosłych chorych 
+na wrzodziejące zapalenie jelita grubego 
+ 
+Analiza problemu decyzyjnego 
+Wersja 1.2 
+ 
+Wykonawca 
+MAHTA Sp. z o.o. 
+ul. Modra 90/111 
+02 - 661 Warszawa 
+Tel. biuro: +48 533 399 146 
+E-mail: biuro@mahta.pl 
+ 
+ 
+Przygotowano dla: 
+Eli Lilly Polska Sp. z o.o. 
+ 
+ 
+ 
+Warszawa, 05.07.2024 r. 
+ 
+Osoby do kontaktu: 
+  
+Cezary Pruszko 
+  
+tel.: +48 602 10 44 55 
+cezary.pruszko@mahta.pl 
+  
+Michał Jachimowicz 
+  
+tel.: +48 608 555 595 
+michal.jachimowicz@mahta.pl 
+MAHTA Sp. z o.o. 
+  
+Warszawa 02-661 
+ul. Modra 90/111 
+  
+zarejestrowana w Sądzie 
+Rejonowym dla m.st. Warszawy, 
+XIII Wydział Gospodarczy 
+Krajowego Rejestru Sądowego 
+  
+KRS: 0000331173 
+NIP: 521-352-90-98 
+REGON: 141874221 
+  
+Kapitał zakładowy: 
+5 000,00 PLN 
+opłacony w pełnej wysokości 
+  
+nr rachunku bankowego: 
+mBank 
+35 1140 2017 0000 4702 1008 6223 
+ Omvoh® (mirikizumab) w leczeniu dorosłych chorych na wrzodziejące zapalenie jelita grubego – analiza problemu 
+decyzyjnego 
+2 
+   
+  
+   
+ 
+W dniu 01.07.2024 r. Analiza problemu zdrowotnego została zaktualizowana w związku 
+z uwagami zawartymi w Piśmie OT.423.1.19.2023.8.KO. Pierwotnie analiza została 
+zakończona 31 października 2023 r.  
+Zgodnie z procedurami firmy MAHTA Sp. z o.o. raport został poddany wewnętrznej kontroli 
+jakości, korekcie językowej oraz kontroli merytorycznej przez Cezarego Pruszko  
+i Michała Jachimowicza. 
+Konflikt interesów:  
+Raport wykonano na zlecenie firmy Eli Lilly Polska Sp. z o.o., która finansowała pracę.  
+Autorzy nie mieli innego rodzaju konfliktu interesów.  
+ 
+ 
+  
+
+ Omvoh® (mirikizumab) w leczeniu dorosłych chorych na wrzodziejące zapalenie jelita grubego – analiza problemu 
+decyzyjnego 
+3 
+   
+  
+   
+ 
+Spis treści 
+Indeks skrótów ................................................................................................................ 5 
+Streszczenie .................................................................................................................... 8 
+1. Cel analizy ............................................................................................................... 12 
+2. Metodyka ................................................................................................................. 13 
+3. Problem zdrowotny ................................................................................................ 14 
+3.1. Populacja docelowa ........................................................................................... 14 
+3.2. Definicja i klasyfikacja ........................................................................................ 14 
+3.3. Etiologia i patogeneza ........................................................................................ 16 
+3.4. Rozpoznawanie.................................................................................................. 19 
+3.4.1. Skale oceny aktywności klinicznej WZJG ................................................... 22 
+3.5. Obraz kliniczny, przebieg naturalny, powikłania i rokowanie .............................. 24 
+3.5.1. Obraz kliniczny i przebieg naturalny ........................................................... 24 
+3.5.2. Rokowanie i powikłania .............................................................................. 28 
+3.5.3. Monitorowanie postępów choroby .............................................................. 30 
+3.6. Epidemiologia i obciążenie chorobą ................................................................... 34 
+3.7. Aktualne postępowanie medyczne ..................................................................... 39 
+3.7.1. Wytyczne kliniczne i sposób finansowania opcji terapeutycznych w Polsce 40 
+3.7.2. Aktualna praktyka kliniczna w Polsce ......................................................... 55 
+3.7.3. Niezaspokojona potrzeba lecznicza ........................................................... 57 
+4. Interwencja – mirikizumab ..................................................................................... 65 
+ Omvoh® (mirikizumab) w leczeniu dorosłych chorych na wrzodziejące zapalenie jelita grubego – analiza problemu 
+decyzyjnego 
+4 
+   
+  
+   
+ 
+4.1. Rekomendacje dotyczące finansowania mirikizumabu ....................................... 67 
+5. Komparatory ........................................................................................................... 72 
+5.1. Opis komparatorów ............................................................................................ 77 
+6. Efekty zdrowotne .................................................................................................... 88 
+7. Rodzaj i jakość dowodów ...................................................................................... 91 
+7.1. Kierunki analiz – PICOS ..................................................................................... 92 
+7.2. Sprawdzenie zgodności analizy problemu decyzyjnego z Rozporządzeniem MZ w 
+sprawie minimalnych wymagań .......................................................................... 95 
+8. Załączniki ................................................................................................................ 96 
+8.1. Wytyczne kliniczne – siła rekomendacji i poziom dowodów ................................ 96 
+8.2. Skale aktywności klinicznej WZJG ................................................................... 101 
+8.2.1. Skala nasilenia zapalenia zbiornika jelitowego ......................................... 101 
+8.2.2. Skala Sutherlanda .................................................................................... 102 
+8.2.3. Skala aktywności klinicznej WZJG wg Rachmilewitza (CAI) ..................... 102 
+8.2.4. Indeks Geboesa ....................................................................................... 103 
+9. Spis tabel .............................................................................................................. 105 
+10. Spis rysunków ...................................................................................................... 107 
+11. Bibliografia ............................................................................................................ 108 
+ 
+ Omvoh® (mirikizumab) w leczeniu dorosłych chorych na wrzodziejące zapalenie jelita grubego – analiza problemu 
+decyzyjnego 
+5 
+   
+  
+   
+ 
+Indeks skrótów 
+Skrót Rozwinięcie 
+5-ASA ang. 5-aminosalicylic acid – was 5-aminosalicylowy 
+6‐MP 6‐merkaptopuryna 
+ACG ang. American College of Gastroenterology – Amerykańskie Towarzystwo Gastroenterologiczne 
+ADA adalimumab 
+ADCY7 ang. Adenylate Cyclase 7 – cyklaza adenylowa typu 7 
+AGA ang. American Gastroenterological Association – Amerykańskie Stowarzyszenie Gastroenterologów  
+AIAT aminotransferaza alaninowa 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji w Polsce 
+APD Analiza Problemu Decyzyjnego 
+ASCRS ang. The American Society of Colon and Rectal Surgeons – Amerykańskie Towarzystwo Chirurgów Okrężnicy i Odbytnicy 
+AspAT aminotransferaza asparaginianowa 
+ASUC ang. acute severe ulcerative colitis – ostre zaostrzenie ciężkiego rzutu WZJG 
+ATC klasyfikacja anatomiczno-terapeutyczno-chemiczna 
+ATP adenozynotrifosforan 
+AWMSG ang. All Wales Medicines Strategy Group – walijska agencja oceny technologii medycznych 
+AZA azatiopryna 
+BSG ang. British Society of Gastroenterology – Brytyjskie Towarzystwo Gastroenterologiczne 
+CADTH ang. Canadian Agency for Drugs and Technologies in Health – kanadyjska agencja oceny technologii medycznych 
+CAI ang. Clinical Activity Index – skala aktywności klinicznej 
+CARD9 ang. Caspase Recruitment Domain Family Member 9 – domena rekrutacji kaspazy 9 
+ChLC Choroba Leśniowskiego-Crohna 
+CHMP ang. Committee for Medicinal Products for Human Use – Komitet ds. Produktów Leczniczych Stosowanych u Ludzi 
+ChPL Charakterystyka Produktu Leczniczego 
+CRC rak jelita grubego 
+CRP ang. C-Reactive Protein – białko C-reaktywne 
+ECCO ang. European Crohn’s and Colitis Organisation – Europejska Organizacja Choroby Leśniowskiego-Crohna i Wrzodziejącego Zapalenia Jelita Grubego 
+EMA ang. European Medicines Agency – Europejska Agencja Leków 
+FIL filgotynib 
+G-BA niem. Gemeinsamer Bundesausschuss – Wspólna Komisja Federalna 
+GOL golimumab 
+ Omvoh® (mirikizumab) w leczeniu dorosłych chorych na wrzodziejące zapalenie jelita grubego – analiza problemu 
+decyzyjnego 
+6 
+   
+  
+   
+ 
+Skrót Rozwinięcie 
+GRADE metodyka opracowywania i przedstawiania podsumowań dowodów naukowych 
+GRKK Wytyczne Grupy Roboczej Konsultanta Krajowego w dziedzinie Gastroenterologii  i Polskiego Towarzystwa Gastroenterologii 
+GVHD ang. graft versus host disease – choroba przeszczep przeciwko gospodarzowi 
+HAS fr. Haute Autorité de Santé – francuska agencja oceny technologii medycznych 
+HLA ang. Human Leukocyte Antigen – Ludzki Antygen Leukocytarny 
+HR ang. heart rate – tętno 
+HTA ang. health technology assessment – ocena technologii medycznych 
+IBD ang. inflammatory bowel disease – nieswoiste zapalenie jelit 
+IL interleukina 
+IL-23R receptor interleukiny-23 
+INF infliksymab 
+JAK ang. Janus activated kinases – kinazy janusowe 
+JAK1, JAK2, JAK3 ang. Janus-activated kinases – kinaza janusowa 1, 2, 3  
+JGP Jednorodne Grupy Pacjentów 
+m.c. masa ciała 
+MadCAM-1 ang. mucosal addressin cell adhesion molecule-1 – śluzówkowa cząsteczka adhezyjna komórki-1 
+MIRI mirikizumab 
+MRI ang. magnetic resonance imaging – rezonans magnetyczny 
+MTX metotreksat 
+MUC 2 mucyna 2 
+MZ Ministerstwo Zdrowia 
+n/d nie dotyczy 
+NICE ang. National Institute for Health and Care Excellence – agencja oceny technologii medycznych w Wielkiej Brytanii 
+NLPZ niesteroidowe leki przeciwzapalne 
+OB odczyn Biernackiego 
+OZA ozanimod 
+pANCA ang. antineutrophil cytoplasmic antibodies – przeciwciała przeciwko cytoplazmie neutrofili 
+PBAC ang. Pharmaceutical Benefits Advisory Committee – australijska agencja oceny technologii medycznych 
+PICOS ang. population, intervention, comparison, outcome, study, design – populacja, interwencja, komparatory, wyniki/punkty końcowe, metodyka 
+PMS ang. Partial Mayo Score – częściowa skala Mayo 
+PTG Polskie Towarzystwo Gastroenterologii 
+PUCAI ang. Pediatric Ulcerative Colitis Activity Index – pediatryczna skala oceny aktywności choroby 
+RELM β ang. resistin-like molecule β – cząsteczki β podobne do rezystyny  
+RTG roentgen 
+ Omvoh® (mirikizumab) w leczeniu dorosłych chorych na wrzodziejące zapalenie jelita grubego – analiza problemu 
+decyzyjnego 
+7 
+   
+  
+   
+ 
+Skrót Rozwinięcie 
+S1P ang. sphingosine-1-phosphate – sfingozyno-1-fosforan 
+SCFA ang. short chain fatty acids – krótkołańcuchowe kwasy tłuszczowe 
+SMC ang. Scottish Medicines Consortium – Szkockie Konsorcjum ds. Leków 
+Th1 limfocyt Th1 
+Th17 limfocyt Th17 
+TK tomografia komputerowa 
+TNF-α ang. tumor necrosis factor alpha – czynnik martwicy nowotworu alfa 
+TNF-β ang. tumor necrosis factor beta – czynnik martwicy nowotworu beta 
+TOF tofacytynib 
+UCDAI ang. Ulcerative Colitis Disease Activity Index – skala aktywności WZJG 
+UPA upadacytynib 
+USG ultrasonografia 
+UST ustekinumab 
+WED wedolizumab 
+WHO Światowa Organizacja Zdrowia 
+WPAI ang. Work Productivity and Activity Impairment Questionnaire – kwestionariusz wydajności pracy i upośledzenia aktywności 
+WZJG wrzodziejące zapalenie jelita grubego 
+  
+ Omvoh® (mirikizumab) w leczeniu dorosłych chorych na wrzodziejące zapalenie jelita grubego – analiza problemu 
+decyzyjnego 
+8 
+   
+  
+   
+ 
+Streszczenie 
+Celem Analizy Problemu Decyzyjnego (APD) jest określenie kierunków, zakresów i metod 
+dalszych analiz. W ramach tego dokumentu przedstawiono opis problemu zdrowotnego, 
+interwencji oraz technologii opcjonalnych. W następstwie tego zdefiniowano kryteria włączania 
+badań do analizy klinicznej według schematu PICOS (populacja, interwencja, komparator, 
+punkty końcowe, metodyka): 
+POPULACJA 
+Zgodnie z treścią Charakterystyki Produktu Leczniczego (ChPL), produkt leczniczy Omvoh® 
+(mirikizumab, MIRI) jest wskazany do stosowania w leczeniu dorosłych chorych z umiarkowanym do 
+ciężkiego wrzodziejącym zapaleniem jelita grubego, u których wystąpiła niewystarczająca odpowiedź 
+na leczenie konwencjonalne lub terapię biologiczną, utrata odpowiedzi na takie leczenie lub jego 
+nietolerancja.  
+Przedmiot wniosku dotyczy objęcia refundacją produktu leczniczego Omvoh® (mirikizumab)  
+w ramach Programu Lekowego B.55.  
+Szczegółowa charakterystyka wnioskowanej populacji docelowej została doprecyzowana zapisami 
+Programu Lekowego B.55. 
+NIEZASPOKOJONA POTRZEBA 
+WZJG jest najczęściej występującą nieswoistą chorobą zapalną jelit, a częstość jej występowania 
+w Europie stale wzrasta. Szacuje się, że w czasie 11 lat chorobowość WZJG w Polsce zwiększyła 
+się ponad 3-krotnie. 
+Złożony, przewlekły i nawracający charakter choroby istotnie ogranicza kontrolowanie objawów, 
+utrudniając tym samym pacjentom codzienne funkcjonowanie. Chorzy narażeni są również na rozwój 
+wielu współistniejących zaburzeń, a także znajdują się w grupie ryzyka zachorowania na raka jelita 
+grubego.  
+W terapii WZJG stosuje się obecnie leki zawierające kwas 5-aminosalicylowy (5-ASA), 
+kortykosteroidy, leki immunomodulujące, takie jak AZA i 6-MP, leki biologiczne oraz inhibitory kinaz 
+janusowych. Jednak mimo postępów w leczeniu farmakologicznym WZJG, choroba ta wciąż 
+stanowi duże wyzwanie terapeutyczne i istnieje duża, niezaspokojona potrzeba medyczna 
+dotycząca jego leczenia. Znaczna część chorych z czynną postacią WZJG o stopniu nasilenia od 
+umiarkowanego lub ciężkiego może wykazywać niewystarczającą odpowiedź na leki stosowane 
+w pierwszej linii leczenia. Wielu z tych chorych może wymagać wdrożenia leczenia kolejną linią 
+terapii, która może obejmować stosowanie leków biologicznych.  
+Terapie biologiczne, które stały się integralną częścią standardowego postępowania medycznego, 
+przyczyniły się do znacznej poprawy opieki nad chorymi z WZJG. Nie u wszystkich chorych 
+stosowane terapie biologiczne są jednak skuteczne. Szacuje się, że około 40-50% chorych 
+przyjmujących leki biologicznie, nie uzyska pierwotnej odpowiedzi na leczenie w pierwszym roku 
+terapii [EMA EPAR 2023]. Innym istotnym czynnikiem wpływającym na niezaspokojoną potrzebę 
+medyczną jest fakt, że u około 30% do 50% chorych, którzy pierwotnie reagują na terapię lekami 
+biologicznymi, występuje wtórny brak odpowiedzi na leczenie. W takiej sytuacji chorzy są narażeni 
+na wystąpienie zdarzeń niepożądanych bez osiągnięcia trwałych korzyści klinicznych. Wielu chorych 
+wymaga również zwiększenia częstości podawania leku i/lub zwiększenia wielkości dawki 
+ Omvoh® (mirikizumab) w leczeniu dorosłych chorych na wrzodziejące zapalenie jelita grubego – analiza problemu 
+decyzyjnego 
+9 
+   
+  
+   
+ 
+podtrzymującej. Modyfikacja dawkowania, może jednak skutkować nieoczekiwanym wzrostem 
+kosztów leczenia oraz ograniczać opłacalność terapii biologicznych. Przyczynia się również do 
+zmniejszenia komfortu chorego w trakcie przyjmowania leku. 
+Dodatkowo u wielu chorych, mimo stosowania zaawansowanego, innowacyjnego leczenia obecnie 
+dostępnymi terapiami, nie osiąga wystarczającej kontroli choroby, w tym kontroli stanu zapalnego 
+i redukcji objawów klinicznych, (takich jak nasilenie naglącego parcia na stolec, ból brzucha, krwawe 
+stolce czy zwiększona częstość wypróżnień).  
+Jednym z utrzymujących się objawów choroby (nawet w przypadku osiągnięcia remisji klinicznej 
+i wygojenia błony śluzowej potwierdzonej endoskopowo), pomimo stosowania leków biologicznych 
+jest również zapalenie błony śluzowej potwierdzone histologicznie. W licznych badaniach wykazano, 
+że utrzymujące się zapalenie błony śluzowej jest związane z wyższym odsetkiem nawrotów choroby. 
+Dodatkowo, mimo, że większość aktualnych metod leczenia WZJG jest dobrze tolerowana i ma 
+akceptowalny profil bezpieczeństwa, niektórych z terapii nie zaleca się do stosowania w określonych 
+podgrupach chorych. 
+ 
+Pomimo znacznego postępu w leczeniu WZJG, nadal istnieje więc duża niezaspokojona 
+potrzeba medyczna dotycząca metod leczenia wykorzystujących nowe mechanizmy działania. 
+Jednym z nowych leków biologicznych o innowacyjnym mechanizmie działania jest analizowany 
+w ramach niniejszego raportu mirikizumab. Lek ten, jest obecnie jedynym humanizowanym 
+przeciwciałem monoklonalnym klasy IgG4 przeciw interleukinie 23 (anty-IL-23), które wiąże się 
+selektywnie z podjednostką p19 ludzkiej cytokiny IL-23 i hamuje jej interakcję z receptorem IL-23, 
+zarejestrowanym w leczeniu WZJG. Skuteczność mirikizumabu w leczeniu WZJG o stopniu nasilenia 
+umiarkowanym do ciężkiego wykazano w randomizowanych badaniach klinicznych LUCENT-1 oraz 
+LUCENT-2. W badaniach klinicznych raportowano, że mirikizumab wykazuje skuteczność m.in. 
+w redukcji stanu zapalnego okrężnicy, którą odzwierciadlała poprawa wyników histologicznych 
+i endoskopowych. Osiągnięcie przez chorych endoskopowo-histologicznych punktów końcowych 
+w fazie indukcji było również związane z utrzymaniem odpowiedzi oraz poprawą jakości życia 
+w czasie leczenia podtrzymującego. W powyższych badaniach klinicznych, mirikizumab okazał się 
+również skuteczny w zakresie redukcji nasilenia naglącego parcia na stolec, które zostało uznane za 
+jeden z najbardziej uciążliwych objawów WZJG o znacznym negatywnym wpływie na jakość życia 
+chorych. 
+Uzyskane wyniki wskazują więc, że stosowanie mirikizumabu, może przyczynić się do poprawy 
+obecnych schematów leczenia WZJG. 
+Dodatkowo, mirikizumab cechuje korzystny profil bezpieczeństwa – leczenie MIRI związane 
+jest z porównywalną częstością występowania zdarzeń niepożądanych oraz przerwania 
+leczenia w porównaniu z placebo. Również odsetek ciężkich zakażeń oraz nowotworów złośliwych 
+w czasie leczenia mirikizumabem jest niski i porównywalny z placebo. 
+ 
+Podsumowując, istnieje duża niezaspokojona potrzeba medyczna dotycząca leczenia WZJG. 
+Z uwagi na powikłania choroby, które w krótkim czasie potrafią eskalować do rangi 
+śmiertelnych, istnieje silna potrzeba rozszerzenia chorym dostępu do nowych, 
+innowacyjnych terapii biologicznych o korzystnym profilu bezpieczeństwa.  
+W badaniach klinicznych wykazano, że produkt leczniczy Omvoh® (mirikizumab) może 
+stanowić preferowaną opcję terapeutyczną u chorych na WZJG. Świadczy to o dużym 
+terapeutycznym potencjale leku w analizowanym wskazaniu. 
+ Omvoh® (mirikizumab) w leczeniu dorosłych chorych na wrzodziejące zapalenie jelita grubego – analiza problemu 
+decyzyjnego 
+10 
+   
+  
+   
+ 
+INTERWENCJA 
+Mirikizumab jest humanizowanym przeciwciałem monoklonalnym klasy IgG4 przeciw interleukinie 23 
+(anty-IL-23), które wiąże się selektywnie z podjednostką p19 ludzkiej cytokiny IL-23 i hamuje jej 
+interakcję z receptorem IL-23. 
+IL-23, cytokina regulatorowa, wpływa na różnicowanie, ekspansję i przeżycie subpopulacji limfocytów 
+T (np. limfocytów Th17 i Tc17) oraz subpopulacji komórek uczestniczących w mechanizmie 
+odporności wrodzonej, stanowiących źródła cytokin efektorowych, w tym IL-17A, IL-17F i IL-22, które 
+przyczyniają się do rozwoju choroby zapalnej. U ludzi wykazano, że selektywne blokowanie IL-23 
+normalizuje wytwarzanie tych cytokin. 
+Schemat dawkowania mirikizumabu, zgodnie z ChPL Omvoh®, składa się z: 
+Dawka indukcyjna: 300 mg w infuzji dożylnej trwającej co najmniej 30 minut w tygodniach 0., 4. i 8. 
+Dawka podtrzymująca: 200 mg (tj. dwie ampułko-strzykawki lub dwa wstrzykiwacze półautomatyczne 
+napełnione) we wstrzyknięciu podskórnym co 4 tygodnie po zakończeniu dawkowania indukcyjnego. 
+Przedłużone leczenie indukcyjne: w przypadku braku osiągnięcia dostatecznej korzyści 
+terapeutycznej do 12 tyg. leczenia indukcyjnego, można kontynuować podawanie mirikizumabu 
+w dawce 300 mg w infuzji dożylnej w tyg. 12., 16. i 20. W przypadku wystąpienia odpowiedzi na 
+leczenie, chorzy mogą następnie przejść do przyjmowania mirikizumabu zgodnie ze schematem dla 
+dawki podtrzymującej. 
+Ponowna indukcja: Chorzy, u których stwierdzono utratę odpowiedzi terapeutycznej podczas 
+leczenia podtrzymującego mogą otrzymywać mirikizumab 300 mg w infuzji dożylnej co 4 tygodnie, 
+co daje łącznie 3 dawki. Jeśli ta dodatkowa terapia dożylna przyniesie korzyści kliniczne, chorzy 
+mogą wznowić podskórne podawanie mirikizumabu co 4 tygodnie. 
+Dodatkowo, w warunkach praktyki klinicznej mirikizumab będzie stosowany w populacji chorych, 
+definiowanej szczegółowo zapisami zaproponowanymi w ramach Programu Lekowego B.55.  
+KOMPARATOR 
+Zgodnie z najnowszymi wytycznymi dotyczącymi postępowania w przypadku wrzodziejącego 
+zapalenia jelita grubego (WZJG), w sytuacji, gdy standardowe leczenie nie jest wystarczająco 
+skuteczne, jest niewłaściwie tolerowane lub następuje utrata odpowiedzi na leczenie, zaleca się 
+zastosowanie w kolejnej linii leczenia leków biologicznych lub inhibitorów JAK.  
+Obecnie w Polsce leki biologiczne oraz inhibitory JAK są finansowane ze środków publicznych  
+w ramach Programu Lekowego B.55, który dotyczy leczenia wrzodziejącego zapalenia jelita grubego. 
+W ramach tego programu, finansowane są następujące leki: 
+• Wedolizumab (WED); 
+• Ustekinumab (UST); 
+• Tofacytynib (TOF); 
+• Ozanimod (OZA); 
+• Filgotynib (FIL); 
+• Infliksymab (INF); 
+• Upadacytynib (UPA). 
+Zgodnie z zapisami Programu Lekowego B.55. wymienione wyżej leki, finansowane są w dawce 
+zalecanej w ramach odpowiednich Charakterystyk Produktów Leczniczych. 
+ 
+Podsumowując aktualną praktykę kliniczną oraz obecnie finansowane leki w tym wskazaniu uznano, 
+iż głównymi komparatorami dla mirikizumabu (stosowanego zgodnie z zapisami Charakterystyki 
+ Omvoh® (mirikizumab) w leczeniu dorosłych chorych na wrzodziejące zapalenie jelita grubego – analiza problemu 
+decyzyjnego 
+11 
+   
+  
+   
+ 
+Produktu Leczniczego Omvoh® dożylnie w ramach indukcji remisji oraz podskórnie w ramach 
+leczenia podtrzymującego) jest wedolizumab i ustekinumab. Jedynie wedolizumab i ustekinumab 
+występują bowiem w postaci podania dożylnego i podskórnego. Warto przy tym zaznaczyć, że 
+dostępność do leków o różnych drogach podania pozwala na optymalizację terapii zgodnie 
+z preferencjami chorego, a ze względu na przewlekły i złożony charakter choroby, konieczność 
+indywidualizacji leczenia jest coraz częściej wymieniana w wytycznych klinicznych leczenia WZJG. 
+Dodatkowo, według statystyk NFZ, w II połowie 2022 roku, wedolizumab oraz ustekinumab w ramach 
+Programu Lekowego B.55. przyjmowało prawie 60% chorych. Szerokie wykorzystanie wedolizumabu 
+oraz ustekinumabu w populacji chorych z WZJG potwierdza również dokument NICE 2023. Zgodnie 
+z rekomendacją NICE wedolizumab oraz ustekinumab są najczęściej stosowanymi terapiami 
+w populacji chorych na WZJG, u których terapia inhibitorem TNF-α okazała się nieskuteczna lub 
+wystąpiła nietolerancja na takie leczenie. 
+PUNKTY KOŃCOWE 
+Punkty końcowe kluczowe do oceny skuteczności i bezpieczeństwa ocenianej interwencji tj.: 
+• remisja kliniczna; 
+• odpowiedź kliniczna; 
+• remisja objawowa; 
+• punkty końcowe związane z histologiczno-endoskopową oceną błony śluzowej (poprawa 
+endoskopowa, HEMI, HEMR); 
+• remisja kliniczna bez konieczności stosowania kortykosteroidów; 
+• nasilenie naglącego parcia na stolec; 
+• jakość życia (wynik kwestionariusza IBDQ, wynik w skali EQ-5D-5L VAS); 
+• ocena parametrów laboratoryjnych (stężenie kalprotektyny w kale, stężenie białka CRP); 
+• profil bezpieczeństwa. 
+METODYKA 
+• Opracowania wtórne (przeglądy systematyczne z lub bez metaanalizy); 
+• Badania eksperymentalne z grupą kontrolną (ocena skuteczności klinicznej 
+i bezpieczeństwa); 
+• Badania obserwacyjne z grupą kontrolną (ocena skuteczności praktycznej i ocena 
+bezpieczeństwa); 
+• Badania jednoramienne (ocena skuteczności i bezpieczeństwa analizowanej interwencji); 
+• Publikacje pełnotekstowe; 
+• Badania, w których udział brało co najmniej 10 chorych w grupie; 
+• Publikacje w językach: polskim i angielskim. 
+ Omvoh® (mirikizumab) w leczeniu dorosłych chorych na wrzodziejące zapalenie jelita grubego – analiza problemu 
+decyzyjnego 
+12 
+   
+  
+   
+ 
+1. Cel analizy 
+Zgodnie z Wytycznymi oceny technologii medycznych (HTA) Agencji Oceny Technologii 
+Medycznych i Taryfikacji (AOTMiT), stanowiącymi załącznik do Zarządzenia nr 40/2016 
+Prezesa Agencji Oceny Technologii Medycznych i Taryfikacji w sprawie wytycznych oceny 
+świadczeń opieki zdrowotnej, pełna ocena technologii medycznej powinna zawierać analizę 
+problemu decyzyjnego (APD).  
+Celem APD dla leku Omvoh® (mirikizumab) stosowanego w leczeniu wrzodziejącego 
+zapalenia jelita grubego jest określenie kierunków, zakresów i metod dalszych analiz. 

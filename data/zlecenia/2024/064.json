@@ -1,0 +1,111 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8474-64-2024-zlc",
+ "pola": {
+  "produkt": "Lynparza, Olaparibum, Tabletki powlekane, 100 mg, 56, tabl., GTIN: 05000456031325, Lynparza, Olaparibum, Tabletki powlekane, 150 mg, 56, tabl., GTIN: 05000456031318 we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "wskazanie": "„Leczenie olaparybem w skojarzeniu z octanem abirateronu chorych na opornego na kastrację raka gruczołu krokowego z przerzutami”",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2334.2023.24.MKO PLR.4500.2335.2023.22.MKO; 27.03.2024",
+  "dotyczy": "przygotowania analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "12.07.2024r. BIP – 64/2024 analiza OT.423.1.26.2024 Anna Kupiecka Prezes Zarządu Fundacja Onkocafe W uwadze wskazano, na zasadność poprawy leczenia raku gruczołu krokowego. Dostęp do skutecznej terapii niezależnie od statusu molekularnego jest szczególnie istotny i odpowiada na potrzeby pacjentów. Ponadto, zwrócono uwagę, iż dłuższy czas wolny od choroby to lepsza jakość życia pacjentów, z uwagi na rzadsze hospitalizacje i mniejszy wpływ na ich codzienne funkcjonowanie. Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 64/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/064/AW/064_AW_OT.423.1.26.2024_Lynparza_APD_zaczernione_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "3bc3d3523db916ee04bbf9179b3b51ff9c49b17cc82eb193ac7aef11ae7496c8",
+   "rozmiar": 2365642,
+   "tekst": "teksty/aotmit/2024/064/AW_3bc3d3523d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/064_AW_3bc3d352_064_AW_OT.423.1.26.2024_Lynparza_APD_zaczernione_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 64/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/064/AW/064_AW_OT.423.1.26.2024_Lynparza_AKL_zaczernione_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "6911d3a5ea011503afab3b71724b10f957121621f4c77fd8601d7ac66a2f2912",
+   "rozmiar": 6515198,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/064_AW_6911d3a5_064_AW_OT.423.1.26.2024_Lynparza_AKL_zaczernione_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 64/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/064/AW/064_AW_OT.423.1.26.2024_Lynparza_AE_zaczernione_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e8db421fa41e21d054d1d86c5d8995291b314ce23ed0ed9e67cbe37c5088427a",
+   "rozmiar": 1708855,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/064_AW_e8db421f_064_AW_OT.423.1.26.2024_Lynparza_AE_zaczernione_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 64/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/064/AW/064_AW_OT.423.1.26.2024_Lynparza_AWB_zaczernione_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "792a3693a2415ca98ab90ea4a0713cbe4335086aa6b5fac37cf375f1dd6a7ba5",
+   "rozmiar": 1322630,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/064_AW_792a3693_064_AW_OT.423.1.26.2024_Lynparza_AWB_zaczernione_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 64/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/064/AW/064_AW_OT.423.1.26.2024_Lynparza_Uzupełnienia_do_analiz_HTA_zaczernione_2.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "ead0b8ca12b06f1a080463bfc9046053e70f02b0866353d689d6b26e3cc80956",
+   "rozmiar": 442362,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/064_AW_ead0b8ca_064_AW_OT.423.1.26.2024_Lynparza_Uzupenienia_do_analiz_HTA_zaczernione_2.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 64/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/064/AWA/064_AWA_OT.423.1.26.2024_Lynparza_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e14c7ae2351de9d3cd0c0d1cd1c39f14385f9856230743dd96220a2a91f16819",
+   "rozmiar": 2177352,
+   "tekst": "teksty/aotmit/2024/064/AWA_e14c7ae235.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/064_AWA_e14c7ae2_064_AWA_OT.423.1.26.2024_Lynparza_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 64/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/064/UW/064_UW_FORM_OT.423.1.26.2024_Lynparza.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e9efd86af821d8bb02de7c2641187188729dbcf2749b8a1d266316431e272651",
+   "rozmiar": 56128,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/064_UW_e9efd86a_064_UW_FORM_OT.423.1.26.2024_Lynparza.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 69/2024 do zlecenia 64/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/064/SRP/U_177_2024015_s_69_Lynparza_olapribum_w%20ref_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "311ff8787b270a762c3594714f6921067df08a5a1717f3d1c8048c125a8f57ae",
+   "rozmiar": 265448,
+   "tekst": "teksty/aotmit/2024/064/SRP_311ff8787b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/064_SRP_311ff878_U_177_2024015_s_69_Lynparza_olapribum_w_20ref_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 72/2024 do zlecenia 64/2024.",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/064/REK/BP%20RP%2072_2024%20Lynparza%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "fd0fa7c47c59425c5bba57f07f137280faea50aadd4a7339ea94352c2e0d0a65",
+   "rozmiar": 453107,
+   "tekst": "teksty/aotmit/2024/064/REK_fd0fa7c47c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/064_REK_fd0fa7c4_BP_20RP_2072_2024_20Lynparza_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Anna Kupiecka Prezes Zarządu Fundacja Onkocafe"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Lynparza (olaparyb) w ramach programu lekowego: „Leczenie chorych na raka gruczołu krokowego (ICD-10: C61)”.",
+ "awa_nr": "BIP – 64/2024 analiza OT.423.1.26.2024",
+ "utworzono": "2024-04-11 16:17:59",
+ "poprawiono": "2024-08-02 12:07:53",
+ "data_wplyniecia": "2024-03-27",
+ "nr": "64/2024",
+ "lp": 64,
+ "rok": 2024,
+ "produkt_lista": "Lynparza, Olaparibum, Tabletki powlekane, 100 mg, 56, tabl., GTIN: 05000456031325, Lynparza, Olaparibum, Tabletki powlekane, 150 mg, 56, tabl., GTIN: 05000456031318 we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8746-195-2024-zlc",
+ "pola": {
+  "produkt": "Lorenzo's Oil, płyn, butelka 500 ml",
+  "wskazanie": "adrenoleukodystrofia",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45341.668.2024.5.KSz; 18.10.2024",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację środka spożywczego specjalnego przeznaczenia żywieniowego"
+ },
+ "dokumenty": [
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 141/2024 do zlecenia 195/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/195/SRP/U_334_20241209_s_141_Lorenzo's%20Oil_import_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "420f2b72f171d7aa94ec0f39416169beb525bdbd78252e2c72c2fad304bbae83",
+   "rozmiar": 252878,
+   "tekst": "teksty/aotmit/2024/195/SRP_420f2b72f1.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/195_SRP_420f2b72_U_334_20241209_s_141_Lorenzo_s_20Oil_import_zacz.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport do zlecenia 195/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/195/RPT/OT.4211.37.2024_Lorenzo's_Oil_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "dfee406e17e703b092a3b7cb1ca5209891404a2e4da3d2fa6af7eab68f1d12aa",
+   "rozmiar": 515309,
+   "tekst": "teksty/aotmit/2024/195/RPT_dfee406e17.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/195_RPT_dfee406e_OT.4211.37.2024_Lorenzo_s_Oil_BIP.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 147/2024 do zlecenia 195/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/195/REK/2024%2012%2020%20BP%20Rekomendacja%20nr%20147%202024%20Lorenzo's%20Oil%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "7e59201590c9c9d8e8156359cbe9fa74b685928cebfba9c9c036de7741e19218",
+   "rozmiar": 347290,
+   "tekst": "teksty/aotmit/2024/195/REK_7e59201590.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/195_REK_7e592015_2024_2012_2020_20BP_20Rekomendacja_20nr_20147_202024_20Lorenzo_s_20Oil_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-11-07 10:28:43",
+ "poprawiono": "2024-12-30 22:18:57",
+ "data_wplyniecia": "2024-10-18",
+ "nr": "195/2024",
+ "lp": 195,
+ "rok": 2024,
+ "produkt_lista": "Lorenzo's Oil, płyn, butelka 500 ml",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

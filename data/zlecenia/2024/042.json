@@ -1,0 +1,111 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8402-42-2024-zlc",
+ "pola": {
+  "produkt": "Cabometyx, Cabozantinibum, tabl. powl., 20 mg, 30 tabl., GTIN: 03582186003947, Cabometyx, Cabozantinibum, tabl. powl., 40 mg, 30 tabl., GTIN: 03582186003954",
+  "wskazanie": "we wskazaniu obejmującym terapię skojarzoną składającą się z kabozantynibu i niwolumabu w leczeniu raka nerkowokomórkowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2366.2023.19.KKL PLR.4500.2367.2023.20.KKL; 25.03.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "12.07.2024r. BIP – 42/2024 analiza OT.423.1.22.2024 KMonika Banaszkiewicz U uwadze odniesiono się do zarzutu analityków Agencji dotyczącego braku uwzględnienia opcji chemioterapeutycznych jako technologii alternatywnych dla ocenianego skojarzenia. Podkreślono, iż chemioterapia, jako technologia niecelowana, nie jest obecnie zalecana w leczeniu pacjentów z zaawansowanym rakiem nerkowokomórkowym (mRCC), a także wskazano korzyści z zastosowania inhibitorów kinaz tyrozynowych i immunoterapii w leczeniu I linii RCC. Uwaga nie wpływa na wnioskowanie. Jakub Żołnierek Uwaga 1 Uwaga odnosi się do zarzutu analityków Agencji dotyczącego braku uwzględnienia opcji chemioterapeutycznych jako technologii alternatywnych dla ocenianego skojarzenia. Wskazano, że obecne postępowanie terapeutyczne w zaawansowanym raku nerkowokomórkowym obejmuje przede wszystkim immunoterapię z wykorzystaniem inhibitorów PD1/PD-L1 lub CTLA4, a chemioterapia stosowana jest incydentalnie. Uwaga nie wpływa na wnioskowanie. Uwaga 2 W uwadze wskazano dwie opcje terapeutyczne, które w opinii eksperta powinny stanowić komparatory dla ocenianej technologii w analizie ekonomicznej. Warto zauważyć, iż wskazane opcje są zawężone względem komparatorów uwzględnionych przez wnioskodawcę. Uwaga nie wpływa na wnioskowanie. Uwaga 3 W uwadze wyrażono obawę, iż część populacji pacjentów z rakiem nerkowokomórkowym, m.in. z dużą masą guza, pełnoobjawowością czy dużą dynamiką choroby może nie znajdować skutecznej opcji postępowania farmakologicznego w ramach programu lekowego B.10. Uwaga nie wpływa na wnioskowanie. Uwaga 4 U uwadze zaproponowano alternatywny opis populacji pacjentów w kryteriach włączenia badań pierwotnych do przeglądu systematycznego wnioskodawcy. Warto zauważyć, iż zapis, do którego odniesiono się, został zdefiniowany przez wnioskodawcę. Uwaga nie wpływa na wnioskowanie. Uwaga 5 W uwadze wskazano, iż w raporcie Agencji względem porównania KABO + NIWO vs. SUN nie odniesiono się do punktów końcowych – odsetek całkowitych remisji oraz czas trwania odpowiedzi obiektywnych. Uwaga nie wpływa na wnioskowanie."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 42/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/042/AW/42_AWA_OT.423.1.22.2024_Cabometyx%20_APD_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "56f424025f9df5918d6472e9dc930fbecbd8a87fda9d40ab56c85f235c006fe8",
+   "rozmiar": 15747717,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/042_AW_56f42402_42_AWA_OT.423.1.22.2024_Cabometyx_20_APD_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 42/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/042/AW/42_AWA_OT.423.1.22.2024_Cabometyx%20_AKL_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "7b764233ac14a26001b80e6e82117bb5ff8428b25205658f606d5e14e836c626",
+   "rozmiar": 27540326,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/042_AW_7b764233_42_AWA_OT.423.1.22.2024_Cabometyx_20_AKL_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 42/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/042/AW/42_AWA_OT.423.1.22.2024_Cabometyx_AE_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "13a9d816fa75c5f4df0d2b55f1b9d5d4ef15c69458c02d5478954bbfbea08834",
+   "rozmiar": 20247292,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/042_AW_13a9d816_42_AWA_OT.423.1.22.2024_Cabometyx_AE_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 42/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/042/AW/42_AWA_OT.423.1.22.2024_Cabometyx%20_BIA_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "599ab967f21fcb48e8542aa3ed0ea2ad1471f862ce45127c4b31a22c11c92a3b",
+   "rozmiar": 5907188,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/042_AW_599ab967_42_AWA_OT.423.1.22.2024_Cabometyx_20_BIA_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 42/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/042/AW/42_AWA_OT.423.1.22.2024_Cabometyx%20_odpowiedz%20na%20minimalne%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "fee2a7e215a1d58cbc134ee84ca3e12a0971e699153fe8840240b697dd36c566",
+   "rozmiar": 1350218,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/042_AW_fee2a7e2_42_AWA_OT.423.1.22.2024_Cabometyx_20_odpowiedz_20na_20minimalne_20REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 42/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/042/AWA/42_AWA_OT.423.1.22.2024%20Cabometyx%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "af024f402039541a610eeca68342ff16cd67267b1a7a8aef21d2589d63e91f4d",
+   "rozmiar": 993023,
+   "tekst": "teksty/aotmit/2024/042/AWA_af024f4020.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/042_AWA_af024f40_42_AWA_OT.423.1.22.2024_20Cabometyx_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 42/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/042/UW/42_UW_FORM_OT.423.1.22.2024_Cabometyx_rak%20nerki.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "bfc07e7e98e76e07a0c4c85a7a4e817c9a3113c7e5b07e9644a8964ee50e83ac",
+   "rozmiar": 60078,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/042_UW_bfc07e7e_42_UW_FORM_OT.423.1.22.2024_Cabometyx_rak_20nerki.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 66/2024 do zlecenia 42/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/042/SRP/U_174_2024015_s_66_Cabometyx_cabozantinibum_%20w%20ref_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "2ef009146250fcf4130775e48bad15794a580f2ff99b20fac5be843f66238ad2",
+   "rozmiar": 321304,
+   "tekst": "teksty/aotmit/2024/042/SRP_2ef0091462.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/042_SRP_2ef00914_U_174_2024015_s_66_Cabometyx_cabozantinibum__20w_20ref_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 69/2024 do zlecenia 42/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/042/REK/2024%2007%2016%20BP%20Rekomendacja%20nr%2069%202024%20Cabometyx%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "443a73312efa5b98929eb7a338b6c2f03a8c1d7db8fd16bf962fe85a5d262ed4",
+   "rozmiar": 430573,
+   "tekst": "teksty/aotmit/2024/042/REK_443a73312e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/042_REK_443a7331_2024_2007_2016_20BP_20Rekomendacja_20nr_2069_202024_20Cabometyx_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "KMonika Banaszkiewicz",
+  "Jakub Żołnierek"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Cabometyx (kabozatynib) w ramach programu lekowego „Leczenie pacjentów z rakiem nerki (ICD-10: C64)” w skojarzeniu z niwolumabem",
+ "awa_nr": "BIP – 42/2024 analiza OT.423.1.22.2024",
+ "utworzono": "2024-03-27 11:48:53",
+ "poprawiono": "2024-07-25 16:51:23",
+ "data_wplyniecia": "2024-03-25",
+ "nr": "42/2024",
+ "lp": 42,
+ "rok": 2024,
+ "produkt_lista": "Cabometyx, Cabozantinibum, tabl. powl., 20 mg, 30 tabl., GTIN: 03582186003947, Cabometyx, Cabozantinibum, tabl. powl., 40 mg, 30 tabl., GTIN: 03582186003954",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

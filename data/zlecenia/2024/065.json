@@ -1,0 +1,120 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8476-65-2024-zlc",
+ "pola": {
+  "produkt": "Hemlibra, Emicizumabum, Roztwór do wstrzykiwań, 150 mg/ml, 1, fiol. 1 ml, GTIN: 07613326004763, Hemlibra, Emicizumabum, Roztwór do wstrzykiwań, 30 mg/ml, 1, fiol. 1 ml, GTIN: 07613326004756, Hemlibra, Emicizumabum, Roztwór do wstrzykiwań, 150 mg/ml, 1, fiol. 0,7 ml, GTIN: 07613326004534, Hemlibra, Emicizumabum, Roztwór do wstrzykiwań, 150 mg/ml, 1, fiol. 0,4 ml, GTIN: 07613326004442, we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2312.2023.11.WMO PLR.4500.2318.2023.11.WMO PLR.4500.2322.2023.11.WMO PLR.4500.2323.2023.13.WMO; 27.03.2024",
+  "dotyczy": "przygotowania analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "12.07.2024r. BIP – 65/2024 analiza OT.423.1.27.2024 Krzysztof Stanisław Adamcewicz Uwaga nr 1 do „3.1.2.2. Ocena analityków Agencji”; „4.1.4.1. Ocena jakości badań włączonych do przeglądu Wnioskodawcy” Uwaga niezasadna. W opinii Agencji brak przedstawienia badań porównujących emicizumab z najlepszą możliwą do zastosowania profilaktyką za pomocą koncentratów czynnika VIII we wnioskowanej populacji pacjentów definiowanej przez zapisy uzgodnionego programu lekowego stanowi istotne ograniczenie analiz HTA. Wskazywany przez Wnioskodawcę „efekt netto leczenia” nie dotyczy efektów leczenia emicizumabem w porównaniu z właściwym komparatorem w populacji docelowej. Uwaga nr 2 do „3.6. Technologie alternatywne wskazane przez Wnioskodawcę Tabela 13.” W ramach uwagi powtórzono argumenty Wnioskodawcy uzasadniające wybór komparatora. Odpowiedni komentarz dot. wyboru komparatora przedstawiono w AWA. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga nr 3 do „Rozdział 6.3, Tabela 42 oraz Rozdział 6.3.1.” Agencja przyjmuje wskazane przez Wnioskodawcę argumenty. Jednakże biorąc pod uwagę przedstawione w AWA dane w analizie wpływu na budżet Wnioskodawcy przeszacowano koszty zastosowania czynników VIII w populacji docelowej. Uwaga nr 4 do „Rozdział 6.3, Tabela 42” Uwaga zasadna. Przyjęte podejście stanowi podejście konserwatywne. Jednocześnie w opinii Agencji optymalne byłoby oparcie założeń o penetracji rynku przez emicizumab na podstawie innych danych niż założenie Wnioskodawcy. Uwaga nr 4 do „Rozdział 6.3, Tabela 42” Uwaga niezasadna. Twierdzenia, iż pacjenci z ciężką hemofilią A (spełniający kryteria włączenia do UPL) nie odnoszą korzyści z najlepszej możliwej do zastosowania terapii za pomocą czynnika VIII nie są poparte danymi klinicznymi. Na zastosowanie koncentratów czynnika VIII u pacjentów, którzy spełnialiby kryteria kwalifikacji do uzgodnionego programu lekowego wskazują również eksperci kliniczni ankietowani przez Agencję. W opinii Agencji prawidłowo podjęto próbę oszacowania kosztów terapii za pomocą koncentratów czynnika VIII w populacji docelowej. Należy jednak wskazać, iż brak wiarygodnych danych klinicznych dotyczących omawianego problemu zdrowotnego uniemożliwia precyzyjne oszacowanie oczekiwanych wyników zdrowotnych oraz kosztów porównywanych terapii."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 65/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/065/AW/65_AW_OT.423.1.27.2024_Hemlibra_APD_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "7e50380b600f53acf2d06d51a0a2ee3437591fea08b626ad7457aa5a81cca60f",
+   "rozmiar": 839475,
+   "tekst": "teksty/aotmit/2024/065/AW_7e50380b60.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/065_AW_7e50380b_65_AW_OT.423.1.27.2024_Hemlibra_APD_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 65/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/065/AW/65_AW_OT.423.1.27.2024_Hemlibra_AKL_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b4a3fb8dbe741dea84d86899e164c113d6650fa00255f3692183cf24b1d207f2",
+   "rozmiar": 1999333,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/065_AW_b4a3fb8d_65_AW_OT.423.1.27.2024_Hemlibra_AKL_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 65/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/065/AW/65_AW_OT.423.1.27.2024_Hemlibra_AE_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "802ff2904a6ed2c314e5587decb8b0055f108b87e53a5641913f25f4d2ce724b",
+   "rozmiar": 495105,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/065_AW_802ff290_65_AW_OT.423.1.27.2024_Hemlibra_AE_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 65/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/065/AW/65_AW_OT.423.1.27.2024_Hemlibra_BIA_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "5f7125c81c8cb7d906a73f0cba778d643dfcf325b6be597ef7b0cea0626f05ed",
+   "rozmiar": 671904,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/065_AW_5f7125c8_65_AW_OT.423.1.27.2024_Hemlibra_BIA_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 65/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/065/AW/65_AW_OT.423.1.27.2024_Hemlibra_AR_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "1c714a28d9f3734d6fc8f5b3cbd2692427c5ca75583ccf3271a08858524b4624",
+   "rozmiar": 260367,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/065_AW_1c714a28_65_AW_OT.423.1.27.2024_Hemlibra_AR_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 65/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/065/AW/65_AW_OT.423.1.27.2024_Hemlibra_Uzupelnienia_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "c4703fe0cb907e8ab1e8b6e4248e6d5d270c44156a9c77de076eb5c1920dd56b",
+   "rozmiar": 181482,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/065_AW_c4703fe0_65_AW_OT.423.1.27.2024_Hemlibra_Uzupelnienia_REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 65/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/065/AWA/65_AWA_OT.423.1.27.2024_Hemlibra_04.07.2024_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "64666878fef14fe149948de08a405c69d333b593595a87dc6b2454830cfb0ec6",
+   "rozmiar": 2118488,
+   "tekst": "teksty/aotmit/2024/065/AWA_64666878fe.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/065_AWA_64666878_65_AWA_OT.423.1.27.2024_Hemlibra_04.07.2024_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 65/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/065/UW/65_UW_FORM_OT.423.1.27.2024_Hemlibra.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "c261fe2323b03a6565118a664483190899e4c22da3a91f7054fd72ae2e9bd590",
+   "rozmiar": 53822,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/065_UW_c261fe23_65_UW_FORM_OT.423.1.27.2024_Hemlibra.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 68/2024 do zlecenia 65/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/065/SRP/U_176_2024015_s_68_Hemlibra_emicizumab_w%20ref_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "c8c9ed550c732e6506a80e5f99570693a1ac49561161102a4ec1b17e073cb9e3",
+   "rozmiar": 276611,
+   "tekst": "teksty/aotmit/2024/065/SRP_c8c9ed550c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/065_SRP_c8c9ed55_U_176_2024015_s_68_Hemlibra_emicizumab_w_20ref_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 71/2024 do zlecenia 65/2024.",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/065/REK/2024%2007%2019%20BP%20Rekomendacja%20nr%2071_2024%20Hemlibra%20publikacja_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "9bdd16e428edd31c14916e7f3bc8180ede508eeff284f1b6d8e98501c9eb69a2",
+   "rozmiar": 373434,
+   "tekst": "teksty/aotmit/2024/065/REK_9bdd16e428.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/065_REK_9bdd16e4_2024_2007_2019_20BP_20Rekomendacja_20nr_2071_2024_20Hemlibra_20publikacja_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Krzysztof Stanisław Adamcewicz"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Hemlibra (emicizumab) w ramach programu lekowego „Zapobieganie krwawieniom u dorosłych z ciężką hemofilią A niepowikłaną inhibitorem (ICD-10: D66)”",
+ "awa_nr": "BIP – 65/2024 analiza OT.423.1.27.2024",
+ "utworzono": "2024-04-11 16:22:23",
+ "poprawiono": "2024-07-22 15:26:25",
+ "data_wplyniecia": "2024-03-27",
+ "nr": "65/2024",
+ "lp": 65,
+ "rok": 2024,
+ "produkt_lista": "Hemlibra, Emicizumabum, Roztwór do wstrzykiwań, 150 mg/ml, 1, fiol. 1 ml, GTIN: 07613326004763, Hemlibra, Emicizumabum, Roztwór do wstrzykiwań, 30 mg/ml, 1, fiol. 1 ml, GTIN: 07613326004756, Hemlibra, Emicizumabum, Roztwór do wstrzykiwań, 150 mg/ml, 1, fiol. 0,7 ml, GTIN: 07613326004534, Hemlibra, Emicizumabum, Roztwór do wstrzykiwań, 150 mg/ml, 1, fiol. 0,4 ml, GTIN: 07613326004442, we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

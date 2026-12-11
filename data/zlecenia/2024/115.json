@@ -1,0 +1,52 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8583-115-2024-zlc",
+ "pola": {
+  "produkt": "Cytologia na podłożu płynnym w ramach Programu profilaktyki raka szyjki macicy",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "DLG.748.24.2024.DG; 19.07.2024",
+  "dotyczy": "Wydania rekomendacji w sprawie zasadności kwalifikacji cytologii na podłożu płynnym jako świadczenia gwarantowanych w zakresie programów zdrowotnych w części dotyczącej Programu profilaktyki raka szyjki macicy."
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/115/RPT/2024%2008%2013%20WS.420.11.2024%20LBC_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "967a490bd7c55a2050dbe8bba8ea8768f56041cad403b58e91c41f175f84b133",
+   "rozmiar": 2583186,
+   "tekst": "teksty/aotmit/2024/115/RPT_967a490bd7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/115_RPT_967a490b_2024_2008_2013_20WS.420.11.2024_20LBC_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 84/2024 do zlecenia 115/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/115/SRP/U_216_20240819_s_84_cytologia_kw%20św.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "8754d5d531847261cbb01c3e621198ff90d544aa1aa8d66eb558c7a212b99885",
+   "rozmiar": 286222,
+   "tekst": "teksty/aotmit/2024/115/SRP_8754d5d531.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/115_SRP_8754d5d5_U_216_20240819_s_84_cytologia_kw_20sw.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 87/2024 do zlecenia 115/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/115/REK/2024%2008%2021%20BP%20RP%2087_cytologia_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "fd88f73ca960a27559845808c099f72a6ea73a32e314589de08d4b14ce1601c1",
+   "rozmiar": 393021,
+   "tekst": "teksty/aotmit/2024/115/REK_fd88f73ca9.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/115_REK_fd88f73c_2024_2008_2021_20BP_20RP_2087_cytologia_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-07-24 17:11:44",
+ "poprawiono": "2024-11-19 12:46:41",
+ "data_wplyniecia": "2024-07-19",
+ "nr": "115/2024",
+ "lp": 115,
+ "rok": 2024,
+ "produkt_lista": "Cytologia na podłożu płynnym w ramach Programu profilaktyki raka szyjki macicy",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

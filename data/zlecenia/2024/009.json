@@ -1,0 +1,51 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8323-9-2024-zlc",
+ "pola": {
+  "produkt": "Opzelura, Ruksolitynib, krem 15 mg/g",
+  "wskazanie": "bielactwo nabyte",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.3153.2023.2.KB; 30.01.2024"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/009/RPT/WS.4211.5.2024_Opzelura_Raport.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "ab14c3ebfe01b122792bd4bcce3105bddfba5a1d0abde5dd807643ae4ac56ee2",
+   "rozmiar": 27866114,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/009_RPT_ab14c3eb_WS.4211.5.2024_Opzelura_Raport.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 28/2024 do zlecenia 9/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/009/SRP/U_68_20240402_s_28_Opzelura_ruksolitynib_import_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "387f88cf06b98c44af93cf89656ffbe3d8f787fe0c067ab6449036172d5088ec",
+   "rozmiar": 255888,
+   "tekst": "teksty/aotmit/2024/009/SRP_387f88cf06.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/009_SRP_387f88cf_U_68_20240402_s_28_Opzelura_ruksolitynib_import_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 30/2024 do zlecenia 9/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/009/REK/2024_04_05_BP_RP_nr_30_2024_Opzelura_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "bf51af8a24fc7d0fa83f8514f6b5a483a53adeb1bae48c40b5e5773b9669b610",
+   "rozmiar": 403029,
+   "tekst": "teksty/aotmit/2024/009/REK_bf51af8a24.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/009_REK_bf51af8a_2024_04_05_BP_RP_nr_30_2024_Opzelura_BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-02-05 18:23:11",
+ "poprawiono": "2024-04-08 13:46:05",
+ "data_wplyniecia": "2024-01-30",
+ "nr": "9/2024",
+ "lp": 9,
+ "rok": 2024,
+ "produkt_lista": "Opzelura, Ruksolitynib, krem 15 mg/g",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

@@ -1,0 +1,109 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8618-132-2024-zlc",
+ "pola": {
+  "produkt": "Trodelvy, Sacituzumabum govitecanum, Proszek do sporządzania koncentratu roztworu do infuzji, 200 mg, 50 ml, GTIN: 05391507146816",
+  "wskazanie": "w ramach programu lekowego B.9.FM. leczenie chorych na raka piersi (ICD-10: C50)",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2455.2024.4.MKO; 06.08.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "25.10.2024r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 132/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/132/AW/132_AW_Trodelvy_WS.423.2.2024_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b391b8afe3260b0710ad6967bed66163ac5a564651d16859c1bcb5e2953a9d64",
+   "rozmiar": 4927900,
+   "tekst": "teksty/aotmit/2024/132/AW_b391b8afe3.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/132_AW_b391b8af_132_AW_Trodelvy_WS.423.2.2024_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 132/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/132/AW/132_AW_Trodelvy_WS.423.2.2024_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "11a4bea1468b59acc6c0bb62bc565e096af6fcbf236a79e73dd6456936aa8a14",
+   "rozmiar": 22352217,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/132_AW_11a4bea1_132_AW_Trodelvy_WS.423.2.2024_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 132/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/132/AW/132_AW_Trodelvy_WS.423.2.2024_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "c0905d44ccac51565c728474216cbff3e5b3c312fe6d1c3f216725b41c2435d6",
+   "rozmiar": 11241515,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/132_AW_c0905d44_132_AW_Trodelvy_WS.423.2.2024_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na budżet do zlecenia 132/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/132/AW/132_AW_Trodelvy_WS.423.2.2024_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "9498fbd253d4e98c6996cf789e8a78cdaa711e329876eebef006014a58b54444",
+   "rozmiar": 5936730,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/132_AW_9498fbd2_132_AW_Trodelvy_WS.423.2.2024_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 132/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/132/AW/132_AW_Trodelvy_WS.423.2.2024_odp%20wym%20min.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "05de600c6145eb751b1ae9593a57059f19222220bb95e1893ccd88afaef436d7",
+   "rozmiar": 196392,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/132_AW_05de600c_132_AW_Trodelvy_WS.423.2.2024_odp_20wym_20min.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 132/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/132/AWA/132_WS.423.2.2024_Trodelvy_AWA_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "423f7a5bf5ea0d27c1b9dcc8da62f141d0dbb264b2333a67cb64cde95153fd13",
+   "rozmiar": 1614215,
+   "tekst": "teksty/aotmit/2024/132/AWA_423f7a5bf5.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/132_AWA_423f7a5b_132_WS.423.2.2024_Trodelvy_AWA_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 132/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/132/UW/132_UW_FORM_WS.423.2.2024_Trodelvy.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "0b570b498ac222e0cfefc46ece54eebeb7ea93311c08298a96b8ce5397a3f875",
+   "rozmiar": 62565,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/132_UW_0b570b49_132_UW_FORM_WS.423.2.2024_Trodelvy.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 113/2024 do zlecenia 132/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/132/SRP/U_287_20241028_s_113_Trodelvy_w_ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "3878327c65e948c631861749bcaffd7999675d7fde8c889fc993bea451a616df",
+   "rozmiar": 269282,
+   "tekst": "teksty/aotmit/2024/132/SRP_3878327c65.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/132_SRP_3878327c_U_287_20241028_s_113_Trodelvy_w_ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 118/2024 do zlecenia 132/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/132/REK/2024%2010%2031%20BP%20RP%20118_2024%20Trodelvy%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "7e7b2bcb0f70a84c4c8e71e8797df6ba70fead25b011639ec8484ed8fd59ac24",
+   "rozmiar": 366745,
+   "tekst": "teksty/aotmit/2024/132/REK_7e7b2bcb0f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/132_REK_7e7b2bcb_2024_2010_2031_20BP_20RP_20118_2024_20Trodelvy_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-08-12 17:11:43",
+ "poprawiono": "2024-11-07 16:09:37",
+ "data_wplyniecia": "2024-08-06",
+ "nr": "132/2024",
+ "lp": 132,
+ "rok": 2024,
+ "produkt_lista": "Trodelvy, Sacituzumabum govitecanum, Proszek do sporządzania koncentratu roztworu do infuzji, 200 mg, 50 ml, GTIN: 05391507146816",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

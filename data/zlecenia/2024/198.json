@@ -1,0 +1,111 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8752-198-2024-zlc",
+ "pola": {
+  "produkt": "Ebglyss, Lebrikizumabum, Roztwór do wstrzykiwań we wstrzykiwaczu, 250 mg, 2 ml, GTIN: 08430308134084; Ebglyss, Lebrikizumabum, Roztwór do wstrzykiwań w ampułko-strzykawce, 250 mg, 2 ml, GTIN: 08430308134091",
+  "wskazanie": "wynikające ze złożonych wniosków",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.3052.2024.11.RBO; PLR.4500.3053.2024.11.RBO; 03.11.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "21.02.2025r. BIP – 198/2024, OT.423.1.73.2024 Anita Chmielińska Rozdział 4.1.4 (str. 45) XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXX Uwaga nie wpływa na wnioskowanie z AWA. Rozdział 4.1.3.2. (str. 44) Rozdział 4.3 (str. 66) Wnioskodawca odniósł się do uwagi analityków Agencji, dotyczącej małego odsetka populacji pediatrycznej i przewagi pacjentów z umiarkowaną postacią AZS w badaniach włączonych do AKL. W opinii Wnioskodawcy przekrój wiekowy chorych, jak i stopień zaawansowania choroby w badaniach jest zbliżony do populacji wnioskowanej. Uwaga nie wpływa na wnioskowanie z AWA. Rozdział 4.1.3.2. (str. 44) Rozdział 4.3 (str. 66) Wnioskodawca odniósł się do ograniczeń wskazanych przez siebie w AKL dot. różnic w stosowaniu TCS jako terapii ratunkowej i warunku wcześniejszego stosowania leczenia ogólnego pomiędzy badaniami oraz braku analiz w podgrupach. Powtórzono wyjaśnienia przedstawione w AWA, podkreślono też, że pod względem wyniku EASI, populacja z badań pierwotnych była w pełni zgodna z populacją wnioskowaną a przekrój populacji uczestniczącej w badaniach klinicznych odzwierciedla przekrój populacji rzeczywistej. Uwaga nie wpływa na wnioskowanie z AWA. Rozdział 4.1.3.2. (str. 44) Rozdział 4.3 (str. 66) Wnioskodawca odniósł się do ograniczeń wskazanych przez siebie w AKL dot. przedstawienia wyników dla populacji szerszych /XXXX niż wnioskowana. Przedstawiono dodatkowe wyjaśnienia. Ponadto zdaniem Wnioskodawcy wnioski sformułowane na podstawie przeprowadzonych porównań dla szerszej populacji są spójne, stąd nie ma podstaw, aby twierdzić, że wyniki dla populacji ściśle odpowiadającej każdemu porównaniu miałyby odbiegać od tych przedstawionych w analizach. Uwaga nie wpływa na wnioskowanie z AWA. Rozdział 5.3.1. (str. 79) Wnioskodawca odniósł się do ograniczeń wskazanych przez siebie w AE dot. XXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXX . Wnioskodawca powtórzył argumentację przedstawioną w analizie ekonomicznej. Uwaga nie wpływa na wnioskowanie z AWA. Rozdział 5.3.2. (str. 80) XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXX Uwaga nie wpływa na wnioskowanie z AWA. Rozdział 6.3, 6.1, 6.4 oraz rozdz. 10 W uwadze odniesiono się do komentarza Analityków dotyczącego oszacowanej liczebności populacji w BIA. Analitycy zgadzają się z Wnioskodawcą co do oszacowania populacji stosującej lebrykizumab w II roku refundacji – XXXXXXXXXX wynika z omyłki pisarskiej. Uwaga nie wpływa na wnioskowanie z AWA. Rozdział 6.4 i rozdz. 10 Wnioskodawca odniósł się do uwagi Analityków dot. wykorzystania danych z programu lekowego B.35 do XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX we wnioskowanym wskazaniu. Przedstawiono dodatkowe wyjaśnienia. Komentarz nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 198/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/198/AW/198_AW_OT.423.1.73.2024_Ebglyss_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "f3adc62ba00165b87698f66782b84e645616e90830ed9bfb9e3a32da35aa33f7",
+   "rozmiar": 1061721,
+   "tekst": "teksty/aotmit/2024/198/AW_f3adc62ba0.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/198_AW_f3adc62b_198_AW_OT.423.1.73.2024_Ebglyss_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 198/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/198/AW/198_AW_OT.423.1.73.2024_Ebglyss_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "7a32cd5c52b72f14b7afe30a1f1d80168f3fb1baf347e3d27237521de2af9f43",
+   "rozmiar": 5822126,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/198_AW_7a32cd5c_198_AW_OT.423.1.73.2024_Ebglyss_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 198/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/198/AW/198_AW_OT.423.1.73.2024_Ebglyss_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "4a999565aa8dd1fd264b4d5ff875d65dc866d2b9785cf9b47004cc91d03622a6",
+   "rozmiar": 6503495,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/198_AW_4a999565_198_AW_OT.423.1.73.2024_Ebglyss_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 198/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/198/AW/198_AW_OT.423.1.73.2024_Ebglyss_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "a2213cfe7d9a516c3cfa2b3bc3acf2abbd113f86e9b16554569713978cbcc68f",
+   "rozmiar": 1820080,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/198_AW_a2213cfe_198_AW_OT.423.1.73.2024_Ebglyss_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 198/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/198/AW/198_AW_OT.423.1.73.2024_Ebglyss_ODP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "80697b6f708b0e5a43c31cd40e029ad21d0b9196fbd902f96cea9ddf1c875b88",
+   "rozmiar": 156658,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/198_AW_80697b6f_198_AW_OT.423.1.73.2024_Ebglyss_ODP.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 198/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/198/AWA/198_AWA_%20OT.423.1.73.2024_Ebglyss_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "4d8f803cfd56bf126bb66fc363899a8c51f9b993f6b2372282851d67e44e6fc4",
+   "rozmiar": 1824779,
+   "tekst": "teksty/aotmit/2024/198/AWA_4d8f803cfd.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/198_AWA_4d8f803c_198_AWA__20OT.423.1.73.2024_Ebglyss_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 198/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/198/UW/198_UW_FORM_OT.423.1.73.2024_Ebglyss.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "252b936dcf8eb78865af23c716591394f32aedcfa79d8443fe798980fa50e7f3",
+   "rozmiar": 56055,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/198_UW_252b936d_198_UW_FORM_OT.423.1.73.2024_Ebglyss.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 21/2025 do zlecenia 198/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/198/SRP/U_55_20250224_s_21_Ebglyss_w_ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "40f5fc8c3a2fbfde46760464ab221dddeba0f12f0f4dd9ab51783afee4a60488",
+   "rozmiar": 421707,
+   "tekst": "teksty/aotmit/2024/198/SRP_40f5fc8c3a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/198_SRP_40f5fc8c_U_55_20250224_s_21_Ebglyss_w_ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 21/2025 do zlecenia MZ nr 198/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/198/REK/2025%2002%2026%20BP%20RP%2021_2025%20Ebglyss%20BIP_REOPTR%201.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "89032501d4d94f4e6c8c61618ac82b6fac37edf0da54a3c69ae0753b089da9d8",
+   "rozmiar": 407414,
+   "tekst": "teksty/aotmit/2024/198/REK_89032501d4.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/198_REK_89032501_2025_2002_2026_20BP_20RP_2021_2025_20Ebglyss_20BIP_REOPTR_201.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Anita Chmielińska"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Ebglyss (lebrykizumab) w ramach programu lekowego: „Leczenie chorych z atopowym zapaleniem skóry (ICD-10: L20)”",
+ "awa_nr": "BIP – 198/2024, OT.423.1.73.2024",
+ "utworzono": "2024-11-07 11:58:37",
+ "poprawiono": "2025-03-05 10:22:23",
+ "data_wplyniecia": "2024-11-03",
+ "nr": "198/2024",
+ "lp": 198,
+ "rok": 2024,
+ "produkt_lista": "Ebglyss, Lebrikizumabum, Roztwór do wstrzykiwań we wstrzykiwaczu, 250 mg, 2 ml, GTIN: 08430308134084; Ebglyss, Lebrikizumabum, Roztwór do wstrzykiwań w ampułko-strzykawce, 250 mg, 2 ml, GTIN: 08430308134091",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

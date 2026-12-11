@@ -1,0 +1,52 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8589-118-2024-zlc",
+ "pola": {
+  "produkt": "Oznaczanie alfa-fetoproteiny w ramach nieinwazyjnej diagnostyki prenatalnej",
+  "podstawa": "art. 31e-h ust. o św.",
+  "znak": "DLG.748.9.2024.EM; 18.07.2024",
+  "dotyczy": "Wydania rekomendacji w sprawie zasadności usunięcia świadczenia opieki zdrowotnej: Oznaczanie alfa-fetoproteiny w ramach nieinwazyjnej diagnostyki prenatalnej z wykazu świadczeń gwarantowanych w zakresie programów zdrowotnych w części dotyczącej Programu badań prenatalnych"
+ },
+ "dokumenty": [
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 106/2024 do zlecenia 118/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/118/SRP/U_270_20241014_s_106_alfa-fetoproteiny_31h_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b45e567dec3f7cb9680796352ee0857296011b476f5b3ea787f045ffdf547587",
+   "rozmiar": 243751,
+   "tekst": "teksty/aotmit/2024/118/SRP_b45e567dec.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/118_SRP_b45e567d_U_270_20241014_s_106_alfa-fetoproteiny_31h_REOPTR.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/118/RPT/2024%2010%2009%20WS.421.1.2024%20RAPORT%20%20AFP_%20estriol_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "d7615f9601479ee66b44c7f130ef7b9437abc447d41ff9441dfb0113aa4e2c0b",
+   "rozmiar": 914838,
+   "tekst": "teksty/aotmit/2024/118/RPT_d7615f9601.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/118_RPT_d7615f96_2024_2010_2009_20WS.421.1.2024_20RAPORT_20_20AFP__20estriol_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 110/2024 do zlecenia MZ nr 118/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/118/REK/2024%2010%2015%20BP%20Rekomendacja%20nr%20110%202024%20usuniecie%20AFP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "29dd79b4ad1f8bbf05ea355b2c715b95c924f31e0f8a5df56ff71a8f4aa1c55c",
+   "rozmiar": 351889,
+   "tekst": "teksty/aotmit/2024/118/REK_29dd79b4ad.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/118_REK_29dd79b4_2024_2010_2015_20BP_20Rekomendacja_20nr_20110_202024_20usuniecie_20AFP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-07-24 18:07:33",
+ "poprawiono": "2024-10-22 13:21:10",
+ "data_wplyniecia": "2024-07-18",
+ "nr": "118/2024",
+ "lp": 118,
+ "rok": 2024,
+ "produkt_lista": "Oznaczanie alfa-fetoproteiny w ramach nieinwazyjnej diagnostyki prenatalnej",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

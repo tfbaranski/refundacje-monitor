@@ -1,0 +1,108 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8667-156-2024-zlc",
+ "pola": {
+  "produkt": "Tavneos, Avacopanum, kaps. twarde, 10 mg, 30 szt, GTIN: 04150174419323; Tavneos, Avacopanum, kaps. twarde, 10 mg, 180 szt, GTIN: 04150174419491 we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "wskazanie": "wynikające ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1603.2024.12.DGO; PLR.4500.1605.2024.13.DGO; 09.08.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji.",
+  "termin_uwag": "22.11.2024r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 156/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/156/AW/156_AW_OT.423.1.54.2024_Tavneos_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "7e65811529e15bf97b4d164ee342633ae19bba3e841d4f584c5b0bc08226753d",
+   "rozmiar": 18123716,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/156_AW_7e658115_156_AW_OT.423.1.54.2024_Tavneos_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 158/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/156/AW/156_AW_OT.423.1.54.2024_Tavneos_AK.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e697268837fd71c0982c05767fb62ceca1626ba067fbcdb316b23500169eb3ca",
+   "rozmiar": 14270693,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/156_AW_e6972688_156_AW_OT.423.1.54.2024_Tavneos_AK.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 156/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/156/AW/156_AW_OT.423.1.54.2024_Tavneos_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "6a62a6d6dc5d0c826a732d6b99139eaf3a45ba745128b472238c89df2cd155fa",
+   "rozmiar": 16140197,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/156_AW_6a62a6d6_156_AW_OT.423.1.54.2024_Tavneos_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na budżet do zlecenia 156/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/156/AW/156_AW_OT.423.1.54.2024_Tavneos_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "eb6edaf2eb603bb597ac3c4421e5f327bfaf3d68528904b83e98b1d0a36336cc",
+   "rozmiar": 4825035,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/156_AW_eb6edaf2_156_AW_OT.423.1.54.2024_Tavneos_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 156/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/156/AW/156_AW_OT.423.1.54.2024_Tavneos_UZUP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "4225b66dc53eb927fc23ba7e2925df7c184b7b6944afc5f347d8f724266a0168",
+   "rozmiar": 1824921,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/156_AW_4225b66d_156_AW_OT.423.1.54.2024_Tavneos_UZUP.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 156/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/156/AWA/156_AWA_OT.423.1.54.2024_Tavneos_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "66d25abe7b5bb4e3f5c815da578a75403efe1831c50a910dbcce0b72e4248498",
+   "rozmiar": 2679635,
+   "tekst": "teksty/aotmit/2024/156/AWA_66d25abe7b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/156_AWA_66d25abe_156_AWA_OT.423.1.54.2024_Tavneos_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 156/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/156/UW/156_UW_FORM_OT.423.1.54.2024_Tavneos.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "44710c3abe0d747774bfe1b15bb9681fa32341fc3e6d82e2942b015ae9874df0",
+   "rozmiar": 56458,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/156_UW_44710c3a_156_UW_FORM_OT.423.1.54.2024_Tavneos.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 132/2024 do zlecenia 156/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/156/SRP/U_314_20241125_s_132_Tavneos_w%20ref_zacz_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "710adcba1d1fc7aaee59480b3fd02208892fc4ccaf8a26080383cc1242d17aa9",
+   "rozmiar": 378220,
+   "tekst": "teksty/aotmit/2024/156/SRP_710adcba1d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/156_SRP_710adcba_U_314_20241125_s_132_Tavneos_w_20ref_zacz_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 137/2024 do zlecenia MZ nr 156/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/156/REK/2024%2012%2002%20BP%20Rekomendacja%20nr%20137%202024%20Tavneos%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "8e931886bf4da793596294cab3539bd6a75706e04d1d6acb3f866aad592ad467",
+   "rozmiar": 385599,
+   "tekst": "teksty/aotmit/2024/156/REK_8e931886bf.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/156_REK_8e931886_2024_2012_2002_20BP_20Rekomendacja_20nr_20137_202024_20Tavneos_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-08-30 10:54:18",
+ "poprawiono": "2024-12-12 16:00:13",
+ "data_wplyniecia": "2024-08-09",
+ "nr": "156/2024",
+ "lp": 156,
+ "rok": 2024,
+ "produkt_lista": "Tavneos, Avacopanum, kaps. twarde, 10 mg, 30 szt, GTIN: 04150174419323; Tavneos, Avacopanum, kaps. twarde, 10 mg, 180 szt, GTIN: 04150174419491 we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

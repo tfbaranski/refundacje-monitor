@@ -1,0 +1,52 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8606-126-2024-zlc",
+ "pola": {
+  "produkt": "Oznaczanie stężenia wapnia całkowitego w surowicy krwi. ICD9:077",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "DLG.781.10.2023.TK; 25.07.2024",
+  "dotyczy": "Przygotowania rekomendacji odnośnie wprowadzenia do świadczeń gwarantowanych z zakresu podstawowej opieki zdrowotnej badania wykonywanego na zlecenie lekarza POZ pt. „Oznaczanie stężenia wapnia całkowitego w surowicy krwi. ICD9:077”"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport WS.420.13.2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/126/RPT/2024%2009%2005%20WS.420.13.2024%20CaT_POZ%20RAPORT%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "f439ae367dafc311c15d7fd5c8e8bd5a2ac7ce2e4b0b73d2e991313952956e32",
+   "rozmiar": 1962805,
+   "tekst": "teksty/aotmit/2024/126/RPT_f439ae367d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/126_RPT_f439ae36_2024_2009_2005_20WS.420.13.2024_20CaT_POZ_20RAPORT_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 90/2024 do zlecenia 126/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/126/SRP/U_239_20240909_s_90_wapn_kw%20swiadczenia_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "3e77baa14434a9018f22c0c9fae2206f3878ec5ce15c6892eeae9186761e605f",
+   "rozmiar": 256024,
+   "tekst": "teksty/aotmit/2024/126/SRP_3e77baa144.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/126_SRP_3e77baa1_U_239_20240909_s_90_wapn_kw_20swiadczenia_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 93/2024 do zlecenia 126/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/126/REK/2024%2009%2017%20BP%20RP%2093_2024%20CaT_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "d61d7754d8b52798681c399733aa6175726f978f8d0e3c579a4a8b1ca110cac6",
+   "rozmiar": 330793,
+   "tekst": "teksty/aotmit/2024/126/REK_d61d7754d8.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/126_REK_d61d7754_2024_2009_2017_20BP_20RP_2093_2024_20CaT_BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-08-01 16:16:38",
+ "poprawiono": "2024-09-23 11:53:06",
+ "data_wplyniecia": "2024-07-25",
+ "nr": "126/2024",
+ "lp": 126,
+ "rok": 2024,
+ "produkt_lista": "Oznaczanie stężenia wapnia całkowitego w surowicy krwi. ICD9:077",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

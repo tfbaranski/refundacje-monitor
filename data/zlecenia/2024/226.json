@@ -1,0 +1,111 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8809-226-2024-zlc",
+ "pola": {
+  "produkt": "Keytruda, Pembrolizumabum, Koncentrat do sporządzania roztworu do infuzji, 25 mg/ml, 4 ml, GTIN: 05901549325126",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.3327.2024.20.ELA; 22.11.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "24.01.2025r. BIP – 226/2024 analiza OT.423.1.77.2024 Szymon Chrostowski Fundacja Wygrajmy Zdrowie Uwaga ogólna wskazująca na istotność, z punktu widzenia pacjentów, uzupełnienia programu lekowego o terapię pembrolizumabem w II linii leczenia raka urotelialnego. Uwaga nie wpływa na wnioskowanie z AWA. Paweł Zaremba MSD Polska Dystrybucja Sp. z o.o. Uwaga dotyczy szacunków populacji spełniającej kryteria włączenia do proponowanego programu lekowego podanych przez ekspertów ankietowanych przez AOTMiT. W opinii wnioskodawcy jest mało prawdopodobne, aby populacja kwalifikująca się do terapii pembrolizumabem w proponowanym programie lekowym przewyższyła liczebnością populację pacjentów otrzymujących terapię podtrzymującą awelumabem w ramach PL B.141 FM. Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 226/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/226/AW/226_AW_Keytruda_OT.423.1.77.2024_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "1b05a2fccabedf8338f72c1a3a5807fb3b32bc1814831ab0c06d5f6984e23a8d",
+   "rozmiar": 13077454,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/226_AW_1b05a2fc_226_AW_Keytruda_OT.423.1.77.2024_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 226/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/226/AW/226_AW_Keytruda_OT.423.1.77.2024_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e3e97e0af464b3b6d3d3d4d980232ca96cd66a260ce84e4873bb980cfd84c3c7",
+   "rozmiar": 16429390,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/226_AW_e3e97e0a_226_AW_Keytruda_OT.423.1.77.2024_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 226/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/226/AW/226_AW_Keytruda_OT.423.1.77.2024_AE_doczernione_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "92dcc26ee6812f304a6e45f0b9e4ca308828a3755c158c026953e2ce2d9f81e7",
+   "rozmiar": 1824278,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/226_AW_92dcc26e_226_AW_Keytruda_OT.423.1.77.2024_AE_doczernione_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 226/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/226/AW/226_AW_Keytruda_OT.423.1.77.2024_BIA_doczernione_popr_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b02f82ca43e9f9c30d9e20473cc8b6a6e179d56a4f486ae51db7730271b034e9",
+   "rozmiar": 938631,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/226_AW_b02f82ca_226_AW_Keytruda_OT.423.1.77.2024_BIA_doczernione_popr_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 226/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/226/AW/226_AW_Keytruda_OT.423.1.77.2024_odp_wym_min.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "c8b6c0dc5ceae4c0d119e30c3b5b2ad1c5a3ac78d79dbea6e139a18c790b5a72",
+   "rozmiar": 1409948,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/226_AW_c8b6c0dc_226_AW_Keytruda_OT.423.1.77.2024_odp_wym_min.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 226/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/226/AWA/226_AWA_OT.423.1.77.2024_Keytruda_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "bfbef1d7d8007c9b83662d119fd6d2ea4de506f04138a2d5d3bf884f8ddf64db",
+   "rozmiar": 1734842,
+   "tekst": "teksty/aotmit/2024/226/AWA_bfbef1d7d8.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/226_AWA_bfbef1d7_226_AWA_OT.423.1.77.2024_Keytruda_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 226/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/226/UW/226_UW_OT.423.1.77.2024_Keytruda.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "174b0c42d6258691276db7923b433b17c791f7664457c8626844548f94acefd4",
+   "rozmiar": 51954,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/226_UW_174b0c42_226_UW_OT.423.1.77.2024_Keytruda.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 12/2025 do zlecenia 226/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/226/SRP/U_27_20250127_s_12_Keytruda_w%20ref_zacz_BIP_REOPTR%201.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "6bb2adfb9375f87c614407022e944bbb95d80d259cc2bf80c9124dd58660e693",
+   "rozmiar": 414135,
+   "tekst": "teksty/aotmit/2024/226/SRP_6bb2adfb93.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/226_SRP_6bb2adfb_U_27_20250127_s_12_Keytruda_w_20ref_zacz_BIP_REOPTR_201.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 12/2025 do zlecenia 226/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/226/REK/BIP%20RP%20nr%2012_2025%20Keytruda%20urotelialny_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "2c3313e232839b9d981bfde6297dd6fa6833ba8e938c42d2017b718f59c421b2",
+   "rozmiar": 451310,
+   "tekst": "teksty/aotmit/2024/226/REK_2c3313e232.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/226_REK_2c3313e2_BIP_20RP_20nr_2012_2025_20Keytruda_20urotelialny_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Szymon Chrostowski Fundacja Wygrajmy Zdrowie",
+  "Paweł Zaremba MSD Polska Dystrybucja Sp. z o.o."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Keytruda (pembrolizumab) w ramach programu lekowego „Leczenie pacjentów z rakiem urotelialnym (ICD-10: C61, C65, C66, C67, C68)”",
+ "awa_nr": "BIP – 226/2024 analiza OT.423.1.77.2024",
+ "utworzono": "2024-12-04 10:43:37",
+ "poprawiono": "2025-02-06 12:14:36",
+ "data_wplyniecia": "2024-11-22",
+ "nr": "226/2024",
+ "lp": 226,
+ "rok": 2024,
+ "produkt_lista": "Keytruda, Pembrolizumabum, Koncentrat do sporządzania roztworu do infuzji, 25 mg/ml, 4 ml, GTIN: 05901549325126",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

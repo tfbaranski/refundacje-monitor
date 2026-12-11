@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8622-135-2024-zlc",
+ "pola": {
+  "produkt": "produkty lecznicze zawierające substancję czynną flekainid w postaci kapsułek o przedłużonym uwalnianiu",
+  "wskazanie": "arytmia nadkomorowa (migotanie przedsionków, trzepotanie przedsionków, częstoskurcz przedsionkowy, przedwczesne pobudzenie przedsionkowe) i arytmia komorowa (przedwczesne pobudzenie komorowe, częstoskurcz komorowy)",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.1542.2024.2.KSz; 01.08.2024",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/135/RPT/OT.4211.28.2024_Flekainid%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "a7ec71c2939490051e9933b6a0845a17e9826fb28ccfddf09b5824ff94c11489",
+   "rozmiar": 650824,
+   "tekst": "teksty/aotmit/2024/135/RPT_a7ec71c293.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/135_RPT_a7ec71c2_OT.4211.28.2024_Flekainid_20BIP.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 151/2024 do zlecenia 135/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/135/SRP/U_353_20241216_s_151_Flekainid_import_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "47b413db71f07af56932131a83f1554ab1aca2d0aa34201762a1f598fb74998b",
+   "rozmiar": 267681,
+   "tekst": "teksty/aotmit/2024/135/SRP_47b413db71.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/135_SRP_47b413db_U_353_20241216_s_151_Flekainid_import_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 158/2024 do zlecenia MZ nr 135/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/135/REK/2024%2012%2027%20BP%20Rekomendacja%20nr%20158%202024%20Flekainid%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "5e47969f8236d99312953a91ee6e0c535cbd7dbb0e8ad1f3a2ca243484dd838f",
+   "rozmiar": 385559,
+   "tekst": "teksty/aotmit/2024/135/REK_5e47969f82.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/135_REK_5e47969f_2024_2012_2027_20BP_20Rekomendacja_20nr_20158_202024_20Flekainid_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-08-12 17:13:14",
+ "poprawiono": "2024-12-30 22:23:16",
+ "data_wplyniecia": "2024-08-01",
+ "nr": "135/2024",
+ "lp": 135,
+ "rok": 2024,
+ "produkt_lista": "produkty lecznicze zawierające substancję czynną flekainid w postaci kapsułek o przedłużonym uwalnianiu",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

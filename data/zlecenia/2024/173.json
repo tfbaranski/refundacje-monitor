@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8701-173-2024-zlc",
+ "pola": {
+  "produkt": "Emcitate 350 micrograms tablets, tabletki 350 µg",
+  "wskazanie": "zespół Allana-Herndona-Dudleya",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.2039.2024.1.AB; 30.09.2024",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/173/RPT/OT.4211.34.2024_Emcitate_13.12.2024_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "9c14b8cbeff59c3799729e3b58bc87a15607b75f646b53e6a6eae2460c499214",
+   "rozmiar": 764184,
+   "tekst": "teksty/aotmit/2024/173/RPT_9c14b8cbef.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/173_RPT_9c14b8cb_OT.4211.34.2024_Emcitate_13.12.2024_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 154/2024 do zlecenia 173/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/173/SRP/U_358_20241223_s_154_Emcitate_import_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "a114d920d32c15f071d20e9a40a895f784055963c696c6efdb2624ff8a29c78d",
+   "rozmiar": 264443,
+   "tekst": "teksty/aotmit/2024/173/SRP_a114d920d3.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/173_SRP_a114d920_U_358_20241223_s_154_Emcitate_import_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 161/2024 do zlecenia 173/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/173/REK/2024%2012%2027%20BP%20Rekomendacja%20nr%20161_2024%20Emcitate%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "091d0d9f0747000b3abab453cbb6549c3ecea8a38eefd13cd670d194b8a42b69",
+   "rozmiar": 338697,
+   "tekst": "teksty/aotmit/2024/173/REK_091d0d9f07.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/173_REK_091d0d9f_2024_2012_2027_20BP_20Rekomendacja_20nr_20161_2024_20Emcitate_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-10-11 14:13:41",
+ "poprawiono": "2025-01-02 16:35:12",
+ "data_wplyniecia": "2024-09-30",
+ "nr": "173/2024",
+ "lp": 173,
+ "rok": 2024,
+ "produkt_lista": "Emcitate 350 micrograms tablets, tabletki 350 µg",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

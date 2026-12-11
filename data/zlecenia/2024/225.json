@@ -1,0 +1,49 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8807-225-2024-zlc",
+ "pola": {
+  "produkt": "Zbadanie zasadności wydawania zgód na refundację produktu leczniczego: Rythmodan, Dysopiramid, kapsułki",
+  "wskazanie": "arytmie nadkomorowe (migotanie przedsionków, trzepotanie przedsionków, częstoskurcz przedsionkowy, przedwczesne pobudzenie przedsionkowe), arytmie komorowe (przedwczesne pobudzenie komorowe, częstoskurcz komorowy, migotanie i trzepotanie komór), kardiomiopatia przerostowa z zawężeniem drogi odpływu lewej komory",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.2430.2024.1.KSz; 19.11.2024",
+  "dotyczy": "zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/225/RPT/225_OT.4211.41.2024_Rythmodan_dyzopiramid_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "3fb6ff9b2f1ba5cdb8df9a9984f9ff5369dfbdb34bc4b83a1c7ea4ce522493e0",
+   "rozmiar": 880224,
+   "tekst": "teksty/aotmit/2024/225/RPT_3fb6ff9b2f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/225_RPT_3fb6ff9b_225_OT.4211.41.2024_Rythmodan_dyzopiramid_BIP.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 11/2025 do zlecenia 225/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/225/SRP/U_24_20250120_s_11_Rythmodan_import_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "9c4067aa65d0776f56330e32edb0303f90e3a94ba294558da37adee8141b6b74",
+   "rozmiar": 266394,
+   "tekst": "teksty/aotmit/2024/225/SRP_9c4067aa65.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/225_SRP_9c4067aa_U_24_20250120_s_11_Rythmodan_import_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 11/2025 do zlecenia 225/2024",
+   "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2024/225/REK/2025%2002%2011%20BP%20RP%20nr%2011_2025_Rythmodan.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-12-04 10:42:52",
+ "poprawiono": "2025-02-19 10:12:58",
+ "data_wplyniecia": "2024-11-19",
+ "nr": "225/2024",
+ "lp": 225,
+ "rok": 2024,
+ "produkt_lista": "Zbadanie zasadności wydawania zgód na refundację produktu leczniczego: Rythmodan, Dysopiramid, kapsułki",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

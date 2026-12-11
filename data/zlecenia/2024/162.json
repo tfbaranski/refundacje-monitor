@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8679-162-2024-zlc",
+ "pola": {
+  "produkt": "Oxervate, Cenegerminum, krople do oczu, roztwór, 20 mcg/ml we wskazaniu neurotroficzne zapalenie rogówki u osób dorosłych",
+  "wskazanie": "Neurotroficzne zapalenie rogówki u osób dorosłych",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.1749.2024.2.AD; 23.08.2024",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 143/2024 do zlecenia 162/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/162/SRP/U_337_20241209_s_143_Oxervate_import_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "8602426066c07fbf1e7c1572cdf418b5f92ef55b43392baed6b5ea9bdc16232f",
+   "rozmiar": 276274,
+   "tekst": "teksty/aotmit/2024/162/SRP_8602426066.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/162_SRP_86024260_U_337_20241209_s_143_Oxervate_import_zacz.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport do zlecenia 162/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/162/RPT/OT.4211.32.2024_Oxervate_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "9a0a38d97e701cea1207a1db064d04a8b52b47b88fd89351eb0bacbc6f60f835",
+   "rozmiar": 743976,
+   "tekst": "teksty/aotmit/2024/162/RPT_9a0a38d97e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/162_RPT_9a0a38d9_OT.4211.32.2024_Oxervate_BIP.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 148/2024 do zlecenia 162/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/162/REK/2024%2012%2020%20BP%20Rekomendacja%20nr%20148%202024%20Oxervate%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "789406dc4549ba3c54f82af00cff668064fae98b5fd2a8caffed42904555ab65",
+   "rozmiar": 477562,
+   "tekst": "teksty/aotmit/2024/162/REK_789406dc45.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/162_REK_789406dc_2024_2012_2020_20BP_20Rekomendacja_20nr_20148_202024_20Oxervate_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-08-30 11:00:35",
+ "poprawiono": "2024-12-23 10:03:45",
+ "data_wplyniecia": "2024-08-23",
+ "nr": "162/2024",
+ "lp": 162,
+ "rok": 2024,
+ "produkt_lista": "Oxervate, Cenegerminum, krople do oczu, roztwór, 20 mcg/ml we wskazaniu neurotroficzne zapalenie rogówki u osób dorosłych",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

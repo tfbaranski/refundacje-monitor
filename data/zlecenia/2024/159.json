@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8673-159-2024-zlc",
+ "pola": {
+  "produkt": "Calcort, Deflazacort, tabletki 6 mg we wskazaniu dystrofia mięśniowa Duchenne’a",
+  "wskazanie": "Dystrofia mięśniowa Duchenne’a",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.1690.2024.1.AD; 16.08.2024",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/159/RPT/OT.4211.31.2024_Calcort%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "6023523f6e21f37d58fe7e2d8cbb2b2b321a4865d111fac78c47e41509955ea5",
+   "rozmiar": 535291,
+   "tekst": "teksty/aotmit/2024/159/RPT_6023523f6e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/159_RPT_6023523f_OT.4211.31.2024_Calcort_20BIP.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 137/2024 do zlecenia 159/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/159/SRP/U_326_20241202_s_137_Calcort_import_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "f0523b95cadd42167d7f94d45dfd9b0fcbdf97fd296cc48bcfde5d00502afdb3",
+   "rozmiar": 260946,
+   "tekst": "teksty/aotmit/2024/159/SRP_f0523b95ca.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/159_SRP_f0523b95_U_326_20241202_s_137_Calcort_import_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 142/2024 do zlecenia 159/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/159/REK/2024%2012%2011%20BP%20RP%20nr%20142_2024%20Calcort%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "180baf2713b0bf5f31bd5184e2ce4d5c0c719c2e316cdf01521c2ebac493493a",
+   "rozmiar": 357449,
+   "tekst": "teksty/aotmit/2024/159/REK_180baf2713.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/159_REK_180baf27_2024_2012_2011_20BP_20RP_20nr_20142_2024_20Calcort_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-08-30 10:56:10",
+ "poprawiono": "2024-12-20 23:54:45",
+ "data_wplyniecia": "2024-08-16",
+ "nr": "159/2024",
+ "lp": 159,
+ "rok": 2024,
+ "produkt_lista": "Calcort, Deflazacort, tabletki 6 mg we wskazaniu dystrofia mięśniowa Duchenne’a",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

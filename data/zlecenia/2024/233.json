@@ -1,0 +1,110 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8823-233-2024-zlc",
+ "pola": {
+  "produkt": "Grazax, Standaryzowany wyciąg alergenowy pyłku trawy, tymotki łąkowej (Phleum pratense), Liofilizat podjęzykowy, 75 000 SQ-T, 30 szt, GTIN: 05909990072255",
+  "wskazanie": "wynikające ze złożonego wniosku refundacyjnego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.3937.2024.3.RBO; 16.12.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "27.03.2025r. OT.423.0.18.2024 Tomczak-Halaburda Joanna ALK - ABELLÓ POLAND Sp. z o.o. Uwaga dotyczy komentarza Agencji dotyczącego ograniczenia analizy wynikającego z braku badań porównujących ocenianą technologię z komparatorem, tj. preparatem do terapii podskórnej Purethal. W uwadze podkreślono, iż wynika to z braku odpowiednich badań dla komparatora, natomiast Grazax jest technologią o zweryfikowanej skuteczności oraz profilu bezpieczeństwa. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga dotyczy zasadności przedstawienia w AWA danych kosztowych dotyczących preparatów nierefundowanych. Według wnioskodawcy uznanie przez analityków Agencji wyboru komparatora za prawidłowy podważa zasadność zestawienia danych kosztowych pozostałych, nierefundowanych preparatów stosowanych we wnioskowanym wskazaniu, z kosztem z preparatu Grazax. Analitycy Agencji uznali za zasadny wybór jako komparatora jedynego refundowanego w ocenianym wskazaniu produktu leczniczego Purethal, jednak zwrócili uwagę na duży udział rynkowy preparatów doustnych SLIT nabywanych w ramach rynku prywatnego. Wg eksperta klinicznego ankietowanego przez AOTMiT we wnioskowanej populacji preparaty dostępne na rynku prywatnym (Staloral, Oralair) stosuje łącznie ponad 37% pacjentów. Dodatkowo, preparaty Staloral i Oralair zostały także wskazane w analizie wpływu na budżet Wnioskodawcy (BIA Grazax) jako najczęściej stosowane w odczulaniu na pyłki traw i jednocześnie jako terapie, które w największym stopniu zostaną zastąpione przez wnioskowaną technologię. W związku z powyższym w opinii analityków Agencji zasadnym było przedstawienie w AWA porównania kosztów stosowania wnioskowanego leku również względem ww. nierefundowanych terapii Uwaga nie wpływa na wnioskowanie z AWA. Uwaga dotyczy uznania przez analityków Agencji jako ograniczenia uwzględnienia kosztów dojazdu z miejsca zamieszkania do poradni alergologicznej w scenariuszu Rozpatrzono podstawowym analizy z perspektywy wspólnej, zamiast w analizie z perspektywy społecznej. Wnioskodawca powołał się na oceny Agencji dotyczące preparatu Acarizax, w których według Wnioskodawcy nie było to wskazane jako ograniczenie. Zdaniem analityków Agencji w przypadku ocenianej interwencji uwzględnienie kosztów transportu właściwsze byłoby w ramach perspektywy społecznej. Tym bardziej, że dotyczy nie tylko niepełnoletnich pacjentów, którzy są populacją docelową, ale także dorosłych członków ich rodziny. Także w AWA Acarizax z 2020 roku (BIP 108/2020) wskazano, że „bardziej zasadnym wydaje się włączenie parametrów takich jak koszt dojazdu do kliniki do oszacowań w perspektywie społecznej”. Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 233/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/233/AW/233_AW_OT.423.0.18.2024_Grazax_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "a44e2e278731d7d5c900263ea2e94f9768cece4134da42f592f29f6f29a9193d",
+   "rozmiar": 18791861,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/233_AW_a44e2e27_233_AW_OT.423.0.18.2024_Grazax_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 233/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/233/AW/233_AW_OT.423.0.18.2024_Grazax_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "34e89c7c96160330a4eeef2220be3be637afab42092a4b9341dfddc612fb5ab4",
+   "rozmiar": 41911976,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/233_AW_34e89c7c_233_AW_OT.423.0.18.2024_Grazax_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 233/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/233/AW/233_AW_OT.423.0.18.2024_Grazax_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "bc6648eaa1918a1d658403bcce7273e9b3c9550288e0a3dac0c1ef9f57b0bf73",
+   "rozmiar": 11730582,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/233_AW_bc6648ea_233_AW_OT.423.0.18.2024_Grazax_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 233/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/233/AW/233_AW_OT.423.0.18.2024_Grazax_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "dade2411b538e78f39fcddb9fba7f44cd7919be618a58b9713cba8b65cc17120",
+   "rozmiar": 11029759,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/233_AW_dade2411_233_AW_OT.423.0.18.2024_Grazax_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 233/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/233/AW/233_AW_OT.423.0.18.2024_Grazax_odp_wym_min.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "f152423fb7a10f3a40f2f05b7a0dfed236c0d2457645b063ffb0b53bb353fcc8",
+   "rozmiar": 6685612,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/233_AW_f152423f_233_AW_OT.423.0.18.2024_Grazax_odp_wym_min.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 233/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/233/AWA/233_AWA_OT.423.0.18.2024_Grazax_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "3718f593c0a367e9111a79f33d7e56e2360519882ae53949767b9632b607f677",
+   "rozmiar": 2208444,
+   "tekst": "teksty/aotmit/2024/233/AWA_3718f593c0.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/233_AWA_3718f593_233_AWA_OT.423.0.18.2024_Grazax_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 233/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/233/UW/233_UW_OT.423.0.18.2024_Grazax.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "569e611ca1653edd140417fb70022eaa5b79eafaacd41f278c2ba2eeff62c3a0",
+   "rozmiar": 49868,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/233_UW_569e611c_233_UW_OT.423.0.18.2024_Grazax.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 37/2025 do zlecenia 233/202",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/233/SRP/U_88_20250331_s_37_Grazax_w%20ref_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "65d6bfce6ebb26c3fd1f8171071c1cb6ee7e9f59d5c81f505cf4561fc64c74c2",
+   "rozmiar": 278024,
+   "tekst": "teksty/aotmit/2024/233/SRP_65d6bfce6e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/233_SRP_65d6bfce_U_88_20250331_s_37_Grazax_w_20ref_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 37/2025 do zlecenia MZ nr 233/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/233/REK/2025%2004%2002%20BP%20Rekomendacja%20nr%2037_2025%20Grazax_publikacja_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "05e8b764a8f7bff2e48a218c6d35d87e9b4d7546bb14562db01b3b065551cdce",
+   "rozmiar": 332078,
+   "tekst": "teksty/aotmit/2024/233/REK_05e8b764a8.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/233_REK_05e8b764_2025_2004_2002_20BP_20Rekomendacja_20nr_2037_2025_20Grazax_publikacja_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Tomczak-Halaburda Joanna ALK - ABELLÓ POLAND Sp. z o.o."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Grazax (standaryzowany wyciąg alergenowy pyłku trawy, tymotki łąkowej Phleum pratense) we wskazaniu: Leczenie modyfikujące nieżytu nosa i zapalenia spojówek, wywołanego przez pyłki traw, dzieci od ukończonego 5. roku życia do ukończonego 18. roku życia, z klinicznymi objawami i rozpoznanym dodatnim wynikiem skórnych testów punktowych i (lub) testu w kierunku swoistej immunoglobuliny IgE na pyłki traw”",
+ "awa_nr": "OT.423.0.18.2024",
+ "utworzono": "2024-12-19 16:59:58",
+ "poprawiono": "2025-04-08 11:29:22",
+ "data_wplyniecia": "2024-12-16",
+ "nr": "233/2024",
+ "lp": 233,
+ "rok": 2024,
+ "produkt_lista": "Grazax, Standaryzowany wyciąg alergenowy pyłku trawy, tymotki łąkowej (Phleum pratense), Liofilizat podjęzykowy, 75 000 SQ-T, 30 szt, GTIN: 05909990072255",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

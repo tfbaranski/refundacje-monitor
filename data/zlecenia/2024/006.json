@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8317-6-2024-zlc",
+ "pola": {
+  "produkt": "Synacthen, Synacthen Depot (tetrakozaktyd)",
+  "wskazanie": "padaczka lekooporna, padaczka lekooporna pod postacią zespołu Westa, padaczka lekooporna pod postacią zespołu Lennoxa-Gastauta, zespół Kinsbourne’a, zespół Landaua Kleffnera u pacjentów pediatrycznych i dorosłych",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.23.2024.1.KSz; 25.01.2024",
+  "dotyczy": "zbadania zasadności wydawania zgód na refundację produktów leczniczych"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "WS 4211.1.2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/006/RPT/WS.4211.1.2024_Synacthen_raport_20240229_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "f35bed0f68aec2b6c5d437a33cb2d234871d69f99e58cd0c15ef12d9a4117f1c",
+   "rozmiar": 1080904,
+   "tekst": "teksty/aotmit/2024/006/RPT_f35bed0f68.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/006_RPT_f35bed0f_WS.4211.1.2024_Synacthen_raport_20240229_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 21/2024 do zlecenia 6/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/006/SRP/U_401_10_53_04032024_s_21_Synacthen_Synacthen%20Depot_import_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "5fa7d7f04d2c78fe70698db20752906f955fa74ab35dd696e91f5b9058bb3114",
+   "rozmiar": 274502,
+   "tekst": "teksty/aotmit/2024/006/SRP_5fa7d7f04d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/006_SRP_5fa7d7f0_U_401_10_53_04032024_s_21_Synacthen_Synacthen_20Depot_import_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 22/2024 do zlecenia 6/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/006/REK/2024_03_14_BP_RP_nr_22_2024_Synacthen_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e627840fdc48650eff693f8025cc349da507182f51de8d43d96008cd53479289",
+   "rozmiar": 439299,
+   "tekst": "teksty/aotmit/2024/006/REK_e627840fdc.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/006_REK_e627840f_2024_03_14_BP_RP_nr_22_2024_Synacthen_BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-02-05 18:20:18",
+ "poprawiono": "2024-03-18 09:45:57",
+ "data_wplyniecia": "2024-01-25",
+ "nr": "6/2024",
+ "lp": 6,
+ "rok": 2024,
+ "produkt_lista": "Synacthen, Synacthen Depot (tetrakozaktyd)",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

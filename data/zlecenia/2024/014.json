@@ -1,0 +1,120 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8333-14-2024-zlc",
+ "pola": {
+  "produkt": "Bimzelx, Bimekizumabum, Roztwór do wstrzykiwań we wstrzykiwaczu, 160 mg/ml, 1, ml, GTIN: 05413787222452",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2301.2023.13.RBO; 05.02.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "19.04.2024r. BIP – 14/2024, analiza OT.423.1.5.202 Jolanta Siporska UCB Pharma Sp. z o.o. Uwaga dot. zapisów programu lekowego nt. oceny odpowiedzi na leczenie po 6 miesiącach skonfrontowanej z zapisami z charakterystyki produktu lekowego oraz wytycznych.. Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 14/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/014/AW/14_AW_OT.423.1.5.2024_Bimzelx_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "42e78377c0db3444c30b5faad233c8db037efc1c187f3580cf967e19cab823f8",
+   "rozmiar": 1425138,
+   "tekst": "teksty/aotmit/2024/014/AW_42e78377c0.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/014_AW_42e78377_14_AW_OT.423.1.5.2024_Bimzelx_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 14/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/014/AW/14_AW_OT.423.1.5.2024_Bimzelx_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b011cd162a192cf59c8a06b1bf6d8d2b0cc5262784c4fe6e4ebc630a9541d98c",
+   "rozmiar": 5181819,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/014_AW_b011cd16_14_AW_OT.423.1.5.2024_Bimzelx_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 14/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/014/AW/14_AW_OT.423.1.5.2024_Bimzelx_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "11a78da2b16463b13558aca4c1eb4e2ae8e42cdae9c9639c86d565674d68245d",
+   "rozmiar": 1157088,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/014_AW_11a78da2_14_AW_OT.423.1.5.2024_Bimzelx_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 14/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/014/AW/14_AW_OT.423.1.5.2024_Bimzelx_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "8bd4dd036c48a27a729a33c64a635e87ab5980db44c095d28e0798e00991af85",
+   "rozmiar": 670383,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/014_AW_8bd4dd03_14_AW_OT.423.1.5.2024_Bimzelx_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 14/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/014/AW/14_AW_OT.423.1.5.2024_Bimzelx_AR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "23a14cc87cf2d969440a12966280ab13e28399077ed37c93d421910085a8e0e5",
+   "rozmiar": 215156,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/014_AW_23a14cc8_14_AW_OT.423.1.5.2024_Bimzelx_AR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 14/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/014/AW/14_AW_OT.423.1.5.2024_Bimzelx_UZUP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "370dbac40921bfb55a147c1eb47b90eae7958b889d4f4472ea8bf68e68cdfd6e",
+   "rozmiar": 200400,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/014_AW_370dbac4_14_AW_OT.423.1.5.2024_Bimzelx_UZUP.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 14/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/014/AWA/14_AWA_OT.423.1.5.2024_Bimzelx_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "ec5be5a557be8690d9b1dc711060f508931641e919be6f70517e4f71d4e0638c",
+   "rozmiar": 1775671,
+   "tekst": "teksty/aotmit/2024/014/AWA_ec5be5a557.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/014_AWA_ec5be5a5_14_AWA_OT.423.1.5.2024_Bimzelx_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 14/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/014/UW/14_UW_FORM_OT.423.1.5.2024_Bimzelx.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "142d996a00aa3d8d9af5abcbd14bcac99f6c5748a4ef157c8fef8e3595dd88a8",
+   "rozmiar": 55586,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/014_UW_142d996a_14_UW_FORM_OT.423.1.5.2024_Bimzelx.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 34/2024 do zlecenia 014/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/014/SRP/U_90_20240422_s_34_Bimzelx%20SpA_w%20ref_REOPTR%201.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "40d342153d36333a825596d705694fc3ee51dfbaa07441b766bd827eff514103",
+   "rozmiar": 377389,
+   "tekst": "teksty/aotmit/2024/014/SRP_40d342153d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/014_SRP_40d34215_U_90_20240422_s_34_Bimzelx_20SpA_w_20ref_REOPTR_201.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 36/2024 do zlecenia 14/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/014/REK/2024%2004%2025%20BP%20RP%2036_2024%20Bimzelx%20publikacja_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "71c2f5d4cd01407b0ac15eac885e4fff7547b278e5d915791348baedd3f3d69f",
+   "rozmiar": 324975,
+   "tekst": "teksty/aotmit/2024/014/REK_71c2f5d4cd.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/014_REK_71c2f5d4_2024_2004_2025_20BP_20RP_2036_2024_20Bimzelx_20publikacja_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Jolanta Siporska UCB Pharma Sp. z o.o."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Bimzelx (Bimekizumabum) w ramach programu lekowego B.82: „Leczenie chorych z spondyloartropatią (SpA) bez zmian radiograficznych charakterystycznych dla ZZSK (ICD-10: M46.8)",
+ "awa_nr": "BIP – 14/2024, analiza OT.423.1.5.202",
+ "utworzono": "2024-02-13 12:27:01",
+ "poprawiono": "2024-08-21 11:50:27",
+ "data_wplyniecia": "2024-02-05",
+ "nr": "14/2024",
+ "lp": 14,
+ "rok": 2024,
+ "produkt_lista": "Bimzelx, Bimekizumabum, Roztwór do wstrzykiwań we wstrzykiwaczu, 160 mg/ml, 1, ml, GTIN: 05413787222452",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

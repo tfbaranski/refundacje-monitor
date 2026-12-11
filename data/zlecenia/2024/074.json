@@ -1,0 +1,100 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8495-74-2024-zlc",
+ "pola": {
+  "produkt": "Keytruda, Pembrolizumabum, Koncentrat do sporządzania roztworu do infuzji, 25 mg/ml, 4, ml, GTIN: 05901549325126 we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.382.2024.16.MKO; 16.04.2024",
+  "dotyczy": "przygotowania analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "04.07.2024r. Uwaga nr 1 W uwadze przedstawiono stanowisko stowarzyszenia „Polskie Amazonki Ruch Społeczny PARS”, wskazujące na potrzebę refundacji wnioskowanej technologii medycznej Uwaga nie wpływa na wnioskowanie"
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 74/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/074/AW/74_AW_OT.423.1.32.2024_Keytruda_APD_czarne_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "ac759381560c2049406304ee51ebf917513a8ff331dd7a638d5b1bdcbef19f43",
+   "rozmiar": 1749076,
+   "tekst": "teksty/aotmit/2024/074/AW_ac75938156.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/074_AW_ac759381_74_AW_OT.423.1.32.2024_Keytruda_APD_czarne_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 74/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/074/AW/74_AW_OT.423.1.32.2024_Keytruda_AKL_czarne_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "bcc5cb72142d50a8b42c30b96a26354a1cd696cabe1dfe039c52d87692cf9992",
+   "rozmiar": 3254685,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/074_AW_bcc5cb72_74_AW_OT.423.1.32.2024_Keytruda_AKL_czarne_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 74/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/074/AW/74_AW_OT.423.1.32.2024_Keytruda_AE_czarne_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b53fbfa563d9048da5a8dcc8f00ac88317d6607453e339f436c5f175e8dfcf6e",
+   "rozmiar": 953217,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/074_AW_b53fbfa5_74_AW_OT.423.1.32.2024_Keytruda_AE_czarne_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 74/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/074/AW/74_AW_OT.423.1.32.2024_Keytruda_BIA_czarne_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "100c0832f19c223d4e5fa22b061d53a82e64283301cafdc0582d34502002ba2a",
+   "rozmiar": 1280846,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/074_AW_100c0832_74_AW_OT.423.1.32.2024_Keytruda_BIA_czarne_REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 74/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/074/AWA/74_AWA_OT.423.1.32.2024_Keytruda_27.06.24_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "601ab038a400990a014bbce925dacf81739d5260b6503043e9983de0ac41438a",
+   "rozmiar": 1193544,
+   "tekst": "teksty/aotmit/2024/074/AWA_601ab038a4.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/074_AWA_601ab038_74_AWA_OT.423.1.32.2024_Keytruda_27.06.24_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 74/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/074/UW/74_UW_FORM_OT_423.1.32.2024_Keytruda.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "40c430dc8b8741107a76ba5a41bc591a5132ada1c3dfb613e326c8402e7551b8",
+   "rozmiar": 61944,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/074_UW_40c430dc_74_UW_FORM_OT_423.1.32.2024_Keytruda.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 64/2024 do zlecenia 74/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/074/SRP/U_168_20240708_s_64_Keytruda_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "a1ba62fe4b9370b2e0501ef0cf4ad67941ba93542016bd2c72758e2a3cabbd18",
+   "rozmiar": 383845,
+   "tekst": "teksty/aotmit/2024/074/SRP_a1ba62fe4b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/074_SRP_a1ba62fe_U_168_20240708_s_64_Keytruda_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 67/2024 do zlecenia 74/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/074/REK/2024%2007%2011%20RP%20nr%2067_2024%20Keytruda_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "3f03aa8acdde0a46e6ecc563c092479368f3b298a6d912263d20dbe691ab4ad8",
+   "rozmiar": 365069,
+   "tekst": "teksty/aotmit/2024/074/REK_3f03aa8acd.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/074_REK_3f03aa8a_2024_2007_2011_20RP_20nr_2067_2024_20Keytruda_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-04-24 14:17:43",
+ "poprawiono": "2025-06-18 16:00:46",
+ "data_wplyniecia": "2024-04-16",
+ "nr": "74/2024",
+ "lp": 74,
+ "rok": 2024,
+ "produkt_lista": "Keytruda, Pembrolizumabum, Koncentrat do sporządzania roztworu do infuzji, 25 mg/ml, 4, ml, GTIN: 05901549325126 we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

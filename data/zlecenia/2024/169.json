@@ -1,0 +1,112 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8693-169-2024-zlc",
+ "pola": {
+  "produkt": "Vabinxo, Valsartanum + Indapamidum, Tabletki o zmodyfikowanym uwalnianiu, 160 mg + 1,5 mg, 30 tabl., GTIN: 03838989768560",
+  "wskazanie": "we wszystkich zarejestrowanych wskazanych na dzień wydania decyzji",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.3553.2024.2.DŻY; 26.09.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "04.12.2024r. BIP – 169/2024, analiza nr OT.423.0.8.2024 prof. dr hab. n. med. Grzegorz Dzida Uwagi ogólne za refundacją wnioskowanego leku, brak uwag do części analitycznej AWA. Uwaga nie wpływa na wnioskowanie z AWA. prof. dr hab. n. med. Andrzej Tykarski Uwagi ogólne za refundacją wnioskowanego leku, brak uwag do części analitycznej AWA. Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 169/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/169/AW/raport%20APD%20produkt%20złożony%20Vabinxo%2009.09.2024%20zaczernione%2012.11.2024.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "6949eac83ee47dcd7322a7316e63570d11842e36f66414db3003c2e2c95cf2a3",
+   "rozmiar": 1710772,
+   "tekst": "teksty/aotmit/2024/169/AW_6949eac83e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/169_AW_6949eac8_raport_20APD_20produkt_20zozony_20Vabinxo_2009.09.2024_20zaczernione_2012.11.2024.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 169/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/169/AW/raport%20AKL%20produkt%20złozony%20Vabinxo%2009.09.2024%20zaczernione%2012.11.2024.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "25ec085bb4560dff6dc9d17ce1fd8ea14350295560398e226ff0fdac0629be11",
+   "rozmiar": 3779310,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/169_AW_25ec085b_raport_20AKL_20produkt_20zozony_20Vabinxo_2009.09.2024_20zaczernione_2012.11.2024.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 169/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/169/AW/Vabinxo%20raport%20AE%2018.07.2024%20zaczernione%2012.11.2024.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "c2962e0be73591e640fc67591dca7c974a84320f448d27b75d35ed26fe6c4c46",
+   "rozmiar": 720851,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/169_AW_c2962e0b_Vabinxo_20raport_20AE_2018.07.2024_20zaczernione_2012.11.2024.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 169/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/169/AW/Vabinxo%20raport%20BIA%2018.07.2024%20zaczernione%2012.11.2024.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "f9c2cb3d0ca2d7f59302469b0c697a0894a0658af1f6a4cf0a84924c50687313",
+   "rozmiar": 768911,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/169_AW_f9c2cb3d_Vabinxo_20raport_20BIA_2018.07.2024_20zaczernione_2012.11.2024.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 169/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/169/AW/Vabinxo%20minimalne%20wymogi%20odpowiedzi%2021.10.2024%20zaczernione%2012.11.2024.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "d5a7c426e27e106d8db81eb7b83750301f6b677c0d59af43cee51f7bf2e19f2f",
+   "rozmiar": 153870,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/169_AW_d5a7c426_Vabinxo_20minimalne_20wymogi_20odpowiedzi_2021.10.2024_20zaczernione_2012.11.2024.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 169/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/169/AWA/2024%2011%2027%20OT%20AWA%20Vabinxo%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "ae4e223ced06a7420383a24255eeab538376385796230f3dbee86c4a21c60c39",
+   "rozmiar": 899387,
+   "tekst": "teksty/aotmit/2024/169/AWA_ae4e223ced.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/169_AWA_ae4e223c_2024_2011_2027_20OT_20AWA_20Vabinxo_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 169/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/169/UW/169_UW_FORM_OT.423.0.13.2024_Vabinxo.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "601dd587d28033743da632ba2dae8142bec180941cba654fc36ddd70c5b85f18",
+   "rozmiar": 62509,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/169_UW_601dd587_169_UW_FORM_OT.423.0.13.2024_Vabinxo.docx"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 146/2024 do zlecenia MZ nr 169/2024 (Vabinxo)",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/169/REK/2024%2012%2017%20BP%20Rekomendacja%20nr%20146_2024%20Vabinxo%20publikacja%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "a2c2a0750837cf81e57505e4c44da16da8d410dba8106555a8913b933c55548d",
+   "rozmiar": 360031,
+   "tekst": "teksty/aotmit/2024/169/REK_a2c2a07508.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/169_REK_a2c2a075_2024_2012_2017_20BP_20Rekomendacja_20nr_20146_2024_20Vabinxo_20publikacja_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 142/2024 do zlecenia 169/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/169/SRP/U_336_20241209_s_142_Vabinxo_%20w%20ref_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "79a30a2350c253df6e3fc291f04d0e7a2e044f2999fe868822b1691c2aa35e93",
+   "rozmiar": 260169,
+   "tekst": "teksty/aotmit/2024/169/SRP_79a30a2350.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/169_SRP_79a30a23_U_336_20241209_s_142_Vabinxo__20w_20ref_zacz.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "prof. dr hab. n. med. Grzegorz Dzida",
+  "prof. dr hab. n. med. Andrzej Tykarski"
+ ],
+ "awa_tytul": "Vabinxo (walsartan + indapamid) we wskazaniu leczenie samoistnego nadciśnienia tętniczego",
+ "awa_nr": "BIP – 169/2024, analiza nr OT.423.0.8.2024",
+ "utworzono": "2024-09-30 11:40:18",
+ "poprawiono": "2024-12-20 14:03:48",
+ "data_wplyniecia": "2024-09-26",
+ "nr": "169/2024",
+ "lp": 169,
+ "rok": 2024,
+ "produkt_lista": "Vabinxo, Valsartanum + Indapamidum, Tabletki o zmodyfikowanym uwalnianiu, 160 mg + 1,5 mg, 30 tabl., GTIN: 03838989768560",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

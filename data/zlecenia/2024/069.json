@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8484-69-2024-zlc",
+ "pola": {
+  "produkt": "Agamree, vamorolonum, zawiesina doustna, 40 mg/ml",
+  "wskazanie": "dystrofia mięśniowa Duchenne'a w populacji pacjentów pediatrycznych",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.508.2024.1.AB; 04.04.2024",
+  "dotyczy": "zbadania zasadności wydawania zgód na refundację środka spożywczego specjalnego przeznaczenia żywieniowego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/069/RPT/WS.4211.10.2024%20Raport%20Agamree_DMD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "727ef206b6dc994948816375347f35036280892f82bf0eca93571ff523bc8930",
+   "rozmiar": 1718342,
+   "tekst": "teksty/aotmit/2024/069/RPT_727ef206b6.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/069_RPT_727ef206_WS.4211.10.2024_20Raport_20Agamree_DMD.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 70/2024 do zlecenia 69/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/069/SRP/U_178_20240715_s_70_Agamree_vamorolonum_Duchenne'a_import_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "7404f9b084f4d81560b0a450146b110104425234926405a132e04579d6aabcb0",
+   "rozmiar": 260254,
+   "tekst": "teksty/aotmit/2024/069/SRP_7404f9b084.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/069_SRP_7404f9b0_U_178_20240715_s_70_Agamree_vamorolonum_Duchenne_a_import_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 73/2024 do zlecenia 69/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/069/REK/2024%2007%2023%20BP%20RP%20nr%2073_2024%20Agamree%20DMD%20do%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "87b6a37dbd56cdeffc6355eb1b1a388f5f1f5ee25f0d4cf28e38463b31420fac",
+   "rozmiar": 430350,
+   "tekst": "teksty/aotmit/2024/069/REK_87b6a37dbd.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/069_REK_87b6a37d_2024_2007_2023_20BP_20RP_20nr_2073_2024_20Agamree_20DMD_20do_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-04-12 10:53:31",
+ "poprawiono": "2024-08-28 16:32:51",
+ "data_wplyniecia": "2024-04-04",
+ "nr": "69/2024",
+ "lp": 69,
+ "rok": 2024,
+ "produkt_lista": "Agamree, vamorolonum, zawiesina doustna, 40 mg/ml",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

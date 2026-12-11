@@ -1,0 +1,100 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8740-192-2024-zlc",
+ "pola": {
+  "produkt": "Rubraca, Rucaparibum, tabl. powl., 200 mg, 60 tabl., GTIN: 04150152358903; Rubraca, Rucaparibum, tabl. powl., 250 mg, 60 tabl., GTIN: 04150152359153; Rubraca, Rucaparibum, tabl. powl., 300 mg, 60 tabl., GTIN: 04150152359214",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.3205.2024.14.MKO; PLR.4500.3206.2024.12.MKO; PLR.4500.3207.2024.12.MKO; 28.10.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "24.01.2025 r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 192/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/192/AW/192_AW_OT.423.1.67.2024_Rubraca_APD_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "000896d0256f1ae458368ec796f7dd6e741cc8fb4b15b5fcb1c341c3945f228f",
+   "rozmiar": 2789501,
+   "tekst": "teksty/aotmit/2024/192/AW_000896d025.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/192_AW_000896d0_192_AW_OT.423.1.67.2024_Rubraca_APD_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 192/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/192/AW/192_AW_OT.423.1.67.2024_Rubraca_AKL_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "4f5d2dd1bc9fc9121bb3e14cca54eb63b55d5c1abd098dface28322d5fc813ba",
+   "rozmiar": 6216359,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/192_AW_4f5d2dd1_192_AW_OT.423.1.67.2024_Rubraca_AKL_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 192/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/192/AW/192_AW_OT.423.1.67.2024_Rubraca_AE_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "f79512437e8b1de40a1afcaea316be54cd3a4e2b08e23c6f0cb3e654a7db33ba",
+   "rozmiar": 2010150,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/192_AW_f7951243_192_AW_OT.423.1.67.2024_Rubraca_AE_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 192/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/192/AW/192_AW_OT.423.1.67.2024_Rubraca_BIA_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "8591c3622860da409125d2da36d9079e8372afba8cfd6d43af1c7456df6fb7aa",
+   "rozmiar": 1504853,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/192_AW_8591c362_192_AW_OT.423.1.67.2024_Rubraca_BIA_czarne.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 192/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/192/AWA/192_AWA_OT.423.1.67.2024_Rubraca_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "420bf2a4c3d43000a7e1f7aefcc880dba59a3c21f49b5ed4bed5d95669f4f520",
+   "rozmiar": 1168137,
+   "tekst": "teksty/aotmit/2024/192/AWA_420bf2a4c3.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/192_AWA_420bf2a4_192_AWA_OT.423.1.67.2024_Rubraca_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 192/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/192/UW/192_UW_FORM_OT_423.1.67.2024_Rubraca.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "c3c8ebd1ccdee362bdeb2337cb6bb3c805a23cd2a61a5e3575510fb429768863",
+   "rozmiar": 61074,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/192_UW_c3c8ebd1_192_UW_FORM_OT_423.1.67.2024_Rubraca.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 15/2025 do zlecenia 192/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/192/SRP/U_30_20250127_s_15_Rubraca_w%20ref_zacz_BIP_REOPTR%201.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b942ca05cbb61008ac92701ceec5f68cf09171ee34eaa21cbd469467f18c568a",
+   "rozmiar": 409077,
+   "tekst": "teksty/aotmit/2024/192/SRP_b942ca05cb.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/192_SRP_b942ca05_U_30_20250127_s_15_Rubraca_w_20ref_zacz_BIP_REOPTR_201.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 15/2025 do zlecenia 192/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/192/REK/2025%2001%2031%20BP%20RP%2015_2025%20Rubraca%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "30ce439eef2bd78037ebe430bebf4e9a88655b4735d546a65562810796349d3e",
+   "rozmiar": 409041,
+   "tekst": "teksty/aotmit/2024/192/REK_30ce439eef.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/192_REK_30ce439e_2025_2001_2031_20BP_20RP_2015_2025_20Rubraca_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-11-07 09:35:13",
+ "poprawiono": "2025-02-06 11:55:46",
+ "data_wplyniecia": "2024-10-28",
+ "nr": "192/2024",
+ "lp": 192,
+ "rok": 2024,
+ "produkt_lista": "Rubraca, Rucaparibum, tabl. powl., 200 mg, 60 tabl., GTIN: 04150152358903; Rubraca, Rucaparibum, tabl. powl., 250 mg, 60 tabl., GTIN: 04150152359153; Rubraca, Rucaparibum, tabl. powl., 300 mg, 60 tabl., GTIN: 04150152359214",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

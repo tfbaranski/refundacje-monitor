@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8882-239-2024-zlc",
+ "pola": {
+  "produkt": "Zasadność ujednolicenia kryteriów kwalifikacji dla kladrybiny",
+  "wskazanie": "B.29. Leczenie chorych na stwardnienie rozsiane (ICD-10: G35)",
+  "podstawa": "art. 16 a ust. 5 ust. ref.",
+  "znak": "PLR2.4504.635.2024.4.JW; 11.12.2024",
+  "dotyczy": "Przygotowania opinii Prezesa Agencji"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/239/RPT/2025%2002%2006%20OT.422.0.85.2024%20kladrybina%20ujednolicenie%20PL%20B.29%20raport%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "228b017dfe60a6bcb44f45373dfff8fcaa43b8da983603cf56ef2170e448f03e",
+   "rozmiar": 4069698,
+   "tekst": "teksty/aotmit/2024/239/RPT_228b017dfe.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/239_RPT_228b017d_2025_2002_2006_20OT.422.0.85.2024_20kladrybina_20ujednolicenie_20PL_20B.29_20raport_20BIP.pdf"
+  },
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 24/2025 do zlecenia 239/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/239/ORP/U_43_20250210_o_24_kladrybina_B.29_inna_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "25d17db0fa306321cba2fdc5a7519883192a183acbc314382a4583868c1b276e",
+   "rozmiar": 409572,
+   "tekst": "teksty/aotmit/2024/239/ORP_25d17db0fa.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/239_ORP_25d17db0_U_43_20250210_o_24_kladrybina_B.29_inna_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "OPZ",
+   "nazwa": "Opinia Prezesa do zlecenia 239/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/239/OPZ/2025%2002%2011%20BP%20zmiana%20opisu%20PL%20B.29%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "78bbf1a6c971fdea5d1b6e16a4cdc90a30e725fe010cabff3597a50564877d16",
+   "rozmiar": 239881,
+   "tekst": "teksty/aotmit/2024/239/OPZ_78bbf1a6c9.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/239_OPZ_78bbf1a6_2025_2002_2011_20BP_20zmiana_20opisu_20PL_20B.29_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-02-04 15:05:21",
+ "poprawiono": "2025-02-21 15:03:24",
+ "data_wplyniecia": "2024-12-11",
+ "nr": "239/2024",
+ "lp": 239,
+ "rok": 2024,
+ "produkt_lista": "Zasadność ujednolicenia kryteriów kwalifikacji dla kladrybiny",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

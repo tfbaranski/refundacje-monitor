@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8634-138-2024-zlc",
+ "pola": {
+  "produkt": "Quviviq, tabletki powlekane",
+  "wskazanie": "bezsenność nieorganiczna",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.1626.2024.1.AB; 07.08.2024",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/138/RPT/138_OT.4211.30.2024_Quviviq_20122024_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "71c979961508345b413fc94bb77b762d1b872046dd91c8dc5e0e0cdcfbbed5a8",
+   "rozmiar": 1615526,
+   "tekst": "teksty/aotmit/2024/138/RPT_71c9799615.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/138_RPT_71c97996_138_OT.4211.30.2024_Quviviq_20122024_BIP.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 155/2024 do zlecenia 138/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/138/SRP/U_359_20241223_s_155_Quviviq_import_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "823946a6847fff8b44ae13c0ef13ed73a9a5ca5ed6bb481afe9f91d5ff11b3b0",
+   "rozmiar": 287573,
+   "tekst": "teksty/aotmit/2024/138/SRP_823946a684.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/138_SRP_823946a6_U_359_20241223_s_155_Quviviq_import_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 162/2024 do zlecenia 138/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/138/REK/BP%20RP%20nr%20162_2024%20Quviviq.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "de390c2dcf726b90199448517ae59810c00d7363eb7b07481049e14a85f1bd2a",
+   "rozmiar": 441829,
+   "tekst": "teksty/aotmit/2024/138/REK_de390c2dcf.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/138_REK_de390c2d_BP_20RP_20nr_20162_2024_20Quviviq.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-08-13 16:33:33",
+ "poprawiono": "2025-01-09 14:01:45",
+ "data_wplyniecia": "2024-08-07",
+ "nr": "138/2024",
+ "lp": 138,
+ "rok": 2024,
+ "produkt_lista": "Quviviq, tabletki powlekane",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

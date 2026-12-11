@@ -1,0 +1,118 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8620-134-2024-zlc",
+ "pola": {
+  "produkt": "Opdivo, Nivolumabum, koncentrat do sporządzania roztworu do infuzji, 10 mg/ml, 4 ml, GTIN: 05909991220501, Opdivo, Nivolumabum, koncentrat do sporządzania roztworu do infuzji, 10 mg/ml, 10 ml, GTIN: 05909991220518",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1345.2024.3.EBI, PLR.4500.1346.2024.11.EBI; 04.08.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "17.10.2024r. BIP – 134/2024, analiza nr OT.423.1.52.2024 Wniosek o objęcie refundacją leku Opdivo (niwolumab) w ramach programu lekowego B.59. „Leczenie chorych na czerniaka skóry lub błon śluzowych (ICD-10: C43)” Szymon Bubiłek W uwadze przedstawiono stanowisko własne eksperta, wskazujące na potrzebę refundacji wnioskowanej technologii medycznej. Brak uwag do treści AWA. Uwaga nie wpływa na wnioskowanie. Rozpatrzone Agnieszka Chmielewska W uwadze przedstawiono wyniki pochodzące z badania Check Mate 76K w celu podkreślenia zasadności refundacji wnioskowanej technologii. Brak uwag do treści AWA. Uwaga nie wpływa na wnioskowanie. Rozpatrzone Łukasz Galus W uwadze przedstawiono wyniki pochodzące z badania Check Mate 76K w celu podkreślenia zasadności refundacji wnioskowanej technologii. Brak uwag do treści AWA. Uwaga nie wpływa na wnioskowanie. Rozpatrzone Joanna Konarzewska-Król Uwaga ogólna przedstawiające argumenty za objęciem refundacją leku Opdivo. Brak uwag do treści AWA. Uwaga nie wpływa na wnioskowanie. Rozpatrzone Pola Król Uwaga ogólna przedstawiające argumenty za objęciem refundacją leku Opdivo. Brak uwag do treści AWA. Uwaga nie wpływa na wnioskowanie. Rozpatrzone Manuela Las-Jankowska Uwaga ogólna przedstawiające argumenty za objęciem refundacją leku Opdivo. Brak uwag do treści AWA. Uwaga nie wpływa na wnioskowanie. Rozpatrzone Aleksandra Rudnicka W uwadze przytoczono dane epidemiologiczne dotyczące czerniaka oraz wyniki badania CheckMate 76K, podkreślając zasadność refundacji leku Opdivo. Brak uwag do treści AWA. Uwaga nie wpływa na wnioskowanie z AWA. Rozpatrzone Zuzanna Synowiec W uwadze przedstawiono wyniki pochodzące z badania Check Mate 76K w celu podkreślenia zasadności refundacji wnioskowanej technologii. Brak uwag do treści AWA. Uwaga nie wpływa na wnioskowanie. Rozpatrzone Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 134/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/134/AW/134_AWA_OT.423.1.52.2024_APD_Opdivo_czerniak_adiuwant.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "ff6310c836e6357a143a8b9933e2893c581f4ddccda7c647699cf0c6c29e32de",
+   "rozmiar": 4295126,
+   "tekst": "teksty/aotmit/2024/134/AW_ff6310c836.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/134_AW_ff6310c8_134_AWA_OT.423.1.52.2024_APD_Opdivo_czerniak_adiuwant.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 134/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/134/AW/134_AWA_OT.423.1.52.2024_AKL_Opdivo_czerniak_adiuwant.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "d937cfdf3afaaac3f62215cdae9eaf355344d4f4b9d861723a5071acb7c8a311",
+   "rozmiar": 8293961,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/134_AW_d937cfdf_134_AWA_OT.423.1.52.2024_AKL_Opdivo_czerniak_adiuwant.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 134/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/134/AW/134_AWA_OT.423.1.52.2024_CUA_Opdivo_czerniak_adiuwant.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "a1e3a42c80b6c062e0c92b766dabbce779dc01ea8fc6f56b441837fe7f510a47",
+   "rozmiar": 9375419,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/134_AW_a1e3a42c_134_AWA_OT.423.1.52.2024_CUA_Opdivo_czerniak_adiuwant.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na budżet do zlecenia 134/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/134/AW/134_AWA_OT.423.1.52.2024_BIA_Opdivo_czerniak_adiuwant.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "c8e38764d20a99618e7e19208611fda02f708b7c58a6615e0502054449361586",
+   "rozmiar": 4483643,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/134_AW_c8e38764_134_AWA_OT.423.1.52.2024_BIA_Opdivo_czerniak_adiuwant.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 134/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/134/AW/134_AWA_OT.423.1.52.2024_odpowiedź%20minimalne_Opdivo_czerniak_adiuwant.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "046b7e1c8831df95db3c05668d15350a1997e04a41aed6dbe390fc5a71ab4389",
+   "rozmiar": 401180,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/134_AW_046b7e1c_134_AWA_OT.423.1.52.2024_odpowiedz_20minimalne_Opdivo_czerniak_adiuwant.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 134/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/134/AWA/134_AWA_OT.423.1.52.2024_Opdivo%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "8d75eac6efb50383235dd036df192664fe4c96c6eeadacb2e1b7f45ab193364f",
+   "rozmiar": 978667,
+   "tekst": "teksty/aotmit/2024/134/AWA_8d75eac6ef.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/134_AWA_8d75eac6_134_AWA_OT.423.1.52.2024_Opdivo_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 134/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/134/UW/134_UW_FORM_OT.423.1.52.2024_Opdivo.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "991a8de319152b752c8d6eea40a24d219fa624b2a97dfb52efb190980dd71da0",
+   "rozmiar": 60057,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/134_UW_991a8de3_134_UW_FORM_OT.423.1.52.2024_Opdivo.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 110/2024 do zlecenia 134/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/134/SRP/U_279_20241021_s_110_Opdivo_zacz_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "546e3f6877519bb91097607f95d9eb8f7fd95950091986b8f083d1406b4c1be7",
+   "rozmiar": 374628,
+   "tekst": "teksty/aotmit/2024/134/SRP_546e3f6877.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/134_SRP_546e3f68_U_279_20241021_s_110_Opdivo_zacz_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 115/2024 do zlecenia MZ nr 134/2024/",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/134/REK/2024%2010%2024%20BP%20Rekomendacja%20nr%20115%202024%20Opdivo%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "36c2860c9dba33f0600515ccbb38a11fefe0563c6999c8aac455ec41fc713f35",
+   "rozmiar": 441647,
+   "tekst": "teksty/aotmit/2024/134/REK_36c2860c9d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/134_REK_36c2860c_2024_2010_2024_20BP_20Rekomendacja_20nr_20115_202024_20Opdivo_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Szymon Bubiłek",
+  "Agnieszka Chmielewska",
+  "Łukasz Galus",
+  "Joanna Konarzewska-Król",
+  "Pola Król",
+  "Manuela Las-Jankowska",
+  "Aleksandra Rudnicka",
+  "Zuzanna Synowiec"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Opdivo (niwolumab) w ramach programu lekowego B.59. „Leczenie chorych na czerniaka skóry lub błon śluzowych (ICD-10: C43)”",
+ "awa_nr": "BIP – 134/2024, analiza nr OT.423.1.52.2024",
+ "utworzono": "2024-08-12 17:12:39",
+ "poprawiono": "2024-12-06 13:20:35",
+ "data_wplyniecia": "2024-08-04",
+ "nr": "134/2024",
+ "lp": 134,
+ "rok": 2024,
+ "produkt_lista": "Opdivo, Nivolumabum, koncentrat do sporządzania roztworu do infuzji, 10 mg/ml, 4 ml, GTIN: 05909991220501, Opdivo, Nivolumabum, koncentrat do sporządzania roztworu do infuzji, 10 mg/ml, 10 ml, GTIN: 05909991220518",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

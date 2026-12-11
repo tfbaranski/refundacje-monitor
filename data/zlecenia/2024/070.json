@@ -1,0 +1,130 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8486-70-2024-zlc",
+ "pola": {
+  "produkt": "Omvoh, Mirikizumabum, Koncentrat do sporządzania roztworu do infuzji, 300 mg/15 ml, 1, fiol. 15 ml, GTIN: 05999885490202, Omvoh, Mirikizumabum, Roztwór do wstrzykiwań we wstrzykiwaczu, 100 mg/ml, 2, wstrzykiwacze 1 ml, GTIN: 05999885490219, we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego,",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2340.2023.14.RBO PLR.4500.2341.2023.13.RBO; 08.04.2024",
+  "dotyczy": "przygotowania analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "02.08.2024r. BIP – 70/2024 analiza OT.423.1.30.2024 Aleksandra Staniak – Eli Lilly sp. z o.o. Str. 79, rozdział 5.3.1. oraz str. 101, rozdział 12 Uwaga dotyczy braku uwzględnienia przez wnioskodawcę wariantu analizy wrażliwości zrównującego efektywność kliniczną ocenianych interwencji. Wnioskodawca xxxxxxxx xxxx xxxxxxxxxx xxxxxxx xxxxxxxx xxxxxxxxx xxx, xx xxxxx xxxx xxxxx xxxxxxxxx xxxxxx xx xxxxxx xxxxxxxx, xxxxxxx xx xxxxxxx xxxx xxxxxxxx x xxxxxxx xxxxxxxx xxxxxxxxxxxxxxx xxxxxxxxx xxxxxx xxxxxxxxxxx xxxxxxxxxxxx xxxxxxxxxxx x xxxxxxxxxx xxxxxxxx xxxxxxx xxxx xx xxxxxxxxxxx x xxxxxxxxxx xxx . Analitycy podtrzymują swoje stanowisko z uwagi xx xxxxxxxxxx xxxxxxx xxx . Uwaga nie wpływa na wnioskowanie z AWA. Str. 80, rozdział 5.3.1. Uwaga dotyczy wskazanego przez Agencję ograniczenia związanego z założeniem w modelu ekonomicznym o xxxxx xxxxxxxx xx xxxxxxx xxxxxxxx . Wnioskodawca wskazał xxxxxxxxxx xxxx xxxxx xxxxxxxxxxx xxxxxxx xx xxxxxx xxxx xxxxxxxxxxx xxxxxxx xxxxxxxxxxxxxx xxxxxx . Analitycy przyjmują wyjaśnienia wnioskodawcy. Uwaga nie wpływa na wnioskowanie z AWA. Str. 80, rozdział 5.3.2. Uwaga dotyczy ograniczenia wskazanego przez Agencję, związanego z wykorzystaniem w modelu ekonomicznym nieaktualnych danych oraz pojedynczych źródeł danych przetargowych. W opinii analityków należy wykorzystywać najbardziej aktualne dane oraz korzystać – o ile są dostępne – z więcej niż jednego źródła danych. Uwaga nie wpływa na wnioskowanie z AWA. Str. 80, rozdział 5.3.2. oraz str. 82, rozdział 5.4. Uwaga dotyczy ograniczenia wskazanego przez Agencję, związanego z wykorzystaniem w modelu nieaktualnych danych NFZ. Wnioskodawca wyjaśnił, że wykorzystał wskazane dane w celu zachowania spójności z okresem raportowania ze Sprawozdania NFZ. Ponadto podkreślono, że w zaktualizowanej analizie wykorzystano najbardziej aktualne dane za okres styczeń-kwiecień 2024 r. Uwaga nie wpływa na wnioskowanie z AWA. Str. 86, rozdział 6.3. oraz str. 87, rozdział 6.3.1 Uwaga dotyczy ograniczenia wskazanego przez Agencję, związanego z niepewnością oszacowania udziałów leków niedawno włączonych do refundacji w programie B. 55. Wnioskodawca wskazuje, że w momencie składania wniosku nie były dostępne dane dotyczące sprzedaży leków niedawno włączonych do refundacji (FIL, OZA, UPA), z czego wynika przyjęcie określonych założeń. Zdaniem analityków, biorąc pod uwagę brak stabilizacji rynku w programie lekowym B.55 związany z niedawnym włączeniem do refundacji nowych terapii w tym: FIL, OZA i UPA oszacowanie populacji pozostaje niepewne. Uwaga nie wpływa na wnioskowanie z AWA. Str. 87, rozdział 6.3.1. Uwaga dotyczy ograniczenia wskazanego przez Agencję, związanego z potencjalnym przejmowaniem udziałów INF. Wnioskodawca wskazuje, że w przypadku utraty odpowiedzi lub wystąpienia reakcji alergicznej po zastosowaniu INF, MIRI będzie stosowany w kolejnej linii leczenia. Analitycy przyjmują wyjaśnienia wnioskodawcy. Jednocześnie w jednej z opinii eksperckich wskazano na spadek udziałów INF w przypadku refundacji MIRI. Uwaga nie wpływa na wnioskowanie z AWA. Str. 86, rozdział 6.3. oraz str. 89, rozdział 6.4. Wnioskodawca przedstawił ogólną uwagę dotyczącą niepewności oszacowania wielkości populacji na podstawie opinii ekspertów Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 70/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/070/AW/70_AW_OT.423.1.30.2024_Omvoh_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "8b6872ed399b52f8c686e27b58c420e305b2771182dfc9340f844e6610287edd",
+   "rozmiar": 1419809,
+   "tekst": "teksty/aotmit/2024/070/AW_8b6872ed39.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/070_AW_8b6872ed_70_AW_OT.423.1.30.2024_Omvoh_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 70/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/070/AW/70_AW_OT.423.1.30.2024_Omvoh_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "2690f7271900ad75eede6aa6c6acd3a9c8d27165f0241c46c5fa697a0b1609e4",
+   "rozmiar": 7466872,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/070_AW_2690f727_70_AW_OT.423.1.30.2024_Omvoh_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 70/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/070/AW/70_AW_OT.423.1.30.2024_Omvoh_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "ca99ab780412aa8105fc255ed2c6b45e9897ad03a8d52f53b625701abd431202",
+   "rozmiar": 3244214,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/070_AW_ca99ab78_70_AW_OT.423.1.30.2024_Omvoh_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 70/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/070/AW/70_AW_OT.423.1.30.2024_Omvoh_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "5784d9b62fefa870c2d2e9ffb5917b480e50465ac84362e20fa8bba145c81eef",
+   "rozmiar": 775240,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/070_AW_5784d9b6_70_AW_OT.423.1.30.2024_Omvoh_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 70/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/070/AW/70_AW_OT.423.1.30.2024_Omvoh_AR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "fd120d3ffbe94cb620aa87db46d06530b59779d80394c4b27e652751f4e1f1b5",
+   "rozmiar": 254504,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/070_AW_fd120d3f_70_AW_OT.423.1.30.2024_Omvoh_AR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 70/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/070/AW/70_AW_OT.423.1.30.2024_Omvoh_OPD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "2e2fda202b1df59e6288b078c8a58ec05f3961501a21b570a35055afdf9bc27c",
+   "rozmiar": 500695,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/070_AW_2e2fda20_70_AW_OT.423.1.30.2024_Omvoh_OPD.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 70/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/070/AWA/70_AWA_OT.423.1.30.2024_Omvoh_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "c640120a11fff29e9babc2d9804b93693811a35119f65dc738cc207f3b3e3f9b",
+   "rozmiar": 1721933,
+   "tekst": "teksty/aotmit/2024/070/AWA_c640120a11.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/070_AWA_c640120a_70_AWA_OT.423.1.30.2024_Omvoh_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Errata do Analizy weryfikacyjnej Agencji do zlecenia 70/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/070/AWA/70_OT.423.1.30.2024_AWA_Omvoh_errata_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "4f83f79bb7de99178a3850dfc9c9499879d7e128606fae2b723430ca6aba5249",
+   "rozmiar": 150424,
+   "tekst": "teksty/aotmit/2024/070/AWA_4f83f79bb7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/070_AWA_4f83f79b_70_OT.423.1.30.2024_AWA_Omvoh_errata_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 70/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/070/UW/70_UW_FORM_OT.423.1.30.2024_Omvoh.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "393aa862781434a2a2036437f7985728389a1da21766c9586cb585ac8df54f25",
+   "rozmiar": 56068,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/070_UW_393aa862_70_UW_FORM_OT.423.1.30.2024_Omvoh.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 81/2024 do zlecenia 70/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/070/SRP/U_201_20240805_s_81_Omvoh_w_ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "53ed96015421517e750d734f948091b9d9bd333e5755d4455df93822c25bdd55",
+   "rozmiar": 382880,
+   "tekst": "teksty/aotmit/2024/070/SRP_53ed960154.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/070_SRP_53ed9601_U_201_20240805_s_81_Omvoh_w_ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 84/2024 do zlecenia 70/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/070/REK/2024%2008%2006%20BP%20RP%2084_2024%20Omvoh%20do%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "94bb1e5c71cac1e7879b8a8922858e80c65fe162da6563553489c71d67e5523a",
+   "rozmiar": 368624,
+   "tekst": "teksty/aotmit/2024/070/REK_94bb1e5c71.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/070_REK_94bb1e5c_2024_2008_2006_20BP_20RP_2084_2024_20Omvoh_20do_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Aleksandra Staniak – Eli Lilly sp. z o.o."
+ ],
+ "awa_tytul": "Tytuł analizy weryfikacyjnej Wniosek o objęcie refundacją leku Omvoh (mirikizumab) w ramach programu lekowego: „Leczenie pacjentów z wrzodziejącym zapaleniem jelita grubego (WZJG) (ICD-10: K51)”",
+ "awa_nr": "BIP – 70/2024 analiza OT.423.1.30.2024",
+ "utworzono": "2024-04-12 10:53:47",
+ "poprawiono": "2024-08-21 11:41:20",
+ "data_wplyniecia": "2024-04-08",
+ "nr": "70/2024",
+ "lp": 70,
+ "rok": 2024,
+ "produkt_lista": "Omvoh, Mirikizumabum, Koncentrat do sporządzania roztworu do infuzji, 300 mg/15 ml, 1, fiol. 15 ml, GTIN: 05999885490202, Omvoh, Mirikizumabum, Roztwór do wstrzykiwań we wstrzykiwaczu, 100 mg/ml, 2, wstrzykiwacze 1 ml, GTIN: 05999885490219, we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego,",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8552-102-2024-zlc",
+ "pola": {
+  "produkt": "MCT Oil, płyn, 500 ml",
+  "wskazanie": "deficyt LCHAD; deficyt VLCAD; deficyt dehydrogenazy pirogronianu; zespół jelitowej ucieczki białka; wada serca - stan po zabiegach kardiochirurgicznych; deficyt CPT1; deficyt CPT2; deficyt MTP; hipertrójglicerydemia; acyduria malonowa; acyduria metylomalonowa; zespół Alagille’a; wrodzone zaburzenie glikozylacji typu 1a - PMM2-CDG; chłonkotok; niedobór lipazy lipoproteinowej; cytrulinemia typu II; deficyt CACT.",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45341.567.2024.1.KB; 18.06.2024",
+  "dotyczy": "zbadanie zasadności wydawania zgód na refundację środka spożywczego specjalnego przeznaczenia żywieniowego"
+ },
+ "dokumenty": [
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 103/2024 do zlecenia 102/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/102/SRP/U_264_20241007_s_103_MCT%20Oil_import.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "1f434cdea78b8a8d6beddff8e1ad31902460d760d6b25aa69d7f21dbd4b147b4",
+   "rozmiar": 274062,
+   "tekst": "teksty/aotmit/2024/102/SRP_1f434cdea7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/102_SRP_1f434cde_U_264_20241007_s_103_MCT_20Oil_import.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/102/RPT/OT.4211.19.2024_MCT_Oil_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "4c3b2eac332533ec00521c1df658ae1c5c844f572700c2e8ea5005fed36e3a9b",
+   "rozmiar": 1035325,
+   "tekst": "teksty/aotmit/2024/102/RPT_4c3b2eac33.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/102_RPT_4c3b2eac_OT.4211.19.2024_MCT_Oil_BIP.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 107/2024 do zlecenia MZ nr 102/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/102/REK/2024%2010%2011%20BP%20Rekomendacja%20nr%20107%202024%20MCT%20Oil.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "bdd728dde774d2667709f43eec2e3ae53edc90dd3b3eff6186e9da246ace73b3",
+   "rozmiar": 403569,
+   "tekst": "teksty/aotmit/2024/102/REK_bdd728dde7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/102_REK_bdd728dd_2024_2010_2011_20BP_20Rekomendacja_20nr_20107_202024_20MCT_20Oil.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-06-21 09:51:36",
+ "poprawiono": "2024-10-11 14:52:03",
+ "data_wplyniecia": "2024-06-18",
+ "nr": "102/2024",
+ "lp": 102,
+ "rok": 2024,
+ "produkt_lista": "MCT Oil, płyn, 500 ml",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

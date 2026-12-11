@@ -1,0 +1,52 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8365-25-2024-zlc",
+ "pola": {
+  "produkt": "Wydanie rekomendacji w sprawie kwalifikacji świadczeń opieki zdrowotnej jako świadczeń gwarantowanych w zakresie ambulatoryjnej opieki specjalistycznej: Aminokwasy rozgałęzione w „suchej” kropli krwi - brak kodu ICD-9,; Profil aminokwasów w osoczu/surowicy lub moczu - brak kodu ICD-9; Profil aminokwasów i acylokarnityn w „suchej” kropli krwi - brak kodu ICD-9; Profil kwasów organicznych w moczu GC/MS - brak ICD-9; Bursztynyloaceton w „suchej” kropli krwi - brak kodu ICD-9; Homocysteina całkowita, kwas metylomalonowy i kwas metylocytrynowy w „suchej” kropli krwi - brak kodu ICD-9; Pteryny w moczu - brak kodu ICD-9",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "DLG.741.55.2023.MN; 29.02.2024",
+  "dotyczy": "Przygotowania rekomendacji dla zakwalifikowania świadczenia opieki zdrowotnej"
+ },
+ "dokumenty": [
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 30/2024 do zlecenia 25/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/025/SRP/U_77_20240415_s_30_metaboliczne_badania_art_31c.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "18d92d6d2309185b14f99d96611e3ea22dff1cbe7a47664ba6516115f3851d9d",
+   "rozmiar": 306229,
+   "tekst": "teksty/aotmit/2024/025/SRP_18d92d6d23.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/025_SRP_18d92d6d_U_77_20240415_s_30_metaboliczne_badania_art_31c.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/025/RPT/2024%2004%2010%20WS.420.2.2024%20RAPORT%20diagnostyka%20choroby%20rzadkie%20AOS_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b95a087f8927d0f53985e99784e6988207b0b2df93442bc557ff8b5cf0c40307",
+   "rozmiar": 1028925,
+   "tekst": "teksty/aotmit/2024/025/RPT_b95a087f89.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/025_RPT_b95a087f_2024_2004_2010_20WS.420.2.2024_20RAPORT_20diagnostyka_20choroby_20rzadkie_20AOS_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja do zlecenia MZ nr 25/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/025/REK/2024%2004%2025%20BP%20Rekomendacja%20nr%2032_2024_diagnostyka%20WWM%20publikacja%201.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "a52c4f606ef3a0e16f1c509423f5f5db6c1772e0254113e001912a3919b34481",
+   "rozmiar": 372365,
+   "tekst": "teksty/aotmit/2024/025/REK_a52c4f606e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/025_REK_a52c4f60_2024_2004_2025_20BP_20Rekomendacja_20nr_2032_2024_diagnostyka_20WWM_20publikacja_201.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-03-07 10:32:22",
+ "poprawiono": "2024-08-21 11:47:20",
+ "data_wplyniecia": "2024-02-29",
+ "nr": "25/2024",
+ "lp": 25,
+ "rok": 2024,
+ "produkt_lista": "Wydanie rekomendacji w sprawie kwalifikacji świadczeń opieki zdrowotnej jako świadczeń gwarantowanych w zakresie ambulatoryjnej opieki specjalistycznej: Aminokwasy rozgałęzione w „suchej” kropli krwi - brak kodu ICD-9,; Profil aminokwasów w osoczu/surowicy lub moczu - brak kodu ICD-9; Profil aminokwasów i acylokarnityn w „suchej” kropli krwi - brak kodu ICD-9; Profil kwasów organicznych w moczu GC/MS - brak ICD-9; Bursztynyloaceton w „suchej” kropli krwi - brak kodu ICD-9; Homocysteina całkowita, kwas metylomalonowy i kwas metylocytrynowy w „suchej” kropli krwi - brak kodu ICD-9; Pteryny w moczu - brak kodu ICD-9",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

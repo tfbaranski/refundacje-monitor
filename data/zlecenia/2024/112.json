@@ -1,0 +1,52 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8576-112-2024-zlc",
+ "pola": {
+  "produkt": "Oznaczanie łożyskowego czynnika wzrostu (Placental Growth Factor, PlGF) w nieinwazyjnej diagnostyce prenatalnej",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "DLG.748.9.2024.EM; 18.07.2024",
+  "dotyczy": "Wydania rekomendacji w sprawie zasadności kwalifikacji świadczeń opieki zdrowotnej jako świadczeń gwarantowanych w zakresie programów zdrowotnych w części dotyczącej Programu badań prenatalnych: Oznaczanie łożyskowego czynnika wzrostu(Placental Growth Factor, PlGF) w nieinwazyjnej diagnostyce prenatalnej"
+ },
+ "dokumenty": [
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 105/2024 do zlecenia 112/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/112/SRP/U_269_20241014_s_105_PIGF_31c_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b6f199b211e7b54a02398f2650c4f88c2cb9805e63d1dd28fe9c2b675f44a22f",
+   "rozmiar": 291779,
+   "tekst": "teksty/aotmit/2024/112/SRP_b6f199b211.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/112_SRP_b6f199b2_U_269_20241014_s_105_PIGF_31c_REOPTR.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/112/RPT/WS.420.10.2024_cffDNA_PIGF.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e1a8b38f1597547be80e0704e354d1165853be7da0da1834f9aaa02d0bebb77e",
+   "rozmiar": 3469964,
+   "tekst": "teksty/aotmit/2024/112/RPT_e1a8b38f15.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/112_RPT_e1a8b38f_WS.420.10.2024_cffDNA_PIGF.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 109/2024 do zlecenia 112/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/112/REK/2024%2010%2015%20RP_109_2024_kwalifikacja%20PlGF_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "ed1dd24ac338eab7283fd85d40790b36502703ecd9b7018a97d45a3506c55f06",
+   "rozmiar": 365958,
+   "tekst": "teksty/aotmit/2024/112/REK_ed1dd24ac3.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/112_REK_ed1dd24a_2024_2010_2015_20RP_109_2024_kwalifikacja_20PlGF_BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-07-24 16:05:40",
+ "poprawiono": "2024-11-08 12:00:44",
+ "data_wplyniecia": "2024-07-18",
+ "nr": "112/2024",
+ "lp": 112,
+ "rok": 2024,
+ "produkt_lista": "Oznaczanie łożyskowego czynnika wzrostu (Placental Growth Factor, PlGF) w nieinwazyjnej diagnostyce prenatalnej",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

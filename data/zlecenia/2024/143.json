@@ -1,0 +1,33 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8644-143-2024-zlc",
+ "pola": {
+  "produkt": "Przygotowanie opinii Rady Przejrzystości dotyczącej zastosowania rytuksymabu we wskazaniu pozarejestracyjnym „Leczenie pacjentów z ziarniniakowatością z zapaleniem naczyń(GPA) lub mikroskopowym zapaleniem naczyń(MPA) - w indukcji remisji lub podtrzymaniu remisji postaci choroby o mniejszym nasileniu niż ciężka postać po niepowodzeniu terapii co najmniej jednym lekiem modyfikującym przebieg choroby/ lekiem immunosupresyjnym (II lub kolejna linia leczenia)” zgodnie z treścią programu lekowego. B.75. LECZENIE PACJENTÓW Z UKŁADOWYMI ZAPALENIAMI NACZYŃ (ICD-10: M31.3, M31.5, M31.6, M31.7, M31.8)",
+  "wskazanie": "Leczenie pacjentów z ziarniniakowatością z zapaleniem naczyń(GPA) lub mikroskopowym zapaleniem naczyń(MPA) - w indukcji remisji lub podtrzymaniu remisji postaci choroby o mniejszym nasileniu niż ciężka postać po niepowodzeniu terapii co najmniej jednym lekiem modyfikującym przebieg choroby/ lekiem immunosupresyjnym (II lub kolejna linia leczenia)",
+  "podstawa": "art. 40 ust. 1 ust. ref.",
+  "znak": "PLR2.4506.9.2024.DG; 04.07.2024",
+  "dotyczy": "Przygotowania opinii Rady Przejrzystości"
+ },
+ "dokumenty": [
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 114/2024 do zlecenia 143/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/143/ORP/U_193_20240729_o_114_rytuksymab_off%20label.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "a472ac9b3ea839e34015af09cb829ff8c770e36afb7b514414c65107653ca1c5",
+   "rozmiar": 261190,
+   "tekst": "teksty/aotmit/2024/143/ORP_a472ac9b3e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/143_ORP_a472ac9b_U_193_20240729_o_114_rytuksymab_off_20label.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-08-13 16:36:45",
+ "poprawiono": "2024-08-16 11:17:04",
+ "data_wplyniecia": "2024-07-04",
+ "nr": "143/2024",
+ "lp": 143,
+ "rok": 2024,
+ "produkt_lista": "Przygotowanie opinii Rady Przejrzystości dotyczącej zastosowania rytuksymabu we wskazaniu pozarejestracyjnym „Leczenie pacjentów z ziarniniakowatością z zapaleniem naczyń(GPA) lub mikroskopowym zapaleniem naczyń(MPA) - w indukcji remisji lub podtrzymaniu remisji postaci choroby o mniejszym nasileniu niż ciężka postać po niepowodzeniu terapii co najmniej jednym lekiem modyfikującym przebieg choroby/ lekiem immunosupresyjnym (II lub kolejna linia leczenia)” zgodnie z treścią programu lekowego. B.75. LECZENIE PACJENTÓW Z UKŁADOWYMI ZAPALENIAMI NACZYŃ (ICD-10: M31.3, M31.5, M31.6, M31.7, M31.8)",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

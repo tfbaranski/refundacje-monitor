@@ -1,0 +1,324 @@
+ 
+ANALIZA PROBLEMU DECYZYJNEGO 
+Okrelizumab (Ocrevus®) 
+stosowany podskórnie w terapii 
+stwardnienia rozsianego 
+(RRMS i PPMS) 
+WERSJA 1.0  
+2024 KRAKÓW 
+  
+  
+   
+  
+Okrelizumab (Ocrevus®) stosowany podskórnie w terapii stwardnienia rozsianego (RRMS i PPMS) 
+ HTA Consulting 2024 (www.hta.pl) Strona 2 
+HTA Consulting  
+ul. Starowiślna 17/3, 31-038 Kraków 
+tel.: +48 (0) 12 421-88-32 
+hta.pl 
+ 
+Projekt zakończono:  27 czerwca 2024 roku (wersja 1.0) 
+ 
+ 
+    
+ 
+ 
+        
+ 
+        
+    
+      
+ 
+ 
+Zgodnie z procedurami firmy HTA Consulting analizę poddano wewnętrznej kontroli jakości 
+w następujących obszarach: 
+ 
+     
+ 
+ 
+Powielanie tego dokumentu w całości, w częściach, jak również wykorzystywanie całości tekstu lub 
+jego fragmentów wymaga zgody właściciela praw majątkowych oraz podania źródła. 
+ 
+ 
+Analiza została sfinansowana i przeprowadzona na zlecenie: 
+ 
+Roche Polska Sp. z o.o. 
+ul. Domaniewska 28 
+02-672 Warszawa 
+ 
+  
+  
+Okrelizumab (Ocrevus®) stosowany podskórnie w terapii stwardnienia rozsianego (RRMS i PPMS) 
+ HTA Consulting 2024 (www.hta.pl) Strona 3 
+Spis treści 
+Indeks skrótów ......................................................................................................................................................... 4 
+1. Wstęp .............................................................................................................................................................. 6 
+1.1. Cel analizy problemu decyzyjnego ....................................................................................................... 6 
+1.2. Uzasadnienie celu analizy .................................................................................................................... 6 
+2. Problem zdrowotny ......................................................................................................................................... 9 
+2.1. Definicja ................................................................................................................................................ 9 
+2.2. Klasyfikacja........................................................................................................................................... 9 
+2.3. Epidemiologia i obciążenie chorobą ................................................................................................... 12 
+2.3.1. Świat i Europa ................................................................................................................................ 12 
+2.3.2. Polska ............................................................................................................................................ 13 
+2.4. Etiopatogeneza i czynniki ryzyka ........................................................................................................ 15 
+2.5. Rozpoznanie i kryteria diagnostyczne ................................................................................................ 19 
+2.6. Obraz kliniczny, przebieg choroby i rokowanie ................................................................................... 22 
+2.6.1. Objawy choroby ............................................................................................................................. 22 
+2.6.2. Przebieg naturalny choroby i rokowanie ........................................................................................ 23 
+2.7. Metody leczenia .................................................................................................................................. 26 
+2.7.1. Nowa, podskórna postać okrelizumabu ......................................................................................... 30 
+2.8. Ocena skuteczności i bezpieczeństwa terapii..................................................................................... 33 
+3. Wytyczne praktyki klinicznej ......................................................................................................................... 38 
+4. Finansowanie poszczególnych opcji terapeutycznych .................................................................................. 43 
+4.1. Aktualny status refundacyjny w Polsce ............................................................................................... 43 
+4.2. Rekomendacje finansowe .................................................................................................................. 47 
+5. Aktualna praktyka kliniczna ........................................................................................................................... 48 
+5.1. Programy lekowe ................................................................................................................................ 48 
+6. Definiowanie problemu decyzyjnego............................................................................................................. 50 
+6.1. Populacja docelowa ............................................................................................................................ 50 
+6.2. Interwencja ......................................................................................................................................... 50 
+6.3. Komparator ......................................................................................................................................... 50 
+6.4. Punkty końcowe ................................................................................................................................. 50 
+6.5. Metodyka włączanych badań.............................................................................................................. 51 
+7. Charakterystyka interwencji i komparatorów ................................................................................................. 52 
+7.1. Okrelizumab ....................................................................................................................................... 52 
+7.1.1. Okrelizumab w postaci roztworu do wstrzykiwań (podanie podskórne) ......................................... 52 
+7.1.2. Okrelizumab w postaci koncentratu do sporządzania roztworu do infuzji (podanie dożylne) ......... 55 
+Bibliografia ............................................................................................................................................................. 58 
+Spis rysunków, tabel i wykresów ........................................................................................................................... 65 
+Aneks A. Kryteria diagnostyczne ....................................................................................................................... 66 
+A.1. Kryteria rozpoznania MS – McDonald 2010 rok ................................................................................. 66 
+ 
+Okrelizumab (Ocrevus®) stosowany podskórnie w terapii stwardnienia rozsianego (RRMS i PPMS) 
+ HTA Consulting 2024 (www.hta.pl) Strona 4 
+Indeks skrótów 
+AAN Amerykańska Akademia Neurologiczna 
+(American Academy of Neurology) 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+ARR Roczny wskaźnik rzutów 
+(Annualized Relapse Rate) 
+BID Dwa razy dziennie 
+(Twice a day) 
+CADTH Kanadyjska Agencja HTA 
+(Canadian Agency for Drugs and Technologies in Health) 
+CDP Utrwalona progresja niesprawności 
+(Confirmed Disability Progression) 
+ChPL Charakterystyka produktu leczniczego 
+DMF Fumaran dimetylu 
+DMT Leki modyfikujące przebieg choroby 
+(Disease-Modifying Therapies) 
+EDSS Rozszerzona skala niesprawności ruchowej 
+(Expanded Disability Status Scale) 
+EMA Europejska Agencja Leków 
+(European Agency for the Evaluation of Medicinal Products) 
+EOD Co drugi dzień 
+(Every other day) 
+GA Octan glatirameru 
+(glatiramer acetate) 
+Gd Gadolin 
+Gd+ Gadolino zależne (np. zmiany) 
+HAS Francuska agencja HTA 
+(Haute Autorité de Santé) 
+HTA Ocena technologii medycznych 
+(Health Technology Assessment) 
+ICD-10 Międzynarodowa Statystyczna Klasyfikacja Chorób i Problemów Zdrowotnych 
+(International Statistical Classification of Diseases and Related Health Problems) 
+IFN Interferon 
+IFNB Interferon-beta 
+IM Podanie domięśniowe 
+(Intramuscular) 
+IQWIG Niemiecka agencja HTA 
+(Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen) 
+IRR Zdarzenia niepożądane związane z infuzją dożylną 
+(Infusion Related Reactions) 
+IV Podanie we wlewie dożylnym 
+(Intravenous) 
+MRI Rezonans magnetyczny 
+(Magnetic Resonance Imaging) 
+MS Stwardnienie rozsiane 
+Okrelizumab (Ocrevus®) stosowany podskórnie w terapii stwardnienia rozsianego (RRMS i PPMS) 
+ HTA Consulting 2024 (www.hta.pl) Strona 5 
+(Multiple Sclerosis) 
+MSIF Międzynarodowa Federacja Stwardnienia Rozsianego 
+(Multiple Sclerosis International Federation) 
+MSFC Złożona skala sprawności 
+(Multiple Sclerosis Functional Composite) 
+NEDA Braku oznak aktywności choroby 
+(No Evidence of Disease Activity) 
+NFZ Narodowy Fundusz Zdrowia 
+NICE Brytyjska agencja HTA 
+(National Institute for Health and Clinical Excellence) 
+OKR Okrelizumab 
+OUN Ośrodkowy układ nerwowy 
+PBAC Australijska agencja HTA 
+(Pharmaceutical Benefits Advisory Committee) 
+Peg-IFNB-1a Pegylowany interferon 
+PICO Akronim pytania klinicznego: populacja, interwencja, komparator, wyniki/punkty końcowe 
+(Population, Intervention, Comparator, Outcome) 
+PLC Placebo 
+PO Podanie doustne 
+PPMS Pierwotnie postępująca postać stwardnienia rozsianego 
+(Primary Progressive Multiple Sclerosis) 
+PrL Program lekowy 
+PTN Polskie Towarzystwo Neurologiczne 
+QD Raz dziennie 
+(Once daily) 
+QW Raz w tygodniu 
+(Once weekly) 
+Q2W Co dwa tygodnie 
+(Once every two weeks) 
+RRMS Rzutowo-remisyjna postać stwardnienia rozsianego 
+(Relapsing-Remitting Multiple Sclerosis) 
+SC Podanie podskórne 
+(Subcutaneous) 
+SMC Szkocka agencja HTA 
+(Scottish Medicine Consortium) 
+SPMS Wtórnie postępująca postać stwardnienia rozsianego 
+(Secondary Progressive Multiple Sclerosis) 
+TERI Teryflunomid 
+TIW Trzy razy w tygodniu 
+(Three Times a week) 
+TNF Czynnik martwicy nowotworu 
+(Tumor Necrosis Factor) 
+ZUS Zakład Ubezpieczeń Społecznych 
+Okrelizumab (Ocrevus®) stosowany podskórnie w terapii stwardnienia rozsianego (RRMS i PPMS) 
+ HTA Consulting 2024 (www.hta.pl) Strona 6 
+1. Wstęp 
+1.1. C el analizy problemu decyzyjnego 
+Celem analizy problemu decyzyjnego jest zaplanowanie procesu zmierzającego do przygotowania 
+analiz oceny technologii medycznych, które będą częścią wniosku o finansowanie podskórnej (SC, ang. 
+subcutaneous) formy podania okrelizumabu (Ocrevus®) stosowanego w leczeniu dorosłych pacjentów 
+z rzutowo-remisyjną postacią stwardnienia rozsianego (RRMS, ang. relapsing-remitting multiple 
+sclerosis) oraz dorosłych pacjentów z pierwotnie postępującą postacią stwardnienia rozsianego (PPMS, 
+ang. primary progressive multiple sclerosis), zgodnie z obowiązującymi kryteriami kwalifikacji do 
+leczenia okrelizumabem podawanym dożylnie (IV, ang. intravenous) w programie lekowym B.29 [1]. 
+W ramach analizy problemu decyzyjnego uwzględniono następujące aspekty: 
+ opis problemu zdrowotnego, 
+ przedstawienie aktualnych standardów postępowania we wskazaniu RRMS oraz PPMS w Polsce 
+i na świecie, 
+ prezentację opcji terapeutycznych dostępnych w Polsce, 
+ przedstawienie aktualnego statusu refundacyjnego okrelizumabu oraz poszczególnych opcji 
+terapeutycznych w Polsce,  
+ analizę rekomendacji dotyczących finansowania okrelizumabu wydanych przez agencje HTA 
+w Polsce i na świecie, 
+ wybór opcji terapeutycznych, z którymi należy porównać okrelizumab w analizach oceny technologii 
+medycznych wraz z uzasadnieniem, 
+ proponowany zakres oraz metodykę analiz oceny technologii medycznych wymaganych do 
+wnioskowania o finansowanie okrelizumabu podawanego podskórnie ze środków publicznych. 
+1.2. U zasadnienie celu analizy 
+Stwardnienie rozsiane (MS, ang. multiple sclerosis) jest chorobą o charakterze postępującym, której 
+leczenie ma charakter przewlekły, ukierunkowany na możliwie największe spowolnienie przebiegu 
+choroby. Jednym z leków o udowodnionej i bardzo wysokiej skuteczności jest okrelizumab, stanowiący 
+jedyne rekombinowane przeciwciało monoklonalne anty-CD20 zarejestrowane w EMA do stosowania 
+zarówno w rzutowych (RRMS) jak i postaci pierwotnie postępującej MS (PPMS). Pozostałe dostępne 
+obecnie leki modyfikujące przebieg choroby są dostępne dla wyłącznie RRMS lub SPMS, natomiast nie 
+są dostępne w PPMS.  
+Okrelizumab (Ocrevus®) stosowany podskórnie w terapii stwardnienia rozsianego (RRMS i PPMS) 
+ HTA Consulting 2024 (www.hta.pl) Strona 7 
+Okrelizumab jest lekiem o udowodnionej, wysokiej skuteczności. Produkt stosowany w postaci do 
+podawania dożylnego został przebadany w ramach szeregu dużych badań randomizowanych we 
+wskazaniach obejmujących RRMS (OPERA I i II) oraz PPMS (ORATORIO). Najnowsze dane 
+obejmujące aktualnie już nawet 10-letni okres obserwacji wskazują na bardzo wysoką, długoterminową 
+skuteczność okrelizumabu w zakresie redukcji częstości występowania rzutów choroby, spowolnienia 
+progresji i zmniejszenia aktywności choroby, a także poprawy jakości życia i ogólnego funkcjonowania 
+pacjentów z MS [2]. 
+Do niedawna okrelizumab był dostępny wyłącznie w formie do stosowania dożylnego, co wiązało się 
+najczęściej z koniecznością hospitalizacji pacjenta, a samo podanie leku trwało około 2,5 godziny 
+w przypadku dawki nasycającej (pierwsza dawka wymaga podzielenia na dwa wlewy po 300 mg 
+podawane w dniu 1. i 15. terapii) oraz od 2 godzin (skrócony wlew) do 3,5 godziny (wlew tradycyjny) 
+w przypadku dawki podtrzymującej (600 mg)., a pierwsza dawka wymagała podzielenia jej na podanie 
+w dniu 1. i 15. terapii. Okrelizumab w postaci wlewów dożylnych finansowany był w Polsce od listopada 
+2019 roku w ramach programu lekowego (PrL) B.46 w leczeniu MS po niepowodzeniu terapii lekami 
+pierwszego rzutu lub szybko rozwijającej się ciężkiej postaci MS lub PPMS. Natomiast od listopada 
+2022 roku okrelizumab IV finansowany jest w ramach PrL B.29 w II linii leczenia chorych z RRMS oraz 
+w terapii pacjentów z PPMS, od maja 2023 roku okrelizumab IV otrzymał refundację także w I linii 
+leczenia chorych z RRMS. 
+Obecnie, od 20 czerwca 2024 roku rejestracją EMA (ang. European Medicines Agency) objęto nową 
+postać podania okrelizumabu we wstrzyknięciach podskórnych (SC). Wyniki badania randomizowanego 
+trzeciej fazy OCARINA II, wskazują na równoważność okrelizumabu SC względem IV, w tym na 
+podobny profil farmakokinetyczny i poziom skuteczności oraz dobry profil bezpieczeństwa. Forma 
+podania leku nie wymaga podzielenia pierwszej dawki okrelizumabu – pacjent otrzymuje całość dawki 
+w ramach jednego, krótkiego podania podskórnego. Istotny jest również czas podania leku, który dla 
+postaci podskórnej jest znacznie krótszy niż w przypadku infuzji dożylnej (~10 min vs ~2 godz.). Ma to 
+znaczenie zarówno dla pacjentów i ich komfortu, jak i w sytuacji ograniczonej dostępności personelu i 
+ośrodków dostosowanych do przyjmowania pacjentów, którzy wymagają dożylnej podaży leków. 
+Ze względu na długotrwały charakter leczenia istotne jest zapewnienie chorym na MS możliwości 
+wyboru optymalnej drogi podania leku. Co więcej, premedykacja w przypadku stosowania okrelizumabu 
+podskórnie jest doustna, podczas gdy dla formy dożylnej także ma postać dożylną. Nie ma także 
+konieczności obserwacji pacjenta po kolejnych podaniach leku, wymagana jest jedynie 1-godzinna 
+obserwacja chorego po podaniu pierwszej dawki leku.  
+Okrelizumab w postaci podskórnej, w przeciwieństwie do postaci dożylnej najczęściej podawanej w 
+warunkach szpitalnych, może być przyjmowany głównie w warunkach ambulatoryjnych. To wpływa na 
+skrócenie czasu pobytu pacjenta w placówce opieki zdrowotnej, poprawę komfortu pacjenta, możliwość 
+przyjęcia większej liczby pacjentów w tym samym czasie, a także zmniejszenie kosztów związanych z 
+leczeniem IRR, co przekłada się na korzyści dla pacjentów i systemu opieki zdrowotnej. 
+
+Okrelizumab (Ocrevus®) stosowany podskórnie w terapii stwardnienia rozsianego (RRMS i PPMS) 
+ HTA Consulting 2024 (www.hta.pl) Strona 9 
+2. Problem zdrowotny 
+2.1. D efinicja 
+Stwardnienie rozsiane (ang. multiple sclerosis, MS; łac. sclerosis multiplex) jest przewlekłym 
+schorzeniem ośrodkowego układu nerwowego (OUN) o charakterze postępującym i/lub nawrotowym. 
+Następstwem zachodzących w OUN zmian chorobowych jest deficyt neurologiczny o różnym stopniu 
+nasilenia i stałej lub skokowej progresji prowadzącej w wielu przypadkach do niesprawności. 
+W ramach Międzynarodowej Statystycznej Klasyfikacji Chorób i Problemów Zdrowotnych (ICD-10) MS 
+przypisane jest do kodu G35. W nowszej wersji klasyfikacji (ICD-11), kod dla MS to 8A40, w tym: 
+ 8A40.0 to postać rzutowo-remisyjna (RRMS), która charakteryzuje się okresowym występowaniem 
+nowych objawów neurologicznych (rzutów), po których następują okresy wyciszenia choroby; 
+ 8A40.1 to postać pierwotnie postępująca (PPMS), dla której charakterystyczna jest powolna 
+akumulacja niesprawności [3, 4]. 
+2.2. K lasyfikacja 
+KLASYFIKACJA ZE WZGLĘDU NA POSTAĆ CHOROBY 
+W klasyfikacji MS aktualnie wyróżnia się trzy postacie choroby odnoszące się do różnic w jej przebiegu: 
+ postać rzutowo-remisyjna (RRMS, ang. relapsing-remitting multiple sclerosis), nazywana też 
+nawracająco-zwalniającą występuje najczęściej (u 80–90% pacjentów jako pierwsza postać 
+choroby). Charakteryzuje się okresowym występowaniem nowych rzutów, bądź też nasileniem 
+objawów obecnych już wcześniej. Rzuty trwają zazwyczaj kilka tygodni i ustępują na skutek leczenia 
+lub samoistnie, jednakże powikłania rzutu, czyli deficyty neurologiczne mogą się utrzymywać także 
+po okresie zaostrzenia. U niektórych chorych obserwuje się również postępowanie choroby 
+pomiędzy rzutami. Występujące objawy neurologiczne dotyczą najczęściej niedowładu 
+piramidowego (90%), zaburzeń czucia (85%) i koordynacji (70%), kontroli zwieraczy (65%), 
+zawrotów głowy (60%) oraz ostrości widzenia (60%). Ponadto u 45–65% pacjentów występują 
+zaburzenia poznawcze, mogące mieć miejsce nawet we wczesnym okresie choroby [5, 6]. 
+ postać pierwotnie postępująca (PPMS, ang. primary progressive multiple sclerosis), cechuje 
+się brakiem rzutów i okresów remisji, obserwuje się natomiast powolną akumulację niesprawności. 
+Dotyczy około 10% chorych cierpiących na MS [7]. 
+ postać wtórnie postępująca (SPMS, ang. secondary progressive multiple sclerosis), bardzo 
+często (95%) rozwija się po kilku latach trwania RRMS. Charakteryzuje się coraz mniej wyraźnymi 
+Okrelizumab (Ocrevus®) stosowany podskórnie w terapii stwardnienia rozsianego (RRMS i PPMS) 
+ HTA Consulting 2024 (www.hta.pl) Strona 10 
+rzutami i okresami remisji oraz stabilnym rozwojem i postępowaniem choroby z niekiedy 
+występującym okresem jej ustabilizowania (plateau) (Rysunek 1) [7]. 
+Rysunek 1.   
+Przebieg choroby w zależności od postaci MS (opracowanie własne na podstawie msaustralia.org.au) [8] 
+ 
+ 
+
+Okrelizumab (Ocrevus®) stosowany podskórnie w terapii stwardnienia rozsianego (RRMS i PPMS) 
+ HTA Consulting 2024 (www.hta.pl) Strona 11 
+ 
+MRI – rezonans magnetyczny (ang. magnetic resonance imaging) 
+Dodatkowo wyróżnia się stan zwany klinicznie izolowanym zespołem (CIS, ang. clinically isolated 
+syndrome), który stanowi odosobniony epizod obiektywnych objawów neurologicznych, występujący na 
+początku choroby. Może być to pojedynczy syndrom neurologiczny sugerujący chorobę 
+(jednoogniskowy), lub kilka objawów jednocześnie (wieloogniskowy). W niektórych przypadkach 
+możliwe jest już w tym czasie wykrycie zmian w mózgu lub rdzeniu kręgowym [7]. 
+KLASYFIKACJA ZE WZGLĘDU NA AKTYWNOŚĆ I PROGRESJĘ CHOROBY 
+MS można także sklasyfikować w zależności od jej stanu aktywności: 
+ Postać aktywna MS charakteryzuje się występowaniem rzutów ostrych lub podostrych epizodów, 
+w trakcie których pojawiają się nowe dysfunkcje neurologiczne (lub pogłębiają się istniejące), 
+rozdzielone okresami poprawy. Nie występuje gorączka lub infekcja. Postać aktywna, oprócz 
+objawów klinicznych, wymaga potwierdzenia za pomocą technik rezonansu magnetycznego (MRI, 
+ang. magnetic resonance imaging) – wyznacznikiem jest pojawienie się nowych zmian gadolino-
+zależnych (Gd+) w sekwencji T11 lub jednoznaczne powiększenie istniejących zmian lub pojawienie 
+się nowych zmian w sekwencji T2 [10]. 
+ Postać nieaktywna MS występuje, gdy powyższe kryteria nie są spełnione. 
+Dodatkowo można wyróżnić 2 stany chorobowe zależne od występującej progresji choroby: 
+ Postać postępująca charakteryzuje się udokumentowanym stałym wzrostem dysfunkcji 
+neurologicznych i niesprawności, bez występowania widocznych okresów poprawy (przy czym 
+mogą pojawiać się okresy stabilizacji choroby). Kryteria potwierdzenia postaci postępującej za 
+ 
+1 Standardowe badanie rezonansem magnetycznym u pacjentów ze stwardnieniem rozsianym obejmuje ocenę w obrazach T1 
+(tłuszcz jasny, woda ciemna) i T2 (tłuszcz ciemny, woda jasna) [9]. 
+

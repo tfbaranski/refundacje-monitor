@@ -1,0 +1,111 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8699-172-2024-zlc",
+ "pola": {
+  "produkt": "Jardiance, Empagliflozinum, Tabletki powlekane, 10 mg, 14 tabl., GTIN: 05909991138493; Jardiance, Empagliflozinum, Tabletki powlekane, 10 mg, 28 tabl., GTIN: 05909991138509; Jardiance, Empagliflozinum, Tabletki powlekane, 10 mg, 30 tabl., GTIN: 05909991138516; Jardiance, Empagliflozinum, Tabletki powlekane, 10 mg, 60 tabl., GTIN: 05909991138523",
+  "wskazanie": "we wskazaniu wynikającym ze złożonych wniosków refundacyjnych",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.3316.2024.2.DŻY; PLR.4500.3318.2024.2.DŻY; PLR.4500.3309.2024.2.DŻY; PLR.4500.3317.2024.2.DŻY; 26.09.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "13.12.2024r. BIP – 172/2024, analiza OT.423.0.12.2024 Wniosek o objęcie refundacją produktów leczniczych: · Jardiance, Empagliflozinum, Tabletki powlekane, 10 mg, 14 tabl., GTIN: 05909991138493 · Jardiance, Empagliflozinum, Tabletki powlekane, 10 mg, 28 tabl., GTIN: 05909991138509 · Jardiance, Empagliflozinum, Tabletki powlekane, 10 mg, 30 tabl., GTIN: 05909991138516 · Jardiance, Empagliflozinum, Tabletki powlekane, 10 mg, 60 tabl., GTIN: 05909991138523 we wskazaniu: przewlekła niewydolność serca u dorosłych pacjentów z zachowaną frakcją wyrzutową lewej komory serca (LVEF >50%) oraz utrzymującymi się objawami choroby w klasie II-IV NYHA pomimo zastosowania terapii opartej na ACEi (lub ARB/ARNi) i lekach z grupy betaadrenolityków oraz jeśli wskazane diuretykach Sebastian Krystian Schubert (Boehringer Ingelheim Sp. z o.o.) Uwaga 1. Uwaga dot. uwag Agencji do struktury modelu. Należy podkreślić, iż chorzy w kwartylu pierwszym (tj. KCCQ-CSS Q1) są populacją wysoce heterogeniczną, która nie prezentuje jednolitego stanu zdrowia chorego, do którego można przypisać jednolite koszty i efekty kliniczne (choćby wyrażone miarą jakości stanu zdrowia). W przypadku heterogenicznej populacji miary centralne (np. średnia) zależą istotnie od próby – np. 10 pacjentów z kwartyla 1 mogło raportować stan zdrowia w skali EQ-5D jako 0,50, natomiast ta sama populacja mogła mieć rozrzut parametru od 0,0 do 0,70, gdzie 6 pacjentów wskazywało na stan 0,65 a pozostali – 0,275. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga 2. Uwaga dot. charakterystyki populacji uwzględnionej w badaniu. W uwadze wskazano, że uwzględnienie kohort z różnych rejonów geograficznych wymagałoby oddzielnych równań, co nie jest konieczne – wymagałoby korekty parametrów w sposób binarny – podobnie jak w przypadku przypisania kwartyli, które stanowią korektę do modeli parametrycznych. Równocześnie należałoby uwzględnić inny model, który uwzględnia także macierz wariancji/kowariancji, aby uwzględnić zależności między parametrami. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga 3. Uwaga dotyczy populacji, która finansuje leczenie ze środków własnych (tj. poza wskazaniem refundacyjnym). Należy wskazać, iż uwzględnienie tej populacji w wynikach z perspektywy wspólnej ma wpływ na oszacowania BIA. Zgodnie z informacjami pozyskanymi z agregatu GdziePoLek wielkość populacji korzystającej z leczenia finansowanego w pełni z kieszeni pacjenta jest marginalna. Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 172/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/172/AW/172_AW_OT.423.0.12.2024_Jardiance_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "f012801314283606117b8c982be90eee1eabf220676866b1e176f87d6086a21e",
+   "rozmiar": 2093216,
+   "tekst": "teksty/aotmit/2024/172/AW_f012801314.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/172_AW_f0128013_172_AW_OT.423.0.12.2024_Jardiance_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 172/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/172/AW/172_AW_OT.423.0.12.2024_Jardiance_AK.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "9953510b8329998bcff7fce462c76deb4139cffa9f1087aeaab1e0a0081db5d6",
+   "rozmiar": 3216126,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/172_AW_9953510b_172_AW_OT.423.0.12.2024_Jardiance_AK.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 172/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/172/AW/172_AW_OT.423.0.12.2024_Jardiance_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "f2b3da2b303ead404f8ac7e675b6546389c0c967d4171938f7a53f99210aa76b",
+   "rozmiar": 3023813,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/172_AW_f2b3da2b_172_AW_OT.423.0.12.2024_Jardiance_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 172/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/172/AW/172_AW_OT.423.0.12.2024_Jardiance_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "a05fb8702461de6a5b38417c747db4bbe5ab59328a96a8e8a91df740e78074f8",
+   "rozmiar": 1540091,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/172_AW_a05fb870_172_AW_OT.423.0.12.2024_Jardiance_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 172/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/172/AW/172_AW_OT.423.0.12.2024_Jardiance_UZUP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "aeab4e083d1dea42ed9fe15a94e33fec9689124cf15096c559219735c04a1b81",
+   "rozmiar": 328504,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/172_AW_aeab4e08_172_AW_OT.423.0.12.2024_Jardiance_UZUP.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 172/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/172/AWA/172_AWA_OT.423.0.12.2024_Jardiance_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "7b9cd19ada5c4c21dfd40e26f3cb6205eb11ef21ec345be1a5813daa27e57399",
+   "rozmiar": 2027316,
+   "tekst": "teksty/aotmit/2024/172/AWA_7b9cd19ada.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/172_AWA_7b9cd19a_172_AWA_OT.423.0.12.2024_Jardiance_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 172/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/172/UW/172_UW_FORM_OT.423.0.12.2024_Jardiance.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e06b0bdcb043d287c5a3566a0fe0fdca9d61a56cf4e8bd4ff3e68d55845826e5",
+   "rozmiar": 56899,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/172_UW_e06b0bdc_172_UW_FORM_OT.423.0.12.2024_Jardiance.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 146/2024 do zlecenia 172/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/172/SRP/U_348_20241216_s_146_Jardiance_serce_w_ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "55efe5a1f48564a73bd48f38bef0a8c8fc7e64dd43d24fa1f46d2f5360b56451",
+   "rozmiar": 390734,
+   "tekst": "teksty/aotmit/2024/172/SRP_55efe5a1f4.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/172_SRP_55efe5a1_U_348_20241216_s_146_Jardiance_serce_w_ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 153/2024 do zlecenia 172/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/172/REK/2024%2012%2023%20BP%20RP%20nr%20153%202024%20Jardiance%20serce%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "ea6e1c9b90639d1c8adafbfdb7bee5d3b7895ba73c183b7efb4c617da109a861",
+   "rozmiar": 401685,
+   "tekst": "teksty/aotmit/2024/172/REK_ea6e1c9b90.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/172_REK_ea6e1c9b_2024_2012_2023_20BP_20RP_20nr_20153_202024_20Jardiance_20serce_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Sebastian Krystian Schubert (Boehringer Ingelheim Sp. z o.o.)"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktów leczniczych: · Jardiance, Empagliflozinum, Tabletki powlekane, 10 mg, 14 tabl., GTIN: 05909991138493 · Jardiance, Empagliflozinum, Tabletki powlekane, 10 mg, 28 tabl., GTIN: 05909991138509 · Jardiance, Empagliflozinum, Tabletki powlekane, 10 mg, 30 tabl., GTIN: 05909991138516 · Jardiance, Empagliflozinum, Tabletki powlekane, 10 mg, 60 tabl., GTIN: 05909991138523 we wskazaniu: przewlekła niewydolność serca u dorosłych pacjentów z zachowaną frakcją wyrzutową lewej komory serca (LVEF >50%) oraz utrzymującymi się objawami choroby w klasie II-IV NYHA pomimo zastosowania terapii opartej na ACEi (lub ARB/ARNi) i lekach z grupy betaadrenolityków oraz jeśli wskazane diuretykach",
+ "awa_nr": "BIP – 172/2024, analiza OT.423.0.12.2024",
+ "utworzono": "2024-10-01 15:49:39",
+ "poprawiono": "2024-12-31 12:15:26",
+ "data_wplyniecia": "2024-09-26",
+ "nr": "172/2024",
+ "lp": 172,
+ "rok": 2024,
+ "produkt_lista": "Jardiance, Empagliflozinum, Tabletki powlekane, 10 mg, 14 tabl., GTIN: 05909991138493; Jardiance, Empagliflozinum, Tabletki powlekane, 10 mg, 28 tabl., GTIN: 05909991138509; Jardiance, Empagliflozinum, Tabletki powlekane, 10 mg, 30 tabl., GTIN: 05909991138516; Jardiance, Empagliflozinum, Tabletki powlekane, 10 mg, 60 tabl., GTIN: 05909991138523",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

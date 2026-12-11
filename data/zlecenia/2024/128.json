@@ -1,0 +1,103 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8610-128-2024-zlc",
+ "pola": {
+  "produkt": "Takhzyro, Lanadelumabum, roztwór do wstrzykiwań, 300 mg, 1 amp.-strzyk., GTIN:00642621076103",
+  "wskazanie": "We wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1112.2024.14.KKL; 26.07.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "12.09.2024r. BIP – 128/2024, analiza nr OT.423.1.47.2024 Takhzyro (lanadelumab) w ramach programu lekowego „Leczenie zapobiegawcze chorych z nawracającymi napadami dziedzicznego obrzęku naczynioruchowego o ciężkim przebiegu (ICD-10 D84.1)” Iwona Dobrowolska Takeda Pharma sp. z o.o. Eksperci podkreślają zasadność rozszerzenia dostępu do wnioskowanej terapii, nie tylko ze względu na skuteczność leczenia profilaktycznego, ale i jego znaczącego wpływu na funkcjonowanie i jakość życia chorych oraz ich rodzin. Uwagi nie wpływają na wnioskowanie AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 128/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/128/AW/APD_Takhzyro.PDF",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e883a15ddaf981ce166c43a809121d12ea9a2ea94af00769d30436ad783e4525",
+   "rozmiar": 9160186,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/128_AW_e883a15d_APD_Takhzyro.PDF"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 128/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/128/AW/AK_Takhzyro.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b3b95d3e9431bbf2749953a8324b11b32498f1e2a1dc32055d191ef46dd01adf",
+   "rozmiar": 33427910,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/128_AW_b3b95d3e_AK_Takhzyro.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 128/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/128/AW/AE_Takhzyro.PDF",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "36f4e5790798ec9f8c9afb74a631a9dfdd4a270c4b3b3c02d47afb15cc75f75f",
+   "rozmiar": 12022265,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/128_AW_36f4e579_AE_Takhzyro.PDF"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 128/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/128/AW/BIA_Takhzyro.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "d7ad40bc3a15cf2e9f0fef71af15ec0c410e145db0f6c1eec119b7ef297377b1",
+   "rozmiar": 5371127,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/128_AW_d7ad40bc_BIA_Takhzyro.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 128/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/128/AWA/2024%2009%2004%20OT%20AWA%20Takhzyro%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b113ab4d28b4eff2dd5a92086c699938f925050aff3fc5bc27ac9bc2ed49e06b",
+   "rozmiar": 916393,
+   "tekst": "teksty/aotmit/2024/128/AWA_b113ab4d28.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/128_AWA_b113ab4d_2024_2009_2004_20OT_20AWA_20Takhzyro_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 128/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/128/UW/128_UW_FORM_OT.423.1.47.2024_Takhzyro.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "361e54adf4af931b3a603bdfa801010770156ae9aa78d9e4244decbdd7b9759e",
+   "rozmiar": 62511,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/128_UW_361e54ad_128_UW_FORM_OT.423.1.47.2024_Takhzyro.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 93/2024 do zlecenia 128/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/128/SRP/U_244_20240916_s_93_Takhzyro_w%20ref.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "2aab1308068096d2aef4b11c893d3277be8a4bf701789bcfec388e5384afce88",
+   "rozmiar": 304492,
+   "tekst": "teksty/aotmit/2024/128/SRP_2aab130806.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/128_SRP_2aab1308_U_244_20240916_s_93_Takhzyro_w_20ref.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 96/2024 do zlecenia 128/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/128/REK/BIP%20RP%2096_2024%20Takhyzo_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "227e19d317b0e2d83b6b2fe31f26a8813eeb730ae03416fff43eaec8eab548ac",
+   "rozmiar": 462900,
+   "tekst": "teksty/aotmit/2024/128/REK_227e19d317.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/128_REK_227e19d3_BIP_20RP_2096_2024_20Takhyzo_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Iwona Dobrowolska Takeda Pharma sp. z o.o.",
+  "prof. dr hab. n. med. Karina Małgorzata Jahnz-Różyk Konsultant Krajowa w dz. alergologii",
+  "prof. dr hab. n. med. Mieczysław Walczak Konsultant Krajowy w dz. endokrynologii i diabetologii dziecięcej"
+ ],
+ "awa_tytul": "Takhzyro (lanadelumab) w ramach programu lekowego „Leczenie zapobiegawcze chorych z nawracającymi napadami dziedzicznego obrzęku naczynioruchowego o ciężkim przebiegu (ICD-10 D84.1)”",
+ "awa_nr": "BIP – 128/2024, analiza nr OT.423.1.47.2024",
+ "utworzono": "2024-08-01 16:20:05",
+ "poprawiono": "2024-10-21 12:26:16",
+ "data_wplyniecia": "2024-07-26",
+ "nr": "128/2024",
+ "lp": 128,
+ "rok": 2024,
+ "produkt_lista": "Takhzyro, Lanadelumabum, roztwór do wstrzykiwań, 300 mg, 1 amp.-strzyk., GTIN:00642621076103",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

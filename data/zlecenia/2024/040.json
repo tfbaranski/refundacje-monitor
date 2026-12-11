@@ -1,0 +1,117 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8398-40-2024-zlc",
+ "pola": {
+  "produkt": "Fintepla, Fenfluraminum, Roztwór doustny, 2,2 mg/ml, 120, ml, GTIN: 05413787222018",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2354.2023.16.JWI; 25.03.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "18.07.2024r. BIP – 40/2024, analiza OT.423.1.20.2024 Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 40/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/040/AW/40_AW_OT.423.1.20.2024_Fintepla_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b78107f3df4e71520426151e2f56d0615edda167f9a914f4a6b81632be374781",
+   "rozmiar": 13599008,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/040_AW_b78107f3_40_AW_OT.423.1.20.2024_Fintepla_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 40/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/040/AW/40_AW_OT.423.1.20.2024_Fintepla_AK.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "370058c50f6474847a6efaadddbb341b555c2e5e0c0ac6fad61d554eb5da1888",
+   "rozmiar": 14179673,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/040_AW_370058c5_40_AW_OT.423.1.20.2024_Fintepla_AK.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 40/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/040/AW/40_AW_OT.423.1.20.2024_Fintepla_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "8b779c0292c382c72d3a420252a2ca91c1ab09c72d53a772442c5e688bd4378f",
+   "rozmiar": 12627555,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/040_AW_8b779c02_40_AW_OT.423.1.20.2024_Fintepla_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 40/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/040/AW/40_AW_OT.423.1.20.2024_Fintepla_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e9bd67011b3f20143470cefab2f0f8c956bf42a8d21f7144654916cdfc780a00",
+   "rozmiar": 14628251,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/040_AW_e9bd6701_40_AW_OT.423.1.20.2024_Fintepla_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 40/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/040/AW/40_AW_OT.423.1.20.2024_Fintepla_AR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "af26575d348f49e661280607031fabe9fd815165f56c7293eb83c43746ed753b",
+   "rozmiar": 1156293,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/040_AW_af26575d_40_AW_OT.423.1.20.2024_Fintepla_AR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 40/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/040/AW/40_AW_OT.423.1.20.2024_Fintepla_UZUP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "df90d5fbd21564f48d08048bc6ea7beaa9915c0a7a84edc2f2729c1d020ad10e",
+   "rozmiar": 10013173,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/040_AW_df90d5fb_40_AW_OT.423.1.20.2024_Fintepla_UZUP.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 40/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/040/AWA/40_AWA_OT.423.1.20.2024_Fintepla_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e3a5961b696507ae139e5fdd4f5d768b33c2fe5f359c37e8cc215bb964ef830b",
+   "rozmiar": 2713733,
+   "tekst": "teksty/aotmit/2024/040/AWA_e3a5961b69.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/040_AWA_e3a5961b_40_AWA_OT.423.1.20.2024_Fintepla_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 40/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/040/UW/40_UW_FORM_OT.423.1.20.2024_Fintepla.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "8f23cc94337e2f8dabdbac7c502673cf889b699d9272a1cda4845d9c8bff6f46",
+   "rozmiar": 55665,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/040_UW_8f23cc94_40_UW_FORM_OT.423.1.20.2024_Fintepla.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 73/2024 do zlecenia 40/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/040/SRP/U_184_20240722_s_73_Fintepla_w%20ref%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b0b18ef020a15d4d995ea6a9b95bf4598ccfdf6bd7c63fd7d8f11336c689cfca",
+   "rozmiar": 396184,
+   "tekst": "teksty/aotmit/2024/040/SRP_b0b18ef020.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/040_SRP_b0b18ef0_U_184_20240722_s_73_Fintepla_w_20ref_20BIP_20REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 76/2024 do zlecenia 040/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/040/REK/2024%2007%2022%20BP%20Rekomendacja%20nr%2076%202024%20Fintepla%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "78af3551c00d43daa76b0177193d81098d18e45beab63df1f48550c4b8c3af4c",
+   "rozmiar": 437643,
+   "tekst": "teksty/aotmit/2024/040/REK_78af3551c0.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/040_REK_78af3551_2024_2007_2022_20BP_20Rekomendacja_20nr_2076_202024_20Fintepla_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Enhertu (trastuzumab derukstekanu) w ramach programu lekowego „Leczenie chorych na raka piersi (ICD-10: C50)",
+ "awa_nr": "BIP – 40/2024, analiza OT.423.1.20.2024",
+ "utworzono": "2024-03-27 11:48:22",
+ "poprawiono": "2024-07-29 15:25:28",
+ "data_wplyniecia": "2024-03-25",
+ "nr": "40/2024",
+ "lp": 40,
+ "rok": 2024,
+ "produkt_lista": "Fintepla, Fenfluraminum, Roztwór doustny, 2,2 mg/ml, 120, ml, GTIN: 05413787222018",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

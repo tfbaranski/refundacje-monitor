@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8509-81-2024-zlc",
+ "pola": {
+  "produkt": "Disulone, Dapsonum, tabletki 100 mg we wskazaniach: choroba Duhringa, choroba Sneddona-Wilkinsona, pemfigoid, linijna IgA dermatozapęcherzowa, zapalenie naczyń związane z IgA, choroba Haileya-Haileya, pęcherzyca, piodermia zgorzelinowa, guzkowe zapalenie naczyń, pokrzywka naczyniowa, alergiczne zapalenie naczyń, leukocytoklastyczne zapalenie naczyń, rumień guzowaty, toczeń rumieniowaty układowy, zapalenie drobnych naczyń krwionośnych (capillaritis chronica), ziarniak obrączkowaty, owrzodzenia kończyny dolnej (niesklasyfikowane gdzie indziej)",
+  "wskazanie": "choroba Duhringa, choroba Sneddona-Wilkinsona, pemfigoid, linijna IgA dermatoza",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.525.2024.2.KSz; 19.04.2024",
+  "dotyczy": "zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 96/2024 do zlecenia 81/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/081/SRP/U_248_20240923_s_96_Disulone_import_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "7112d75841e03124fa822be6139978789dae4ba0dbc6c0f1b24d757f2882eed7",
+   "rozmiar": 268465,
+   "tekst": "teksty/aotmit/2024/081/SRP_7112d75841.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/081_SRP_7112d758_U_248_20240923_s_96_Disulone_import_zacz.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/081/RPT/OT.4211.13.2024%20Disulone_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "82d66f77f7aa479b48df003e2769d4817630f0cf2b94e3553c66553aa21d4654",
+   "rozmiar": 1086468,
+   "tekst": "teksty/aotmit/2024/081/RPT_82d66f77f7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/081_RPT_82d66f77_OT.4211.13.2024_20Disulone_BIP.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 100/2024 do zlecenia 81/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/081/REK/RP%20100_2024%20Disulone%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "aed2b66a94443f5cbf63f7832ea712a5aae4cd5518622847a559bcb7a8d8f6d5",
+   "rozmiar": 483319,
+   "tekst": "teksty/aotmit/2024/081/REK_aed2b66a94.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/081_REK_aed2b66a_RP_20100_2024_20Disulone_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-04-24 14:30:39",
+ "poprawiono": "2024-10-25 12:59:40",
+ "data_wplyniecia": "2024-04-19",
+ "nr": "81/2024",
+ "lp": 81,
+ "rok": 2024,
+ "produkt_lista": "Disulone, Dapsonum, tabletki 100 mg we wskazaniach: choroba Duhringa, choroba Sneddona-Wilkinsona, pemfigoid, linijna IgA dermatozapęcherzowa, zapalenie naczyń związane z IgA, choroba Haileya-Haileya, pęcherzyca, piodermia zgorzelinowa, guzkowe zapalenie naczyń, pokrzywka naczyniowa, alergiczne zapalenie naczyń, leukocytoklastyczne zapalenie naczyń, rumień guzowaty, toczeń rumieniowaty układowy, zapalenie drobnych naczyń krwionośnych (capillaritis chronica), ziarniak obrączkowaty, owrzodzenia kończyny dolnej (niesklasyfikowane gdzie indziej)",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8624-136-2024-zlc",
+ "pola": {
+  "produkt": "Elvanse, Lisdexamfetamini dimesilas, kapsułki twarde",
+  "wskazanie": "zespół nadpobudliwości ruchowej z deficytem uwagi u pacjentów pediatrycznych i dorosłych (ADHD) (ICD-10: F90.1)",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.1600.2024.AD; 01.08.2024",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/136/RPT/OT.4211.27.2024_Elvanse_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "d505ba2632156f4598b7e2715857d82ec0d1948d0a0fbfa2c1e12497d0ee3719",
+   "rozmiar": 712687,
+   "tekst": "teksty/aotmit/2024/136/RPT_d505ba2632.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/136_RPT_d505ba26_OT.4211.27.2024_Elvanse_BIP.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 111/2024 do zlecenia 136/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/136/SRP/U_281_20241021_s_111_Elvanse_import_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "79164ea449b2f81d2fb9efcb152fc67937c947228bcf1a55f24466b3d4f47e07",
+   "rozmiar": 263391,
+   "tekst": "teksty/aotmit/2024/136/SRP_79164ea449.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/136_SRP_79164ea4_U_281_20241021_s_111_Elvanse_import_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 116/2024 do zlecenia 136/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/136/REK/2024%2010%2031%20BP%20RP%20nr%20116_2024%20Elvanse%20do%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "bd2834a2aec422ef5564f00e42754c31b7ebe2d988ac66971725ba5c64b24abc",
+   "rozmiar": 421668,
+   "tekst": "teksty/aotmit/2024/136/REK_bd2834a2ae.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/136_REK_bd2834a2_2024_2010_2031_20BP_20RP_20nr_20116_2024_20Elvanse_20do_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-08-12 17:13:40",
+ "poprawiono": "2024-11-20 16:19:54",
+ "data_wplyniecia": "2024-08-01",
+ "nr": "136/2024",
+ "lp": 136,
+ "rok": 2024,
+ "produkt_lista": "Elvanse, Lisdexamfetamini dimesilas, kapsułki twarde",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

@@ -1,0 +1,33 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8642-142-2024-zlc",
+ "pola": {
+  "produkt": "Przygotowanie materiałów analitycznych, zgodnych z wytycznymi HTA, dotyczących zastosowania rytuksymabu we wskazaniu pozarejestracyjnym „Leczenie pacjentów z ziarniniakowatością z zapaleniem naczyń(GPA) lub mikroskopowym zapaleniem naczyń(MPA) - w indukcji remisji lub podtrzymaniu remisji postaci choroby o mniejszym nasileniu niż ciężka postać po niepowodzeniu terapii co najmniej jednym lekiem modyfikującym przebieg choroby/ lekiem immunosupresyjnym (II lub kolejna linia leczenia)” zgodnie z treścią programu lekowego. B.75. LECZENIE PACJENTÓW Z UKŁADOWYMI ZAPALENIAMI NACZYŃ (ICD-10: M31.3, M31.5, M31.6, M31.7, M31.8)",
+  "wskazanie": "Leczenie pacjentów z ziarniniakowatością z zapaleniem naczyń (GPA) lub mikroskopowym zapaleniem naczyń(MPA) - w indukcji remisji lub podtrzymaniu remisji postaci choroby o mniejszym nasileniu niż ciężka postać poniepowodzeniu terapii conajmniej jednym lekiem modyfikującym przebieg choroby/ lekiem immunosupresyjnym (II lub kolejna linia leczenia)",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4506.9.2024.DG; 04.07.2024",
+  "dotyczy": "przygotowania materiałów analitycznych"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/142/RPT/OT.422.1.32.2024%20Zmiany%20PL%20B.75%20RTX%20OFF_23.07.2024_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b43d47343f4b02a9c692d54d18101135f9f2988721eb88b21d17842f8215824b",
+   "rozmiar": 904838,
+   "tekst": "teksty/aotmit/2024/142/RPT_b43d47343f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/142_RPT_b43d4734_OT.422.1.32.2024_20Zmiany_20PL_20B.75_20RTX_20OFF_23.07.2024_BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-08-13 16:36:12",
+ "poprawiono": "2024-09-04 16:20:59",
+ "data_wplyniecia": "2024-07-04",
+ "nr": "142/2024",
+ "lp": 142,
+ "rok": 2024,
+ "produkt_lista": "Przygotowanie materiałów analitycznych, zgodnych z wytycznymi HTA, dotyczących zastosowania rytuksymabu we wskazaniu pozarejestracyjnym „Leczenie pacjentów z ziarniniakowatością z zapaleniem naczyń(GPA) lub mikroskopowym zapaleniem naczyń(MPA) - w indukcji remisji lub podtrzymaniu remisji postaci choroby o mniejszym nasileniu niż ciężka postać po niepowodzeniu terapii co najmniej jednym lekiem modyfikującym przebieg choroby/ lekiem immunosupresyjnym (II lub kolejna linia leczenia)” zgodnie z treścią programu lekowego. B.75. LECZENIE PACJENTÓW Z UKŁADOWYMI ZAPALENIAMI NACZYŃ (ICD-10: M31.3, M31.5, M31.6, M31.7, M31.8)",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

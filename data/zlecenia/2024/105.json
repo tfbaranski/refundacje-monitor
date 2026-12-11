@@ -1,0 +1,121 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8558-105-2024-zlc",
+ "pola": {
+  "produkt": "Livtencity, Maribavirum, tabl. powl., 200 mg, 28 szt., GTIN: 07038319161382",
+  "wskazanie": "wynikające ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2177.2023.25.DGO; 06.06.2024",
+  "dotyczy": "Przygotowania: analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji.",
+  "termin_uwag": "06.09.2024r. analiza OT.423.1.40.2024/p> Anna Czyż Uwaga do „3.5. Refundowane technologie medyczne Str. 42” Uwaga stanowi komentarz eksperta nt. ścieżki terapeutycznej leczenia zakażenia CMV u pacjentów po transplantacji w Polsce. Iwona Kuter Uwaga nr 1 do „Str. 14 Rozdz. 3.1.2.2.” Przedstawiono komentarz do uwagi Agencji nt. populacji docelowej. Brak wpływu na wnioskowanie z AWA. Uwaga nr 2 do „Str. 42 Rozdz.; 3.5 Str. 43 Tabela 12; Str. 51 Rozdz. 4.1.4.1.” W ramach uwagi ustosunkowano się do komentarza Analityka Agencji dot. zasadności wyboru komparatorów. Analitycy Agencji podtrzymują stanowisko, iż gancyklowir/walgancyklowir może stanowić komparator dla maribawiru wyłącznie w szczególnych przypadkach klinicznych. W ramach badania SOLSTICE nie raportowo danych umożliwiających potwierdzenie, czy gancyklowir/walgancyklowir stosowano zgodnie z aktualnym algorytmem postępowania. Uwaga nr 3 do „Str. 43 Rozdz. 4.1.1” Uwaga zasadna. Należy jednak wskazać, iż formalnie populacja docelowa powinna być zdefiniowana zgodnie z zapisami uzgodnionego programu lekowego. W przypadku nieodnalezienia w ramach przeglądu danych dot. populacji zgodnej ze złożonym wnioskiem refundacyjnym należy przeprowadzić przegląd w populacji szerszej niż wnioskowana. Uwaga nr 4 do „Str. 43 Rozdz. 4.1.1” Agencja podtrzymuje stanowisko przedstawione w AWA, iż w ramach przeglądu należało uwzględnić maksymalny czas terapii zgodny z zapisami uzgodnionego programu lekowego. Dane dotyczące dłuższego czasu terapii należy uwzględnić w ramach dodatkowych danych. Uwaga nr 5 do „Str. 44 Rozdz. 4.1.1; Str. 51 Rozdz. 4.1.4.1.” Uwaga stanowi komentarz do leczenia wiremii jako zastępczego punktu końcowego. Uwzględniając, iż punkt ten stanowi odpowiedni zastępczy punkt końcowy w badaniach klinicznych CMV, należy jednocześnie wskazać, iż w ramach badania SOLSTICE nie wykazano przewagi MBV nad IAT w zakresie istotnych klinicznie punktów końcowych (chorobowości, śmiertelności, jakości życia). Uwaga nr 6 do „Str. 51 Rozdz. 4.1.4.1.” W ramach odpowiedzi na komentarz Agencji zasadnie wskazano wyniki analizy wrażliwości dla pierwszorzędowego punktu końcowego w zależności od wyjściowego oznaczenia DNA CMV w laboratorium centralnym. Nie odniesiono się do pozostałych kwestii wskazanych w uwadze Agencji. Uwaga nr 7 do „Str. 51 Rozdz. 4.1.4.1.” Uwaga zasadna. Okres leczenia MBV w warunkach rzeczywistej praktyki klinicznej może wymagać indywidualnego dostosowania w oparciu o cechy kliniczne każdego pacjenta. Uwaga nr 8 do „Str. 52 Rozdz. 4.1.5.” Zgodnie z odpowiedzią Wnioskodawcy należy stwierdzić, iż przeprowadzono również analizy w podgrupach dla pierwszorzędowego punktu końcowego, w zależności od stosowanej substancji czynnej w ramieniu komparatora (IAT). Jednakże Agencja zaznacza, że nie przedstawiono szczegółowej charakterystyki pacjentów leczonych poszczególnymi substancjami w ramach IAT, co utrudnia zweryfikowanie, czy w ramach poszczególnych komparatorów zachowana została randomizacja. Uwaga nr 9 do „Str. 52 Rozdz. 4.1.5.” Uwaga zasadna, należy mieć jednak na uwadze, iż przeprowadzona w ramach procesu tworzenia rekomendacji NICE analiza wrażliwości sugerowała, że korzyść związana z zastosowaniem maribawiru obserwowana jest także w tej grupie pacjentów. Nie odnaleziono szczegółowych wyników. Uwaga nr 10 do „Str. 104 Rozdz.10 Tab. 47” W ramach uwagi wskazano kolejne państwa, w których lek Livtencity jest objęty refundacją."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 105/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/105/AW/105_AW_OT.423.1.40.2024_Livtencity_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "0bd57f36a41a7842b0b078c6b050e6a3831bcf2c5f1623eeb5fc0636e3eda77b",
+   "rozmiar": 12150498,
+   "tekst": "teksty/aotmit/2024/105/AW_0bd57f36a4.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/105_AW_0bd57f36_105_AW_OT.423.1.40.2024_Livtencity_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 105/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/105/AW/105_AW_OT.423.1.40.2024_Livtencity_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "617b2659a539a7f32129af6f2e8406a7af227db5c30c70ba7142c78aeb179982",
+   "rozmiar": 12384836,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/105_AW_617b2659_105_AW_OT.423.1.40.2024_Livtencity_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 105/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/105/AW/105_AW_OT.423.1.40.2024_Livtencity_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b7c36d8f61904a031ddf42f6a69b1553f9685ff4372ab620504f3f850be656e8",
+   "rozmiar": 9497360,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/105_AW_b7c36d8f_105_AW_OT.423.1.40.2024_Livtencity_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 105/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/105/AW/105_AW_OT.423.1.40.2024_Livtencity_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "35cf3dc300ec4466a3d55f7daf3241e990cdff64c73b97432ab4dd1b5f0653cd",
+   "rozmiar": 9125858,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/105_AW_35cf3dc3_105_AW_OT.423.1.40.2024_Livtencity_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 105/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/105/AW/105_AW_OT.423.1.40.2024_Livtencity_AR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "4e6f5a505756fc4f92435d716b5671306a7e6848686ea1c3a53efcc074ce16e4",
+   "rozmiar": 810098,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/105_AW_4e6f5a50_105_AW_OT.423.1.40.2024_Livtencity_AR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 105/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/105/AW/105_AW_OT.423.1.40.2024_Livtencity_Uzupelnienia.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "13127fa6a0588ae4aef98b15839ce0d265e2ad295c1d8d3adc5d6651e3b5b910",
+   "rozmiar": 119702,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/105_AW_13127fa6_105_AW_OT.423.1.40.2024_Livtencity_Uzupelnienia.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 105/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/105/AWA/105_AWA_OT.423.1.40.2024_Livtencity_29.08.2024_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "898c20d1726a99a730dafc9bfa706b775aa7e12a5d98dfd953a82b7ef334f23b",
+   "rozmiar": 1654685,
+   "tekst": "teksty/aotmit/2024/105/AWA_898c20d172.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/105_AWA_898c20d1_105_AWA_OT.423.1.40.2024_Livtencity_29.08.2024_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 105/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/105/UW/105_UW_FORM_OT.423.1.40.2024_Livtencity.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "bd20113e23fbe0d766635f949d2578062d2513bf4d915e87dc346b356119c246",
+   "rozmiar": 53905,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/105_UW_bd20113e_105_UW_FORM_OT.423.1.40.2024_Livtencity.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 91/2024 do zlecenia 105/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/105/SRP/U_240_20240909_s_91_Livtencity_w_ref_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "63a90baefad8076a6cf5fa88ee603b6c2899cb7d6e955b71471b5f2478483a65",
+   "rozmiar": 275038,
+   "tekst": "teksty/aotmit/2024/105/SRP_63a90baefa.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/105_SRP_63a90bae_U_240_20240909_s_91_Livtencity_w_ref_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 94/2024 do zlecenia nr 105/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/105/REK/2024%2009%2010%20BP%20Rekomendacja%20nr%2094_2024%20Livtencity%20publikacja%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "3e65bdae6a01ff0e464740b204405d09d6ec1ce9f320d885ab5908c2af80f1d0",
+   "rozmiar": 344470,
+   "tekst": "teksty/aotmit/2024/105/REK_3e65bdae6a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/105_REK_3e65bdae_2024_2009_2010_20BP_20Rekomendacja_20nr_2094_2024_20Livtencity_20publikacja_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Anna Czyż",
+  "Iwona Kuter"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Livtencity (maribawir) w ramach programu lekowego „Leczenie pacjentów z niereagującym lub opornym na lecznie zakażeniem wirusem cytomegalii (CMV) (ICD-10: B25.0, B25.1, B25.8, B25.9)”",
+ "awa_nr": "analiza OT.423.1.40.2024/p>",
+ "utworzono": "2024-06-21 10:03:03",
+ "poprawiono": "2024-09-16 15:38:48",
+ "data_wplyniecia": "2024-06-06",
+ "nr": "105/2024",
+ "lp": 105,
+ "rok": 2024,
+ "produkt_lista": "Livtencity, Maribavirum, tabl. powl., 200 mg, 28 szt., GTIN: 07038319161382",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8594-120-2024-zlc",
+ "pola": {
+  "produkt": "Zbadanie zasadności wydawania zgód na refundację produktów leczniczych zawierających meksyletynę",
+  "wskazanie": "dystrofia miotoniczna typu I, dystrofia miotoniczna typu II, zespół miotoniczny, miotonia Beckera, miotonia Thomsena, paramiotonia wrodzona, porażenie okresowe hiperkaliemiczne, porażenie okresowe paramiotoniczne, komorowe zaburzenia rytmu serca, napadowe migotanie przedsionków, nawracające burze elektryczne, zespół wydłużonego QT",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.1263.2024.2.KB; 18.07.2024",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację produktów leczniczych"
+ },
+ "dokumenty": [
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 126/2024 do zlecenia 120/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/120/SRP/U_307_20241118_s_126_Meksyletyna_import_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "fc917d8ae51b6e9461f2db8909168b203aa648904bed79cf5e636283b30a58c1",
+   "rozmiar": 247786,
+   "tekst": "teksty/aotmit/2024/120/SRP_fc917d8ae5.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/120_SRP_fc917d8a_U_307_20241118_s_126_Meksyletyna_import_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 132/2024 do zlecenia 120/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/120/REK/2024%2011%2022%20BP%20Rekomendacja%20132_2024%20meksyletyna%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "64a4acfbd68d81158a1b93e13b5de506e04441f0b4704a2c8f3c80f03c8026a8",
+   "rozmiar": 388109,
+   "tekst": "teksty/aotmit/2024/120/REK_64a4acfbd6.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/120_REK_64a4acfb_2024_2011_2022_20BP_20Rekomendacja_20132_2024_20meksyletyna_20BIP.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/120/RPT/OT.4211.24.2024%20meksyletyna%20import%20raport%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "18e29b2ab67ef32cda445413ee8df1077ea24fd4d878fd3b78b4be7f0c5f7f08",
+   "rozmiar": 1767960,
+   "tekst": "teksty/aotmit/2024/120/RPT_18e29b2ab6.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/120_RPT_18e29b2a_OT.4211.24.2024_20meksyletyna_20import_20raport_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-08-01 15:33:12",
+ "poprawiono": "2024-12-04 14:43:56",
+ "data_wplyniecia": "2024-07-18",
+ "nr": "120/2024",
+ "lp": 120,
+ "rok": 2024,
+ "produkt_lista": "Zbadanie zasadności wydawania zgód na refundację produktów leczniczych zawierających meksyletynę",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

@@ -1,0 +1,110 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8703-174-2024-zlc",
+ "pola": {
+  "produkt": "Lokelma, Sodium zirconium cyclosilicate, Proszek do sporządzania zawiesiny doustnej, 5 g, 30 saszetki, GTIN: 05000456088428",
+  "wskazanie": "wynikające ze złożonego wniosku refundacyjnego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.3458.2024.4.DŻY; 30.09.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "19.12.2024r. BIP – 174/2024 analiza OT.423.0.14.2024 Krzysztof Kornas AstraZeneca Pharma Poland Sp. z o.o. W uwadze podkreślono, iż przeprowadzenie porównania pośredniego sodu cyrkonu cyklokrzemianu (SCZ) i patiromeru nie jest możliwe, a także odniesiono się do porównania wnioskowanej technologii z patiromerem, które przedstawiono w metaanalizie sieciowej Dong 2022. Zdaniem Wnioskodawcy wyniki tej metaanalizy wskazują na porównywalną skuteczność obu terapii, na co wskazują również wytyczne praktyki klinicznej, odnalezione rekomendacje refundacyjne oraz opinie ekspertów klinicznych. Komentarz Analityków Agencji: Analitycy Agencji podtrzymują stanowisko przedstawione w AWA, że porównanie pośrednie przeprowadzone w analizach wnioskodawcy jest niepełne. Uwaga nie wpływa na wnioskowanie z AWA. W uwadze podkreślono, przedstawione w AWA, argumenty wnioskodawcy za uwzględnieniem w modelu AE oraz BIA dawkowania patiromeru na podstawie badania OPAL-HK. Uwaga nie wpływa na wnioskowanie z AWA. W uwadze wnioskodawca wskazał, iż nie jest w stanie odnieść się do alternatywnych obliczeń Agencji, ze względu na ich utajnienie. Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 174/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/174/AW/174_AW_Lokelma_OT.423.0.14.2024_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "128fac19f8b7a98c5d086a764f4db2a481dfb8f13abbbbd1d5d586c40cb00c63",
+   "rozmiar": 13794832,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/174_AW_128fac19_174_AW_Lokelma_OT.423.0.14.2024_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 174/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/174/AW/174_AW_Lokelma_OT.423.0.14.2024_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "1124936af315f85367311da6e1eab460e423c2b27bbdc0922a0b0d3adfb559da",
+   "rozmiar": 14311462,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/174_AW_1124936a_174_AW_Lokelma_OT.423.0.14.2024_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 174/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/174/AW/174_AW_Lokelma_OT.423.0.14.2024_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "d34792aea8e8b7e7e6118183a01b3e3acb667f164451d1cf0ec33274978fc1af",
+   "rozmiar": 7794773,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/174_AW_d34792ae_174_AW_Lokelma_OT.423.0.14.2024_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 174/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/174/AW/174_AW_Lokelma_OT.423.0.14.2024_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "06c79c20077449f680ac1932ca3c9768ee2acd40bae3aac213881c59a6cb9a99",
+   "rozmiar": 8008818,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/174_AW_06c79c20_174_AW_Lokelma_OT.423.0.14.2024_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 174/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/174/AW/174_AW_Lokelma_OT.423.0.14.2024_odp_wym_min.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "4ee01e664690f119bdd8025fdf5b288e1e5f86beecc34cd52622ba8091baffa0",
+   "rozmiar": 2898549,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/174_AW_4ee01e66_174_AW_Lokelma_OT.423.0.14.2024_odp_wym_min.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 174/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/174/AWA/174_AWA_OT.423.0.14.2024_Lokelma_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "2a45f5f01396a51a53e46c19890ee91785818b30a074c2a07a63e1e8d445821f",
+   "rozmiar": 2153597,
+   "tekst": "teksty/aotmit/2024/174/AWA_2a45f5f013.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/174_AWA_2a45f5f0_174_AWA_OT.423.0.14.2024_Lokelma_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 174/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/174/UW/174_UW_Lokelma_OT.423.0.14.2024.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "51c211cba55a4f0eafe6f301304aecf7d83d99b919b96f2970ece8230b6ef21f",
+   "rozmiar": 51974,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/174_UW_51c211cb_174_UW_Lokelma_OT.423.0.14.2024.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 153/2024 do zlecenia 174/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/174/SRP/U_357_20241223_s_153_Lokelma_w%20ref_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "68264c97dfa4cacbf2f82aaf23cbb9c76a26d90e6b2f587b22e880d76b42c972",
+   "rozmiar": 255424,
+   "tekst": "teksty/aotmit/2024/174/SRP_68264c97df.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/174_SRP_68264c97_U_357_20241223_s_153_Lokelma_w_20ref_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 159/2024 do zlecenia MZ nr 174/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/174/REK/2024%2012%2031%20BP%20Rekomendacja%20nr%20159%202024%20Lokelma%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "072c65b7ecb3a10048eb7aac1cce04457d767392db27d88db275fae6dd9d5c49",
+   "rozmiar": 398469,
+   "tekst": "teksty/aotmit/2024/174/REK_072c65b7ec.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/174_REK_072c65b7_2024_2012_2031_20BP_20Rekomendacja_20nr_20159_202024_20Lokelma_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Krzysztof Kornas AstraZeneca Pharma Poland Sp. z o.o."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Lokelma (sodu cyrkonu cyklokrzemian) we wskazaniu: Leczenie hiperkaliemii u dorosłych pacjentów w przebiegu przewlekłej choroby nerek w stopniu 3b-5, u chorych przyjmujących leki z grupy inhibitorów układu renina-angiotensyna-aldosteron (inhibitory ACE oraz inhibitory receptora dla angiotensyny)",
+ "awa_nr": "BIP – 174/2024 analiza OT.423.0.14.2024",
+ "utworzono": "2024-10-11 14:17:00",
+ "poprawiono": "2025-01-08 14:34:06",
+ "data_wplyniecia": "2024-09-30",
+ "nr": "174/2024",
+ "lp": 174,
+ "rok": 2024,
+ "produkt_lista": "Lokelma, Sodium zirconium cyclosilicate, Proszek do sporządzania zawiesiny doustnej, 5 g, 30 saszetki, GTIN: 05000456088428",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

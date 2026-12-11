@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8777-210-2024-zlc",
+ "pola": {
+  "produkt": "Dezacor, Deflazacort, krople doustne, roztwór 22,75 mg/ml",
+  "wskazanie": "dystrofia mięśniowa typu Duchenne’a w populacji pacjentów pediatrycznych",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.2397.2024.1.KB; 12.11.2024",
+  "dotyczy": "zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/210/RPT/OT.4211.40.2024_Dezacor%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "d1d7ffc839b915527eaebbfa478b9711a52ead00819a202d612882b11574713b",
+   "rozmiar": 552763,
+   "tekst": "teksty/aotmit/2024/210/RPT_d1d7ffc839.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/210_RPT_d1d7ffc8_OT.4211.40.2024_Dezacor_20BIP.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 156/2024 do zlecenia 210/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/210/SRP/U_360_20241223_s_156_Dezacor_import_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "343ee85c2d167d90ec3a4764796ad9aca7c1a266b6eb81c8b76d6a9986def8d0",
+   "rozmiar": 262437,
+   "tekst": "teksty/aotmit/2024/210/SRP_343ee85c2d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/210_SRP_343ee85c_U_360_20241223_s_156_Dezacor_import_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 163/2024 do zlecenia 210/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/210/REK/2024%2012%2030%20BP%20RP%20nr%20163_2024%20Dezacor%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "a9f5d11321e559f92f0020dec5e25c002ba39285cc2bacb31dc0a11acbb8aac8",
+   "rozmiar": 369548,
+   "tekst": "teksty/aotmit/2024/210/REK_a9f5d11321.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/210_REK_a9f5d113_2024_2012_2030_20BP_20RP_20nr_20163_2024_20Dezacor_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-11-26 14:22:39",
+ "poprawiono": "2024-12-31 11:46:57",
+ "data_wplyniecia": "2024-11-12",
+ "nr": "210/2024",
+ "lp": 210,
+ "rok": 2024,
+ "produkt_lista": "Dezacor, Deflazacort, krople doustne, roztwór 22,75 mg/ml",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

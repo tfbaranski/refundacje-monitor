@@ -1,0 +1,112 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8781-211-2024-zlc",
+ "pola": {
+  "produkt": "Qinlock, Ripretinibum, tabletki, 50 mg, 90 szt., GTIN: 03400930243640",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1809.2024.22.DWI; 19.11.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "21.02.2025r. BIP – 211/2024 analiza OT.423.1.76.2024 Jadwiga Wiśniewska Brak uwag do AWA. Przedstawiono informacje o Stowarzyszeniu, liczebności pacjentów z GIST w Polsce, dostępnym leczeniu, wynikach badania INVICTUS oraz opinię nt. finansowania leku. Marcin Usowski Uwaga nr 1: „Rozdział 5.3.1” Odnośnie przytoczonych argumentów analitycy Agencji wskazują, iż: Prace Lin 2022 i Yang 2023 zostały wykluczone z AKL Wnioskodawcy ze względu na niewłaściwą metodykę (populacja azjatycka, <100 chorych). Dodatkowo należy wskazać, iż autorzy publikacji Lin 2022, jako ograniczenia wskazują krótki okres obserwacji niepozwalający na określenie mediany OS. W pracy Yang 2023 podano, iż pacjentów obserwowano przez 12 miesięcy, co również jest okresem zbyt krótkim na określenie mediany OS (w kontekście wyników badania INVICTUS). Do przytoczonego badanie RWE przeprowadzonego w Wielkiej Brytanii (Lim 2024, UK RWE) włączono 42% pacjentów, u których zastosowano wcześniej wyłącznie 2 linie leczenia (populacja niezgodna z wnioskowaną). Populacje włączone do badania UK RWE oraz INVICTUS są heterogeniczne. Także w badaniu UK RWE istniała możliwość eskalacji dawki RIP do 150 mg BID w razie progresji choroby (co jest niezgodne z ChPL Qinlock) - dawkę zwiększono u 22 (48,9%) chorych włączonych do badania. Analitycy wskazują również, iż przedmiotowe ograniczenie AWA dotyczy niepewności związanej głównie z uwzględnionym w modelu szacowaniem przeżycia całkowitego (OS) pacjentów, natomiast Wnioskodawca posługuje się w argumentacji wartościami dot. przeżycia wolnego od progresji choroby (PFS). W kontekście kolejnego argumentu Wnioskodawcy - nie opublikowano wyników badania INVICTUS w podziale na podgrupy dla OS. Dane dl a PFS odnośnie podgrup wskazują na brak różnic w wynikach między pacjentami, którzy wcześniej stosowali 3 lub ≥4 linie leczenia. Biorąc pod uwagę powyższe Agencja podtrzymuje stanowisko przedstawione w AWA. Wnioskodawca nie dostarczył dowodów potwierdzających przedłożone tezy. W analizie nie zastosowano podejścia konserwatywnego. Uwaga nr 2: „Rozdział 5.3.1” Komentarz zasadny, wyjaśniono wątpliwości przedstawione w AWA. Brak wpływu na Wnioskowanie z AWA. Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 211/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/211/AW/211_AW_OT.423.1.76.2024_Qinlock_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "9983bc37e880ca8c7dc495809f83a4e95b821a0265201e1cb21851744a9e24fd",
+   "rozmiar": 969417,
+   "tekst": "teksty/aotmit/2024/211/AW_9983bc37e8.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/211_AW_9983bc37_211_AW_OT.423.1.76.2024_Qinlock_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 211/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/211/AW/211_AW_OT.423.1.76.2024_Qinlock_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "038d7d4000148eb726481d433b27481e17b6764858ddefd522fc0eccd08f31c1",
+   "rozmiar": 3842922,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/211_AW_038d7d40_211_AW_OT.423.1.76.2024_Qinlock_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 211/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/211/AW/211_AW_OT.423.1.76.2024_Qinlock_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "4c8a05826e380460ed8a335e30e18cdad366942b70684afb7dcb32dad0e429d8",
+   "rozmiar": 1589684,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/211_AW_4c8a0582_211_AW_OT.423.1.76.2024_Qinlock_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 211/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/211/AW/211_AW_OT.423.1.76.2024_Qinlock_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "1d2abdcbd3f6625227cd4f674f808098431e7a888350caafdca6392945fac8df",
+   "rozmiar": 656449,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/211_AW_1d2abdcb_211_AW_OT.423.1.76.2024_Qinlock_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 211/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/211/AW/211_AW_OT.423.1.76.2024_Qinlock_Uzupelnienia.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "d29395561de9fa9cfa5415854e861f78927940e91de6e0602a9ad2edd5de1fe6",
+   "rozmiar": 75830,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/211_AW_d2939556_211_AW_OT.423.1.76.2024_Qinlock_Uzupelnienia.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 211/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/211/AWA/211_AWA_OT.423.1.76.2024_Qinlock_14.02.2025_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "5bbb91e103da6df3bf8b60ee9e6d1ae859906a9c2ca7fb35d7184fd873ba9a51",
+   "rozmiar": 1919997,
+   "tekst": "teksty/aotmit/2024/211/AWA_5bbb91e103.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/211_AWA_5bbb91e1_211_AWA_OT.423.1.76.2024_Qinlock_14.02.2025_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 211/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/211/UW/211_UW_FORM_OT.423.1.76.2024_Qinlock.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "98abf51e063ea7df23ee4982e70120b245e28202eba2561897afad48d63cfa1a",
+   "rozmiar": 50548,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/211_UW_98abf51e_211_UW_FORM_OT.423.1.76.2024_Qinlock.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 20/2025 do zlecenia 211/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/211/SRP/U_54_20250224_s_20_Qinlock_w%20ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "4f64b45fd23377a48d592b381fe56ff5a35a0d24aaf7c61196ae498bcf624745",
+   "rozmiar": 404159,
+   "tekst": "teksty/aotmit/2024/211/SRP_4f64b45fd2.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/211_SRP_4f64b45f_U_54_20250224_s_20_Qinlock_w_20ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 20/2025 do zlecenia 211/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/211/REK/BIP%20BP%20RP%2020_2025%20Qinlock%20_REOPTR%201.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "27553480641d1db00e5f60c3ec9b65c1cb5b891356a160c0207e029db5062269",
+   "rozmiar": 453868,
+   "tekst": "teksty/aotmit/2024/211/REK_2755348064.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/211_REK_27553480_BIP_20BP_20RP_2020_2025_20Qinlock_20_REOPTR_201.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Jadwiga Wiśniewska",
+  "Marcin Usowski"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Qinlock (ripretynib) w ramach programu lekowego „Leczenie chorych z zaawansowanym nowotworem podścieliskowym przewodu pokarmowego (GIST) (ICD-10: C.15, C.16, C.17, C.18, C.20, C.48)”",
+ "awa_nr": "BIP – 211/2024 analiza OT.423.1.76.2024",
+ "utworzono": "2024-11-27 15:56:39",
+ "poprawiono": "2025-03-06 11:18:26",
+ "data_wplyniecia": "2024-11-19",
+ "nr": "211/2024",
+ "lp": 211,
+ "rok": 2024,
+ "produkt_lista": "Qinlock, Ripretinibum, tabletki, 50 mg, 90 szt., GTIN: 03400930243640",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

@@ -1,0 +1,52 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8791-217-2024-zlc",
+ "pola": {
+  "produkt": "Zasadność wprowadzenia zmian w ramach programu lekowego. B. 71 (LECZENIE TERAPIĄ BEZINTERFERONOWĄ CHORYCH NA PRZEWLEKŁE WIRUSOWE ZAPALENIE WĄTROBY TYPU C (ICD-10: B18.2)",
+  "podstawa": "art. 16 a ust. 5 ust. ref.",
+  "znak": "PLR2.4504.776.2024.ZL; 22.11.2024",
+  "dotyczy": "Przygotowania opinii Prezesa Agencji"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/217/RPT/2025%2002%2007%20OT.422.0.77.2024%20PL%20B.71%20raport%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "51982d97e7477e5fab0e58e608eb22ebf505231a78f5a3e2420e77c7d78ce81d",
+   "rozmiar": 637814,
+   "tekst": "teksty/aotmit/2024/217/RPT_51982d97e7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/217_RPT_51982d97_2025_2002_2007_20OT.422.0.77.2024_20PL_20B.71_20raport_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 23/2025 do zlecenia 217/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/216/ORP/U_42_20250210_o_23_zmiany%20PL%20B.71_inna_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e32168bcad36506fc5ff9b45ecdaf5b2cf493c3bf7e5564d295054dde6eb6d2a",
+   "rozmiar": 433461,
+   "tekst": "teksty/aotmit/2024/217/ORP_e32168bcad.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/217_ORP_e32168bc_U_42_20250210_o_23_zmiany_20PL_20B.71_inna_REOPTR.pdf"
+  },
+  {
+   "typ": "OPZ",
+   "nazwa": "Opinia Prezesa do zlecenia 217/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/217/OPZ/2025%2002%2011%20BP%20zmiana%20opisu%20PL%20B.71%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "7fd937eb07e954bbbc018a3bf45789b7c2e30a2a9e37cf41562416f6209d3fab",
+   "rozmiar": 241289,
+   "tekst": "teksty/aotmit/2024/217/OPZ_7fd937eb07.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/217_OPZ_7fd937eb_2025_2002_2011_20BP_20zmiana_20opisu_20PL_20B.71_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-12-04 10:26:27",
+ "poprawiono": "2025-02-21 14:43:11",
+ "data_wplyniecia": "2024-11-22",
+ "nr": "217/2024",
+ "lp": 217,
+ "rok": 2024,
+ "produkt_lista": "Zasadność wprowadzenia zmian w ramach programu lekowego. B. 71 (LECZENIE TERAPIĄ BEZINTERFERONOWĄ CHORYCH NA PRZEWLEKŁE WIRUSOWE ZAPALENIE WĄTROBY TYPU C (ICD-10: B18.2)",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

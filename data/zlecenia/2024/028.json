@@ -1,0 +1,118 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8372-28-2024-zlc",
+ "pola": {
+  "produkt": "Tezspire, Tezepelumabum, Roztwór do wstrzykiwań we wstrzykiwaczu, 210 mg, GTIN: 05000456075725",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2368.2023.15.RBO; 11.03.2024",
+  "dotyczy": "Przygotowanie analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "17.05.2024r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 28/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/028/AW/28_AWA_OT.423.1.16.2024_Tezspire_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "21cf50740df1d2514a1221482c0c22b946f9c3591545b1d55577ba5f57e4e0fe",
+   "rozmiar": 32500119,
+   "tekst": "teksty/aotmit/2024/028/AW_21cf50740d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/028_AW_21cf5074_28_AWA_OT.423.1.16.2024_Tezspire_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 28/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/028/AW/28_AWA_OT.423.1.16.2024_Tezspire_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e55594b89071b2ecf37eb332d5e1ac6305b672f43f432ae2306f2493a272d729",
+   "rozmiar": 103483996,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/028_AW_e55594b8_28_AWA_OT.423.1.16.2024_Tezspire_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 28/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/028/AW/28_AWA_OT.423.1.16.2024_Tezspire_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "0a0b06748b0ec482c8eb69ce983b138e4d3966a6bd00c2bc7207ba149d5d4d64",
+   "rozmiar": 15886483,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/028_AW_0a0b0674_28_AWA_OT.423.1.16.2024_Tezspire_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 28/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/028/AW/28_AWA_OT.423.1.16.2024_Tezspire_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "4f3b8b3100f338797641fcb205905f1435e739ae1a7936f63e4377e919621f3b",
+   "rozmiar": 9483757,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/028_AW_4f3b8b31_28_AWA_OT.423.1.16.2024_Tezspire_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 28/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/028/AW/28_AWA_OT.423.1.16.2024_Tezspire_AR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "a61fec90e7cb8771d7886252033e17ef97ab954c64783e5f603752f1aefaea44",
+   "rozmiar": 1131539,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/028_AW_a61fec90_28_AWA_OT.423.1.16.2024_Tezspire_AR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Aneks do zlecenia 28/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/028/AW/28_AWA_OT.423.1.16.2024_Tezspire_odpowiedz%20na%20minimalne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "1f7bbcafbf253226fdbac1ab033a9eb151b0d2e13580b760344e5bafe33be67f",
+   "rozmiar": 2231124,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/028_AW_1f7bbcaf_28_AWA_OT.423.1.16.2024_Tezspire_odpowiedz_20na_20minimalne.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 28/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/028/AWA/28_AWA_OT.423.1.16.2024_Tezspire_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "9f7155c5b8015422939129fdc13bea6b6bb498cf9fe1171f2340f7a5d78f96cb",
+   "rozmiar": 10283126,
+   "tekst": "teksty/aotmit/2024/028/AWA_9f7155c5b8.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/028_AWA_9f7155c5_28_AWA_OT.423.1.16.2024_Tezspire_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 28/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/028/UW/28_UW_FORM_OT.423.1.16.2024_Tezspire.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "8baf328d573982069c0c4037aa7be1c192e13ba4d7c4b60af4d06e1ae36632c3",
+   "rozmiar": 59895,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/028_UW_8baf328d_28_UW_FORM_OT.423.1.16.2024_Tezspire.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 45/2024 do zlecenia 28/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/028/SRP/U_122_20240520_s_45_Tezspire_w%20ref_do_publ.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "ce7238d7f0773dce730a0f29ff76f822cc629c12e3f5b254d20475a90ef5320b",
+   "rozmiar": 289057,
+   "tekst": "teksty/aotmit/2024/028/SRP_ce7238d7f0.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/028_SRP_ce7238d7_U_122_20240520_s_45_Tezspire_w_20ref_do_publ.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 47/2024 do zlecenia 28/2024.",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/028/REK/2024%2005%2023%20RP%20nr%2047_2024%20Tezspire%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e163eced9c70e69c970dddf672a3214f7e7a1a8d443232d623ae3b95d21c9620",
+   "rozmiar": 396846,
+   "tekst": "teksty/aotmit/2024/028/REK_e163eced9c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/028_REK_e163eced_2024_2005_2023_20RP_20nr_2047_2024_20Tezspire_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-03-13 23:13:23",
+ "poprawiono": "2024-09-03 16:10:12",
+ "data_wplyniecia": "2024-03-11",
+ "nr": "28/2024",
+ "lp": 28,
+ "rok": 2024,
+ "produkt_lista": "Tezspire, Tezepelumabum, Roztwór do wstrzykiwań we wstrzykiwaczu, 210 mg, GTIN: 05000456075725",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

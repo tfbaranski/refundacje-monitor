@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8370-27-2024-zlc",
+ "pola": {
+  "produkt": "Chenodeoxycholic acid Leadiant, Acidum chenodeoxycholicum, kapsułki 250 mg",
+  "wskazanie": "żółtakowatość mózgowo-ścięgnista",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.394.2024.2.KSz; 12.03.2024",
+  "dotyczy": "zbadanie zasadności wydawania zgód na refundację produktów leczniczych"
+ },
+ "dokumenty": [
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 41/2024 do zlecenia 27/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/027/SRP/U_100_20240429_s_41_Chenodeoxycholic%20acid%20Leadiant_import_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "8421751988024a8ac38921c4796e657e80cbae0f0edb0b508c5b50621b516e88",
+   "rozmiar": 260732,
+   "tekst": "teksty/aotmit/2024/027/SRP_8421751988.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/027_SRP_84217519_U_100_20240429_s_41_Chenodeoxycholic_20acid_20Leadiant_import_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/027/RPT/2024%2004%2024_WS.4211.7.2024_CDCA_CTX.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "8169d80e841cbf989a1deede3ebfc4497b5143e87cbd4b856712a342bb92e2a3",
+   "rozmiar": 745558,
+   "tekst": "teksty/aotmit/2024/027/RPT_8169d80e84.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/027_RPT_8169d80e_2024_2004_2024_WS.4211.7.2024_CDCA_CTX.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja do zlecenia MZ nr 27/2024 (Chenodeoxycholic acid Leadiant).",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/027/REK/2024%2005%2017%20BP%20Rekomendacja%20nr%2043_2024_CDCA_publikacja.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "609b09e6469caf4e0f44ed6007c162ab7e48ab5b798b36137c71545156b7b539",
+   "rozmiar": 377638,
+   "tekst": "teksty/aotmit/2024/027/REK_609b09e646.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/027_REK_609b09e6_2024_2005_2017_20BP_20Rekomendacja_20nr_2043_2024_CDCA_publikacja.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-03-13 23:13:02",
+ "poprawiono": "2024-08-21 11:46:05",
+ "data_wplyniecia": "2024-03-12",
+ "nr": "27/2024",
+ "lp": 27,
+ "rok": 2024,
+ "produkt_lista": "Chenodeoxycholic acid Leadiant, Acidum chenodeoxycholicum, kapsułki 250 mg",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

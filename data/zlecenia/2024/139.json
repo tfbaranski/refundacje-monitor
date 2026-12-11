@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8636-139-2024-zlc",
+ "pola": {
+  "produkt": "Proglicem, Diazoksyd, tabletki",
+  "wskazanie": "insulinoma, hipoglikemia hiperinsulinemiczna, hiperinsulinizm wrodzony, zespół hipoglikemia – hiperamonemia, zespół MEN2, hipoglikemia nieokreślona, inne hipoglikemie",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.1557.2024.2.KSz; 06.08.2024",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 139/2024 do zlecenia 139/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/139/SRP/U_328_20241202_s_139_Proglicem_import_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "9c009f8c390577aa4ae6b8c9ee065eacd9791c039abfd43f1c1f261a15ebdb38",
+   "rozmiar": 255779,
+   "tekst": "teksty/aotmit/2024/139/SRP_9c009f8c39.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/139_SRP_9c009f8c_U_328_20241202_s_139_Proglicem_import_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/139/RPT/OT.4211.29.2024_Proglicem_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "7e8f2a6f69896b5ec4b08f6afafd32e3d6baf41770752bfd4c18684edd9e79c4",
+   "rozmiar": 1086543,
+   "tekst": "teksty/aotmit/2024/139/RPT_7e8f2a6f69.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/139_RPT_7e8f2a6f_OT.4211.29.2024_Proglicem_BIP.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 144/2024 do zlecenia 139/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/139/REK/2024%2012%2016%20BP%20Rekomendacja%20nr%20144%202024%20Proglicem%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "19d5e34179a72db1923c840d1084de7702303960329134d2ff79bafc5f65376b",
+   "rozmiar": 424715,
+   "tekst": "teksty/aotmit/2024/139/REK_19d5e34179.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/139_REK_19d5e341_2024_2012_2016_20BP_20Rekomendacja_20nr_20144_202024_20Proglicem_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-08-13 16:34:02",
+ "poprawiono": "2024-12-18 12:11:16",
+ "data_wplyniecia": "2024-08-06",
+ "nr": "139/2024",
+ "lp": 139,
+ "rok": 2024,
+ "produkt_lista": "Proglicem, Diazoksyd, tabletki",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

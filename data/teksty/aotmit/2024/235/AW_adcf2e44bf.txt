@@ -1,0 +1,496 @@
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+UBLITUKSYMAB (PRODUKT LECZNICZY BRIUMVI®)  
+W LECZENIU RZUTOWO-REMISYJNEJ POSTACI  
+STWARDNIENIA ROZSIANEGO  
+ 
+ 
+ 
+ANALIZA PROBLEMU DECYZYJNEGO (APD)  
+ 
+ 
+ 
+ 
+ 
+ 
+Kraków, sierpień 2024 
+
+ 
+2 
+ 
+LISTA OSÓB ZAANGAŻOWANYCH W OPRACOWANIE ANALIZY PROBLEMU DECYZYJNEGO 
+Analizę problemu decyzyjnego 
+opracowało 
+(nazwa firmy, dane kontaktowe) 
+ 
+Centrum HTA Sp. z o.o.  
+os. Mozarta 1/29, 31 - 232 Kraków 
+e-mail: centrumhta@centrumhta.com 
+telefon: 0 607 345792 
+ 
+Autorzy analizy problemu 
+decyzyjnego 
+Imię i nazwisko 
+(inicjały) Stanowisko Wkład pracy 
+Analiza problemu decyzyjnego 
+została wykonana na zlecenie i 
+sfinansowana przez 
+(nazwa firmy, dane kontaktowe) 
+NEURAXPHARM PHARMACEUTICALS S.L. 
+Av. Barcelona 69, Sant Joan Despí, 
+Barcelona, 
+Hiszpania 
+Konflikt interesów 
+ 
+Autorzy nie zgłosili konfliktu interesów 
+ 
+ 
+ 
+ 
+
+Ublituksymab (produkt leczniczy Briumvi®) w leczeniu rzutowo-remisyjnej postaci stwardnienia rozsianego. 
+ 
+ 
+3 
+SPIS TREŚCI 
+ 
+INDEKS AKRONIMÓW WYKORZYSTANYCH W RAMACH ANALIZY PROBLEMU DECYZYJNEGO ................................................... 4 
+ZDEFINIOWANIE NIEKTÓRYCH OKREŚLEŃ UŻYTYCH W ANALIZIE KLINICZNEJ NA PODSTAWIE ROZPORZĄDZENIA MINISTRA 
+ZDROWIA Z DNIA 24 PAŹDZIERNIKA 2023 ROKU ................................................................................................................. 6 
+STRESZCZENIE ................................................................................................................................................................... 7 
+1. CEL I METODY ANALIZY PROBLEMU DECYZYJNEGO (APD) ............................................................................................ 12 
+2. ANALIZOWANA POPULACJA – PROBLEM ZDROWOTNY W KONTEKŚCIE KLINICZNYM ...................................................... 13 
+2.1. OPIS PROBLEMU ZDROWOTNEGO – DEFINICJA ................................................................................................... 18 
+2.2. ETIOLOGIA I PATOGENEZA STWARDNIENIA ROZSIANEGO ................................................................................... 20 
+2.3. OBJAWY I PRZEBIEG NATURALNY STWARDNIENIA ROZSIANEGO ......................................................................... 21 
+2.4. DIAGNOSTYKA I MONITOROWANIE PRZEBIEGU STWARDNIENIA ROZSIANEGO .................................................... 24 
+2.5. ROKOWANIE W STWARDNIENIU ROZSIANYM ...................................................................................................... 26 
+2.6. JAKOŚĆ ŻYCIA PACJENTÓW ZE STWARDNIENIEM ROZSIANYM ............................................................................. 28 
+2.7. EPIDEMIOLOGIA STWARDNIENIA ROZSIANEGO I OBCIĄŻENIE CHOROBĄ ............................................................ 29 
+2.8. METODY LECZENIA STWARDNIENIA ROZSIANEGO .............................................................................................. 42 
+2.9. WYTYCZNE PRAKTYKI KLINICZNEJ (ang. practice guidelines)................................................................................ 48 
+2.10. NIEZASPOKOJONE POTRZEBY PACJENTÓW ZE STWARDIENIEM ROZSIANYM ........................................................ 56 
+3. INTERWENCJA WNIOSKOWANA ................................................................................................................................... 57 
+4. KOMPARATORY – INTERWENCJE ALTERNATYWNE STOSOWANE W ANALIZOWANYM WSKAZANIU .................................. 62 
+4.1. WYBÓR KOMPARATORÓW (INTERWENCJI ALTERNATYWNYCH STOSOWANYCH  W ANALIZOWANYM WSKAZANIU) 62 
+5. WYNIKI ZDROWOTNE (OCENIANE PUNKTY KOŃCOWE) ................................................................................................ 65 
+6. ANALIZA REKOMENDACJI FINANSOWYCH DLA TECHNOLOGII MEDYCZNYCH STOSOWANYCH W LECZENIU STWARDNIENIA 
+ROZSIANEGO .................................................................................................................................................................... 68 
+6.1. OCENIANA INTERWENCJA WNIOSKOWANA ORAZ KOMPARATORY W ŚWIETLE STANOWISK RADY KONSULTACYJNEJ, 
+RADY PRZEJRZYSTOŚCI PRZY AGENCJI OCENY TECHNOLOGII MEDYCZNYCH I TARYFIKACJI I/LUB REKOMENDACJI PREZESA 
+AGENCJI OCENY TECHNOLOGII MEDYCZNYCH I TARYFIKACJI ........................................................................................ 68 
+6.2. OCENIANA INTERWENCJA WNIOSKOWANA ORAZ KOMPARATORY W ŚWIETLE REKOMENDACJI ŚWIATOWYCH 
+AGENCJI OCENY TECHNOLOGII MEDYCZNYCH ............................................................................................................... 77 
+7. BIBLIOGRAFIA ............................................................................................................................................................ 89 
+8. SPIS TABEL I RYSUNKÓW .......................................................................................................................................... 103 
+9. ANEKS ...................................................................................................................................................................... 105 
+9.1. PORÓWNANIE KRYTERIÓW DIAGNOSTYCZNYCH McDONALDA Z 2010 I 2017 ROKU ............................................ 105 
+9.2. LECZENIE RZUTÓW I LECZENIE OBJAWOWE STWARDNIENIA ROZSIANEGO ....................................................... 108 
+9.3. MONITOROWANIE PRZEBIEGU STWARDNIENIA ROZSIANEGO - DODATKOWE INFORMACJE ................................ 110 
+9.4. CHARAKTERYSTYKA PRODUKTU LECZNICZEGO BRIUMVI® (UBLITUKSYMAB)....................................................... 113 
+9.5. CHARAKTERYSTYKI PRODUKTÓW LECZNICZYCH STANOWIĄCYCH KOMPARATORY DLA UBLITUKSYMABU ............ 118 
+9.6. ANKIETA ZGODNOŚCI Z WYTYCZNYMI AOTMIT ................................................................................................. 146 
+ 
+Indeks akronimów wykorzystanych w ramach analizy problemu decyzyjnego 
+ 
+ 
+4 
+INDEKS AKRONIMÓW WYKORZYSTANYCH W RAMACH ANALIZY PROBLEMU DECYZYJNEGO 
+Akronim Rozwinięcie skrótu, interpretacja (pełna nazwa) 
+6-MWT ang. Six-minute walk test; 6-minutowy test marszu 
+ADCC ang. Antibody-dependent cell-mediated cytotoxicity; Cytotoksyczność komórkowa zależna od przeciwciał 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+APD Analiza Problemu Decyzyjnego 
+ARR ang. Annualised relapse rate;  Roczny wskaźnik rzutów  
+AWMSG ang. All Wales Medicines Strategy Group; Walijska Agencja Oceny Technologii Medycznych 
+bd. Brak danych 
+CADTH ang. Canadian Agency for Drugs and Technologies in Health; Kanadyjska Agencja Oceny Technologii Medycznych 
+CDC ang. Complement-dependent cytotoxicity; Cytotoksyczność zależna od dopełniacza 
+CI ang. Confidence interval; Przedział ufności 
+CIS ang. Clinically isolated syndrome; Zespół izolowany klinicznie 
+ChPL Charakterystyka Produktu Leczniczego 
+DMT ang. Disease-modyfying therapy; Leczenie (leki) modyfikujące przebieg choroby 
+EBM ang. Evidence Based Medicine; Medycyna oparta na dowodach naukowych 
+EDSS ang. Expanded Disability Status Scale; Rozszerzona skala niepełnosprawności ruchowej 
+EMA ang. European Medicines Agency; Europejska Agencja do spraw Leków 
+FS ang. Functional scale; Skala funkcjonalna 
+G-Ba niem. Gemeinsamer Bundesausschuss;  Niemiecka Agencja Oceny Technologii Medycznych 
+GKS Glikokortykosteroidy 
+GD+ Zmiana po wzmocnieniu gadolinem (tj. zmiana widoczna w badaniu MRI po podaniu środka kontrastowego opartego na gadolinie) 
+HAS fr. Haute Autorité de Santé; Francuska Agencja Oceny Technologii Medycznych 
+HTA ang. Health Technology Assessment; Ocena Technologii Medycznych 
+ICD-10 ang. International Statistical Classification of Diseases and Health Related Problems 10th Revision; Międzynarodowa Statystyczna Klasyfikacja Chorób i Problemów Zdrowotnych, wersja 10. 
+Interwencja 
+wnioskowana Substancja czynna/ produkt leczniczy, który jest analizowany w ramach przeprowadzanej oceny 
+MRI ang. Magnetic Resonance Imaging; Obrazowanie metodą rezonansu magnetycznego 
+MSIF ang. Multiple Sclerosis International Federation; Międzynarodowa Federacja Towarzystw ds. Stwardnienia Rozsianego 
+MSFC ang. Multiple Sclerosis Functional Composite; Skala do oceny postępu choroby (stwardnienia rozsianego) 
+MZ Ministerstwo Zdrowia 
+NEDA ang. No evidence of disease activity; Brak aktywności choroby 
+NFZ Narodowy Fundusz Zdrowia 
+Ublituksymab (produkt leczniczy Briumvi®) w leczeniu rzutowo-remisyjnej postaci stwardnienia rozsianego. 
+ 
+ 
+5 
+Akronim Rozwinięcie skrótu, interpretacja (pełna nazwa) 
+NHS ang. National Health Service;  Narodowa Służba Zdrowia 
+OUN Ośrodkowy układ nerwowy 
+PBAC ang. Pharmaceutical Benefits Advisory Committee; Australijski Komitet Doradztwa Korzyści Farmaceutycznych  
+PICO ang. Population, intervention, comparison, outcome; Populacja, interwencja, komparator, wynik zdrowotny 
+PML ang. Progressive multifocal leukoencephalopathy; Postępująca, wieloogniskowa leukoencefalopatia 
+PMR Płyn mózgowo-rdzeniowy 
+PPMS ang. Primary progressive multiple sclerosis; Postać pierwotnie postępująca stwardnienia rozsianego 
+PRMS ang. Progressive relapsing multiple sclerosis; Postać postępująco-nawracająca stwardnienia rozsianego 
+PTSR Polskie Towarzystwo Stwardnienia Rozsianego 
+RES ang. Rapidly evolving severe; Szybko rozwijająca się, ciężka postać SM 
+RK Rada Konsultacyjna 
+RP Rada Przejrzystości 
+RRMS ang. Relapsing-remitting multiple sclerosis; Postać rzutowo-remisyjna stwardnienia rozsianego 
+RMS ang. Relapsed Multiple Sclerosis; Rzutowa postać stwardnienia rozsianego 
+QoL ang. Quality of life; Jakość życia 
+SBU ang. Swedish Council on Technology Assessment in Health Care; Szwedzka Rada do spraw Oceny Technologii Medycznych  
+SM łac. Sclerosis multiplex; Stwardnienie rozsiane 
+SMC ang. Scottish Medicines Consortium; Szkocka Agencja Oceny Technologii Medycznych 
+SPMS ang. Secondary progressive multiple sclerosis; Wtórnie-postępująca postać stwardnienia rozsianego 
+Technologia 
+wnioskowana 
+Substancja czynna/ produkt leczniczy, który jest analizowany w ramach przeprowadzanej oceny w 
+danym wskazaniu klinicznym (populacji docelowej) 
+ZUS Zakład Ubezpieczeń Społecznych 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Indeks akronimów wykorzystanych w ramach analizy problemu decyzyjnego 
+ 
+ 
+6 
+ZDEFINIOWANIE NIEKTÓRYCH OKREŚLEŃ UŻYTYCH W ANALIZIE KLINICZNEJ NA 
+PODSTAWIE ROZPORZĄDZENIA MINISTRA ZDROWIA Z DNIA 24 PAŹDZIERNIKA 2023 
+ROKU 
+Pojęcie Definicja na podstawie Rozporządzenia Ministra Zdrowia z dnia 24 października 2023 roku [103] 
+Porównanie 
+Przedstawienie badań, których przedmiotem jest wykazanie lub opis różnic pomiędzy technologią 
+wnioskowaną a technologią opcjonalną, a w przypadku braku takich badań – przedstawienie 
+odrębnych badań odnoszących się do technologii wnioskowanej oraz technologii opcjonalnej lub 
+naturalnego przebiegu choroby. 
+Refundowana 
+technologia 
+opcjonalna 
+Technologia opcjonalna finansowana ze środków publicznych na terytorium Rzeczypospolitej 
+Polskiej, zgodnie ze stanem faktycznym w dniu złożenia wniosku. 
+Technologia 
+Technologia medyczna w rozumieniu art. 5 pkt. 42a ustawy z dnia 27 sierpnia 2004 roku  
+o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2022 r. ooz. 
+2561, z późn. zm.2) lub środek spożywczy specjalnego przeznaczenia żywieniowego lub wyrób 
+medyczny w rozumieniu art. 2 pkt. 21 28 ustawy lub wyrób medyczny w rozumieniu art. 2 pkt 
+28 ustawy. 
+Technologia 
+opcjonalna 
+Procedura medyczna w rozumieniu art. 5 pkt. 42 ustawy z dnia 27 sierpnia 2004 roku  
+o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych możliwą do 
+zastosowania w danym stanie klinicznym, we wnioskowanym wskazaniu, dostępną na terytorium 
+Rzeczypospolitej Polskiej, zgodnie ze stanem faktycznym w dniu złożenia wniosku. 
+Ublituksymab (produkt leczniczy Briumvi®) w leczeniu rzutowo-remisyjnej postaci stwardnienia rozsianego. 
+ 
+ 
+7 
+STRESZCZENIE 
+ 
+CEL ANALIZY 
+Celem analizy problemu decyzyjnego jest opis zagadnień kontekstu klinicznego zgodnie ze schematem PICO (ang. population, 
+intervention, comparison, outcome; populacja, interwencja, komparator, wynik zdrowotny) w odniesieniu do ublituksymabu 
+(produkt leczniczy Briumvi®, 150 mg koncentrat do sporządzania roztworu do infuzji) stosowanego w leczeniu dorosłych pacjentów 
+z rzutowo-remisyjną postacią stwardnienia rozsianego. 
+ 
+Dokument został sporządzony w celu analizy możliwości objęcia finansowaniem ze środków publicznych produktu leczniczego 
+Briumvi® (ublituksymab, koncentrat do sporządzania roztworu do infuzji) w ramach proponowanego, zmodyfikowanego programu 
+lekowego B.29 „LECZENIE CHORYCH NA STWARDNIENIE ROZSIANE (ICD-10: G35)” Narodowego Funduszu Zdrowia (NFZ) [2]. 
+ 
+SCHEMAT PICO 
+Określony w ramach niniejszej analizy problemu decyzyjnego schemat PICO obejmuje: 
+(P) populację docelową (populację pacjentów w stanie klinicznym wskazanym we wniosku), którą stanowią dorośli z rzutowo-
+remisyjną postacią stwardnienia rozsianego, u których wystąpił minimum 1 rzut kliniczny albo co najmniej jedno nowe ognisko 
+GD+ [tj. zmiana po wzmocnieniu gadolinem] w ciągu 12 miesięcy przed kwalifikacją do leczenia, a także subpopulacja chorych u 
+których niezbędna jest zmiana leku na inny w ramach I linii leczenia1; 
+(I) interwencję wnioskowaną, którą stanowi stosowanie ublituksymabu (produkt leczniczy Briumvi®, 150 mg, koncentrat do 
+sporządzania roztworu do infuzji), w dawkowaniu zgodnym z charakterystyką produktu leczniczego (ChPL) [1]; 
+(C) komparatory (interwencje alternatywne stosowane w analizowanym wskazaniu), które obejmują podawanie:  
+• głównych komparatorów - ofatumumabu i okrelizumabu; 
+• komparatorów dodatkowych: fumaranu dimetylu, teryflunomidu, interferonu beta-1a, interferonu beta-1b, 
+peginterferonu beta-1a, octanu glatirameru, ozanimodu, ponesimodu, kladrybiny;  
+(O) wyniki zdrowotne (punkty końcowe istotne klinicznie) z zakresu skuteczności klinicznej, jakości życia związanej ze zdrowiem 
+i profilu bezpieczeństwa. 
+ 
+KLUCZOWE INFORMACJE DOTYCZĄCE ASPEKTÓW KLINICZNO-EPIDEMIOLOGICZNYCH ANALIZY PROBLEMU 
+DECYZYJNEGO 
+ 
+Stwardnienie rozsiane (SM, łac. sclerosis multiplex; ang. multiple sclerosis) to przewlekła, nieuleczalna, narządowo swoista 
+choroba ośrodkowego układu nerwowego (OUN), która rozpoczyna się pojawieniem się klinicznie izolowanego zespołu (ang. 
+clinically isolated syndrome; CIS) i objawów neurologicznych o podłożu demielinizacyjnym. Uważa się, że limfocyty B obecne w 
+obszarach demielinizacji i płynie mózgowo-rdzeniowym pacjentów z SM przyczyniają się do patogenezy choroby na kilka 
+różnych sposobów: wydzielają cytokiny, aby modulować środowisko zapalne, prezentują antygeny do aktywacji limfocytów T, 
+a po osiągnięciu dojrzałości produkują przeciwciała, które mogą przyczyniać się do niszczenia osłonki mielinowej [21], [22], [23], 
+[24], [25], [26]. W przebiegu choroby układ odpornościowy atakuje osłonkę mielinową aksonów komórek nerwowych w OUN, co 
+przekłada się na zakłócenie przewodzenia impulsów nerwowych. Demielinizacja związana jest ze stanem zapalnym OUN, a 
+dokładne objawy kliniczne, z którymi ma do czynienia pacjent ze stwardnieniem rozsianym, są uzależnione od 
+neuroanatomicznego położenia zmian demielinizacyjnych, w związku z czym choroba ta charakteryzuje się dużą zmiennością [6], 
+[7], [8], [9].  
+ 
+1 w przypadku: wystąpienia objawów niepożądanych albo w przypadku wystąpienia 1 lub więcej rzutów w poprzednich 12 
+miesiącach niezależnie od zmian w MRI albo w przypadku wystąpienia co najmniej 1 nowego ogniska GD+ lub co najmniej 2 
+nowych ognisk w sekwencji T2 (nie jest wymagane wystąpienie rzutu) albo jeżeli w opinii lekarza prowadzącego terapię zamiana 
+taka wykazuje korzyść terapeutyczną dla pacjenta. 
+Streszczenie 
+ 
+ 
+8 
+Przebieg stwardnienia rozsianego może być zmienny, jednak systematycznie prowadzi do pogarszania stanu neurologicznego 
+pacjentów i jest najczęstszą nieurazową przyczyną trwałego inwalidztwa u młodych osób [6]. 
+W zależności od naturalnego przebiegu wyróżnia się trzy podstawowe postaci stwardnienia rozsianego:  
+• rzutowo-remisyjną (zwaną również nawracająco-ustępująca; ang. relapsing-remitting multiple sclerosis; RRMS); 
+• wtórnie postępującą (ang. secondary-progressive multiple sclerosis; SPMS); 
+• pierwotnie postępującą (ang. primary-progressive multiple sclerosis; PPMS). 
+Wcześniejsza klasyfikacja uwzględniająca również postać postępująco-nawracającą (ang. progressive-relapsing multiple 
+sclerosis; PRMS) została usunięta - pacjenci, którzy należeli do tej kategorii, są obecnie uważani za chorych z PPMS [13]. 
+Terminem postaci rzutowych SM (czyli RMS) najczęściej określa się RRMS oraz wczesną SPMS - o ile towarzyszą 
+jej rzuty [14]. 
+ 
+Rzut choroby definiowany jest jako pojawienie się nowych lub wyraźne pogłębienie dotychczasowych obiektywnych objawów 
+neurologicznych, które utrzymują się co najmniej 24 godziny, bez współistniejącej gorączki czy infekcji. [6]. 
+ 
+Diagnostyka, rokow anie i jakość życia pacjentów z RRM S 
+Rozpoznanie stwardnienia rozsianego ustala się na podstawie objawów klinicznych z uwzględnieniem badania metodą rezonansu 
+magnetycznego (MRI) i badania płynu mózgowo-rdzeniowego (PMR), a także wykluczenia innych schorzeń [6], [19]. 
+Najwięcej zachorowań na SM odnotowuje się między 20. a 40. rokiem życia [8], [10], [11], a szczyt zachorowań 
+przypada na 30. rok życia [12], zatem u osób w wieku produkcyjnym. Co szczególnie istotne, SM stanowi główną 
+przyczynę niepełnosprawności neurologicznej i po urazach, drugą przyczyną niepełnosprawności u młodych 
+dorosłych [66], [67]. Czas rozwoju niepełnosprawności jest indywidualny i zależy od aktywności procesu chorobowego [9]. 
+Jedną z głównych konsekwencji SM jest utrata niezależnej mobilności – szacuje się, że 10 lat po rozpoznaniu 93% osób z SM ma 
+trudności z chodzeniem. Ponadto upośledzenie ruchowe może być również spowodowane sensorycznymi, wzrokowymi i 
+poznawczymi objawami SM, a nie tylko objawami motorycznymi [37]. Inne źródła wskazują, że po okresie 15 lat trwania choroby 
+około 60% chorych porusza się samodzielnie, ale jedynie połowa może pracować [9]. 
+ 
+Stwardnienie rozsiane w negatywny sposób wpływa na większość obszarów życia, co przyczynia się do znacznego pogorszenia 
+jego jakości w wielu wymiarach – fizycznym, psychicznym i społecznym. Badania przeprowadzone w Europie i USA wykazały, że 
+pacjenci ze stwardnieniem rozsianym uzyskują istotnie niższą jakość życia w porównaniu z populacją ogólną osób zdrowych [43]. 
+Na ocenę jakości życia osób chorujących na SM w dużym stopniu wpływają między innymi: wiek, przebieg choroby, sprawność 
+chorego i prowadzone leczenie. Ogólnie osoby starsze, z postępującą postacią choroby, mniej sprawne fizycznie i nieleczone, 
+znacznie gorzej oceniają swoją jakość życia niż osoby młodsze, poddawane terapii, z postacią RRMS i niższym nasileniem 
+niepełnosprawności [42], [44]. 
+ 
+W związku z powyższym SM stanowi ogromny problem społeczny, jak również wyzwanie dla współczesnej 
+medycyny [12]. Chociaż choroba jest nieuleczalna, to postęp w dziedzinie farmakoterapii przyniósł przełom w zakresie 
+zahamowania rozwoju choroby. Wykazano, że szybkie wdrożenie skutecznego leczenia modyfikującego przebieg 
+choroby (DMT) hamuje jej progresję i gwarantuje lepsze rokowanie dla chorego w kontekście utrzymania 
+sprawności oraz zahamowania postępowania inwalidztwa [19], [41]. 
+ 
+Epidemiologia stwardnienia rozsianego i obciążenie chorobą 
+Szacuje się, że w 2022 roku na świecie żyło 2,9 miliona osób ze stwardnieniem rozsianym, co odpowiada średniej zapadalności 
+na poziomie 2,1 przypadków na 100 000 osób [51]. Szacuje się, że w Polsce żyje około 45 000-55 000 pacjentów ze stwardnieniem 
+rozsianym, co odpowiada szacunkowej chorobowości od 110 [53] do 134 chorych [19] w przeliczeniu na 100 000 mieszkańców, 
+a corocznie diagnozuje się około 2,6 tysiąca nowych przypadków choroby [19]. Na tle innych krajów na świecie, 
+współczynniki zapadalności i chorobowości SM w Polsce są stosunkowo wysokie [51]. Najczęściej występującą 
+postacią SM w Polsce, podobnie jak na świecie, jest RRMS. W zależności od źródła, w populacji polskiej odsetek pacjentów z 
+Ublituksymab (produkt leczniczy Briumvi®) w leczeniu rzutowo-remisyjnej postaci stwardnienia rozsianego. 
+ 
+ 
+9 
+postacią RRMS wynosił od 64 do 71%, z SPMS od 15 do 24,4%, z PPMS od 5 do 18%, a z PRMS 2,9% [58]-[62]. Od 2014 roku 
+do grudnia 2021 roku łączna liczba pacjentów leczonych lekami modyfikującymi przebieg choroby (DMT) w ramach programu 
+lekowego B.29 w Polsce wyniosła 20 669 pacjentów [64]. 
+Należy zaznaczyć, że w latach 2022-2023 znacznie wzrosła liczba pacjentów stosujących DMT - przeciwciała anty-CD20, tj. 
+okrelizumab i ofatumumab, a także ozanimod i ponesimod, co zapewne było spowodowane rozpoczęciem ich refundacji. Należy 
+zaznaczyć, że na dane z lat 2019-2021 mogła znacznie wpłynąć pandemia COVID-19, i początkowo niejasne sposoby 
+postępowania z pacjentami z SM, leczonymi DMT w kontekście wpływu tych leków na układ immunologiczny. 
+ 
+Stwardnienie rozsiane generuje koszty przez całe życie pacjenta, szczególnie, że dotyka najczęściej osób młodych, w wieku 
+produkcyjnym [109]. Kosztami obciążone jest zarówno państwo poprzez finansowanie leczenia, jak również sam pacjent oraz jego 
+rodzina, w związku z ograniczeniem możliwości zawodowych, a nierzadko również w związku z utratą pracy [91]. Zapotrzebowanie 
+na świadczenia medyczne a tym samym koszty są zróżnicowane i zależą między innymi od przebiegu choroby, w tym 
+występujących objawów i ich nasilenia. 
+Początkowo koszty dotyczą głównie diagnozowania i leczenia, natomiast w późniejszym okresie dominują koszty pośrednie, 
+związane z opieką socjalną, rehabilitacją i utratą lub rezygnacją z pracy [91]. Im cięższa postać choroby i większa 
+niepełnosprawność pacjenta, tym średnie całkowite roczne koszty rosną [58], [95].   
+Opracowywanie, wdrażanie i ułatwianie dostępu do wysoce skutecznych terapii i poprawa organizacji opieki nad 
+pacjentami z SM może obniżać koszty ponoszone na leczenie i opiekę nad chorymi, poprzez zahamowanie postępu 
+niepełnosprawności. Zgodnie z rekomendacjami z Raportu „Dostęp do diagnostyki i leczenia chorych na 
+stwardnienie rozsiane” [92] chorobę tę „należy włączyć do priorytetów zdrowotnych Ministra Zdrowia – jako 
+chorobę przede wszystkim dotyczącą osób młodych, ale przy współczesnym leczeniu dającą możliwość 
+utrzymania sprawności i aktywności zawodowej.” 
+ 
+Leczenie modyfikujące przebieg choroby i niezaspokojone potrzeby pacjentów z RRMS w  Polsce 
+Leczenie stwardnienia rozsianego to wieloletnie i wielokierunkowe postępowanie, którego nadrzędnymi celami są zahamowanie 
+aktywności i progresji choroby oraz poprawa jakości życia pacjentów [6], [65]. Pomimo postępu w leczeniu w ciągu ostatnich lat, 
+jest to nadal choroba nieuleczalna i obecnie nie jest znane leczenie przyczynowe. Celem terapii DMT jest zatrzymanie jej postępu 
+rozumiane jako redukcja częstości rzutów, brak progresji niepełnosprawności oraz niewystępowanie nowych zmian w badaniu 
+rezonansu magnetycznego [65]. 
+ 
+Wybór metod terapii stwardnienia rozsianego, a w szczególności RRMS jest coraz większy, stąd też podczas doboru leków należy 
+kierować się znajomością mechanizmów ich działania, profilem bezpieczeństwa, drogą podania oraz preferencjami pacjenta [6], 
+[97]. 
+Odzwierciedleniem praktyki klinicznej w Polsce jest program B.29 „LECZENIE CHORYCH NA STWARDNIENIE ROZSIANE (ICD-10: 
+G35)”, w ramach którego refundowane są poszczególne DMT. Zgodnie z założeniami programu lekowego, DMT klasyfikowane są 
+w zależności od linii leczenia/nasilenia choroby [5], [6], [100]: 
+• w ramach I linii leczenia stosowane są: interferon beta-1a, interferon beta-1b, peginterferon beta-1a, octan glatirameru, 
+fumaran dimetylu, teryflunomid, ozanimod, ponesimod, ofatumumab, okrelizumab, kladrybina – zasadniczo leki te można 
+zastosować u pacjentów z RRMS z aktywnością choroby definiowaną jako wystąpienie minimum 1 rzutu klinicznego albo co 
+najmniej 1 nowe ognisko GD+ w okresie 12 miesięcy przed kwalifikacją (w uzasadnionych przypadkach tj. działań 
+niepożądanych, suboptymalnej odpowiedzi na leczenie czy decyzji lekarza możliwa jest zmiana leczenia na inne leki z I linii). 
+W sytuacji wysokiej aktywności choroby, czy w przypadku braku odpowiedzi na terapię lekami I linii refundowane są: 
+• w ramach II linii leczenia: okrelizumab, fingolimod, natalizumab, alemtuzumab, kladrybina; zasadniczo leki te stosowane są 
+u pacjentów, u których stwierdzono nieskuteczność leczenia DMT z I linii, definiowaną jako wystąpienie 1 lub więcej rzutów 
+w poprzednich 12 miesiącach oraz co najmniej 1 nowe ognisko GD+ lub co najmniej 2 nowe ogniska w sekwencji T2; 
+• u pacjentów z szybko rozwijającą się, ciężką postacią choroby (ang. rapidly evolving severe multiple sclerosis; RES): 
+fingolimod, natalizumab, alemtuzumab, kladrybina - zasadniczo leki te stosowane są u pacjentów z co najmniej dwoma 
+Streszczenie 
+ 
+ 
+10 
+rzutami wymagającymi leczenia sterydami, powodującymi niesprawność oraz z: co najmniej jedną nową zmianą GD (+) lub 
+co najmniej dwiema nowymi zmianami w sekwencji T2. 
+ 
+Pomimo dostępności kilkunastu leków modyfikujących przebieg choroby wciąż istnieje silna potrzeba 
+poszukiwania i wdrażania terapii wysoko efektywnych do pierwszej linii leczenia stwardnienia rozsianego, które 
+pozwolą na szybkie osiągnięcie efektu klinicznego poprzez zahamowanie procesu powstawania zmian 
+patologicznych w centralnym układzie nerwowym, przy zachowaniu wysokiego profilu bezpieczeństwa oraz 
+jakości życia pacjenta. Zapewnienie jak najszerszej gamy refundowanych opcji terapeutycznych jest szczególnie 
+istotne, ponieważ przy doborze leków modyfikujących przebieg choroby uwzględnia się charakterystykę pacjenta, 
+jego choroby współistniejące, skuteczność i profil bezpieczeństwa dostępnych metod leczenia, aktywność 
+choroby oraz preferencje chorego i przewidywany stopień przestrzegania zaleceń. 
+ 
+Wnioskowana interwencja 
+Ocenianą interwencję wnioskowaną stanowi podanie leku modyfikującego przebieg choroby - ublituksymabu (produkt leczniczy 
+Briumvi®, 150 mg koncentrat do sporządzania roztworu do infuzji) [1]. Ublituksymab jest chimerycznym przeciwciałem 
+monoklonalnym skierowanym selektywnie przeciwko komórkom z ekspresją antygenu CD20, który jest powierzchniowym 
+antygenem znajdującym się na limfocytach pre-B, dojrzałych limfocytach B i limfocytach B pamięci. Leczenie ublituksymabem 
+prowadzi do szybkiej deplecji limfocytów B CD19+ we krwi pierwszego dnia po leczeniu, co stanowi oczekiwane działanie 
+farmakologiczne [1]. Ublituksymab celuje w unikalny epitop na CD20, który nie jest celem innych przeciwciał 
+monoklonalnych anty-CD20, stosowanych w leczeniu stwardnienia rozsianego, takich jak okrelizumab czy 
+ofatumumab [83], [84]. Czas infuzji ublituksymabu wynosi zaledwie godzinę, zatem jest około 3-krotnie krótszy 
+niż w przypadku innych przeciwciał anty-CD20. Ponadto po 2 pierwszych infuzjach nie ma konieczności 
+monitorowania pacjenta po kolejnych infuzjach a jest możliwość stosowania dowolnej drogi (doustnej, dożylnej, 
+podskórnej, domięśniowej) w celu premedykacji, co również  pozytywnie wyróżnia wnioskowaną interwencję od 
+innych przeciwciał anty-CD20 [1], [5], [84], [268], [269]. 
+ 
+Wyniki randomizowanych badań klinicznych III fazy, o akronimach ULTIMATE 1 i ULTIMATE 2 wskazują, że 
+zastosowanie ublituksymabu w porównaniu z teryflunomidem wiąże się z: 
+• istotnie statystycznie (p<0,05): 
+o większą redukcją rocznego wskaźnika rzutów (ARR) (o 59% w badaniu ULTIMATE 1 i o 49% w badaniu ULTIMATE 2); 
+o większym prawdopodobieństwem braku aktywności choroby (tj. spełnienia kryteriów NEDA - ang. No Evidence of 
+Disease Activity); 
+o większą redukcją średniej liczby zmian GD+; 
+o większą redukcją średniej liczby nowych i/lub nowo powiększających się zmian w sekwencji T2; 
+• brakiem istotnych statystycznie różnic (p>0,05) w zakresie: 
+o ryzyka potwierdzonej 3-miesięcznej i 6-miesięcznej progresji niepełnosprawności; 
+o zmian średniej objętości mózgu [1], [85]. 
+ 
+Najważniejszymi i najczęściej zgłaszanymi działaniami niepożądanymi w trakcie stosowania ublituksymabu były reakcje związane 
+z infuzją oraz zakażenia [1], [85].  
+ 
+Komparatory dla wnioskowanej interwencji 
+Biorąc pod uwagę wytyczne praktyki klinicznej i sposób finansowania DMT w Polsce, w leczeniu pacjentów z RRMS, u których 
+wystąpił co najmniej jeden rzut kliniczny lub co najmniej jedno nowe ognisko GD+ w ostatnim roku, a także w subpopulacji 
+chorych, u których konieczna jest zmiana terapii w obrębie I linii leczenia, za odpowiednie komparatory do porównania z 
+ublituksymabem (produktem leczniczym Briumvi®) uznano: 
+• jako komparatory główne: ofatumumab i okrelizumab; 
+Ublituksymab (produkt leczniczy Briumvi®) w leczeniu rzutowo-remisyjnej postaci stwardnienia rozsianego. 
+ 
+ 
+11 
+• jako komparatory dodatkowe: fumaran dimetylu, teryflunomid, interferon beta-1a, interferon beta-1b, peginterferon beta-
+1a, octan glatirameru, ozanimod, ponesimod, kladrybinę.  
+ 
+Rekomendacje finansowe dla wnioskowanej interwencji 
+Dotychczas (sierpień 2024 roku), spośród analizowanych światowych agencji HTA, jedynie niemiecka G-Ba [259] zakończyła ocenę 
+i pozytywnie odniosła się do finansowania ublituksymabu w leczeniu pacjentów z RRMS. Z kolei brytyjska agencja NICE [191] 
+aktualnie prowadzi ocenę zasadności refundacji ublituksymabu w terapii pacjentów z RMS. Żadna z pozostałych światowych 
+agencji oceny technologii medycznych (PBAC, CADTH, SMC, AWMSG, HAS, SBU) jak również polska Agencja Oceny Technologii 
+Medycznych i Taryfikacji (AOTMiT) nie oceniały zasadności finansowania ublituksymabu w leczeniu stwardnienia rozsianego, co 
+wynika z faktu, że lek ten został relatywnie niedawno (tj. w 2023 roku) dopuszczony do obrotu w leczeniu rzutowych postaci SM.  
+ 
+Podsumowując, stosowanie ublituksymabu w populacji pacjentów z RRMS wiąże się z wyższą skutecznością 
+kliniczną w porównaniu z aktywnym komparatorem – teryflunomidem. Wysoka skuteczność kliniczna 
+analizowanej interwencji polega na istotnej poprawie kluczowego punktu końcowego, tj. rocznego wskaźnika 
+rzutów, a także surogatowych punktów końcowych, takich jak redukcja liczby zmian w MRI świadczących o 
+aktywnym stanie zapalnym w ośrodkowym układzie nerwowym. Profil bezpieczeństwa ublituksymabu w 
+analizowanej populacji jest korzystny, przy czym należy stosować premedykację w celu zapobiegania reakcjom 
+związanym z infuzją przed podaniem leku. W przeciwieństwie do innych przeciwciał anty-CD20 podawanych 
+dożylnie, czas infuzji ublituksymabu jest około 3-krotnie krótszy, po 2 pierwszych infuzjach nie ma konieczności 
+monitorowania pacjenta po kolejnych infuzjach a premedykację można stosować z wykorzystaniem dowolnej 
+drogi podania (doustną, dożylną, podskórną, domięśniową). Ublituksymab stanowi więc kolejny, cenny lek 
+modyfikujący przebieg choroby w RRMS. 
+ 
+Uwzględniając sumaryczne wyniki z obu badań ULTIMATE 1 i 2, ublituksymab można zaklasyfikować jako lek o 
+wysokiej skuteczności, zgodnie z kryteriami zaproponowanymi przez ang. Association of British Neurologists z 
+2015 roku [86], wg których leki, które umożliwiają redukcję ARR o >50% można uznać za preparaty o wysokiej 
+aktywności klinicznej. Ublituksymab wymieniono jako jedną z opcji leczenia pacjentów z RRMS w broszurze 
+National Multiple Sclerosis Society z 2023 roku [75] oraz w najnowszych niemieckich wytycznych Deutsche 
+Gesellschaft fur Neurologie z 2023 roku [70], w których wnioskowaną interwencję zaliczono do trzeciej, 
+najwyższej kategorii skuteczności.  
+ 
+Refundacja wnioskowanej interwencji wpisuje się więc w postulat polskich ekspertów klinicznych [77], zdaniem 
+których dostęp do terapii wysoko efektywnych w ramach pierwszej linii leczenia stwardnienia rozsianego, pozwoli 
+na szybkie osiągnięcie efektu klinicznego, przy zachowaniu wysokiego profilu bezpieczeństwa oraz zapewnienie 
+wysokiej jakości życia pacjenta. 
+1. Cel i metody Analizy Problemu Decyzyjnego (APD) 
+ 
+ 
+12 
+1. CEL I METODY ANALIZY PROBLEMU DECYZYJNEGO (APD) 
+ 
+Celem analizy problemu decyzyjnego jest opis zagadnień kontekstu klinicznego zgodnie ze schematem 
+PICO (ang. population, intervention, comparison, outcome; populacja, interwencja, komparator, wynik 
+zdrowotny) w odniesieniu do ublituksymabu (produkt leczniczy Briumvi®, 150 mg koncentrat do 
+sporządzania roztworu do infuzji [1]) stosowanego w leczeniu dorosłych pacjentów z rzutowo-remisyjną 
+postacią stwardnienia rozsianego. 
+ 
+Niniejszy dokument został sporządzony w celu analizy możliwości objęcia finansowaniem ze środków 
+publicznych produktu leczniczego Briumvi® (ublituksymab, koncentrat do sporządzania roztworu do 
+infuzji) w ramach proponowanego, zmodyfikowanego programu lekowego B.29 „LECZENIE CHORYCH 
+NA STWARDNIENIE ROZSIANE (ICD-10: G35)” Narodowego Funduszu Zdrowia (NFZ) [2]. 
+ 
+Analiza problemu decyzyjnego (APD) ma na celu określenie zakresu i kierunków analitycznych 
+odpowiadających analizowanemu zagadnieniu. Umożliwi to określenie optymalnego sposobu refundacji 
+w odniesieniu do finansowania ze środków publicznych produktu leczniczego Briumvi®. 
+ 
+W analizie problemu decyzyjnego zostaną uwzględnione następujące aspekty: 
+• opis zagadnień kontekstu klinicznego uwzględniający przedstawienie analizowanej populacji 
+i problemu zdrowotnego (w tym danych epidemiologicznych); 
+• przedstawienie zidentyfikowanych, aktualnych standardów postępowania klinicznego 
+w analizowanym wskazaniu (ang. practice guidelines) w Polsce i na świecie; 
+• przedstawienie interwencji wnioskowanej (produkt leczniczy Briumvi®, ublituksymab) z punktu 
+widzenia farmakologicznego; 
+• wybór opcji terapeutycznych, z którymi należy porównać interwencję wnioskowaną w ramach oceny 
+technologii medycznych; 
+• przedstawienie wyników zdrowotnych (punktów końcowych) rozpatrywanych w ramach analizy 
+klinicznej; 
+• przedstawienie stanowisk Rady Konsultacyjnej, Rady Przejrzystości przy Agencji Oceny Technologii 
+Medycznych i Taryfikacji lub rekomendacji Prezesa Agencji Oceny Technologii Medycznych  
+i Taryfikacji dotyczących finansowania technologii wnioskowanej i komparatorów w analizowanym 
+wskazaniu; 
+• przedstawienie rekomendacji finansowych wybranych światowych agencji HTA, dotyczących 
+ublituksymabu oraz komparatorów w analizowanym wskazaniu. 
+ 
+ 
+ 

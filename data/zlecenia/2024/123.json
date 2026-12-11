@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8600-123-2024-zlc",
+ "pola": {
+  "produkt": "K.Yo chocolate flavours, emulsja doustna oraz K.Yo vanilla flavours, emulsja doustna",
+  "wskazanie": "padaczka lekooporna, deficyt transportera glukozy GLUT-1, deficyt dehydrogenazy pirogronianu",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45341.670.2024.1.KSz; 18.07.2024",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację środków spożywczych specjalnego przeznaczenia żywieniowego"
+ },
+ "dokumenty": [
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 95/2024 do zlecenia 123/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/123/SRP/U_247_20240923_s_95_K.Yo_import_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "ab3cb2467b183d2d6b07fb9f0670e83125811f73ad5c360978fd64dd2e14703d",
+   "rozmiar": 291469,
+   "tekst": "teksty/aotmit/2024/123/SRP_ab3cb2467b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/123_SRP_ab3cb246_U_247_20240923_s_95_K.Yo_import_zacz.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/123/RPT/123%20RPT%20OT.4211.23.2024%20K.Yo%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "7676a68c5b4f3dd681f058b20c6316ea84bec6305d7e9c4962644842870f5636",
+   "rozmiar": 658680,
+   "tekst": "teksty/aotmit/2024/123/RPT_7676a68c5b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/123_RPT_7676a68c_123_20RPT_20OT.4211.23.2024_20K.Yo_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 99/2024 do zlecenia MZ nr 123/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/123/REK/2024%2009%2026%20BP%20Rekomendacja%20nr%2099%202024%20K.Yo%20BIP%201.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "8598ef8565cb99c6685343512c09598fd90a37905c6837e655cdf51bfdb7e3c8",
+   "rozmiar": 393554,
+   "tekst": "teksty/aotmit/2024/123/REK_8598ef8565.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/123_REK_8598ef85_2024_2009_2026_20BP_20Rekomendacja_20nr_2099_202024_20K.Yo_20BIP_201.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-08-01 15:37:58",
+ "poprawiono": "2024-10-03 15:56:02",
+ "data_wplyniecia": "2024-07-18",
+ "nr": "123/2024",
+ "lp": 123,
+ "rok": 2024,
+ "produkt_lista": "K.Yo chocolate flavours, emulsja doustna oraz K.Yo vanilla flavours, emulsja doustna",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

@@ -1,0 +1,108 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8773-208-2024-zlc",
+ "pola": {
+  "produkt": "Vyepti, Eptinezumabum, koncentrat do sporządzania roztworu do infuzji, 100 mg/ml, 1 ml, GTIN: 05702150155733",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.3290.2024.15.JWI; 08.11.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "21.02.2025r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 208/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/208/AW/208_AW_OT.423.1.74.2024_Vyepti_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e2c0bce9ba918421e995edc1091a75d6c19b813a87ac31f00c928cd6617f60ad",
+   "rozmiar": 7795974,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/208_AW_e2c0bce9_208_AW_OT.423.1.74.2024_Vyepti_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 208/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/208/AW/208_AW_OT.423.1.74.2024_Vyepti_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "f7867f01d9434e77347f0ee2ef297210eeda3fa63e99949194b997b820103ea4",
+   "rozmiar": 10271514,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/208_AW_f7867f01_208_AW_OT.423.1.74.2024_Vyepti_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 208/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/208/AW/208_AW_OT.423.1.74.2024_Vyepti_CEA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "ba5d9840f6ed4d2f616a10738470f958022d6b0c477ecd0515eab9c09eb82801",
+   "rozmiar": 2855974,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/208_AW_ba5d9840_208_AW_OT.423.1.74.2024_Vyepti_CEA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 208/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/208/AW/208_AW_OT.423.1.74.2024_Vyepti_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "3eaf21695be846423edcda9382b1e472bc17fdf6d460bf216d88adb32ad87018",
+   "rozmiar": 4958609,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/208_AW_3eaf2169_208_AW_OT.423.1.74.2024_Vyepti_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 208/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/208/AW/208_AW_OT.423.1.74.2024_Vyepti_ODP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "30e5ee3166a8df241ac531d09468410c4e6d88dfc6095c77fc03059d0a98c622",
+   "rozmiar": 1495250,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/208_AW_30e5ee31_208_AW_OT.423.1.74.2024_Vyepti_ODP.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 208/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/208/AWA/208_AWA_OT.423.1.74.2024_Vyepti_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "d999b68637cf214a7a84d1c8fe458a5184ff745b9672bdf7ec3e00752e4778d8",
+   "rozmiar": 1255310,
+   "tekst": "teksty/aotmit/2024/208/AWA_d999b68637.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/208_AWA_d999b686_208_AWA_OT.423.1.74.2024_Vyepti_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 208/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/208/UW/208_UW_FORM_OT.423.1.74.2024_Vyepti.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "ee8042552c540b5c86f0b1546e078dc9075746f88bc0ccfd2f624e254022bc6f",
+   "rozmiar": 51675,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/208_UW_ee804255_208_UW_FORM_OT.423.1.74.2024_Vyepti.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 22/2025 do zlecenia 208/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/208/SRP/U_56_20250224_s_22_Vyepti_w%20ref_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "3a203f9d0e94698fa21f7b0ed2b6ef5585cf8135f91657578a86bba22f5be013",
+   "rozmiar": 272146,
+   "tekst": "teksty/aotmit/2024/208/SRP_3a203f9d0e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/208_SRP_3a203f9d_U_56_20250224_s_22_Vyepti_w_20ref_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 22/2025 do zlecenia MZ nr 208/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/208/REK/2025%2002%2026%20BP%20Rekomendacja%20nr%2022_2025%20Vyepti%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "a7b7e5e9482fb7f0f183e5ab12bda45cd861e88bef0e65b26b21114faf4d0462",
+   "rozmiar": 386499,
+   "tekst": "teksty/aotmit/2024/208/REK_a7b7e5e948.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/208_REK_a7b7e5e9_2025_2002_2026_20BP_20Rekomendacja_20nr_2022_2025_20Vyepti_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-11-26 14:22:10",
+ "poprawiono": "2025-03-05 10:12:42",
+ "data_wplyniecia": "2024-11-08",
+ "nr": "208/2024",
+ "lp": 208,
+ "rok": 2024,
+ "produkt_lista": "Vyepti, Eptinezumabum, koncentrat do sporządzania roztworu do infuzji, 100 mg/ml, 1 ml, GTIN: 05702150155733",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

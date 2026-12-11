@@ -1,0 +1,43 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8654-150-2024-zlc",
+ "pola": {
+  "produkt": "Przygotowanie materiałów analitycznych, dotyczących zasadności przeniesienia substancji czynnej trabektedyny z programu lekowego B.8. LECZENIE CHORYCH NA MIĘSAKI TKANEK MIĘKKICH (ICD-10: C48,C49) do katalogu leków refundowanych w chemioterapii oraz wydanie opinii Rady Przejrzystości przedmiotowym zakresie",
+  "wskazanie": "LECZENIE CHORYCH NA MIĘSAKI TKANEK MIĘKKICH (ICD-10: C48,C49)",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4504.794.2024.ZL; 26.07.2024",
+  "dotyczy": "Przygotowania materiałów analitycznych i opinii Rady Przejrzystości"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/150/RPT/OT.422.0.38.2024%20zmiana%20kategorii%20trabektedyna%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "960710e30edad3b1a50e25ea47d1aae35b90f28228c34c698651368daf383cf4",
+   "rozmiar": 602944,
+   "tekst": "teksty/aotmit/2024/150/RPT_960710e30e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/150_RPT_960710e3_OT.422.0.38.2024_20zmiana_20kategorii_20trabektedyna_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 139/2024 do zlecenia 150/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/150/ORP/U_227_20240826_o_139_%20trabektedyna_inna_zacz_BIP_REOPTR%201.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "95b738f5eed2ed1478048af2855b2a8d713ad21d1a8d162f84f464bfca22c9a6",
+   "rozmiar": 371454,
+   "tekst": "teksty/aotmit/2024/150/ORP_95b738f5ee.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/150_ORP_95b738f5_U_227_20240826_o_139__20trabektedyna_inna_zacz_BIP_REOPTR_201.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-08-23 15:59:07",
+ "poprawiono": "2025-02-17 15:35:28",
+ "data_wplyniecia": "2024-07-26",
+ "nr": "150/2024",
+ "lp": 150,
+ "rok": 2024,
+ "produkt_lista": "Przygotowanie materiałów analitycznych, dotyczących zasadności przeniesienia substancji czynnej trabektedyny z programu lekowego B.8. LECZENIE CHORYCH NA MIĘSAKI TKANEK MIĘKKICH (ICD-10: C48,C49) do katalogu leków refundowanych w chemioterapii oraz wydanie opinii Rady Przejrzystości przedmiotowym zakresie",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

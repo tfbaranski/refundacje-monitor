@@ -1,0 +1,33 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8455-55-2024-zlc",
+ "pola": {
+  "produkt": "Przygotowanie materiałów analitycznych oraz wydanie opinii Prezesa Agencji, dotyczących zasadności wprowadzenia zmiany w dotychczasowej treści programu lekowego B.101. LECZENIE PACJENTÓW Z ZABURZENIAMI LIPIDOWYMI (ICD-10: E78.01, I21, I22, I25)",
+  "wskazanie": "LECZENIE PACJENTÓW Z ZABURZENIAMI LIPIDOWYMI (ICD-10: E78.01, I21, I22, I25)",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4504.208.2023.4.SGÓ; 30.01.2024",
+  "dotyczy": "przygotowania materiałów analitycznych oraz wydania opinii Prezesa Agencji"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/055/RPT/2024%2002%2022%20OT%20opracowanie%20zmiany%20B.101%20627.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "5d2fc32c8e4c163c1f8649801fde02bfa678be48a7c75cffd3ae9428dcd515a6",
+   "rozmiar": 878256,
+   "tekst": "teksty/aotmit/2024/055/RPT_5d2fc32c8e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/055_RPT_5d2fc32c_2024_2002_2022_20OT_20opracowanie_20zmiany_20B.101_20627.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-03-29 13:16:53",
+ "poprawiono": "2024-04-22 14:08:20",
+ "data_wplyniecia": "2024-01-30",
+ "nr": "55/2024",
+ "lp": 55,
+ "rok": 2024,
+ "produkt_lista": "Przygotowanie materiałów analitycznych oraz wydanie opinii Prezesa Agencji, dotyczących zasadności wprowadzenia zmiany w dotychczasowej treści programu lekowego B.101. LECZENIE PACJENTÓW Z ZABURZENIAMI LIPIDOWYMI (ICD-10: E78.01, I21, I22, I25)",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

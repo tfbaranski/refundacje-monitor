@@ -1,0 +1,113 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8723-184-2024-zlc",
+ "pola": {
+  "produkt": "Alecensa, Alectinibum, Kapsułki twarde, 150 mg, 224 kaps., GTIN: 05902768001143",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2968.2024.20.MKO; 14.10.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "27.12.2024r. BIP – 184/2024, analiza nr OT.423.1.60.2024 Alecensa (alektynib) w ramach programu lekowego „Leczenie chorych na raka płuca (ICD-10 C34) oraz międzybłoniaka opłucnej (ICD-10 C45)” Aleksandra Wilk Uwagi ogólne za refundacją wnioskowanego leku, brak uwag do części analitycznej AWA. Uwagi nie wpływają na wnioskowanie z AWA. Paweł Krawczyk Krzysztof Rogoziewicz"
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 184/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/184/AW/Alecensa%20APD%20v_1.0%20(wersja%20czarna)_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "8922b5713bc0378d9fea2656bb04ced60f6ae6160026743d15fe87b0302e24d0",
+   "rozmiar": 2287689,
+   "tekst": "teksty/aotmit/2024/184/AW_8922b5713b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/184_AW_8922b571_Alecensa_20APD_20v_1.0_20_wersja_20czarna__REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 184/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/184/AW/Alecensa%20AKL%20v_1.0%20(wersja%20czarna)_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "f264462b8efc65936ae65d5d83122333027fc00ae5ce77874b4e0daf16ac22f0",
+   "rozmiar": 1838507,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/184_AW_f264462b_Alecensa_20AKL_20v_1.0_20_wersja_20czarna__REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 184/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/184/AW/Alecensa%20AE%20v_1.0%20(wersja%20czarna)_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "86979215579260f4fdaff9a1e73b3027f8fe58136d3b434ffd0e60c3fe937e7e",
+   "rozmiar": 2728029,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/184_AW_86979215_Alecensa_20AE_20v_1.0_20_wersja_20czarna__REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 184/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/184/AW/Alecensa%20BIA%20v_1.0%20(wersja%20czarna)_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "22dc098e98c4de9ea4b50de764d856601d7e8272eafab4e6d8aeb1dc62e2d58b",
+   "rozmiar": 1159807,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/184_AW_22dc098e_Alecensa_20BIA_20v_1.0_20_wersja_20czarna__REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 184/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/184/AW/Odpowiedź%20na%20minimalne%20Alecensa%20(wersja%20czarna)_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "1365699bd181d99bc73c5370ea3f8223fc28587b2bc78ff71f071243051273eb",
+   "rozmiar": 986619,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/184_AW_1365699b_Odpowiedz_20na_20minimalne_20Alecensa_20_wersja_20czarna__REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 184/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/184/AWA/2024%2012%2017%20OT%20AWA%20Alecensa%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "7ba07d3511ecc72cbda372eddf03968f807372d10b84d3b3654d1abcc447a222",
+   "rozmiar": 914580,
+   "tekst": "teksty/aotmit/2024/184/AWA_7ba07d3511.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/184_AWA_7ba07d35_2024_2012_2017_20OT_20AWA_20Alecensa_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 184/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/184/UW/184_UW_FORM_OT.423.1.60.2024_Alecensa.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e5f93aa2f179def55f95c03610ba7cc708f5176b1e5f702185069e3366cc194e",
+   "rozmiar": 62708,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/184_UW_e5f93aa2_184_UW_FORM_OT.423.1.60.2024_Alecensa.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 1/2025 do zlecenia 184/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/184/SRP/U_1_20250107_s_1_Alecensa_w%20ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "eaee15713540917920bfc325ff915f027877a9c9ca1942c4e7c3b3268d1fe758",
+   "rozmiar": 419334,
+   "tekst": "teksty/aotmit/2024/184/SRP_eaee157135.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/184_SRP_eaee1571_U_1_20250107_s_1_Alecensa_w_20ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 2/2025 do zlecenia 184/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/184/REK/2025%2001%2013%20BP%20RP%202_2025%20Alecensa%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "0c9419075bc9c3217581d3465c73b58d38912eb81ea45fc9b282c6ca8fd8b6ea",
+   "rozmiar": 401481,
+   "tekst": "teksty/aotmit/2024/184/REK_0c9419075b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/184_REK_0c941907_2025_2001_2013_20BP_20RP_202_2025_20Alecensa_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Aleksandra Wilk",
+  "Paweł Krawczyk",
+  "Krzysztof Rogoziewicz"
+ ],
+ "awa_tytul": "Alecensa (alektynib) w ramach programu lekowego „Leczenie chorych na raka płuca (ICD-10 C34) oraz międzybłoniaka opłucnej (ICD-10 C45)”",
+ "awa_nr": "BIP – 184/2024, analiza nr OT.423.1.60.2024",
+ "utworzono": "2024-10-28 14:12:33",
+ "poprawiono": "2025-01-23 12:00:02",
+ "data_wplyniecia": "2024-10-14",
+ "nr": "184/2024",
+ "lp": 184,
+ "rok": 2024,
+ "produkt_lista": "Alecensa, Alectinibum, Kapsułki twarde, 150 mg, 224 kaps., GTIN: 05902768001143",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

@@ -1,0 +1,140 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8367-26-2024-zlc",
+ "pola": {
+  "produkt": "Xeljanz, Tofacitinibum, Tabletki powlekane, 5 mg, 56, tabl., GTIN: 05907636977100; Xeljanz, Tofacitinibum, Roztwór doustny, 1 mg/ml, 250, ml, GTIN: 05415062388723",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2355.2023.11.RBO PLR.4500.2356.2023.10.RBO; 28.02.2024",
+  "dotyczy": "Przygotowanie analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji.",
+  "termin_uwag": "31.05.2024r. OT.423.1.12.2024 Wniosek o objęcie refundacją leku Xeljanz (tofacytynib) w ramach programu lekowego: „Leczenie chorych z aktywną postacią reumatoidalnego zapalenia stawów i młodzieńczego idiopatycznego zapalenia stawów (ICD-10: M05, M06, M08)”. 1. Dagmara Samselska Prezes Zarządu AMICUS Fundacja Łuszczycy i ŁZS Rozdział 11, strona 76 W uwadze wskazano, iż tofacytynib odpowiada na niezaspokojoną potrzebę u pacjentów z MIZS z uwagi na doustną formę podania. Zwrócono uwagę na zmniejszenie liczby hospitalizacji względem leków podawanych w formie zastrzyków. Poparto refundację tofacytynibu w ramach programu lekowego, u pacjentów z MIZS oraz ŁZS. Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 26/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/026/AW/026_AW_OT.423.1.12.2024_Xeljanz_APD_bezp_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "400b6692b122be674bb1d3d14b8887eb8d5761b9dbca47046d9c946b2bf2c073",
+   "rozmiar": 3010216,
+   "tekst": "teksty/aotmit/2024/026/AW_400b6692b1.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/026_AW_400b6692_026_AW_OT.423.1.12.2024_Xeljanz_APD_bezp_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 26/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/026/AW/026_AW_OT.423.1.12.2024_Xeljanz_AKL_bezp_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "9bdd1ac6caa20282d8d02484055260955d20d8ec19476b80e8fe82ec46885460",
+   "rozmiar": 2915091,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/026_AW_9bdd1ac6_026_AW_OT.423.1.12.2024_Xeljanz_AKL_bezp_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 26/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/026/AW/026_AW_OT.423.1.12.2024_Xeljanz_AE_bezp_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "57565ee874f2ac91b47c7b5c7c11665b21acd952d986126d20db41d0d00d3731",
+   "rozmiar": 918492,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/026_AW_57565ee8_026_AW_OT.423.1.12.2024_Xeljanz_AE_bezp_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 26/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/026/AW/026_AW_OT.423.1.12.2024_Xeljanz_AWB_bezp_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "8c74a8f8502a0e7ba0cfed76fae2057d6057b3d6eb9bf7739d629d9e0abb3949",
+   "rozmiar": 1274296,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/026_AW_8c74a8f8_026_AW_OT.423.1.12.2024_Xeljanz_AWB_bezp_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 26/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/026/AW/026_AW_OT.423.1.12.2024_Xeljanz_AR_bezp_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "59b7f579041f94136ecc9cbc8487a80af8d21d2a32dbb88ce78d409493410df6",
+   "rozmiar": 374475,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/026_AW_59b7f579_026_AW_OT.423.1.12.2024_Xeljanz_AR_bezp_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 26/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/026/AW/026_AW_OT.423.1.12.2024_Xeljanz_Uzupełnienia_do%20analiz%20HTA_bezp_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "180ffdad2a3a8b99ab8b9e5804fdd62ee60f2ecb22357b5b76b3b69b6000794b",
+   "rozmiar": 235010,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/026_AW_180ffdad_026_AW_OT.423.1.12.2024_Xeljanz_Uzupenienia_do_20analiz_20HTA_bezp_REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 26/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/026/AWA/026_AWA_OT.423.1.12.2024_Xeljanz_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "325eddb085879409633c645d9a1c507f592f16b96b30253d733934a70d16e543",
+   "rozmiar": 1222122,
+   "tekst": "teksty/aotmit/2024/026/AWA_325eddb085.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/026_AWA_325eddb0_026_AWA_OT.423.1.12.2024_Xeljanz_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Errata do Analizy weryfikacyjnej Agencji do zlecenia 26/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/026/AWA/OT.423.1.12.2024_AWA_Xeljanz_errata.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "5ae4add48dbda54100a9a9225382c15dd6f2f12ba253d0295318ad8e4aefc9a2",
+   "rozmiar": 121209,
+   "tekst": "teksty/aotmit/2024/026/AWA_5ae4add48d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/026_AWA_5ae4add4_OT.423.1.12.2024_AWA_Xeljanz_errata.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 26/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/026/UW/026_UW_FORM_OT.423.1.12.2024_Xeljanz.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "dfdeaf290dc5902a741631704690f5bc7d5496ac4b1dfabafb1b8dc01a920c4c",
+   "rozmiar": 56084,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/026_UW_dfdeaf29_026_UW_FORM_OT.423.1.12.2024_Xeljanz.docx"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "01_UW_Samselska_czarne.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/026/UW/01_UW_Samselska_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "c28f71454e0c461e509e8a88f6f9c06f77d9191a8e587db270f1b8d90166c978",
+   "rozmiar": 7486692,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/026_UW_c28f7145_01_UW_Samselska_czarne.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 48/2024 do zlecenia 026/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/026/SRP/U_127_20240603_s_48_Xeljanz_w%20ref_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "89e5fff155714482c16dadc41d823b76a2760d1fb399d7e57537d2c9a98c4596",
+   "rozmiar": 399733,
+   "tekst": "teksty/aotmit/2024/026/SRP_89e5fff155.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/026_SRP_89e5fff1_U_127_20240603_s_48_Xeljanz_w_20ref_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 51/2024 do zlecenia 026/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/026/REK/2024%2006%2004%20BP%20Rekomendacja%20nr%2051%202024%20Xeljanz%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "8867b94b0be1495ef5a1717bd0ec8a4267f62225b97e164784a6d7282b134d4a",
+   "rozmiar": 365143,
+   "tekst": "teksty/aotmit/2024/026/REK_8867b94b0b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/026_REK_8867b94b_2024_2006_2004_20BP_20Rekomendacja_20nr_2051_202024_20Xeljanz_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Lp.",
+  "1."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Xeljanz (tofacytynib) w ramach programu lekowego: „Leczenie chorych z aktywną postacią reumatoidalnego zapalenia stawów i młodzieńczego idiopatycznego zapalenia stawów (ICD-10: M05, M06, M08)”.",
+ "awa_nr": "OT.423.1.12.2024",
+ "utworzono": "2024-03-07 10:32:56",
+ "poprawiono": "2024-06-27 10:59:09",
+ "data_wplyniecia": "2024-02-28",
+ "nr": "26/2024",
+ "lp": 26,
+ "rok": 2024,
+ "produkt_lista": "Xeljanz, Tofacitinibum, Tabletki powlekane, 5 mg, 56, tabl., GTIN: 05907636977100; Xeljanz, Tofacitinibum, Roztwór doustny, 1 mg/ml, 250, ml, GTIN: 05415062388723",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

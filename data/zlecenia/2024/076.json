@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8499-76-2024-zlc",
+ "pola": {
+  "produkt": "Glycosade, proszek, saszetki 60 g, we wskazaniach: glikogenoza oraz glikogenoza typuIa, Ib, III, IV, VI, IX, XI, III-VI-IX",
+  "wskazanie": "glikogenoza oraz glikogenoza typuIa, Ib, III, IV, VI, IX, XI, III-VI-IX",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45341.309.2024.1.KB; 11.04.2024",
+  "dotyczy": "zbadania zasadności wydawania zgód na refundację środka spożywczego specjalnego przeznaczenia żywieniowego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport do zlecenia 76/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/076/RPT/OT.4211.8.2024_Glycosade_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "2e50e99339dee1254a31ad2f4422b7aff1c134ec7812eae27d57ccad66b96fd6",
+   "rozmiar": 596095,
+   "tekst": "teksty/aotmit/2024/076/RPT_2e50e99339.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/076_RPT_2e50e993_OT.4211.8.2024_Glycosade_BIP.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 65/2024 do zlecenia 76/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/076/SRP/U_169_20240708_s_65_Glycosade_import_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "360a110c3a9d864992c78dff940f494c5623ce3a69619d5cf3f7931b808d3591",
+   "rozmiar": 258011,
+   "tekst": "teksty/aotmit/2024/076/SRP_360a110c3a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/076_SRP_360a110c_U_169_20240708_s_65_Glycosade_import_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 68/2024 do zlecenia 76/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/076/REK/2024_07_23%20RP_nr_68_2024_Glycosade%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "89ce13d21b3e69d92c8ab776a3fdf731a42dd718afec70bdcbb823593e9f6153",
+   "rozmiar": 461551,
+   "tekst": "teksty/aotmit/2024/076/REK_89ce13d21b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/076_REK_89ce13d2_2024_07_23_20RP_nr_68_2024_Glycosade_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-04-24 14:21:41",
+ "poprawiono": "2024-08-21 11:40:02",
+ "data_wplyniecia": "2024-04-11",
+ "nr": "76/2024",
+ "lp": 76,
+ "rok": 2024,
+ "produkt_lista": "Glycosade, proszek, saszetki 60 g, we wskazaniach: glikogenoza oraz glikogenoza typuIa, Ib, III, IV, VI, IX, XI, III-VI-IX",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

@@ -1,0 +1,108 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8604-125-2024-zlc",
+ "pola": {
+  "produkt": "Amvuttra, Vutrisiran, roztwór do wstrzykiwań w ampułko-strzykawce, 25 mg/0,5 ml, ml, GTIN: 04150181110077",
+  "wskazanie": "We wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1554.2024.14.DGO; 23.07.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "07.11.2024r. BIP – 125/2024 analiza OT.423.1.45.2024 Uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 125/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/125/AW/125_AW_Amvuttra_APD_zaczernione.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "8fe0f80bcbda509a136c57c867a4b7bc013c6557ab919300d9942a87af601c9e",
+   "rozmiar": 12692846,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/125_AW_8fe0f80b_125_AW_Amvuttra_APD_zaczernione.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 125/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/125/AW/125_AW_Amvuttra_AKL_zaczernione.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "c80a17cc9476762ff9e4d81b28dfa84193569b439d40ffe4e3fb610fbd7d1500",
+   "rozmiar": 9699896,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/125_AW_c80a17cc_125_AW_Amvuttra_AKL_zaczernione.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 125/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/125/AW/125_AW_Amvuttra_AE_zaczernione.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "4bd53cc57b6d777768c7f7b51f5e01c65c36e783fef5d885aebae0b4dfdd13db",
+   "rozmiar": 13253204,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/125_AW_4bd53cc5_125_AW_Amvuttra_AE_zaczernione.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 125/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/125/AW/125_AW_Amvuttra_BIA_zaczernione.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "cf4f4ca626eadc984210e180760174ca90b0664fd36ce43a9c12a9342575ba5d",
+   "rozmiar": 5976891,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/125_AW_cf4f4ca6_125_AW_Amvuttra_BIA_zaczernione.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 125/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/125/AW/125_AW_Amvuttra_Uzupełnienia_zaczernione.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e157bbcf251a15779468dda762db3ba51186d2653c0837c84897e4bda27a6f5a",
+   "rozmiar": 696236,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/125_AW_e157bbcf_125_AW_Amvuttra_Uzupenienia_zaczernione.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 125/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/125/AWA/125_AWA_OT.423.1.45.2024_Amvuttra_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "bbb0e0c84e3a08f4c2bbdb579089b11c140af04df0f8005fac797065e77402f0",
+   "rozmiar": 1072420,
+   "tekst": "teksty/aotmit/2024/125/AWA_bbb0e0c84e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/125_AWA_bbb0e0c8_125_AWA_OT.423.1.45.2024_Amvuttra_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 125/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/125/UW/125_UW_FORM_OT.423.1.45.2024_Amvuttra.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "79aa2ff3a479af8d7f4c7fa3443974753e97ec9408e588816a2a49604ed8f6f6",
+   "rozmiar": 56692,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/125_UW_79aa2ff3_125_UW_FORM_OT.423.1.45.2024_Amvuttra.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 118/2024 do zlecenia 125/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/125/SRP/U_297_20241112_s_118_Amvuttra_w%20ref_zacz_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "5f0a929c0bb5761a8d2572ac98e4c44eaeb49ee88ad7f7364ebf1a26978244b0",
+   "rozmiar": 380333,
+   "tekst": "teksty/aotmit/2024/125/SRP_5f0a929c0b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/125_SRP_5f0a929c_U_297_20241112_s_118_Amvuttra_w_20ref_zacz_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 123/2024 do zlecenia MZ nr 125/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/125/REK/2024%2011%2012%20BP%20Rekomendacja%20nr%20123%202024%20Amvuttra%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "c42abda5170a10ffae9a542544843bce800858430e33f2eb290353b58071a8ef",
+   "rozmiar": 370323,
+   "tekst": "teksty/aotmit/2024/125/REK_c42abda517.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/125_REK_c42abda5_2024_2011_2012_20BP_20Rekomendacja_20nr_20123_202024_20Amvuttra_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": "WWniosek o objęcie refundacją leku Amvuttra (wutrisyran) w ramach programu lekowego: „Leczenie dorosłych pacjentów z polineuropatią w I lub II stadium zaawansowania w przebiegu dziedzicznej amyloidozy transtyretynowej (ICD-10: E85.1)”",
+ "awa_nr": "BIP – 125/2024 analiza OT.423.1.45.2024",
+ "utworzono": "2024-08-01 16:15:32",
+ "poprawiono": "2024-11-22 12:35:46",
+ "data_wplyniecia": "2024-07-23",
+ "nr": "125/2024",
+ "lp": 125,
+ "rok": 2024,
+ "produkt_lista": "Amvuttra, Vutrisiran, roztwór do wstrzykiwań w ampułko-strzykawce, 25 mg/0,5 ml, ml, GTIN: 04150181110077",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

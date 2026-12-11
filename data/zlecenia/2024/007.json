@@ -1,0 +1,52 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8319-7-2024-zlc",
+ "pola": {
+  "produkt": "GA gel, GA 1 Anamix Infant, GA 1 Anamix Junior, Milupa GA 2 Prima u pacjentów pediatrycznych oraz GA Express 15 u pacjentów pediatrycznych i dorosłych",
+  "wskazanie": "acyduria glutarowa typu I, padaczka pirydoksynozależna",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45341.1449.2023.2.KSz; 25.01.2024",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację środków spożywczych specjalnego przeznaczenia żywieniowego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/007/RPT/WS.4211.3.2024_GA-gel_Raport.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b05a7f133c93da1c2e64c2646c3e0b234460ee89503ef7bfb610670bbf755438",
+   "rozmiar": 20215799,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/007_RPT_b05a7f13_WS.4211.3.2024_GA-gel_Raport.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 21/2024 do zlecenia 7/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/007/SRP/U_401_12_58_19032024_s_21_GA%20gel_GA%201%20Anamix%20Infant_import%20docelowy.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "d21032ac6e0330cb0925e5f75d3072067bb11da87061763857f3d987c975a4df",
+   "rozmiar": 273654,
+   "tekst": "teksty/aotmit/2024/007/SRP_d21032ac6e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/007_SRP_d21032ac_U_401_12_58_19032024_s_21_GA_20gel_GA_201_20Anamix_20Infant_import_20docelowy.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 23/2024 do zlecenia 007/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/007/REK/2024%2003%2021%20BP%20RP%20nr%2023_2024%20śsspż%20GA%20do%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "96f985cadb6d0391d7af75dc727a55e4abb0ba43b3bdc826a0e29dd934024b02",
+   "rozmiar": 420272,
+   "tekst": "teksty/aotmit/2024/007/REK_96f985cadb.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/007_REK_96f985ca_2024_2003_2021_20BP_20RP_20nr_2023_2024_20ssspz_20GA_20do_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-02-05 18:20:51",
+ "poprawiono": "2024-04-03 16:26:56",
+ "data_wplyniecia": "2024-01-25",
+ "nr": "7/2024",
+ "lp": 7,
+ "rok": 2024,
+ "produkt_lista": "GA gel, GA 1 Anamix Infant, GA 1 Anamix Junior, Milupa GA 2 Prima u pacjentów pediatrycznych oraz GA Express 15 u pacjentów pediatrycznych i dorosłych",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

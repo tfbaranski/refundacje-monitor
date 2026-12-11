@@ -1,0 +1,143 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8795-219-2024-zlc",
+ "pola": {
+  "produkt": "Zasadność zakwalifikowania chirurgii robotowej klatki piersiowej (nowotworów płuc oraz innych nowotworów klatki piersiowej) jako świadczenia gwarantowanego",
+  "wskazanie": "nowotwór złośliwy oskrzela i płuca (ICD-10: C34), nowotwór o niepewnym lub nieznanym charakterze ucha środkowego, narządów układu oddechowego i klatki piersiowej (ICD-10: D38), nowotwór złośliwy grasicy (ICD-10: C37), nowotwór złośliwy o innym i bliżej nieokreślonym umiejscowieniu w obrębie układu oddechowego i narządów klatki piersiowej (ICD-10: C39), międzybłoniaka opłucnej (ICD-10: C45) wtórny nowotwór złośliwego płuca (ICD-10: C78.0) oraz wtórny nowotwór złośliwego śródpiersia (ICD-10: 78.1)",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "DLG.054.61.2024.MGL; 27.11.2024",
+  "dotyczy": "Przygotowania rekomendacji"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport 1",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/219/RPT/WS.420.18.2024%20chirurgia%20robotowa%20klatka%20piersiowa%20Raport%201%20zaczerwienione_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "a9dfa3f33dee99782db97d62388d3d07ce2b4de0dc707f42052b001ab0dd4a1c",
+   "rozmiar": 4817124,
+   "tekst": "teksty/aotmit/2024/219/RPT_a9dfa3f33d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/219_RPT_a9dfa3f3_WS.420.18.2024_20chirurgia_20robotowa_20klatka_20piersiowa_20Raport_201_20zaczerwienione_REOPTR.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Aneks 1",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/219/RPT/WS.420.18.2024_chirurgia%20robotowa%20klatka%20piersiowa_aneks_%20Raport%201.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "ade9da93a051a39af1f6570a9f985b8efd12b2179ad910cd806918bdaef9c487",
+   "rozmiar": 362815,
+   "tekst": "teksty/aotmit/2024/219/RPT_ade9da93a0.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/219_RPT_ade9da93_WS.420.18.2024_chirurgia_20robotowa_20klatka_20piersiowa_aneks__20Raport_201.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport 2",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/219/RPT/WS.420.18.2024%20chirurgia%20robotowa%20klatka%20piersiowa%20Raport%202%20zaczerwienione_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "cae7f66cc3a554268faec3b5fb4c77f0d367a36223fcf78adfb6a5ce3d643f3e",
+   "rozmiar": 3046482,
+   "tekst": "teksty/aotmit/2024/219/RPT_cae7f66cc3.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/219_RPT_cae7f66c_WS.420.18.2024_20chirurgia_20robotowa_20klatka_20piersiowa_20Raport_202_20zaczerwienione_REOPTR.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Aneks 2",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/219/RPT/WS.420.18.2024_chirurgia%20robotowa%20klatka%20piersiowa_aneks_%20Raport%202.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "818c2fcf3cf43d1602ef81d0df97b3422ef1e7a68203625fa4c304b8ad6a3d1e",
+   "rozmiar": 361537,
+   "tekst": "teksty/aotmit/2024/219/RPT_818c2fcf3c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/219_RPT_818c2fcf_WS.420.18.2024_chirurgia_20robotowa_20klatka_20piersiowa_aneks__20Raport_202.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport 3",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/219/RPT/WS.420.18.2024%20chirurgia%20robotowa%20klatka%20piersiowa%20Raport%203%20zaczerwienione_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "0f0f7d73df6f6e9327135c39fb3170728e1e0c193fb655cabf00d3e72cb70700",
+   "rozmiar": 3826511,
+   "tekst": "teksty/aotmit/2024/219/RPT_0f0f7d73df.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/219_RPT_0f0f7d73_WS.420.18.2024_20chirurgia_20robotowa_20klatka_20piersiowa_20Raport_203_20zaczerwienione_REOPTR.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Aneks 3",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/219/RPT/WS.420.18.2024_chirurgia%20robotowa%20klatka%20piersiowa_aneks_%20Raport%203.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "4af7f22a85efa5a82dcb9c762a4d0086f445e7bcf44ae159e964e0357b1cafb7",
+   "rozmiar": 272478,
+   "tekst": "teksty/aotmit/2024/219/RPT_4af7f22a85.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/219_RPT_4af7f22a_WS.420.18.2024_chirurgia_20robotowa_20klatka_20piersiowa_aneks__20Raport_203.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport 4",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/219/RPT/WS.420.18.2024%20chirurgia%20robotowa%20klatka%20piersiowa%20Raport%204%20zaczerwienione_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "76489b00da80d1415db9d85ebf48e23d3e440217028dbd1c43613ce84342581a",
+   "rozmiar": 2272477,
+   "tekst": "teksty/aotmit/2024/219/RPT_76489b00da.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/219_RPT_76489b00_WS.420.18.2024_20chirurgia_20robotowa_20klatka_20piersiowa_20Raport_204_20zaczerwienione_REOPTR.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Aneks 4",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/219/RPT/WS.420.18.2024_chirurgia%20robotowa%20klatka%20piersiowa_aneks_%20Raport%204.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "33a2c4fdc89b1fc1f27f58a03677c016de65bffdef6c9148bc8a4e823ecf94af",
+   "rozmiar": 327218,
+   "tekst": "teksty/aotmit/2024/219/RPT_33a2c4fdc8.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/219_RPT_33a2c4fd_WS.420.18.2024_chirurgia_20robotowa_20klatka_20piersiowa_aneks__20Raport_204.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport 5",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/219/RPT/WS.420.18.2024%20%20chirurgia%20robotowa%20klatka%20piersiowa%20Raport%205%20zaczerwienione_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "2771d4b11cfde54e8ca6f999b394ccd1399321acb3993e0cdc52bd54827265c5",
+   "rozmiar": 2777600,
+   "tekst": "teksty/aotmit/2024/219/RPT_2771d4b11c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/219_RPT_2771d4b1_WS.420.18.2024_20_20chirurgia_20robotowa_20klatka_20piersiowa_20Raport_205_20zaczerwienione_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 61/2025 do zlecenia 219/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/219/SRP/U_145_20250519_s_61_chirurgia_robotowa_kw_sw_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "4d70b07913eb3395094f00aaa50b7cfa450c338f2e260f46270417b86f964840",
+   "rozmiar": 265374,
+   "tekst": "teksty/aotmit/2024/219/SRP_4d70b07913.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/219_SRP_4d70b079_U_145_20250519_s_61_chirurgia_robotowa_kw_sw_zacz.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 97/2025 do zlecenia 219/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/219/SRP/U_226_20250728_s_97_chirurgia%20robotowa_kw%20świad_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "a8ee812db5f57bd294ced2338d25ad25626445e02590ce95b8c16de9b685aa15",
+   "rozmiar": 309319,
+   "tekst": "teksty/aotmit/2024/219/SRP_a8ee812db5.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/219_SRP_a8ee812d_U_226_20250728_s_97_chirurgia_20robotowa_kw_20swiad_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 104/2025 do zlecenia MZ nr 219/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/219/REK/2025%2007%2030%20BP%20Rekomendacja%20nr%20104%202025%20chir%20robot%20klp%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "ebb3d3fee23ca3a291ad22a59c456cbef8f86c0ab742a2eef6b719db3eb224a1",
+   "rozmiar": 435492,
+   "tekst": "teksty/aotmit/2024/219/REK_ebb3d3fee2.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/219_REK_ebb3d3fe_2025_2007_2030_20BP_20Rekomendacja_20nr_20104_202025_20chir_20robot_20klp_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-12-04 10:28:08",
+ "poprawiono": "2025-08-01 09:00:56",
+ "data_wplyniecia": "2024-11-27",
+ "nr": "219/2024",
+ "lp": 219,
+ "rok": 2024,
+ "produkt_lista": "Zasadność zakwalifikowania chirurgii robotowej klatki piersiowej (nowotworów płuc oraz innych nowotworów klatki piersiowej) w wybranych wskazaniach: C34 Nowotwór złośliwy oskrzela i płuca, C37 Nowotwór złośliwy grasicy, C39 Nowotwór złośliwy o innym i bliżej nieokreślonym umiejscowieniu w obrębie układu oddechowego i narządów klatki piersiowej, C45 Międzybłoniak opłucnej,C78.0 Wtórny nowotwór złośliwy płuc, C78.1 Wtórny nowotwór złośliwy śródpiersia, C78.2 Wtórny nowotwór złośliwy opłucnej, jako świadczenia gwarantowanego",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

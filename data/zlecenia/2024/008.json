@@ -1,0 +1,52 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8321-8-2024-zlc",
+ "pola": {
+  "produkt": "Quinidine Sulfate Tablets, Quinidine Sulfate, tabletki 200 mg",
+  "wskazanie": "zespół Brugadów, zespół wczesnej repolaryzacji, komorowe zaburzenia rytmu serca, idiopatyczne migotanie komór, nawracające burze elektryczne",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.2832.2023.4.KB; 26.01.2024",
+  "dotyczy": "zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/008/RPT/WS.4211.6.2024_QUINIDINE_Raport.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "7954bc885b27299c89df17d74305ad7f8f1a56a66864b34d40c45388e64c1668",
+   "rozmiar": 27670143,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/008_RPT_7954bc88_WS.4211.6.2024_QUINIDINE_Raport.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 24/2024 do zlecenia 002/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/008/SRP/U_401_13_62_25032024_Quinidine%20sulfate_s_24_import%20docelowy.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "4057939538a4ea9050fe716599153b4e9f45ee16f61bf0fd2c7c006890c0625c",
+   "rozmiar": 256243,
+   "tekst": "teksty/aotmit/2024/008/SRP_4057939538.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/008_SRP_40579395_U_401_13_62_25032024_Quinidine_20sulfate_s_24_import_20docelowy.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 26/2024 do zlecenia 8/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/008/REK/2024_03_28%20RP_nr_26_2024_QUINIDINE%20egz%20do%20PDR-sig.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "664b500e1c4c312fc87dbe809682c244c5b0026664ef66634e9c235ecfe441f6",
+   "rozmiar": 469600,
+   "tekst": "teksty/aotmit/2024/008/REK_664b500e1c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/008_REK_664b500e_2024_03_28_20RP_nr_26_2024_QUINIDINE_20egz_20do_20PDR-sig.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-02-05 18:21:30",
+ "poprawiono": "2025-07-24 15:42:36",
+ "data_wplyniecia": "2024-01-26",
+ "nr": "8/2024",
+ "lp": 8,
+ "rok": 2024,
+ "produkt_lista": "Quinidine Sulfate Tablets, Quinidine Sulfate, tabletki 200 mg",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

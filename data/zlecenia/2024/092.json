@@ -1,0 +1,72 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8531-92-2024-zlc",
+ "pola": {
+  "produkt": "Przygotowanie rekomendacji w sprawie zakwalifikowania świadczenia „Specjalistyczna porada laktacyjna lekarza” oraz „Specjalistyczna porada laktacyjna położnej” jako świadczenia gwarantowanego",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "DLG.740.31.2024.KB; 06.05.2024",
+  "dotyczy": "przygotowania rekomendacji dla zakwalifikowania świadczenia opieki zdrowotnej jako świadczenia gwarantowanego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/092/RPT/2024%2006%2012%20WS.420.6.2024%20RAPORT%20Porada%20laktacyjna_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "6662136fc67c6e01b9b5e1879f0aab8c06714469569439c9e613578cfd3f986f",
+   "rozmiar": 1134318,
+   "tekst": "teksty/aotmit/2024/092/RPT_6662136fc6.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/092_RPT_6662136f_2024_2006_2012_20WS.420.6.2024_20RAPORT_20Porada_20laktacyjna_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 55/2024 do zlecenia 92/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/092/SRP/U_148_20240617_s_55_porada_laktacyjna_lekarz_31c_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "6cec17d3b7886d9a7dd2b27e3abe33d71979eed3b32fc150eefefb892cce4f3c",
+   "rozmiar": 272387,
+   "tekst": "teksty/aotmit/2024/092/SRP_6cec17d3b7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/092_SRP_6cec17d3_U_148_20240617_s_55_porada_laktacyjna_lekarz_31c_zacz.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 56/2024 do zlecenia 92/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/092/SRP/U_149_20240617_s_56_porada_laktacyjna_polozna_31c_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "1a6729f723546039a33704cd96d4f92aaa298d9817e53c06afa3bca4147af14c",
+   "rozmiar": 273024,
+   "tekst": "teksty/aotmit/2024/092/SRP_1a6729f723.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/092_SRP_1a6729f7_U_149_20240617_s_56_porada_laktacyjna_polozna_31c_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 58/2024 do zlecenia MZ nr 92/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/092/REK/2024%2006%2018%20RP_58_2024_porada%20laktacyjna%20lekarz%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e5c149926ce038d0e030517cde7222430d405ab8986d847deff4f4770629bffa",
+   "rozmiar": 398292,
+   "tekst": "teksty/aotmit/2024/092/REK_e5c149926c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/092_REK_e5c14992_2024_2006_2018_20RP_58_2024_porada_20laktacyjna_20lekarz_20BIP.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 59/2024 do zlecenia MZ nr 92/2024.",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/092/REK/2024%2006%2018%20RP_59_2024_porada%20laktacyjna%20polozna%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "0cb5a639f11f02312ae5250cabebe85cd7c65cf6b0876f262c9c8d261f4d814b",
+   "rozmiar": 400473,
+   "tekst": "teksty/aotmit/2024/092/REK_0cb5a639f1.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/092_REK_0cb5a639_2024_2006_2018_20RP_59_2024_porada_20laktacyjna_20polozna_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-05-23 15:18:05",
+ "poprawiono": "2024-07-31 13:50:26",
+ "data_wplyniecia": "2024-05-06",
+ "nr": "92/2024",
+ "lp": 92,
+ "rok": 2024,
+ "produkt_lista": "Przygotowanie rekomendacji w sprawie zakwalifikowania świadczenia „Specjalistyczna porada laktacyjna lekarza” oraz „Specjalistyczna porada laktacyjna położnej” jako świadczenia gwarantowanego",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

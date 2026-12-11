@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8562-107-2024-zlc",
+ "pola": {
+  "produkt": "FruitiVits, proszek, saszetki 6 g",
+  "wskazanie": "uzupełnienie diety o witaminy i składniki mineralne w acydurii glutarowej typu I, acydurii izowalerianowej, acydurii metylomalonowej, acydurii propionowej, deficycie dehydrogenazy pirogronianowej, deficycie liazy adenylobursztynianowej, deficycie liazy argininobursztynianowej, deficycie syntazy karbamylofosforanu (CPS1), deficycie OTC, deficycie NAGS, cytrulinemii, deficycie LCHAD, deficycie transportera glukozy typu I, padaczce lekoopornej, zespole Leigha, homocystynurii, glikogenozie, tyrozynemii.",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45341.450.2024.2.KB; 06.06.2024",
+  "dotyczy": "zbadania zasadności wydawania zgód na refundację środka spożywczego specjalnego przeznaczenia żywieniowego"
+ },
+ "dokumenty": [
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 121/2024 do zlecenia 107/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/107/SRP/U_300_20241112_s_121_FruitiVits_import_BIP_REPOTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "df0152d207f555fbdb76039c645563e90d1451da9591c4d86b71d267b179a8c7",
+   "rozmiar": 252545,
+   "tekst": "teksty/aotmit/2024/107/SRP_df0152d207.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/107_SRP_df0152d2_U_300_20241112_s_121_FruitiVits_import_BIP_REPOTR.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/107/RPT/OT.4211.20.2024_FruitVits%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "8057f3f5b500f4cf678aa201a6b3677beb3309f71b067b00283176e6e9e95367",
+   "rozmiar": 844283,
+   "tekst": "teksty/aotmit/2024/107/RPT_8057f3f5b5.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/107_RPT_8057f3f5_OT.4211.20.2024_FruitVits_20BIP.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 126/2024 do zlecenia 107/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/107/REK/2024%2012%2004%20BP%20RP%20nr%20126_2024%20FruitiVits%20do%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "dbbe9a3704b63ec7d0382232f30fdc9b2ca7256911b9f10aa1d1b18135e74fc4",
+   "rozmiar": 369028,
+   "tekst": "teksty/aotmit/2024/107/REK_dbbe9a3704.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/107_REK_dbbe9a37_2024_2012_2004_20BP_20RP_20nr_20126_2024_20FruitiVits_20do_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-06-21 10:44:29",
+ "poprawiono": "2024-12-05 14:49:25",
+ "data_wplyniecia": "2024-06-06",
+ "nr": "107/2024",
+ "lp": 107,
+ "rok": 2024,
+ "produkt_lista": "FruitiVits, proszek, saszetki 6 g",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

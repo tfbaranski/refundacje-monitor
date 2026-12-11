@@ -1,0 +1,43 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8650-148-2024-zlc",
+ "pola": {
+  "produkt": "Przygotowanie materiałów analitycznych, dotyczących zasadności przeniesienia substancji czynnej dichlorek radu-223 z programu lekowego: B.56. LECZENIE CHORYCH NA RAKA GRUCZOŁU KROKOWEGO (ICD-10: C61) do katalogu leków refundowanych w chemioterapii oraz wydanie opinii Rady Przejrzystości w przedmiotowym zakresie",
+  "wskazanie": "LECZENIE CHORYCH NA RAKA GRUCZOŁU KROKOWEGO (ICD-10: C61)",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4504.755.2024.MK.2; 26.06.2024",
+  "dotyczy": "Przygotowania materiałów analitycznych i opinii Rady Przejrzystości"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/148/RPT/OT.422.0.30.2024%20zmiana%20kategorii%20dichlorek%20radu%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "d1bb30aab70ca84a67197d6197d18c3a87863ccbbbe545c15af697779dd09b5a",
+   "rozmiar": 573771,
+   "tekst": "teksty/aotmit/2024/148/RPT_d1bb30aab7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/148_RPT_d1bb30aa_OT.422.0.30.2024_20zmiana_20kategorii_20dichlorek_20radu_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 124/2024 do zlecenia 148/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/148/ORP/U_209_20240812_o_124_%20dichlorek%20radu-223_inna.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "dd63994fa61f5c9fdc20aabbbb4c5fd0c0f8669a3c4abea557063ffd8a2fa055",
+   "rozmiar": 252396,
+   "tekst": "teksty/aotmit/2024/148/ORP_dd63994fa6.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/148_ORP_dd63994f_U_209_20240812_o_124__20dichlorek_20radu-223_inna.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-08-23 15:57:48",
+ "poprawiono": "2024-09-26 15:06:08",
+ "data_wplyniecia": "2024-06-26",
+ "nr": "148/2024",
+ "lp": 148,
+ "rok": 2024,
+ "produkt_lista": "Przygotowanie materiałów analitycznych, dotyczących zasadności przeniesienia substancji czynnej dichlorek radu-223 z programu lekowego: B.56. LECZENIE CHORYCH NA RAKA GRUCZOŁU KROKOWEGO (ICD-10: C61) do katalogu leków refundowanych w chemioterapii oraz wydanie opinii Rady Przejrzystości w przedmiotowym zakresie",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8596-121-2024-zlc",
+ "pola": {
+  "produkt": "Milupa Basic F, proszek, 300 g",
+  "wskazanie": "deficyt CACT, deficyt VLCAD, chłonkotok (w tym stan po zabiegach kardiochirurgicznych), abetalipoproteinemia, zaburzenia gospodarki lipidowej (hipercholesterolemia i hipertriglicerydemia), deficyt lipazy lipoproteinowej",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45341.588.2024.2.KB; 18.07.2024",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację środka spożywczego specjalnego przeznaczenia żywieniowego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport OT.4211.25.2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/121/RPT/121_OT.4211.25.2024_Milupa_Basic-f_raport.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "1fb02c0bb3882daefc618dd46c4ee34e6e5fcadf8f547cdad052d6f9f5cc6e67",
+   "rozmiar": 891407,
+   "tekst": "teksty/aotmit/2024/121/RPT_1fb02c0bb3.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/121_RPT_1fb02c0b_121_OT.4211.25.2024_Milupa_Basic-f_raport.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 89/2024 do zlecenia 121/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/121/SRP/U_232_20240902_s_89_Milupa%20Basic%20F_import.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "57f21bd8300c495cb36574052b2149a37f843476f62e0a2490d28379980ec459",
+   "rozmiar": 286057,
+   "tekst": "teksty/aotmit/2024/121/SRP_57f21bd830.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/121_SRP_57f21bd8_U_232_20240902_s_89_Milupa_20Basic_20F_import.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 92/2024 do zlecenia nr 121/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/121/REK/2024%2009%2013%20BP%20Rekomendacja%20nr%2092_2024%20Milupa%20Basic%20f_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "ba9276a9832fd9c6b5a8c30d8aa07f10918a3cee2237abbd39066134ca614473",
+   "rozmiar": 361151,
+   "tekst": "teksty/aotmit/2024/121/REK_ba9276a983.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/121_REK_ba9276a9_2024_2009_2013_20BP_20Rekomendacja_20nr_2092_2024_20Milupa_20Basic_20f_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-08-01 15:35:01",
+ "poprawiono": "2024-12-05 16:50:38",
+ "data_wplyniecia": "2024-07-18",
+ "nr": "121/2024",
+ "lp": 121,
+ "rok": 2024,
+ "produkt_lista": "Milupa Basic F, proszek, 300 g",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

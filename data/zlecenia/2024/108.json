@@ -1,0 +1,125 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8567-108-2024-zlc",
+ "pola": {
+  "produkt": "Imjudo, Tremelimumabum, Koncentrat do sporządzania roztworu do infuzji, 20 mg/ml, ml, GTIN: 05000456037105 Imfinzi, Durvalumabum, Koncentrat do sporządzania roztworu do infuzji, 50 mg/ml, 10, ml, GTIN: 05000456031493",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1166.2024.19.MKO; PLR.4500.1167.2024.18.MKO; 21.06.2024",
+  "dotyczy": "Przygotowania: 1) analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, 2) stanowiska Rady Przejrzystości, 3) rekomendacji Prezesa Agencji.",
+  "termin_uwag": "26.09.2024r. BIP – 108/2024, analiza nr OT.423.1.43.2024/p> prof. dr hab. n. med. Paweł Krawczyk Eksperci podkreślają skuteczność kliniczną wnioskowanej technologii. Technologia jest też zalecana przez najnowsze wytyczne kliniczne. W opinii ekspertów technologia wnioskowana będzie zastępować terapię niwolumab + ipilimumab + chemioterapia. Uwagi nie wpływają na wnioskowanie AWA. dr n. med. Katarzyna Stencel dr hab. n. med. Damian Tworek Aleksandra Wilk Fundacja „To się leczy“ Sekcja \"Rak płuca. To się leczy” Przedstawiciel pacjentów podkreśla, że wnioskowana technologia stanowi istotny krok w kierunku indywidualizacji leczenia i jest skuteczną alternatywą do obecnie stosowanych terapii. Uwagi nie wpływają na wnioskowanie AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 108/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/108/AW/APD%20Imfinzi%20i%20Imjudo%20w%20NDRP%2025.04.2025%20zażółcone%2014.08.2024_Zredagowany.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "d387610987199d4b549bbf9f732d8f435205a258850d2668af7304e0e89e8d04",
+   "rozmiar": 2848909,
+   "tekst": "teksty/aotmit/2024/108/AW_d387610987.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/108_AW_d3876109_APD_20Imfinzi_20i_20Imjudo_20w_20NDRP_2025.04.2025_20zazocone_2014.08.2024_Zredagowany.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 108/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/108/AW/AKl%20Imfinzi%20Imjudo%20w%20NDRP%2026.04.2024%20zaczernione%2020.08.2024.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "44eb03c52d0fe5addde03263ee5de26884a38acf7f03bd66a97c0f92b8481cf1",
+   "rozmiar": 4835956,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/108_AW_44eb03c5_AKl_20Imfinzi_20Imjudo_20w_20NDRP_2026.04.2024_20zaczernione_2020.08.2024.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 108/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/108/AW/AE%20Imfinzi%20Imjudo%20NDRP%20raport%2029.04.2024%20zażółcone%2014.08.2024_Zredagowany.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b0284b9949466bc975c2ee4e90aa25b9b9cad9981a243d967f645deb5ea62e37",
+   "rozmiar": 1193214,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/108_AW_b0284b99_AE_20Imfinzi_20Imjudo_20NDRP_20raport_2029.04.2024_20zazocone_2014.08.2024_Zredagowany.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 108/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/108/AW/BIA%20Imfinzi%20Imjudo%20NDRP%20raport%2029.04.2024%20zażółcone%2014.08.2024_Zredagowany.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e518d3d23048998b5620b001ce119260e929dce86676963f572d54fa0d37c16c",
+   "rozmiar": 1344722,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/108_AW_e518d3d2_BIA_20Imfinzi_20Imjudo_20NDRP_20raport_2029.04.2024_20zazocone_2014.08.2024_Zredagowany.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 108/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/108/AWA/2024%2009%2018%20OT%20AWA%20Imfinzi+Imjudo%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "ded74fceae5cea684d572f3a852e0d651423a1247eacd2288bfbcb1287862945",
+   "rozmiar": 1005202,
+   "tekst": "teksty/aotmit/2024/108/AWA_ded74fceae.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/108_AWA_ded74fce_2024_2009_2018_20OT_20AWA_20Imfinzi_Imjudo_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 108/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/108/UW/108_UW_FORM_OT.423.1.43.2024_Imjudo%20+%20Imfinzi.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "01b0627f60fe57fae0d93c2bf4064453a729c8f07687f308ab069d7d5092fb02",
+   "rozmiar": 62528,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/108_UW_01b0627f_108_UW_FORM_OT.423.1.43.2024_Imjudo_20_20Imfinzi.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 101/2024 do zlecenia 108/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/108/SRP/U_261_20240930_s_101_Imjudo_w_ref_zacz_REOPTR%201.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "8b6475e6017a24e3ce33033689fde6811c0e986ea98f122b483a8d8ded2ca0f0",
+   "rozmiar": 408290,
+   "tekst": "teksty/aotmit/2024/108/SRP_8b6475e601.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/108_SRP_8b6475e6_U_261_20240930_s_101_Imjudo_w_ref_zacz_REOPTR_201.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 102/2024 do zlecenia 108/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/108/SRP/U_262_20240930_s_102_Imfinzi_w_ref_zacz_REOPTR%201.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "9c72d29a771a05d67564875c7446e47434c8f43380b6c340c87addb4b0022870",
+   "rozmiar": 387981,
+   "tekst": "teksty/aotmit/2024/108/SRP_9c72d29a77.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/108_SRP_9c72d29a_U_262_20240930_s_102_Imfinzi_w_ref_zacz_REOPTR_201.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 105/2024 do zlecenia MZ nr 108/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/108/REK/2024%2010%2001%20BP%20Rekomendacja%20nr%20105%202024%20Imfinzi%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "7f152b72fe449bc683c333d02850c09637e01654eb9a671d0014b8c7ce4326ea",
+   "rozmiar": 394984,
+   "tekst": "teksty/aotmit/2024/108/REK_7f152b72fe.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/108_REK_7f152b72_2024_2010_2001_20BP_20Rekomendacja_20nr_20105_202024_20Imfinzi_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 106/2024 do zlecenia MZ nr 108/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/108/REK/2024%2010%2001%20BP%20Rekomendacja%20nr%20106%202024%20Imjudo%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "12d4d92382a0c19f9099c947b5b09ec6b8a6d0e1be89b2d1d8cbe426ebf389d1",
+   "rozmiar": 394366,
+   "tekst": "teksty/aotmit/2024/108/REK_12d4d92382.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/108_REK_12d4d923_2024_2010_2001_20BP_20Rekomendacja_20nr_20106_202024_20Imjudo_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "prof. dr hab. n. med. Paweł Krawczyk",
+  "dr n. med. Katarzyna Stencel",
+  "dr hab. n. med. Damian Tworek",
+  "Aleksandra Wilk Fundacja „To się leczy“ Sekcja \"Rak płuca. To się leczy”"
+ ],
+ "awa_tytul": "Imjudo (tremelimumab) + Imfinzi (durwalumab), w ramach programu lekowego „Leczenie chorych na raka płuca (ICD-10 C34) oraz międzybłoniaka opłucnej (ICD-10 C45)”",
+ "awa_nr": "BIP – 108/2024, analiza nr OT.423.1.43.2024/p>",
+ "utworzono": "2024-07-04 06:11:24",
+ "poprawiono": "2024-11-15 14:42:55",
+ "data_wplyniecia": "2024-06-21",
+ "nr": "108/2024",
+ "lp": 108,
+ "rok": 2024,
+ "produkt_lista": "Imjudo, Tremelimumabum, Koncentrat do sporządzania roztworu do infuzji, 20 mg/ml, ml, GTIN: 05000456037105; Imfinzi, Durvalumabum, Koncentrat do sporządzania roztworu do infuzji, 50 mg/ml, 10, ml, GTIN: 05000456031493",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

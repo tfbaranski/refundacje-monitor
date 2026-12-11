@@ -1,0 +1,534 @@
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+KANUMA® (SEBELIPAZA ALFA) DO STOSOWANIA W 
+DŁUGOOKRESOWEJ ENZYMATYCZNEJ TERAPII 
+ZASTĘPCZEJ U PACJENTÓW Z NIEDOBOREM 
+LIZOSOMALNEJ KWAŚNEJ LIPAZY, W RAMACH 
+PROGRAMU LEKOWEGO 
+ 
+ 
+ANALIZA PROBLEMU DECYZYJNEGO (APD)  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Kraków, październik 2023 (uzupełnienie: maj 2024) 
+
+ 
+2 
+ 
+LISTA OSÓB ZAANGAŻOWANYCH W OPRACOWANIE ANALIZY PROBLEMU DECYZYJNEGO 
+ 
+Analizę problemu decyzyjnego 
+opracowało 
+(nazwa firmy, dane kontaktowe) 
+ 
+Centrum HTA Sp. z o.o.  
+os. Mozarta 1/29, 31 - 232 Kraków 
+e-mail: centrumhta@centrumhta.com 
+telefon: 0 607 345 792 
+Autorzy analizy problemu 
+decyzyjnego 
+Imię i nazwisko  Stanowisko Wkład pracy 
+ 
+Analiza problemu decyzyjnego 
+została wykonana na zlecenie i 
+sfinansowana przez 
+(nazwa firmy, dane kontaktowe) 
+ 
+AstraZeneca Pharma Poland  
+ul. Postępu 14  
+02-676 Warszawa  
+ 
+Konflikt interesów 
+ 
+Autorzy nie zgłosili konfliktu interesów 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+Kanuma® (sebelipaza alfa) do stosowania w długookresowej enzymatycznej terapii zastępczej u pacjentów z 
+niedoborem lizosomalnej kwaśnej lipazy w ramach programu lekowego. Analiza Problemu Decyzyjnego (APD). 
+ 
+ 
+3 
+SPIS TREŚCI 
+ 
+INDEKS AKRONIMÓW WYKORZYSTANYCH W RAMACH ANALIZY PROBLEMU DECYZYJNEGO ................................................... 4 
+ZDEFINIOWANIE NIEKTÓRYCH OKREŚLEŃ UŻYTYCH W ANALIZIE KLINICZNEJ NA PODSTAWIE ROZPORZĄDZENIA MINISTRA 
+ZDROWIA Z DNIA 24 PAŹDZIERNIKA 2023 ROKU ................................................................................................................. 6 
+STRESZCZENIE ................................................................................................................................................................... 7 
+1. CEL I METODY ANALIZY PROBLEMU DECYZYJNEGO (APD) ......................................................................................... 12 
+2. ANALIZOWANA POPULACJA – PROBLEM ZDROWOTNY W KONTEKŚCIE KLINICZNYM .................................................. 12 
+2.1. OPIS PROBLEMU ZDROWOTNEGO – DEFINICJA ................................................................................................ 14 
+2.2. ETIOLOGIA I PATOGENEZA NIEDOBORU LIZOSOMALNEJ KWAŚNEJ LIPAZY ........................................................ 15 
+2.3. OBJAWY I PRZEBIEG NIEDOBORU LIZOSOMALNEJ KWAŚNEJ LIPAZY ................................................................. 17 
+2.4. DIAGNOSTYKA NIEDOBORU LIZOSOMALNEJ KWAŚNEJ LIPAZY .......................................................................... 21 
+2.5. EPIDEMIOLOGIA I ROKOWANIE W NIEDOBORZE LIZOSOMALNEJ KWAŚNEJ LIPAZY ............................................ 25 
+2.6. JAKOŚĆ ŻYCIA I OBCIĄŻENIE CHOROBĄ ........................................................................................................... 29 
+2.7. METODY LECZENIA I MONITOROWANIA NIEDOBORU LIZOSOMALNEJ KWAŚNEJ LIPAZY ..................................... 33 
+2.8. WYTYCZNE PRAKTYKI KLINICZNEJ (ANG. PRACTICE GUIDELINES) ............................................................................ 38 
+2.9. NIEZASPOKOJONE POTRZEBY PACJENTÓW Z NIEDOBOREM LIZOSOMALNEJ KWAŚNEJ LIPAZY ........................... 42 
+3. INTERWENCJA WNIOSKOWANA ................................................................................................................................ 44 
+4. KOMPARATORY – INTERWENCJE ALTERNATYWNE STOSOWANE W ANALIZOWANYM WSKAZANIU .............................. 53 
+4.1. WYBÓR KOMPARATORÓW (INTERWENCJI ALTERNATYWNYCH STOSOWANYCH W ANALIZOWANYM WSKAZANIU) 53 
+5. WYNIKI ZDROWOTNE (OCENIANE PUNKTY KOŃCOWE) ............................................................................................. 56 
+6. ANALIZA REKOMENDACJI FINANSOWYCH DLA TECHNOLOGII MEDYCZNYCH STOSOWANYCH W LECZENIU CHOROBY 
+FABRY’EGO ....................................................................................................................................................................... 57 
+6.1. OCENIANA INTERWENCJA WNIOSKOWANA ORAZ KOMPARATORY W ŚWIETLE STANOWISK RADY KONSULTACYJNEJ, 
+RADY PRZEJRZYSTOŚCI PRZY AGENCJI OCENY TECHNOLOGII MEDYCZNYCH I TARYFIKACJI I/LUB REKOMENDACJI PREZESA 
+AGENCJI OCENY TECHNOLOGII MEDYCZNYCH I TARYFIKACJI ......................................................................................... 57 
+6.2. OCENIANA INTERWENCJA WNIOSKOWANA ORAZ KOMPARATORY W ŚWIETLE REKOMENDACJI ŚWIATOWYCH 
+AGENCJI OCENY TECHNOLOGII MEDYCZNYCH ............................................................................................................... 58 
+7. BIBLIOGRAFIA ......................................................................................................................................................... 63 
+8. SPIS TABEL .............................................................................................................................................................. 68 
+9. SPIS WYKRESÓW ..................................................................................................................................................... 68 
+10. SPIS RYCIN .............................................................................................................................................................. 68 
+11. ANEKS ..................................................................................................................................................................... 69 
+11.1. RÓŻNICOWANIE NIEDOBORU LIZOSOMALNEJ KWAŚNEJ LIPAZY ....................................................................... 69 
+11.2. CHARAKTERYSTYKA PRODUKTU LECZNICZEGO KANUMA® ................................................................................ 69 
+11.3. ANKIETA ZGODNOŚCI Z WYTYCZNYMI AOTMIT ................................................................................................ 73 
+ 
+ 
+Kanuma® (sebelipaza alfa 2 mg/ml) do stosowania w długookresowej enzymatycznej terapii zastępczej u pacjentów 
+z niedoborem lizosomalnej kwaśnej lipazy w ramach programu lekowego. Analiza Problemu Decyzyjnego (APD). 
+ 
+ 
+4 
+INDEKS AKRONIMÓW WYKORZYSTANYCH W RAMACH ANALIZY PROBLEMU DECYZYJNEGO 
+Akronim Rozwinięcie skrótu, interpretacja (pełna nazwa) 
+ADA ang. Anti-Drug Antibodies; Przeciwciała przeciwko lekowi 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+ALT Aminotransferaza alaninowa 
+APD Analiza Problemu Decyzyjnego 
+AST Aminotransferaza asparaginowa 
+ApoB ang. Apolipotrotein B; Apolipoproteina B 
+AWMSG ang. All Wales Medicines Strategy Group; Walijska Agencja Oceny Technologii Medycznych 
+BMI ang. Body Mass Index; Wskaźnik masy ciała 
+BMT ang. Bone Marrow Transplant; Przeszczep szpiku kostnego 
+BSC ang. Best Supportive Care; Najlepsza terapia wspomagająca 
+CADTH ang. Canadian Agency for Drugs and Technologies in Health; Kanadyjska Agencja Oceny Technologii Medycznych 
+CESD ang. Cholesteryl Ester Storage Disease; Choroba spichrzania estrów cholesterolu 
+CHMP ang. Committee for Medicinal Products for Human Use; Komitet ds. Produktów Leczniczych Stosowanych u Ludzi 
+ChPL Charakterystyka Produktu Leczniczego 
+CLDQ ang. Chronic Liver Disease Questionnaire; Kwestionariusz przewlekłej choroby wątroby 
+DBS ang. Dried Blood Spot Testing; Badanie suchej plamki krwi 
+EBM ang. Evidence Based Medicine; Medycyna oparta na dowodach naukowych 
+EMA ang. European Medicines Agency; Europejska Agencja do spraw Leków 
+EPAR ang. European Public Assessment Reports; Europejskie Publiczne Sprawozdanie Oceniające 
+ERT ang. Enzyme Replacement Therapy; Enzymatyczna terapia zastępcza 
+FACIT-F ang. The Functional Assessment of Chronic Illness Therapy–Fatigue; Ocena funkcjonalna terapii chorób przewlekłych – zmęczenie 
+FCH ang. Fibrosing Cholestatic Hepatitis; Włóknieniowe cholestatyczne zapalenie wątroby 
+FDA ang. Food and Drug Administration; Amerykańska Agencja ds. Żywności i Leków 
+G-Ba niem. Gemeinsamer Bundesausschuss;  Niemiecka Agencja Oceny Technologii Medycznych 
+GGN Górna granica normy 
+GGTP ang. Gamma-glutamyl Transpeptidase; Gamma-glutamylotranspeptydaza 
+HAS fr. Haute Autorité de Santé; Francuska Agencja Oceny Technologii Medycznych 
+HCRU ang. Healthcare Resource Utilization; Wykorzystanie zasobów opieki zdrowotnej 
+HeFH ang. Heterozygous Familial Hypercholesterolemia; Heterozygotyczna hipercholesterolemia rodzinna 
+HDL ang. High Density Lipoprotein; Lipoproteiny wysokiej gęstości 
+Kanuma® (sebelipaza alfa 2 mg/ml) do stosowania w długookresowej enzymatycznej terapii zastępczej u pacjentów 
+z niedoborem lizosomalnej kwaśnej lipazy w ramach programu lekowego. Analiza Problemu Decyzyjnego (APD). 
+ 
+ 
+5 
+Akronim Rozwinięcie skrótu, interpretacja (pełna nazwa) 
+HFA ang. Height for age; Wskaźnik wzrostu w stosunku do wieku 
+HMG-CoA ang. Hydroxymethylglutaryl-coenzyme A; 3-hydroksy-3-metyloglutarylokoenzym A 
+HSCT ang. Hematopoietic Stem Cell Transplantation; Przeszczepienie krwiotwórczych komórek macierzystych 
+HRQoL ang. Health Related Quality of Life; Jakość życia związana ze zdrowiem 
+HTA ang. Health Technology Assessment; Ocena Technologii Medycznych 
+ICD-10 
+ang. International Statistical Classification of Diseases and Health Related Problems 10th 
+Revision; 
+Międzynarodowa Statystyczna Klasyfikacja Chorób i Problemów Zdrowotnych, wersja 
+10. 
+Interwencja wnioskowana Substancja czynna/produkt leczniczy, który jest analizowany w ramach przeprowadzanej oceny 
+LAL ang. Lysosomal Acid Lipase; Lizosomalna kwaśna lipaza 
+LAL-D ang. Lysosomal Acid Lipase Deficiency; Niedobór kwaśnej lipazy lizosomalnej 
+LDL ang. Low Density Lipoprotein; Frakcja lipoprotein niskiej gęstości 
+LSDP ang. Life Saving Drugs Program; Program Leków Ratujących Życie 
+MUACFA ang. Mid upper arm circumference for age; Średni obwód ramienia w stosunku do wieku 
+NAFLD ang. Non-alcoholic Fatty Liver Disease; Niealkoholowa choroba stłuszczeniowa watroby 
+NASH ang. Non-alcoholic Steatohepatitis; Niealkoholowe stłuszczenie wątroby 
+NCPE ang. National Centre for Pharmacoeconomics; Irlandzka Agencja Oceny Technologii Medycznych 
+NFZ Narodowy Fundusz Zdrowia 
+PAS ang. Periodic Acid Schiff; Kwas nadjodowy - Schiffa 
+PBAC ang. Pharmaceutical Benefits Advisory Committee; Australijski Komitet Doradztwa Korzyści Farmaceutycznych  
+PedsQl ang. Pediatric Quality of Life Inventory; Pediatryczny Kwestionariusz Jakości Życia 
+PICO ang. population, intervention, comparison, outcome; Populacja, interwencja, komparator, wynik zdrowotny 
+RCT ang. Randomised Clinical Trial; Randomizowane badania kliniczne 
+RhLAL ang. Recombinant Human Lysosomal Acid Lipase; Rekombinowana ludzka lizosomalna kwaśna lipaza 
+SBU ang. Swedish Council on Technology Assessment in Health Care; Szwedzka Rada do spraw Oceny Technologii Medycznych  
+SMC ang. Scottish Medicines Consortium; Szkocka Agencja Oceny Technologii Medycznych 
+SREBP-2 ang. Sterol Regulatory Element Binding Proteins; Białko wiążące elementy regulatorowe steroli 
+VLDL-C ang. Very-Low-Density Lipoprotein Cholesterol; Cholesterol frakcji lipoprotein bardzo niskiej gęstości  
+WFA ang. Weight for age; Wskaźnik masy ciała w stosunku do wieku 
+WD ang. Wolman Disease; 
+Kanuma® (sebelipaza alfa 2 mg/ml) do stosowania w długookresowej enzymatycznej terapii zastępczej u pacjentów 
+z niedoborem lizosomalnej kwaśnej lipazy w ramach programu lekowego. Analiza Problemu Decyzyjnego (APD). 
+ 
+ 
+6 
+Akronim Rozwinięcie skrótu, interpretacja (pełna nazwa) 
+Choroba Wolmana 
+WFH ang. Weight For Height; Stosunek masy ciała do wzrostu 
+WHO ang. World Health Organization;  Światowa Organizacja Zdrowia  
+ 
+ 
+ZDEFINIOWANIE NIEKTÓRYCH OKREŚLEŃ UŻYTYCH W ANALIZIE KLINICZNEJ NA 
+PODSTAWIE ROZPORZĄDZENIA MINISTRA ZDROWIA Z DNIA 24 PAŹDZIERNIKA 2023 
+ROKU 
+Pojęcie Definicja na podstawie Rozporządzenia Ministra Zdrowia z dnia 24 października 2023 roku [1] 
+Porównanie 
+Przedstawienie badań, których przedmiotem jest wykazanie lub opis różnic pomiędzy technologią 
+wnioskowaną a technologią opcjonalną, a w przypadku braku takich badań – przedstawienie 
+odrębnych badań odnoszących się do technologii wnioskowanej oraz technologii opcjonalnej lub 
+naturalnego przebiegu choroby. 
+Refundowana 
+technologia 
+opcjonalna 
+Technologia opcjonalna finansowana ze środków publicznych na terytorium Rzeczypospolitej 
+Polskiej, zgodnie ze stanem faktycznym w dniu złożenia wniosku. 
+Technologia 
+Technologia medyczna w rozumieniu art. 5 pkt. 42a ustawy z dnia 27 sierpnia 2004 roku  
+o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2022 r. poz. 
+2561, z późn. zm.2) lub środek spożywczy specjalnego przeznaczenia żywieniowego lub wyrób 
+medyczny w rozumieniu art. 2 pkt. 21 28 ustawy lub wyrób medyczny w rozumieniu art. 2 pkt 
+28 ustawy. 
+Technologia 
+opcjonalna 
+Procedura medyczna w rozumieniu art. 5 pkt. 42 ustawy z dnia 27 sierpnia 2004 roku  
+o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych możliwą do 
+zastosowania w danym stanie klinicznym, we wnioskowanym wskazaniu, dostępną na terytorium 
+Rzeczypospolitej Polskiej, zgodnie ze stanem faktycznym w dniu złożenia wniosku. 
+Kanuma® (sebelipaza alfa 2 mg/ml) do stosowania w długookresowej enzymatycznej terapii zastępczej u pacjentów 
+z niedoborem lizosomalnej kwaśnej lipazy w ramach programu lekowego. Analiza Problemu Decyzyjnego (APD). 
+ 
+ 
+7 
+STRESZCZENIE 
+ 
+Cel analizy 
+Celem niniejszej analizy jest opis zagadnień kontekstu klinicznego zgodnie ze schematem PICO (ang. population, intervention, 
+comparison, outcome; populacja, interwencja, komparator, wynik zdrowotny) w odniesieniu do leku zawierającego sebelipazę 
+alfa (produkt leczniczy Kanuma®, 2 mg/ml, koncentrat do sporządzania roztworu do infuzji) stosowanego w długookresowej 
+enzymatycznej terapii zastępczej u pacjentów w każdym wieku z niedoborem lizosomalnej kwaśnej lipazy. 
+ 
+Schemat PICO 
+Określony w ramach niniejszej analizy problemu decyzyjnego schemat PICO obejmuje: 
+(P) populację docelową (populację pacjentów w stanie klinicznym wskazanym we wniosku), którą stanowią pacjenci w każdym 
+wieku, z niedoborem lizosomalnej kwaśnej lipazy (tj. z wczesną lub późną postacią choroby); 
+(I) interwencję wnioskowaną, którą stanowi podanie sebelipazy alfa (produkt leczniczy Kanuma®, koncentrat do sporządzania 
+roztworu do infuzji), w dawkowaniu zgodnym z Charakterystyką Produktu Leczniczego (ChPL) Kanuma® [5]; 
+(C) komparatory (interwencje alternatywne stosowane w analizowanym wskazaniu), które obejmują podawanie najlepszej 
+terapii wspomagającej (ang. Best Supportive Care, BSC); 
+(O) wyniki zdrowotne (punkty końcowe istotne klinicznie) z zakresu:  
+• w zakresie skuteczności klinicznej: 
+o ocena przeżycia całkowitego;  
+o zmiana poziomu aminotransferazy alaninowej, aminotransferazy asparaginowej, gamma-glutamylotranspeptydazy, 
+fosfatazy alkalicznej, bilirubiny całkowitej i albumin; 
+o zmiana stężenia lipidów: cholesterolu całkowitego, cholesterolu frakcji lipoprotein niskiej i wysokiej gęstości, 
+triglicerydów; 
+o ocena rozmiaru wątroby i śledziony; 
+o zmiana w obrazie histopatologicznym wątroby, zwłaszcza w zakresie stłuszczenia i zwłóknienia wątroby; 
+o zmiana parametrów antropometrycznych związanych z wzrostem, masą ciała i obwodem ramienia; 
+o ocena stanu odżywienia, w tym np. odsetek chorych z zahamowaniem rozwoju, wyniszczeniem organizmu lub 
+niedowagą; 
+o zmiana stężenia ferrytyny i parametrów hematologicznych; 
+o odsetek chorych, u których stwierdzono występowanie przeciwciał przeciwko lekowi;  
+o ocena konieczności wykonania transfuzji; 
+• zmiana jakości życia związanej ze zdrowiem;  
+• w zakresie bezpieczeństwa - ryzyko: 
+o rezygnacji z udziału w badaniu z powodu wystąpienia działań/zdarzeń niepożądanych;  
+o przerwania terapii z powodu zdarzeń/działań niepożądanych; 
+o wystąpienia zdarzeń niepożądanych: ogółem, ciężkich (ang. serious), poważnych (ang. severe), w tym związanych z 
+zastosowanym leczeniem;  
+o wystąpienia poszczególnych działań/zdarzeń niepożądanych (w tym tworzenie się przeciwciał przeciwlekowych); 
+o wystąpienie reakcji związanych z infuzją; 
+o wystąpienia zgonu. 
+ 
+Wnioski dotyczące aspektów kliniczno-epidemiologicznych analizy problemu decyzyjnego 
+Problem zdrowotny 
+Niedobór kwaśnej lipazy lizosomalnej (ang. Lysosomal Acid Lipase Deficiency, LAL-D) jest autosomalnym recesywnym 
+zaburzeniem metabolizmu lipidów, objawiającym się w każdym wieku i charakteryzującym się ciągłą akumulacją lizosomalnych 
+estrów cholesterolu i triglicerydów w wyniku braku lub niewystarczającej aktywności enzymu kwaśnej lipazy lizosomalnej. 
+Nagromadzenie lizosomalnych substratów lipidowych powoduje zmniejszenie wolnego cholesterolu w cytoplazmie oraz indukcję 
+Kanuma® (sebelipaza alfa 2 mg/ml) do stosowania w długookresowej enzymatycznej terapii zastępczej u pacjentów 
+z niedoborem lizosomalnej kwaśnej lipazy w ramach programu lekowego. Analiza Problemu Decyzyjnego (APD). 
+ 
+ 
+8 
+syntezy i lipogenezy cholesterolu, co wiąże się z poważnymi i zagrażającymi życiu powikłaniami wieloukładowymi, powodującymi 
+znaczną chorobowość i skrócenie przeżycia. U niemowląt objawia się w postaci wymiotów, wzdęć brzucha, biegunki tłuszczowej, 
+znacznego powiększenia wątroby i śledziony czy zahamowania przyrostu masy ciała, związanymi z szybko postępującym 
+pogorszeniem stanu zdrowia i przedwczesną śmiercią w ciągu 12. miesięcy życia. U starszych dzieci i dorosłych charakteryzuje się 
+dyslipidemią i przyspieszoną miażdżycą, przewlekłym uszkodzeniem wątroby prowadzącym do zwłóknienia, marskości i 
+niewydolności w wyniku postępującej akumulacji estrów cholesterolu i triglicerydów w lizosomach [7]. 
+ 
+Wczesna, szybko postępująca, najcięższa postać obserwowana u niemowląt (zwana chorobą Wolmana) jest związana z całkowitym 
+brakiem lub niewystarczającą aktywnością lizosomalnej kwaśnej lipazy (<1% normy), podczas gdy postać o późnym początku 
+występująca u dzieci i dorosłych (zwana chorobą spichrzania estrów cholesterolu) jest związana ze zmniejszoną aktywnością 
+enzymu (1–10% normy) [7]. 
+ 
+Epidemiologia i obciążenie chorobą 
+Dane odnoszące się do częstości występowania niedoboru lizosomalnej kwaśnej lipazy są ograniczone, jednak uważa się, że waha 
+się od 1:40 000 w populacji niemieckiej do 1:9 090 909 urodzeń w populacji brazylijskiej [7]. Według danych przedstawionych 
+przez Europejską Agencję Leków (ang. European Medicines Agency, EMA) w 2015 roku, częstość występowania wynosiła 0,2 na 
+10 000 osób, co oznacza, że ogółem w krajach Unii Europejskiej choroba występuje u nie więcej niż 10 000 osób [22]. W przypadku 
+niemowląt z LAL-D częstość występowania szacuje się na 1 na 704 000 urodzeń [19]. Biorąc pod uwagę, że nieleczone niemowlęta 
+nie przeżywają dłużej niż 12. miesięcy, przyjmuje się, że częstość występowania wśród pacjentów z objawami w wieku 0–1 lat 
+wynosi 1 na 704 000, czyli 1,42 na milion. Opierając się na założeniu, że 50–70% dzieci i dorosłych chorych na niedobór 
+lizosomalnej kwaśnej lipazy ma mutację E8SJM oszacowano, że częstość występowania choroby może wynosić od 1:40 000 do 
+1:300 000, w zależności od pochodzenia etnicznego i położenia geograficznego [11], [16], [17]. W populacji pochodzenia 
+europejskiego za najbardziej wiarygodną częstość występowania urodzeń osób z niedoborem lizosomalnej kwaśnej lipazy uważa 
+się przedział: 3,45–5,97 przypadków na milion urodzeń [93]. Częstość występowania klinicznego niedoboru lizosomalnej kwaśnej 
+lipazy może być niższa niż szacowana częstość genetyczna, ponieważ duży odsetek pacjentów z niedoborem lizosomalnej kwaśnej 
+lipazy (do 18,4% w jednym badaniu) może pozostać niezdiagnozowanych [7]. 
+ 
+W Pracowni Metabolicznej Zakładu Genetyki Instytutu Psychiatrii i Neurologii w Warszawie, w latach 1999-2012 deficyt 
+lizosomalnej kwaśnej lipazy stwierdzono u 10 osób z późnym początkiem choroby oraz 2 chorych z chorobą o wczesnym początku 
+[20], [24]. W publikacji Jurecka i wsp. 2013 wykazano, że do 2013 roku w Polsce zdiagnozowano 19 chorych z chorobą spichrzania 
+estrów cholesterolu [20]. Dane te potwierdziło obserwacyjne i jednoośrodkowe badanie Lipiński i wsp. z 2018 roku, obejmujące 
+19 pacjentów cierpiących na niedobór lizosomalnej kwaśnej lipazy o późnym początku [85]. Z kolei eksperci kliniczni, których 
+poproszono o oszacowanie liczebności populacji wnioskowanej w Polsce, ocenili ją na około 15-25 osób z pojedynczymi nowymi 
+przypadkami pojawiającymi się w ciągu roku [52]. 
+ 
+Oszacowane współczynniki częstości występowania pozwalają na zaklasyfikowanie niedoboru lizosomalnej kwaśnej lipazy do 
+chorób rzadkich, zgodnie z definicją Komisji Europejskiej, według której choroby rzadkie charakteryzują się 
+rozpowszechnieniem mniejszym niż 5 na 10 000 osób [86], a nawet ultrarzadkich tj. występujących z częstością 
+≤1 na 50 000 osób, zgodnie z definicją przedstawioną przez Parlament Europejski. Zgodnie z Uchwałą Rady Ministrów 
+z dnia 24 sierpnia 2021 roku, w sprawie przyjęcia dokumentu „Plan dla Chorób Rzadkich”, pacjenci cierpiący na rzadkie stany 
+chorobowe powinni być uprawnieni do takiej samej jakości i dostępności do leczenia jak inni pacjenci. Choroby 
+rzadkie stanowią poważny problem zdrowotny dla społeczeństwa i mają priorytetowe znaczenie w programach 
+Unii Europejskiej dotyczących zdrowia i badań naukowych [87].  
+ 
+Metody leczenia 
+Zasadniczym celem leczenia niedoboru lizosomalnej kwaśnej lipazy jest wpływ na podstawową przyczynę choroby poprzez 
+przywrócenie wystarczającej aktywności enzymatycznej dla fizjologicznego metabolizmu lipidów. Obecnie nie są refundowane ze 
+Kanuma® (sebelipaza alfa 2 mg/ml) do stosowania w długookresowej enzymatycznej terapii zastępczej u pacjentów 
+z niedoborem lizosomalnej kwaśnej lipazy w ramach programu lekowego. Analiza Problemu Decyzyjnego (APD). 
+ 
+ 
+9 
+środków publicznych w Polsce żadne metody leczenia specyficzne dla pacjentów z niedoborem lizosomalnej kwaśnej lipazy. Aby 
+zmniejszyć obciążenie objawami i powikłaniami, postępowanie terapeutyczne we wczesnej postaci niedoboru lizosomalnej kwaśnej 
+lipazy obejmowało dotychczas jedynie leczenie paliatywne, takie jak transfuzje krwi czy próby przeszczepu szpiku, a leczenie 
+późnej postaci choroby skupiało się na obniżeniu stężenia cholesterolu i lipidów we krwi przez zahamowanie syntezy endogennego 
+cholesterolu za pomocą inhibitorów reduktazy 3-hydroksy-3-metyloglutarylokoenzymu A (ang. Hydroxymethylglutaryl-coenzyme 
+A, HMG-CoA). Aktualna praktyka kliniczna obejmuje terapie wspomagające (ang. Best Supportive Care, BSC), które nie leczą 
+choroby podstawowej i chociaż opisano pewną tymczasową stabilizację stanu klinicznego, nie wpływają w istotny sposób na 
+ostateczny wynik leczenia i nie pozwalają uniknąć progresji choroby. W skład najlepszego leczenia wspomagającego wchodzi 
+stosowanie niskotłuszczowej diety, leków obniżających stężenie cholesterolu i lipidów w krwi (w tym statyny i cholestyramina), 
+przeszczep krwiotwórczych komórek macierzystych (ang. Hematopoietic Stem Cell Transplantation, HSCT), antybiotyki, beta-
+blokery, terapia sterydowa czy wykonanie przeszczepu wątroby, w sytuacji znacznego pogorszenia czynności wątroby. Należy 
+zaznaczyć, że przeszczep szpiku czy wątroby to zabiegi bardzo inwazyjne i obarczone wysokim ryzykiem powikłań, a ponadto nie 
+jest w stanie zapobiec nawrotom chorób wątroby i powikłaniom sercowo-naczyniowym [52], [63]. Wytyczne wydane przez 
+australijski rząd w 2023 roku zalecają sebelipazę alfa (produkt leczniczy Kanuma®) do leczenia pacjentów w wieku 
+poniżej 12. miesięcy, z niedoborem lizosomalnej kwaśnej lipazy o wczesnym początku z potwierdzonym brakiem 
+lub poważnym niedoborem enzymu lizosomalnej kwaśnej lipazy oraz ze stwierdzoną mutacją w genie LIPA [54]. 
+Podobnie wytyczne włoskie [63] wskazują na przełom w leczeniu CESD dzięki wprowadzeniu sebelipazy alfa która, 
+jak udowodniono, powoduje znaczne zmniejszenie zawartości tłuszczu w wątrobie, przy jednoczesnym obniżeniu poziomu 
+enzymów wątrobowych w surowicy i poziomu lipidów u pacjentów z CESD. Chociaż obecnie głównym celem leczenia pacjentów 
+z chorobą Wolmana jest poprawa parametrów przeżycia i wzrostu, sebelipaza alfa jest długoterminową opcją terapeutyczną u 
+pacjentów z LAL-D we wszystkich grupach wiekowych. 
+ 
+Zgodnie z Obwieszczeniem Ministra zdrowia z dnia 18 marca 2024 r. w sprawie wykazu refundowanych leków, środków 
+spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych na dzień 1 kwietnia 2024 r. [4], aktualnie brak 
+jest substancji czynnych finansowanych bezpośrednio we wnioskowanym wskazaniu ze środków publicznych w Polsce.  
+ 
+Niedobór lizosomalnej kwaśnej lipazy jest niezwykle progresywną chorobą, w której niewystarczająca aktywność enzymu 
+lizosomalnej kwaśnej lipazy skutkuje zaburzeniem wewnątrzkomórkowej hydrolizy estrów cholesterolu i triglicerydów i co za tym 
+idzie - zakłóceniem komórkowej homeostazy. To z kolei może doprowadzić do zagrażających życiu powikłań. Obecnie nie jest 
+refundowana w Polsce żadna enzymatyczna terapia zastępcza w celu przyczynowego leczenia pacjentów z niedoborem 
+lizosomalnej kwaśnej lipazy. Co istotne, w przypadku innych dziedzicznych chorób spichrzeniowych, tj. w chorobie Fabry’ego czy 
+w chorobie Gauchera typu I, taka terapia jest refundowana. W związku z tym istnieje pilna i niezaspokojona potrzeba 
+umożliwienia pacjentom z niedoborem lizosomalnej kwaśnej lipazy dostępu do skutecznej terapii przyczynowej, 
+która przywróci prawidłowy rozwój fizyczny, poprawi funkcjonowanie wątroby i wpłynie na podwyższenie jakości 
+życia chorych. 
+ 
+Interwencja wnioskowana 
+Wnioskowaną interwencję stanowi podawanie produktu leczniczego Kanuma® (sebelipaza alfa, 2 mg/ml, koncentrat do 
+sporządzania roztworu do infuzji). Substancja czynna, sebelipaza alfa, jest rekombinowaną ludzką lizosomalną kwaśną lipazą (ang. 
+Recombinant Human Lysosomal Acid Lipase, rhLAL), która wiąże się z receptorami na powierzchni komórek za pośrednictwem 
+glikanów obecnych na powierzchni białka, przemieszcza się do wnętrza lizosomów a następnie katalizuje zachodzącą w lizosomach 
+hydrolizę estrów cholesterolu i triglicerydów do wolnego cholesterolu, glicerolu i wolnych kwasów tłuszczowych. Uzupełnienie 
+niedoboru enzymu lizosomalnej kwaśnej lipazy prowadzi do zmniejszenia zawartości tłuszczu w wątrobie i obniżenia aktywności 
+aminotransferaz oraz umożliwia bardziej wydajny metabolizm estrów cholesterolu i triglicerydów w lizosomach, prowadząc do 
+zmniejszenia stężenia cholesterolu LDL, cholesterolu nie-HDL i triglicerydów, a zwiększenia stężenia cholesterolu HDL. W wyniku 
+zmniejszenia zawartości substratów w jelitach dochodzi do wyrównania zaburzeń odnośnie wzrostu pacjentów [5]. 
+ 
+Kanuma® (sebelipaza alfa 2 mg/ml) do stosowania w długookresowej enzymatycznej terapii zastępczej u pacjentów 
+z niedoborem lizosomalnej kwaśnej lipazy w ramach programu lekowego. Analiza Problemu Decyzyjnego (APD). 
+ 
+ 
+10 
+ 
+Efektywność sebelipazy alfa w leczeniu niedoboru lizosomalnej kwaśnej lipazy 
+Produkt leczniczy Kanuma® (sebelipaza alfa) jest pierwszą i aktualnie jedyną ukierunkowaną i zatwierdzoną 
+rekombinowaną ludzką lipazą kwasu lizosomalnego wskazaną do leczenia niemowląt, dzieci i dorosłych, u których 
+zdiagnozowano niedobór lizosomalnej kwaśnej lipazy. Jest zalecana jako terapia pierwszego rzutu w leczeniu LAL-D o 
+początku w wieku niemowlęcym oraz u pacjentów z LAL-D o późnym początku, u których występuje co najmniej jeden z poniższych 
+objawów: brak prawidłowego rozwoju, uszkodzenie wątroby, niewydolność wątroby lub podwyższony poziom cholesterolu. 
+Sebelipaza alfa stanowi enzymatyczną terapię zastępczą, działając przyczynowo na poprawę metabolizmu estrów cholesterolu i 
+triglicerydów poprzez uzupełnienie brakującego enzymu. 
+ 
+Skuteczność i bezpieczeństwo stosowania sebelipazy alfa w szerokiej populacji niemowląt, dzieci i dorosłych oceniano w kilku 
+badaniach klinicznych. W randomizowanym, podwójnie zaślepionym badaniu III fazy o akronimie ARISE porównywano 
+zastosowanie sebelipazy alfa z placebo u dzieci i dorosłych z niedoborem lizosomalnej kwaśnej lipazy. Natomiast w populacji 
+niemowląt (pacjentów z początkiem choroby w wieku niemowlęcym, tzn. chorobą Wolmana) ze względów etycznych nie 
+przeprowadzono badań randomizowanych kontrolowanych placebo. Podejście to zostało uznane za odpowiednie przez EMA, gdyż 
+w populacji niemowląt z szybko postępującą postacią choroby brak jest obecnie skutecznej metody leczenia a chorzy umierają 
+zwykle w ciągu kilku pierwszych miesięcy życia. W związku z powyższym, w grupie niemowląt przeprowadzono zestawienie 
+wyników z badań jednoramiennych dla sebelipazy alfa względem historycznej grupy kontrolnej z naturalnym przebiegiem choroby 
+[23]. 
+ 
+Przeprowadzone badania kliniczne dostarczają dowodów na skuteczność i bezpieczeństwo stosowania interwencji wnioskowanej 
+w ramach enzymatycznej terapii zastępczej (ang. Enzyme Replacement Therapy, ERT) u niemowląt, dzieci i dorosłych, u których 
+zdiagnozowano niedobór lizosomalnej kwaśnej lipazy. Na podstawie badania VITAL u niemowląt leczonych sebelipazą alfa  
+wykazano zwiększone prawdopodobieństwo przeżycia do wieku 12. (67%) i 48. miesięcy (56%) w porównaniu z kohortą 
+niemowląt z LAL-D z naturalnym przebiegiem choroby, w której żaden z pacjentów (0%) nie dożył 12. miesiąca życia. Wyniki 
+badania LAL-CL08 wykazały, że oszacowanie Kaplana-Meiera dotyczące przeżycia do 12. miesiąca życia wyniosło 90%, a do 36. 
+miesięcy życia - 80%. W połączonej populacji szacunki dotyczące przeżycia do 12. miesiąca życia wyniosły 79%, a do 5 lat - 
+68%.   U dzieci i dorosłych leczonych sebelipazą alfa, niezależnie od dawki, w ramach badań klinicznych zaobserwowano znacznie 
+większy spadek zawartości tłuszczu w wątrobie i redukcję objętości wątroby w porównaniu z pacjentami otrzymującymi placebo, 
+a długotrwałe leczenie wykazało potencjał do zatrzymania lub odwrócenia zwłóknienia wątroby u 62,5% pacjentów, co oceniono 
+na podstawie biopsji. U wszystkich pacjentów leczenie spowodowało utrzymującą się poprawę i normalizację aktywności 
+aminotransferaz oraz poprawę profilu lipidowego w surowicy. Wykazano także, że poprawa była długoterminowa i utrzymywała 
+się do 5 lat. Leczenie powodowało także poprawę jakości życia u dzieci i niemowląt, jednak dorośli z niedoborem lizosomalnej 
+kwaśnej lipazy zgłaszali podobną jakość życia w porównaniu z populacją ogólną, co podkreśla potrzebę stosowania bardziej 
+specyficznych skal, zwalidowanych w grupie chorych   z niedoborem lizosomalnej kwaśnej lipazy [5]. 
+ 
+Sebelipaza alfa była ogólnie dobrze tolerowana przez pacjentów, a większość zdarzeń niepożądanych miała nasilenie od łagodnego 
+do umiarkowanego i została oceniona przez badaczy jako niezwiązane ze stosowaniem ocenianego leczenia. Najcięższe działania 
+niepożądane, występujące u 4% pacjentów, stanowiły podmiotowe i przedmiotowe objawy reakcji anafilaktycznej [5]. 
+ 
+Tym samym, sebelipaza alfa wydaje się być złotym standardem terapeutycznym w leczeniu przyczynowym 
+niedoboru lizosomalnej kwaśnej lipazy u pacjentów w każdym wieku. 
+ 
+Komparatory dla sebelipazy alfa 
+Podstawowym celem leczenia niedoboru lizosomalnej kwaśnej lipazy jest przywrócenie wystarczającej aktywności enzymatycznej, 
+niezbędnej dla fizjologicznego metabolizmu lipidów. Terapie wspomagające, w tym leki obniżające poziom lipidów, przeszczep 
+hematopoetycznych komórek macierzystych, przeszczep wątroby, wsparcie żywieniowe i suplementacja witamin, nie eliminują 
+Kanuma® (sebelipaza alfa 2 mg/ml) do stosowania w długookresowej enzymatycznej terapii zastępczej u pacjentów 
+z niedoborem lizosomalnej kwaśnej lipazy w ramach programu lekowego. Analiza Problemu Decyzyjnego (APD). 
+ 
+ 
+11 
+niedoboru enzymu i nie są w stanie znacząco zmienić wyników leczenia pacjentów. Z uwagi na fakt, że w analizowanej populacji 
+chorych nie istnieje inna zarejestrowana terapia w leczeniu niedoboru lizosomalnej kwaśnej lipazy uznano, że w rozpatrywanej 
+populacji, składającej się z niemowląt, dzieci i dorosłych najbardziej odpowiednim komparatorem dla sebelipazy alfa będzie 
+najlepsza terapia wspomagająca (ang. Best Supportive Care, BSC). 
+ 
+Rekomendacje finansowe Agencji HTA w Polsce i na świecie dla sebelipazy alfa  
+Jak dotychczas interwencja wnioskowana w leczeniu niedoboru lizosomalnej kwaśnej lipazy była oceniana przez Agencję Oceny 
+Technologii Medycznych i Taryfikacji jednokrotnie w 2021 roku. Zarówno opinia Rady Przejrzystości, jak i Prezesa Agencji Oceny 
+Technologii Medycznych i Taryfikacji była negatywna i nie rekomendowała objęcia refundacją produktu leczniczego Kanuma® 
+(sebelipaza alfa). 
+ 
+Odnaleziono pozytywne rekomendacje wydane przez: Canadian Agency for Drugs and Technologies in Health 
+(CADTH) w 2018 roku [77] i 2020 roku [94], Haute Autorité de Santé (HAS) w 2017 roku [81] i Gemeinsamer 
+Bundesausschuss (G-BA) w 2018/2021 roku [82]. Pozytywne opinie CADTH były wydawane dla interwencji wnioskowanej 
+stosowanej w długoterminowej enzymatycznej terapii zastępczej u chorych z początkiem choroby przed 6. miesiącem życia, 
+natomiast opinie HAS i G-BA dotyczyły pacjentów w każdym wieku, u których wystąpił niedobór lizosomalnej kwaśnej lipazy, 
+zwracając głównie uwagę na brak alternatywnych metod leczenia i niezaspokojoną potrzebę terapeutyczną.  
+ 
+Negatywne opinie odnosnie refundacji sebelipazy alfa wydały The National Institute for Health and Clinical Excellence (NICE) w 
+2017 roku [78] oraz National Centre for Pharmacoeconomics (NCPE) w 2018 roku [83]. Agencje nie wydały zgody na refundację 
+interwencji wnioskowanej ze względu na zbyt wysoki koszt, aby uznać terapię za opłacalną w kontekście niepewności co do 
+potencjalnych długoterminowych korzyści leczenia. Niemniej jednak agencja NICE w 2024 roku zarekomendowała 
+sebelipazę alfa jako opcję w długoterminowej enzymatycznej terapii zastępczej w chorobie Wolmana (szybko 
+postępujący niedobór lizosomalnej kwaśnej lipazy) wyłącznie u pacjentów w wieku do 2 lat w chwili rozpoczęcia 
+leczenia [90]. Podobnie Pharmaceutical Benefits Advisory Committee (PBAC) w 2022 roku [76] nie zalecił umieszczenia w 
+Programie Leków Wysokospecjalistycznych sebelipazy alfa w leczeniu niedoboru lizosomalnej kwaśnej lipazy o początku w wieku 
+dziecięcym. Panel ekspertów rozpatrzył wniosek o refundację złożony przez firmę Alexion w dniach 24 czerwca 
+2022 r. i 14 października 2022 r.; zalecono umieszczenie sebelipazy alfa w wykazie LSDP (Programu Leków 
+Ratujących Życie) w grudniu 2022 r. w leczeniu niedoboru kwaśnej lipazy lizosomalnej o początku w wieku 
+niemowlęcym (LAL-D) [95]. 
+ 
+PODSUMOWANIE 
+Niedobór lizosomalnej kwaśnej lipazy jest postępującą i wyniszczającą chorobą, która wiąże się z przedwczesnym 
+zgonem w pierwszych miesiącach po urodzeniu w przypadku wczesnej postaci choroby, rozwojem obciążających 
+objawów i pogorszeniem jakości życia; nieleczona choroba prowadzi do zagrażających życiu powikłań i w 
+konsekwencji do zgonu. Aktualnie, żadna enzymatyczna terapia zastępcza stosowana w celu przyczynowego 
+leczenia pacjentów z niedoborem lizosomalnej kwaśnej lipazy nie jest refundowana w Polsce. Stosowany obecnie 
+schemat leczenia opiera się na podawaniu terapii wspierających, mających na celu jedynie złagodzenie objawów. 
+Wyniki przeprowadzonych dotychczas badań klinicznych wskazują, że sebelipaza alfa wykazuje wysoką 
+efektywność kliniczną w leczeniu niedoboru lizosomalnej kwaśnej lipazy u pacjentów w każdym wieku. W związku 
+z powyższym istnieje pilna i wysoce niezaspokojona potrzeba medyczna umożliwienia pacjentom z powyższym 
+schorzeniem dostępu do skutecznej terapii przyczynowej, która przywróci prawidłowy rozwój fizyczny, poprawne 
+funkcjonowanie wątroby i wpłynie na poprawę jakości ich życia. 
+Kanuma® (sebelipaza alfa 2 mg/ml) do stosowania w długookresowej enzymatycznej terapii zastępczej u pacjentów 
+z niedoborem lizosomalnej kwaśnej lipazy w ramach programu lekowego. Analiza Problemu Decyzyjnego (APD). 
+ 
+ 
+12 
+1. CEL I METODY ANALIZY PROBLEMU DECYZYJNEGO (APD) 
+ 
+Celem analizy problemu decyzyjnego jest opis zagadnień kontekstu klinicznego zgodnie ze schematem 
+PICO (ang. population, intervention, comparison, outcome; populacja, interwencja, komparator, wynik 
+zdrowotny) w odniesieniu do sebelipazy alfa (produkt leczniczy Kanuma®, 2 mg/ml, koncentrat do 
+sporządzania roztworu do infuzji) stosowanej w długookresowej enzymatycznej terapii zastępczej u 
+pacjentów w każdym wieku z niedoborem lizosomalnej kwaśnej lipazy. 
+ 
+Niniejszy dokument został sporządzony w celu analizy możliwości objęcia finansowaniem ze środków 
+publicznych produktu leczniczego Kanuma® (sebelipaza alfa, 2 mg/ml, koncentrat do sporządzania 
+roztworu do infuzji) w ramach uzgodnionego programu lekowego: „Leczenie chorych z niedoborem 
+lizosomalnej kwaśnej lipazy (ICD-10: E75.5 E75.6)” [6]. 
+ 
+Analiza problemu decyzyjnego (APD) ma na celu określenie zakresu i kierunków analitycznych 
+odpowiadających analizowanemu zagadnieniu. Umożliwi to określenie najbardziej optymalnego sposobu 
+refundacji w odniesieniu do finansowania ze środków publicznych produktu leczniczego Kanuma®. 
+ 
+W analizie problemu decyzyjnego zostaną uwzględnione następujące aspekty: 
+• opis zagadnień kontekstu klinicznego uwzględniający przedstawienie analizowanej populacji 
+i problemu zdrowotnego (w tym danych epidemiologicznych); 
+• przedstawienie zidentyfikowanych, aktualnych standardów postępowania klinicznego 
+w analizowanym wskazaniu (ang. practice guidelines) w Polsce i na świecie; 
+• przedstawienie interwencji wnioskowanej (produkt leczniczy Kanuma®, sebelipaza alfa, 2 mg/ml, 
+koncentrat do sporządzania roztworu do infuzji) z punktu widzenia farmakologicznego; 
+• wybór opcji terapeutycznych, z którymi należy porównać interwencję wnioskowaną w ramach oceny 
+technologii medycznych; 
+• przedstawienie wyników zdrowotnych (punktów końcowych) rozpatrywanych w ramach analizy 
+klinicznej; 
+• przedstawienie stanowisk Rady Konsultacyjnej, Rady Przejrzystości przy Agencji Oceny Technologii 
+Medycznych i Taryfikacji lub rekomendacji Prezesa Agencji Oceny Technologii Medycznych i 
+Taryfikacji dotyczących finansowania technologii wnioskowanej w analizowanym wskazaniu; 
+• przedstawienie rekomendacji finansowych wybranych światowych agencji HTA, dotyczących terapii 
+sebelipazy alfa w analizowanym wskazaniu. 
+ 
+2. ANALIZOWANA POPULACJA – PROBLEM ZDROWOTNY W KONTEKŚCIE KLINICZNYM 
+ 
+Oceniana interwencja wnioskowana tj. sebelipaza alfa (produkt leczniczy Kanuma®), zgodnie 
+z zarejestrowanym wskazaniem w Unii Europejskiej, jest przeznaczona do stosowania w długookresowej 

@@ -1,0 +1,42 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8785-214-2024-zlc",
+ "pola": {
+  "produkt": "Zasadność wprowadzenia zmian w ramach programu lekowego B.25 LECZENIE MUKOPOLISACHARYDOZY TYPU II (ZESPÓŁ HUNTERA) (ICD-10 E 76.1)",
+  "podstawa": "art. 16 a ust. 5 ust. ref.",
+  "znak": "PLR2.4504.703.2024.DG; 13.11.2024",
+  "dotyczy": "Przygotowania opinii Prezesa Agencji"
+ },
+ "dokumenty": [
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 19/2025 do zlecenia 214/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/214/ORP/U_37_20250203_o_19_zmiany_PL_B25_inna_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "163598fac51c4ace5adf1281b22c666fde11d2030cb3f436f34348c436b2cc61",
+   "rozmiar": 271466,
+   "tekst": "teksty/aotmit/2024/214/ORP_163598fac5.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/214_ORP_163598fa_U_37_20250203_o_19_zmiany_PL_B25_inna_zacz.pdf"
+  },
+  {
+   "typ": "OPZ",
+   "nazwa": "Opinia Prezesa do zlecenia 214/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/214/OPZ/2025%2002%2010%20BP%20zmiana%20opisu%20PL%20B.25.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "337392898e70cbcb48bddd57c17f1830c195b354e97c463efd007428d9bfb592",
+   "rozmiar": 247766,
+   "tekst": "teksty/aotmit/2024/214/OPZ_337392898e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/214_OPZ_33739289_2025_2002_2010_20BP_20zmiana_20opisu_20PL_20B.25.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-12-04 10:25:32",
+ "poprawiono": "2025-02-12 12:11:41",
+ "data_wplyniecia": "2024-11-13",
+ "nr": "214/2024",
+ "lp": 214,
+ "rok": 2024,
+ "produkt_lista": "Zasadność wprowadzenia zmian w ramach programu lekowego B.25 LECZENIE MUKOPOLISACHARYDOZY TYPU II (ZESPÓŁ HUNTERA) (ICD-10 E 76.1)",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

@@ -1,0 +1,72 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8813-228-2024-zlc",
+ "pola": {
+  "produkt": "Zakwalifikowanie świadczenia: pielęgniarki POZ jako świadczenia gwarantowanego z zakresu podstawowej opieki zdrowotnej: „szczepienia ochronne realizowane zgodnie z zasadami określonymi w przepisach o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi”; położnej POZ jako świadczenia gwarantowanego z zakresu podstawowej opieki zdrowotnej: „szczepienia ochronne realizowane zgodnie z zasadami określonymi w przepisach o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi”",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "DLG.740.46.2024.KB; 02.12.2024",
+  "dotyczy": "Przygotowania rekomendacji"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/228/RPT/228%202024%20ZLC%20szczepienia%20POZ%20RAPORT_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "4dd62efa7aba543de0d443cae3428ab79b3315103608bd7f8406fdd3030d4598",
+   "rozmiar": 1002402,
+   "tekst": "teksty/aotmit/2024/228/RPT_4dd62efa7a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/228_RPT_4dd62efa_228_202024_20ZLC_20szczepienia_20POZ_20RAPORT_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 114/2025 do zlecenia: 228/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/228/SRP/U_274_20250825_s_114_pielęgniarki%20POZ_kw%20świad_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "00a8494a12c8a22f0650f2e869f4c8b4b60e57ea41db1866ae2918469d979718",
+   "rozmiar": 302252,
+   "tekst": "teksty/aotmit/2024/228/SRP_00a8494a12.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/228_SRP_00a8494a_U_274_20250825_s_114_pielegniarki_20POZ_kw_20swiad_zacz.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 115/2025 do zlecenia: 228/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/228/SRP/U_275_20250825_s_115_położne%20POZ_kw%20świad_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "066b95e621367e08bf4d95fc64002d6dddce99a6a7f142f789faa124985b491d",
+   "rozmiar": 301440,
+   "tekst": "teksty/aotmit/2024/228/SRP_066b95e621.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/228_SRP_066b95e6_U_275_20250825_s_115_poozne_20POZ_kw_20swiad_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 121/2025 do zlecenia 228/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/228/REK/RP%20121__2025_szczepienia%20POZ%20pielegniarki%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "ebd8973413b24bc6e484b00fec138db6a219192eeecf0c1dacc57079c952dd84",
+   "rozmiar": 404867,
+   "tekst": "teksty/aotmit/2024/228/REK_ebd8973413.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/228_REK_ebd89734_RP_20121__2025_szczepienia_20POZ_20pielegniarki_20BIP.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 122/2025 do zlecenia 228/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/228/REK/RP%20122__2025_szczepienia%20POZ%20położne%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "2e933f063f3955a7c3bf76c58e0e7c1bc6d15ec0b8ba5162f890a249e5dc584b",
+   "rozmiar": 409166,
+   "tekst": "teksty/aotmit/2024/228/REK_2e933f063f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/228_REK_2e933f06_RP_20122__2025_szczepienia_20POZ_20poozne_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-12-06 16:26:13",
+ "poprawiono": "2025-09-19 13:09:23",
+ "data_wplyniecia": "2024-12-02",
+ "nr": "228/2024",
+ "lp": 228,
+ "rok": 2024,
+ "produkt_lista": "Zakwalifikowanie świadczenia: pielęgniarki POZ jako świadczenia gwarantowanego z zakresu podstawowej opieki zdrowotnej: „szczepienia ochronne realizowane zgodnie z zasadami określonymi w przepisach o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi”; położnej POZ jako świadczenia gwarantowanego z zakresu podstawowej opieki zdrowotnej: „szczepienia ochronne realizowane zgodnie z zasadami określonymi w przepisach o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi”",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

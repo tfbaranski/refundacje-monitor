@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8305-1-2024-zlc",
+ "pola": {
+  "produkt": "Nilemdo, kwas bempediowy, tabletki 180 mg",
+  "wskazanie": "pierwotna hipercholesterolemia (heterozygotyczna rodzinna i nierodzinna) u osób dorosłych, u których występuje nietolerancja statyn",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.3236.2023.AD; 16.01.2024",
+  "dotyczy": "zbadanie zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/001/RPT/OT.4211.2.2024_Nilemdo_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "a1e6c4a489d331a986f17fca051e29147749fe302d8e47eee2a4cc21c26c29a0",
+   "rozmiar": 2641951,
+   "tekst": "teksty/aotmit/2024/001/RPT_a1e6c4a489.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/001_RPT_a1e6c4a4_OT.4211.2.2024_Nilemdo_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 20/2024 do zlecenia 1/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/001/SRP/U_401_10_52_04032024_s_20_Nilemdo_import_zacz_do_zabezpieczenia_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b3999e64d37740cf45efc5a08dc1dfb83dd4c8014c76222e9fa932cdb878f5ec",
+   "rozmiar": 351340,
+   "tekst": "teksty/aotmit/2024/001/SRP_b3999e64d3.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/001_SRP_b3999e64_U_401_10_52_04032024_s_20_Nilemdo_import_zacz_do_zabezpieczenia_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 21/2024 do zlecenia 1/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/001/REK/2024%2003%2013%20BP%20Rekomendacja%20nr%2021_2024_Nilemdo_publikacja_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "57e0fc6725403c2e4b2d1c9a33eb594e1752c9109b1f37ad45ba90d3c441607e",
+   "rozmiar": 389969,
+   "tekst": "teksty/aotmit/2024/001/REK_57e0fc6725.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/001_REK_57e0fc67_2024_2003_2013_20BP_20Rekomendacja_20nr_2021_2024_Nilemdo_publikacja_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-01-22 11:48:45",
+ "poprawiono": "2024-03-14 15:29:30",
+ "data_wplyniecia": "2024-01-16",
+ "nr": "1/2024",
+ "lp": 1,
+ "rok": 2024,
+ "produkt_lista": "Nilemdo, kwas bempediowy, tabletki 180 mg",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

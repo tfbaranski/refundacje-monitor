@@ -1,0 +1,52 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8515-84-2024-zlc",
+ "pola": {
+  "produkt": "Przygotowanie rekomendacji w sprawie kwalifikowania świadczenia opieki zdrowotnej „sesja superwizji psychoterapii uzależnień” jako świadczenia gwarantowanego z zakresu opieki psychiatrycznej i leczenia uzależnień",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "ZPP.7802.1.2024.DL; 17.04.2024",
+  "dotyczy": "przygotowania rekomendacji dla zakwalifikowania świadczenia opieki zdrowotnej jako świadczenia gwarantowanego"
+ },
+ "dokumenty": [
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 43/2024 do zlecenia 84/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/084/SRP/U_115_20240513_s_43_sesja%20superwizji_kw%20swiadczenia.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "3845622af2f50acddd225ae851d60b3324e41976bfd27f006cb38c6ffb8670c8",
+   "rozmiar": 258855,
+   "tekst": "teksty/aotmit/2024/084/SRP_3845622af2.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/084_SRP_3845622a_U_115_20240513_s_43_sesja_20superwizji_kw_20swiadczenia.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport Agencj",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/084/RPT/2024%2005%2008%20WS.420.4.2024%20RAPORT_superwizja.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "bf4a84cada7b3e54f17ba4dcd8c4d96e49de08e68be3ff1ae5e19684d611d213",
+   "rozmiar": 522795,
+   "tekst": "teksty/aotmit/2024/084/RPT_bf4a84cada.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/084_RPT_bf4a84ca_2024_2005_2008_20WS.420.4.2024_20RAPORT_superwizja.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 45/2024 do zlecenia 84/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/084/REK/2024%2005%2015%20BP%20RP%2045_superwizja%20uzalez_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "2325627686eae3b5483da1aa7856888ac1d88ed27bd3364b8618d85341eacf38",
+   "rozmiar": 339440,
+   "tekst": "teksty/aotmit/2024/084/REK_2325627686.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/084_REK_23256276_2024_2005_2015_20BP_20RP_2045_superwizja_20uzalez_BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-05-08 14:54:05",
+ "poprawiono": "2024-08-02 08:41:05",
+ "data_wplyniecia": "2024-04-17",
+ "nr": "84/2024",
+ "lp": 84,
+ "rok": 2024,
+ "produkt_lista": "Przygotowanie rekomendacji w sprawie kwalifikowania świadczenia opieki zdrowotnej „sesja superwizji psychoterapii uzależnień” jako świadczenia gwarantowanego z zakresu opieki psychiatrycznej i leczenia uzależnień",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

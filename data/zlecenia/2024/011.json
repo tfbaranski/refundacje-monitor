@@ -1,0 +1,52 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8327-11-2024-zlc",
+ "pola": {
+  "produkt": "Repozycja i unieruchomienie zwichniętego zęba lub grupy zębów oraz zdjęcie szyny nazębnej przy wymianie lub zakończeniu leczenia",
+  "podstawa": "art. 31 c",
+  "znak": "DLG.781.1.2024.TK; 19.01.2024",
+  "dotyczy": "Wydania rozszerzonej rekomendacji"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/011/RPT/2024%2002%2001%20WS.420.1.2024%20RAPORT%20Repozycja.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "8f405d76f7ed8fe12fbd0d0e6591418dda148690bed34e8c6c40a3b14d0605d6",
+   "rozmiar": 411924,
+   "tekst": "teksty/aotmit/2024/011/RPT_8f405d76f7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/011_RPT_8f405d76_2024_2002_2001_20WS.420.1.2024_20RAPORT_20Repozycja.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 10/2024 do zlecenia 11/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/011/SRP/U_401_6_18_05022024_s_10_stomatologia_sw_gw_31c_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "cab2d6c2b845f4b92c58aaee7a31da2b7f555fa0a416ee63b6a597dbfe6665b0",
+   "rozmiar": 265258,
+   "tekst": "teksty/aotmit/2024/011/SRP_cab2d6c2b8.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/011_SRP_cab2d6c2_U_401_6_18_05022024_s_10_stomatologia_sw_gw_31c_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 11/2024/2023 do zlecenia 011/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/011/REK/2024%2002%2007%20RP_11_2024_repozycja%20egz%20do%20PDR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "81b0a2e8d5f537f0c374d4ac01fe7f3e00db654f468ae92b14af5bcb55774c62",
+   "rozmiar": 403447,
+   "tekst": "teksty/aotmit/2024/011/REK_81b0a2e8d5.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/011_REK_81b0a2e8_2024_2002_2007_20RP_11_2024_repozycja_20egz_20do_20PDR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-02-08 17:22:59",
+ "poprawiono": "2024-02-12 15:37:29",
+ "data_wplyniecia": "2024-01-19",
+ "nr": "11/2024",
+ "lp": 11,
+ "rok": 2024,
+ "produkt_lista": "Repozycja i unieruchomienie zwichniętego zęba lub grupy zębów oraz zdjęcie szyny nazębnej przy wymianie lub zakończeniu leczenia",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

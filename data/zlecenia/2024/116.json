@@ -1,0 +1,108 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8585-116-2024-zlc",
+ "pola": {
+  "produkt": "Abrysvo, Szczepionka przeciw syncytialnemu wirusowi oddechowemu (RSV) (biwalentna, rekombinowana), Proszek i rozpuszczalnik do sporządzania roztworu do wstrzykiwań, 1 fiolka z proszkiem (antygeny), 1 ampułko-strzykawka z rozpuszczalnikiem, 1 adapter fiolki z 1 igłą, GTIN: 05415062116210",
+  "wskazanie": "we wskazaniu określonym stanem klinicznym, we wskazaniu wynikającym ze złożonego wniosku refundacyjnego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1544.2024.4.WMO; 15.07.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji.",
+  "termin_uwag": "06.11.2024r. BIP – 116/2024 analiza OT.423.0.3.2024 Uwagi pozostawiono bez rozpoznania ze względów formalnych (niewpłynięcie do Agencji w wymaganym terminie)."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 116/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/116/AW/116_AW_Abrysvo_OT.423.0.3.2024_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "0597907d8ec9e110c7ac7c4803a1b4ab5888f4fc431693b3fe3da23960ca0f95",
+   "rozmiar": 9805563,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/116_AW_0597907d_116_AW_Abrysvo_OT.423.0.3.2024_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 116/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/116/AW/116_AW_Abrysvo_OT.423.0.3.2024_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "a0611605c81775b50a0aeb401ae95cc4c52c60ae8ed0f36c8b848aed3e4897a1",
+   "rozmiar": 17428175,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/116_AW_a0611605_116_AW_Abrysvo_OT.423.0.3.2024_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 116/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/116/AW/116_AW_Abrysvo_OT.423.0.3.2024_AE_dokreslone.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "2e60a713ac377c58994c8031dfeef1970d5d20ffc19d1044fe5af3f52784b7be",
+   "rozmiar": 9274041,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/116_AW_2e60a713_116_AW_Abrysvo_OT.423.0.3.2024_AE_dokreslone.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 116/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/116/AW/116_AW_Abrysvo_OT.423.0.3.2024_BIA_dokreslone.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "3e183e15a3cf024f921a53c6d1a4e6a8b03be74eceab85dd56c6d73ea9022a98",
+   "rozmiar": 6120371,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/116_AW_3e183e15_116_AW_Abrysvo_OT.423.0.3.2024_BIA_dokreslone.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Wymagania minimalne do zlecenia 116/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/116/AW/116_AW_Abrysvo_OT.423.0.3.2024_odp_wym_min.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "178064ceb03bb70fef720cb99d72791c5bd0541075eea9f4947934495b0ea5d7",
+   "rozmiar": 6107419,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/116_AW_178064ce_116_AW_Abrysvo_OT.423.0.3.2024_odp_wym_min.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 116/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/116/AWA/116_AWA_OT.423.0.3.2024_Abrysvo_matczyna_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "da6e0d4585af6c730286d0f96955c72c606dd40fc4a427673d08ee57ce23cbf1",
+   "rozmiar": 1671134,
+   "tekst": "teksty/aotmit/2024/116/AWA_da6e0d4585.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/116_AWA_da6e0d45_116_AWA_OT.423.0.3.2024_Abrysvo_matczyna_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 116/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/116/UW/116_UW_OT.423.0.3.2024_Abrysvo_matczyna.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "73af11ed5480fbfcd0b05a493dff7a0b13a9dd3b74afc21978a7975a5e71bdb9",
+   "rozmiar": 50999,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/116_UW_73af11ed_116_UW_OT.423.0.3.2024_Abrysvo_matczyna.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 120/2024 do zlecenia 116/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/116/SRP/U_299_20241112_s_120_Abrysvo%20dzieci_w%20ref_zacz_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "bb28f04ab8793e0870d64128e3e9c89257284490aaa47791648438c20abdab5a",
+   "rozmiar": 404609,
+   "tekst": "teksty/aotmit/2024/116/SRP_bb28f04ab8.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/116_SRP_bb28f04a_U_299_20241112_s_120_Abrysvo_20dzieci_w_20ref_zacz_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 125/2024 do zlecenia 116/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/116/REK/2024%2011%2013%20BP%20RP%20125_2024%20Abrysvo%20matczyne%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "50c92f161848349b33238d6ba6a3ffacd793b2e925c2dac893f78474d95f4444",
+   "rozmiar": 419556,
+   "tekst": "teksty/aotmit/2024/116/REK_50c92f1618.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/116_REK_50c92f16_2024_2011_2013_20BP_20RP_20125_2024_20Abrysvo_20matczyne_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": "Wniosek o objęcie refundacją szczepionki Abrysvo, szczepionka przeciw syncytialnemu wirusowi oddechowemu (RSV), we wskazaniu: bierna ochrona przed chorobami dolnych dróg oddechowych wywoływanymi przez syncytialny wirus oddechowy (RSV) u niemowląt od urodzenia do 6 miesiąca życia po zaszczepieniu matki w okresie ciąży",
+ "awa_nr": "BIP – 116/2024 analiza OT.423.0.3.2024",
+ "utworzono": "2024-07-24 17:55:22",
+ "poprawiono": "2024-11-22 12:19:59",
+ "data_wplyniecia": "2024-07-15",
+ "nr": "116/2024",
+ "lp": 116,
+ "rok": 2024,
+ "produkt_lista": "Abrysvo, Szczepionka przeciw syncytialnemu wirusowi oddechowemu (RSV) (biwalentna, rekombinowana), Proszek i rozpuszczalnik do sporządzania roztworu do wstrzykiwań, 1 fiolka z proszkiem (antygeny), 1 ampułko-strzykawka z rozpuszczalnikiem, 1 adapter fiolki z 1 igłą, GTIN: 05415062116210",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8705-175-2024-zlc",
+ "pola": {
+  "produkt": "Renastep, roztwór doustny, butelka 125 ml.",
+  "wskazanie": "przewlekła niewydolność nerek u pacjentów pediatrycznych powyżej 7 roku życia",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45341.969.2024.1.AD; 08.10.2024",
+  "dotyczy": "Zbadanie zasadności wydawania zgód na refundację środka spożywczego specjalnego przeznaczenia żywieniowego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport do zlecenia 175/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/175/RPT/2024%2012%2011%20OT.4211.35.2024%20Renastep%20MZ.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "384ef5a11fb9bd7676a07888c129cca939bb3a976fe59692902ee9f786c11e07",
+   "rozmiar": 703837,
+   "tekst": "teksty/aotmit/2024/175/RPT_384ef5a11f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/175_RPT_384ef5a1_2024_2012_2011_20OT.4211.35.2024_20Renastep_20MZ.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 157/2024 do zlecenia 229/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/175/REK/2024%2012%2019%20BP%20RP%20nr%20157_2024_Renastep_egz.%20wew.%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e2e4946aada3c71534f197a397d7c347239f9ae6f89125b56a12e3a8c365385b",
+   "rozmiar": 341157,
+   "tekst": "teksty/aotmit/2024/175/REK_e2e4946aad.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/175_REK_e2e4946a_2024_2012_2019_20BP_20RP_20nr_20157_2024_Renastep_egz._20wew._20BIP.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 148/2024 do zlecenia 175/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/175/SRP/U_350_20241216_s_148_Renastep_import_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "d176c2ed8f4661208b151eaeffcc59ebbad694ce79536953c1c1e88e79e62c50",
+   "rozmiar": 272367,
+   "tekst": "teksty/aotmit/2024/175/SRP_d176c2ed8f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/175_SRP_d176c2ed_U_350_20241216_s_148_Renastep_import_zacz.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-10-11 14:42:51",
+ "poprawiono": "2024-12-20 14:37:29",
+ "data_wplyniecia": "2024-10-08",
+ "nr": "175/2024",
+ "lp": 175,
+ "rok": 2024,
+ "produkt_lista": "Renastep, roztwór doustny, butelka 125 ml.",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

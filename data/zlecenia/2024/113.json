@@ -1,0 +1,52 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8578-113-2024-zlc",
+ "pola": {
+  "produkt": "M -Typer do diagnozowania prątka gruźlicy i innych mykobakterioz",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "DLG.741.8.2024.TK; 19.07.2024",
+  "dotyczy": "Wydania rekomendacji dot. wprowadzenia do świadczeń gwarantowanych z zakresu ambulatoryjnej opieki specjalistycznej oraz leczenia szpitalnego wyrobu medycznego M -Typer do diagnozowania prątka gruźlicy i innych mykobakterioz"
+ },
+ "dokumenty": [
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 140/2024 do zlecenia 113/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/113/SRP/U_333_20241209_s_140_M-Typer_kw%20sw_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b2c2261effa93a8739e8b3dc813816f689f4c43cb46ed5028fcfeecb6996783d",
+   "rozmiar": 385980,
+   "tekst": "teksty/aotmit/2024/113/SRP_b2c2261eff.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/113_SRP_b2c2261e_U_333_20241209_s_140_M-Typer_kw_20sw_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport do zlecenia 113/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/113/RPT/WS.420.12.2024%20M-Typer%20Raport%20zakreslenia%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "d12c918ef962d08695d91f3cdc9dd96d6bee5d08d4d10776f7df69d9999f8d5d",
+   "rozmiar": 2641984,
+   "tekst": "teksty/aotmit/2024/113/RPT_d12c918ef9.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/113_RPT_d12c918e_WS.420.12.2024_20M-Typer_20Raport_20zakreslenia_20REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 150/2024 do zlecenia 113/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/113/REK/2024%2012%2016%20RP_150_2024_kwalifikacja%20M_TYPER_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "9633dc470b2a5ce9f1d4c38e38ebf86eba0de97a7aba3252fc6adda0589260f1",
+   "rozmiar": 349777,
+   "tekst": "teksty/aotmit/2024/113/REK_9633dc470b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/113_REK_9633dc47_2024_2012_2016_20RP_150_2024_kwalifikacja_20M_TYPER_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-07-24 17:00:18",
+ "poprawiono": "2025-01-17 11:54:45",
+ "data_wplyniecia": "2024-07-19",
+ "nr": "113/2024",
+ "lp": 113,
+ "rok": 2024,
+ "produkt_lista": "M -Typer do diagnozowania prątka gruźlicy i innych mykobakterioz",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

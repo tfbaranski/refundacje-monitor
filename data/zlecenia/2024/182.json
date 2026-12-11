@@ -1,0 +1,101 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8719-182-2024-zlc",
+ "pola": {
+  "produkt": "Luxturna, Voretigene neparvovec, koncentrat i rozpuszczalnik do sporządzania roztworu do wstrzykiwań, 5 x 10^12 genomów wektora/ml, 1 fiol. 0,5 ml koncentratu + 2 fiol. 1,7 ml rozpuszczalnika, GTIN: 07613421040529",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.3529.2024.12.EBI; 14.10.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "14.11.2024r. WS.423.5.2024 Wniosek o objęcie refundacją leku Luxturna (woretygen neparwowek) w ramach programu lekowego: „Leczenie na wrodzoną ślepotę Lebera (LCA) z bialleliczną mutacją genu RPE65 (ICD-10: H35.5)” Marcin Stopa Przedstawiono opinię nt. kryteriów kwalifikacji do programu lekowego oraz kryteriów wystąpienia odpowiedzi na leczenie. Brak uwag do treści AWA. Uwaga nie wpływa na wnioskowanie."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 182/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/182/AW/182_AW_WS.423.5.2024_Luxturna_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "81c043d6d6d04bedeba08144e6bc759d9443e28da831f3b6890960327fcee3b4",
+   "rozmiar": 6776633,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/182_AW_81c043d6_182_AW_WS.423.5.2024_Luxturna_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 182/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/182/AW/182_AW_WS.423.5.2024_Luxturna_AK.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "76dcdf3a21f5de76e6a692142efdea12dc746116e44f642a91cbe6ee1cce1892",
+   "rozmiar": 14247029,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/182_AW_76dcdf3a_182_AW_WS.423.5.2024_Luxturna_AK.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 182/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/182/AW/182_AW_WS.423.5.2024_Luxturna_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "1720476339c9dc9340c6f974d589a80b1573a083e61ee0c0455af9660701b8ab",
+   "rozmiar": 12344659,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/182_AW_17204763_182_AW_WS.423.5.2024_Luxturna_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 182/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/182/AW/182_AW_WS.423.5.2024_Luxturna_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "242a4f2cdd6c3744fbfaa27dccea440e13e4485d9537d1e7ed31e0214771f899",
+   "rozmiar": 6130443,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/182_AW_242a4f2c_182_AW_WS.423.5.2024_Luxturna_BIA.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 182/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/182/AWA/182_WS.423.5.2024_Luxturna_AWA_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "54883bb72c4edfa32a580a73052c93b84a5516fceed84a06a7c9c79380e4303c",
+   "rozmiar": 2913268,
+   "tekst": "teksty/aotmit/2024/182/AWA_54883bb72c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/182_AWA_54883bb7_182_WS.423.5.2024_Luxturna_AWA_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 182/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/182/UW/182_UW_WS.423.5.2024_Luxturna.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "63eeb65bcc30cae981e5268a072820c881b9c75a49dce52038260e2c66b762fb",
+   "rozmiar": 50790,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/182_UW_63eeb65b_182_UW_WS.423.5.2024_Luxturna.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 123/2024 do zlecenia 182/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/182/SRP/U_304_20241118_s_123_Luxturna_w_ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "17e9fa4254853957215cf257481f0f377d910ed2f9750e2590a11a5dcbf04670",
+   "rozmiar": 279620,
+   "tekst": "teksty/aotmit/2024/182/SRP_17e9fa4254.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/182_SRP_17e9fa42_U_304_20241118_s_123_Luxturna_w_ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/182/REK/2024%2011%2019%20BP%20Rekomendacja%20nr%20127_2024%20Luxturna_publikacja%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "41bb4794a34025656f8f57a9117906b297090ade80afc9fea18b7e792c91ca60",
+   "rozmiar": 426774,
+   "tekst": "teksty/aotmit/2024/182/REK_41bb4794a3.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/182_REK_41bb4794_2024_2011_2019_20BP_20Rekomendacja_20nr_20127_2024_20Luxturna_publikacja_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Marcin Stopa"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Luxturna (woretygen neparwowek) w ramach programu lekowego: „Leczenie na wrodzoną ślepotę Lebera (LCA) z bialleliczną mutacją genu RPE65 (ICD-10: H35.5)”",
+ "awa_nr": "WS.423.5.2024",
+ "utworzono": "2024-10-28 14:11:29",
+ "poprawiono": "2025-01-02 16:23:17",
+ "data_wplyniecia": "2024-10-14",
+ "nr": "182/2024",
+ "lp": 182,
+ "rok": 2024,
+ "produkt_lista": "Luxturna, Voretigene neparvovec, koncentrat i rozpuszczalnik do sporządzania roztworu do wstrzykiwań, 5 x 10^12 genomów wektora/ml, 1 fiol. 0,5 ml koncentratu + 2 fiol. 1,7 ml rozpuszczalnika, GTIN: 07613421040529",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

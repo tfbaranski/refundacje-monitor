@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8691-168-2024-zlc",
+ "pola": {
+  "produkt": "Attentin, Dextroamphetamine, tabletki 20 mg",
+  "wskazanie": "Zespół nadpobudliwości psychoruchowej z deficytem uwagi (ADHD)",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.2033.2024.1.KB; 27.09.2024",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/168/RPT/168_OT.4211.33.2024_Attentin_02012025_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "0395ba7da25d27fa0a71457810b37ff88420f5dbf10d98ba469bf253d6a8bb4d",
+   "rozmiar": 1106897,
+   "tekst": "teksty/aotmit/2024/168/RPT_0395ba7da2.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/168_RPT_0395ba7d_168_OT.4211.33.2024_Attentin_02012025_BIP.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 4/2025 do zlecenia 168/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/168/SRP/U_4_20250107_s_4_Attentin_import_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "477896c30068b644b0d24cd4960a1e8fb76b8966da378faed3a773eb5ece7cdf",
+   "rozmiar": 263716,
+   "tekst": "teksty/aotmit/2024/168/SRP_477896c300.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/168_SRP_477896c3_U_4_20250107_s_4_Attentin_import_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 5/2025 do zlecenia MZ nr 168/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/168/REK/2024%2001%2031%20BP%20Rekomendacja%20nr%205%202025%20Attentin.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "fe63a8a720396747b56fee776269564b5fc7cbd7ffdf63404d61ee37a449423e",
+   "rozmiar": 406844,
+   "tekst": "teksty/aotmit/2024/168/REK_fe63a8a720.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/168_REK_fe63a8a7_2024_2001_2031_20BP_20Rekomendacja_20nr_205_202025_20Attentin.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-09-30 11:40:07",
+ "poprawiono": "2025-02-03 17:34:17",
+ "data_wplyniecia": "2024-09-27",
+ "nr": "168/2024",
+ "lp": 168,
+ "rok": 2024,
+ "produkt_lista": "Attentin, Dextroamphetamine, tabletki 20 mg",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

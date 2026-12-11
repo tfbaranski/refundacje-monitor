@@ -1,0 +1,52 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8325-10-2024-zlc",
+ "pola": {
+  "produkt": "UCD Trio, UCD Anamix Infant, UCD Anamix Junior u pacjentów pediatrycznych oraz UCD Amino 5 u pacjentów pediatrycznych i dorosłych",
+  "wskazanie": "deficyt transkarbamylazy ornitynowej, deficyt syntazy karbamylofosforanu 1, cytrulinemia, argininobursztynuria",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45341.1350.20232.KSz; 25.01.2024",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację środków spożywczych specjalnego przeznaczenia żywieniowego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/010/RPT/WS.4211.2.2024_UCD-Raport.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "ab3867b0a55ea14c2bfbc59df957b042fd44f2828c533750c2310453cc23967d",
+   "rozmiar": 17970659,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/010_RPT_ab3867b0_WS.4211.2.2024_UCD-Raport.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 22/2024 do zlecenia 10/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/010/SRP/U_401_12_59_19032024_s_22_UCD_import%20docelowy.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "2c58db430b2d4abfad1fde3b9fcc9c4b849279d31777e20824a70e15c91be026",
+   "rozmiar": 274079,
+   "tekst": "teksty/aotmit/2024/010/SRP_2c58db430b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/010_SRP_2c58db43_U_401_12_59_19032024_s_22_UCD_import_20docelowy.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 24/2024 do zlecenia 10/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/010/REK/2024_03_29%20RP_nr_24_2024_UCD%20egz%20do%20PDR-sig.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "36f723255747bc5973d29b79a24515c9aea18d50b91a063c7f941d26e2a10e33",
+   "rozmiar": 507320,
+   "tekst": "teksty/aotmit/2024/010/REK_36f7232557.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/010_REK_36f72325_2024_03_29_20RP_nr_24_2024_UCD_20egz_20do_20PDR-sig.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-02-05 18:23:37",
+ "poprawiono": "2024-04-03 16:21:17",
+ "data_wplyniecia": "2024-01-25",
+ "nr": "10/2024",
+ "lp": 10,
+ "rok": 2024,
+ "produkt_lista": "UCD Trio, UCD Anamix Infant, UCD Anamix Junior u pacjentów pediatrycznych oraz UCD Amino 5 u pacjentów pediatrycznych i dorosłych",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

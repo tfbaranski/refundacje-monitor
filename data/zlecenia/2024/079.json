@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8505-79-2024-zlc",
+ "pola": {
+  "produkt": "Adderall XR, amphetamine/dextroamphetamine, tabletka o przedłużonym uwalnianiu, podmiot odpowiedzialny: Shire we wskazaniu: ICD10: F90.0 - zaburzenie aktywności i uwagi",
+  "wskazanie": "ICD10: F90.0 - zaburzenie aktywności i uwagi",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.407.2024.AD; 18.04.2024",
+  "dotyczy": "zbadanie zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 94/2024 do zlecenia 79/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/079/SRP/U_245_20240916_s_94_Adderall%20XR_import.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "58a0403ab63fe7b27cdc434a611d49c607fb65d21160f0ca0934ee4897326252",
+   "rozmiar": 260145,
+   "tekst": "teksty/aotmit/2024/079/SRP_58a0403ab6.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/079_SRP_58a0403a_U_245_20240916_s_94_Adderall_20XR_import.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/079/RPT/OT.4211.11.2024_Adderall%20XR_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "c8b642c7b5737130d3f36b58272aef4278aae6cff9a9a32bc0b19d15e959ae9d",
+   "rozmiar": 693103,
+   "tekst": "teksty/aotmit/2024/079/RPT_c8b642c7b5.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/079_RPT_c8b642c7_OT.4211.11.2024_Adderall_20XR_BIP.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 97/2024 do zlecenia MZ nr 79/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/079/REK/2024%2009%2019%20BP.410.97.2024.MZ_Adderall%20XR_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "d2b5c128dde2c7f13cbe850a92dab9dff2335aa61fc810dd9c6418aa40db3e8a",
+   "rozmiar": 362220,
+   "tekst": "teksty/aotmit/2024/079/REK_d2b5c128dd.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/079_REK_d2b5c128_2024_2009_2019_20BP.410.97.2024.MZ_Adderall_20XR_BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-04-24 14:27:42",
+ "poprawiono": "2024-10-03 16:00:31",
+ "data_wplyniecia": "2024-04-18",
+ "nr": "79/2024",
+ "lp": 79,
+ "rok": 2024,
+ "produkt_lista": "Adderall XR, amphetamine/dextroamphetamine, tabletka o przedłużonym uwalnianiu, podmiot odpowiedzialny: Shire we wskazaniu: ICD10: F90.0 - zaburzenie aktywności i uwagi",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

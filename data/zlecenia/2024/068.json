@@ -1,0 +1,52 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8482-68-2024-zlc",
+ "pola": {
+  "produkt": "Leczenie operacyjne cewki moczowej z zastosowaniem przeszczepu MukoCell",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "DLG.742.47.2023.MGL; 03.04.2024",
+  "dotyczy": "przygotowania rekomendacji dla zakwalifikowania świadczenia opieki zdrowotnej jako świadczenia gwarantowanego"
+ },
+ "dokumenty": [
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 46/2024 do zlecenia 68/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/068/SRP/U_125_20240603_s_46_Mukocell_kw%20świadczenia.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "5d4df151275a50f2dad4d2afb2007c7bff03151289031e2fa30ade41a2c0676b",
+   "rozmiar": 288692,
+   "tekst": "teksty/aotmit/2024/068/SRP_5d4df15127.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/068_SRP_5d4df151_U_125_20240603_s_46_Mukocell_kw_20swiadczenia.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 49/2024 do zlecenia 68/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/068/REK/2024%2006%2004%20BP%20Rekomendacja%20nr%2049%202024%20MukoCell%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "6bd6e4acd198ad82a0540dd4eb5d024de9288e6cd59939b844e60722afb3608b",
+   "rozmiar": 330726,
+   "tekst": "teksty/aotmit/2024/068/REK_6bd6e4acd1.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/068_REK_6bd6e4ac_2024_2006_2004_20BP_20Rekomendacja_20nr_2049_202024_20MukoCell_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/068/RPT/WS.420.3.2024_MukoCell%20Raport_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "08a0c8fa097f4738a3bdb31e99a1d61bfeaf1c29a8225604a49d432fe97b60d5",
+   "rozmiar": 1812455,
+   "tekst": "teksty/aotmit/2024/068/RPT_08a0c8fa09.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/068_RPT_08a0c8fa_WS.420.3.2024_MukoCell_20Raport_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-04-12 10:53:14",
+ "poprawiono": "2024-06-07 16:37:24",
+ "data_wplyniecia": "2024-04-03",
+ "nr": "68/2024",
+ "lp": 68,
+ "rok": 2024,
+ "produkt_lista": "Leczenie operacyjne cewki moczowej z zastosowaniem przeszczepu MukoCell",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

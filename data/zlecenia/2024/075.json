@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8497-75-2024-zlc",
+ "pola": {
+  "produkt": "SOS 10, proszek, saszetka á 21 g, SOS 15, proszek, saszetki á 31 g, SOS 20, proszek, saszetki á 42 g, SOS 25, proszek, saszetki á 52 gwe wskazaniu: uzupełnienie diety w w prawidłowym zbilansowaniu dziennego zapotrzebowaniana energię i stabilizacji w przebiegu acydurii propionowej, acydurii glutarowej, acydurii metylomalonowej,hiperamonemii pierwotnej, deficycie LCHADD, deficycie VLCA, lizynurycznejnietolerancji białka, glikogenozie, chorobie syropu klonowego, deficycie CPS1",
+  "wskazanie": "uzupełnienie diety w w prawidłowym zbilansowaniu dziennego zapotrzebowaniana energię i stabilizacji w przebiegu acydurii propionowej, acydurii glutarowej, acydurii metylomalonowej, hiperamonemii pierwotnej, deficycie LCHADD, deficycie VLCA, lizynurycznej nietolerancji białka, glikogenozie, chorobie syropu klonowego, deficycie CPS1",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45341.294.2024.AD; 10.04.2024",
+  "dotyczy": "zbadania zasadności wydawania zgód na refundację środka spożywczego specjalnego przeznaczenia żywieniowego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/075/RPT/OT.4211.7.2024_SOS%2010,15,20,25_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "bc2c7ea544f318dd5f0d8e220ec908c4de0d02bef1cc1d9d7ae308091d10ecb0",
+   "rozmiar": 855863,
+   "tekst": "teksty/aotmit/2024/075/RPT_bc2c7ea544.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/075_RPT_bc2c7ea5_OT.4211.7.2024_SOS_2010_15_20_25_BIP.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 59/2024 do zlecenia 75/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/075/SRP/U_152_20240617_s_59_SOS_import_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "bf19eeb825cfff9eabc51a6f882f6962db6e25cca47bdb7b6aed42e3e28df9cf",
+   "rozmiar": 261513,
+   "tekst": "teksty/aotmit/2024/075/SRP_bf19eeb825.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/075_SRP_bf19eeb8_U_152_20240617_s_59_SOS_import_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacji nr 62/2024 do zlecenia MZ nr 75/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/075/REK/2024%2006%2021%20BP.410.62.2024.MZ%20S.O.S._publikacja_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "78c687c1eccb3bbe0fb6c883a6da56916aca39e372808d29ff543576e2f1cdf6",
+   "rozmiar": 356376,
+   "tekst": "teksty/aotmit/2024/075/REK_78c687c1ec.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/075_REK_78c687c1_2024_2006_2021_20BP.410.62.2024.MZ_20S.O.S._publikacja_BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-04-24 14:18:57",
+ "poprawiono": "2024-08-21 11:40:17",
+ "data_wplyniecia": "2024-04-10",
+ "nr": "75/2024",
+ "lp": 75,
+ "rok": 2024,
+ "produkt_lista": "SOS 10, proszek, saszetka á 21 g, SOS 15, proszek, saszetki á 31 g, SOS 20, proszek, saszetki á 42 g, SOS 25, proszek, saszetki á 52 gwe wskazaniu: uzupełnienie diety w w prawidłowym zbilansowaniu dziennego zapotrzebowaniana energię i stabilizacji w przebiegu acydurii propionowej, acydurii glutarowej, acydurii metylomalonowej,hiperamonemii pierwotnej, deficycie LCHADD, deficycie VLCA, lizynurycznejnietolerancji białka, glikogenozie, chorobie syropu klonowego, deficycie CPS1",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

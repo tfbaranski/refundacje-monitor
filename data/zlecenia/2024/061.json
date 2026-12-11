@@ -1,0 +1,32 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8467-61-2024-zlc",
+ "pola": {
+  "produkt": "Przygotowanie opinii Rady Przejrzystości w sprawie zastosowania abirateronum we wskazaniu pozarejestracyjnym: leczenie dorosłych pacjentów w ramach uzupełniającej hormonoterapii w skojarzeniu z terapią supresji androgenowej, z grupy wysokiego ryzyka po radioterapii radykalnej (wskazanie off-label), w ramach katalogu chemioterapii, załącznik C.87.b. OCTAN ABIRATERONU.",
+  "podstawa": "art. 40 ust. 1 ust. ref.",
+  "znak": "PLR2.4504.804.2023.MK; 22.03.2024",
+  "dotyczy": "przygotowania opinii Rady Przejrzystości"
+ },
+ "dokumenty": [
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 54/2024 do zlecenia 061/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/061/ORP/U_89_20240422_o_54_Abirateronum_off%20label.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "554f5e4f91e310dfd4082e314015d78285fd2ff028ea8547ba954ee8dc1364b4",
+   "rozmiar": 295978,
+   "tekst": "teksty/aotmit/2024/061/ORP_554f5e4f91.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/061_ORP_554f5e4f_U_89_20240422_o_54_Abirateronum_off_20label.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-04-02 14:33:28",
+ "poprawiono": "2024-08-21 11:43:00",
+ "data_wplyniecia": "2024-03-22",
+ "nr": "61/2024",
+ "lp": 61,
+ "rok": 2024,
+ "produkt_lista": "Przygotowanie opinii Rady Przejrzystości w sprawie zastosowania abirateronum we wskazaniu pozarejestracyjnym: leczenie dorosłych pacjentów w ramach uzupełniającej hormonoterapii w skojarzeniu z terapią supresji androgenowej, z grupy wysokiego ryzyka po radioterapii radykalnej (wskazanie off-label), w ramach katalogu chemioterapii, załącznik C.87.b. OCTAN ABIRATERONU.",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

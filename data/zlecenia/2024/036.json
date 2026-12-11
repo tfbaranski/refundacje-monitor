@@ -1,0 +1,130 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8390-36-2024-zlc",
+ "pola": {
+  "produkt": "Akeega, Niraparyb Abirateron, Tabletki powlekane, 100 mg/500 mg, 56, tabl., GTIN: 05413868122459, Akeega, Niraparyb Abirateron, Tabletki powlekane, 50 mg/500 mg, 56, tabl., GTIN: 05413868122442,",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2120.2023.14.MKO PLR.4500.2121.2023.16.MKO; 11.03.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "07.06.2024r. OT.423.1.17.2024 Wniosek o objęcie refundacją produktu leczniczego Akeega (niraparyb + octan abirateronu) we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego B.56. „Leczenie chorych na raka gruczołu krokowego (ICD-10: C61)” 1. Katarzyna Maria Martys Uwaga nr 1 do „Str. 16, Str. 31, Str. 39” Przedstawiono dyskusję dotyczącą możliwości włączenia do leczenia produktem leczniczym Akeega pacjentów, którzy w pierwszej linii leczenia mCRPC stosowali chemioterapię. Agencja podtrzymuje stanowisko przedstawione w AWA. Brak jest danych klinicznych dot. skuteczności i bezpieczeństwa leku Akeega w tej grupie pacjentów, co przekłada się na niepewność w kwestii użyteczności kosztowej ocenianej technologii względem odpowiednich komparatorów oraz szacunki analizy wpływu na budżet. Uwaga nr 2 do „Str. 46” W uwadze Wnioskodawca odniósł się do braku wykazania istotności statystycznej dla drugorzędowych punktów końcowych w badaniu MAGNITUDE. Za badaniem MAGNITUDE należy wskazać, iż w związku z hierarchicznym testowaniem drugorzędowych punktów końcowych, przyjęto granicę istotności statystycznej na poziomie P=0,0001. W związku z powyższym, nie należy odnosić uzyskanych wyników do wskazanego w komentarzu Wnioskodawcy progu istotności statystycznej wynoszącego p=0,05. Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 36/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/036/AW/36_AW_OT.423.1.17.2024_Akeega_AR_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "15ade7b4165e0914b58afb934cf60eac59aee1e92450d160b30634c465db0223",
+   "rozmiar": 380312,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/036_AW_15ade7b4_36_AW_OT.423.1.17.2024_Akeega_AR_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 36/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/036/AW/36_AW_OT.423.1.17.2024_Akeega_APD_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "9eed2b29a4476fa60cff156a52e60fda449b1dad82366f9e8a175ed8000d10fe",
+   "rozmiar": 2416487,
+   "tekst": "teksty/aotmit/2024/036/AW_9eed2b29a4.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/036_AW_9eed2b29_36_AW_OT.423.1.17.2024_Akeega_APD_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 36/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/036/AW/36_AW_OT.423.1.17.2024_Akeega_AKL_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b420382f185f7a17263a4c1905638e802e3a4c4f4d9b883d1bb5f4f32cb20fd7",
+   "rozmiar": 5840882,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/036_AW_b420382f_36_AW_OT.423.1.17.2024_Akeega_AKL_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 36/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/036/AW/36_AW_OT.423.1.17.2024_Akeega_AE_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "17066808af3f7dfadd611229a1f6a2d5637b268d93d89161db15b7b3e292b63d",
+   "rozmiar": 2525574,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/036_AW_17066808_36_AW_OT.423.1.17.2024_Akeega_AE_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 36/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/036/AW/36_AW_OT.423.1.17.2024_Akeega_BIA_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "a9db36f0a3b34a42bf7e9f4ac9dce3be8cbe54f3453a452534d5d20511fa04e6",
+   "rozmiar": 1313613,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/036_AW_a9db36f0_36_AW_OT.423.1.17.2024_Akeega_BIA_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 36/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/036/AW/36_AW_OT.423.1.17.2024_Akeega_Uzupelnienia_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "ab57346d62475c87e4461f7a375a8de4fe1ce9da65a5b14eeb2ec0043faa6c68",
+   "rozmiar": 685724,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/036_AW_ab57346d_36_AW_OT.423.1.17.2024_Akeega_Uzupelnienia_REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 36/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/036/AWA/36_AWA_OT.423.1.17.2024_Akeega_29.05.2024_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "685a21f2f44d17687fb6a54c63ddd893523936f5dab9bf2c8970b18cbdc674fc",
+   "rozmiar": 1783900,
+   "tekst": "teksty/aotmit/2024/036/AWA_685a21f2f4.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/036_AWA_685a21f2_36_AWA_OT.423.1.17.2024_Akeega_29.05.2024_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 36/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/036/UW/36_UW_FORM_OT.423.1.17.2024_Akeega.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "388a86d3f49a8e253773ce7e8f90f8c5ff7696af6b243ce4e63791b2d426ea03",
+   "rozmiar": 53719,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/036_UW_388a86d3_36_UW_FORM_OT.423.1.17.2024_Akeega.docx"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "36_UW_1_K.Martys.pdf",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/036/UW/36_UW_1_K.Martys.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "2b53e7392b2ff40188558a41b27afefca1d8a432e849cdd42ca6179a1531e4cc",
+   "rozmiar": 2515473,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/036_UW_2b53e739_36_UW_1_K.Martys.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 53/2024 do zlecenia 36/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/036/SRP/U_144_20240610_s_53_Akeega_w%20ref.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "313e9f3cc3a7b923493d477924848da4dc2dd63aedbf177cbca4adfec7d4f373",
+   "rozmiar": 272006,
+   "tekst": "teksty/aotmit/2024/036/SRP_313e9f3cc3.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/036_SRP_313e9f3c_U_144_20240610_s_53_Akeega_w_20ref.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 56/2024 do zlecenia MZ nr 36/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/036/REK/2024%2006%2014%20BP%20RP%2056_2024%20Akeega%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "f5e04c689ca3584ea87e3817047eaf2f9e33a0fc585405a09ba967162c8588ba",
+   "rozmiar": 442567,
+   "tekst": "teksty/aotmit/2024/036/REK_f5e04c689c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/036_REK_f5e04c68_2024_2006_2014_20BP_20RP_2056_2024_20Akeega_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Lp.",
+  "1."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Akeega (niraparyb + octan abirateronu) we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego B.56. „Leczenie chorych na raka gruczołu krokowego (ICD-10: C61)”",
+ "awa_nr": "OT.423.1.17.2024",
+ "utworzono": "2024-03-27 11:47:00",
+ "poprawiono": "2024-07-04 13:05:54",
+ "data_wplyniecia": "2024-03-11",
+ "nr": "36/2024",
+ "lp": 36,
+ "rok": 2024,
+ "produkt_lista": "Akeega, Niraparyb Abirateron, Tabletki powlekane, 100 mg/500 mg, 56, tabl., GTIN: 05413868122459, Akeega, Niraparyb Abirateron, Tabletki powlekane, 50 mg/500 mg, 56, tabl., GTIN: 05413868122442,",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

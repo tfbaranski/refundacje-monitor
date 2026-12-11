@@ -1,0 +1,52 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8572-110-2024-zlc",
+ "pola": {
+  "produkt": "Wzmacniana proteza zębowa – pacjent z epilepsją",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "DLG.747.18.2024.TK; 10.07.2024",
+  "dotyczy": "Przygotowania rekomendacji odnośnie wprowadzenia do świadczeń gwarantowanych z zakresu leczenia stomatologicznego świadczenia pt. „Wzmacniana proteza zębowa – pacjent z epilepsją”"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/110/RPT/2024%2012%2018%20WS.420.9.2024_wzmacniana%20proteza%20zębowa_zakreślenia_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "f2d6f8907f2428b8d4eff0ae1bb5776932207752bb3803b938cda3f2bf06d5a9",
+   "rozmiar": 1321127,
+   "tekst": "teksty/aotmit/2024/110/RPT_f2d6f8907f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/110_RPT_f2d6f890_2024_2012_2018_20WS.420.9.2024_wzmacniana_20proteza_20zebowa_zakreslenia_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 152/2024 do zlecenia 110/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/110/SRP/U_356_20241223_s_152_proteza%20zębowa_kw%20sw_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "651c5479c96d2b51c5913d3662fe43eab70de62be8f0cb4c94a45f4e6e6cb453",
+   "rozmiar": 282944,
+   "tekst": "teksty/aotmit/2024/110/SRP_651c5479c9.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/110_SRP_651c5479_U_356_20241223_s_152_proteza_20zebowa_kw_20sw_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 160/2024 do zlecenia MZ nr 110/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/110/REK/2025%2001%2003%20BP%20Rekomendacja%20nr%20160%202024%20wzmacniana%20proteza%20epilepsja%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "88ed6f3f9428d46c718ce5375d6cc52d3d20e9e3ef7fe7e75f3d06e4eb667d40",
+   "rozmiar": 336540,
+   "tekst": "teksty/aotmit/2024/110/REK_88ed6f3f94.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/110_REK_88ed6f3f_2025_2001_2003_20BP_20Rekomendacja_20nr_20160_202024_20wzmacniana_20proteza_20epilepsja_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-07-24 14:22:58",
+ "poprawiono": "2025-01-08 14:28:15",
+ "data_wplyniecia": "2024-07-10",
+ "nr": "110/2024",
+ "lp": 110,
+ "rok": 2024,
+ "produkt_lista": "Wzmacniana proteza zębowa – pacjent z epilepsją",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

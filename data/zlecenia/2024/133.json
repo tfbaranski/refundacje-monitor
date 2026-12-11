@@ -1,0 +1,102 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8616-133-2024-zlc",
+ "pola": {
+  "produkt": "Filsuvez, Birch bark extract, Żel, 100 mg/g, 30 g, GTIN: 05397203001473",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku refundacyjnego w aptece na receptę w całym zakresie zarejestrowanych wskazań i przeznaczeń",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1860.2024.7.ZLE; 06.08.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "14.11.2024r. BIP – 133/2024, analiza nr OT.423.0.5.2024 Filsuvez (ekstrakt z kory brzozowej, Oleogel-S10) we wskazaniu: leczenie ran o częściowej grubości związanych z postacią dystroficzną i postacią graniczną pęcherzowego oddzielania się naskórka u pacjentów w wieku 6 miesięcy i starszych) Sławomir Rynkiewicz Amryt Pharmaceuticals DAC Uwaga 1. stanowi podsumowanie wyników analizy klinicznej. Nie wpływa na wnioskowania AWA. Uwaga 2. dotyczy ograniczenia analizy klinicznej, jakim jest brak istotnych statystycznie, długoterminowych danych klinicznych. Wnioskodawca zwraca uwagę, że wniosek dotyczy choroby rzadkiej z objawami dokuczliwymi dla pacjentów i ich rodzin, a „wnioskowanie o skuteczności wnioskowanej interwencji wyłącznie na podstawie danych statystycznych, w oderwaniu od realnego jej wpływu na redukcję najbardziej dokuczliwych objawów choroby a tym samym ułatwienie codziennego funkcjonowania chorych i ich rodzin jest niezasadne”. Analitycy w Analizie Weryfikacyjnej przedstawili wyniki badania EASE zgodnie z publikacją źródłową oraz analizami wnioskodawcy. Zastosowane metody statystyczne są powszechnie przyjętą i obiektywną oceną różnic między porównywanymi terapiami w badaniach klinicznych. Uwaga nie wpływa na wnioskowanie. Uwaga 3. dotyczy braku uwzględnienia wastage w analizie podstawowej. Wnioskodawca zwraca uwagę, że wariant uwzględniający wastage znacznie odbiega od polskiej praktyki klinicznej. Wariant został przetestowany w analizie wrażliwości x xxx xxxxxxx xxxxxxxxxxxxx Uwaga 4. dotyczy walidacji zewnętrznej modelu ekonomicznego, tj. porównania modelowanych kosztów CCM pomiędzy krajami europejskimi. Analitycy Agencji podtrzymują swoje stanowisko – wnioskowanie na podstawie przedstawionych danych kosztowych jest utrudnione. Uwaga 5. dotyczy xxxxxxxxxxxx xxx xx xxxxxxx xxxxxxxxxxx xxxxxxxxx xxxxxxxxxxxx xxxxxx xxx x xxxxxxxxxxxx xxxxxxxxxx xxxxxxxxxxx xxxxxx xxxxxxxx xxxx xxxxxxxxxxxxx xxxxx xxxx xxxxxxxxxxxx xxxxxxxx xx xxxxxx xxxxxxxxxxx xxxxxxxxx x xxxxxxxxx xxxxxxxxxxxxxx x xxxxxxxxxx xxxxxxxxxx xxx"
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 133/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/133/AW/Filsuvez%20(Oleogel-S10)_APD_1.1_na%20czarno.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "7fae59a42c12d47db1ba78767f8becfc1a407bcfee2816b9be1d5fe3d667ee84",
+   "rozmiar": 1204516,
+   "tekst": "teksty/aotmit/2024/133/AW_7fae59a42c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/133_AW_7fae59a4_Filsuvez_20_Oleogel-S10__APD_1.1_na_20czarno.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 133/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/133/AW/Filsuvez%20(oleogel-S10)_AKL_1.1_na%20czarno.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "5673442cc8cd788e60bd5d2bf4be058caf50beada911dfdec3e531870f79c06b",
+   "rozmiar": 2830803,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/133_AW_5673442c_Filsuvez_20_oleogel-S10__AKL_1.1_na_20czarno.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 133/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/133/AW/Filsuvez®%20(Oleogel-S10)_AE_1.1_na%20czarno.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "8995f24a8cf44db4996c8c417021694a69f236e75e835e1e5d6428e4bbccb157",
+   "rozmiar": 2061949,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/133_AW_8995f24a_Filsuvez_20_Oleogel-S10__AE_1.1_na_20czarno.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 133/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/133/AW/Filsuvez®%20(Oleogel-S10)_BIA_1.1_na%20czarno.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "1383c37167c301f185e771aa2ece8ac311419c7b0e423c73f03cc5402a3c8c3e",
+   "rozmiar": 916222,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/133_AW_1383c371_Filsuvez_20_Oleogel-S10__BIA_1.1_na_20czarno.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 133/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/133/AWA/2024%2011%2005%20OT%20AWA%20Filsuvez%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e34aaee50ff0de0471713c1ea483df27471f948f33c31745b595d40e43df5532",
+   "rozmiar": 5355959,
+   "tekst": "teksty/aotmit/2024/133/AWA_e34aaee50f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/133_AWA_e34aaee5_2024_2011_2005_20OT_20AWA_20Filsuvez_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 133/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/133/UW/133_UW_FORM_OT.423.0.5.2024_Filsuvez.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "2c905d790ac36da9de389a5e703b242c8dd6d75ae298e5161d33a470cc1fd774",
+   "rozmiar": 62555,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/133_UW_2c905d79_133_UW_FORM_OT.423.0.5.2024_Filsuvez.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 127/2024 do zlecenia 133/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/133/SRP/U_308_20241118_s_127_Filsuvez_w_ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b2e3c5fbe241c3bd61208c945cbd5541cdf52a1af49e81ede1544e98e7f4f2b6",
+   "rozmiar": 249865,
+   "tekst": "teksty/aotmit/2024/133/SRP_b2e3c5fbe2.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/133_SRP_b2e3c5fb_U_308_20241118_s_127_Filsuvez_w_ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 131/2024 do zlecenia MZ nr 133/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/133/REK/2024%2012%2003%20BP%20Rekomendacja%20nr%20131%202024%20Filsuvez%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "5f79ed5545ee65f2c9011bc157e3775d149630284858a8243094f8fd2785a5ff",
+   "rozmiar": 392816,
+   "tekst": "teksty/aotmit/2024/133/REK_5f79ed5545.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/133_REK_5f79ed55_2024_2012_2003_20BP_20Rekomendacja_20nr_20131_202024_20Filsuvez_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Sławomir Rynkiewicz Amryt Pharmaceuticals DAC"
+ ],
+ "awa_tytul": "Filsuvez (ekstrakt z kory brzozowej, Oleogel-S10) we wskazaniu: leczenie ran o częściowej grubości związanych z postacią dystroficzną i postacią graniczną pęcherzowego oddzielania się naskórka u pacjentów w wieku 6 miesięcy i starszych)",
+ "awa_nr": "BIP – 133/2024, analiza nr OT.423.0.5.2024",
+ "utworzono": "2024-08-12 17:11:09",
+ "poprawiono": "2024-12-06 14:38:50",
+ "data_wplyniecia": "2024-08-06",
+ "nr": "133/2024",
+ "lp": 133,
+ "rok": 2024,
+ "produkt_lista": "Filsuvez, Birch bark extract, Żel, 100 mg/g, 30 g, GTIN: 05397203001473",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

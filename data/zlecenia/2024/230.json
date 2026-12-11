@@ -1,0 +1,52 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8817-230-2024-zlc",
+ "pola": {
+  "produkt": "Pobranie materiału z szyjki macicy do przesiewowego badania cytologicznego (cytologia klasyczna)",
+  "podstawa": "art. 31 e ust o św.",
+  "znak": "DLG.748.39.2024.EM; 09.12.2024",
+  "dotyczy": "Wydania rekomendacji w sprawie zasadności usunięcia świadczenia opieki zdrowotnej z wykazu świadczeń gwarantowanych w zakresie programów zdrowotnych w części dotyczącej Programu profilaktyki raka szyjki macicy: pobranie materiału z szyjki macicy do przesiewowego badania cytologicznego (cytologia klasyczna)"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/230/RPT/2025%2001%2002%20WS.421.3.2024%20usunięcie%20CC.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "bd3d905daeb4df4261a04c0a429e7951b736ba60c0b672ad40fc680ae5a4d161",
+   "rozmiar": 2224755,
+   "tekst": "teksty/aotmit/2024/230/RPT_bd3d905dae.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/230_RPT_bd3d905d_2025_2001_2002_20WS.421.3.2024_20usuniecie_20CC.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 5/2025 do zlecenia 230/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/230/SRP/U_11_20250107_s_5_cytologia_31h_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "4f440ac6510b1d8cdea70c71a1e6a7e78bcdd94e2556c0d8c1d0bdc2bea2a149",
+   "rozmiar": 280925,
+   "tekst": "teksty/aotmit/2024/230/SRP_4f440ac651.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/230_SRP_4f440ac6_U_11_20250107_s_5_cytologia_31h_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 1/2025 do zlecenia 230/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/230/REK/RP_1_2025_cytologia%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "7cbc592ba9dbcfb00988af5842763cce404149e6dc043181555591e018e2adc5",
+   "rozmiar": 379189,
+   "tekst": "teksty/aotmit/2024/230/REK_7cbc592ba9.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/230_REK_7cbc592b_RP_1_2025_cytologia_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-12-19 16:57:23",
+ "poprawiono": "2025-03-11 14:15:03",
+ "data_wplyniecia": "2024-12-09",
+ "nr": "230/2024",
+ "lp": 230,
+ "rok": 2024,
+ "produkt_lista": "Pobranie materiału z szyjki macicy do przesiewowego badania cytologicznego (cytologia klasyczna)",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

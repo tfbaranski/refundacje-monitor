@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8539-96-2024-zlc",
+ "pola": {
+  "produkt": "XMTVI Maxamum, proszek doustny, puszka 500 g, wytwórca: SHS International we wskazaniu: acyduria metylomalonowa/propionowa u pacjentów pediatrycznych od 8. roku życia i dorosłych, w tym kobiet ciężarnych. XMTVI Maxamaid proszek doustny, puszka, 500 g, wytwórca: SHS we wskazaniu: acyduria metylomalonowa/propionowa u niemowląt i małych dzieci",
+  "wskazanie": "acyduria metylomalonowa/propionowa u pacjentów pediatrycznych od 8. roku życia i dorosłych, w tym kobiet ciężarnych oraz propionowa u niemowląt i małych dzieci",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45341. 429.2024.2.AD; 10.05.2024",
+  "dotyczy": "zbadania zasadności wydawania zgód na refundację środków spożywczych specjalnego przeznaczenia żywieniowego"
+ },
+ "dokumenty": [
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 133/2024 do zlecenia 96/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/096/SRP/U_315_20241125_s_133_XMTVI%20Maxamum_Maxamaid_import_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "a84a5f8b8000fadf5c0dc49370688465a7a7e9750bd8492eda0a64c1f9017f93",
+   "rozmiar": 265818,
+   "tekst": "teksty/aotmit/2024/096/SRP_a84a5f8b80.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/096_SRP_a84a5f8b_U_315_20241125_s_133_XMTVI_20Maxamum_Maxamaid_import_REOPTR.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/096/RPT/OT.4211.18.2024%20XMTVI%20Maxamum,%20XMTVI%20Maxamaid%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "7f7f93c9a9adc4163146ddfcc0701f48043d9b93a268d9f279ec02ef7a644afb",
+   "rozmiar": 614170,
+   "tekst": "teksty/aotmit/2024/096/RPT_7f7f93c9a9.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/096_RPT_7f7f93c9_OT.4211.18.2024_20XMTVI_20Maxamum_20XMTVI_20Maxamaid_20BIP.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 138/2024 do zlecenia 96/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/096/REK/2024%2012%2004%20BP%20RP%20nr%20138_2024%20Maxamum_%20Maxamaid%20do%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e9a1ae8930ae7c49847c64becda4c83a5ea61f8414a6378e8e2bf9778fbe207d",
+   "rozmiar": 354890,
+   "tekst": "teksty/aotmit/2024/096/REK_e9a1ae8930.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/096_REK_e9a1ae89_2024_2012_2004_20BP_20RP_20nr_20138_2024_20Maxamum__20Maxamaid_20do_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-05-23 15:19:25",
+ "poprawiono": "2024-12-06 13:58:29",
+ "data_wplyniecia": "2024-05-10",
+ "nr": "96/2024",
+ "lp": 96,
+ "rok": 2024,
+ "produkt_lista": "XMTVI Maxamum, proszek doustny, puszka 500 g, wytwórca: SHS International we wskazaniu: acyduria metylomalonowa/propionowa u pacjentów pediatrycznych od 8. roku życia i dorosłych, w tym kobiet ciężarnych. XMTVI Maxamaid proszek doustny, puszka, 500 g, wytwórca: SHS we wskazaniu: acyduria metylomalonowa/propionowa u niemowląt i małych dzieci",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

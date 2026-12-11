@@ -1,0 +1,42 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8799-222-2024-zlc",
+ "pola": {
+  "produkt": "Utworzenie wspólnej grupy limitowej (z grup: 1078.0 – Sorafenib oraz 1078.1 – Sorafenib-2), w ramach której finansowana będzie substancja czynna sorafenib, we wszystkich zarejestrowanych wskazaniach – w kategorii dostępności, o której mowa w art. 6 ust. 1 pkt 3 lit. a ustawy o refundacji.",
+  "podstawa": "art. 15 ust. 3 ust. ref.",
+  "znak": "PLR2.4503.3.2.2024.KK; 25.11.2024",
+  "dotyczy": "Przygotowanie opinii Prezesa Agencji"
+ },
+ "dokumenty": [
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 31/2025 do zlecenia 222/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/222/ORP/U_50_20250217_o_31_sorefenib_inna_zacz_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "a1c266b86cf761f4a25414a0a6c9b529d78d39a7052e680685a7ce98dd29ddaf",
+   "rozmiar": 364272,
+   "tekst": "teksty/aotmit/2024/222/ORP_a1c266b86c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/222_ORP_a1c266b8_U_50_20250217_o_31_sorefenib_inna_zacz_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Opinia nr 15/2025 do zlecenia MZ nr 222/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/222/REK/2025%2002%2017%20BP%20wspolna%20gr%20lim%20sorafenib.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "6143656de12ed78fc8bde30f134be14ea907f7463c7bd71ac9f0dec80460d81d",
+   "rozmiar": 289107,
+   "tekst": "teksty/aotmit/2024/222/REK_6143656de1.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/222_REK_6143656d_2025_2002_2017_20BP_20wspolna_20gr_20lim_20sorafenib.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-12-04 10:28:36",
+ "poprawiono": "2025-02-21 09:27:23",
+ "data_wplyniecia": "2024-11-25",
+ "nr": "222/2024",
+ "lp": 222,
+ "rok": 2024,
+ "produkt_lista": "Zasadność przeniesienia substancji czynnej sorafenib z programu lekowego: B.119. LECZENIE PACJENTÓW ZE ZRÓŻNICOWANYM RAKIEM TARCZYCY (ICD-10: C 73), do katalogu leków refundowanych w chemioterapii",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

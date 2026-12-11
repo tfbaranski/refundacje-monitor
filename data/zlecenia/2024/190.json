@@ -1,0 +1,62 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8736-190-2024-zlc",
+ "pola": {
+  "produkt": "Przygotowanie opinii w sprawie oceny zasadności rozszerzenia kryteriów kwalifikacji do profilaktycznej mastektomii jak i uwzględnienia różnych wariantów realizacji świadczenia w zależności od terminu wykonania rekonstrukcji piersi w związku z profilaktyczną mastektomią (jednoczasowo albo dwuetapowo albo bez rekonstrukcji piersi) wraz z określeniem nowych minimalnych warunków jego realizacji.",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "DLG.742.3.2024.MGL; 25.07.2024",
+  "dotyczy": "Zlecenie dotyczy przygotowania opinii w sprawie oceny zasadności rozszerzenia kryteriów kwalifikacji do profilaktycznej mastektomii jak i uwzględnienia różnych wariantów realizacji świadczenia w zależności od terminu wykonania rekonstrukcji piersi w związku z profilaktyczną mastektomią (jednoczasowo albo dwuetapowo albo bez rekonstrukcji piersi) wraz z określeniem nowych minimalnych warunków jego realizacji."
+ },
+ "dokumenty": [
+  {
+   "typ": "OPZ",
+   "nazwa": "Opinia do zlecenia 190/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/190/OPZ/Opinia%20BP.422.21.2024.AP%20mastektomia%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "8de867941a1e0f9262a6bf35fcffd2e2e7b921a081656e6c6a8a0355c3569e92",
+   "rozmiar": 381250,
+   "tekst": "teksty/aotmit/2024/190/OPZ_8de867941a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/190_OPZ_8de86794_Opinia_20BP.422.21.2024.AP_20mastektomia_20BIP.pdf"
+  },
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 172/2024 do zlecenia 190/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/190/ORP/U_285_20241028_o_172_mastektomia_inna_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e26fbd4d6fd4b93f04d55ee0609783513383d1339ff3d05e404d58daa9348fb9",
+   "rozmiar": 310559,
+   "tekst": "teksty/aotmit/2024/190/ORP_e26fbd4d6f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/190_ORP_e26fbd4d_U_285_20241028_o_172_mastektomia_inna_zacz.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/190/RPT/WS.420.14.2024%20Profilaktyczna%20mastektomia%20Raport%20zakreślenia_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "09bf4afa51dc96755e9ac55006c2a6554ba70a9016dc9d0b49f6bf973913114f",
+   "rozmiar": 3685479,
+   "tekst": "teksty/aotmit/2024/190/RPT_09bf4afa51.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/190_RPT_09bf4afa_WS.420.14.2024_20Profilaktyczna_20mastektomia_20Raport_20zakreslenia_REOPTR.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Errata",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/190/RPT/WS.420.14.2024%20Errata%20do%20raportu%20Profilaktyczna%20mastektomia.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "3f06f8061a04623d2ba79f4c2ea616148142d7aa0cdcb0a644199ec934c7cb33",
+   "rozmiar": 87091,
+   "tekst": "teksty/aotmit/2024/190/RPT_3f06f8061a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/190_RPT_3f06f806_WS.420.14.2024_20Errata_20do_20raportu_20Profilaktyczna_20mastektomia.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-11-07 08:35:58",
+ "poprawiono": "2024-12-05 16:38:35",
+ "data_wplyniecia": "2024-07-25",
+ "nr": "190/2024",
+ "lp": 190,
+ "rok": 2024,
+ "produkt_lista": "Przygotowanie opinii w sprawie oceny zasadności rozszerzenia kryteriów kwalifikacji do profilaktycznej mastektomii jak i uwzględnienia różnych wariantów realizacji świadczenia w zależności od terminu wykonania rekonstrukcji piersi w związku z profilaktyczną mastektomią (jednoczasowo albo dwuetapowo albo bez rekonstrukcji piersi) wraz z określeniem nowych minimalnych warunków jego realizacji.",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

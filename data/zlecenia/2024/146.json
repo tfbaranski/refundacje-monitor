@@ -1,0 +1,43 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8646-146-2024-zlc",
+ "pola": {
+  "produkt": "Przygotowanie materiałów analitycznych, dotyczących zasadności przeniesienia substancji czynnej lapatynibu z programu lekowego: B.9. LECZENIE CHORYCH NA RAKA PIERSI (ICD-10: C50) do katalogu leków refundowanych w chemioterapii oraz wydanie opinii Rady Przejrzystości w przedmiotowym zakresie",
+  "wskazanie": "LECZENIE CHORYCH NA RAKA PIERSI (ICD-10: C50)",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4504.774.2024.MK.2; 26.06.2024",
+  "dotyczy": "Przygotowania materiałów analitycznych i opinii Rady Przejrzystości"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/146/RPT/OT.422.0.28.2024%20zmiana%20kategorii%20lapatynib%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "895aa8d87703f7de8d3c115e7f46d9ba7d97c202505cd311157f44233b295c60",
+   "rozmiar": 602772,
+   "tekst": "teksty/aotmit/2024/146/RPT_895aa8d877.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/146_RPT_895aa8d8_OT.422.0.28.2024_20zmiana_20kategorii_20lapatynib_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 122/2024 do zlecenia 146/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/146/ORP/U_207_20240812_o_122_%20lapatynib_inna.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "9391b37ee970baffb239330b1081ccab97867e12bf42871b180cdbf980a601e3",
+   "rozmiar": 266711,
+   "tekst": "teksty/aotmit/2024/146/ORP_9391b37ee9.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/146_ORP_9391b37e_U_207_20240812_o_122__20lapatynib_inna.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-08-23 15:55:44",
+ "poprawiono": "2024-09-26 15:09:29",
+ "data_wplyniecia": "2024-06-26",
+ "nr": "146/2024",
+ "lp": 146,
+ "rok": 2024,
+ "produkt_lista": "Przygotowanie materiałów analitycznych, dotyczących zasadności przeniesienia substancji czynnej lapatynibu z programu lekowego: B.9. LECZENIE CHORYCH NA RAKA PIERSI (ICD-10: C50) do katalogu leków refundowanych w chemioterapii oraz wydanie opinii Rady Przejrzystości w przedmiotowym zakresie",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

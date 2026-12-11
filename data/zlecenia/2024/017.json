@@ -1,0 +1,124 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8339-17-2024-zlc",
+ "pola": {
+  "produkt": "Tepkinly, Epcoritamabum, Koncentrat do sporządzania roztworu do wstrzykiwań, 4 mg/0,8 ml, 1 fiolka 0,8 ml, kod GTIN: 08054083026503,Tepkinly, Epcoritamabum, Roztwór do wstrzykiwań, 48 mg, 1 fiolka 0,8 ml, kod GTIN: 08054083026497",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2125.2023.21.PRU; PLR.4500.2126.2023.21.PRU; 06.02.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "18.04.2024 r. OT.423.1.9.2024 Łukasz Rokicki Uwaga: W uwadze przedstawiono opinię na temat zasadności refundacji epkorytamabu. Uwaga nie wpływa na wnioskowanie. Michał Witkowski W uwagach przedstawiono opinię na temat oszacowania liczebności populacji docelowej oraz korzyści wynikające z zastosowania skutecznego leczenia dla pacjentów z wnioskowanym wskazaniem. Uwagi nie wpływają na wnioskowanie. Tomasz Wróbel W uwagach przedstawiono możliwości leczenia pacjentów we wnioskowanym wskazaniu, ograniczenia wynikające z zastosowania terapii CAR-T oraz zasadność refundacji epkorytamabu. Przedstawiono również podsumowanie rekomendacji NCCN 2024 dotyczących leczenia DLBCL. Uwagi nie wpływają na wnioskowanie. Rozpatrzone Roman Markowski Uwaga 1 Uwaga zasadna. Tepkinly posiada status leku sierocego. Uwaga 2 W uwadze przedstawiono znaną Agencji argumentację dotyczącą zasadności przyjętego przez wnioskodawcę podejścia w doborze komparatorów. Agencja podtrzymuje swoje stanowisko. Uwaga 3 W uwadze przedstawiono znaną Agencji argumentację dotyczącą zasadności przyjętego przez wnioskodawcę podejścia w doborze komparatorów. Agencja podtrzymuje swoje stanowisko. Uwaga 4 Uwaga zasadna. W przytoczonej tabeli przedstawiono udziały terapii w scenariuszu nowym Analizy Wpływu na Budżet. Uwaga 5. W uwadze opatrzono komentarzem ograniczenia Analizy Wpływu na Budżet wskazane przez analityków Agencji. Agencja podtrzymuje swoje stanowisko. Aleksandra Butrym W uwadze przedstawiono ograniczenia wynikające z zastosowania terapii CAR-T oraz zasadność refundacji epkorytamabu. Uwaga nie wpływa na wnioskowanie. Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 17/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/017/AW/17_AWA_OT.423.1.9.2024_Tepkinly_APD_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "15f38dcf965e1540c1a28a1151e9f3d7a7ad82c098da1194fa1eba8fad32f1bf",
+   "rozmiar": 1413906,
+   "tekst": "teksty/aotmit/2024/017/AW_15f38dcf96.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/017_AW_15f38dcf_17_AWA_OT.423.1.9.2024_Tepkinly_APD_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 17/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/017/AW/17_AWA_OT.423.1.9.2024_Tepkinly_AKL_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "5014f56ce825d7c429d73e97943707a61f0710193728827c0c9d392f088c35b2",
+   "rozmiar": 2887872,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/017_AW_5014f56c_17_AWA_OT.423.1.9.2024_Tepkinly_AKL_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 17/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/017/AW/17_AWA_OT.423.1.9.2024_Tepkinly_AE_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "4d9659cdde97d5520d64e24e0260722c22c4dada49052ef3eb6c1288267d7810",
+   "rozmiar": 5930570,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/017_AW_4d9659cd_17_AWA_OT.423.1.9.2024_Tepkinly_AE_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 17/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/017/AW/17_AWA_OT.423.1.9.2024_Tepkinly_BIA_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "0d340add853fec259c81f2e73b9ecdf416a804910a9e54c2b5fd476131e349b3",
+   "rozmiar": 1008455,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/017_AW_0d340add_17_AWA_OT.423.1.9.2024_Tepkinly_BIA_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 17/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/017/AW/17_AWA_OT.423.1.9.2024_Tepkinly_AR_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "d012db27643ab94239e75458cbcd10355ee885c3128e831a18cb9721743c35d7",
+   "rozmiar": 1403384,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/017_AW_d012db27_17_AWA_OT.423.1.9.2024_Tepkinly_AR_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 17/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/017/AW/17_AWA_OT.423.1.9.2024_Tepkinly_odpowiedz_na_minimalne_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "6ee60b64c52caa6c448d1909cbc0e21c459dde8eff4408cd85e3616e75319391",
+   "rozmiar": 232007,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/017_AW_6ee60b64_17_AWA_OT.423.1.9.2024_Tepkinly_odpowiedz_na_minimalne_REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 17/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/017/AWA/17_AWA_OT.423.1.9.2024_Tepkinly_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e7c2fbc456a9830d5f1fc275edc25e55a2e3623a7efd927cc45c673b0601bc81",
+   "rozmiar": 940262,
+   "tekst": "teksty/aotmit/2024/017/AWA_e7c2fbc456.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/017_AWA_e7c2fbc4_17_AWA_OT.423.1.9.2024_Tepkinly_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 17/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/017/UW/17_UW_FORM_OT.423.1.9.2024_Tepkinly.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "a8c5d53fe6eec0a0deb9fb6141688e366d9c86f386896424df1c4aa993b4511a",
+   "rozmiar": 59577,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/017_UW_a8c5d53f_17_UW_FORM_OT.423.1.9.2024_Tepkinly.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 38/2024 do zlecenia 017/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/017/SRP/U_94_20240422_s_38_Tepkinly_w%20ref_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e82d046f08d13394943b46c8a823dd0b36456c46c9c33bc86800c7a9f292b2f4",
+   "rozmiar": 369662,
+   "tekst": "teksty/aotmit/2024/017/SRP_e82d046f08.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/017_SRP_e82d046f_U_94_20240422_s_38_Tepkinly_w_20ref_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja do zlecenia MZ nr 17/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/017/REK/2024%2004%2025%20BP%20Rekomendacja%20nr%2040_2024_Tepkinly_publikacja_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "2d44c92a00fddac8027a8a8cd70a09bbd9a07c9e12841119d7be12a0314ec87f",
+   "rozmiar": 417056,
+   "tekst": "teksty/aotmit/2024/017/REK_2d44c92a00.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/017_REK_2d44c92a_2024_2004_2025_20BP_20Rekomendacja_20nr_2040_2024_Tepkinly_publikacja_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Łukasz Rokicki",
+  "Michał Witkowski",
+  "Tomasz Wróbel",
+  "Roman Markowski",
+  "Aleksandra Butrym"
+ ],
+ "awa_tytul": "Tytuł analizy weryfikacyjnej Wniosek o objęcie refundacją leku Tepkinly (epkorytamab) w ramach programu lekowego „Leczenie chorych na chłoniaki B-komórkowe (ICD-10: C82, C83, C85)”",
+ "awa_nr": "OT.423.1.9.2024",
+ "utworzono": "2024-02-13 12:27:41",
+ "poprawiono": "2024-08-21 11:49:20",
+ "data_wplyniecia": "2024-02-06",
+ "nr": "17/2024",
+ "lp": 17,
+ "rok": 2024,
+ "produkt_lista": "Tepkinly, Epcoritamabum, Koncentrat do sporządzania roztworu do wstrzykiwań, 4 mg/0,8 ml, 1 fiolka 0,8 ml, kod GTIN: 08054083026503,Tepkinly, Epcoritamabum, Roztwór do wstrzykiwań, 48 mg, 1 fiolka 0,8 ml, kod GTIN: 08054083026497",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

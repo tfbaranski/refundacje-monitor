@@ -1,0 +1,43 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8525-89-2024-zlc",
+ "pola": {
+  "produkt": "Przygotowanie opinii dotyczącej zasadności rozdzielenia grupy limitowej 22.0 Heparyny drobnocząsteczkowe i leki o działaniu heparyn drobnocząsteczkowych na dwie osobne grupy: 22.0. - Heparyny drobnocząsteczkowe i leki o działaniu heparyn drobnocząsteczkowych (obecnie substancje czynne: enoksaparyna sodu, nadroparyna wapnia); 22.1. – Leki przeciwzakrzepowe – bezpośrednie inhibitory trombiny i czynnika Xa (obecnie substancje czynne: apiksaban, eteksylan dabigatranu, rywaroksaban)",
+  "wskazanie": "leczenie i profilaktyka żylnej choroby zakrzepowo-zatorowej",
+  "podstawa": "art. 15 ust. 3 ust. ref.",
+  "znak": "PLR2.4504.428.2024.2.JW; 04.04.2024",
+  "dotyczy": "przygotowania opinii"
+ },
+ "dokumenty": [
+  {
+   "typ": "ORP",
+   "nazwa": "Opinia Prezesa Agencji do zlecenia 89/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/089/2024%2005%2014%20Opinia%20BP.422.10.2024.MKS%20rozdzielenie%20GL%2022.0%20egz%20do%20wysyłki%20PDR-sig.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b43403ea19d8c45bc8b8429f08c616965f02b9d6e851e5851a07172208859c54",
+   "rozmiar": 403863,
+   "tekst": "teksty/aotmit/2024/089/ORP_b43403ea19.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/089_ORP_b43403ea_2024_2005_2014_20Opinia_20BP.422.10.2024.MKS_20rozdzielenie_20GL_2022.0_20egz_20do_20wysyki_20PDR-sig.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/089/RPT/089_OT.422.0.12.2024_Heparyny_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "5e9b7ea48636835a353d38a0bc825974d624a4e9c41de691a813153f76305585",
+   "rozmiar": 836987,
+   "tekst": "teksty/aotmit/2024/089/RPT_5e9b7ea486.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/089_RPT_5e9b7ea4_089_OT.422.0.12.2024_Heparyny_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-05-23 15:17:07",
+ "poprawiono": "2024-05-28 20:51:47",
+ "data_wplyniecia": "2024-04-04",
+ "nr": "89/2024",
+ "lp": 89,
+ "rok": 2024,
+ "produkt_lista": "Przygotowanie opinii dotyczącej zasadności rozdzielenia grupy limitowej 22.0 Heparyny drobnocząsteczkowe i leki o działaniu heparyn drobnocząsteczkowych na dwie osobne grupy: 22.0. - Heparyny drobnocząsteczkowe i leki o działaniu heparyn drobnocząsteczkowych (obecnie substancje czynne: enoksaparyna sodu, nadroparyna wapnia); 22.1. – Leki przeciwzakrzepowe – bezpośrednie inhibitory trombiny i czynnika Xa (obecnie substancje czynne: apiksaban, eteksylan dabigatranu, rywaroksaban)",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

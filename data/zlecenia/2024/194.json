@@ -1,0 +1,43 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8744-194-2024-zlc",
+ "pola": {
+  "produkt": "Veoza, fezolinetantum, tabletki powlekane 45 mg",
+  "wskazanie": "leczenie umiarkowanych do ciężkich objawów naczynioruchowych (ang. vasomotor symptom, VMS) związanych z menopauzą u pacjentekwtrakcie profilaktycznej antyestrogenowej hormonoterapii w oparciu o tamoksyfen z powodu przedinwazyjnego raka piersi",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.1180.2024.1.AB; 18.10.2024",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport do zlecenia 194/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/194/RPT/OT.4211.36.2024_Veoza_28112024_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "a32cd44d51825a346a4322c4dbf449675b4c517de9f8ff7e35eb51b75caf8e5c",
+   "rozmiar": 599199,
+   "tekst": "teksty/aotmit/2024/194/RPT_a32cd44d51.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/194_RPT_a32cd44d_OT.4211.36.2024_Veoza_28112024_BIP.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 143/2024 do zlecenia 194/2024.",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/194/REK/BP%20RP%20nr%20143_2024%20Veoza%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "8eed0c038bd53e716874c16550e2ffba007df14b0d8534e56ac725d50343d5a1",
+   "rozmiar": 462525,
+   "tekst": "teksty/aotmit/2024/194/REK_8eed0c038b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/194_REK_8eed0c03_BP_20RP_20nr_20143_2024_20Veoza_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-11-07 10:28:15",
+ "poprawiono": "2024-12-13 11:45:36",
+ "data_wplyniecia": "2024-10-18",
+ "nr": "194/2024",
+ "lp": 194,
+ "rok": 2024,
+ "produkt_lista": "Veoza, fezolinetantum, tabletki powlekane 45 mg",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

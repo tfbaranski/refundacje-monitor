@@ -1,0 +1,52 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8869-236-2024-zlc",
+ "pola": {
+  "produkt": "Zmiana brzmienia wskazania refundacyjnego dla produktów zawierających methylphenidat",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4503.2.3.2024.KK; 09.12.2024",
+  "dotyczy": "Przygotowania materiałów analitycznych, opinii Rady Przejrzystości, opinii Prezesa Agencji"
+ },
+ "dokumenty": [
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 18/2025 do zlecenia 236/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/236/ORP/U_36_20250203_o_18_methylphenidat_inna_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "1f012763810649b21da90e5dc718b12864b008cdfbe8bec3ea7f2c0de648c295",
+   "rozmiar": 277754,
+   "tekst": "teksty/aotmit/2024/236/ORP_1f01276381.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/236_ORP_1f012763_U_36_20250203_o_18_methylphenidat_inna_zacz.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/236/RPT/WS.422.1.2025_Methylphenidat_ADHD_zakreślenia_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "a721c22a34fc67ec556d485d9efed73480eb4917882414d76bae0d30018087ed",
+   "rozmiar": 1303621,
+   "tekst": "teksty/aotmit/2024/236/RPT_a721c22a34.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/236_RPT_a721c22a_WS.422.1.2025_Methylphenidat_ADHD_zakreslenia_REOPTR.pdf"
+  },
+  {
+   "typ": "OPZ",
+   "nazwa": "Opinia Prezesa do zlecenia 236/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/236/OPZ/2025%2002%2007%20BP%20zmiana%20wskazania%20metylofenidat.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "022f6700323b1ceba961309a5bbbcec028f4e0a60be68c63f876e32885caa3ed",
+   "rozmiar": 283966,
+   "tekst": "teksty/aotmit/2024/236/OPZ_022f670032.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/236_OPZ_022f6700_2025_2002_2007_20BP_20zmiana_20wskazania_20metylofenidat.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-02-03 12:13:14",
+ "poprawiono": "2025-09-29 16:29:14",
+ "data_wplyniecia": "2024-12-09",
+ "nr": "236/2024",
+ "lp": 236,
+ "rok": 2024,
+ "produkt_lista": "Zmiana brzmienia wskazania refundacyjnego dla produktów zawierających methylphenidat",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

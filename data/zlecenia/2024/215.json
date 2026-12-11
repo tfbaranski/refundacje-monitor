@@ -1,0 +1,42 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8787-215-2024-zlc",
+ "pola": {
+  "produkt": "Zasadność rozszerzenia wskazania obowiązującego obecnie dla paklitakselu w raku żołądka",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4504.1159.2024.DW; 18.11.2024",
+  "dotyczy": "Przygotowania materiałów analitycznych oraz opinii Rady Przejrzystości"
+ },
+ "dokumenty": [
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 20/2025 do zlecenia 215/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/215/ORP/U_38_20250203_o_20_paklitaksel_inna_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "feebe1617befbc7990789568fdd852a52d9aef467d35e20b7139612846bfdd1f",
+   "rozmiar": 332333,
+   "tekst": "teksty/aotmit/2024/215/ORP_feebe1617b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/215_ORP_feebe161_U_38_20250203_o_20_paklitaksel_inna_zacz.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/215/RPT/OT.422.0.75.2024_paklitaksel_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "ee52b9bf5d441c65a0d4aaa0abdf731a850a919be6b0cc941bac820ddcf01f8d",
+   "rozmiar": 1608506,
+   "tekst": "teksty/aotmit/2024/215/RPT_ee52b9bf5d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/215_RPT_ee52b9bf_OT.422.0.75.2024_paklitaksel_BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-12-04 10:25:55",
+ "poprawiono": "2025-02-13 16:02:00",
+ "data_wplyniecia": "2024-11-18",
+ "nr": "215/2024",
+ "lp": 215,
+ "rok": 2024,
+ "produkt_lista": "Zasadność rozszerzenia wskazania obowiązującego obecnie dla paklitakselu w raku żołądka",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

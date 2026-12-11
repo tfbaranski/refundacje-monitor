@@ -1,0 +1,239 @@
+
+Awaprytynib (Ayvakyt®) w zaawansowanej mastocytozie układowej 
+ HTA Consulting 2024 (www.hta.pl) Strona 2 
+HTA Consulting  
+ul. Starowiślna 17/3 
+31-038 Kraków 
+Tel.: +48 (0) 12 421-88-32; 
+www.hta.pl 
+ 
+Projekt zakończono:  30 października 2023 roku 
+Dnia 04.07.2024 analizę zaktualizowano zgodnie z uwagami zawartymi w piśmie z dnia 14 czerwca 
+2024 r. znak OT.423.1.24.2024.5.PZ dotyczącym spełnienia minimalnych wymagań stawianym 
+analizom HTA dołączanych do wniosków refundacyjnych (wersja 2.0). 
+ 
+    
+ 
+        
+       
+      
+       
+        
+  
+ 
+Nazwiska ekspertów biorących udział w opracowaniu analizy do wiadomości AOTM i ewentualnych 
+innych zainteresowanych urzędów dostępne u wykonawcy. Konflikt interesów ekspertów 
+zewnętrznych nieznany. 
+ 
+Zgodnie z procedurami firmy HTA Consulting analizę poddano wewnętrznej kontroli jakości 
+w następujących obszarach: 
+ 
+      
+ 
+Powielanie tego dokumentu w całości, w częściach, jak również wykorzystywanie całości tekstu lub 
+jego fragmentów wymaga zgody właściciela praw majątkowych oraz podania źródła. 
+ 
+ 
+Analiza została sfinansowana i przeprowadzona na zlecenie: 
+Swixx Biopharma Sp. z. o.o. 
+ul. Prosta 51 
+00-838 Warszawa  
+ 
+  
+  
+Awaprytynib (Ayvakyt®) w zaawansowanej mastocytozie układowej 
+ HTA Consulting 2024 (www.hta.pl) Strona 3 
+Spis treści 
+INDEKS SKRÓTÓW ................................................................................................................. 5 
+1. WSTĘP ............................................................................................................................. 7 
+1.1. Cel analizy problemu decyzyjnego ........................................................................................................ 7 
+1.2. Uzasadnienie celu analizy ..................................................................................................................... 7 
+2. PROBLEM ZDROWOTNY ................................................................................................... 9 
+2.1. Definicje i klasyfikacja ............................................................................................................................ 9 
+2.2. Epidemiologia .......................................................................................................................................10 
+2.2.1. Świat i Europa ......................................................................................................................... 10 
+2.2.2. Polska ..................................................................................................................................... 11 
+2.3. Obciążenie społeczno-ekonomiczne ....................................................................................................12 
+2.3.1. Wpływ choroby na jakość życia pacjentów ............................................................................. 12 
+2.3.2. Obciążenie ekonomiczne ........................................................................................................ 16 
+2.4. Etiologia i patogeneza ..........................................................................................................................18 
+2.5. Rozpoznanie i ocena stopnia zaawansowania .....................................................................................20 
+2.5.1. Ocena stanu sprawności ECOG ............................................................................................. 22 
+2.6. Objawy, przebieg choroby i rokowanie .................................................................................................23 
+2.7. Postępowanie terapeutyczne................................................................................................................24 
+2.7.1. Metody leczenia ...................................................................................................................... 24 
+2.7.2. Cele terapeutyczne i oceniane punkty końcowe ..................................................................... 27 
+3. WYTYCZNE PRAKTYKI KLINICZNEJ................................................................................ 30 
+4. FINANSOWANIE POSZCZEGÓLNYCH OPCJI TERAPEUTYCZNYCH .................................. 33 
+4.1. Status refundacyjny w Polsce ...............................................................................................................33 
+4.2. Rekomendacje finansowe agencji HTA ................................................................................................35 
+5. AKTUALNA PRAKTYKA KLINICZNA ................................................................................ 37 
+5.1. Program lekowy ....................................................................................................................................37 
+       
+6. DEFINIOWANIE PROBLEMU DECYZYJNEGO ................................................................... 39 
+6.1. Populacja ..............................................................................................................................................39 
+6.2. Interwencja ...........................................................................................................................................39 
+6.3. Komparator ...........................................................................................................................................39 
+6.4. Punkty końcowe ...................................................................................................................................40 
+6.5. Metodyka ..............................................................................................................................................41 
+Awaprytynib (Ayvakyt®) w zaawansowanej mastocytozie układowej 
+ HTA Consulting 2024 (www.hta.pl) Strona 4 
+7. CHARAKTERYSTYKA INTERWENCJI ORAZ KOMPARATORÓW ....................................... 42 
+7.1. Awaprytynib ..........................................................................................................................................42 
+7.2. Leczenie standardowe ..........................................................................................................................45 
+BIBLIOGRAFIA ...................................................................................................................... 46 
+ANEKS A. OCENA TERAPII .......................................................................................... 52 
+ANEKS B. SZCZEGÓŁOWY OPIS WYTYCZNYCH PRAKTYKI KLINICZNEJ ...................... 54 
+ANEKS C. CHARAKTERYSTYKI PRODUKTÓW LECZNICZYCH ...................................... 57 
+C.1. Midostauryna ........................................................................................................................................57 
+C.2. Kladrybina.............................................................................................................................................59 
+C.3. Hydroksymocznik .................................................................................................................................61 
+C.4. Pegylowany interferon alfa ...................................................................................................................64 
+ 
+Awaprytynib (Ayvakyt®) w zaawansowanej mastocytozie układowej 
+ HTA Consulting 2024 (www.hta.pl) Strona 5 
+Indeks skrótów 
+AdvSM Zaawansowana mastocytoza układowa 
+(Advanced Systemic Mastocytosis) 
+Allo-HSCT Allogeniczny przeszczep krwiotwórczych komórek macierzystych 
+(Allogenic hematopoietic stem cell transplantation) 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+ASM Agresywna mastocytoza układowa 
+(Aggressive Systemic Mastocytosis) 
+CADTH Kanadyjska Agencja HTA 
+(Canadian Agency for Drugs and Technologies in Health) 
+EMA Europejska Agencja Leków 
+(European Medicines Agency) 
+FDA Agencja ds. Żywności i Leków 
+(Food and Drug Agency) 
+G-BA Niemiecka agencja HTA 
+(Gemeinsamer Bundesausschuss) 
+HAS Francuska agencja HTA 
+(High Authority on Health) 
+HTA Ocena technologii medycznych 
+(Health Technology Assessment) 
+ICD-10 Międzynarodowa Statystyczna Klasyfikacja Chorób i Problemów Zdrowotnych 
+(International Statistical Classification of Diseases and Related Health Problems) 
+IQWiG Niemiecka agencja HTA 
+(Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen) 
+KIT Kinaza tyrozynowa 
+(Tyrosine-protein kinase) 
+KIT D816V Mutacja D816V w obrębie genu c-kit 
+MCL Białaczka mastocytarna 
+(Mast Cell Leukemia) 
+NICE Brytyjska agencja HTA 
+(National Institute for Health and Clinical Excellence) 
+PBAC Australijska agencja HTA 
+(Pharmaceutical Benefits Advisory Committee) 
+Awaprytynib (Ayvakyt®) w zaawansowanej mastocytozie układowej 
+ HTA Consulting 2024 (www.hta.pl) Strona 6 
+SM-AHN Mastocytozą układową z towarzyszącym nowotworem układu krwiotwórczego 
+(Systemic Mastocytosis with an Associated Hematologic Neoplasm) 
+SMC Szkocka agencja HTA 
+(Scottish Medicine Consortium) 
+USD Dolar amerykański 
+(United States dollar) 
+WHO Światowa Organizacja Zdrowia 
+(World Health Organization) 
+ZUS Zakład Ubezpieczeń Społecznych 
+ 
+Awaprytynib (Ayvakyt®) w zaawansowanej mastocytozie układowej 
+ HTA Consulting 2024 (www.hta.pl) Strona 7 
+1. Wstęp 
+1.1. Cel analizy problemu decyzyjnego 
+Celem analizy problemu decyzyjnego jest zaplanowanie procesu zmierzającego do przygotowania 
+analiz oceny technologii medycznych, które będą częścią wniosku o finansowanie awaprytynibu 
+(Ayvakyt; AVA) w terapii dorosłych pacjentów z wcześniej leczoną zaawansowaną mastocytozą 
+układową (AdvSM, ang. advanced systemic mastocytosis). 
+W ramach analizy problemu decyzyjnego (APD) uwzględniono następujące aspekty: 
+ opis problemu zdrowotnego, 
+ przedstawienie aktualnych standardów postępowania w AdvSM w Polsce i na świecie; 
+ przedstawienie aktualnego statusu refundacyjnego AVA oraz poszczególnych opcji 
+terapeutycznych w Polsce,  
+ analizę rekomendacji dotyczących finansowania AVA oraz pozostałych opcji terapeutycznych 
+wydanych przez agencje HTA w Polsce i na świecie, 
+ definicję PICO oraz zakres i metodykę analiz oceny technologii medycznych wymaganych do 
+wnioskowania o finansowanie AVA ze środków publicznych. 
+1.2. Uzasadnienie celu analizy 
+Zaawansowana mastocytoza układowa (AdvSM, ang. advanced systemic mastocytosis) to rzadka, 
+heterogenna choroba charakteryzująca się nagromadzeniem nowotworowych komórek tucznych 
+(mastocytów) w szpiku kostnym i różnych narządach wewnętrznych człowieka. W większości 
+przypadków powodem powstawania nieprawidłowych mastocytów jest występowanie mutacji w genie 
+kodującym białko kinazy tyrozynowej (KIT, ang. tyrosine-protein kinase) [1–5]. Zgodnie z danymi 
+opublikowanymi w 2019 roku, liczba pacjentów leczonych w Polsce w związku z AdvSM wg ekspertów 
+nie przekraczała około 100 na rok [6]. 
+W przeciwieństwie do indolentnych form, AdvSM jest chorobą szybko postępującą, przebiega 
+agresywnie i charakteryzuje się niekorzystnym rokowaniem. Najgorzej rokującym podtypem 
+klinicznym AdvSM jest białaczka mastocytowa (MCL; ang. mast cell leukemia) w której mediana 
+przeżycia całkowitego nie przekracza 2 lat. W przypadku pozostałych dwóch podtypów klinicznych 
+AdvSM tj. agresywnej mastocytozy układowej (ASM, ang. aggressive systemic mastocytosis) i 
+mastocytozy układowej z towarzyszącym nowotworem układu krwiotwórczego (SM-AHN, ang. 
+systemic mastocytosis with associated hematologic neoplasm) mediana przeżycia wynosi od 3 do 
+prawie 6 lat [7–9]. Liczne manifestacje choroby, takie jak np. problemy żołądkowo-jelitowe, 
+
+Awaprytynib (Ayvakyt®) w zaawansowanej mastocytozie układowej 
+ HTA Consulting 2024 (www.hta.pl) Strona 9 
+2. Problem zdrowotny 
+2.1. Definicje i klasyfikacja 
+Mastocytoza stanowi grupę rzadkich chorób mieloproliferacyjnych, w których dochodzi do 
+nadmiernego, a co za tym idzie nieprawidłowego nagromadzenia się komórek tucznych (mastocytów). 
+W zależności od lokalizacji kumulowania się mastocytów wyróżnić można: 
+ mastocytozę skórną, w której patologiczne gromadzenie się komórek tucznych ograniczone jest 
+wyłącznie do skóry i nie dochodzi do zajęcia procesem chorobotwórczym narządów 
+wewnętrznych; występuje częściej u dzieci i zwykle nie ma wpływu na przewidywaną długość 
+życia, 
+ mastocytozę układową, w której gromadzenie się komórek tucznych obejmuje szpik kostny, 
+wątrobę, śledzionę, przewód pokarmowy i węzły chłonne, co może prowadzić do upośledzenia 
+funkcji zajętych narządów; występuje częściej u dorosłych i w zależności od postaci klinicznej 
+cechuje się różnym stopniem agresywności, a tym samym czasem przeżycia chorych, 
+ mięsak mastocytowy stanowiący bardzo rzadki i wysoce agresywny nowotwór o złym rokowaniu 
+[1–5]. 
+Wśród mastocytoz układowych większość stanowią postacie indolentne (mastocytoza szpiku 
+kostnego, mastocytoza układowa o powolnym przebiegu oraz mastocytoza układowa tląca się) – 
+dotyczą one ok. 60–70% wszystkich przypadków mastocytoz układowych i charakteryzują się 
+zazwyczaj dobrą odpowiedzią na leczenie i niskim wpływem na długość życia chorego. 
+Zaawansowane postaci mastocytozy układowej (AdvSM, ang. advanced systemic mastocytosis) 
+odpowiadają za ok. 30% mastocytoz układowych i cechują się gorszym rokowaniem od postaci 
+indolentnych. Wśród AdvSM można wyróżnić trzy postacie kliniczne: 
+ agresywną mastocytozę układową (ASM, ang. aggressive systemic mastocytosis, ICD-10: 
+C96.2) – stanowi ok. 5–10% mastocytoz układowych, wykazuje umiarkowane rokowanie na tle 
+innych postaci AdvSM, 
+ mastocytozę układową z towarzyszącym nowotworem układu krwiotwórczego (SM-AHN, ang. 
+systemic mastocytosis with associated hematologic neoplasm, ICD-10: C96.2, czasem też 
+D47.9) – stanowi ok. 20–30% mastocytoz układowych i może rozwinąć się w przebiegu każdej 
+z jej postaci klinicznych, rokowanie jest zależne od towarzyszącego nowotworu 
+hematologicznego przy czym w 90% przypadków są to nowotwory mieloidalne, a pozostałe 
+10% to nowotwory limfoidalne, 
+ białaczkę mastocytową (MCL, ang. mast cell leukemia, ICD-10: C94.3) – stanowi ok. 1–2% 
+mastocytoz układowych i ma najwyższy stopień agresywności i najgorsze rokowanie wśród 
+AdvSM (Rysunek 2) [1, 4, 5, 13–15]. 
+
+
+Awaprytynib (Ayvakyt®) w zaawansowanej mastocytozie układowej 
+ HTA Consulting 2024 (www.hta.pl) Strona 12 
+2.3. Obciążenie społeczno-ekonomiczne 
+2.3.1. Wpływ choroby na jakość życia pacjentów 
+Wpływ AdvSM na jakość życia pacjentów jest silnie związany ze sposobem manifestacji choroby. 
+Wśród objawów, które mogą pojawić się w przebiegu toczącego się procesu nowotworowego i 
+wpływają na jakość życia pacjenta wymienić można m.in. swędzące zmiany skórne, problemy 
+żołądkowo-jelitowe (bóle brzucha, wymioty, nagłe biegunki), tachykardię, niedociśnienie, nasilone 
+reakcje alergiczne, a także wrzody przewodu pokarmowego, zmęczenie, anemię, eozynofilię czy 
+wtórną osteoporozę [21–23].  
+Przeprowadzone w 2022 roku badanie porównujące jakość życia pacjentów z mastocytozą układową 
+(niesprecyzowane włączone postaci kliniczne choroby) oraz grupy kontrolnej składającej się z osób 
+zdrowych wykazało negatywny wpływ omawianego nowotworu na wszystkie analizowane stany 
+funkcjonalne pacjenta (Wykres 1) jak również znaczne nasilenie objawów choroby (Wykres 2) [21].  
+Przeprowadzone z udziałem 264 osób z różnymi podtypami mastocytozy międzynarodowe badanie 
+ankietowe wykazało, że wśród 13 pacjentów z AdvSM najczęściej występującymi objawami choroby o 
+nasileniu od umiarkowanego do ciężkiego były zmęczenie i problemy z koncentracją (po 85%), 
+nudności (77%) oraz bóle brzucha i problemy ze snem (po 69%) (Wykres 3) [24]. 
+W tym miejscu warto również zaznaczyć, że w odczuciu chorych ocena jakości życia zależnej od 
+stanu zdrowia w mastocytozie układowej jest gorsza niż w innych chorobach z wysokim obciążeniem 
+objawami chorobowymi (Wykres 4, Wykres 5). W badaniu przeprowadzonym na 56 osobach z 
+mastocytozą układową (9% osób z rozpoznaniem ASM, 2% z SM-AHN) ocena funkcjonowania 
+fizycznego na podstawie kwestionariusza SF-12 była zbliżona do średnich wyników dla chorych z 
+rakiem płuc, natomiast ocena funkcjonowania emocjonalnego była najbardziej zbliżona do wyników 
+dla osób z depresją. W tym samym badaniu przedstawiono również wyniki zestawienia oceny jakości 
+życia zależnej od stanu zdrowia u pacjentów z mastocytozą układową z normą u osób zdrowych 
+wskazujące na gorszą ocenę zarówno funkcjonowania fizycznego jak i emocjonalnego w przypadku 
+osób chorych (Wykres 6) [25, 26]. 

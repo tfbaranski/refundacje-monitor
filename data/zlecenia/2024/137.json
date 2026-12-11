@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8632-137-2024-zlc",
+ "pola": {
+  "produkt": "Trandate, Labetalol",
+  "wskazanie": "nadciśnienie tętnicze u kobiet w ciąży",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.1503.2024.1.KB; 30.07.2024",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/137/RPT/OT.4211.26.2024_Trandate_labetalol_21.11.2024_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "4bc8e4e599631f8d31ac6b2182e86446a13120785c00416295440fc22625948b",
+   "rozmiar": 2085662,
+   "tekst": "teksty/aotmit/2024/137/RPT_4bc8e4e599.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/137_RPT_4bc8e4e5_OT.4211.26.2024_Trandate_labetalol_21.11.2024_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 134/2024 do zlecenia 137/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/137/SRP/U_316_20241125_s_134_%20Trandate_import_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "eed1a78122dc2c932e3c97fb7b0d7cb7af4e900041ad6e7c26681bfa9bc9f0e4",
+   "rozmiar": 243309,
+   "tekst": "teksty/aotmit/2024/137/SRP_eed1a78122.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/137_SRP_eed1a781_U_316_20241125_s_134__20Trandate_import_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 139/2024 do zlecenia 137/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/137/REK/BP%20RP%20nr%20139_2024%20Trandate%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "3b624929dcc2fd63103832a509cf15f2363c881e48fdb1c5867cf37f076cf817",
+   "rozmiar": 449046,
+   "tekst": "teksty/aotmit/2024/137/REK_3b624929dc.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/137_REK_3b624929_BP_20RP_20nr_20139_2024_20Trandate_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-08-13 16:32:46",
+ "poprawiono": "2024-12-18 12:11:18",
+ "data_wplyniecia": "2024-07-30",
+ "nr": "137/2024",
+ "lp": 137,
+ "rok": 2024,
+ "produkt_lista": "Trandate, Labetalol",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

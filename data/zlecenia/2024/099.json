@@ -1,0 +1,110 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8546-99-2024-zlc",
+ "pola": {
+  "produkt": "Brukinsa, Zanubrutinibum, Kapsułki twarde, 80 mg, 120, kaps., kod GTIN: 08720598340112",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.918.2024.16.PRU; 03.06.2024",
+  "dotyczy": "Przygotowania: analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "15.08.2024r. BIP – 99/2024, analiza nr OT.423.1.37.2024 Sebastian Bojków BeiGene Poland sp. z o.o. Wnioskodawca przedstawia uzasadnienie nieprzekazania kodu i bazy danych umożliwiających powtórzenie niepublikowanego MAIC. Analitycy podtrzymują swoje stanowisko – w przypadku oszacowań niepublikowanych w recenzowanym czasopiśmie konieczne jest zweryfikowanie ich przez analityków Agencji, do czego konieczny jest kod oraz baza danych. W przypadku danych z poziomu pacjenta powinny być one zanonimizowane, analogicznie jak w protokołach z badania klinicznego."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 099/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/099/AW/BeiGene_Brukinsa_MZL_APD_ver.1.00_zaczerniona.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "d70e412a6fcd43645052ec746f34852bd6001c6acf4020d9ef1c05a4ce1c74c0",
+   "rozmiar": 6318810,
+   "tekst": "teksty/aotmit/2024/099/AW_d70e412a6f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/099_AW_d70e412a_BeiGene_Brukinsa_MZL_APD_ver.1.00_zaczerniona.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 099/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/099/AW/BeiGene_Brukinsa_MZL_AKL_ver.1.00_zaczerniona.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "9bf33b076c9e29131607da87a1789f8808dc5879bb7eda4e68d8e0e5a8488a2b",
+   "rozmiar": 3591883,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/099_AW_9bf33b07_BeiGene_Brukinsa_MZL_AKL_ver.1.00_zaczerniona.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 099/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/099/AW/BeiGene_Brukinsa_MZL_AE_ver.1.00_zaczerniona.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "4fcf2bd399b02bee782c37a0520947f020ae578ef170d746be287cee387dcbde",
+   "rozmiar": 10550564,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/099_AW_4fcf2bd3_BeiGene_Brukinsa_MZL_AE_ver.1.00_zaczerniona.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na budżet do zlecenia 099/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/099/AW/BeiGene_Brukinsa_MZL_BIA_ver.1.00_zaczerniona.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "50eb389cd92695a3914b5a748e71e4ee8073b3d127187ce720787237e04df15b",
+   "rozmiar": 6768524,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/099_AW_50eb389c_BeiGene_Brukinsa_MZL_BIA_ver.1.00_zaczerniona.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 099/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/099/AWA/2024%2008%2007%20OT%20AWA%20Brukinsa%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "0de09b249f6838c3b9b38645e3b89e5a9f053e85bc26c5acac791cf8419a03bb",
+   "rozmiar": 1089965,
+   "tekst": "teksty/aotmit/2024/099/AWA_0de09b249f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/099_AWA_0de09b24_2024_2008_2007_20OT_20AWA_20Brukinsa_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 97/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/099/UW/99_UW_KOM_OT.423.1.37.2024_Brukinsa_BIP.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "53f4da80490948a696700b01c9decc6cf736bdf4a8d1e26d30d0103315b8152d",
+   "rozmiar": 53687,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/099_UW_53f4da80_99_UW_KOM_OT.423.1.37.2024_Brukinsa_BIP.docx"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Plik PDF",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/099/AWA/2024%2008%2013%20BeiGene%20uwagi%20AWA_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "fb95021b9b6d61debce39ae62b7f9eae958bbdd07f7e3ff489bbf350f031d55b",
+   "rozmiar": 2157338,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/099_AWA_fb95021b_2024_2008_2013_20BeiGene_20uwagi_20AWA_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 85/2024 do zlecenia 99/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/099/SRP/U_217_20240819_s_85_Brukinsa_w%20ref_zacz_REOPTR%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "9bc7e1ce9c5273448f6d5dadff516b78e524b9829b11aa5eca0307dddc186424",
+   "rozmiar": 398073,
+   "tekst": "teksty/aotmit/2024/099/SRP_9bc7e1ce9c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/099_SRP_9bc7e1ce_U_217_20240819_s_85_Brukinsa_w_20ref_zacz_REOPTR_20BIP.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 88/2024 do zlecenia MZ nr 99/2023",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/099/REK/2024%2008%2021%20BP%20Rekomendacja%20nr%2088_2024%20Brukinsa%20publikacja%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "8696ad68004424da83e0683cc5015d6aac60bbe6c02cd693b5fba2b50e832a5c",
+   "rozmiar": 366530,
+   "tekst": "teksty/aotmit/2024/099/REK_8696ad6800.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/099_REK_8696ad68_2024_2008_2021_20BP_20Rekomendacja_20nr_2088_2024_20Brukinsa_20publikacja_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Sebastian Bojków BeiGene Poland sp. z o.o."
+ ],
+ "awa_tytul": "Brukinsa (zanubrutynib) w ramach programu lekowego „Leczenie chorych na chłoniaki B-komórkowe (ICD-10: C82, C83, C85)”",
+ "awa_nr": "BIP – 99/2024, analiza nr OT.423.1.37.2024",
+ "utworzono": "2024-06-11 16:19:37",
+ "poprawiono": "2024-12-16 16:13:32",
+ "data_wplyniecia": "2024-06-03",
+ "nr": "99/2024",
+ "lp": 99,
+ "rok": 2024,
+ "produkt_lista": "Brukinsa, Zanubrutinibum, Kapsułki twarde, 80 mg, 120, kaps., kod GTIN: 08720598340112",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

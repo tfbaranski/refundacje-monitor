@@ -1,0 +1,536 @@
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+DURWALUMAB (IMFINZI®) W SKOJARZENIU  
+Z TREMELIMUMABEM (IMJUDO®) I CHEMIOTERAPIĄ  
+OPARTĄ NA POCHODNYCH PLATYNY  
+W LECZENIU PIERWSZEGO RZUTU U DOROSŁYCH PACJENTÓW 
+Z NIEDROBNOKOMÓRKOWYM RAKIEM PŁUCA  
+W STADIUM ROZSIEWU, Z EKSPRESJĄ PD-L1 <50% 
+  
+ 
+ANALIZA PROBLEMU DECYZYJNEGO (APD)  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Kraków, luty-marzec 2024 (aktualizacja: kwiecień 2024)
+
+ 
+LISTA OSÓB ZAANGAŻOWANYCH W OPRACOWANIE ANALIZY PROBLEMU DECYZYJNEGO 
+Analizę problemu decyzyjnego 
+opracowało 
+(nazwa firmy, dane kontaktowe) 
+ 
+Centrum HTA Sp. z o.o.  
+Os. Mozarta 1/29, 31 - 232 Kraków 
+e-mail: centrumhta@centrumhta.com 
+telefon: 0 607 345 792 
+ 
+Autorzy analizy problemu decyzyjnego 
+Imię i nazwisko 
+(inicjały) Stanowisko Wkład pracy 
+Analiza problemu decyzyjnego została 
+wykonana na zlecenie  
+i sfinansowana przez 
+(nazwa firmy, dane kontaktowe) 
+ 
+AstraZeneca Pharma Poland Sp. z.o.o. 
+ul. Postępu 14, 
+02-676 Warszawa 
+ 
+Konflikt interesów 
+ 
+Autorzy nie zgłosili konfliktu interesów 
+ 
+ 
+ 
+ 
+ 
+ 
+
+Durwalumab (Imfinzi®) w skojarzeniu z tremelimumabem (Imjudo®) i chemioterapią opartą na pochodnych platyny 
+w leczeniu pierwszego rzutu u dorosłych pacjentów z niedrobnokomórkowym rakiem płuca w stadium rozsiewu, z 
+ekspresją PD-L1 <50%. Analiza Problemu Decyzyjnego (APD).  
+ 
+3 
+ 
+SPIS TREŚCI 
+ 
+INDEKS AKRONIMÓW WYKORZYSTANYCH W RAMACH ANALIZY PROBLEMU DECYZYJNEGO ................................................... 4 
+STRESZCZENIE ................................................................................................................................................................... 7 
+1. CEL I METODY ANALIZY PROBLEMU DECYZYJNEGO (APD) .............................................................................................. 12 
+2. ANALIZOWANA POPULACJA – PROBLEM ZDROWOTNY W KONTEKŚCIE KLINICZNYM ........................................................ 13 
+2.1. OPIS PROBLEMU ZDROWOTNEGO – DEFINICJA ................................................................................................... 15 
+2.2. ETIOLOGIA i PATOGENEZA RAKA PŁUCA ............................................................................................................. 17 
+2.3.     CZYNNIKI RYZYKA ROZWOJU RAKA PŁUCA .......................................................................................................... 18 
+2.4.     DIAGNOSTYKA, ROZPOZNANIE I OCENA STOPNIA ZAAWANSOWANIA NIEDROBNOKOMÓRKOWEGO RAKA PŁUCA .. 19 
+2.5. ROKOWANIE W RAKU PŁUCA .............................................................................................................................. 22 
+2.6. EPIDEMIOLOGIA RAKA PŁUCA ............................................................................................................................. 25 
+2.7. JAKOŚĆ ŻYCIA CHORYCH NA RAKA PŁUCA ........................................................................................................... 32 
+2.8. OBCIĄŻENIE SPOŁECZNE I EKONOMICZNE CHOROBĄ .......................................................................................... 34 
+2.9. METODY LECZENIA NIEDROBNOKOMÓRKOWEGO RAKA PŁUCA ............................................................................ 36 
+2.10. WYTYCZNE PRAKTYKI KLINICZNEJ (ang. practice guidelines)................................................................................ 42 
+2.11. NIEZASPOKOJONE POTRZEBY PACJENTÓW Z NIEDROBNOKOMÓRKOWYM RAKIEM PŁUCA .................................... 57 
+3. INTERWENCJA WNIOSKOWANA ................................................................................................................................... 57 
+3.1. MECHANIZM DZIAŁANIA DURWALUMABU I TREMELIMUMABU .................................................................................. 58 
+3.2. EFEKTYWNOŚĆ KLINICZNA DURWALUMABU STOSOWANEGO W SKOJARZENIU Z TREMELIMUMABEM I CHEMIOTERAPIĄ 
+OPARTĄ NA POCHODNYCH PLATYNY W POPULACJI PACJENTÓW Z ROZSIANYM NIEDROBNOKOMÓRKOWYM RAKIEM PŁUCA 
+   ................................................................................................................................................................. 60 
+4. KOMPARATORY – INTERWENCJE ALTERNATYWNE STOSOWANE W ANALIZOWANYM WSKAZANIU .................................. 64 
+4.1. WYBÓR POTENCJALNYCH KOMPARATORÓW (INTERWENCJI ALTERNATYWNYCH) STOSOWANYCH W ANALIZOWANYM 
+WSKAZANIU  ................................................................................................................................................................. 64 
+5. WYNIKI ZDROWOTNE (OCENIANE PUNKTY KOŃCOWE) ................................................................................................ 68 
+6. ANALIZA REKOMENDACJI FINANSOWYCH DLA WNIOSKOWANEJ INTERWENCJI I KOMPARATORÓW ............................... 70 
+6.1. OCENIANA INTERWENCJA WNIOSKOWANA ORAZ KOMPARATORY W ŚWIETLE STANOWISK RADY KONSULTACYJNEJ, 
+RADY PRZEJRZYSTOŚCI PRZY AGENCJI OCENY TECHNOLOGII MEDYCZNYCH I TARYFIKACJI I/LUB REKOMENDACJI PREZESA 
+AGENCJI OCENY TECHNOLOGII MEDYCZNYCH I TARYFIKACJI ......................................................................................... 70 
+6.2. OCENIANA INTERWENCJA WNIOSKOWANA ORAZ KOMPARATORY W ŚWIETLE REKOMENDACJI ŚWIATOWYCH 
+AGENCJI OCENY TECHNOLOGII MEDYCZNYCH ................................................................................................................ 75 
+7. BIBLIOGRAFIA ............................................................................................................................................................ 80 
+8. SPIS TABEL, RYSUNKÓW ............................................................................................................................................. 87 
+9. ANEKS ........................................................................................................................................................................ 89 
+9.1. TABELE DODATKOWE ......................................................................................................................................... 89 
+9.2. ETIOLOGIA i PATOGENEZA RAKA PŁUCA – SZCZEGÓŁOWE INFORMACJE .............................................................. 90 
+9.3. CZYNNIKI RYZYKA ROZWOJU RAKA PŁUCA – SZCZEGÓŁOWE INFORMACJE .......................................................... 91 
+9.4. DIAGNOSTYKA I ROZPOZNANIE RAKA PŁUCA – SZCZEGÓŁOWE INFORMACJE ....................................................... 92  
+9.5. EPIDEMIOLOGIA RAKA PŁUCA NA ŚWIECIE ......................................................................................................... 99 
+9.6. OCENA WYNIKÓW LECZENIA I MONITOROWANIE CHORYCH W TRAKCIE I PO TERAPII ....................................... 101 
+9.7. INTERWENCJE REFUNDOWANE W POLSCE W TERAPII RAKA PŁUCA – SZCZEGÓŁOWE INFORMACJE ................... 103 
+9.8. SZCZEGÓŁOWE INFORMACJE DOTYCZACE BADANIA POSEIDON ......................................................................... 108 
+9.9. CHARAKTERYSTYKI PRODUKTÓW LECZNICZYCH ............................................................................................... 110 
+10. ANKIETA DOTYCZĄCA ZGODNOŚCI PRZEPROWADZENIA ANALIZY PROBLEMU DECYZYJNEGO Z „WYTYCZNYMI OCENY 
+TECHNOLOGII MEDYCZNYCH” ......................................................................................................................................... 137 
+ 
+Durwalumab (Imfinzi®) w skojarzeniu z tremelimumabem (Imjudo®) i chemioterapią opartą na pochodnych platyny 
+w leczeniu pierwszego rzutu u dorosłych pacjentów z niedrobnokomórkowym rakiem płuca w stadium rozsiewu, z 
+ekspresją PD-L1 <50%. Analiza Problemu Decyzyjnego (APD).  
+ 
+4 
+ 
+INDEKS AKRONIMÓW WYKORZYSTANYCH W RAMACH ANALIZY PROBLEMU DECYZYJNEGO 
+Akronim Rozwinięcie skrótu, interpretacja (pełna nazwa) 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+ADC ang. Adenocarcinoma; Gruczolakorak 
+ALK ang. Anaplastic lymphoma kinase; Kinaza anaplastycznego chłoniaka 
+APD Analiza Problemu Decyzyjnego 
+ASCO ang. American Society of Clinical Oncology 
+AUC ang. Area under curve; Pole powierzchnia pod krzywą [stężenia leku w czasie] 
+AWMSG ang. All Wales Medicines Strategy Group; Walijska Agencja Oceny Technologii Medycznych 
+CADTH ang. Canadian Agency for Drugs and Technologies in Health; Kanadyjska Agencja Oceny Technologii Medycznych 
+ChPL Charakterystyka Produktu Leczniczego 
+CR ang. Complete response; Całkowita odpowiedź na leczenie 
+CTH Chemioterapia 
+DRP Drobnokomórkowy rak płuca 
+EBM ang. Evidence Based Medicine; Medycyna oparta na dowodach naukowych 
+ECOG ang. Eastern Cooperative Oncology Group 
+EGFR ang. Epidermal growth factor receptor; Receptor naskórkowego czynnika wzrostu 
+EGFR ang. Epidermal growth factor receptor gene; Gen kodujący receptor naskórkowego czynnika wzrostu 
+EGFR-TKI ang. Epidermal growth factor receptor-tyrosine kinase inhibitor; Inhibitor kinazy tyrozynowej receptora naskórkowego czynnika wzrostu 
+EMA ang. European Medicines Agency; Europejska Agencja ds. Leków 
+EPAR ang. European Public Assessment Report; Europejskie publiczne sprawozdanie oceniające 
+ESMO ang. European Society of Medical Oncology 
+FDA ang. Food and Drug Administration; Amerykańska Agencja ds. Żywności i Leków 
+G-Ba niem. Der Gemeinsamer Bundesausschuss; Niemiecka Agencja Oceny Technologii Medycznych 
+Gy Grej; jednostka dawki pochłoniętej w układzie SI 
+HR ang. Hazard ratio; Hazard względny, współczynnik ryzyka, wskaźnik ryzyka 
+HRQoL ang. Health-related Quality of Life; Jakość życia warunkowana stanem zdrowia 
+HTA ang. Health Technology Assessment; Ocena Technologii Medycznych 
+ICD-10 
+ang. International Statistical Classification of Diseases and Health Related Problems 10th 
+Revision; 
+Międzynarodowa Statystyczna Klasyfikacja Chorób i Problemów Zdrowotnych, wersja 10. 
+IHC Immunohistochemia (badanie immunohistochemiczne) 
+Durwalumab (Imfinzi®) w skojarzeniu z tremelimumabem (Imjudo®) i chemioterapią opartą na pochodnych platyny 
+w leczeniu pierwszego rzutu u dorosłych pacjentów z niedrobnokomórkowym rakiem płuca w stadium rozsiewu, z 
+ekspresją PD-L1 <50%. Analiza Problemu Decyzyjnego (APD).  
+ 
+5 
+ 
+Akronim Rozwinięcie skrótu, interpretacja (pełna nazwa) 
+KRN Krajowy Rejestr Nowotworów 
+MR Rezonans magnetyczny 
+MZ Ministerstwo Zdrowia 
+NCCN ang. National Comprehensive Cancer Network 
+NDRP Niedrobnokomórkowy rak płuca 
+NFZ Narodowy Fundusz Zdrowia 
+NICE ang. National Institute for Health and Clinical Excellence; Brytyjski Narodowy Instytut Zdrowia i Doskonałości Klinicznej 
+NIHR ang. National Institute for Health and Research; Brytyjski Narodowy Instytut Badań i Zdrowia Publicznego 
+NOS ang. Not otherwise specified; Niedrobnokomórkowy rak płuca bez ustalonego podtypu 
+OS ang. Overall survival; Czas przeżycia całkowitego 
+PBAC ang. Pharmaceutical Benefits Advisory Committee; Australijski Komitet Doradztwa Korzyści Farmaceutycznych 
+pc. Powierzchnia ciała 
+PD-1 ang. Programmed death receptor-1; Receptor zaprogramowanej śmierci-1 
+PD-L1 ang. Programmed death receptor-1 ligand; Ligand receptora zaprogramowanej śmierci-1 
+PET ang. Positron emission tomography; Pozytronowa tomografia emisyjna 
+PET-TK ang. Positron emission tomography - computed tomography; Pozytronowa tomografia emisyjna w połączeniu z tomografią komputerową 
+PFS ang. Progression-free survival; Czas przeżycia wolny od progresji choroby 
+PICO ang. population, intervention, comparison, outcome; Populacja, interwencja, komparator, wyniki zdrowotne 
+PR ang. Partial response; Częściowa odpowiedź na leczenie 
+PTOK Polskie Towarzystwo Onkologii Klinicznej 
+QL-L13 
+ang. Life Lung-specific Questionnaire; 
+Kwestionariusz do oceny objawów lub problemów w zakresie funkcjonowania układu 
+oddechowego 
+QLQ-C30 
+ang. Quality of Life Questionnaire Core 30; 
+Kwestionariusz do oceny jakości życia pod względem funkcjonowania fizycznego, 
+społecznego, emocjonalnego, poznawczego, pełnienia ról społecznych.  
+RECIST ang. Response Evaluation Criteria in Solid Tumors; Kryteria odpowiedzi na leczenie w litych guzach 
+RK Rada Konsultacyjna przy Agencji Oceny Technologii Medycznych i Taryfikacji 
+RP Rada Przejrzystości przy Agencji Oceny Technologii Medycznych i Taryfikacji 
+RR ang. Response rate; Odpowiedź na leczenie 
+RTG Badanie rentgenograficzne 
+SCC ang. Squamous cell carcinoma; Rak płaskonabłonkowy 
+SD ang. Stable disease; 
+Durwalumab (Imfinzi®) w skojarzeniu z tremelimumabem (Imjudo®) i chemioterapią opartą na pochodnych platyny 
+w leczeniu pierwszego rzutu u dorosłych pacjentów z niedrobnokomórkowym rakiem płuca w stadium rozsiewu, z 
+ekspresją PD-L1 <50%. Analiza Problemu Decyzyjnego (APD).  
+ 
+6 
+ 
+Akronim Rozwinięcie skrótu, interpretacja (pełna nazwa) 
+Stabilna choroba (stabilizacja choroby) 
+SMC ang. Scottish Medicines Consortium; Szkocka Agencja Oceny Technologii Medycznych 
+T790M Mutacja w genie EGFR, warunkująca oporność na EGFR-TKI starszej generacji 
+TC ang. Tumor cells; Komórki guza 
+Technologia (interwencja) 
+wnioskowana 
+Substancja czynna/ produkt leczniczy, który jest analizowany w ramach przeprowadzanej 
+oceny w danym wskazaniu klinicznym (populacji docelowej) 
+TNM 
+ang. Tumor, nodus, metastases; 
+Klasyfikacja do oceny stopnia zaawansowania nowotworu z uwzględnieniem paramentów 
+związanych z guzem, zajęciem węzłów chłonnych i obecnością przerzutów 
+TK Tomografia komputerowa 
+TKI ang. Tyrosine-kinase inhibitor; Inhibitor kinazy tyrozynowej 
+WHO ang. World Health Organization; Światowa Organizacja Zdrowia 
+ZUS Zakład Ubezpieczeń Społecznych 
+ 
+Durwalumab (Imfinzi®) w skojarzeniu z tremelimumabem (Imjudo®) i chemioterapią opartą na pochodnych platyny 
+w leczeniu pierwszego rzutu u dorosłych pacjentów z niedrobnokomórkowym rakiem płuca w stadium rozsiewu, z 
+ekspresją PD-L1 <50%. Analiza Problemu Decyzyjnego (APD).  
+ 
+7 
+ 
+STRESZCZENIE
+ 
+CEL ANALIZY 
+ 
+Przedstawienie problemu decyzyjnego oraz określenie kierunków i zakresu analiz: klinicznej, ekonomicznej oraz wpływu na system 
+ochrony zdrowia w odniesieniu do zastosowania durwalumabu (produkt leczniczy Imfinzi®, koncentrat do sporządzania roztworu 
+do infuzji) stosowanego w skojarzeniu z tremelimumabem (produkt leczniczy Imjudo®, koncentrat do sporządzania roztworu do 
+infuzji) i chemioterapią opartą na pochodnych platyny, w leczeniu pierwszego rzutu u dorosłych pacjentów z 
+niedrobnokomórkowym rakiem płuca (ang. NSCLC, pl. NDRP) w stadium rozsiewu1, z ekspresją ligandu dla receptora 
+programowanej śmierci 1 (ang. programmed death-ligand 1; PD-L1) < 50%2, przy jednoczesnym braku mutacji aktywującej w 
+genie receptora naskórkowego czynnika wzrostu (ang. epidermal growth factor receptor; EGFR) lub mutacji genu kinazy chłoniaka 
+anaplastycznego (ang. anaplastic lymphoma kinase; ALK) [1]. 
+ 
+Analiza została przygotowana w związku z ubieganiem się przez Wnioskodawcę o finansowanie produktu leczniczego Imfinzi® 
+(durwalumab) i Imjudo® (tremelimumab) w analizowanym wskazaniu, w ramach zaproponowanej modyfikacji Programu lekowego 
+B.6 „LECZENIE CHORYCH NA RAKA PŁUCA (ICD-10: C34) ORAZ MIĘDZYBŁONIAKA OPŁUCNEJ (ICD-10: C45)” realizowanego 
+przez Narodowy Fundusz Zdrowia (NFZ) [1].  
+ 
+SCHEMAT PICO 
+ 
+Schemat PICO określony w ramach Analizy problemu decyzyjnego i uwzględniony w ramach niniejszego opracowania obejmuje: 
+• (P) populację: którą stanowią dorośli pacjenci, wcześniej nieleczeni, z niedrobnokomórkowym rakiem płuca w stadium 
+rozsiewu1, z ekspresją PD-L1 <50%2, przy jednoczesnym braku mutacji aktywującej w genie EGFR lub mutacji genu ALK, 
+zgodnie z kryteriami kwalifikacji do proponowanego, zmodyfikowanego programu lekowego B.6 [1]; 
+• (I) interwencję wnioskowaną: stosowanie durwalumabu (produkt leczniczy Imfinzi® [2], koncentrat do sporządzania 
+roztworu do infuzji) w skojarzeniu z tremelimumabem (produkt leczniczy Imjudo® [3], koncentrat do sporządzania roztworu 
+do infuzji) i chemioterapią opartą na pochodnych platyny (podwójna immunochemioterapia); 
+• (C) komparator:  
+o główny – podwójna immunochemioterapia - niwolumab w skojarzeniu z ipilimumabem i chemioterapią opartą o 
+pochodne platyny (2 cykle); 
+o dodatkowy – pojedyncza immunochemioterapia - pembrolizumab w skojarzeniu z: 
+ pemetreksedem i pochodną platyny w leczeniu raka o podtypie niepłaskonabłonkowym; 
+ paklitakselem i karboplatyną w leczeniu raka płaskonabłonkowego lub NOS (bez ustalonego podtypu); 
+• (O) punkty końcowe związane ze: skutecznością kliniczną, jakością życia związaną ze zdrowiem oraz profilem 
+bezpieczeństwa.  
+ 
+WNIOSKI DOTYCZĄCE ASPEKTÓW KLINICZNO-EPIDEMIOLOGICZNYCH ANALIZY PROBLEMU DECYZYJNEGO 
+ 
+Niedrobnokomórkowy rak płuca – informacje ogólne 
+Rak płuca jest nowotworem złośliwym wywodzącym się z komórek nabłonkowych, wyścielających drogi oddechowe [8], [10]. 
+Podstawowymi typami histologicznymi raka płuca są: drobnokomórkowy rak płuca (DRP), stanowiący około 15% nowotworów 
+złośliwych płuca oraz niedrobnokomórkowy rak płuca (NDRP) rozpoznawany u 85% osób z nowotworem złośliwym płuca. 
+ 
+1 lub III stadium zaawansowania, z brakiem możliwości przeprowadzenia leczenia radykalnego (radiochemioterapia, radioterapia, 
+chirurgia) 
+2tj. odsetkiem komórek nowotworowych z ekspresją PD-L1 poniżej 50%. 
+Durwalumab (Imfinzi®) w skojarzeniu z tremelimumabem (Imjudo®) i chemioterapią opartą na pochodnych platyny 
+w leczeniu pierwszego rzutu u dorosłych pacjentów z niedrobnokomórkowym rakiem płuca w stadium rozsiewu, z 
+ekspresją PD-L1 <50%. Analiza Problemu Decyzyjnego (APD).  
+ 
+8 
+ 
+W obrębie niedrobnokomórkowego raka płuca wyróżnia się raka płaskonabłonkowego, niepłaskonabłonkowego oraz raka bez 
+ustalonego podtypu (NOS; ang. not otherwise specified) [10], [11]. 
+ 
+Przebieg kliniczny raka płuca jest bardzo podstępny; choroba niekiedy bardzo długo rozwija się bezobjawowo, a pierwsze 
+niepokojące oznaki są związane z wystąpieniem odległych przerzutów do innych narządów. W przybliżeniu około 70% 
+chorych z niedrobnokomórkowym rakiem płuca zostaje zdiagnozowanych w momencie, gdy nowotwór jest już w 
+stadium zaawansowania niekwalifikującym się do resekcji chirurgicznej [8], [27], [36].  
+ 
+W komórkach raka płuca obserwowane są zaburzenia molekularne - do najczęstszych zmian genetycznych obserwowanych w 
+raku płuca o typie gruczołowym należą zaburzenia ekspresji genu EGFR oraz KRAS, w wyniku mutacji aktywujących [17]. W 
+komórkach niedrobnokomórkowego raka płuca może ponadto występować ekspresja PD-1, jak i jego ligandów (PD-L1), która ma 
+istotne znaczenie w modelowaniu mikrośrodowiska komórek nowotworowych, a także może być związana z ucieczką komórek 
+nowotworowych spod nadzoru układu immunologicznego. Ekspresja PD-L1 w stanie „spokoju immunologicznego” jest niewielka, 
+natomiast ulega ona gwałtownej stymulacji w trakcie stanu zapalnego pod wpływem cytokin prozapalnych [14], [15], [16]. 
+ 
+Niedrobnokomórkowy rak płuca – epidemiologia i rokowanie 
+Rak płuca (C.34) należy do najgorzej rokujących nowotworów i stanowi najczęstszą przyczynę zgonów z powodu 
+nowotworu złośliwego w Polsce [20]. Rokowanie w przypadku raka płuca różni się w zależności od stadium klinicznego w 
+chwili rozpoznania i stopniowo się pogarsza w miarę postępu choroby. Rokowanie u pacjentów z rozsianym (IV stadium) 
+niedrobnokomórkowym rakiem płuca jest bardzo złe. Całkowity wskaźnik przeżycia pięcioletniego w przypadku NDRP z 
+przerzutami wynosi <1–10% i pozostaje znacznie niższy niż u pacjentów z wcześniejszymi stadiami choroby [22]. 
+W przypadku pacjentów NDRP z mutacjami aktywującymi EGFR czy rearanżacjami ALK odkrycie i wdrożenie terapii 
+ukierunkowanych (celowanych) poprawiło wskaźniki przeżycia chorych [9], [32]. 
+Podobnie, ekspresja PD-L1, bez mutacji w genach EGFR i ALK wiązała się ze złym rokowaniem, ale sytuację 
+zmieniło wprowadzenie do lecznictwa immunoterapii. Stopień ekspresji PD-L1 jest biomarkerem odpowiedzi na 
+immunoterapię w leczeniu pierwszego rzutu u pacjentów z zaawansowanym stadium NDRP. U pacjentów z wysoką ekspresją, tj. 
+PD-L1 >50%, korzyści ze stosowania immunoterapii w monoterapii są najwyższe. Z kolei kombinacje inhibitorów punktów 
+kontrolnych układu odpornościowego z chemioterapią wykazały ich synergistyczne działanie, w tym w 
+subpopulacjach pacjentów z PD-L1 <50% [33], [34]. 
+ 
+W Polsce, rak płuca jest drugim co do częstości występowania nowotworem złośliwym u mężczyzn i kobiet. Zachorowania na 
+nowotwory złośliwe oskrzela i płuca (C34) w 2021 roku, zgodnie z danymi z Krajowego Rejestru Nowotworów (KRN), stanowiły 
+14,6% i 9,4% przypadków nowotworów złośliwych zdiagnozowanych odpowiednio u mężczyzn i kobiet, a surowy współczynnik 
+zapadalności wynosił 67,17 na 100 000 mężczyzn i 41,99 na 100 000 kobiet [37]. Według danych NFZ liczba pacjentów 
+(unikalne numery PESEL) z rozpoznaniem głównym i/lub współistniejącym wg ICD-10: C34 – rak płuca wyniosła 75 070 w 2021 
+roku (I półrocze) ) [41]. Szacuje się, że niedrobnokomórkowy rak płuca stanowi około 85% spośród wszystkich podtypów raków 
+płuca. Odsetek pacjentów, u których diagnozuje się IV stopień zaawansowania NDRP w momencie rozpoznania wynosi od 47% 
+do 55% [40]. 
+U około 60-70% pacjentów z przerzutowym, niedrobonokomorkowym rakiem płuca [44], [52], [80]-[79], u których nie wykryto 
+mutacji EGFR czy ALK, występuje ekspresja PD-L1 <50%. 
+ 
+Rak płuca stanowi jedno z największych zagrożeń populacyjnych, co wynika przede wszystkim z rozpoznawania 
+w większości stadium zaawansowanego oraz agresywnego przebiegu naturalnego z częstym występowaniem 
+przerzutów i oporności na leczenie. Ze względu na wysoką liczbę diagnozowanych co roku przypadków, rak płuca stanowi 
+istotne obciążenie społeczne i ekonomiczne. Nowotwór ten stanowi w Polsce większe obciążenie ekonomiczne 
+(obliczone, jako suma kosztów bezpośrednich opieki zdrowotnej i koszów pośrednich, takich jak utrata produktywności) niż rak 
+piersi, jelita grubego i prostaty i powoduje największą utratę lat życia skorygowanych niepełnosprawnością 
+Durwalumab (Imfinzi®) w skojarzeniu z tremelimumabem (Imjudo®) i chemioterapią opartą na pochodnych platyny 
+w leczeniu pierwszego rzutu u dorosłych pacjentów z niedrobnokomórkowym rakiem płuca w stadium rozsiewu, z 
+ekspresją PD-L1 <50%. Analiza Problemu Decyzyjnego (APD).  
+ 
+9 
+ 
+spośród wszystkich nowotworów złośliwych oraz generuje największe po raku piersi koszty związane z 
+niezdolnością do pracy [62], [19]. 
+ 
+Niedrobnokomórkowy rak płuca - leczenie 
+W leczeniu I linii rozsianego raka płuca aktualnie dąży się do wydłużenia przeżycia całkowitego, przy zachowaniu 
+dobrej jakości życia związanej ze zdrowiem i możliwej do opanowania toksyczności leczenia [9], [20]. Wybór metody 
+leczenia systemowego zależy między innymi od typu histologicznego (raki niepłaskonabłonkowe lub rak płaskonabłonkowy), cech 
+molekularnych nowotworu oraz stanu sprawności pacjenta [9], [4], [20]. W przypadku raków niepłaskonabłonkowych należy 
+określić obecność pierwotnych mutacji (aktywujących i odpowiedzialnych za oporność) w egzonach 18.–21. genu EGFR, 
+rearanżacji genów ALK i ROS1.  
+ 
+U chorych ze specyficznymi zaburzeniami genetycznymi postępowaniem z wyboru jest leczenie ukierunkowane 
+molekularnie [9]. W leczeniu I linii chorych na uogólnionego niedrobnokomórkowego raka płuca w Polsce obecnie dostępne i 
+refundowane są: 
+• u pacjentów z mutacjami aktywującymi EGFR - inhibitory EGFR: afatynib, erlotynib, gefitynib i ozymertynib; 
+• u pacjentów z rearanżacjami ALK- inhibitory ALK: alektynib, brygatynib, loratynib i kryzotynib; 
+• u pacjentów z rearanżacjami ROS1 - inhibitory ROS1: kryzotynib i entrektynib [9], [4]. 
+ 
+W przypadku chorych bez ww. zaburzeń cytogenetycznych tj. z wykluczeniem obecności mutacji w genie EGFR 
+oraz rearanżacji genów ALK i ROS1 w przypadku raka gruczołowego, wielkokomórkowego lub 
+niedrobnokomórkowego raka płuca NOS (w przypadku rozpoznania raka płaskonabłonkowego wykonanie testów 
+molekularnych nie jest wymagane), alternatywą dla samej chemioterapii stała się: 
+• immunoterapia stosowana w monoterapii w przypadku ekspresji PD-L1 ≥50% - pembrolizumabem, 
+atezolizumabem lub cemiplimabem; 
+• immunoterapia stosowana w skojarzeniu z chemioterapią w przypadku ekspresji PD-L1 <50% – 
+pembrolizumabem w skojarzeniu z chemioterapią opartą na pochodnych platyny lub niwolumabem w 
+skojarzeniu z ipilimumabem z chemioterapią opartą na pochodnych platyny [9], [4], [20]. 
+ 
+Pozostali pacjenci, niekwalifikujący się do zastosowania powyższych schematów leczenia ukierunkowanego tj. bez specyficznych 
+mutacji, z przeciwwskazaniami do immunoterapii i/lub o niskim stanie sprawności (≥2) leczeni są samą chemioterapią [9], [23], 
+[67]. 
+ 
+Niedrobnokomórkowy rak płuca – niezaspokojone potrzeby pacjentów 
+Z uwagi na szczególnie niekorzystne rokowanie w przypadku chorych ze zdiagnozowanym, rozsianym 
+niedrobnokomórkowym rakiem płuca, priorytetem powinno być skuteczne i jak najmniej toksyczne leczenie 
+wydłużające przeżycie, przy zachowaniu dobrej jakości życia związanej ze zdrowiem. Populacja pacjentów z wysoką 
+ekspresją PD-L1 (≥50%) stanowi około 30% populacji z NDRP i w chwili obecnej ma dostęp (dzięki refundacji) do aż 3 schematów 
+leczenia, podczas gdy większość populacji z NDRP (70% chorych) to pacjenci z niską ekspresją PD-L1 <50%, w przypadku których 
+w leczeniu I linii refundowane są jedynie dwa schematy leczenia:  terapia skojarzona niwolumabem+ipilimumabem+chemioterapią 
+opartą na pochodnych platyny oraz terapia pembrolizumabem+ chemioterapią opartą na pochodnych platyny (oba w przypadku 
+braku mutacji EGFR, rearanżacji ALK i ROS1). Biorąc pod uwagę, że przy doborze opcji leczenia choroby uwzględnia się 
+indywidualną charakterystykę pacjenta, w tym jego stan sprawności, choroby współistniejące, skuteczność i profil bezpieczeństwa 
+dostępnych metod leczenia, niezwykle istotne jest zapewnienie jak najszerszej gamy refundowanych opcji 
+terapeutycznych.  
+ 
+ 
+ 
+Durwalumab (Imfinzi®) w skojarzeniu z tremelimumabem (Imjudo®) i chemioterapią opartą na pochodnych platyny 
+w leczeniu pierwszego rzutu u dorosłych pacjentów z niedrobnokomórkowym rakiem płuca w stadium rozsiewu, z 
+ekspresją PD-L1 <50%. Analiza Problemu Decyzyjnego (APD).  
+ 
+10 
+ 
+Opcje terapeutyczne refundowane w Polsce u pacjentów z rozsianym niedrobnokomórkowym rakiem płuca, bez 
+mutacji EGFR, ALK i ROS1, w zależności od stopnia ekspresji PD-L1 [4]. 
+Status ekspresji PD-L1 Strategia terapeutyczna Refundowany schemat leczenia 
+≥50% Immunoterapia w monoterapii 
+- pembrolizumab 
+- atezolizumab 
+- cemiplimab 
+<50% 
+Pojedyncza immunochemioterapia Pembrolizumab + chemioterapia 
+Podwójna immunochemioterapia 
+Niwolumab+ipilimumab+chemopterapia 
+Docelowo: 
+durwalumab+tremeliumab+chemioterapia 
+ 
+Dzięki umożliwieniu dostępu do szerszej gamy możliwych do zastosowania, lekarz może dostosować plan leczenia dla każdego 
+pacjenta indywidualnie. 
+ 
+Interwencja wnioskowana 
+Ocenianą interwencję wnioskowaną stanowi zastosowanie durwalumabu (produkt leczniczy Imfinzi®, koncentrat do 
+sporządzania roztworu do infuzji) w skojarzeniu z tremelimumabem (produkt leczniczy Imjudo®, koncentrat do sporządzania 
+roztworu do infuzji) i chemioterapią opartą na pochodnych platyny, w leczeniu pierwszego rzutu u dorosłych pacjentów z 
+niedrobnokomórkowym rakiem płuca w stadium rozsiewu, z ekspresją PD-L1 <50%, przy jednoczesnym braku mutacji 
+aktywującej w genie EGFR lub mutacji genu ALK [1]. 
+ 
+Skojarzenie tremelimumabu, będącego inhibitorem antygenu-4 cytotoksycznych limfocytów (CTLA-4) i durwalumabu, inhibitora 
+PD-L1 powoduje wzmocnienie odpowiedzi przeciwnowotworowej w niedrobnokomórkowym raku płuca z przerzutami. W mysich 
+modelach guzów syngenicznych podwójna blokada PD-L1 i CTLA-4 spowodowała nasilenie działania przeciwnowotworowego [2], 
+[3]. Jednoczesne dodanie chemioterapii, która powoduje śmierć komórek nowotworowych i uwolnienie neoantygenów, może 
+zwiększyć pobudzenie układu odpornościowego i na podstawie doświadczenia klinicznego, może być ważne dla wczesnej kontroli 
+choroby [80], [84]. Taka strategia terapeutyczna nazywana jest w skrócie podwójną immunochemioterapią. 
+ 
+W randomizowanym, międzynarodowym badaniu III fazy o akronimie POSEIDON [80], [83] wykazano, że zastosowanie 
+durwalumabu wraz z tremelimumabem i chemioterapią opartą na pochodnych platyny w porównaniu z samą chemioterapią opartą 
+na pochodnych platyny, w populacji pacjentów z rozsianym niedrobnokomórkowym rakiem płuca i ekspresją PD-L1 <50% wiąże 
+się z istotnie statystycznie (p<0,05): 
+• dłuższym przeżyciem całkowitym (OS); 
+• dłuższym przeżyciem wolnym od progresji choroby lub zgonu (PFS); 
+• większym prawdopodobieństwem uzyskania obiektywnej odpowiedzi na leczenie; 
+• dłuższym czasem do drugiej progresji choroby lub zgonu (PFS2). 
+ 
+Mediana czasu trwania odpowiedzi na leczenie była blisko dwukrotnie dłuższa w grupie badanej, stosującej wnioskowaną 
+interwencję, w porównaniu z grupą kontrolną. 
+Co niezwykle istotne, zastosowanie durwalumabu+ tremelimumabu+standardowej chemioterapii względem samej chemioterapii, 
+wiąże się z brakiem negatywnego wpływu na jakość życia związaną ze zdrowiem. Stosowanie wnioskowanej interwencji 
+prowadziło do istotnego wydłużenia czasu do pogorszenia ogólnego stanu zdrowia/jakości życia, funkcjonowania fizycznego, 
+poznawczego jak również wiązało się z większą szansą na poprawę funkcjonowania fizycznego, emocjonalnego, poprawę nasilenia 
+bólu, nudności/wymiotów, zaparć [82]. 
+ 
+ 
+ 
+Durwalumab (Imfinzi®) w skojarzeniu z tremelimumabem (Imjudo®) i chemioterapią opartą na pochodnych platyny 
+w leczeniu pierwszego rzutu u dorosłych pacjentów z niedrobnokomórkowym rakiem płuca w stadium rozsiewu, z 
+ekspresją PD-L1 <50%. Analiza Problemu Decyzyjnego (APD).  
+ 
+11 
+ 
+Komparatory dla interwencji wnioskowanej 
+Określono, że najbardziej odpowiednimi komparatorami (interwencjami alternatywnymi) do porównania z interwencją 
+wnioskowaną, tj. terapią skojarzoną durwalumabem, tremelimumabem i chemioterapią opartą na pochodnych platyny, w leczeniu 
+pierwszego rzutu u dorosłych pacjentów z niedrobnokomórkowym rakiem płuca w stadium rozsiewu3, z ekspresją PD-L1 <50%, 
+przy jednoczesnym braku mutacji aktywującej w genie EGFR lub mutacji genu ALK, będą: 
+• głównym – podwójna immunochemioterapia - niwolumab w skojarzeniu z ipilimumabem i chemioterapią opartą o pochodne 
+platyny (2 cykle); 
+• dodatkowym – pojedyncza immunochemioterapia - pembrolizumab w skojarzeniu z: 
+o pemetreksedem i pochodną platyny w leczeniu raka o podtypie niepłaskonabłonkowym; 
+o paklitakselem i karboplatyną w leczeniu raka płaskonabłonkowego lub NOS (bez ustalonego podtypu); 
+ 
+Rekomendacje finansowe dla interwencji wnioskowanej 
+Jak dotychczas (kwiecień 2024 r.) Agencja Oceny Technologii Medycznych i Taryfikacji przeprowadziła ocenę stosowania 
+tremelimumabu w leczeniu pierwszego rzutu u dorosłych z niedrobnokomórkowym rakiem płuc z przerzutami, przy jednoczesnym 
+braku mutacji w genie warunkującym wrażliwość na leczenie z wykorzystaniem inhibitorów kinazy tyrozynowej EGFR lub mutacji 
+w genie ALK, w skojarzeniu z durwalumabem i chemioterapią opartą na pochodnych platyny, w ramach kwalifikacji do listy 
+technologii o wysokiej innowacyjności w ramach Funduszu Medycznego, przy czym ostatecznie nie został on uwzględniony w 
+wykazie technologii lekowych o wysokim poziomie innowacyjności z dnia 15 marca 2024, proponowanych do refundacji w ramach 
+tego instrumentu [94].. 
+Dotychczas, spośród światowych agencji oceny technologii medycznych, na zasadność stosowania i finansowania ze środków 
+publicznych terapii skojarzonej durwalumabem+tremelimumabem+chemioterapią opartą na pochodnych platyny w leczeniu I linii 
+pacjentów z rozsianym niedrobnokomórkowym rakiem płuca bez mutacji EGFR i ALK, w tym w subpopulacji z ekspresją PD-L1 
+<50%, wskazały: francuska HAS [134] i niemiecka G-BA [138]-[139].  
+ 
+Zastosowanie wnioskowanej interwencji, tj. durwalumabu+ tremelimumabu+standardowej chemioterapii 
+względem samej chemioterapii opartej na pochodnych platyny wiąże się z istotnymi korzyściami klinicznymi w 
+postaci wydłużenia PFS, OS oraz większej szansy na uzyskanie obiektywnej odpowiedzi na leczenie. Efekty te są 
+osiągalne z możliwą do opanowania toksycznością i akceptowanym profilem bezpieczeństwa oraz bez 
+negatywnego wpływu na jakość życia związaną za zdrowiem.  
+ 
+Otrzymane w badaniu POSEIDON wyniki posłużyły także do przeprowadzenia porównań pośrednich z objętymi 
+finansowaniem alternatywami terapeutycznymi we wnioskowanej populacji, a w szczególności względem innej 
+podwójnej immunochemioterapii, tj. niwolumabu w skojarzeniu z ipilimumabem i chemioterapią (N+I+Ch). 
+ 
+ 
+ 
+ Zatem wnioskowana farmakoterapia stanowi kolejną cenną opcję leczenia I linii 
+pacjentów z przerzutowym niedrobnokomórkowym rakiem płuca, bez mutacji EGFR i ALK, z ekspresją PD-L1 
+<50%. 
+ 
+Za zasadnością refundacji rozpatrywanej interwencji przemawia fakt, że jest wymieniana jako jedna z zalecanych 
+opcji do stosowania we wnioskowanym wskazaniu przez najnowsze międzynarodowe wytyczne: European Society 
+of Medical Oncology (ESMO) 2023 [23], National Comprehensive Cancer Network (NCCN) 2024 [69] oraz American 
+Society of Clinical Oncology (ASCO) 2023 [70]. 
+ 
+3 lub III stadium zaawansowania, z brakiem możliwości przeprowadzenia leczenia radykalnego (radiochemioterapia, radioterapia, 
+chirurgia) 
+
+Durwalumab (Imfinzi®) w skojarzeniu z tremelimumabem (Imjudo®) i chemioterapią opartą na pochodnych platyny 
+w leczeniu pierwszego rzutu u dorosłych pacjentów z niedrobnokomórkowym rakiem płuca w stadium rozsiewu, z 
+ekspresją PD-L1 <50%. Analiza Problemu Decyzyjnego (APD).  
+ 
+12 
+ 
+1. CEL I METODY ANALIZY PROBLEMU DECYZYJNEGO (APD) 
+ 
+Celem niniejszej analizy jest opis zagadnień kontekstu klinicznego zgodnie ze schematem PICO 
+(ang. population, intervention, comparison, outcome; populacja, interwencja, komparator, wynik 
+zdrowotny) w odniesieniu do zastosowania durwalumabu (produkt leczniczy Imfinzi®, koncentrat do 
+sporządzania roztworu do infuzji) w skojarzeniu z tremelimumabem (produkt leczniczy Imjudo®, 
+koncentrat do sporządzania roztworu do infuzji) i chemioterapią opartą na pochodnych platyny, w 
+leczeniu pierwszego rzutu u dorosłych pacjentów z niedrobnokomórkowym rakiem płuca (ang. NSCLC, 
+pl. NDRP) w stadium rozsiewu4, z ekspresją ligandu dla receptora programowanej śmierci 1 (ang. 
+programmed death-ligand 1; PD-L1) <50%5, przy jednoczesnym braku mutacji aktywującej w genie 
+receptora naskórkowego czynnika wzrostu (ang. epidermal growth factor receptor; EGFR) lub mutacji 
+genu kinazy chłoniaka anaplastycznego (ang. anaplastic lymphoma kinase; ALK) [1]. 
+ 
+Analiza Problemu Decyzyjnego (APD) ma na celu określenie zakresu i kierunków analitycznych 
+odpowiadających analizowanemu zagadnieniu.  
+ 
+W Analizie Problemu Decyzyjnego zostaną uwzględnione następujące aspekty: 
+• opis zagadnień kontekstu klinicznego uwzględniający przedstawienie analizowanej populacji 
+i problemu zdrowotnego (w tym danych epidemiologicznych); 
+• przedstawienie zidentyfikowanych, aktualnych standardów postępowania klinicznego 
+w analizowanym wskazaniu (ang. practice guidelines) w Polsce i na świecie; 
+• przedstawienie interwencji wnioskowanej (produkt leczniczy Imfinzi® - durwalumab w formie 
+koncentratu do sporządzania roztworu do infuzji, produkt leczniczy Imjudo® – tremelimumab w 
+formie koncentratu do sporządzania roztworu do infuzji) z punktu widzenia farmakologicznego; 
+• wybór opcji terapeutycznych, z którymi należy porównać interwencję wnioskowaną w ramach 
+oceny technologii medycznych; 
+• przedstawienie wyników zdrowotnych (punktów końcowych) rozpatrywanych w ramach analizy 
+klinicznej; 
+• przedstawienie stanowisk Rady Konsultacyjnej, Rady Przejrzystości przy Agencji Oceny Technologii 
+Medycznych i Taryfikacji i/lub rekomendacji Prezesa Agencji Oceny Technologii Medycznych i 
+Taryfikacji dotyczących finansowania technologii wnioskowanej 
+(durwalumabu+tremelimumabu+chemioterapii opartej na pochodnych platyny) i komparatorów w 
+analizowanym wskazaniu; 
+ 
+4 lub III stadium zaawansowania, z brakiem możliwości przeprowadzenia leczenia radykalnego (radiochemioterapia, radioterapia, 
+chirurgia) 
+5tj.  odsetkiem komórek nowotworowych z ekspresją PD-L1 poniżej 50%. 

@@ -1,0 +1,97 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8775-209-2024-zlc",
+ "pola": {
+  "produkt": "Ocrevus, Ocrelizumabum, roztwór do wstrzykiwań, 40 mg/ml, 23 ml, kod GTIN: 07613326075824",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2789.2024.14.JWI; 12.11.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "10.01.2025 r. Uwaga nr 1 Uwaga rozpatrzona. W uwadze przedstawiono komentarz i uzasadnienie dla przeprowadzenia analizy minimalizacji kosztów w ramach analizy ekonomicznej wnioskodawcy oraz przeprowadzonych przez wnioskodawcę analiz wrażliwości. Omówiono wyniki badania OCARINA II. Uwaga nie wpływa na wnioskowanie. Uwaga nr 2 Uwaga rozpatrzona. W uwadze przedstawiono komentarz dotyczący nie uwzględnienia w ramach obliczeń analizy ekonomicznej jednego ze świadczeń. Jako uzasadnienie wskazano brak danych. Uwaga nie wpływa na wnioskowanie. Uwaga nr 3 Uwaga rozpatrzona. W uwadze przedstawiono komentarz na temat danych uwzględnionych w ramach oszacowań z RSS. Uwaga nie wpływa na wnioskowanie. Uwaga nr 1 Uwaga rozpatrzona. W uwadze przedstawiono pozytywne stanowisko na temat refundacji ocrevus S.C. Jako uzasadnienie wskazano m.in. mniejsze wymagania lokalowe, konieczne do realizacji terapii, co ułatwi dostęp do niego w mniejszych ośrodkach. Uwaga nie wpływa na wnioskowanie. Uwaga nr 1 Uwaga rozpatrzona. W uwadze przedstawiono pozytywne stanowisko na temat refundacji ocrevus S.C. oraz przedstawiono komentarz na temat wyników badania OCARINA II – badanie wykazało non-inferiority postaci SC względem IV. Uwaga nie wpływa na wnioskowanie. Uwaga nr 1 Uwaga rozpatrzona . W uwadze przedstawienie wyjaśnienia eksperta, dotyczące braku dostępnych wyników badań RWD. Uwaga nie wpływa na wnioskowanie. Uwaga nr 2 Uwaga rozpatrzona. W uwadze przedstawienie wyjaśnienia eksperta, dotyczące braku dostępnych wyników długookresowych dla stosowania OKR S.C. Wskazano na dostępne dowody utrzymywani się efektów terapii OKR OV w okresie 11 lat. Uwaga nie wpływa na wnioskowanie. Uwaga nr 3 Uwaga rozpatrzona. W uwadze przedstawiono komentarz eksperta na temat hipotezy badawczej badania OCARINA II – była ona prawidłowa dla rozpatrywanego problemu decyzyjnego. Uwaga nie wpływa na wnioskowanie Uwaga 4 Uwaga rozpatrzona. W uwadze wskazano, iż w ramach badania OCARINA II uzyskano pozytywne wyniki dla OKR SC, dla wszystkich ocenianych punktów końcowych. Uwaga nie wpływa na wnioskowanie. Uwaga 5 Uwaga rozpatrzona. W uwadze przedstawiono korzystne ekonomicznie konsekwencje wprowadzenia do refundacji wnioskowanej technologii medycznej – wnioski na podstawie publikacji naukowej. Uwaga nie wpływa na wnioskowanie. Uwaga nr 1 Uwaga rozpatrzona W uwadze przedstawiono korzystne stanowiska autora dla refundacji Ocrevus SC. Jako uzasadnienie wskazano: wykazaną długotrwałą skuteczność postaci OKR IV, poprawę jakości życia pacjentów oraz wyniki badania OCARINA II Uwaga nie wpływa na wnioskowanie. Uwaga nr 1 Uwaga 1 Uwaga rozpatrzona. W uwadze przedstawiono korzystne stanowiska stowarzyszenia pacjentów dla refundacji Ocrevus SC. Jako uzasadnienie wskazano: wygodę, poprawę jakości życia oraz wyniki badania OCARINA II. Uwaga nie wpływa na wnioskowanie. Brak uwag w przesłanym dokumencie Uwaga nr 1 Uwaga rozpatrzona. W uwadze przedstawiono korzystne stanowiska stowarzyszenia pacjentów dla refundacji Ocrevus SC. Jako uzasadnienie wskazano: wygodę, poprawę jakości życia oraz wyniki badania OCARINA II. Uwaga nie wpływa na wnioskowanie. Uwaga nr 1 Uwaga rozpatrzona. W uwadze przedstawiono korzystne stanowiska eksperta dla refundacji Ocrevus SC. Jako uzasadnienie wskazano: własne doświadczenie z lekiem w ramach badania OCARINA II oraz dotychczasową praktykę kliniczną z lekiem w postaci IV. Uwaga nie wpływa na wnioskowanie."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 209/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/209/AW/209_AW_OT.423.1.75.2024_Ocrevus_APD_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b357fd169010d3b9cc9bfecdcc6da4c3cb7015c6d70ccd977643d04aafae55b6",
+   "rozmiar": 5559392,
+   "tekst": "teksty/aotmit/2024/209/AW_b357fd1690.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/209_AW_b357fd16_209_AW_OT.423.1.75.2024_Ocrevus_APD_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 209/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/209/AW/209_AW_OT.423.1.75.2024_Ocrevus_AKL_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "61e24619e6f858eb764d5e99dd1aa44f298c42bc27fc8082b7eecee1304e2f05",
+   "rozmiar": 6874526,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/209_AW_61e24619_209_AW_OT.423.1.75.2024_Ocrevus_AKL_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 209/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/209/AW/209_AW_OT.423.1.75.2024_Ocrevus_AE_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "8b64ad0fc1e4ab0f7c6501b66abfd1cfebbc8db8d954beb3fe34b1b5e55af961",
+   "rozmiar": 1744648,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/209_AW_8b64ad0f_209_AW_OT.423.1.75.2024_Ocrevus_AE_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 209/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/209/AW/209_AW_OT.423.1.75.2024_Ocrevus_BIA_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "5455085808202ee5016c4b56f3683dc5063d97c3ccc4841403ac290ef5317b46",
+   "rozmiar": 4527398,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/209_AW_54550858_209_AW_OT.423.1.75.2024_Ocrevus_BIA_czarne.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 209/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/209/AWA/209_AWA_OT.423.1.75.2024_Ocrevus_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "d985ddca0aeaf5bc102e52d54284e3b7d336db4a35b68e5ed170109b5d33d1c0",
+   "rozmiar": 1129559,
+   "tekst": "teksty/aotmit/2024/209/AWA_d985ddca0a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/209_AWA_d985ddca_209_AWA_OT.423.1.75.2024_Ocrevus_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 209/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/209/UW/209_UW_FORM_OT_423.1.75.2024_Ocrevus.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 6/2025 do zlecenia 209/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/209/SRP/U_12_20250113_s_6_Ocrevus_w_ref.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "65a603754591fe25c2e1ccecb95a6f8a796ec86736ba3829b205b289406c5477",
+   "rozmiar": 269538,
+   "tekst": "teksty/aotmit/2024/209/SRP_65a6037545.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/209_SRP_65a60375_U_12_20250113_s_6_Ocrevus_w_ref.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 6/2025 do zlecenia 209/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/209/REK/2025%2001%2016%20BP%20Rekomendacja%20nr%206%202025%20Ocrevus%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "7d3f1048e13f8f2f0dd8179bebbcc049f78df574e3ceb35def45e784eb62645d",
+   "rozmiar": 402033,
+   "tekst": "teksty/aotmit/2024/209/REK_7d3f1048e1.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/209_REK_7d3f1048_2025_2001_2016_20BP_20Rekomendacja_20nr_206_202025_20Ocrevus_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-11-26 14:22:24",
+ "poprawiono": "2025-01-23 11:40:27",
+ "data_wplyniecia": "2024-11-12",
+ "nr": "209/2024",
+ "lp": 209,
+ "rok": 2024,
+ "produkt_lista": "Ocrevus, Ocrelizumabum, roztwór do wstrzykiwań, 40 mg/ml, 23 ml, kod GTIN: 07613326075824",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

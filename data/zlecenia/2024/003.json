@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8309-3-2024-zlc",
+ "pola": {
+  "produkt": "Kindergen, proszek doustny, puszka 400 g",
+  "wskazanie": "przewlekła niewydolność nerek u pacjentów pediatrycznych",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45341.1324.2022.3.AD; 15.01.2024",
+  "dotyczy": "zbadanie zasadności wydawania zgód na refundację środka spożywczego specjalnego przeznaczenia żywieniowego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "WS.4211.4.2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/003/RPT/2024_02_16_WS.4211.4.2024_Raport_Kindergen.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "f024b81b2b4f605ca8e6abc14b6293dadfbbd3caa88ab6dc183dae414a2b8676",
+   "rozmiar": 455104,
+   "tekst": "teksty/aotmit/2024/003/RPT_f024b81b2b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/003_RPT_f024b81b_2024_02_16_WS.4211.4.2024_Raport_Kindergen.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 19/2024 do zlecenia 3/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/003/SRP/U_401_10_51_04032024_s_19_Kindergen_import_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "eca5b6ca2e0d38e98a83b40ccefec9fb1df0540fd2cd1e0e9b09d28f35203195",
+   "rozmiar": 240586,
+   "tekst": "teksty/aotmit/2024/003/SRP_eca5b6ca2e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/003_SRP_eca5b6ca_U_401_10_51_04032024_s_19_Kindergen_import_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 20/2024 do zlecenia 3/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/003/REK/2024_03_29%20RP_nr_20_2024_Kindergen%20_egz%20do%20PDR-sig.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "4c06e393b01c7e7caa1aeeab336c70960e4724c0ad4d54da91f17b338abb8a5b",
+   "rozmiar": 413423,
+   "tekst": "teksty/aotmit/2024/003/REK_4c06e393b0.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/003_REK_4c06e393_2024_03_29_20RP_nr_20_2024_Kindergen_20_egz_20do_20PDR-sig.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-01-22 12:13:44",
+ "poprawiono": "2024-03-29 11:55:59",
+ "data_wplyniecia": "2024-01-15",
+ "nr": "3/2024",
+ "lp": 3,
+ "rok": 2024,
+ "produkt_lista": "Kindergen, proszek doustny, puszka 400 g",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

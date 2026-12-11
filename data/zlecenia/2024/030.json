@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8377-30-2024-zlc",
+ "pola": {
+  "produkt": "Weryfikacja i aktualizacja rekomendacji nr 126/2018 z dnia 7 grudnia 2018 r. Prezesa Agencji Oceny Technologii Medycznych i Taryfikacji w sprawie zasadności kwalifikacji świadczenia opieki zdrowotnej „1.Inwazyjna diagnostyka przedoperacyjna celem lokalizacji ogniska padaczkorodnego – umieszczenie elektrod wewnątrzczaszkowych celem długoterminowego monitorowania wideo-EEG; 2. Zabieg operacyjny usunięcia ogniska padaczkorodnego (jeden zabieg) ze śródoperacyjnym monitorowaniem EEG, tzw. elektrokortykografia z równoczesnym monitorowaniem funkcjonalnym mózgu (MEP, SSEP, BAEP, wybudzeniowo funkcja mowy); we wskazaniu padaczka (ICD-10: G40.0, G40.1, G40.2)” jako świadczenia gwarantowanego z zakresu leczenia szpitalnego oraz raportu nr WS.430.7.2018.",
+  "wskazanie": "padaczka (ICD-10: G40.0, G40.1, G40.2)",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "DLG.742.35.2023.MGL; 27.02.2024",
+  "dotyczy": "weryfikacji i aktualizacji rekomendacji oraz raportu"
+ },
+ "dokumenty": [
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 56/2024 do zlecenia 30/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/030/ORP/U_97_20240429_o_56_padaczka_lekooporna_31s_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "45324631dd10756143564e714287480fcdfa04e97424c45330ea3e4c22ae4f33",
+   "rozmiar": 294800,
+   "tekst": "teksty/aotmit/2024/030/ORP_45324631dd.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/030_ORP_45324631_U_97_20240429_o_56_padaczka_lekooporna_31s_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport 30/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/030/RPT/WS.422.8.2024_Padaczka%20lekooporna_zakreslenia%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "7b04cf9c8222546d7041a7b66cc8522ae3207362b4460c598b63d612afa04aab",
+   "rozmiar": 4109041,
+   "tekst": "teksty/aotmit/2024/030/RPT_7b04cf9c82.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/030_RPT_7b04cf9c_WS.422.8.2024_Padaczka_20lekooporna_zakreslenia_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "REK 8/2024 do zlecenia 30/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/030/REK/2024%2004%2030%20Opinia%20BP.422.8.2024.MWJ%20padaczka%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "30aa252165f80fa77889bca3764b9402ef0e5df1363cb3e5efdfbca83e79c71b",
+   "rozmiar": 340252,
+   "tekst": "teksty/aotmit/2024/030/REK_30aa252165.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/030_REK_30aa2521_2024_2004_2030_20Opinia_20BP.422.8.2024.MWJ_20padaczka_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-03-21 13:31:25",
+ "poprawiono": "2024-08-21 11:45:38",
+ "data_wplyniecia": "2024-02-27",
+ "nr": "30/2024",
+ "lp": 30,
+ "rok": 2024,
+ "produkt_lista": "Weryfikacja i aktualizacja rekomendacji nr 126/2018 z dnia 7 grudnia 2018 r. Prezesa Agencji Oceny Technologii Medycznych i Taryfikacji w sprawie zasadności kwalifikacji świadczenia opieki zdrowotnej „1.Inwazyjna diagnostyka przedoperacyjna celem lokalizacji ogniska padaczkorodnego – umieszczenie elektrod wewnątrzczaszkowych celem długoterminowego monitorowania wideo-EEG; 2. Zabieg operacyjny usunięcia ogniska padaczkorodnego (jeden zabieg) ze śródoperacyjnym monitorowaniem EEG, tzw. elektrokortykografia z równoczesnym monitorowaniem funkcjonalnym mózgu (MEP, SSEP, BAEP, wybudzeniowo funkcja mowy); we wskazaniu padaczka (ICD-10: G40.0, G40.1, G40.2)” jako świadczenia gwarantowanego z zakresu leczenia szpitalnego oraz raportu nr WS.430.7.2018.",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

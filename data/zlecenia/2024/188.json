@@ -1,0 +1,110 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8731-188-2024-zlc",
+ "pola": {
+  "produkt": "Nucala, Mepolizumabum, Roztwór do wstrzykiwań we wstrzykiwaczu, 100 mg, 1 ml, GTIN: 05909991407018; Nucala, Mepolizumabum, Roztwór do wstrzykiwań w ampułko-strzykawce, 100 mg, 1 ml, GTIN: 05909991407148",
+  "wskazanie": "wynikające ze złożonych wniosków",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1037.2024.10.RBO; PLR.4500.1038.2024.6.RBO; 21.10.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "17.01.2025r. BIP – 188/2024 analiza OT.423.1.64.2024 Paulina Wyszomierska Uwaga nr 1: „Uwaga ogólna” Brak uwag do AWA. Przedstawiono opinię ogólną dot. omawianej jednostki chorobowej, wytycznych klinicznych i rekomendacji refundacyjnych. Uwaga nr 2: „Rozdział 3.3, tabela nr 5, str. 17” Przedstawiono opinię nt. szacunków liczebności populacji ankietowanego przez Agencję eksperta klinicznego. Uwaga nr 3: „Rozdział 3.4.1., tabela nr 8, strona 27” Przedstawiono komentarz do opinii eksperta klinicznego ankietowanego przez Agencję. Uwaga nr 4: „Rozdział 4.1.4.1., strona 40” i „Rozdział 4.4. strona 63” W uwadze wskazano, iż zapisy uzgodnionego programu są właściwe, gdyż pozwalają na podjęcie przez lekarza decyzji o wykluczeniu pacjentów z zagrażającym życiu HES. Przedstawione argumenty są słuszne. Agencja jednak podtrzymuje stanowisko przedstawione w AWA i proponuje doprecyzowanie zapisów programu w tej kwestii. Uwaga nr 5: „Rozdział 5.3.1., strona 68” W uwadze powtórzono argumenty dot. wyboru techniki analitycznej w ramach przedłożonej analizy ekonomicznej. Agencja podtrzymuje stanowisko przedstawione w AWA, iż głównym ograniczeniem przedstawionej analizy ekonomicznej, wynikającym z dostępności danych i przyjętej techniki oraz horyzontu czasowego analizy, jest brak dostarczenia wyników nt. efektywności kosztowej stosowania leku Nucala (w porównaniu z przyjętym komparatorem) jako terapii przewlekłej we wnioskowanej populacji pacjentów z HES w ramach uzgodnionego programu lekowego. Uwaga nr 6: „Rozdział 6.3. oraz 6.3.1 str. 74-76” Przedstawiono komentarz do przyjętej liczebności populacji docelowej m.in. w kontekście liczby pacjentów wskazywanych przez ankietowanego przez Agencję eksperta klinicznego."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 188/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/188/AW/188_AW_OT.423.1.64.2024_Nucala_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "9662050e7f42beda50d0fb309de4aa06e9d7aa65edcfd49be317afb6df46ee1a",
+   "rozmiar": 22385495,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/188_AW_9662050e_188_AW_OT.423.1.64.2024_Nucala_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 188/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/188/AW/188_AW_OT.423.1.64.2024_Nucala_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "6f7fa3488cff9733ffd78ba1db69998c829ac2a136dcc3d55f8a9cea2d5f82d4",
+   "rozmiar": 11993845,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/188_AW_6f7fa348_188_AW_OT.423.1.64.2024_Nucala_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 188/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/188/AW/188_AW_OT.423.1.64.2024_Nucala_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e30085a9050688e789c2eec90f5fed0975b7e1d552f7c410bc7f291a3f7e57ce",
+   "rozmiar": 4275219,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/188_AW_e30085a9_188_AW_OT.423.1.64.2024_Nucala_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 188/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/188/AW/188_AW_OT.423.1.64.2024_Nucala_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "c392e563875a931eafe568c5c00f576fd00ba9660ec5ba2f8f4c5653219745c6",
+   "rozmiar": 4344323,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/188_AW_c392e563_188_AW_OT.423.1.64.2024_Nucala_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 188/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/188/AW/188_AW_OT.423.1.64.2024_Nucala_Uzupelnienia_popr.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "dbb9bce9b0b6eb2abbe3770405fa6d92f0da6962aa44fa1b3c804dc43d5e749b",
+   "rozmiar": 699554,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/188_AW_dbb9bce9_188_AW_OT.423.1.64.2024_Nucala_Uzupelnienia_popr.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 188/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/188/AWA/188_AWA_OT.423.1.64.2024_Nucala_09.01.2025_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "ffc16dc1b6acf9f0a861cbe34ec0866c12c78c61246385de788e700c419e4c4f",
+   "rozmiar": 1911431,
+   "tekst": "teksty/aotmit/2024/188/AWA_ffc16dc1b6.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/188_AWA_ffc16dc1_188_AWA_OT.423.1.64.2024_Nucala_09.01.2025_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 188/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/188/UW/188_UW_FORM_OT.423.1.64.2024_Nucala.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "cdac2e576cf7f520524e09e956750c230b31642de34d333975cf0e2317b4679e",
+   "rozmiar": 54311,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/188_UW_cdac2e57_188_UW_FORM_OT.423.1.64.2024_Nucala.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 10/2025 do zlecenia 188/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/188/SRP/U_23_20250720_s_10_Nucala_w%20ref_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "02ed14b3e45cba5228db8886110b918b5d9f95ddfd80484cbdd298ccc9900243",
+   "rozmiar": 283450,
+   "tekst": "teksty/aotmit/2024/188/SRP_02ed14b3e4.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/188_SRP_02ed14b3_U_23_20250720_s_10_Nucala_w_20ref_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 10/2025 do zlecenia MZ nr 188/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/188/REK/2025%2001%2023%20BP%20Rekomendacja%20nr%2010_2025%20Nucala%20publikacja%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "260db138a92e96f44529c991c43d9a3b6ca751982670cdfa681969e6143eb6c6",
+   "rozmiar": 339493,
+   "tekst": "teksty/aotmit/2024/188/REK_260db138a9.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/188_REK_260db138_2025_2001_2023_20BP_20Rekomendacja_20nr_2010_2025_20Nucala_20publikacja_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Paulina Wyszomierska"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Nucala (mepolizumab) w ramach programu lekowego „Leczenie chorych z zespołem hipereozynofilowym (HES) (ICD-10: D72.11)”",
+ "awa_nr": "BIP – 188/2024 analiza OT.423.1.64.2024",
+ "utworzono": "2024-10-28 14:14:12",
+ "poprawiono": "2025-02-10 14:03:21",
+ "data_wplyniecia": "2024-10-21",
+ "nr": "188/2024",
+ "lp": 188,
+ "rok": 2024,
+ "produkt_lista": "Nucala, Mepolizumabum, Roztwór do wstrzykiwań we wstrzykiwaczu, 100 mg, 1 ml, GTIN: 05909991407018; Nucala, Mepolizumabum, Roztwór do wstrzykiwań w ampułko-strzykawce, 100 mg, 1 ml, GTIN: 05909991407148",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

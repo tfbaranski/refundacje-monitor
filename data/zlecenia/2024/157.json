@@ -1,0 +1,110 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8669-157-2024-zlc",
+ "pola": {
+  "produkt": "Reagila, Cariprazinum, kaps. twarde, 1,5 mg, 28 kaps., GTIN: 05909991337056; Reagila, Cariprazinum, kaps. twarde, 3 mg, 28 kaps., GTIN: 05909991337155; Reagila, Cariprazinum, kaps. twarde, 4,5 mg, 28 kaps., GTIN: 05909991337230 we wskazaniu określonym stanem klinicznym, tj. Schizofrenia u pacjentów dorosłych po nieskuteczności lub w przypadku przeciwwskazań do terapii pozostałymi lekami przeciwpsychotycznymi II generacji",
+  "wskazanie": "Schizofrenia u pacjentów dorosłych po nieskuteczności lub w przypadku przeciwwskazań do terapii pozostałymi lekami przeciwpsychotycznymi II generacji",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2631.2024.3.KKL; PLR.4500.2632.2024.2.KKL; PLR.4500.2630.2024.2.KKL; 13.08.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji.",
+  "termin_uwag": "29.11.2024r. BIP – 157/2024 analiza OT.423.0.6.2024 Wniosek o objęcie refundacją leku Reagila (kariprazyna) we wskazaniu: leczenie dorosłych pacjentów ze schizofrenią po nieskuteczności lub w przypadku przeciwwskazań do terapii pozostałymi lekami przeciwpsychotycznymi II generacji” Prof. Agata Szulc Uwaga ogólna, podkreślono potrzebę dostępu do różnych opcji terapeutycznych (w tym kariprazyny stosowanej w przypadku nieskuteczności lub w przypadku przeciwwskazań do stosowania innych leków), optymalizacji leczenia i indywidualizacji terapii w leczeniu schizofrenii Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 157/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/157/AW/157_AW_OT.423.0.6.2024_Reagila_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "9648ea17dc4a8d205e6f9e68b59b0ac5872be02baee5df025596e947218f4825",
+   "rozmiar": 14144169,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/157_AW_9648ea17_157_AW_OT.423.0.6.2024_Reagila_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 157/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/157/AW/157_AW_OT.423.0.6.2024_Reagila_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "ba59d4a376fe1f3bf57cfe20b59eec1ddaa83c62c2765c9b40b8151257c1ea06",
+   "rozmiar": 14635198,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/157_AW_ba59d4a3_157_AW_OT.423.0.6.2024_Reagila_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 157/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/157/AW/157_AW_OT.423.0.6.2024_Reagila_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e217c33fb76e25c93710ca7d823ff8cc405120566369c0a42e711ebfc2932d4f",
+   "rozmiar": 8793726,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/157_AW_e217c33f_157_AW_OT.423.0.6.2024_Reagila_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 157/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/157/AW/157_AW_OT.423.0.6.2024_Reagila_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "93c93b65aa7e066ed8f074b624e4819e816a1cef1940502c7605784e2a8917c1",
+   "rozmiar": 9815691,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/157_AW_93c93b65_157_AW_OT.423.0.6.2024_Reagila_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 157/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/157/AW/157_AW_OT.423.0.6.2024_Reagila_ODP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "45070fb6163b296ecd03c4e5524e6313f44733d9f91f5f184c915aed3f20302b",
+   "rozmiar": 11255595,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/157_AW_45070fb6_157_AW_OT.423.0.6.2024_Reagila_ODP.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 157/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/157/AWA/157_AWA_OT.423.0.6.2024_Reagila_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "5268e1e7f2e1f29aadcb096ceedf5062137be94af1891db4a069ee5399869e1a",
+   "rozmiar": 1494373,
+   "tekst": "teksty/aotmit/2024/157/AWA_5268e1e7f2.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/157_AWA_5268e1e7_157_AWA_OT.423.0.6.2024_Reagila_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 157/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/157/UW/157_UW_FORM_OT.423.0.6.2024_Reagila.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "2543d33b2df6b6db8665b78eafb621d881eda13161167617e4f16b7fa37e145e",
+   "rozmiar": 56070,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/157_UW_2543d33b_157_UW_FORM_OT.423.0.6.2024_Reagila.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 135/2024 do zlecenia 157/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/157/SRP/U_324_20241202_s_135_Reagila_w%20ref_z_zacz_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "cc8909189ba91e9de50b2396d26f1b018795c4ce2b66340b7267f151f01ab789",
+   "rozmiar": 371325,
+   "tekst": "teksty/aotmit/2024/157/SRP_cc8909189b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/157_SRP_cc890918_U_324_20241202_s_135_Reagila_w_20ref_z_zacz_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 140/2024 do zlecenia MZ nr 157/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/157/REK/2024%2012%2005%20BP%20Rekomendacja%20nr%20140_2024%20Reagila%20publikacja_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "ce9d774643ab8ac9596ae86e0daff449136a5f2e19824797e7ae0f560e6592bc",
+   "rozmiar": 379483,
+   "tekst": "teksty/aotmit/2024/157/REK_ce9d774643.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/157_REK_ce9d7746_2024_2012_2005_20BP_20Rekomendacja_20nr_20140_2024_20Reagila_20publikacja_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Prof. Agata Szulc"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Reagila (kariprazyna) we wskazaniu: leczenie dorosłych pacjentów ze schizofrenią po nieskuteczności lub w przypadku przeciwwskazań do terapii pozostałymi lekami przeciwpsychotycznymi II generacji”",
+ "awa_nr": "BIP – 157/2024 analiza OT.423.0.6.2024",
+ "utworzono": "2024-08-30 10:55:35",
+ "poprawiono": "2024-12-27 16:10:11",
+ "data_wplyniecia": "2024-08-13",
+ "nr": "157/2024",
+ "lp": 157,
+ "rok": 2024,
+ "produkt_lista": "Reagila, Cariprazinum, kaps. twarde, 1,5 mg, 28 kaps., GTIN: 05909991337056; Reagila, Cariprazinum, kaps. twarde, 3 mg, 28 kaps., GTIN: 05909991337155; Reagila, Cariprazinum, kaps. twarde, 4,5 mg, 28 kaps., GTIN: 05909991337230 we wskazaniu określonym stanem klinicznym, tj. Schizofrenia u pacjentów dorosłych po nieskuteczności lub w przypadku przeciwwskazań do terapii pozostałymi lekami przeciwpsychotycznymi II generacji",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

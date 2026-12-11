@@ -1,0 +1,251 @@
+
+Breksukabtagen autoleucel (Tecartus®) w terapii nawrotowej lub opornej ostrej białaczki limfoblastycznej 
+ HTA Consulting 2024 (www.hta.pl) Strona 2 
+HTA Consulting  
+ul. Starowiślna 17/3 
+31-038 Kraków 
+Tel.: +48 (0) 12 421-88-32; 
+www.hta.pl 
+ 
+Projekt zakończono:  27 października 2023 roku  
+W dniu 18 kwietnia 2024 roku analiza została uzupełniona zgodnie z pismem nr OT.423.1.13.2024.8.PZ 
+dotyczącym minimalnych wymagań, jakie muszą spełniać analizy dołączone do wniosku 
+refundacyjnego 
+ 
+ 
+    
+ 
+         
+     
+     
+         
+ 
+ 
+ 
+Nazwisko eksperta biorącego udział w opracowaniu analizy do wiadomości AOTMiT i ewentualnych 
+innych zainteresowanych urzędów dostępne u wykonawcy. Konflikt interesów ekspertów 
+zewnętrznych nieznany. 
+ 
+Zgodnie z procedurami firmy HTA Consulting analizę poddano wewnętrznej kontroli jakości 
+w następujących obszarach: 
+ 
+    
+ 
+ 
+Powielanie tego dokumentu w całości, w częściach, jak również wykorzystywanie całości tekstu lub jego 
+fragmentów wymaga zgody właściciela praw majątkowych oraz podania źródła. 
+ 
+ 
+Analiza została sfinansowana i przeprowadzona na zlecenie: 
+Gilead Sciences Poland Sp. z o. o. 
+ul. Postępu 17A 
+02-676 Warszawa 
+ 
+  
+  
+Breksukabtagen autoleucel (Tecartus®) w terapii nawrotowej lub opornej ostrej białaczki limfoblastycznej 
+ HTA Consulting 2024 (www.hta.pl) Strona 3 
+Spis treści 
+1. WSTĘP ............................................................................................................................. 6 
+1.1. Cel analizy problemu decyzyjnego ........................................................................................................ 6 
+1.2. Uzasadnienie celu analizy ..................................................................................................................... 6 
+2. PROBLEM ZDROWOTNY ................................................................................................... 9 
+2.1. Definicje i klasyfikacja ............................................................................................................................ 9 
+2.2. Epidemiologia ........................................................................................................................................ 9 
+2.2.1. Świat i Europa ........................................................................................................................... 9 
+2.2.2. Polska ..................................................................................................................................... 10 
+2.3. Obciążenie społeczno-ekonomiczne ....................................................................................................11 
+2.4. Etiologia i patogeneza ..........................................................................................................................14 
+2.5. Rozpoznanie i diagnostyka ...................................................................................................................15 
+2.6. Objawy, przebieg choroby i rokowanie .................................................................................................15 
+2.7. Postępowanie terapeutyczne................................................................................................................18 
+2.7.1. Metody leczenia ...................................................................................................................... 18 
+2.7.2. Cele terapeutyczne i oceniane punkty końcowe ..................................................................... 25 
+3. WYTYCZNE PRAKTYKI KLINICZNEJ................................................................................ 28 
+4. FINANSOWANIE POSZCZEGÓLNYCH OPCJI TERAPEUTYCZNYCH .................................. 32 
+4.1. Status refundacyjny w Polsce ...............................................................................................................32 
+4.2. Rekomendacje finansowe agencji HTA ................................................................................................37 
+5. AKTUALNA PRAKTYKA KLINICZNA ................................................................................ 39 
+5.1. Leczenie w ramach programu lekowego ..............................................................................................39 
+5.2. Przeszczepienie krwiotwórczych komórek macierzystych ....................................................................39 
+      
+6. DEFINIOWANIE PROBLEMU DECYZYJNEGO ................................................................... 43 
+6.1. Populacja ..............................................................................................................................................43 
+6.2. Interwencja ...........................................................................................................................................43 
+6.3. Komparatory .........................................................................................................................................44 
+6.4. Punkty końcowe ...................................................................................................................................45 
+6.5. Metodyka badań ...................................................................................................................................45 
+7. CHARAKTERYSTYKA INTERWENCJI ORAZ KOMPARATORÓW ....................................... 46 
+7.1. Breksukabtagen autoleucel ..................................................................................................................46 
+7.2. Inotuzumab ozogamycyny ....................................................................................................................51 
+7.3. Blinatumomab .......................................................................................................................................55 
+7.4. Ponatynib .............................................................................................................................................60 
+Breksukabtagen autoleucel (Tecartus®) w terapii nawrotowej lub opornej ostrej białaczki limfoblastycznej 
+ HTA Consulting 2024 (www.hta.pl) Strona 4 
+7.5. Chemioterapia standardowa .................................................................................................................62 
+8. BIBLIOGRAFIA ............................................................................................................... 64 
+9. SPIS TABEL, RYSUNKÓW I WYKRESÓW ......................................................................... 68 
+Breksukabtagen autoleucel (Tecartus®) w terapii nawrotowej lub opornej ostrej białaczki limfoblastycznej 
+ HTA Consulting 2024 (www.hta.pl) Strona 5 
+Indeks skrótów 
+ALL O stra białaczka limfoblastyczna 
+(Acute lymphoblastic leukaemia) 
+Allo-SCT Allogeniczne przeszczepienie krwiotwórczych komórek macierzystych 
+(Allogenic Stem Cell Transplantation) 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+B-ALL Ostra białaczka limfoblastyczna wywodząca się z prekursorów limfocytów B 
+(Precursor B-cell acute lymphoblastic leukaemia) 
+BREX Breksukabtagen autoleucel (Tecartus®) 
+(Brexucabtagene autoleucel) 
+CADTH Szkocka agencja HTA 
+(Canadian Agency for Drugs and Technologies in Health) 
+CAR-T Limfocyty T z chimerowym receptorem antygenowym 
+(Chimeric Antigen Receptor T-cell Therapy) 
+ICD-10 Międzynarodowa Statystyczna Klasyfikacja Chorób i Problemów Zdrowotnych 
+(International Statistical Classification of Diseases and Related Health Problems) 
+HAS Francuska Agencja HTA 
+(Haute Autorité de Santé) 
+KRN Krajowy Rejestr Nowotworów 
+NCCN Amerykański panel ekspertów onkologicznych 
+(National Comprehensive Cancer Network) 
+NICE Brytyjska agencja HTA 
+(National Institute for Health and Clinical Excellence) 
+PALG Polska Grupa ds. Leczenia Białaczek u Dorosłych 
+(Polish Adult Leukemia Group) 
+PBAC Australijska agencja HTA 
+(Pharmaceutical Benefits Advisory Committee) 
+PTOK Polskie Towarzystwo Onkologii Klinicznej 
+SEER Amerykański program ds. epidemiologii nowotworów 
+(Surveillance, Epidemiology, and End Results Program) 
+SMC Szkocka Agencja HTA 
+(Scottish Medicine Consortium) 
+ZUS Zakład Ubezpieczeń Społecznych 
+ 
+Breksukabtagen autoleucel (Tecartus®) w terapii nawrotowej lub opornej ostrej białaczki limfoblastycznej 
+ HTA Consulting 2024 (www.hta.pl) Strona 6 
+1. Wstęp 
+1.1. Cel analizy problemu decyzyjnego 
+Celem analizy problemu decyzyjnego jest zaplanowanie procesu zmierzającego do przygotowania 
+analiz oceny technologii medycznych będących częścią wniosku o finansowanie breksukabtagenu 
+autoleucelu (Tecartus®, BREX) stosowanego w leczeniu nawrotowej lub opornej na leczenie ostrej 
+białaczki limfoblastycznej wywodzącej się prekursorów limfocytów B (ALL, ang acute lymphoblastic 
+leukaemia) u dorosłych pacjentów w wieku 26 lat i starszych. 
+W ramach analizy problemu decyzyjnego uwzględniono następujące aspekty: 
+ opis problemu zdrowotnego, 
+ przedstawienie aktualnych standardów postępowania we wskazaniu ALL w Polsce i na świecie, 
+ przedstawienie aktualnego statusu refundacyjnego BREX oraz pozostałych opcji 
+terapeutycznych stosowanych w terapii ALL w Polsce, 
+ analizę rekomendacji dotyczących finansowania BREX wydanych przez agencje HTA w Polsce 
+i na świecie, 
+ opis aktualnej praktyki klinicznej w terapii ocenianego wskazania w Polsce, 
+ wybór opcji terapeutycznych, z którymi należy porównać BREX w analizach oceny technologii 
+medycznych wraz z uzasadnieniem. 
+1.2. Uzasadnienie celu analizy 
+Ostra białaczka limfoblastyczna (ALL) to rzadka i szybko postępująca choroba nowotworowa 
+wywodzącą się zwykle z komórek prekursorowych limfocytów B (około 75% przypadków) lub rzadziej T 
+(około 25% przypadków). Nieleczona prowadzi do śmierci chorego w ciągu kilku dni lub tygodni [1, 2]. 
+Występowanie ALL jest skorelowane z wiekiem – około 80% wszystkich przypadków jest 
+diagnozowanych u dzieci, a tylko około 20% u osób dorosłych, przy czym rokowanie u dorosłych jest 
+gorsze [1, 3, 4]. Wskaźnik 5-letniego przeżycia dla wszystkich osób z ALL wynosi niemal 71%, przy 
+czym w przypadku dzieci wskaźnik ten wynosi około 92%, u dorosłych poniżej 40 roku życia, osiąga 
+65%, a powyżej tego wieku stopniowo maleje [5]. Związane jest to z większą częstością rozwoju ALL 
+wysokiego ryzyka u osób dorosłych, gorszym tolerowaniem intensywnej chemioterapii oraz wysoką 
+częstością nawrotu choroby. Z wiekiem rośnie również ryzyko obecności minimalnej choroby 
+resztkowej, która pogorsza rokowanie pacjentów [6, 7]. 
+U chorych z postaciami opornymi lub nawrotowymi ALL leczenie prowadzi się z intencją jak 
+najszybszego przeprowadzenia allogenicznego przeszczepienia krwiotwórczych komórek 
+Breksukabtagen autoleucel (Tecartus®) w terapii nawrotowej lub opornej ostrej białaczki limfoblastycznej 
+ HTA Consulting 2024 (www.hta.pl) Strona 7 
+macierzystych (allo-SCT, ang. allogenic stem cell transplantation) po uzyskaniu remisji, o ile nie 
+stwierdza się bezwzględnych przeciwwskazań do transplantacji [8]. Spośród zalecanych metod leczenia 
+osób w wieku ≥26 lat z oporną lub nawrotową ALL z komórek B dostępne w Polsce produkty lecznicze 
+obejmują chemioterapię standardową, przeciwciała monoklonalne (rytuksymab, blinatumomab i 
+inotuzumab ozogamycyny) oraz inhibitory kinaz tyrozynowych (imatynib, dazatynib i ponatynib) [9]. 
+Istotnym czynnikiem wpływającym na rokowanie w ALL jest wysokie ryzyko wznowy – pomimo, że u 
+około 85–90% osób dorosłych uzyskiwana jest całkowita remisja, u połowy z tych pacjentów dochodzi 
+do nawrotu choroby [6, 10]. W przypadku nawrotów odsetki uzyskiwanych remisji po przebyciu 
+pierwszej, drugiej i trzeciej oraz następnych linii leczenia stopniowo maleją i wynoszą odpowiednio 40%, 
+21% i 11%. Skróceniu w miarę kolejnych linii terapii ratunkowych ulegają również mediany przeżycia 
+całkowitego, wynoszące 5,8 miesiąca po pierwszej linii leczenia, 3,4 miesiąca po drugiej oraz 
+2,9 miesiąca po trzeciej lub następnych liniach leczenia [11]. Zarówno agresywny charakter choroby jak 
+i intensywność stosowanych metod leczenia wpływają na pogorszenie jakości życia pacjentów z ALL 
+[12].  
+W tym miejscu należy zaznaczyć, że za niezwykle obiecującą metodę leczenia ALL uznawana jest 
+terapia zmodyfikowanymi genetycznie autologicznymi limfocytami T z chimerowym receptorem 
+antygenowym (CAR-T, ang. chimeric antigen receptor T-cell therapy). Terapia CAR-T stanowi rodzaj 
+spersonalizowanej immunoterapii, w której limfocyty T pacjenta są modyfikowane genetycznie w 
+laboratorium w taki sposób, aby wytwarzały białko chimerycznego receptora antygenowego (CAR, ang. 
+chimeric antigen receptor), które wiążąc się z komórkami nowotworowymi doprowadza do ich apoptozy 
+[13]. Dostęp w Polsce do jedynego do niedawna zarejestrowanego w leczeniu ALL leku z grupy CAR-T 
+(tisagenlecleucel) dotyczy jednak aktualnie wyłącznie osób w wieku ≤25 lat [14–16].  
+Jednak w dniu 2 września 2022 roku Europejska Agencja Leków (EMA, ang. European Medicine 
+Agency) zarejestrowała produkt leczniczy Tecartus® (BREX, breksukabtagen autoleucel) – pierwszą w 
+historii terapię CAR-T we wskazaniu obejmującym dorosłych pacjentów w wieku ≥26 lat z obecnością 
+nawrotowej lub opornej ALL z komórek B [17]. Wcześniej, bo 1 października 2021 roku terapia 
+Tecartus® została zarejestrowana przez Amerykańską Agencję ds. Żywności i Leków (FDA; ang. Food 
+and Drug Administration) w leczeniu nawrotowej lub opornej ALL u osób dorosłych. Rejestracja produktu 
+Tecartus® przez FDA odbywała się w ramach ścieżki przyspieszonego zatwierdzania możliwego 
+poprzez wcześniejsze nadanie tej terapii miana przełomowej. Status terapii przełomowej oznacza, że 
+wstępne dowody kliniczne, że pozwala na uzyskać znaczną poprawę w porównaniu z aktualnie 
+dostępną terapią w zakresie klinicznie istotnych punktów końcowych. Leki ze statusem terapii 
+przełomowej oceniane są w przyspieszonym trybie, gdyż dotyczą leczenia poważnego stanu 
+chorobowego [18, 19]. 
+Skuteczność terapii Tecartus® została potwierdzona w wieloośrodkowym, jednoramiennym badaniu 
+klinicznym II fazy o akronimie ZUMA-3, w ramach którego włączono 71 pacjentów w wieku ≥18 lat, a 
+terapię otrzymało 55 osób z nawrotową lub oporną na leczenie ALL z prekursorów limfocytów B. 
+Zgodnie z najnowszymi wynikami badania, przy medianie okresu obserwacji równej 38,8 miesięcy 
+
+Breksukabtagen autoleucel (Tecartus®) w terapii nawrotowej lub opornej ostrej białaczki limfoblastycznej 
+ HTA Consulting 2024 (www.hta.pl) Strona 9 
+2. Problem zdrowotny 
+2.1. Definicje i klasyfikacja 
+Ostra białaczka limfoblastyczna (ALL, ang acute lymphoblastic leukaemia, ICD-10: C91.01) stanowi 
+rzadką i szybko postępującą chorobę nowotworową wywodzącą się z komórek prekursorowych 
+limfocytów B lub T, polegającą na wynikającej z zaburzeń genetycznych niekontrolowanej proliferacji 
+niedojrzałych limfocytów (tzw. limfoblastów), które kumulując się w szpiku kostnym, krwi obwodowej i 
+innych narządach doprowadzają do ich uszkodzeń i niewydolności [1, 3, 4, 22]. 
+Występowanie ALL związane jest z wiekiem, około 80% wszystkich przypadków diagnozowana jest u 
+dzieci, a około 20% u osób dorosłych, przy czym należy zaznaczyć, że rokowanie u dorosłych jest 
+gorsze [1, 3, 4]. W około 75% przypadków ALL rozwija się z prekursorów limfocytów B (B-ALL), a w 
+pozostałych 25% z komórek T [2]. 
+2.2. Epidemiologia 
+2.2.1. Świat i Europa 
+Dane epidemiologiczne dotyczące ALL są ograniczone. Zgodnie z informacjami prezentowanymi przez 
+skupiający się na chorobach rzadkich portal Orphanet na ALL choruje 1–5/10 000 osób na świecie [23]. 
+Zgodnie z danymi SEER (ang. Surveillance, Epidemiology and End Result Program) zachorowalność 
+na ALL w Stanach Zjednoczonych w latach 2015–2019 wynosiła 1,8/100 000 mieszkańców natomiast 
+odsetek zgonów wynosił 0,4/100 000 osób [5]. Dane z 44 europejskich rejestrów nowotworów 
+pochodzące z lat 2000–2002 wskazują, że zachorowalność na ALL u osób dorosłych wynosi 
+1,28/100 000 populacji i jest zróżnicowana względem wieku (Tabela 1) [24]. Pomimo, że zdecydowana 
+większość przypadków ALL diagnozowana jest u dzieci, śmiertelność w tej grupie wiekowej jest 
+niewielka, natomiast u osób dorosłych ALL wiąże się z wyższą umieralnością (Wykres 1) [25]. W tym 
+miejscu należy zaznaczyć, że wszystkie spośród przedstawionych powyżej danych odnoszą się ogółem 
+do wskaźników epidemiologicznych związanych z ALL, nie zidentyfikowano odrębnych informacji dla 
+epidemiologii ALL z komórek prekursorowych B lub T, przy czym w około 75% przypadków ALL rozwija 
+się z prekursorów limfocytów B [2]. 
+ 
+1 Nadrzędna grupa ICD-10: C91 obejmuje schorzenia z obszaru białaczek limfatycznych, w tym poza ALL również przewlekłą i 
+podostrą białaczkę limfocytową, białaczkę prolimfocytarną, białaczkę włochatokomórkową, białaczkę dorosłych z komórek T, inne 
+oraz nieokreślone białaczki limfatyczne . 
+
+
+Breksukabtagen autoleucel (Tecartus®) w terapii nawrotowej lub opornej ostrej białaczki limfoblastycznej 
+ HTA Consulting 2024 (www.hta.pl) Strona 12 
+pacjentów otrzymujących leczenie w ramach terapii ratunkowej aniżeli w pierwszej linii terapii. 
+Najbardziej znaczna, bo aż 29-punktowa średnia różnica w jakości życia została odnotowana pomiędzy 
+osobami w stanie całkowitej remisji a osobami, które takiej odpowiedzi nie osiągnęły (Wykres 2). Wyniki 
+badania wskazują na negatywny wpływ ALL na wszystkie analizowane stany funkcjonalne pacjenta jak 
+również znaczne nasilenie objawów choroby (Wykres 3). Zaobserwowano, że ponad połowa pacjentów 
+otrzymujących terapię ratunkową wykazywała problemy z poruszaniem się, samoobsługą i 
+wykonywaniem codziennych czynności, a więcej niż 72% osób z tej grupy zgłaszało odczuwanie bólu 
+lub niepokoju (Wykres 4) [12].  
+Wykres 2.  
+Średniaa ocena jakości życia u osób z B-ALL ogółem oraz w podgrupach pacjentów na podstawie kwestionariusza 
+EORTC QLQ C30 [12] 
+ 
+*p <0,05 dla różnicy pomiędzy podgrupami pacjentów. 
+a) Wynik wyższy wskazuje na lepszą ocenę jakości życia uwarunkowanej stanem zdrowia. 
+CR – całkowita remisja (ang. complete remission), CRh – całkowita remisja z częściową regeneracją hematologiczną (ang. complete remission with 
+partial hematological recovery), EORTC-QLQ-C30 – European Organization for Research and Treatment of Cancer Core Quality of Life 
+Questionnaire C-30, GHS – ogólny stan zdrowia (ang. global health status) Ph – chromosom Philadelphia. 
+Źródło grafiki: Lepretre 2021 [12] 

@@ -1,0 +1,114 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8569-109-2024-zlc",
+ "pola": {
+  "produkt": "Jemperli, Dostarlimabum, Koncentrat do sporządzania roztworu do infuzji, 50 mg/ml, 10, ml, GTIN: 05909991449872",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1010.2024.18.MKO; 21.06.2024",
+  "dotyczy": "Przygotowania: 1) analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, 2) stanowiska Rady Przejrzystości, 3) rekomendacji Prezesa Agencji.",
+  "termin_uwag": "12.10.2024r. BIP – 109/2024 analiza OT.423.1.42.2024 Katarzyna Joanna Lisowska, Fundacja Per Humanus W uwadze przytoczono dane epidemiologiczne dotyczące raka endometrium oraz wskazano na potrzebę zmian w systemie diagnostyki i leczenia, w tym objęcie refundacją dostarlimabu od I linii leczenia systemowego raka endometrium. Uwaga nie wpływa na wnioskowanie z AWA. Alina Józefa Pulcer, Stowarzyszenie Magnolia W uwadze przedstawiono zadania Stowarzyszenia Magnolia oraz podkreślono potrzebę poprawy standardu diagnostyki i leczenia raka endometrium a także wcześniejszego dostępu do immunoterapii. Zwrócono też uwagę na korzyści płynące z wczesnego testowania pacjentek. Uwaga nie wpływa na wnioskowanie z AWA. Elżbieta Kozik, Polskie Amazonki Ruch Społeczny W uwadze przytoczono dane epidemiologiczne dotyczące raka endometrium i podkreślono potrzebę udostępnienia immunoterapii od I linii leczenia celem uzyskania lepszych efektów leczenia. Uwaga nie wpływa na wnioskowanie z AWA. Pozostałe uwagi Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 109/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/109/AW/109_AW_OT.423.1.42.2024_Jemperli_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "d62f30484cd891ba5ffdc6ded9309e23adbf956da36a82920d30dd2d6dc2ceb8",
+   "rozmiar": 5328555,
+   "tekst": "teksty/aotmit/2024/109/AW_d62f30484c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/109_AW_d62f3048_109_AW_OT.423.1.42.2024_Jemperli_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 109/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/109/AW/109_AW_OT.423.1.42.2024_Jemperli_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "713301d212a4cf0193ac9fd0e0fe726aa10a39638e2a493610ba449201e641fa",
+   "rozmiar": 7093311,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/109_AW_713301d2_109_AW_OT.423.1.42.2024_Jemperli_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 109/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/109/AW/109_AW_OT.423.1.42.2024_Jemperli_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b25aebef80f51cf28cc33b2b0548714081943183a18bd5cda052fc0248d26d43",
+   "rozmiar": 10338885,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/109_AW_b25aebef_109_AW_OT.423.1.42.2024_Jemperli_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na budżet do zlecenia 109/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/109/AW/109_AW_OT.423.1.42.2024_Jemperli_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "c443c82b0646e5a44a05f24f12a3a0c1ed8bad2d486c061722c100c14b337038",
+   "rozmiar": 5317231,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/109_AW_c443c82b_109_AW_OT.423.1.42.2024_Jemperli_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Odpowiedzi do zlecenia 109/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/109/AW/109_AW_OT.423.1.42.2024_Jemperli_ODP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "db1e7bf94befe7f5d6a719a1418f40a3f4534569260ceb50a391c79e28dc3deb",
+   "rozmiar": 429091,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/109_AW_db1e7bf9_109_AW_OT.423.1.42.2024_Jemperli_ODP.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 109/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/109/AWA/2024%2010%2003%20OT%20AWA%20Jemperli%20raport%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "5a6e9811fca34f6572cdf97b251edb4bfb721db330ad3b7cbd6b23e1fc2608d4",
+   "rozmiar": 2325739,
+   "tekst": "teksty/aotmit/2024/109/AWA_5a6e9811fc.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/109_AWA_5a6e9811_2024_2010_2003_20OT_20AWA_20Jemperli_20raport_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 109/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/109/UW/109_UW_FORM_OT.423.1.42.2024_Jemperli.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "a732d82f2049d20713f50e6c5e89c832e2a812d0cb7a54ab712a33a19ca8293b",
+   "rozmiar": 56351,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/109_UW_a732d82f_109_UW_FORM_OT.423.1.42.2024_Jemperli.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 108/2024 do zlecenia 109/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/109/SRP/U_272_20241014_s_108_Jemperli_w%20ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "3d463a1731bd56945732d6fc893d0f3150329b6011f366b8ab0764bf6cf67778",
+   "rozmiar": 376983,
+   "tekst": "teksty/aotmit/2024/109/SRP_3d463a1731.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/109_SRP_3d463a17_U_272_20241014_s_108_Jemperli_w_20ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 112/2024 do zlecenia 109/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/109/REK/2024%2010%2021%20BP%20Rekomendacja%20nr%20112%202024%20Jemperli%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "c84cff56dabf90afc75d4995a91bd4de1f097506149902f394dc14ecd987c3d6",
+   "rozmiar": 422419,
+   "tekst": "teksty/aotmit/2024/109/REK_c84cff56da.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/109_REK_c84cff56_2024_2010_2021_20BP_20Rekomendacja_20nr_20112_202024_20Jemperli_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Katarzyna Joanna Lisowska, Fundacja Per Humanus",
+  "Alina Józefa Pulcer, Stowarzyszenie Magnolia",
+  "Elżbieta Kozik, Polskie Amazonki Ruch Społeczny",
+  "Pozostałe uwagi"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego: Jemperli (dostarlimab) we wskazaniu wynikającym ze złożonego wniosku i uzgodnionej treści programu lekowego: „Leczenie chorych na raka endometrium (ICD-10 C54)”",
+ "awa_nr": "BIP – 109/2024 analiza OT.423.1.42.2024",
+ "utworzono": "2024-07-04 14:47:26",
+ "poprawiono": "2024-11-08 12:33:32",
+ "data_wplyniecia": "2024-06-21",
+ "nr": "109/2024",
+ "lp": 109,
+ "rok": 2024,
+ "produkt_lista": "Jemperli, Dostarlimabum, Koncentrat do sporządzania roztworu do infuzji, 50 mg/ml, 10, ml, GTIN: 05909991449872",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

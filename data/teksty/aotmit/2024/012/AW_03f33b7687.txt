@@ -1,0 +1,418 @@
+  
+Bimzelx ® (bimekizumab) w leczeniu chorych z aktywn ą 
+postaci ą łuszczycowego zapalenia stawów 
+ 
+Analiza problemu decyzyjnego 
+Wersja 1.1 
+ 
+Wykonawca: 
+MAHTA Sp. z o.o. 
+ul. Modra 90/111  
+02 - 661 Warszawa 
+Tel. biuro: +48 533 399 146 
+E-mail: biuro@mahta.pl  
+ 
+ 
+Przygotowano dla: 
+Vedim Sp. z o.o. 
+ 
+ 
+ 
+Warszawa, 21.03.2023 r. 
+ 
+ 
+Osoby do kontaktu:  
+  
+Cezary Pruszko  
+  
+tel.: +48 602 10 44 55  
+cezary.pruszko@mahta.pl  
+  
+Michał Jachimowicz  
+  
+tel.: +48 608 555 595  
+michal.jachimowicz@mahta.pl  
+MAHTA Sp. z o.o.  
+  
+Warszawa 02-661  
+ul. Modra 90/111  
+  
+zarejestrowana w S ądzie  
+Rejonowym dla m.st. Warszawy,  
+XIII Wydział Gospodarczy  
+Krajowego Rejestru S ądowego  
+  
+KRS: 0000331173  
+NIP: 521-352-90-98  
+REGON: 141874221  
+  
+Kapitał zakładowy:  
+5 000,00 PLN  
+opłacony w pełnej wysoko ści 
+  
+nr rachunku bankowego:  
+mBank  
+35 1140 2017 0000 4702 1008 6223  
+ Bimzelx® (bimekizumab) w leczeniu chorych z aktywną postacią 
+łuszczycowego zapalenia stawów – analiza problemu decyzyjnego 
+2 
+   
+  
+   
+ 
+Analiza problemu decyzyjnego została zmieniona 21 marca 2024 roku w związku z uwagami 
+zawartymi w Piśmie OT.423.1.6.2024.KW.8. Pierwotnie analiza w wersji 1.0 została 
+zakończona 30 października 2023 roku.  
+Autorzy Wykonywane zadania 
+• Koncepcja analizy; 
+• Kontrola jakości; 
+• Kontrola merytoryczna. 
+• Opis problemu zdrowotnego; 
+• Wyszukiwanie i opis wytycznych; 
+• Wyszukiwanie i opis rekomendacji finansowych; 
+• Opis niezaspokojonej potrzeby. 
+• Opis problemu zdrowotnego; 
+• Wyszukiwanie i opis wytycznych; 
+• Wyszukiwanie i opis rekomendacji finansowych; 
+• Opis niezaspokojonej potrzeby; 
+• Opis wyboru komparatorów; 
+• Opis interwencji; 
+• Opis komparatorów; 
+• Opis spodziewanych efektów zdrowotnych. 
+Zgodnie z procedurami firmy MAHTA Sp. z o.o. raport został poddany wewnętrznej kontroli 
+jakości, korekcie językowej oraz kontroli merytorycznej przez Cezarego Pruszko  
+i Michała Jachimowicza. 
+Konflikt interesów:  
+Raport wykonano na zlecenie firmy Vedim Sp. z o.o., która finansowała pracę.  
+Autorzy nie mieli innego rodzaju konfliktu interesów.  
+ 
+ 
+  
+
+ Bimzelx ® (bimekizumab) w leczeniu chorych z aktywn ą postaci ą 
+łuszczycowego zapalenia stawów – analiza problemu decyzyjnego 
+3 
+   
+  
+   
+ 
+Spis  tre ści  
+Indeks skrótów ................................................................................................................ 6 
+Streszczenie .................................................................................................................... 9 
+1.  Cel analizy ............................................................................................................... 12  
+2.  Metodyka ................................................................................................................. 13  
+3.  Problem zdrowotny ................................................................................................ 14  
+3.1.  Populacja docelowa ........................................................................................... 14  
+3.2.  Definicja i klasyfikacja ........................................................................................ 14  
+3.3.  Etiologia i patogeneza ........................................................................................ 18  
+3.4.  Rozpoznawanie.................................................................................................. 19  
+3.5.  Obraz kliniczny, przebieg naturalny, powikłania i rokowanie .............................. 21  
+3.5.1.  Obraz kliniczny i przebieg naturalny ........................................................... 21  
+3.5.2.  Rokowanie i powikłania .............................................................................. 25  
+3.5.3.  Monitorowanie post ępów choroby .............................................................. 26  
+3.6.  Epidemiologia i obci ąż enie chorob ą ................................................................... 27  
+3.7.  Aktualne post ępowanie medyczne ..................................................................... 29  
+3.7.1.  Wytyczne kliniczne i sposób finansowania opcji terapeutycznych w Polsce 29  
+3.7.2.  Niezaspokojona potrzeba lecznicza ........................................................... 54  
+4.  Interwencja – bimekizumab ................................................................................... 58  
+4.1.  Rekomendacje dotycz ące finansowania bimekizumabu ..................................... 60  
+5.  Uzasadnienie wyboru komparatora ....................................................................... 63  
+ Bimzelx ® (bimekizumab) w leczeniu chorych z aktywn ą postaci ą 
+łuszczycowego zapalenia stawów – analiza problemu decyzyjnego 
+4 
+   
+  
+   
+ 
+6.  Komparatory ........................................................................................................... 64  
+7.  Efekty zdrowotne .................................................................................................... 67  
+8.  Rodzaj i jako ść  dowodów ...................................................................................... 69  
+8.1.  Kierunki analiz – PICOS ..................................................................................... 70  
+8.2.  Sprawdzenie zgodno ści analizy problemu decyzyjnego z Rozporz ądzeniem MZ w 
+sprawie minimalnych wymaga ń .......................................................................... 73  
+9.  Zał ączniki ................................................................................................................ 74  
+9.1.  Skale i kwestionariusze stosowane w celu oceny chorych na ŁZS ..................... 74  
+9.1.1.  Kryteria ACR .............................................................................................. 74  
+9.1.2.  Kryteria PsARC .......................................................................................... 74  
+9.1.3.  Kwestionariusz DLQI .................................................................................. 75  
+9.1.4.  Kwestionariusz FACIT-F ............................................................................ 75 
+9.1.5.  Kwestionariusz HAQ .................................................................................. 76  
+9.1.6.  Kwestionariusz SF-36 ................................................................................ 76  
+9.1.7.  Skala PASI ................................................................................................. 77  
+9.1.8.  Skala VAS .................................................................................................. 78  
+9.1.9.  Wska źnik BSA............................................................................................ 79 
+9.1.10.  Wska źnik DAS ........................................................................................... 79 
+9.2.  Wytyczne kliniczne c.d. ...................................................................................... 80  
+9.3.  Charakterystyka komparatorów .......................................................................... 84  
+10.  Spis tabel ................................................................................................................ 92  
+11.  Spis rysunków ........................................................................................................ 93  
+ Bimzelx ® (bimekizumab) w leczeniu chorych z aktywn ą postaci ą 
+łuszczycowego zapalenia stawów – analiza problemu decyzyjnego 
+5 
+   
+  
+   
+ 
+12.  Bibliografia .............................................................................................................. 94  
+ 
+ Bimzelx ® (bimekizumab) w leczeniu chorych z aktywn ą postaci ą 
+łuszczycowego zapalenia stawów – analiza problemu decyzyjnego 
+6 
+   
+  
+   
+ 
+Indeks skrótów 
+Skrót Rozwini ęcie 
+ACR ang. American College of Rheumatology response criteria  – kryteria odpowiedzi na leczenie okre ślone przez Ameryka ńskie Towarzystwo Reumatologiczne 
+ACR NPF ang. American College of Rheumatology/National Psoriasis Foundation  – Ameryka ńskie Kolegium Reumatologiczne/Narodowa Fundacja ds. Łuszczycy 
+ADA Adalimumab 
+AlAT aminotransferaza alaninowa 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji w Polsce 
+APC ang. antigen ‑presenting cell  – komórka prezentuj ąca antygen 
+APD analiza problemu decyzyjnego 
+ASAS ang. The Assessment of SpondyloArthritis international Society – Mi ędzynarodowe  Towarzystwo Oceny Spondyloartropatii   
+ASDAS ang. Ankylosing Spondylitis Disease Activity Score  – wska źnik aktywno ści osiowej spondyloartropatii 
+AspAT aminotransferaza asparaginianowa 
+ATC klasyfikacja anatomiczno-terapeutyczno-chemiczna 
+AWMSG ang. All Wales Medicines Strategy Group  – walijska agencja oceny technologii medycznych 
+BASDAI ang. Bath Ankylosing Spondylitis Disease Activity Index – wska źnik okre ślaj ący aktywno ść  ZZSK 
+bLMPCh biologiczne LMPCh 
+BRO brodalumab 
+BrSR ang. Brazilian Society of Rheumatology  – brazylijskie stowarzyszenie reumatologiczne 
+BSA ang. Body Surface Area  – parametr wskazuj ący odsetek powierzchni skóry zaj ętej chorob ą 
+BSR ang. British Society for Rheumatology  – brytyjskie stowarzyszenie reumatologiczne 
+CADTH ang. Canadian Agency for Drugs and Technologies in Health – kanadyjska Agencja Oceny Technologii Medycznych 
+CASPAR ang. Classification criteria for psoriatic arthritis  – kryteria klasyfikacji ŁZS 
+ChLC choroba Le śniowskiego-Crohna 
+ChPL Charakterystyka Produktu Leczniczego 
+CRP ang. C reactive protein  – białko ostrej fazy 
+DAS-28 ang. 28-joint Disease Activity Score  – wska źnik oceny aktywno ści choroby (ocena 28 stawów) 
+DLQI ang. Dermatology Life Quality Index  – wska źnik jako ści życia w schorzeniach dermatologicznych 
+DMARD/ 
+ksLMPCh ang. Disease Modifying Antirheumatic Drugs  – klasyczne, syntetyczne LMPCh 
+EMA ang . European Medicines Agency – Europejska Agencja Leków 
+EULAR ang. European League Against  Rheumatism  – Europejska Liga Przeciwko Reumatyzmowi 
+FACIT-F ang. Functional Assessment of Chronic Illness Therapy - Fatigue  – ocena funkcjonowania w terapii chorób przewlekłych – domena dot. oceny zm ęczenia 
+FDA ang. Food and Drug Administration – Ameryka ńska Agencja ds. Żywno ści i Leków 
+ Bimzelx ® (bimekizumab) w leczeniu chorych z aktywn ą postaci ą 
+łuszczycowego zapalenia stawów – analiza problemu decyzyjnego 
+7 
+   
+  
+   
+ 
+Skrót Rozwini ęcie 
+G-BA niem. Gemeinsamer Bunesausschuss  – niemiecka komisja federalna 
+GKS Glikokortykosteroidy 
+GOL Golimumab 
+GRADE ang. The Grading of Recommendations Assessment, Development and Evaluation  – system słu żą cy do oceny jako ści danych i klasyfikacji siły zalece ń 
+GRAPPA ang. Group for Research and Assessment of Psoriasis and Psoriatic Arthritis  – grupa badawcza ds. łuszczycy i łuszczycowego zapalenia stawów 
+GUS Guselkumab 
+HAQ-DI ang. Health Assessment Questionnaire – Disability Index  – kwestionariusz oceny stanu zdrowia – wska źnik dotycz ący niepełnosprawno ści 
+HAS fr. Haute Autorité de Santé – francuska agencja oceny technologii medycznych 
+HDL ang. high density lipoprotein, lipoproteina wysokiej g ęsto ści 
+HIV ang. human immunodeficiency virus  – ludzki wirus niedoboru odporno ści 
+HTA ang. health technology assessment  – ocena technologii medycznych 
+ICD ang. International Statistical Classification of Diseases and Related Health Problems  – Mi ędzynarodowa Klasyfikacja Chorób i Problemów Zdrowotnych 
+IKS Iksekizumab 
+IL Interleukina 
+JAK ang. Janus Kinases  - inhibitor kinaz janusowych 
+LDL ang. low - density lipoprotein – lipoproteina o niskiej g ęsto ści 
+LMPCh leki modyfikuj ące przebieg choroby 
+ŁZS łuszczycowe zapalenie stawów 
+MAIT ang. mucosal-associated invariant T cell  – niezmienne komórki T zwi ązane z błon ą śluzow ą 
+MTX ang. methotrexate  – metotreksat  
+MZ Ministerstwo Zdrowia 
+NICE ang. National Institute for Health and Care Excellence – agencja oceny technologii medycznych w Wielkiej Brytanii 
+NLPZ niesteroidowe leki przeciwzapalne 
+OB odczyn Biernackiego 
+OCEBM ang. Oxford Centre for Evidence-Based Medicine  – zalecenia oksfordzkiej grypy roboczej  
+PASI ang. psoriasis area and severity index  – skala oceny stopnia nasilenia łuszczycy i powierzchni obj ętej zmianami łuszczycowymi 
+PBAC ang. Pharmaceutical Benefits Advisory Committee – australijska agencja oceny technologii medycznych 
+PDE-4 ang. phosphodiesterase type 4 inhibitor  – inhibitor fosfodiesterazy typu 4  
+PICOS ang. population, intervention, comparison, outcome, study design  – populacja, interwencja, komparatory, wyniki/punkty ko ńcowe, metodyka 
+PsARC ang. Psoriatic Arthritis Response Criteria  – kryteria odpowiedzi na leczenie w ŁZS 
+PSR ang. Portuguese Society of Rheumatology  – portugalskie stowarzyszenie reumatologiczne 
+RTG badanie rentgenowskie 
+RZS reumatoidalne zapalenie stawów 
+ Bimzelx ® (bimekizumab) w leczeniu chorych z aktywn ą postaci ą 
+łuszczycowego zapalenia stawów – analiza problemu decyzyjnego 
+8 
+   
+  
+   
+ 
+Skrót Rozwini ęcie 
+SEK Sekukinumab 
+SF-36  ang. 36-Item Short-Form Health Survey  – kwestionariusz oceny stanu zdrowia, krótka wersja 
+SFR ang. French Society for Rheumatology  – francuskie towarzystwo reumatologiczne 
+SIR ang. Italian Society of Rheumatology  – włoskie towarzystwo reumatologiczne 
+SMC ang. Scottish Medicines Consortium  – Szkockie Konsorcjum ds. Leków 
+SpA ang. spondyloarthropathies - spondyloartropatie  
+SSR ang. Spanish Society of Rheumatology  – hiszpa ńskie towarzystwo reumatologiczne 
+TNF-α ang. tumor necrosis factor alpha  – czynnik martwicy nowotworu (posta ć alfa) 
+UPA upadacytynib 
+URPLWMiPB Urz ąd Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych 
+UST Ustekinumab 
+VAS ang. visual analogue scale  – wizualna skala analogowa 
+WZJG wrzodziej ące zapalenie jelita grubego 
+γẟT ang. gamma delta T cell  – limfocyty T gamma delta 
+ZZSK zesztywniaj ące zapalenie stawów kr ęgosłupa 
+  
+ Bimzelx ® (bimekizumab) w leczeniu chorych z aktywn ą postaci ą 
+łuszczycowego zapalenia stawów – analiza problemu decyzyjnego 
+9 
+   
+  
+   
+ 
+Streszczenie 
+Zgodnie z Rozporz ądzeniem z dnia 24 pa ździernika 2023 r. w sprawie minimalnych wymaga ń, 
+jakie musz ą spełnia ć analizy uwzgl ędnione we wnioskach o obj ęcie refundacj ą i ustalenie 
+urz ędowej ceny zbytu, o obj ęcie refundacj ą i ustalenie urz ędowej ceny zbytu technologii 
+lekowej o wysokiej warto ści klinicznej oraz o podwy ższenie urz ędowej ceny zbytu leku, środka 
+spo żywczego specjalnego przeznaczenia żywieniowego, wyrobu medycznego, które nie maj ą 
+odpowiednika refundowanego w danym wskazaniu (dalej nazywanym Rozporz ądzeniem MZ 
+w sprawie minimalnych wymaga ń),  
+Celem Analizy Problemu Decyzyjnego (APD) jest okre ślenie kierunków, zakresów i metod 
+dalszych analiz. W ramach tego dokumentu przedstawiono opis problemu zdrowotnego, 
+interwencji oraz technologii opcjonalnych. W nast ępstwie tego zdefiniowano kryteria wł ączania 
+bada ń do analizy klinicznej według schematu PICOS (populacja, interwencja, komparator, 
+punkty ko ńcowe, metodyka): 
+POPULACJA 
+Łuszczycowe zapalenie stawów to choroba przewlekła o charakterze autoimmunologicznym, 
+objawiaj ąca si ę zapaleniem stawów i zaliczana jest do grupy seronegatywnych spondyloartropatii. 
+Typowe symptomy ŁZS to sztywno ść , ból, obrz ęk oraz tkliwo ść  stawów oraz struktur otaczaj ących - 
+ści ęgien i wi ęzadeł, co skutkuje zapaleniem palców ( dactylitis ) i zapaleniem przyczepów ści ęgnistych 
+(enthesitis ). W przypadku ŁZS obecne s ą tak że charakterystyczne zmiany skórne w postaci 
+łuszczycy, które mog ą wyst ępowa ć na ró żnych cz ęś ciach ciała. Zmiany skórne maj ą ró żną 
+intensywno ść  i posta ć, od łagodnych do ci ęż kich. ŁZS mo że równie ż skutkowa ć zapaleniem błony 
+naczyniowej oka, uczuciem znu żenia, zaburzeniami nastroju, depresj ą oraz wadami zastawki 
+aortalnej. 
+Bimekizumab jest wskazany do stosowania w monoterapii lub w skojarzeniu z metotreksatem 
+w leczeniu czynnego łuszczycowego zapalenia stawów u osób dorosłych, u których odpowied ź była 
+niewystarczaj ąca lub wyst ąpiła nietolerancja jednego lub kilku leków przeciwreumatycznych 
+modyfikuj ących przebieg choroby  
+Wnioskowane wskazanie jest zgodne z zapisami ChPL Bimzelx ®. Charakterystyka populacji 
+docelowej została szczegółowo doprecyzowana zapisami wnioskowanego Programu lekowego . 
+NIEZASPOKOJONA POTRZEBA MEDYCZNA 
+Zgodnie z wytycznymi post ępowania klinicznego po niepowodzeniu stosowania klasycznych leków 
+ogólnoustrojowych, jak równie ż w przypadku przeciwwskaza ń do ich stosowania chorzy na 
+łuszczycowe zapalenie stawów kwalifikuj ą si ę do leczenia biologicznego, bądź leczenia inhibitorami 
+JAK. 
+W Polsce leczenie biologiczne i leczenie inhibitorami JAK jest dost ępne dla chorych na ŁZS 
+w ramach Programu lekowego B.35. Program ten obejmuje aktualnie zbiór substancji 
+o zró żnicowanych mechanizmach działania, tj. zarówno inhibitory TNF-alfa (adalimumab, 
+etanercept, infliksymab, certolizumab pegol, golimumab), jak równie ż inhibitory interleukin 
+(sekukinumab, iksekizumab, guselkumab, ryzankizumab) oraz dwa inhibitory JAK (upadacytynib 
+i tofacytynib). Wydawa ć by si ę mogło, że szeroki zakres mo żliwych do zastosowania opcji 
+terapeutycznych zabezpiecza wszystkie potrzeby chorych na ŁZS. Wielu chorych wykazuje 
+niepowodzenie terapii z zastosowaniem dost ępnych obecnie leków, nie osi ągaj ą oni celów leczenia 
+ Bimzelx ® (bimekizumab) w leczeniu chorych z aktywn ą postaci ą 
+łuszczycowego zapalenia stawów – analiza problemu decyzyjnego 
+10  
+   
+  
+   
+ 
+(remisji choroby lub niskiej aktywno ści) lub odczuwaj ą objawy resztkowe choroby. Dost ęp do nowych 
+opcji terapeutycznych z innowacyjnym mechanizmem działania pozwoli na personalizacj ę terapii 
+oraz ułatwi leczenie trudnych przypadków, niedopowiadaj ących na dotychczasowe leczenie. Szacuje 
+si ę, że nawet do 72% chorych z ŁZS cierpi na ≥1 chorob ę współistniej ącą. W przebiegu ŁZS 
+najcz ęś ciej wyst ępuj ące choroby współistniej ące to: nadci śnienie t ętnicze, zespół metaboliczny, 
+otyło ść , zaburzenia lipidowe oraz choroby sercowo-naczyniowe. Wykazano równie ż, że 
+współistniej ące schorzenia wywieraj ą istotny negatywny wpływ na samopoczucie oraz powoduj ą ból 
+i/lub zm ęczenie. Choroby współistniej ące mog ą dodatkowo wpływa ć na jako ść  życia chorego, w tym 
+na sprawno ść  fizyczn ą, wska źniki odpowiedzi na leczenie i ogólny stan zdrowia. Nale ży mie ć na 
+uwadze, że u podstaw łuszczycowego zapalenia stawów jest stan zapalny. Osoby z chorobami o 
+podło żu zapalnym cz ęsto do świadczaj ą współwyst ępowania innych chorób równie ż o podło żu 
+zapalnym, co wynika z tego, że wiele szlaków sygnałowych jest wspólnych dla ró żnych chorób. W 
+przypadku ŁZS u chorych współwyst ępuj ą objawy skórne choroby, dlatego te ż w odniesieniu do tych 
+chorób mówi si ę o chorobie łuszczycowej.  Co istotne, ka żde zaostrzenie wyst ępuj ące w przebiegu 
+ŁZS wi ąż e si ę u chorych równie ż z pogorszeniem chorób współistniej ących. 
+Istnieje zatem niezaspokojona potrzeba skutecznego działania leku na wiele cytokin w szlakach 
+zapalnych. Jest to realna, niezaspokojona potrzeba chorych, która prowadzi do braku dost ępu do 
+leczenia mog ącego zapewni ć szybk ą, wysok ą i trwał ą odpowied ź na leczenie, jednocze śnie 
+korzystnie wpływaj ąc na popraw ę jako ści życia zwi ązanej z chorob ą. 
+Bimekizumab reprezentuje najbardziej innowacyjny mechanizm działania spo śród leków z grupy  
+IL-17. Bimekizumab jest pierwszym lekiem, który w odró żnieniu od innych IL-17, takich jak 
+sekukinumab czy iksekizumab, wykazuje działanie nie tylko na IL-17A, ale równie ż na IL-17F oraz 
+po średnio tak że na IL-23. Nale ży podkre śli ć, że produkcja IL-17 mo że by ć indukowana niezale żnie 
+od sygnalizacji IL-23 – poprzez bezpo średni ą aktywacj ę receptorów odporno ści wrodzonej przez 
+bod źce mikrobiologiczne i substancje endogenne, okre ślane jako mediatory, jak równie ż aktywacj ę 
+receptorów komórek T. Jest to szczególnie znamienne w kontek ście potwierdzonej homeostatycznej 
+roli niezale żnej od IL-23 produkcji IL-17 w jelitach i braku skuteczno ści terapeutycznej hamowania 
+IL-23 w osiowej SpA .Tym samym lek ten stanowi odpowied ź na niezaspokojon ą potrzeb ę medyczn ą 
+chorych na ŁZS. W badaniach klinicznych wskazano, że leczenie z zastosowaniem BIM 
+charakteryzuje si ę wysok ą skuteczno ści ą ju ż po pierwszym podaniu leku, ponadto znacz ąco 
+zmniejsza wpływ choroby na jako ść  życia chorych.  
+INTERWENCJA 
+Przedmiotem analizy klinicznej, ekonomicznej oraz wpływu na system ochrony zdrowia jest produkt 
+leczniczy Bimzelx ®.  
+Zalecana dawka do stosowania u dorosłych chorych z czynnym ŁZS wynosi 160 mg (podawana jako 
+jedno podskórne wstrzykni ęcie 160 mg) co 4 tygodnie. W przypadku chorych ze współistniej ącą 
+umiarkowan ą lub ci ęż ką łuszczyc ą plackowat ą, zalecana dawka jest taka sama, jak w przypadku 
+łuszczycy plackowatej [320 mg (podawanej jako dwa podskórne wstrzykni ęcia po 160 mg ka żde) 
+w tygodniu 0., 4., 8., 12. i 16., a nast ępnie co 8 tygodni]. 
+Bimekizumab jest humanizowanym przeciwciałem monoklonalnym podklasy IgG1/ κ, które wi ąż e si ę 
+wybiórczo i z wysokim powinowactwem z cytokinami IL-17A, IL-17F i IL-17AF, blokuj ąc ich 
+oddziaływanie z kompleksem receptorowym IL-17RA/IL-17RC. Zwi ększone st ęż enia IL-17A i IL17F 
+są zwi ązane z patogenez ą szeregu chorób zapalnych o podło żu immunologicznym. Bimekizumab 
+hamuje działanie cytokin prozapalnych, co skutkuje normalizacj ą stanu zapalnego skóry, a w efekcie 
+złagodzeniem objawów klinicznych zwi ązanych z łuszczyc ą. W modelach in vitro  wykazano, że 
+bimekizumab hamuje ekspresj ę genów zwi ązanych z łuszczyc ą i produkcj ę cytokin w wi ększym 
+stopniu, ni ż inhibicja wył ącznie IL-17A. 
+KOMPARATOR 
+Produkt leczniczy Bimzelx ® ma by ć finansowany w Polsce w leczeniu ŁZS w ramach Programu 
+lekowego: LECZENIE CHORYCH Z ŁUSZCZYCOWYM ZAPALENIEM STAWÓW (ŁZS). Zatem jako 
+komparatory dla leku Bimzelx ® w populacji chorych na ŁZS nale ży wskaza ć: adalimumab, 
+certolizumab pegol, etanercept, golimumab, infliksymab, iksekizumab, sekukinumab, tofacytynib, 
+upadacytynib, ryzankizumab, guselkumab. 
+ Bimzelx ® (bimekizumab) w leczeniu chorych z aktywn ą postaci ą 
+łuszczycowego zapalenia stawów – analiza problemu decyzyjnego 
+11  
+   
+  
+   
+ 
+Wybór komparatorów został wykonany zgodnie z  Rozporz ądzeniem Ministra Zdrowia z dnia 24 
+pa ździernika 2023 r. w sprawie minimalnych wymaga ń oraz z  Wytycznymi oceny technologii 
+medycznych AOTMiT.  
+PUNKTY KO ŃCOWE  
+W ramach Analizy klinicznej dla leku Bimzelx® (bimekizumab) stosowanego w leczeniu 
+łuszczycowego zapalenia stawów, raportowane b ędą nast ępuj ące kategorie punktów ko ńcowych: 
+• odpowied ź na leczenie; 
+• jako ść  życia; 
+• aktywno ść  choroby; 
+• profil bezpiecze ństwa. 
+Wymienione kategorie punktów ko ńcowych dotycz ą ocenianej jednostki chorobowej i jej przebiegu 
+oraz odzwierciedlaj ą medycznie istotne aspekty problemu zdrowotnego. Punkty te umo żliwiaj ą 
+wykrycie potencjalnych ró żnic mi ędzy porównywanymi technologiami i maj ą zasadnicze znaczenie 
+dla podejmowania racjonalnych decyzji. 
+METODYKA 
+• opracowania wtórne (przegl ądy systematyczne z lub bez metaanalizy);  
+• badania eksperymentalne z grup ą kontroln ą (ocena skuteczno ści klinicznej 
+i bezpiecze ństwa);  
+• badania obserwacyjne z grup ą kontroln ą (ocena skuteczno ści praktycznej i ocena 
+bezpiecze ństwa);  
+• badania jednoramienne (ocena skuteczno ści i bezpiecze ństwa analizowanej interwencji);  
+• publikacje w j ęzykach: polskim i angielskim. 
+  
+ Bimzelx ® (bimekizumab) w leczeniu chorych z aktywn ą postaci ą 
+łuszczycowego zapalenia stawów – analiza problemu decyzyjnego 
+12  
+   
+  
+   
+ 
+1. Cel analizy 
+Zgodnie z Wytycznymi oceny technologii medycznych (HTA) Agencji Oceny Technologii 
+Medycznych i Taryfikacji (AOTMiT) , stanowi ącymi zał ącznik do Zarz ądzenia nr 40/2016 
+Prezesa Agencji Oceny Technologii Medycznych i Taryfikacji w sprawie wytycznych oceny 
+świadcze ń opieki zdrowotnej, pełna ocena technologii medycznej powinna zawiera ć analiz ę 
+problemu decyzyjnego (APD).  
+Celem APD dla leku Bimzelx ® (bimekizumab) stosowanego w leczeniu aktywnej postaci 
+łuszczycowego zapalenia stawów jest okre ślenie kierunków, zakresów i metod dalszych 
+analiz.  
+  

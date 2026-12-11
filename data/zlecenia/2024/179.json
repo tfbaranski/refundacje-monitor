@@ -1,0 +1,43 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8713-179-2024-zlc",
+ "pola": {
+  "produkt": "Przygotowanie opinii Prezesa Agencji dotyczącej zasadności wprowadzenia zmian w programie lekowym B.111. Leczenie ciężkiego niedoboru hormonu wzrostu u pacjentów dorosłych oraz u młodzieży po terapii promującej wzrastanie (ICD-10 E23.0)",
+  "wskazanie": "Leczenie ciężkiego niedoboru hormonu wzrostu u pacjentów dorosłych oraz u młodzieży po terapii promującej wzrastanie (ICD-10 E23.0)",
+  "podstawa": "art. 16 a ust. 5 ust. ref.",
+  "znak": "PLR.4504.143.2023.EL; 23.09.2024",
+  "dotyczy": "przygotowania opinii Prezesa Agencji"
+ },
+ "dokumenty": [
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 167/2024 do zlecenia 179/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/179/ORP/U_278_20241021_o_167_niedobór%20wzrostu%20B.111_inna_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "a57bdaa9afc8c5af5c582fdfd9f581c2d6f31369d2d3e4027e2710f82a238894",
+   "rozmiar": 268198,
+   "tekst": "teksty/aotmit/2024/179/ORP_a57bdaa9af.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/179_ORP_a57bdaa9_U_278_20241021_o_167_niedobor_20wzrostu_20B.111_inna_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Opinia BP.422.20.2024.MKS/2024 do zlecenia 179/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/179/REK/2024%2010%2021%20BP%20zmiany%20w%20B.111%20MKS.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "cd25660149bd038f800e12a2a5a9a67dc2e69dcd0179f71e70b1526828b148ec",
+   "rozmiar": 202784,
+   "tekst": "teksty/aotmit/2024/179/REK_cd25660149.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/179_REK_cd256601_2024_2010_2021_20BP_20zmiany_20w_20B.111_20MKS.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-10-21 12:50:17",
+ "poprawiono": "2024-10-30 15:25:52",
+ "data_wplyniecia": "2024-09-23",
+ "nr": "179/2024",
+ "lp": 179,
+ "rok": 2024,
+ "produkt_lista": "Przygotowanie opinii Prezesa Agencji dotyczącej zasadności wprowadzenia zmian w programie lekowym B.111. Leczenie ciężkiego niedoboru hormonu wzrostu u pacjentów dorosłych oraz u młodzieży po terapii promującej wzrastanie (ICD-10 E23.0)",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

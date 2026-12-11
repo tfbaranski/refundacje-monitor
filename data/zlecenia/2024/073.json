@@ -1,0 +1,110 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8493-73-2024-zlc",
+ "pola": {
+  "produkt": "Ultomiris, Ravulizumabum, Koncentrat do sporządzania roztworu do infuzji, 100 mg/ml, 3, ml, GTIN: 05391527740179, Ultomiris, Ravulizumabum, koncentrat do sporządzania roztworu do infuzji, 100 mg/ml, 11 ml, GTIN: 05391527740162, we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2078.2023.18.JWI PLR.4500.2079.2023.18.JWI; 11.04.2024",
+  "dotyczy": "przygotowania analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "02.08.2024r. BIP – 73/2024, analiza OT.423.1.31.2024 Konrad Rejdak AWA, str. 19-20 W uwadze wskazano, na zasadność refundacji rawulizumabu, co pozwoli na indywidualizację leczenia, umożliwienie lekarzowi wyboru terapii oraz przełoży się na ograniczenie kosztów związanych z opieką standardową, ambulatoryjną oraz szpitalną. Ponadto, zwrócono uwagę, na grupę chorych, którzy szczególnie mogą skorzystać z terapii nowoczesnych tj. pacjentów z wysoką aktywnością choroby stanowiących 5-10% populacji. Uwaga nie wpływa na wnioskowanie z AWA. Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 73/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/073/AW/073_AW_APD_Ultomiris_FV_update%20po%20MW_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "f56a9c358116232bcefb19fe94192ad4ff4e838ead965b427e33407351bbf135",
+   "rozmiar": 8530314,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/073_AW_f56a9c35_073_AW_APD_Ultomiris_FV_update_20po_20MW_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 73/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/073/AW/073_AW_AKL_Ultomiris_FV_update%20po%20MW_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "bc92634239e5d61a90ad85bfbfc3d717a61f0c858caaf15a1aad5a2a795e16fb",
+   "rozmiar": 11144384,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/073_AW_bc926342_073_AW_AKL_Ultomiris_FV_update_20po_20MW_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 73/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/073/AW/073_AW_AE_Ultomiris_FV_update%20po%20MW_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "064029edd7dc6616ef5c0de0c7f381c28e25b6d171ea6f29d83a721459f2a449",
+   "rozmiar": 12508448,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/073_AW_064029ed_073_AW_AE_Ultomiris_FV_update_20po_20MW_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 73/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/073/AW/073_AW_BIA_Ultomiris_FV_update_po_MW_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "69b0657add22142ede4788259aadf661ccdbd7fbb5a02594f8305c48a42150f6",
+   "rozmiar": 9990654,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/073_AW_69b0657a_073_AW_BIA_Ultomiris_FV_update_po_MW_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 73/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/073/AW/073_AW_Ultomiris_gMG_odpowiedź_MW_27.06.2024_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "c2a5862b2ed003edd36c251da0f9b3a48aa0042d65f62bfcfdff63195fd9f201",
+   "rozmiar": 6399086,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/073_AW_c2a5862b_073_AW_Ultomiris_gMG_odpowiedz_MW_27.06.2024_czarne.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 73/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/073/AWA/073_AWA_OT.423.1.31.2024_Ultomiris_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "8287a026bbbd7d0624a8359a656cfb43f1ca4847bc40397096c254ae15db0d2c",
+   "rozmiar": 1436678,
+   "tekst": "teksty/aotmit/2024/073/AWA_8287a026bb.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/073_AWA_8287a026_073_AWA_OT.423.1.31.2024_Ultomiris_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 73/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/073/UW/073_UW_FORM_OT.423.1.31.2024_Ultomiris.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "05846f5282e170b68dc2ec7b5330d304e75b43730eedb95316676005e8359602",
+   "rozmiar": 56137,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/073_UW_05846f52_073_UW_FORM_OT.423.1.31.2024_Ultomiris.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 82/2024 do zlecenia 73/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/073/SRP/U_202_20240805_s_82_Ultomiris_w_ref.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "cf675f8d695a57a7ae004a793d89957c4101d589d511d482fcf45882e88856b7",
+   "rozmiar": 275826,
+   "tekst": "teksty/aotmit/2024/073/SRP_cf675f8d69.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/073_SRP_cf675f8d_U_202_20240805_s_82_Ultomiris_w_ref.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 85/2024 do zlecenia 73/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/073/REK/2024%2008%2006%20BP%20RP%2085_2024%20Ultomiris%20do%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "017093aaa996190c7a37cb2d98d9150fb7434d56ec67cf90681fefb9a9c824a2",
+   "rozmiar": 479127,
+   "tekst": "teksty/aotmit/2024/073/REK_017093aaa9.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/073_REK_017093aa_2024_2008_2006_20BP_20RP_2085_2024_20Ultomiris_20do_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Konrad Rejdak"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Ultomiris (rawulizumab) w ramach programu lekowego: „Leczenie chorych z uogólnioną postacią miastenii (G70.0)”.",
+ "awa_nr": "BIP – 73/2024, analiza OT.423.1.31.2024",
+ "utworzono": "2024-04-24 14:16:36",
+ "poprawiono": "2024-08-21 11:40:51",
+ "data_wplyniecia": "2024-04-11",
+ "nr": "73/2024",
+ "lp": 73,
+ "rok": 2024,
+ "produkt_lista": "Ultomiris, Ravulizumabum, Koncentrat do sporządzania roztworu do infuzji, 100 mg/ml, 3, ml, GTIN: 05391527740179, Ultomiris, Ravulizumabum, koncentrat do sporządzania roztworu do infuzji, 100 mg/ml, 11 ml, GTIN: 05391527740162, we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8598-122-2024-zlc",
+ "pola": {
+  "produkt": "Zbadanie zasadności wydawania zgód na refundację produktów leczniczych zawierających substancję czynną cholestyramina",
+  "wskazanie": "biegunka przewlekła; choroba Hirschsprunga; choroba Leśniowskiego-Crohna; ciężkie zaburzenia wchłaniania jelitowego spowodowane: resekcją odcinka jelita cienkiego, enterostomią; dyslipidemia, w tym hipercholesterolemia u osób, które nie mogą otrzymywać statyn; pierwotna żółciowa marskość wątroby; pierwotne stwardniające zapalenie dróg żółciowych; świąd skóry w przebiegu: zespołu Alagille’a, cholestatycznego polekowego zapalenia wątroby, cholestazy wewnątrzwątrobowej, resekcji części jelita grubego; wtórna marskość wątroby z cechami cholestazy, będąca następstwem zakażenia wirusem HCV",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.1411.2024.1.KSz; 18.07.2024",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację produktów leczniczych"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/122/RPT/OT.4211.22.2024%20cholestyramina_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "fb075f2cd71beb25b60b8fdbb4772d45b563c64106e4d38a9c35b7ce9ef3fd4f",
+   "rozmiar": 1428296,
+   "tekst": "teksty/aotmit/2024/122/RPT_fb075f2cd7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/122_RPT_fb075f2c_OT.4211.22.2024_20cholestyramina_BIP.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 3/2025 do zlecenia 122/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/122/SRP/U_3_20250107_s_3_cholestyramina_import_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "aa82f5d9e3a9c2636707668debff74cce4189ec19ca0b009e55e0e84651b5063",
+   "rozmiar": 324021,
+   "tekst": "teksty/aotmit/2024/122/SRP_aa82f5d9e3.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/122_SRP_aa82f5d9_U_3_20250107_s_3_cholestyramina_import_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacji nr 4/2025 do zlecenia MZ nr 122/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/122/REK/2025%2001%2013%20BP%20Rekomendacja%20nr%204_2025%20cholestyramina%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "1962c7bd4711c139cd54741ce8114b0e38e9793224c031ee2b566ff6ac58a239",
+   "rozmiar": 381482,
+   "tekst": "teksty/aotmit/2024/122/REK_1962c7bd47.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/122_REK_1962c7bd_2025_2001_2013_20BP_20Rekomendacja_20nr_204_2025_20cholestyramina_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-08-01 15:36:45",
+ "poprawiono": "2025-01-15 17:18:16",
+ "data_wplyniecia": "2024-07-18",
+ "nr": "122/2024",
+ "lp": 122,
+ "rok": 2024,
+ "produkt_lista": "Zbadanie zasadności wydawania zgód na refundację produktów leczniczych zawierających substancję czynną cholestyramina",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

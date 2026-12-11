@@ -1,0 +1,110 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8683-164-2024-zlc",
+ "pola": {
+  "produkt": "Tolutris, Telmisartanum + Amlodipini besilas + Hydrochlorothiazidum, Tabletki, 40 mg + 5 mg + 12,5 mg, 28 tabl., GTIN: 03838989764234; Tolutris, Telmisartanum + Amlodipini besilas + Hydrochlorothiazidum, Tabletki, 80 mg + 5 mg + 12,5 mg, 28 tabl., GTIN: 03838989764319; Tolutris, Telmisartanum + Amlodipini besilas + Hydrochlorothiazidum, Tabletki, 80 mg + 10 mg + 12,5 mg, 28 tabl., GTIN: 03838989764241; Tolutris, Telmisartanum + Amlodipini besilas + Hydrochlorothiazidum, Tabletki, 80 mg + 10 mg + 25 mg, 28 tabl., GTIN: 03838989764289",
+  "wskazanie": "wynikającym ze złożonych wniosków refundacyjnych",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.3010.2024.3.DŻY; PLR.4500.3011.2024.3.DŻY; PLR.4500.3012.2024.3.DŻY; PLR.4500.3013.2024.3.DŻY; 26.08.2024",
+  "dotyczy": "Przygotowanie analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "28.11.2024r. BIP – 164/2024, analiza nr OT.423.0.8.2024 Tolutris (telmisartan + amlodypina + hydrochlorotiazyd) we wskazaniu leczenie samoistnego nadciśnienia tętniczego Iwona Dobrowolska Tomaž Indihar Prezes Zarządu KRKA-POLSKA sp. z o.o. Uwaga dotyczy nieprzedstawienia przez wnioskodawcę analizy wpływu na budżet z perspektywy wspólnej. Zgodnie z wytycznymi HTA AOTMiT 2016 „analizę wpływu na budżet należy przeprowadzić z perspektywy podmiotu zobowiązanego do finansowania świadczeń ze środków publicznych oraz – w przypadku współpłacenia – z perspektywy wspólnej płatników: płatnika publicznego i pacjentów” (s. 46). Informacja o łącznym wzroście obciążeń pacjentów jest istotną informacją przy podejmowaniu decyzji refundacyjnej. Przedstawienie perspektywy NFZ oraz wspólnej (NFZ + pacjentów) pozwala w przejrzysty sposób ocenić jak decyzja refundacyjna wpłynie na łączne wydatki pacjentów w Polsce Przedstawienie perspektywy wspólnej analizy wpływu na budżet wydaje się kluczowe w kontekście najważniejszego ograniczenia analiz wnioskodawcy, tj. kwalifikacji leku Tolutris do nowej grupy limitowej 45.1 lub istniejącej 45.0. Analiza dopłat pojedynczych pacjentów jest użytecznym narzędziem, jednak nie daje decydentowi pełnej informacji o skali proponowanej zmiany. Wnioskodawca powołuje się na zalecenia ISPOR z 2014 r. oraz wytyczne AOTMiT z 2021 r. dot. wyrobów medycznych. Analitycy podtrzymują jednak swoje stanowisko wyrażone w AWA oraz wytycznych dot. oceny leków. Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 164/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/164/AW/APD_KRKA_nadciśnienie_20240614_minimalne_czarne_bezp.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "853ce68b12b4484ee079d7195093b13262b1aaa0a2748779cc2c624d6bce01eb",
+   "rozmiar": 11670437,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/164_AW_853ce68b_APD_KRKA_nadcisnienie_20240614_minimalne_czarne_bezp.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 164/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/164/AW/AK_KRKA_nadcisnienie_20240614_minimalne_czarne_bezp.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b1d8a48e67611c118336239db7517f8319122153517ebeca472c72d2ba78b323",
+   "rozmiar": 14334099,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/164_AW_b1d8a48e_AK_KRKA_nadcisnienie_20240614_minimalne_czarne_bezp.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 164/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/164/AW/CMA_KRKA_nadciśnienie_20240614_minimalne_czarne_bezp.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "7984ef90bb2acff647e8c38dbc5136150124cdd3a9b1003d0304d15c9559c876",
+   "rozmiar": 6788317,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/164_AW_7984ef90_CMA_KRKA_nadcisnienie_20240614_minimalne_czarne_bezp.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 164/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/164/AW/BIA_KRKA_nadcisnienie_20240614_minimalne_czarne_bezp.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "cae04b27b11498a225b3e3807a31d725f8e5ad8ca165cd9be874fa993e3b3934",
+   "rozmiar": 3953248,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/164_AW_cae04b27_BIA_KRKA_nadcisnienie_20240614_minimalne_czarne_bezp.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 164/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/164/AW/Tolutris_odpowiedź%20na%20minimalne_20241017_czarne_bezp.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "6d70d5ad5735ac421375850d1827b6c5cb31728fbb1b6a6ffe885f31bd11101e",
+   "rozmiar": 604129,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/164_AW_6d70d5ad_Tolutris_odpowiedz_20na_20minimalne_20241017_czarne_bezp.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 164/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/164/AWA/2024%2011%2020%20OT%20AWA%20Tolutris%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "d6b92b88873626490080e1266dba3e1458768c7e17cdd20abe6cd9d90e290fb7",
+   "rozmiar": 970422,
+   "tekst": "teksty/aotmit/2024/164/AWA_d6b92b8887.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/164_AWA_d6b92b88_2024_2011_2020_20OT_20AWA_20Tolutris_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 164/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/164/UW/164_UW_FORM_OT.423.0.8.2024_Tolutris.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "593db80fff5b8e1448a4553e9a7740cdfb8e14032a79dca1d4c152d80705cd83",
+   "rozmiar": 62514,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/164_UW_593db80f_164_UW_FORM_OT.423.0.8.2024_Tolutris.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 136/2024 do zlecenia 164/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/164/SRP/U_325_20241202_s_136_Tolutris_w%20ref_z%20zacz_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "cb730d5395a7c67de064ef1bfb50e0dc3a84f1fb833ce5cd06a6fe3cf0198f0b",
+   "rozmiar": 383248,
+   "tekst": "teksty/aotmit/2024/164/SRP_cb730d5395.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/164_SRP_cb730d53_U_325_20241202_s_136_Tolutris_w_20ref_z_20zacz_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 141/2024 do zlecenia 164/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/164/REK/2024%2012%2020%20BP%20Rekomendacja%20nr%20141_2024%20Tolutris%20publikacja%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "5ed4f8e3730b07e66ceb31eb41374baa4d5d93556cd6db9d0757c81b133b0e58",
+   "rozmiar": 362886,
+   "tekst": "teksty/aotmit/2024/164/REK_5ed4f8e373.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/164_REK_5ed4f8e3_2024_2012_2020_20BP_20Rekomendacja_20nr_20141_2024_20Tolutris_20publikacja_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Iwona Dobrowolska Tomaž Indihar Prezes Zarządu KRKA-POLSKA sp. z o.o."
+ ],
+ "awa_tytul": "Tolutris (telmisartan + amlodypina + hydrochlorotiazyd) we wskazaniu leczenie samoistnego nadciśnienia tętniczego",
+ "awa_nr": "BIP – 164/2024, analiza nr OT.423.0.8.2024",
+ "utworzono": "2024-08-30 15:05:43",
+ "poprawiono": "2024-12-30 20:19:10",
+ "data_wplyniecia": "2024-08-26",
+ "nr": "164/2024",
+ "lp": 164,
+ "rok": 2024,
+ "produkt_lista": "Tolutris, Telmisartanum + Amlodipini besilas + Hydrochlorothiazidum, Tabletki, 40 mg + 5 mg + 12,5 mg, 28 tabl., GTIN: 03838989764234; Tolutris, Telmisartanum + Amlodipini besilas + Hydrochlorothiazidum, Tabletki, 80 mg + 5 mg + 12,5 mg, 28 tabl., GTIN: 03838989764319; Tolutris, Telmisartanum + Amlodipini besilas + Hydrochlorothiazidum, Tabletki, 80 mg + 10 mg + 12,5 mg, 28 tabl., GTIN: 03838989764241; Tolutris, Telmisartanum + Amlodipini besilas + Hydrochlorothiazidum, Tabletki, 80 mg + 10 mg + 25 mg, 28 tabl., GTIN: 03838989764289",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

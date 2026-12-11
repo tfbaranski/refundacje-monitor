@@ -1,0 +1,63 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8533-93-2024-zlc",
+ "pola": {
+  "produkt": "Przygotowanie rekomendacji w sprawie oceny zasadności zakwalifikowania technologii polegającej na teleradioterapii stereotaktycznej żyroskopowej (TSZ) z wykorzystaniem nowatorskiego urządzenia ZAP-X jako świadczenia gwarantowanego",
+  "wskazanie": "pierwotne złośliwe nowotwory mózgu, pojedyncze albo mnogie ogniska nowotworu mózgu lub jego wznowy, pojedyncze albo mnogie ogniska przerzutowe w mózgu nowotworów z różnej lokalizacji, łagodne zmiany naczyniowe (malformacje) mózgu, złośliwe albo łagodne guzy podstawy czaszki, łagodne guzy oczodołu, neuralgia nerwu trójdzielnego, leczenie bólu (uszkodzenie jąder tylnych wzgórza lub przysadki mózgowej) w przypadku nieskuteczności innych form zachowawczego i chirurgicznego leczenia, leczenie drżenia poprzez talamotomię radiochirurgiczną, leczenie choroby Parkinsona i dystonii wyłącznie u osób, u których nie można wykonać leczenia operacyjnego",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "DLG.742.11.2024.MGL; 08.05.2024",
+  "dotyczy": "przygotowania rekomendacji dla zakwalifikowania świadczenia opieki zdrowotnej jako świadczenia gwarantowanego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport nr 1",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/093/RPT/WS.420.8.2024%20ZAP-X%20raport%20nr%201%20zakreslenia_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "2ecf093fdf048a172e690cf2d933ddf8d59aa1e154370910d4bfbbe6a3247d5b",
+   "rozmiar": 3236224,
+   "tekst": "teksty/aotmit/2024/093/RPT_2ecf093fdf.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/093_RPT_2ecf093f_WS.420.8.2024_20ZAP-X_20raport_20nr_201_20zakreslenia_REOPTR.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport nr 2",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/093/RPT/WS.420.8.2024%20ZAP-X%20raport%20nr%202%20zakreslenia_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e2f557d80efbbce25d77b1638f00441f1a9591daa202ece6f1147103607b5747",
+   "rozmiar": 2856516,
+   "tekst": "teksty/aotmit/2024/093/RPT_e2f557d80e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/093_RPT_e2f557d8_WS.420.8.2024_20ZAP-X_20raport_20nr_202_20zakreslenia_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 77/2024 do zlecenia 93/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/093/SRP/U_188_20240722_s_77_TSZ%20ZAP%20X_kw%20św%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "77a93568e9be55b5e68144474911ba9444557527601a2c76d0df7118bc3bd0ec",
+   "rozmiar": 322961,
+   "tekst": "teksty/aotmit/2024/093/SRP_77a93568e9.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/093_SRP_77a93568_U_188_20240722_s_77_TSZ_20ZAP_20X_kw_20sw_20BIP.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 80/2024 do zlecenia 93/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/093/REK/2024%2007%2024%20BP%20RP%2080_ZAP_X_do%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "71f9545a2ed98db578bfbcb2a707c4b810b241ab8724e78fa2417ade6ca974f5",
+   "rozmiar": 397010,
+   "tekst": "teksty/aotmit/2024/093/REK_71f9545a2e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/093_REK_71f9545a_2024_2007_2024_20BP_20RP_2080_ZAP_X_do_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-05-23 15:18:25",
+ "poprawiono": "2024-08-07 15:43:47",
+ "data_wplyniecia": "2024-05-08",
+ "nr": "93/2024",
+ "lp": 93,
+ "rok": 2024,
+ "produkt_lista": "Przygotowanie rekomendacji w sprawie oceny zasadności zakwalifikowania technologii polegającej na teleradioterapii stereotaktycznej żyroskopowej (TSZ) z wykorzystaniem nowatorskiego urządzenia ZAP-X jako świadczenia gwarantowanego",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

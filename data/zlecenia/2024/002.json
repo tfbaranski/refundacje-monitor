@@ -1,0 +1,120 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8307-2-2024-zlc",
+ "pola": {
+  "produkt": "Xofigo, Radium dichloridum Ra223, Roztwór do wstrzykiwań, 1100 kBq/mL, 1 fiol. 0,6 ml, GTIN: 05908229300176",
+  "wskazanie": "we wskazaniu wynikającym z treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2174.2023.22.MKO; 11.01.2024",
+  "dotyczy": "Przygotowanie analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "22.03.2024 r. BIP – 2/2024 analiza OT.423.1.1.2024 Wniosek o objęcie refundacją produktu leczniczego Xofigo (dichlorek radu-223) w ramach programu lekowego: „Leczenie chorych na raka gruczołu krokowego (ICD 10: C61)” Zbigniew Augustynek Przewodniczący Sekcji Prostaty Stowarzyszenia Osób z NTM „UroConti” Uwaga ogólna, dot. problemu jakim jest rak gruczołu krokowego. Zwrócono uwagę na wskaźniki epidemiologiczne dla Polski. Zgłaszający uwagi podkreślił także potrzebę dostępu do leczenia Xofigo i jego skuteczność, a także możliwość doboru optymalnego leczenia raka gruczołu krokowego. Uwaga nie wpływa na wnioskowanie z AWA. Pozostałe zgłoszone uwagi dotyczą analizy klinicznej, analizy ekonomicznej i analizy wpływu na budżet wnioskodawcy, stąd zostały pozostawione bez rozpatrzenia."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 2/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/002/AW/2_AW_OT.423.1.1.2024_Xofigo_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "d9d09f295443d0e9e52fa617142a031152e16ba2d42e87062e3a7cf20520f125",
+   "rozmiar": 2140960,
+   "tekst": "teksty/aotmit/2024/002/AW_d9d09f2954.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/002_AW_d9d09f29_2_AW_OT.423.1.1.2024_Xofigo_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 2/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/002/AW/2_AW_OT.423.1.1.2024_Xofigo_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "f96caa68e3bc3b3f5ff5269e53ff707688c969c9a1c825e1df293dccc6d03952",
+   "rozmiar": 4125061,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/002_AW_f96caa68_2_AW_OT.423.1.1.2024_Xofigo_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 2/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/002/AW/2_AW_OT.423.1.1.2024_Xofigo_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "d9da3c1c49ed16058bc143389d79a948e93fd8c471e46a709e11d5f862bb1b6a",
+   "rozmiar": 2271395,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/002_AW_d9da3c1c_2_AW_OT.423.1.1.2024_Xofigo_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 2/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/002/AW/2_AW_OT.423.1.1.2024_Xofigo_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "eb448f57279eb6f17bbb48da7087356056e098226293ae3e9669be5e338a423a",
+   "rozmiar": 1208096,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/002_AW_eb448f57_2_AW_OT.423.1.1.2024_Xofigo_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 2/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/002/AW/2_AW_OT.423.1.1.2024_Xofigo_AR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "fd7ca731999dcd040416aa5d1c2bf87c9826226f3bbe135a184a7019736c5aaa",
+   "rozmiar": 397115,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/002_AW_fd7ca731_2_AW_OT.423.1.1.2024_Xofigo_AR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 2/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/002/AW/2_AW_OT.423.1.1.2024_Xofigo_Uzupelnienia.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "24e4419587db940b2f275646d5f8ee25dce5dc260e78a5c08960363899e563c4",
+   "rozmiar": 822289,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/002_AW_24e44195_2_AW_OT.423.1.1.2024_Xofigo_Uzupelnienia.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 2/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/002/AWA/2_AWA_OT.423.1.1.2024_Xofigo_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "8e93fa582e995679d0dbab723376f37547a09d99bb7421f535c0752962e3ce13",
+   "rozmiar": 1613359,
+   "tekst": "teksty/aotmit/2024/002/AWA_8e93fa582e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/002_AWA_8e93fa58_2_AWA_OT.423.1.1.2024_Xofigo_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 2/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/002/UW/2_UW_FORM_OT.423.1.1.2024_Xofigo.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "5555baefe06a68221d7826e25312611b79137b29cde8a3dbf214ad8745ae65a3",
+   "rozmiar": 53091,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/002_UW_5555baef_2_UW_FORM_OT.423.1.1.2024_Xofigo.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 23/2024 do zlecenia 002/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/002/SRP/U_401_13_61_25032024_Xofigo_radium%20dichloridum_s_23_w%20ref.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "54db3e536af538fb73b3e32e935591b84fdf5173e417afaa38fd00e61a9ad02c",
+   "rozmiar": 270007,
+   "tekst": "teksty/aotmit/2024/002/SRP_54db3e536a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/002_SRP_54db3e53_U_401_13_61_25032024_Xofigo_radium_20dichloridum_s_23_w_20ref.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 25/2024 do zlecenia 002/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/002/REK/2024%2003%2028%20BP%20RP%2025_Xofigo%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "7e84acc9f1755d1bb3bcae07fb0b133aa103300010febdf309c942d2206f0871",
+   "rozmiar": 389526,
+   "tekst": "teksty/aotmit/2024/002/REK_7e84acc9f1.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/002_REK_7e84acc9_2024_2003_2028_20BP_20RP_2025_Xofigo_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Zbigniew Augustynek Przewodniczący Sekcji Prostaty Stowarzyszenia Osób z NTM „UroConti”"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Xofigo (dichlorek radu-223) w ramach programu lekowego: „Leczenie chorych na raka gruczołu krokowego (ICD 10: C61)”",
+ "awa_nr": "BIP – 2/2024 analiza OT.423.1.1.2024",
+ "utworzono": "2024-01-22 11:49:43",
+ "poprawiono": "2024-04-02 14:28:43",
+ "data_wplyniecia": "2024-01-11",
+ "nr": "2/2024",
+ "lp": 2,
+ "rok": 2024,
+ "produkt_lista": "Xofigo, Radium dichloridum Ra223, Roztwór do wstrzykiwań, 1100 kBq/mL, 1 fiol. 0,6 ml, GTIN: 05908229300176",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

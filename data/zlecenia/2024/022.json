@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8359-22-2024-zlc",
+ "pola": {
+  "produkt": "Petinimid, Ethosuximidum, syrop 50 mg/ml;Petnidan/Petnidan Saft, Ethosuximidum, syrop 50 mg/ml,",
+  "wskazanie": "padaczka, padaczka lekooporna, padaczka z napadami nieświadomości",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.19.2024.2.KB; 04.03.2024",
+  "dotyczy": "zbadanie zasadności wydawania zgód na refundację produktów leczniczych"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "OT.4211.5.2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/022/RPT/OT.4211.5.2024_Petinimid_PetnidanSaft_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "9447e45d104776e1e40665942548c15610b73bc213c70f322d355fc3edf494de",
+   "rozmiar": 857504,
+   "tekst": "teksty/aotmit/2024/022/RPT_9447e45d10.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/022_RPT_9447e45d_OT.4211.5.2024_Petinimid_PetnidanSaft_BIP.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 31/2024 do zlecenia 22/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/022/SRP/U_78_20240415_s_31_Petinimid_import.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "2477d71bbf2ff7012b71a73c7c958520c7a3d3788eb831a3f0506307cc3d837a",
+   "rozmiar": 282253,
+   "tekst": "teksty/aotmit/2024/022/SRP_2477d71bbf.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/022_SRP_2477d71b_U_78_20240415_s_31_Petinimid_import.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 33/2024 do zlecenia 22/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/022/REK/2024_04_18_BP_RP_nr_33_2024_Petinimid_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "7df37aecdbbce42e1cc755dec6658aff810f31a5a0527ded4d1c84837d84fa56",
+   "rozmiar": 377536,
+   "tekst": "teksty/aotmit/2024/022/REK_7df37aecdb.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/022_REK_7df37aec_2024_04_18_BP_RP_nr_33_2024_Petinimid_BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-03-07 10:28:41",
+ "poprawiono": "2024-08-21 11:47:52",
+ "data_wplyniecia": "2024-03-04",
+ "nr": "22/2024",
+ "lp": 22,
+ "rok": 2024,
+ "produkt_lista": "Petinimid, Ethosuximidum, syrop 50 mg/ml;Petnidan/Petnidan Saft, Ethosuximidum, syrop 50 mg/ml,",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

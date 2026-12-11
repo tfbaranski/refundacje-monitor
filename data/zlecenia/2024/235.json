@@ -1,0 +1,119 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8827-235-2024-zlc",
+ "pola": {
+  "produkt": "Briumvi, Ublituximabum, Koncentrat do sporządzania roztworu do infuzji, 150 mg/6 ml, 1 fiolka, kod GTIN: 08436027472384",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.3639.2024.14.JWI; 12.12.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "14.03.2025r.",
+  "REK": "Karolina Hinc Uwaga 1 Uwaga rozpatrzona W uwadze przedstawiono uzasadnienie dla braku dostępności bezpośrednich badań porównawczych dla Briumvi z większą liczbą aktywnych komparatorów oraz badań RWD. Dodatkowo zwrócono uwagę na wysoką skuteczność leku, udowodnioną w badaniach ULTIMATE I i II. Uwaga nie wpływa na wnioskowanie Uwaga 2 Uwaga rozpatrzona W uwadze wskazano na różnice występujące pomiędzy Briumvi i innymi lekami anty-CD20, obejmujące m.in. profil bezpieczeństwa i mechanizm działania. Dodatkowo zwrócono uwagę na korzyści wynikające z dostępności w ramach I linii leczenia, szerokiej gamy skutecznych leków. Uwaga nie wpływa na wnioskowanie Monika Aleksandra Łada Uwaga 1 Uwaga rozpatrzona W uwadze przedstawiono pozytywne stanowisko fundacji Stwardnienierozsiane.info na temat refundacji Briumvi. Jako uzasadnienie wskazano poszerzenie ilości dostępnych opcji leczenia, co pozwali na indywidualny dobór leku dla pacjenta oraz wyniki badań ULTIMATE I i II, wskazujące na skuteczność i bezpieczeństwo Briumvi. Uwaga nie wpływa na wnioskowanie. Dominika Jolanta Czarnota-Szałkowska Uwaga 1 Uwaga rozpatrzona W uwadze przedstawiono pozytywne stanowisko Polskiego Towarzystwa Stwardnienia Rozsianego na temat refundacji Briumvi. Jako uzasadnienie wskazano: • poszerzenie ilości dostępnych opcji leczenia, co pozwali na indywidualny dobór leku dla pacjenta, • wyniki badań ULTIMATE I i II, wskazujące na skuteczność i bezpieczeństwo Briumvi, • korzystny sposób podania leku. Uwaga nie wpływa na wnioskowanie Alicja Kalinowska Uwaga 1 Uwaga rozpatrzona W uwadze przedstawiono pozytywne stanowisko eksperta na temat refundacji Briumvi. Jako uzasadnienie wskazano: • alternatywny względem innych przeciwciał anty-CD20 mechanizm działania, • wyniki badań ULTIMATE I i II, wskazujące na skuteczność i bezpieczeństwo Briumvi. Uwaga nie wpływa na wnioskowanie Krzysztof Selmaj Uwaga 1 Uwaga rozpatrzona W uwadze przedstawiono pozytywne stanowisko eksperta na temat refundacji Briumvi. Jako uzasadnienie wskazano: • alternatywny względem innych przeciwciał anty-CD20 mechanizm działania, • wyniki badań ULTIMATE I i II, wskazujące na skuteczność i bezpieczeństwo Briumvi, Uwaga nie wpływa na wnioskowanie Adam Stanisław Stępień Uwaga 1 Uwaga rozpatrzona W uwadze przedstawiono pozytywne stanowisko eksperta na temat refundacji Briumvi. Jako uzasadnienie wskazano: • alternatywny względem innych przeciwciał anty-CD20 mechanizm działania, • wyniki badań ULTIMATE I i II, wskazujące na skuteczność i bezpieczeństwo Briumvi. Uwaga nie wpływa na wnioskowanie Robert Marek Bonek Uwaga 1 Uwaga rozpatrzona W uwadze przedstawiono pozytywne stanowisko eksperta na temat refundacji Briumvi. Jako uzasadnienie wskazano: • alternatywny względem innych przeciwciał anty-CD20 mechanizm działania, • wyniki badań ULTIMATE I i II, wskazujące na skuteczność i bezpieczeństwo Briumvi. Uwaga nie wpływa na wnioskowanie Monika Adamczyk-Sowa Uwaga 1 Uwaga rozpatrzona W uwadze przedstawiono pozytywne stanowisko eksperta na temat refundacji Briumvi. Jako uzasadnienie wskazano: • alternatywny względem innych przeciwciał anty-CD20 mechanizm działania, • wyniki badań ULTIMATE I i II, wskazujące na skuteczność i bezpieczeństwo Briumvi. Uwaga nie wpływa na wnioskowanie Uwaga 2 Uwaga rozpatrzona W uwadze przedstawiono komentarz do wyników badań ULITIMATE I i II, wskazując na wykazane w nich korzyści wynikające ze stosowania Briumvi względem komparatora Uwaga nie wpływa na wnioskowanie"
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 235/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/235/AW/235_AW_OT.423.1.78.2024_Briumvi_APD_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "adcf2e44bffc29691a1495bdd89c5cee4dea98c249f87ef33b1a5a81b9cfe864",
+   "rozmiar": 2552240,
+   "tekst": "teksty/aotmit/2024/235/AW_adcf2e44bf.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/235_AW_adcf2e44_235_AW_OT.423.1.78.2024_Briumvi_APD_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 235/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/235/AW/235_AW_OT.423.1.78.2024_Briumvi_AKL_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "47e06cc0a1547c1c095cb0a9569b2edb1cf2b47dd3a389719aad0702e635c6f3",
+   "rozmiar": 6624426,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/235_AW_47e06cc0_235_AW_OT.423.1.78.2024_Briumvi_AKL_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 235/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/235/AW/235_AW_OT.423.1.78.2024_Briumvi_AE_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "ad1933f7a0ed028134a033b9b042b6d76b98908b11b5b0f4af7942cea4239dfd",
+   "rozmiar": 1969981,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/235_AW_ad1933f7_235_AW_OT.423.1.78.2024_Briumvi_AE_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 235/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/235/AW/235_AW_OT.423.1.78.2024_Briumvi_BIA_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "a8ccd9185f3f40e3ebb059650178ad2efe27380a87ec3a48bdb7d6b5d85eccd1",
+   "rozmiar": 1792850,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/235_AW_a8ccd918_235_AW_OT.423.1.78.2024_Briumvi_BIA_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 235/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/235/AW/235_AW_OT.423.1.78.2024_Briumvi%20minimalne_odpowiedz_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "f85366fe8cc6615aef07cd4844d70d0af4ffb8d8a08de4ce2c1e7935193e11ec",
+   "rozmiar": 344194,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/235_AW_f85366fe_235_AW_OT.423.1.78.2024_Briumvi_20minimalne_odpowiedz_czarne.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 235/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/235/AWA/235_AWA_OT.423.1.78.2024_Briumvi_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e74d1ccc0b52d8f6ec27e59a76e907abfd29613f693857413fe34e73b860a2a8",
+   "rozmiar": 1595473,
+   "tekst": "teksty/aotmit/2024/235/AWA_e74d1ccc0b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/235_AWA_e74d1ccc_235_AWA_OT.423.1.78.2024_Briumvi_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 235/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/235/UW/235_UW_FORM_OT_423.1.78.2024_Briumvi.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "72eb9b663835c9534d6cca4ed6bf5942a2257493f8a4be6a327c500375420703",
+   "rozmiar": 61163,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/235_UW_72eb9b66_235_UW_FORM_OT_423.1.78.2024_Briumvi.docx"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 33/2025 do zlecenia MZ nr 235/2024",
+   "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2024/235/REK/2025%2003%2021%20BP%20Rekomendacja%20nr%2033%202025%20Briumvi%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "81c94f3e34da63d921b994fa3dd4a4086b4c619d9a7290d0225d7e263ad72630",
+   "rozmiar": 441088,
+   "tekst": "teksty/aotmit/2024/235/REK_81c94f3e34.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/235_REK_81c94f3e_2025_2003_2021_20BP_20Rekomendacja_20nr_2033_202025_20Briumvi_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 33/2025 do zlecenia 235/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/235/SRP/U_76_20250317_s_33_Briumvi_w%20ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "139f061ac7b4831d58e3b3ffb0e370fcbaa0120a53788b1c9ea227d2e5efe267",
+   "rozmiar": 368871,
+   "tekst": "teksty/aotmit/2024/235/SRP_139f061ac7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/235_SRP_139f061a_U_76_20250317_s_33_Briumvi_w_20ref_zacz_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Karolina Hinc",
+  "Monika Aleksandra Łada",
+  "Dominika Jolanta Czarnota-Szałkowska",
+  "Alicja Kalinowska",
+  "Krzysztof Selmaj",
+  "Adam Stanisław Stępień",
+  "Robert Marek Bonek",
+  "Monika Adamczyk-Sowa"
+ ],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-12-19 17:00:41",
+ "poprawiono": "2025-04-28 20:47:29",
+ "data_wplyniecia": "2024-12-12",
+ "nr": "235/2024",
+ "lp": 235,
+ "rok": 2024,
+ "produkt_lista": "Briumvi, Ublituximabum, Koncentrat do sporządzania roztworu do infuzji, 150 mg/6 ml, 1 fiolka, kod GTIN: 08436027472384",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

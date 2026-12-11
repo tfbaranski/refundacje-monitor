@@ -1,0 +1,127 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8387-35-2024-zlc",
+ "pola": {
+  "produkt": "Yescarta, Axicabtagene ciloleucel, dyspersja do infuzji, 0,4 – 2 x 10^8 komórek, 1 worek po 68 ml, kod GTIN: 05909991438487x",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2175.2023.14.PRU; 07.03.2024",
+  "dotyczy": "Przygotowanie analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "31.05.2024r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 35/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/035/AW/35_AWA_OT.423.1.15.2024_Yescarta%20nonASCT_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "8a76e6d0ec788b2a509c3b68662a71a476a45aadd69c27aae51296b633761554",
+   "rozmiar": 11988906,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/035_AW_8a76e6d0_35_AWA_OT.423.1.15.2024_Yescarta_20nonASCT_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 35/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/035/AW/35_AWA_OT.423.1.15.2024_Yescarta%20nonASCT_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "f330b72573db71199387a9843daec2af8e18fd4fc4ca23fbc87f7cae78253aaf",
+   "rozmiar": 11344672,
+   "tekst": "teksty/aotmit/2024/035/AW_f330b72573.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/035_AW_f330b725_35_AWA_OT.423.1.15.2024_Yescarta_20nonASCT_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 35/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/035/AW/AKL_Yescarta_DLBCL_HGBL_2L_non_ASCT_v1_0_112023_zaczernione.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "cd021c52bc1d410766ae23151547437d8951a4b8fb1438fe4a93308b532f3491",
+   "rozmiar": 23419389,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/035_AW_cd021c52_AKL_Yescarta_DLBCL_HGBL_2L_non_ASCT_v1_0_112023_zaczernione.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 35/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/035/AW/35_AWA_OT.423.1.15.2024_Yescarta%20nonASCT_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "f24f9ddd1a0de44dd1c0234028fa3df0e1b36b22ae414406a281c65176196c94",
+   "rozmiar": 5186821,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/035_AW_f24f9ddd_35_AWA_OT.423.1.15.2024_Yescarta_20nonASCT_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 35/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/035/AW/35_AWA_OT.423.1.15.2024_Yescarta%20nonASCT_AR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "4758353fa9e93e6d4e9ef4aaac0d2a2cbc5edf8247c7d9f695eee0faf12fb9ed",
+   "rozmiar": 736690,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/035_AW_4758353f_35_AWA_OT.423.1.15.2024_Yescarta_20nonASCT_AR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 35/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/035/AW/35_AWA_OT.423.1.15.2024_Yescarta%20nonASCT_analiza%20uzupełniająca.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "c40df4053f24b6e627e8521f2b05985e6d4a9c910590aad21423fb09e5ec3bf1",
+   "rozmiar": 811667,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/035_AW_c40df405_35_AWA_OT.423.1.15.2024_Yescarta_20nonASCT_analiza_20uzupeniajaca.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 35/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/035/AW/35_AWA_OT.423.1.15.2024_Yescarta%20nonASCT_odpowiedź%20na%20minimalne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "4ebb85be5421d87c654461aaf95461cd17bb979f1436eb16aab3c5d4bbbaa122",
+   "rozmiar": 1901772,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/035_AW_4ebb85be_35_AWA_OT.423.1.15.2024_Yescarta_20nonASCT_odpowiedz_20na_20minimalne.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 35/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/035/AWA/35_AWA_OT.423.1.15.2024_Yescarta_nonASCT_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "c26ae12ffe450c02ff95c1bd1e431dde2848fca541936eafea607cdcc3a213dd",
+   "rozmiar": 918420,
+   "tekst": "teksty/aotmit/2024/035/AWA_c26ae12ffe.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/035_AWA_c26ae12f_35_AWA_OT.423.1.15.2024_Yescarta_nonASCT_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 35/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/035/UW/35_UW_FORM_OT.423.1.15.2024_Yescarta%20nonASCT.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "33686cdac1d0b9cbff25e50c5b811e372d1f0628d3ad92742e4390e97158390e",
+   "rozmiar": 60818,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/035_UW_33686cda_35_UW_FORM_OT.423.1.15.2024_Yescarta_20nonASCT.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 51/2024 do zlecenia 035/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/035/SRP/U_132_20240604_s_51_Yescarta%20nonASCT_w%20ref.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "a0fde80ca915162c404a725ebbdd0fdb885c9bb6480c7671a428b261251c1c31",
+   "rozmiar": 260668,
+   "tekst": "teksty/aotmit/2024/035/SRP_a0fde80ca9.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/035_SRP_a0fde80c_U_132_20240604_s_51_Yescarta_20nonASCT_w_20ref.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 54/2024 do zlecenia MZ nr 35/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/035/REK/2024%2006%2006%20BP%20Rekomendacja%20nr%2054_2024%20Yescarta_publikacja_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "1c203c3acce993d3732e0d3d22d9989e5e33bacd42ce2167cb8a73790071c829",
+   "rozmiar": 378686,
+   "tekst": "teksty/aotmit/2024/035/REK_1c203c3acc.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/035_REK_1c203c3a_2024_2006_2006_20BP_20Rekomendacja_20nr_2054_2024_20Yescarta_publikacja_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-03-22 11:15:18",
+ "poprawiono": "2024-06-13 13:31:20",
+ "data_wplyniecia": "2024-03-07",
+ "nr": "35/2024",
+ "lp": 35,
+ "rok": 2024,
+ "produkt_lista": "Yescarta, Axicabtagene ciloleucel, dyspersja do infuzji, 0,4 – 2 x 10^8 komórek, 1 worek po 68 ml, kod GTIN: 05909991438487x",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

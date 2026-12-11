@@ -1,0 +1,100 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8779-212-2024-zlc",
+ "pola": {
+  "produkt": "Remsima, Infliximabum, Roztwór do wstrzykiwań we wstrzykiwaczu, 120 mg, 1 ml, GTIN: 05996537011259",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.3244.2024.12.RBO; 06.11.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "20.02.2025r. BIP – 10/2025, 11/2025, 205/2024, 206/2024, 207/2024, 212/2024 analiza nr OT.423.1.69.2024 / OT.423.1.70.2024 / OT.423.1.71.2024 / OT.423.1.72.2024 / OT.423.1.4.2025 / OT.423.1.5.2025 Rozpatrzone Uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 212/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/212/AW/Remsima%20(infliksymab)_APD_wersja%201.1_na%20czarno.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "c962c22aabdc09d2aa02fe11a45fdd7589e34fe72f81765d95697dc7828d0e74",
+   "rozmiar": 2227548,
+   "tekst": "teksty/aotmit/2024/212/AW_c962c22aab.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/212_AW_c962c22a_Remsima_20_infliksymab__APD_wersja_201.1_na_20czarno.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 212/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/212/AW/Remsima%20(infliksymab)_AKL_wersja%201.1_na%20czarno.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "949e94f211404d2ef85d36a232d06017f9a7e7b1445c088884dab8fa5f1ecae8",
+   "rozmiar": 3313638,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/212_AW_949e94f2_Remsima_20_infliksymab__AKL_wersja_201.1_na_20czarno.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 212/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/212/AW/Remsima%20(infliksymab)_AE_wersja%201.1_na%20czarno.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "8e8a8dbf2f6ade95af2a6d131faf36a668f133d927e9acb67768e1fb263a786f",
+   "rozmiar": 1114270,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/212_AW_8e8a8dbf_Remsima_20_infliksymab__AE_wersja_201.1_na_20czarno.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 212/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/212/AW/Remsima%20(infliksymab)_BIA_wersja%201.1_na%20czarno.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "36bcea844506cb12a5047e0f9871fc25b0d6d92bde38bc00314682b8652c2383",
+   "rozmiar": 1240210,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/212_AW_36bcea84_Remsima_20_infliksymab__BIA_wersja_201.1_na_20czarno.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 212/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/212/AWA/2025%2002%2011%20OT%20AWA%20Remsima%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "519da119d20f3af2c5819f470afdf68ebe346e9b87cd1c018b5fc16b75c1fb40",
+   "rozmiar": 2531061,
+   "tekst": "teksty/aotmit/2024/212/AWA_519da119d2.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/212_AWA_519da119_2025_2002_2011_20OT_20AWA_20Remsima_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 212/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/212/UW/UW_FORM_OT.423.1.69-72.2024_OT.423.1.4-5.2025_Remsima.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "5257c7b4b99d76b9bc0f89ab5d8a9005ac7e71e7f4b620c1bf8a702acabb6a97",
+   "rozmiar": 48667,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/212_UW_5257c7b4_UW_FORM_OT.423.1.69-72.2024_OT.423.1.4-5.2025_Remsima.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 24/2025 do zlecenia 212/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/212/SRP/U_58_20250224_s_24_Remsima%20B.35._w%20ref_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "852369005f70709d77c959fffcbb2ec7feab594dc11a0d2a7e5b835d605ab9a2",
+   "rozmiar": 267390,
+   "tekst": "teksty/aotmit/2024/212/SRP_852369005f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/212_SRP_85236900_U_58_20250224_s_24_Remsima_20B.35._w_20ref_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 24/2025 do zlecenia 212/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/212/REK/2025%2002%2028%20BP%20RP%20nr%2024%202025%20Remsima%20ŁZS%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b551ab9cca662b0b8fe5452e3d56a18f25506f64a51fe267b3f68b40e3a3a6a1",
+   "rozmiar": 307697,
+   "tekst": "teksty/aotmit/2024/212/REK_b551ab9cca.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/212_REK_b551ab9c_2025_2002_2028_20BP_20RP_20nr_2024_202025_20Remsima_20ZS_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": "Remsima (infliksymab) podawany drogą podskórną w ramach programów lekowych B.32, B.33, B.35, B.36, B.47, B.55",
+ "awa_nr": "BIP – 10/2025, 11/2025, 205/2024, 206/2024, 207/2024, 212/2024 analiza nr OT.423.1.69.2024 / OT.423.1.70.2024 / OT.423.1.71.2024 / OT.423.1.72.2024 / OT.423.1.4.2025 / OT.423.1.5.2025",
+ "utworzono": "2024-11-27 15:56:10",
+ "poprawiono": "2025-03-11 14:15:00",
+ "data_wplyniecia": "2024-11-06",
+ "nr": "212/2024",
+ "lp": 212,
+ "rok": 2024,
+ "produkt_lista": "Remsima, Infliximabum, Roztwór do wstrzykiwań we wstrzykiwaczu, 120 mg, 1 ml, GTIN: 05996537011259",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

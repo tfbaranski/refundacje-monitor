@@ -1,0 +1,52 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8689-167-2024-zlc",
+ "pola": {
+  "produkt": "Badanie przesiewowe w kierunku hipercholesterolemii rodzinnej (ICD-10: E78; FH)",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "DLG.740.105.2023.TK; 26.09.2024",
+  "dotyczy": "Przygotowania rekomendacji wprowadzenia do świadczeń gwarantowanych z zakresu podstawowej opieki zdrowotnej badania przesiewowego w kierunku hipercholesterolemii rodzinnej (ICD-10: E78; FH)"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/167/RPT/WS.420.16.2024%20RAPORT%20hipercholesterolemia%20rodzinna_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "ef462a1353bb7f6144aa13918f8faa24effc5aeb63fe8ea781febfe050f4556a",
+   "rozmiar": 1140699,
+   "tekst": "teksty/aotmit/2024/167/RPT_ef462a1353.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/167_RPT_ef462a13_WS.420.16.2024_20RAPORT_20hipercholesterolemia_20rodzinna_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 122/2024 do zlecenia 167/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/167/SRP/U_303_20241118_s_122_hipercholesterolemia_kwal%20świadcz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "46592981185b91b3428e521cc74d7e00c707550a2130260aae808c9a1523cc7d",
+   "rozmiar": 278182,
+   "tekst": "teksty/aotmit/2024/167/SRP_4659298118.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/167_SRP_46592981_U_303_20241118_s_122_hipercholesterolemia_kwal_20swiadcz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 133/2024 do zlecenia 167/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/167/REK/RP_133_2024_hipercholesterolemia%20rodzinna_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "04377abb232b71ddaf2285eef8bcd4f902d3f7b3f5d0ee4a6790dde890b0ac51",
+   "rozmiar": 416199,
+   "tekst": "teksty/aotmit/2024/167/REK_04377abb23.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/167_REK_04377abb_RP_133_2024_hipercholesterolemia_20rodzinna_BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-09-30 11:39:57",
+ "poprawiono": "2024-12-05 16:32:46",
+ "data_wplyniecia": "2024-09-26",
+ "nr": "167/2024",
+ "lp": 167,
+ "rok": 2024,
+ "produkt_lista": "Badanie przesiewowe w kierunku hipercholesterolemii rodzinnej (ICD-10: E78; FH)",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

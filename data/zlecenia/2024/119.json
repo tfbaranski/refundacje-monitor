@@ -1,0 +1,52 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8591-119-2024-zlc",
+ "pola": {
+  "produkt": "Oznaczanie estriolu w ramach nieinwazyjnej diagnostyki prenatalnej",
+  "podstawa": "art. 31e-h ust. o św.",
+  "znak": "DLG.748.9.2024.EM; 18.07.2024",
+  "dotyczy": "Wydania rekomendacji w sprawie zasadności usunięcia świadczenia opieki zdrowotnej: Oznaczanie estriolu w ramach nieinwazyjnej diagnostyki prenatalnej z wykazu świadczeń gwarantowanych w zakresie programów zdrowotnych w części dotyczącej Programu badań prenatalnych"
+ },
+ "dokumenty": [
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 107/2024 do zlecenia 119/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/119/SRP/U_271_20241014_s_107_estriol_31h_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "d32fed88eb76b2ea512a018b6c68ba1c8f67ba387f207dbd42d374128cd70ff8",
+   "rozmiar": 242225,
+   "tekst": "teksty/aotmit/2024/119/SRP_d32fed88eb.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/119_SRP_d32fed88_U_271_20241014_s_107_estriol_31h_REOPTR.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/119/RPT/2024%2010%2009%20WS.421.1.2024%20RAPORT%20%20AFP_%20estriol_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "d7615f9601479ee66b44c7f130ef7b9437abc447d41ff9441dfb0113aa4e2c0b",
+   "rozmiar": 914838,
+   "tekst": "teksty/aotmit/2024/119/RPT_d7615f9601.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/119_RPT_d7615f96_2024_2010_2009_20WS.421.1.2024_20RAPORT_20_20AFP__20estriol_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 111/2024 do zlecenia MZ nr 119/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/119/REK/2024%2010%2015%20BP%20Rekomendacja%20nr%20111%202024%20usuniecie%20estriolu.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "c0c22cda6a7d8eca5e61f3aca0cd2839808d1e23e7720be469f3d00c7a608583",
+   "rozmiar": 350612,
+   "tekst": "teksty/aotmit/2024/119/REK_c0c22cda6a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/119_REK_c0c22cda_2024_2010_2015_20BP_20Rekomendacja_20nr_20111_202024_20usuniecie_20estriolu.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-07-24 18:49:21",
+ "poprawiono": "2024-10-22 13:21:37",
+ "data_wplyniecia": "2024-07-18",
+ "nr": "119/2024",
+ "lp": 119,
+ "rok": 2024,
+ "produkt_lista": "Oznaczanie estriolu w ramach nieinwazyjnej diagnostyki prenatalnej",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

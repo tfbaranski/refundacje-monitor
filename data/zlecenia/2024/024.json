@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8363-24-2024-zlc",
+ "pola": {
+  "produkt": "Adiazine, Sulfadiazinum, tabletki 500 mg oraz Sulfadiazina Reig Jofre, Sulfadiazinum, tabletki 500 mg",
+  "wskazanie": "toksoplazmoza wrodzona, toksoplazmoza oczna, toksoplazmoza ośrodkowego układu nerwowego w przebiegu zakażenia HIV",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.246.2024.3.KSz; 29.02.2024",
+  "dotyczy": "zbadanie zasadności wydawania zgód na refundację produktów leczniczych"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "OT.4211.4.2024 Adiazine / Sulfadiazina Reig",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/024/RPT/24_OT.4211.4.2024_Adiazine_Sulfadiazina_Reig_Joffre_17042024_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "4f880266ce80576101046a6085af6abfc3375ecf57c5ae147ec92962c798ea76",
+   "rozmiar": 1000837,
+   "tekst": "teksty/aotmit/2024/024/RPT_4f880266ce.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/024_RPT_4f880266_24_OT.4211.4.2024_Adiazine_Sulfadiazina_Reig_Joffre_17042024_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 39/2024 do zlecenia 024/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/024/SRP/U_95_20240422_s_39_Adiazine_Sulfadiazine_import.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "477cfe4a21dd1b5f87906a2ddba3bc86bbef4930d4bde8048a7b6b9f85f93be0",
+   "rozmiar": 267058,
+   "tekst": "teksty/aotmit/2024/024/SRP_477cfe4a21.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/024_SRP_477cfe4a_U_95_20240422_s_39_Adiazine_Sulfadiazine_import.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 41/2024 do zlecenia 24/2024.",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/024/REK/RP_nr_41_2024_Adiazine%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e1b2bca59f12b8979530799be60ab1da5c675682f55e9f702ec245a859faab29",
+   "rozmiar": 449157,
+   "tekst": "teksty/aotmit/2024/024/REK_e1b2bca59f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/024_REK_e1b2bca5_RP_nr_41_2024_Adiazine_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-03-07 10:31:45",
+ "poprawiono": "2024-08-21 11:47:36",
+ "data_wplyniecia": "2024-02-29",
+ "nr": "24/2024",
+ "lp": 24,
+ "rok": 2024,
+ "produkt_lista": "Adiazine, Sulfadiazinum, tabletki 500 mg oraz Sulfadiazina Reig Jofre, Sulfadiazinum, tabletki 500 mg",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

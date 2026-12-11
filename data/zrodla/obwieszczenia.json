@@ -372,6 +372,803 @@
   "gtin_plik": "obwieszczenia/obwieszczenie_2025-07-01.v2.json"
  },
  {
+  "rodzaj": "obwieszczenie",
+  "tytul": "Obwieszczenie Ministra Zdrowia z dnia 19 marca 2025 r. w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych na 1 kwietnia 2025 r.",
+  "url": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-19-marca-2025-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-kwietnia-2025-r",
+  "wejscie": "2025-04-01",
+  "publikacja": "2025-03-19",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "78 obwieszczenie podsumowanie i nowości",
+    "plik": "78_obwieszczenie_-_podsumowanie_i_nowości.docx",
+    "url": "https://www.gov.pl/attachment/365ff2ef-6677-4788-bbc8-cd26f942e9dd"
+   },
+   {
+    "nazwa": "78 podstawa limitu apteka",
+    "plik": "78_podstawa_limitu_-_apteka.xlsx",
+    "url": "https://www.gov.pl/attachment/11a83e56-d810-48fe-8938-a5a2faecafb2"
+   },
+   {
+    "nazwa": "78 podstawy limitu programy lekowe i chemioterapia",
+    "plik": "78_podstawy_limitu_-_programy_lekowe_i_chemioterapia.xlsx",
+    "url": "https://www.gov.pl/attachment/5bb010bf-e260-4c1a-97a6-44eda47ebf45"
+   },
+   {
+    "nazwa": "78 załącznik do obwieszczenia",
+    "plik": "78_zalacznik_-_do_obwieszczenia.pdf",
+    "url": "https://www.gov.pl/attachment/7d79f089-83ed-4b88-9294-320c99ab13dc"
+   },
+   {
+    "nazwa": "78 załącznik do obwieszczenia",
+    "plik": "78_zalacznik_-_do_obwieszczenia_.xlsx",
+    "url": "https://www.gov.pl/attachment/1a4c04b2-7669-4d27-a2dd-43ecee0376e3"
+   },
+   {
+    "nazwa": "78 zmiany cen detalicznych i dopłat pacjenta",
+    "plik": "78_zmiany_cen_detalicznych_i_doplat_pacjentów.xlsx",
+    "url": "https://www.gov.pl/attachment/688d9046-18ab-4ba0-b499-769c8c5adb70"
+   },
+   {
+    "nazwa": "78 zmiany cen zbytu netto nowe produkty",
+    "plik": "78_zmiany_cen_zbytu_netto_-_nowe_produkty.xlsx",
+    "url": "https://www.gov.pl/attachment/580e9944-0797-432f-a192-b2954067c8f3"
+   },
+   {
+    "nazwa": "Chemioterapia 2025-04",
+    "plik": "Chemioterapia_2025-04.zip",
+    "url": "https://www.gov.pl/attachment/9f7b9ff2-f025-49a6-8145-e17be741cf19"
+   },
+   {
+    "nazwa": "Programy lekowe 2025-04",
+    "plik": "Programy_lekowe_2025-04.zip",
+    "url": "https://www.gov.pl/attachment/e77de3dc-7a4a-48b5-abe3-16af1323f260"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+  "klucz": "obwieszczenie_2025-04-01",
+  "tekst": "teksty/obwieszczenia/obwieszczenie_2025-04-01_podsumowanie.txt",
+  "gtin_plik": "obwieszczenia/obwieszczenie_2025-04-01.v2.json"
+ },
+ {
+  "rodzaj": "obwieszczenie",
+  "tytul": "Obwieszczenie Ministra Zdrowia z dnia 18 grudnia 2024 r. w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych na 1 stycznia 2025 r.",
+  "url": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-18-grudnia-2024-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-stycznia-2025-r",
+  "wejscie": "2025-01-01",
+  "publikacja": "2024-12-18",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "77 obwieszczenie podsumowanie i nowości",
+    "plik": "77_obwieszczenie_podsumowanie_i_nowości.docx",
+    "url": "https://www.gov.pl/attachment/c0c766a7-ec4d-4486-b436-6cfe4dda8c65"
+   },
+   {
+    "nazwa": "77 podstawa limitu apteka",
+    "plik": "77_podstawa_limitu_apteka .xlsx",
+    "url": "https://www.gov.pl/attachment/81272c9b-2810-46fe-bd10-df4436a48109"
+   },
+   {
+    "nazwa": "77 podstawy limitu - programy lekowe i chemioterapia",
+    "plik": "77_podstawy_limitu_-_programy_lekowe_i_chemioterapia .xlsx",
+    "url": "https://www.gov.pl/attachment/df3c1df5-029b-4b3e-9557-63536e2f5437"
+   },
+   {
+    "nazwa": "77 zalacznik do obwieszczenia",
+    "plik": "77_zalacznik_do_obwieszczenia .pdf",
+    "url": "https://www.gov.pl/attachment/a7384714-28a1-4781-81da-85221c5902c1"
+   },
+   {
+    "nazwa": "77 zalacznik do obwieszczenia",
+    "plik": "77_zalacznik_do_obwieszczenia .xlsx",
+    "url": "https://www.gov.pl/attachment/32317e5c-9e05-4416-8e72-5bd2fdf171d6"
+   },
+   {
+    "nazwa": "77 zmiany cen detalicznych i doplat pacjenta",
+    "plik": "77_zmiany_cen_detalicznych_i_doplat_pacjenta .xlsx",
+    "url": "https://www.gov.pl/attachment/12c109ce-da75-408f-9ac7-de7832a4ef61"
+   },
+   {
+    "nazwa": "77 zmiany cen zbytu netto nowe produkty",
+    "plik": "77_zmiany_cen_zbytu_netto_nowe_produkty .xlsx",
+    "url": "https://www.gov.pl/attachment/1708efef-9dd1-4349-acaa-3d2d114efe79"
+   },
+   {
+    "nazwa": "Chemioterapia 2025-01",
+    "plik": "Chemioterapia_2025-01.zip",
+    "url": "https://www.gov.pl/attachment/54582df8-7284-46cb-9bdd-463c0db9057e"
+   },
+   {
+    "nazwa": "Programy lekowe 2025-01",
+    "plik": "Programy_lekowe_2025-01.zip",
+    "url": "https://www.gov.pl/attachment/4cf2caac-827b-4e14-b4c2-bb973049f02d"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+  "klucz": "obwieszczenie_2025-01-01",
+  "tekst": "teksty/obwieszczenia/obwieszczenie_2025-01-01_podsumowanie.txt",
+  "gtin_plik": "obwieszczenia/obwieszczenie_2025-01-01.v2.json"
+ },
+ {
+  "rodzaj": "obwieszczenie",
+  "tytul": "Obwieszczenie Ministra Zdrowia z dnia 18 września 2024 r. w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych na 1 października 2024 r.",
+  "url": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-18-wrzesnia-2024-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-pazdziernika-2024-r",
+  "wejscie": "2024-10-01",
+  "publikacja": "2024-09-18",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "76 obwieszczenie podsumowanie i nowości",
+    "plik": "76_obwieszczenie_podsumowanie_i_nowości.docx",
+    "url": "https://www.gov.pl/attachment/01716179-db35-447c-8849-837795b5f9cf"
+   },
+   {
+    "nazwa": "76 Podstawa limitu apteka",
+    "plik": "76_Podstawa_limitu_apteka.xlsx",
+    "url": "https://www.gov.pl/attachment/09d8456c-ae43-4865-b39f-9483716de143"
+   },
+   {
+    "nazwa": "76 Podstawy limitu - programy lekowe i chemioterapia",
+    "plik": "76_Podstawy_limitu_-_programy_lekowe_i_chemioterapia.xlsx",
+    "url": "https://www.gov.pl/attachment/fb7d72d1-373c-469d-ac25-76181296a4c8"
+   },
+   {
+    "nazwa": "76 Zalacznik do obwieszczenia",
+    "plik": "76_Zalacznik_do_obwieszczenia .pdf",
+    "url": "https://www.gov.pl/attachment/8f13a444-4c66-4e1d-8c42-cea331229bc8"
+   },
+   {
+    "nazwa": "76 Zalacznik do obwieszczenia",
+    "plik": "76_Zalacznik_do_obwieszczenia.xlsx",
+    "url": "https://www.gov.pl/attachment/418b9dfb-e466-4cc0-b892-31efd3595fab"
+   },
+   {
+    "nazwa": "76 Zmiany cen detalicznych i doplat pacjenta",
+    "plik": "76_Zmiany_cen_detalicznych_i_doplat_pacjenta.xlsx",
+    "url": "https://www.gov.pl/attachment/4d6f3c65-a5ab-4b8a-bfd6-012ca2ed5da8"
+   },
+   {
+    "nazwa": "76 Zmiany cen zbytu netto nowe produkty",
+    "plik": "76_Zmiany_cen_zbytu_netto_nowe_produkty .xlsx",
+    "url": "https://www.gov.pl/attachment/3d1865ec-9fe4-41b0-b8e8-ca1b6819462a"
+   },
+   {
+    "nazwa": "Chemioterapia 10-2024",
+    "plik": "Chemioterapia_10-2024.zip",
+    "url": "https://www.gov.pl/attachment/9bc476cc-5161-4674-82c3-fa14f2db0619"
+   },
+   {
+    "nazwa": "Programy lekowe 10-2024",
+    "plik": "Programy_lekowe_10-2024.zip",
+    "url": "https://www.gov.pl/attachment/bbe74e4e-4fd0-44fc-9d37-c762a8ea496a"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+  "klucz": "obwieszczenie_2024-10-01",
+  "tekst": "teksty/obwieszczenia/obwieszczenie_2024-10-01_podsumowanie.txt",
+  "gtin_plik": "obwieszczenia/obwieszczenie_2024-10-01.v2.json"
+ },
+ {
+  "rodzaj": "obwieszczenie",
+  "tytul": "Obwieszczenie Ministra Zdrowia z dnia 17 czerwca 2024 r. w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych na 1 lipca 2024 r.",
+  "url": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-17-czerwca-2024-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-lipca-2024-r",
+  "wejscie": "2024-07-01",
+  "publikacja": "2024-06-17",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "75 Obwieszczenie podsumowanie i nowości",
+    "plik": "75_Obwieszczenie_podsumowanie_i_nowości.docx",
+    "url": "https://www.gov.pl/attachment/c1b09685-3f26-4641-98af-ea0c169af21e"
+   },
+   {
+    "nazwa": "75 Podstawa limitu apteka",
+    "plik": "75_Podstawa_limitu_apteka.xlsx",
+    "url": "https://www.gov.pl/attachment/3ec851c5-83cf-4f8a-873a-1e7de84c625f"
+   },
+   {
+    "nazwa": "75 Podstawy limitu - programy lekowe i chemioterapia",
+    "plik": "75_Podstawy_limitu_-_programy_lekowe_i_chemioterapia.xlsx",
+    "url": "https://www.gov.pl/attachment/af395393-605b-4805-b2ba-d8537c3eaca4"
+   },
+   {
+    "nazwa": "75 zalacznik do obwieszczenia",
+    "plik": "75_zalacznik_do_obwieszczenia.pdf",
+    "url": "https://www.gov.pl/attachment/c43942fe-4308-4af4-864e-e87d5b48a77b"
+   },
+   {
+    "nazwa": "75 zalacznik do obwieszczenia",
+    "plik": "75_zalacznik_do_obwieszczenia.xlsx",
+    "url": "https://www.gov.pl/attachment/042c747e-34e8-4cc0-b20b-4f0d0465f38c"
+   },
+   {
+    "nazwa": "75 Zmiany cen detalicznych i doplat pacjenta",
+    "plik": "75_Zmiany_cen_detalicznych_i_doplat_pacjenta.xlsx",
+    "url": "https://www.gov.pl/attachment/dd29c94c-a536-4b71-a2ee-c50d82a795c7"
+   },
+   {
+    "nazwa": "75 Zmiany cen zbytu netto nowe produkty",
+    "plik": "75_Zmiany_cen_zbytu_netto_nowe_produkty.xlsx",
+    "url": "https://www.gov.pl/attachment/b638cd64-5de5-4cf5-9f4d-6ae79e357b6e"
+   },
+   {
+    "nazwa": "Chemioterapia 2024-07",
+    "plik": "Chemioterapia_2024-07.zip",
+    "url": "https://www.gov.pl/attachment/cb5c7d7c-b77f-47af-8a0b-47b7818f6a8d"
+   },
+   {
+    "nazwa": "Programy lekowe 2024-07",
+    "plik": "Programy_lekowe_2024-07.zip",
+    "url": "https://www.gov.pl/attachment/1cc15303-0f5d-4ea3-8372-6a1b5c25d27c"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+  "klucz": "obwieszczenie_2024-07-01",
+  "tekst": "teksty/obwieszczenia/obwieszczenie_2024-07-01_podsumowanie.txt",
+  "gtin_plik": "obwieszczenia/obwieszczenie_2024-07-01.v2.json"
+ },
+ {
+  "rodzaj": "obwieszczenie",
+  "tytul": "Obwieszczenie Ministra Zdrowia z dnia 18 marca 2024 r. w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych na 1 kwietnia 2024 r.",
+  "url": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-18-marca-2024-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych",
+  "wejscie": "2024-04-01",
+  "publikacja": "2024-03-18",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "74​_Obwieszczenie​_-​_podsumowanie​_i​_nowości",
+    "plik": "74_Obwieszczenie_-_podsumowanie_i_nowości.docx",
+    "url": "https://www.gov.pl/attachment/81ea6a34-c0bc-4e3f-a5a0-6d606c25da4a"
+   },
+   {
+    "nazwa": "74 Podstawa limitu apteka",
+    "plik": "74_Podstawa_limitu_apteka.xlsx",
+    "url": "https://www.gov.pl/attachment/fc674a49-22ac-46ce-9367-d530c364c1e9"
+   },
+   {
+    "nazwa": "74 Podstawy limitu programy lekowe i chemioterapia",
+    "plik": "74_Podstawy_limitu_programy_lekowe_i_chemioterapia.xlsx",
+    "url": "https://www.gov.pl/attachment/4a8886d8-62af-4a26-83d2-24026d9afcf2"
+   },
+   {
+    "nazwa": "74 Zalacznik do obwieszczenia",
+    "plik": "74_Zalacznik_do_obwieszczenia.pdf",
+    "url": "https://www.gov.pl/attachment/4e3ffc56-5f22-4f08-ba6e-95a655843239"
+   },
+   {
+    "nazwa": "74 Zalacznik do obwieszczenia",
+    "plik": "74_Zalacznik_do_obwieszczenia.xlsx",
+    "url": "https://www.gov.pl/attachment/ca241dc1-fc91-4a6a-a48c-dc96ac288061"
+   },
+   {
+    "nazwa": "74 Zmiany cen detalicznych i doplat pacjenta",
+    "plik": "74_Zmiany_cen_detalicznych_i_doplat_pacjenta .xlsx",
+    "url": "https://www.gov.pl/attachment/61fa97f3-4b61-4713-bfca-39333e1a8afa"
+   },
+   {
+    "nazwa": "74 Zmiany cen zbytu netto nowe produkty",
+    "plik": "74_Zmiany_cen_zbytu_netto_nowe_produkty .xlsx",
+    "url": "https://www.gov.pl/attachment/f36e5226-4df7-43d3-8a26-70571dfb3cf1"
+   },
+   {
+    "nazwa": "Chemioterapia 2024-04",
+    "plik": "Chemioterapia_2024-04.zip",
+    "url": "https://www.gov.pl/attachment/cd3b6bd5-5006-4919-aa1c-cd1e3e49b472"
+   },
+   {
+    "nazwa": "Programy lekowe 2024-04",
+    "plik": "Programy_lekowe_2024-04.zip",
+    "url": "https://www.gov.pl/attachment/93c3f834-cf95-424f-8ab5-434ffcc0771a"
+   },
+   {
+    "nazwa": "Wykaz polskich leków kwiecień 2024",
+    "plik": "Wykaz_polskich_leków_kwiecień_2024 .xlsx",
+    "url": "https://www.gov.pl/attachment/89cd751a-7460-47b1-99e7-f0c3241d078b"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+  "klucz": "obwieszczenie_2024-04-01",
+  "tekst": "teksty/obwieszczenia/obwieszczenie_2024-04-01_podsumowanie.txt",
+  "gtin_plik": "obwieszczenia/obwieszczenie_2024-04-01.v2.json"
+ },
+ {
+  "rodzaj": "obwieszczenie",
+  "tytul": "Obwieszczenie Ministra Zdrowia z dnia 11 grudnia 2023 r. w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych na 1 stycznia 2024 r.",
+  "url": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-11-grudnia-2023-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych",
+  "wejscie": "2024-01-01",
+  "publikacja": "2023-12-11",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "73​_Obwieszczenie - podsumowanie i nowości",
+    "plik": "73_Obwieszczenie_-_podsumowanie_i_nowości.docx",
+    "url": "https://www.gov.pl/attachment/b5838650-9cee-47ef-a779-047574ce1ed2"
+   },
+   {
+    "nazwa": "73 podstawa limitu - apteka",
+    "plik": "73_podstawa_limitu_-_apteka.xlsx",
+    "url": "https://www.gov.pl/attachment/09d0b48d-365e-4037-b0a2-543c9d9816f2"
+   },
+   {
+    "nazwa": "73 Podstawy limitu - programy lekowe i chemioterapia",
+    "plik": "73_Podstawy_limitu_-_programy_lekowe_i_chemioterapia .xlsx",
+    "url": "https://www.gov.pl/attachment/0d09531d-8798-4a41-a638-2235c2c11b85"
+   },
+   {
+    "nazwa": "73 Załącznik do obwieszczenia",
+    "plik": "73_Załącznik_do_obwieszczenia.pdf",
+    "url": "https://www.gov.pl/attachment/ffc152c6-70f6-40f5-9461-ffa242a64a0b"
+   },
+   {
+    "nazwa": "73 Załącznik do obwieszczenia",
+    "plik": "73_Załącznik_do_obwieszczenia.xlsx",
+    "url": "https://www.gov.pl/attachment/9c27b903-5c0b-4164-9d2b-dbb0f5dc7bbd"
+   },
+   {
+    "nazwa": "73 Zmiany cen detalicznych i doplat pacjenta",
+    "plik": "73_Zmiany_cen_detalicznych_i_doplat_pacjenta .xlsx",
+    "url": "https://www.gov.pl/attachment/cfa9e7de-aba3-408a-b8bf-00de0e7a9383"
+   },
+   {
+    "nazwa": "73 Zmiany cen zbytu netto, nowe produkty",
+    "plik": "73_Zmiany_cen_zbytu_netto,_nowe_produkty .xlsx",
+    "url": "https://www.gov.pl/attachment/aa10838d-188b-4433-8e91-b6e03ec37817"
+   },
+   {
+    "nazwa": "Chemioterapia 2024-01",
+    "plik": "Chemioterapia_2024-01.zip",
+    "url": "https://www.gov.pl/attachment/67437eb7-fa18-46e1-ac4e-bb1759513101"
+   },
+   {
+    "nazwa": "Programy lekowe 2024-01",
+    "plik": "Programy_lekowe_2024-01.zip",
+    "url": "https://www.gov.pl/attachment/101d4266-3a37-4965-a593-df1871617014"
+   },
+   {
+    "nazwa": "Podsumowanie​_refundacji​_w​_2023",
+    "plik": "Podsumowanie_refundacji_w_2023.docx",
+    "url": "https://www.gov.pl/attachment/3b758157-11f4-46e7-8de0-0899cea09155"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+  "klucz": "obwieszczenie_2024-01-01",
+  "tekst": "teksty/obwieszczenia/obwieszczenie_2024-01-01_podsumowanie.txt",
+  "gtin_plik": "obwieszczenia/obwieszczenie_2024-01-01.v2.json"
+ },
+ {
+  "rodzaj": "obwieszczenie",
+  "tytul": "Obwieszczenie Ministra Zdrowia z dnia 20 października 2023 r. w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych na 1 listopada 2023 r.",
+  "url": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-20-pazdziernika-2023-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-listopada-2023-r",
+  "wejscie": "2023-11-01",
+  "publikacja": "2023-10-20",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "72 Obwieszczenie - podsumowanie i nowości",
+    "plik": "72_Obwieszczenie_-_podsumowanie_i_nowości.docx",
+    "url": "https://www.gov.pl/attachment/077c7530-46a0-40cf-900f-76878cf32b17"
+   },
+   {
+    "nazwa": "72 Podstawy limitu - apteka",
+    "plik": "72_Podstawy_limitu_-_apteka.xlsx",
+    "url": "https://www.gov.pl/attachment/01833ea6-a410-4879-b68a-5ee87b5d6030"
+   },
+   {
+    "nazwa": "72 Podstawy limitu - programy lekowe i chemioterapia",
+    "plik": "72_Podstawy_limitu_-_programy_lekowe_i_chemioterapia.xlsx",
+    "url": "https://www.gov.pl/attachment/b3c5517a-e4a8-44d5-98c5-8274d83a2442"
+   },
+   {
+    "nazwa": "72 Załącznik do obwieszczenia",
+    "plik": "72_Załącznik_do_obwieszczenia.pdf",
+    "url": "https://www.gov.pl/attachment/c4b9e37f-6ebf-42df-a3de-2fd49d3dad93"
+   },
+   {
+    "nazwa": "72 Załącznik do obwieszczenia",
+    "plik": "72_Załącznik_do_obwieszczenia.xlsx",
+    "url": "https://www.gov.pl/attachment/1e8d929c-f7d7-4d0a-9f89-8c3019e81521"
+   },
+   {
+    "nazwa": "72 Zmiany cen detalicznych i dopłat pacjenta",
+    "plik": "72_Zmiany_cen_detalicznych_i_dopłat_pacjenta.xlsx",
+    "url": "https://www.gov.pl/attachment/fc663e6b-3f65-446d-94c8-38baaf423496"
+   },
+   {
+    "nazwa": "72 Zmiany urzędowych cen zbytu, nowe produkty",
+    "plik": "72_Zmiany_urzędowych_cen_zbytu,_nowe_produkty.xlsx",
+    "url": "https://www.gov.pl/attachment/2e0eb882-0a05-4749-8614-f11f45e2c251"
+   },
+   {
+    "nazwa": "Chemioterapia 2023-11",
+    "plik": "Chemioterapia_2023-11.zip",
+    "url": "https://www.gov.pl/attachment/0d0acd56-a29a-45ce-80b7-b877fc1e0912"
+   },
+   {
+    "nazwa": "Programy lekowe 2023-11",
+    "plik": "Programy_lekowe_2023-11.zip",
+    "url": "https://www.gov.pl/attachment/00c3fcaf-6d71-4122-936f-d4f27f1e7e62"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+  "klucz": "obwieszczenie_2023-11-01",
+  "tekst": "teksty/obwieszczenia/obwieszczenie_2023-11-01_podsumowanie.txt",
+  "gtin_plik": "obwieszczenia/obwieszczenie_2023-11-01.v2.json"
+ },
+ {
+  "rodzaj": "obwieszczenie",
+  "tytul": "Obwieszczenie Ministra Zdrowia z dnia 30 sierpnia 2023 r. w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych na 1 września 2023 r.",
+  "url": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-30-sierpnia-2023-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-wrzesnia-2023-r",
+  "wejscie": "2023-09-01",
+  "publikacja": "2023-08-30",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "71N Obwieszczenie - podsumowanie i nowości",
+    "plik": "71N_Obwieszczenie_-_podsumowanie_i_nowości.docx",
+    "url": "https://www.gov.pl/attachment/b9e64e89-66e2-4a75-bffd-9650259f0821"
+   },
+   {
+    "nazwa": "Wykaz substancji czynnych 65+ 18-",
+    "plik": "Wykaz_leków_65+_18-.xlsx",
+    "url": "https://www.gov.pl/attachment/994eda9d-5f5d-494b-90ec-1804af118acc"
+   },
+   {
+    "nazwa": "71N Podstawy limitu - apteka",
+    "plik": "71N_Podstawy_limitu_-_apteka.xlsx",
+    "url": "https://www.gov.pl/attachment/be78fe60-f313-4907-890f-cc413c82d050"
+   },
+   {
+    "nazwa": "71N Podstawy limitu - programy lekowe i chemioterapia",
+    "plik": "71N_Podstawy_limitu_-_programy_lekowe_i_chemioterapia.xlsx",
+    "url": "https://www.gov.pl/attachment/2b783fd8-5d94-4b15-a5c8-bbc3312ee7a8"
+   },
+   {
+    "nazwa": "71N Załącznik do obwieszczenia",
+    "plik": "71N_Załącznik_do_obwieszczenia.pdf",
+    "url": "https://www.gov.pl/attachment/36421e68-9621-4fb0-806c-ae889adf8276"
+   },
+   {
+    "nazwa": "71N Załącznik do obwieszczenia",
+    "plik": "71N_Załącznik_do_obwieszczenia.xlsx",
+    "url": "https://www.gov.pl/attachment/e8e57f12-c2dd-4242-afdd-8707465f362c"
+   },
+   {
+    "nazwa": "71N Zmiany cen detalicznych i dopłat pacjenta",
+    "plik": "71N_Zmiany_cen_detalicznych_i_dopłat_pacjenta.xlsx",
+    "url": "https://www.gov.pl/attachment/22f496d9-a680-4031-9770-56240f603bae"
+   },
+   {
+    "nazwa": "71N Zmiany urzędowych cen zbytu, nowe produkty",
+    "plik": "71N_Zmiany_urzędowych_cen_zbytu,_nowe_produkty.xlsx",
+    "url": "https://www.gov.pl/attachment/f232fac5-bf78-4fe9-88c4-98223c8fa3ca"
+   },
+   {
+    "nazwa": "Chemioterapia 2023-09",
+    "plik": "Chemioterapia_2023-09 .zip",
+    "url": "https://www.gov.pl/attachment/4b386cdd-ba83-457f-85e9-3066832572eb"
+   },
+   {
+    "nazwa": "Programy lekowe 2023-09",
+    "plik": "Programy_lekowe_2023-09 .zip",
+    "url": "https://www.gov.pl/attachment/6268d1ee-f11f-4a4a-9d7c-d963096e5540"
+   },
+   {
+    "nazwa": "Komunikat Ministra Zdrowia ws. leków 65+ i 18-",
+    "plik": "Komunikat_Ministra_Zdrowia_ws_leków_18-_i_65+.pdf",
+    "url": "https://www.gov.pl/attachment/2ee4b7d8-f28f-4c3e-9b0c-b3bbf3f5fcf1"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+  "klucz": "obwieszczenie_2023-09-01",
+  "tekst": "teksty/obwieszczenia/obwieszczenie_2023-09-01_podsumowanie.txt",
+  "gtin_plik": "obwieszczenia/obwieszczenie_2023-09-01.v2.json"
+ },
+ {
+  "rodzaj": "obwieszczenie",
+  "tytul": "Obwieszczenie Ministra Zdrowia z dnia 24 sierpnia 2023 r. w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych na 1 września 2023 r.",
+  "url": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-24-sierpnia-2023-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-wrzesnia-2023-r",
+  "wejscie": "2023-09-01",
+  "publikacja": "2023-08-24",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "71 Obwieszczenie - podsumowanie i nowości",
+    "plik": "71_Obwieszczenie_-_podsumowanie_i_nowości.docx",
+    "url": "https://www.gov.pl/attachment/3576f6eb-90f7-457d-9a4e-6ae70cd68918"
+   },
+   {
+    "nazwa": "71 Podstawy limitu - apteka",
+    "plik": "71_Podstawy_limitu_-_apteka.xlsx",
+    "url": "https://www.gov.pl/attachment/cd7b583a-b494-4224-8688-5f4cef959a8e"
+   },
+   {
+    "nazwa": "71 Podstawy limitu - programy lekowe i chemioterapia",
+    "plik": "71_Podstawy_limitu_-_programy_lekowe_i_chemioterapia.xlsx",
+    "url": "https://www.gov.pl/attachment/338a6b4a-3c7b-45fe-9548-743cd41ca5b1"
+   },
+   {
+    "nazwa": "71 Załącznik do obwieszczenia",
+    "plik": "71_Załącznik_do_obwieszczenia.pdf",
+    "url": "https://www.gov.pl/attachment/52484c5d-2896-4eb8-8044-65433a6a17cf"
+   },
+   {
+    "nazwa": "71 Załącznik do obwieszczenia",
+    "plik": "71_Załącznik_do_obwieszczenia.xlsx",
+    "url": "https://www.gov.pl/attachment/fd048740-1684-4563-9b5b-217b54513751"
+   },
+   {
+    "nazwa": "71 Zmiany cen detalicznych i dopłat pacjenta",
+    "plik": "71_Zmiany_cen_detalicznych_i_dopłat_pacjenta.xlsx",
+    "url": "https://www.gov.pl/attachment/db595c19-7597-4890-b072-61a1ab916184"
+   },
+   {
+    "nazwa": "71 Zmiany urzędowych cen zbytu, nowe produkty",
+    "plik": "71_Zmiany_urzędowych_cen_zbytu,_nowe_produkty.xlsx",
+    "url": "https://www.gov.pl/attachment/3eb81dfc-15cf-428e-8232-71a5a913d929"
+   },
+   {
+    "nazwa": "Chemioterapia 2023-09",
+    "plik": "Chemioterapia_2023-09.zip",
+    "url": "https://www.gov.pl/attachment/7d91f50d-ddd3-49f8-8283-913dd42cdd23"
+   },
+   {
+    "nazwa": "Programy lekowe 2023-09",
+    "plik": "Programy_lekowe_2023-09.zip",
+    "url": "https://www.gov.pl/attachment/468ca0b2-9070-4239-9d4b-79730693a9b2"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+  "klucz": "obwieszczenie_2023-09-01_2023-08-24",
+  "tekst": "teksty/obwieszczenia/obwieszczenie_2023-09-01_2023-08-24_podsumowanie.txt",
+  "gtin_plik": "obwieszczenia/obwieszczenie_2023-09-01_2023-08-24.v2.json"
+ },
+ {
+  "rodzaj": "obwieszczenie",
+  "tytul": "Obwieszczenie Ministra Zdrowia z dnia 20 czerwca 2023 r. w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych na 1 lipca 2023 r.",
+  "url": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-20-czerwca-2023-r-w-sprawie-wykazu-lekow-refundowanych-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-lipca-2023-r",
+  "wejscie": "2023-07-01",
+  "publikacja": "2023-06-20",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "70 Obwieszczenie - podsumowanie i nowości",
+    "plik": "70_Obwieszczenie_-_podsumowanie_i_nowości.docx",
+    "url": "https://www.gov.pl/attachment/e2f54c1b-f501-4907-ab24-0ba65aa96ac5"
+   },
+   {
+    "nazwa": "70 Podstawy limitu - apteka",
+    "plik": "70_Podstawy_limitu_-_apteka.xlsx",
+    "url": "https://www.gov.pl/attachment/c0ae2026-7462-4c5e-9952-92d93ada1f97"
+   },
+   {
+    "nazwa": "70 Podstawy limitu - programy lekowe i chemioterapia",
+    "plik": "70_Podstawy_limitu_-_programy_lekowe_i_chemioterapia.xlsx",
+    "url": "https://www.gov.pl/attachment/b1537c9f-1402-4d1b-ba73-fb6b134eda6e"
+   },
+   {
+    "nazwa": "70 Załącznik do obwieszczenia",
+    "plik": "70_Załącznik_do_obwieszczenia.pdf",
+    "url": "https://www.gov.pl/attachment/60dd0718-ab95-45a5-a264-5e605285f6fe"
+   },
+   {
+    "nazwa": "70 Załącznik do obwieszczenia",
+    "plik": "70_Załącznik_do_obwieszczenia.xlsx",
+    "url": "https://www.gov.pl/attachment/1403a95e-8813-43ea-a2b2-d85ba7784caf"
+   },
+   {
+    "nazwa": "70 Zmiany cen detalicznych i dopłat pacjenta",
+    "plik": "70_Zmiany_cen_detalicznych_i_dopłat_pacjenta.xlsx",
+    "url": "https://www.gov.pl/attachment/50ff0801-673d-4a31-aee5-0d330fee70de"
+   },
+   {
+    "nazwa": "70 Zmiany urzędowych cen zbytu, nowe produkty",
+    "plik": "70_Zmiany_urzędowych_cen_zbytu,_nowe_produkty.xlsx",
+    "url": "https://www.gov.pl/attachment/650e101c-084b-4cee-9465-5b4292fc0279"
+   },
+   {
+    "nazwa": "Chemioterapia 2023-07",
+    "plik": "Chemioterapia_2023-07.zip",
+    "url": "https://www.gov.pl/attachment/78fdf637-677a-4761-ba00-9b3f85ca9906"
+   },
+   {
+    "nazwa": "Programy lekowe 2023-07",
+    "plik": "Programy_lekowe_2023-07.zip",
+    "url": "https://www.gov.pl/attachment/2b57cee9-2789-4ba9-ba69-8fb065c1ca65"
+   },
+   {
+    "nazwa": "Podsumowanie refundacji w I półroczu 2023",
+    "plik": "Podsumowanie_refundacji_w_I_półroczu_2023.docx",
+    "url": "https://www.gov.pl/attachment/09fd2cde-6b4e-4ffc-8829-ba8d81be475e"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+  "klucz": "obwieszczenie_2023-07-01",
+  "tekst": "teksty/obwieszczenia/obwieszczenie_2023-07-01_podsumowanie.txt",
+  "gtin_plik": "obwieszczenia/obwieszczenie_2023-07-01.v2.json"
+ },
+ {
+  "rodzaj": "obwieszczenie",
+  "tytul": "Obwieszczenie Ministra Zdrowia z dnia 20 kwietnia 2023 r. w sprawie wykazu leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych na 1 maja 2023 r.",
+  "url": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-20-kwietnia-2023-r-w-sprawie-wykazu-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-maja-2023-r",
+  "wejscie": "2023-05-01",
+  "publikacja": "2023-04-20",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "69 Obwieszczenie - podsumowanie i nowości",
+    "plik": "69_Obwieszczenie_-_podsumowanie_i_nowości.docx",
+    "url": "https://www.gov.pl/attachment/09448fc4-78cb-43c6-ae52-5cdd75a4583a"
+   },
+   {
+    "nazwa": "69 Podstawy limitu - apteka",
+    "plik": "69_Podstawy_limitu_-_apteka.xlsx",
+    "url": "https://www.gov.pl/attachment/a193365a-5030-41be-8b86-e477eb4d3239"
+   },
+   {
+    "nazwa": "69 Podstawy limitu - programy lekowe i chemioterapia",
+    "plik": "69_Podstawy_limitu_-_programy_lekowe_i_chemioterapia.xlsx",
+    "url": "https://www.gov.pl/attachment/dc2c69e7-70df-4042-b27f-8c9aca14c33d"
+   },
+   {
+    "nazwa": "69 Załącznik do obwieszczenia",
+    "plik": "69_Załącznik_do_obwieszczenia.pdf",
+    "url": "https://www.gov.pl/attachment/e7dc700d-385f-4235-a5a9-8a84c2eb42d7"
+   },
+   {
+    "nazwa": "69 Załącznik do obwieszczenia",
+    "plik": "69_Załącznik_do_obwieszczenia.xlsx",
+    "url": "https://www.gov.pl/attachment/0617217c-5932-4cbe-9243-0df331575ff9"
+   },
+   {
+    "nazwa": "69 Zmiany cen detalicznych i dopłat pacjenta",
+    "plik": "69_Zmiany_cen_detalicznych_i_dopłat_pacjenta.xlsx",
+    "url": "https://www.gov.pl/attachment/101d0acd-ed63-4abd-94a7-a9b31207ea2d"
+   },
+   {
+    "nazwa": "69 Zmiany urzędowych cen zbytu, nowe produkty",
+    "plik": "69_Zmiany_urzędowych_cen_zbytu,_nowe_produkty.xlsx",
+    "url": "https://www.gov.pl/attachment/4da77860-b40c-4764-a284-4b530d9c0484"
+   },
+   {
+    "nazwa": "Chemioterapia 2023-05",
+    "plik": "Chemioterapia_2023-05.zip",
+    "url": "https://www.gov.pl/attachment/780e9218-3a82-4a2e-8570-c135c3ac5d95"
+   },
+   {
+    "nazwa": "Programy lekowe 2023-05",
+    "plik": "Programy_lekowe_2023-05.zip",
+    "url": "https://www.gov.pl/attachment/b704a21f-ed31-4bcf-b630-90027e2b8036"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+  "klucz": "obwieszczenie_2023-05-01",
+  "tekst": "teksty/obwieszczenia/obwieszczenie_2023-05-01_podsumowanie.txt",
+  "gtin_plik": "obwieszczenia/obwieszczenie_2023-05-01.v2.json"
+ },
+ {
+  "rodzaj": "obwieszczenie",
+  "tytul": "Obwieszczenie Ministra Zdrowia z dnia 20 lutego 2023 r. w sprawie wykazu leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych na 1 marca 2023 r.",
+  "url": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-20-lutego-2023-r-w-sprawie-wykazu-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-na-1-marca-2023-r",
+  "wejscie": "2023-03-01",
+  "publikacja": "2023-02-20",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "68​_Obwieszczenie​_-​_podsumowanie​_i​_nowości",
+    "plik": "68_Obwieszczenie_-_podsumowanie_i_nowości .docx",
+    "url": "https://www.gov.pl/attachment/0ff33a9c-0831-4adf-b8e7-c39f12af6af9"
+   },
+   {
+    "nazwa": "68 Podstawy limitu - apteka",
+    "plik": "68_Podstawy_limitu_-_apteka.xlsx",
+    "url": "https://www.gov.pl/attachment/8db5e3cc-6a6f-4b97-837b-eb2ffeb34453"
+   },
+   {
+    "nazwa": "68 Podstawy limitu - programy lekowe i chemioterapia",
+    "plik": "68_Podstawy_limitu_-_programy_lekowe_i_chemioterapia.xlsx",
+    "url": "https://www.gov.pl/attachment/bdeb4c51-f28b-4eb0-80b0-cf99bbf4b206"
+   },
+   {
+    "nazwa": "68 Załącznik do obwieszczenia",
+    "plik": "68_Załącznik_do_obwieszczenia.pdf",
+    "url": "https://www.gov.pl/attachment/2c9407ca-bc87-46bb-975f-27ab06247fc0"
+   },
+   {
+    "nazwa": "68 Załącznik do obwieszczenia",
+    "plik": "68_Załącznik_do_obwieszczenia.xlsx",
+    "url": "https://www.gov.pl/attachment/7dcf3295-abf7-4f7f-a967-cfed30e484f3"
+   },
+   {
+    "nazwa": "68 Zmiany cen detalicznych i dopłat pacjenta",
+    "plik": "68_Zmiany_cen_detalicznych_i_dopłat_pacjenta.xlsx",
+    "url": "https://www.gov.pl/attachment/8f4f26cb-10dd-48fc-a3cc-c8d89a7f2395"
+   },
+   {
+    "nazwa": "68 Zmiany urzędowych cen zbytu, nowe produkty",
+    "plik": "68_Zmiany_urzędowych_cen_zbytu,_nowe_produkty.xlsx",
+    "url": "https://www.gov.pl/attachment/b3317dee-edde-427a-a58b-c4fa153787a7"
+   },
+   {
+    "nazwa": "Chemioterapia 2023-03",
+    "plik": "Chemioterapia_2023-03.zip",
+    "url": "https://www.gov.pl/attachment/bd2336f5-71f8-45ab-aeaf-7530822fb945"
+   },
+   {
+    "nazwa": "Programy lekowe 2023-03",
+    "plik": "Programy_lekowe_2023-03.zip",
+    "url": "https://www.gov.pl/attachment/a5295492-5458-45d7-826e-f202ac2924eb"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+  "klucz": "obwieszczenie_2023-03-01",
+  "tekst": "teksty/obwieszczenia/obwieszczenie_2023-03-01_podsumowanie.txt",
+  "gtin_plik": "obwieszczenia/obwieszczenie_2023-03-01.v2.json"
+ },
+ {
+  "rodzaj": "obwieszczenie",
+  "tytul": "Obwieszczenie Ministra Zdrowia z dnia 21 grudnia 2022 r. w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych na 1 stycznia 2023 r.",
+  "url": "https://www.gov.pl/web/zdrowie/obwieszczenie-minister-zdrowia-z-dnia-21-grudnia-2022-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-stycznia-2022-r",
+  "wejscie": "2023-01-01",
+  "publikacja": "2022-12-21",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "67 Obwieszczenie - podsumowanie i nowości",
+    "plik": "67_Obwieszczenie_-_podsumowanie_i_nowości.docx",
+    "url": "https://www.gov.pl/attachment/420adc35-6fb1-4060-8c7a-f215886f7a23"
+   },
+   {
+    "nazwa": "67 Podstawy limitu - apteka",
+    "plik": "67_Podstawy_limitu_-_apteka.xlsx",
+    "url": "https://www.gov.pl/attachment/19b9ea2a-3c5c-4fce-81a1-ddff3030b6ef"
+   },
+   {
+    "nazwa": "67 Podstawy limitu - programy lekowe i chemioterapia",
+    "plik": "67_Podstawy_limitu_-_programy_lekowe_i_chemioterapia .xlsx",
+    "url": "https://www.gov.pl/attachment/0e9f65ce-6036-4362-bb66-18377b75ca7c"
+   },
+   {
+    "nazwa": "67 Załącznik do obwieszczenia",
+    "plik": "67_Załącznik_do_obwieszczenia.pdf",
+    "url": "https://www.gov.pl/attachment/38fdd5d5-13fd-4822-bd7e-6ebfe9ddb45f"
+   },
+   {
+    "nazwa": "67 Załącznik do obwieszczenia",
+    "plik": "67_Załącznik_do_obwieszczenia.xlsx",
+    "url": "https://www.gov.pl/attachment/39ef2f0a-5467-45da-ad2a-32ec2c560ea1"
+   },
+   {
+    "nazwa": "67 Zmiany cen detalicznych i dopłat pacjenta",
+    "plik": "67_Zmiany_cen_detalicznych_i_dopłat_pacjenta.xlsx",
+    "url": "https://www.gov.pl/attachment/81f52d65-f998-43ca-bfac-2960120960c6"
+   },
+   {
+    "nazwa": "67 Zmiany urzędowych cen zbytu, nowe produkty",
+    "plik": "67_Zmiany_urzędowych_cen_zbytu,_nowe_produkty.xlsx",
+    "url": "https://www.gov.pl/attachment/a0555c8b-3448-4970-bacc-590c8a7093c5"
+   },
+   {
+    "nazwa": "Chemioterapia 2023-01",
+    "plik": "Chemioterapia_2023-01.zip",
+    "url": "https://www.gov.pl/attachment/b61c020b-1606-411a-80f9-39ee3909c766"
+   },
+   {
+    "nazwa": "Programy lekowe 2023-01",
+    "plik": "Programy_lekowe_2023-01.zip",
+    "url": "https://www.gov.pl/attachment/80a0f0f5-e327-46f8-9d61-59aecca87b11"
+   },
+   {
+    "nazwa": "Podsumowanie refundacji w 2022",
+    "plik": "Podsumowanie_refundacji_w_2022 .docx",
+    "url": "https://www.gov.pl/attachment/e9584774-92ab-486b-86ca-7c226338eedd"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+  "klucz": "obwieszczenie_2023-01-01",
+  "tekst": "teksty/obwieszczenia/obwieszczenie_2023-01-01_podsumowanie.txt",
+  "gtin_plik": "obwieszczenia/obwieszczenie_2023-01-01.v2.json"
+ },
+ {
   "rodzaj": "projekt",
   "tytul": "Projekt obwieszczenia Ministra Zdrowia w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych, który wejdzie w życie 1 października 2026 r.",
   "url": "https://www.gov.pl/web/zdrowie/projekt-obwieszczenia-ministra-zdrowia-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-ktory-wejdzie-w-zycie-1-pazdziernika-2026-r",
@@ -778,7 +1575,458 @@
    }
   ],
   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
-  "klucz": "projekt_2025-01-01",
-  "gtin_plik": "obwieszczenia/projekt_2025-01-01.v2.json"
+  "klucz": "projekt_2025-01-01_2024-12-02",
+  "gtin_plik": "obwieszczenia/projekt_2025-01-01_2024-12-02.v2.json"
+ },
+ {
+  "rodzaj": "projekt",
+  "tytul": "Projekt obwieszczenia Ministra Zdrowia w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych, który wejdzie w życie 1 października 2024 r.",
+  "url": "https://www.gov.pl/web/zdrowie/projekt-obwieszczenia-ministra-zdrowia-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-ktory-wejdzie-w-zycie-1-pazdziernika-2024-r",
+  "wejscie": "2024-10-01",
+  "publikacja": "2024-09-13",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "Projekt obwieszczenia - październik 2024 - 76W",
+    "plik": "Projekt_obwieszczenia_-_październik_2024_-_76W.zip",
+    "url": "https://www.gov.pl/attachment/696f6e48-8278-4435-9842-495d8cb680c4"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+  "klucz": "projekt_2024-10-01",
+  "gtin_plik": null
+ },
+ {
+  "rodzaj": "projekt",
+  "tytul": "Projekt obwieszczenia Ministra Zdrowia w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych, który wejdzie w życie 1 lipca 2024 r.",
+  "url": "https://www.gov.pl/web/zdrowie/projekt-obwieszczenia-ministra-zdrowia-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-ktory-wejdzie-w-zycie-1-lipca-2024-r",
+  "wejscie": "2024-07-01",
+  "publikacja": "2024-06-14",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "75 Obwieszczenie - projekt, podsumowanie i nowości",
+    "plik": "75 Obwieszczenie - projekt, podsumowanie i nowości.docx",
+    "url": "https://www.gov.pl/attachment/8b1cf1c6-6c5d-4283-9a07-77f784888e1b"
+   },
+   {
+    "nazwa": "75 Podstawa-limitu-apteka",
+    "plik": "75 Podstawa-limitu-apteka.xlsx",
+    "url": "https://www.gov.pl/attachment/400d0ead-b085-4965-a1ce-8c0656891e96"
+   },
+   {
+    "nazwa": "75 Podstawy limitu - programy lekowe i chemioterapia",
+    "plik": "75 Podstawy limitu - programy lekowe i chemioterapia.xlsx",
+    "url": "https://www.gov.pl/attachment/ddecd960-b265-4ef2-8b30-2a04fb747eaf"
+   },
+   {
+    "nazwa": "75 - zalacznik do obwieszczenia",
+    "plik": "75 - Zalacznik do obwieszczenia.pdf",
+    "url": "https://www.gov.pl/attachment/a45c1941-3c19-479e-90cf-d92077338f91"
+   },
+   {
+    "nazwa": "75 Zalacznik do obwieszczenia",
+    "plik": "75 Zalacznik do obwieszczenia.xlsx",
+    "url": "https://www.gov.pl/attachment/59acf333-12fd-4689-a517-c1d7651a7edb"
+   },
+   {
+    "nazwa": "75 Zmiany cen detalicznych i doplat pacjenta",
+    "plik": "75 Zmiany cen detalicznych i doplat pacjenta.xlsx",
+    "url": "https://www.gov.pl/attachment/0c3a5b5c-9b3b-4c35-9cd3-7ccb03858b67"
+   },
+   {
+    "nazwa": "75 Zmiany cen zbytu netto nowe produkty",
+    "plik": "75 Zmiany cen zbytu netto nowe produkty.xlsx",
+    "url": "https://www.gov.pl/attachment/e9d3b12a-9c3f-490b-8083-bf37fae06660"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+  "klucz": "projekt_2024-07-01",
+  "tekst": "teksty/obwieszczenia/projekt_2024-07-01_podsumowanie.txt",
+  "gtin_plik": "obwieszczenia/projekt_2024-07-01.v2.json"
+ },
+ {
+  "rodzaj": "projekt",
+  "tytul": "Projekt obwieszczenia Ministra Zdrowia w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych, który wejdzie w życie 1 kwietnia 2024 r.",
+  "url": "https://www.gov.pl/web/zdrowie/projekt-obwieszczenia-ministra-zdrowia-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-ktory-wejdzie-w-zycie-1-kwietnia-2024-r",
+  "wejscie": "2024-04-01",
+  "publikacja": "2024-03-14",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "74 Obwieszczenie - projekt, podsumowanie i nowości",
+    "plik": "74_Obwieszczenie_-_projekt,_podsumowanie_i_nowości.docx",
+    "url": "https://www.gov.pl/attachment/35aba2c3-63ca-4814-ad56-89b8a2a1825a"
+   },
+   {
+    "nazwa": "74-podstawa-limitu-apteka",
+    "plik": "74-podstawa-limitu-apteka.xlsx",
+    "url": "https://www.gov.pl/attachment/b51d102d-f72c-4c42-b46c-7b6a562c2c84"
+   },
+   {
+    "nazwa": "74 Podstawy limitu - programy lekowe i chemioterapia",
+    "plik": "74_Podstawy_limitu_-_programy_lekowe_i_chemioterapia.xlsx",
+    "url": "https://www.gov.pl/attachment/d841eeca-d1a0-4a40-a823-8c7a674fda6a"
+   },
+   {
+    "nazwa": "74-projekt-zalacznik-do-obwieszczenia",
+    "plik": "74-projekt-zalacznik-do-obwieszczenia.pdf",
+    "url": "https://www.gov.pl/attachment/6eafb73e-1996-4931-af37-78d99a976acc"
+   },
+   {
+    "nazwa": "74-projekt-zalacznik-do-obwieszczenia",
+    "plik": "74-projekt-zalacznik-do-obwieszczenia.xlsx",
+    "url": "https://www.gov.pl/attachment/5bf1b401-1395-4807-ad41-c996d6b61315"
+   },
+   {
+    "nazwa": "74 Zmiany cen detalicznych i doplat pacjenta",
+    "plik": "74_Zmiany_cen_detalicznych_i_doplat_pacjenta.xlsx",
+    "url": "https://www.gov.pl/attachment/19c8af75-b29e-47b0-bb7d-d01529818431"
+   },
+   {
+    "nazwa": "74 Zmiany cen zbytu netto nowe produkty",
+    "plik": "74_Zmiany_cen_zbytu_netto_nowe_produkty.xlsx",
+    "url": "https://www.gov.pl/attachment/14587e4a-d4cd-4ea9-bb0b-9a72d0f27e94"
+   },
+   {
+    "nazwa": "Wykaz polskich leków kwiecień 2024",
+    "plik": "Wykaz_polskich_leków_kwiecień_2024.xlsx",
+    "url": "https://www.gov.pl/attachment/d0d8ebeb-1485-4f8a-a5e3-32e1ea6ac818"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+  "klucz": "projekt_2024-04-01",
+  "tekst": "teksty/obwieszczenia/projekt_2024-04-01_podsumowanie.txt",
+  "gtin_plik": "obwieszczenia/projekt_2024-04-01.v2.json"
+ },
+ {
+  "rodzaj": "projekt",
+  "tytul": "Projekt obwieszczenia Ministra Zdrowia w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych, który wejdzie w życie 1 stycznia 2024 r.",
+  "url": "https://www.gov.pl/web/zdrowie/projekt-obwieszczenia-ministra-zdrowia-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-ktory-wejdzie-w-zycie-1-stycznia-2024-r",
+  "wejscie": "2024-01-01",
+  "publikacja": "2023-12-08",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "73 Obwieszczenie (projekt) - podsumowanie i nowości",
+    "plik": "73_Obwieszczenie_(projekt)_-_podsumowanie_i_nowości.docx",
+    "url": "https://www.gov.pl/attachment/1010dcd6-b35c-4a87-ad98-3cb386c9e495"
+   },
+   {
+    "nazwa": "73 Podstawy limitu - apteka",
+    "plik": "73_Podstawy_limitu_-_apteka.xlsx",
+    "url": "https://www.gov.pl/attachment/76999d72-c165-47de-817a-8408ce0a59fc"
+   },
+   {
+    "nazwa": "73 Podstawy limitu - programy lekowe i chemioterapia",
+    "plik": "73_Podstawy_limitu_-_programy_lekowe_i_chemioterapia.xlsx",
+    "url": "https://www.gov.pl/attachment/0a3692ea-2e1e-405b-91ed-657cbb81e9e4"
+   },
+   {
+    "nazwa": "73 Projekt Zalacznik do obwieszczenia",
+    "plik": "73_Projekt_Zalacznik_do_obwieszczenia.pdf",
+    "url": "https://www.gov.pl/attachment/0a81697b-5361-41d0-adda-66a63609204e"
+   },
+   {
+    "nazwa": "73 Projekt Zalacznik do obwieszczenia",
+    "plik": "73_Projekt_Zalacznik_do_obwieszczenia.xlsx",
+    "url": "https://www.gov.pl/attachment/5ef9b368-4ee3-4024-9b10-dbe1e6812f1e"
+   },
+   {
+    "nazwa": "73 Zmiany cen detalicznych i doplat pacjenta",
+    "plik": "73_Zmiany_cen_detalicznych_i_doplat_pacjenta.xlsx",
+    "url": "https://www.gov.pl/attachment/004af1f9-c5c1-40d3-b9ba-c228a97cf980"
+   },
+   {
+    "nazwa": "73 Zmiany cen zbytu netto, nowe produkty",
+    "plik": "73_Zmiany_cen_zbytu_netto,_nowe_produkty.xlsx",
+    "url": "https://www.gov.pl/attachment/315d588b-98d5-46b9-9e2e-73e383efc495"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+  "klucz": "projekt_2024-01-01",
+  "tekst": "teksty/obwieszczenia/projekt_2024-01-01_podsumowanie.txt",
+  "gtin_plik": "obwieszczenia/projekt_2024-01-01.v2.json"
+ },
+ {
+  "rodzaj": "projekt",
+  "tytul": "Projekt obwieszczenia Ministra Zdrowia w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych, który wejdzie w życie 1 listopada 2023 r.",
+  "url": "https://www.gov.pl/web/zdrowie/projekt-obwieszczenia-ministra-zdrowia-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-ktory-wejdzie-w-zycie-1-listopada-2023-r",
+  "wejscie": "2023-11-01",
+  "publikacja": "2023-10-16",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "72 Obwieszczenie (projekt) - podsumowanie i nowości",
+    "plik": "72_Obwieszczenie_(projekt)_-_podsumowanie_i_nowości.docx",
+    "url": "https://www.gov.pl/attachment/9d737bf9-5e34-4440-a587-de811e36de0c"
+   },
+   {
+    "nazwa": "72-Podstawy-limitu-apteka",
+    "plik": "72-Podstawy-limitu-apteka.xlsx",
+    "url": "https://www.gov.pl/attachment/6842260c-c826-4374-81bd-056dc91b8e6c"
+   },
+   {
+    "nazwa": "72-Podstawy-limitu-programy-lekowe-i-chemioterapia",
+    "plik": "72-Podstawy-limitu-programy-lekowe-i-chemioterapia.xlsx",
+    "url": "https://www.gov.pl/attachment/ad1b92e1-96a7-4bbf-a487-3ef5076d2e52"
+   },
+   {
+    "nazwa": "72-Projekt-załącznika-do-obwieszczenia",
+    "plik": "72-Projekt-załącznika-do-obwieszczenia.pdf",
+    "url": "https://www.gov.pl/attachment/2b008235-b996-4761-a166-4173dd11f9ab"
+   },
+   {
+    "nazwa": "72-Projekt-załącznika-do-obwieszczenia",
+    "plik": "72-Projekt-załącznika-do-obwieszczenia.xlsx",
+    "url": "https://www.gov.pl/attachment/f14637ca-0f9b-45b7-9fde-80fe628fdec6"
+   },
+   {
+    "nazwa": "72-Zmiany-cen-detalicznych-i-dopłat-pacjenta",
+    "plik": "72-Zmiany-cen-detalicznych-i-dopłat-pacjenta.xlsx",
+    "url": "https://www.gov.pl/attachment/e75093f3-56d9-4bee-ad9a-a9c5cb53cc82"
+   },
+   {
+    "nazwa": "72-Zmiany-urzędowych-cen-zbytu-i-nowe-produkty",
+    "plik": "72-Zmiany-urzędowych-cen-zbytu-i-nowe-produkty.xlsx",
+    "url": "https://www.gov.pl/attachment/aa3b8fc3-539d-4f5a-ac5b-91511ea170a1"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+  "klucz": "projekt_2023-11-01",
+  "tekst": "teksty/obwieszczenia/projekt_2023-11-01_podsumowanie.txt",
+  "gtin_plik": "obwieszczenia/projekt_2023-11-01.v2.json"
+ },
+ {
+  "rodzaj": "projekt",
+  "tytul": "Projekt obwieszczenia Ministra Zdrowia w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych, który wejdzie w życie 1 września 2023 r.",
+  "url": "https://www.gov.pl/web/zdrowie/projekt-obwieszczenia-ministra-zdrowia-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-ktory-wejdzie-w-zycie-1-wrzesnia-2023-r",
+  "wejscie": "2023-09-01",
+  "publikacja": "2023-08-18",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "71 Obwieszczenie (projekt) - podsumowanie i nowości",
+    "plik": "71_Obwieszczenie_(projekt)_-_podsumowanie_i_nowości.docx",
+    "url": "https://www.gov.pl/attachment/8d6983d9-62c4-429c-9082-93c9af2705b7"
+   },
+   {
+    "nazwa": "71-Podstawy-limitu-apteka",
+    "plik": "71-Podstawy-limitu-apteka.xlsx",
+    "url": "https://www.gov.pl/attachment/a0953872-164f-4aef-afeb-aef9ebde92c7"
+   },
+   {
+    "nazwa": "71-Podstawy-limitu-programy-lekowe-i-chemioterapia",
+    "plik": "71-Podstawy-limitu-programy-lekowe-i-chemioterapia.xlsx",
+    "url": "https://www.gov.pl/attachment/8de1c974-788b-4f65-80b5-4a65a3d10b59"
+   },
+   {
+    "nazwa": "71-Projekt-załącznika-do-obwieszczenia",
+    "plik": "71-Projekt-załącznika-do-obwieszczenia.pdf",
+    "url": "https://www.gov.pl/attachment/16901fad-7bb2-418c-8f57-abb2091e72a1"
+   },
+   {
+    "nazwa": "71-Projekt-załącznika-do-obwieszczenia",
+    "plik": "71-Projekt-załącznika-do-obwieszczenia.xlsx",
+    "url": "https://www.gov.pl/attachment/a9151d6b-df55-4425-8271-4f3d427a3cf7"
+   },
+   {
+    "nazwa": "71-Zmiany-cen-detalicznych-i-dopłat-pacjenta",
+    "plik": "71-Zmiany-cen-detalicznych-i-dopłat-pacjenta.xlsx",
+    "url": "https://www.gov.pl/attachment/cc249d73-f330-4983-af63-54e4e12c98e2"
+   },
+   {
+    "nazwa": "71-Zmiany-urzędowych-cen-zbytu-i-nowe-produkty",
+    "plik": "71-Zmiany-urzędowych-cen-zbytu-i-nowe-produkty.xlsx",
+    "url": "https://www.gov.pl/attachment/b99b555b-5f3e-4af0-952c-050b8acfacd7"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+  "klucz": "projekt_2023-09-01",
+  "tekst": "teksty/obwieszczenia/projekt_2023-09-01_podsumowanie.txt",
+  "gtin_plik": "obwieszczenia/projekt_2023-09-01.v2.json"
+ },
+ {
+  "rodzaj": "projekt",
+  "tytul": "Projekt obwieszczenia Ministra Zdrowia w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych, który wejdzie w życie 1 lipca 2023 r.",
+  "url": "https://www.gov.pl/web/zdrowie/projekt-obwieszczenia-ministra-zdrowia-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-ktory-wejdzie-w-zycie-1-lipca-2023-r",
+  "wejscie": "2023-07-01",
+  "publikacja": "2023-06-16",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "70 Obwieszczenie - podsumowanie i nowości (projekt)",
+    "plik": "70_Obwieszczenie_-_podsumowanie_i_nowości_(projekt).docx",
+    "url": "https://www.gov.pl/attachment/02d05bcf-3a59-49af-b835-a59fb183f941"
+   },
+   {
+    "nazwa": "70-Podstawy-limitu-apteka",
+    "plik": "70-Podstawy-limitu-apteka.xlsx",
+    "url": "https://www.gov.pl/attachment/692e036c-4e9d-4610-b23b-17e98e36bc7e"
+   },
+   {
+    "nazwa": "70-Podstawy-limitu-programy-lekowe-i-chemioterapia",
+    "plik": "70-Podstawy-limitu-programy-lekowe-i-chemioterapia.xlsx",
+    "url": "https://www.gov.pl/attachment/ad3d9dd6-d218-4926-bdf9-56343ff56a90"
+   },
+   {
+    "nazwa": "70-Projekt-załącznika-do-obwieszczenia",
+    "plik": "70-Projekt-załącznika-do-obwieszczenia.pdf",
+    "url": "https://www.gov.pl/attachment/e6d56985-0694-4e6d-b9b1-f84c0ada2140"
+   },
+   {
+    "nazwa": "70-Projekt-załącznika-do-obwieszczenia",
+    "plik": "70-Projekt-załącznika-do-obwieszczenia.xlsx",
+    "url": "https://www.gov.pl/attachment/2b59bcfb-a626-4d20-9faa-aa4cea75000d"
+   },
+   {
+    "nazwa": "70-Zmiany-cen-detalicznych-i-dopłat-pacjenta",
+    "plik": "70-Zmiany-cen-detalicznych-i-dopłat-pacjenta.xlsx",
+    "url": "https://www.gov.pl/attachment/f2d5a8c5-1d8d-403a-8734-b341ff6b65b8"
+   },
+   {
+    "nazwa": "70-Zmiany-urzędowych-cen-zbytu-i-nowe-produkty",
+    "plik": "70-Zmiany-urzędowych-cen-zbytu-i-nowe-produkty.xlsx",
+    "url": "https://www.gov.pl/attachment/cd511445-74c7-4ba6-b690-c1cb00874d25"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+  "klucz": "projekt_2023-07-01",
+  "tekst": "teksty/obwieszczenia/projekt_2023-07-01_podsumowanie.txt",
+  "gtin_plik": "obwieszczenia/projekt_2023-07-01.v2.json"
+ },
+ {
+  "rodzaj": "projekt",
+  "tytul": "Projekt obwieszczenia Ministra Zdrowia w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych, który wejdzie w życie 1 maja 2023 r.",
+  "url": "https://www.gov.pl/web/zdrowie/projekt-obwieszczenia-ministra-zdrowia-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-ktory-wejdzie-w-zycie-1-maja-2023-r",
+  "wejscie": "2023-05-01",
+  "publikacja": "2023-04-18",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "69-Podstawy-limitu-apteka",
+    "plik": "69-Podstawy-limitu-apteka.xlsx",
+    "url": "https://www.gov.pl/attachment/5b149f7c-fdef-44e4-947a-dfac44d18b29"
+   },
+   {
+    "nazwa": "69-Podstawy-limitu-programy-lekowe-i-chemioterapia",
+    "plik": "69-Podstawy-limitu-programy-lekowe-i-chemioterapia.xlsx",
+    "url": "https://www.gov.pl/attachment/c8724669-7353-4198-ad9d-4baf88b4e2ce"
+   },
+   {
+    "nazwa": "69-Projekt-załącznika-do-obwieszczenia",
+    "plik": "69-Projekt-załącznika-do-obwieszczenia.pdf",
+    "url": "https://www.gov.pl/attachment/3565e513-40ed-48e2-b674-e4d06b1c5f3b"
+   },
+   {
+    "nazwa": "69-Projekt-załącznika-do-obwieszczenia",
+    "plik": "69-Projekt-załącznika-do-obwieszczenia.xlsx",
+    "url": "https://www.gov.pl/attachment/d575c65b-56ff-4570-a1bc-407b31493951"
+   },
+   {
+    "nazwa": "69-Zmiany-cen-detalicznych-i-dopłat-pacjenta",
+    "plik": "69-Zmiany-cen-detalicznych-i-dopłat-pacjenta.xlsx",
+    "url": "https://www.gov.pl/attachment/28a9b361-023c-4239-a973-8e1a225ae224"
+   },
+   {
+    "nazwa": "69-Zmiany-urzędowych-cen-zbytu-i-nowe-produkty",
+    "plik": "69-Zmiany-urzędowych-cen-zbytu-i-nowe-produkty.xlsx",
+    "url": "https://www.gov.pl/attachment/3ca1ab11-3178-4c23-b72d-e53d2742db3e"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+  "klucz": "projekt_2023-05-01",
+  "gtin_plik": "obwieszczenia/projekt_2023-05-01.v2.json"
+ },
+ {
+  "rodzaj": "projekt",
+  "tytul": "Projekt obwieszczenia Ministra Zdrowia w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych, który wejdzie w życie 1 marca 2023 r.",
+  "url": "https://www.gov.pl/web/zdrowie/projekt-obwieszczenia-ministra-zdrowia-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-ktory-wejdzie-w-zycie-1-marca-2023-r",
+  "wejscie": "2023-03-01",
+  "publikacja": "2023-02-15",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "68-Podstawy-limitu-apteka",
+    "plik": "68-Podstawy-limitu-apteka.xlsx",
+    "url": "https://www.gov.pl/attachment/6cb97fa8-556f-4414-ab9e-4b707e9cbb50"
+   },
+   {
+    "nazwa": "68-Podstawy-limitu-programy-lekowe-i-chemioterapia",
+    "plik": "68-Podstawy-limitu-programy-lekowe-i-chemioterapia.xlsx",
+    "url": "https://www.gov.pl/attachment/87dabfc8-9c91-42b8-9e74-ea4ec5a06963"
+   },
+   {
+    "nazwa": "68-Projekt-załącznika-do-obwieszczenia",
+    "plik": "68-Projekt-załącznika-do-obwieszczenia.pdf",
+    "url": "https://www.gov.pl/attachment/258d52b5-6f44-4956-a387-ad0082516424"
+   },
+   {
+    "nazwa": "68-Projekt-załącznika-do-obwieszczenia",
+    "plik": "68-Projekt-załącznika-do-obwieszczenia.xlsx",
+    "url": "https://www.gov.pl/attachment/03bd4e00-1934-48f6-9a8a-c0aa0f490f33"
+   },
+   {
+    "nazwa": "68-Zmiany-cen-detalicznych-i-dopłat-pacjenta",
+    "plik": "68-Zmiany-cen-detalicznych-i-dopłat-pacjenta.xlsx",
+    "url": "https://www.gov.pl/attachment/fbb43e36-f5bf-4951-bfb2-637c79495de3"
+   },
+   {
+    "nazwa": "68-Zmiany-urzędowych-cen-zbytu-i-nowe-produkty",
+    "plik": "68-Zmiany-urzędowych-cen-zbytu-i-nowe-produkty.xlsx",
+    "url": "https://www.gov.pl/attachment/c8e9a47d-0659-486b-aed7-8e2fce127b15"
+   },
+   {
+    "nazwa": "Komunikat w sprawie braku nowych terapii i kompleksowej zmiany programu lekowego dla pacjentów cierpiących na raka gruczołu krokowego na najbliższym Obwieszczeniu Ministra Zdrowia w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych na 1 marca 2023 r.",
+    "plik": "Komunikat_w_sprawie_braku_nowych_terapii_i_kompleksowej_zmiany_programu_lekowego_dla_pacjentów_cierpiących_na_raka_gruczołu_krokowego_na_najbliższym_Obwieszczeniu_Ministra_Zdrowia_w_sprawie_wykazu_refundowanych.pdf",
+    "url": "https://www.gov.pl/attachment/a6bf2532-365b-4c13-9b8e-8f252706970c"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+  "klucz": "projekt_2023-03-01",
+  "gtin_plik": "obwieszczenia/projekt_2023-03-01.v2.json"
+ },
+ {
+  "rodzaj": "projekt",
+  "tytul": "Projekt obwieszczenia Ministra Zdrowia w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych, który wejdzie w życie 1 stycznia 2023 r.",
+  "url": "https://www.gov.pl/web/zdrowie/projekt-obwieszczenia-ministra-zdrowia-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-ktory-wejdzie-w-zycie-1-stycznia-2023-r",
+  "wejscie": "2023-01-01",
+  "publikacja": "2022-12-16",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "67-Podstawy-limitu-apteka",
+    "plik": "67-Podstawy-limitu-apteka.xlsx",
+    "url": "https://www.gov.pl/attachment/a071fadf-2011-4f24-8f17-489035bf219a"
+   },
+   {
+    "nazwa": "67 Podstawy limitu - programy lekowe i chemioterapia",
+    "plik": "67_Podstawy_limitu_-_programy_lekowe_i_chemioterapia.xlsx",
+    "url": "https://www.gov.pl/attachment/09201fd0-d8c5-4fb5-b381-8e64ca7fbd25"
+   },
+   {
+    "nazwa": "67-Projekt-załącznika-do-obwieszczenia",
+    "plik": "67-Projekt-załącznika-do-obwieszczenia.pdf",
+    "url": "https://www.gov.pl/attachment/01e15d07-c810-4f9d-afa1-18ad3b47cf47"
+   },
+   {
+    "nazwa": "67-Projekt-załącznika-do-obwieszczenia",
+    "plik": "67-Projekt-załącznika-do-obwieszczenia.xlsx",
+    "url": "https://www.gov.pl/attachment/fde58e67-8bb9-46ef-b1f1-d1c04db76930"
+   },
+   {
+    "nazwa": "67-Zmiany-cen-detalicznych-i-dopłat-pacjenta",
+    "plik": "67-Zmiany-cen-detalicznych-i-dopłat-pacjenta.xlsx",
+    "url": "https://www.gov.pl/attachment/fcfe03b9-dae7-403c-92e5-3b8b55c83eca"
+   },
+   {
+    "nazwa": "67-Zmiany-urzędowych-cen-zbytu-i-nowe-produkty",
+    "plik": "67-Zmiany-urzędowych-cen-zbytu-i-nowe-produkty.xlsx",
+    "url": "https://www.gov.pl/attachment/7e5e30ff-1ef0-4b6a-9332-d4996f75ec44"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+  "klucz": "projekt_2023-01-01",
+  "gtin_plik": "obwieszczenia/projekt_2023-01-01.v2.json"
  }
 ]

@@ -1,0 +1,114 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8727-186-2024-zlc",
+ "pola": {
+  "produkt": "Keytruda, Pembrolizumabum, Koncentrat do sporządzania roztworu do infuzji, 25 mg/ml, 4 ml, GTIN: 05901549325126",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.3227.2024.15.MKO; 14.10.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "30.01.2025r. BIP – 186/2024 analiza OT.423.1.61.2024 Robert Kieszko Uwaga 1 W uwadze wskazuje się na brak alternatywy terapeutycznej dla pacjentów z wczesnym rakiem płuca po operacji, którzy mają ekspresję PD-L1 poniżej 50%, podczas gdy pacjenci z ekspresją powyżej 50% mogą korzystać z atezolizumabu. Postuluje się refundację pembrolizumabu, aby zapewnić równy dostęp do immunoterapii adjuwantowej niezależnie od poziomu ekspresji PD-L1. Uwaga 2 W uwadze wskazuje się, że badanie Keynote-091 wykazało 21% redukcję ryzyka nawrotu choroby (DFS) u pacjentów z ekspresją PD-L1 poniżej 50% przyjmujących pembrolizumab. Podkreśla się również, że DFS ma dodatnią korelację z całkowitym przeżyciem (OS), co sugeruje, że wraz z dalszymi danymi może zostać potwierdzony istotny wpływ pembrolizumabu na OS. Uwaga 3 W uwadze wskazuje się, że terapia pooperacyjna pembrolizumabem otrzymała najwyższą ocenę „A” w skali ESMO-MCBS spośród terapii zarejestrowanych przez EMA i stosowanych z intencją wyleczenia. Uwagi nie wpływają na wnioskowanie Anna Kupiecka W uwadze postuluje się refundację adjuwantowego leczenia pembrolizumabem u pacjentów z niedrobnokomórkowym rakiem płuca o wysokim ryzyku nawrotu po resekcji i chemioterapii, wskazując, że terapia ta, rekomendowana przez NCCN 2024, może mieć istotny wpływ na wydłużenie przeżycia całkowitego. Uwaga nie wpływa na wnioskowanie. Elżbieta Kozik W uwadze wskazuje się na potrzebę zapewnienia dostępu do terapii pembrolizumabem w leczeniu adjuwantowym pacjentów z niedrobnokomórkowym rakiem płuca o wysokim ryzyku nawrotu po resekcji i chemioterapii. Podkreśla się również nadzieję, że program screeningowy zaplanowany na 2025 r. przyczyni się do wcześniejszej diagnozy choroby. Uwaga nie wpływa na wnioskowanie. Joanna Konarzewska-Król W uwadze podkreśla się znaczenie leczenia adjuwantowego w raku płuca oraz postęp w jego terapii, wskazując na potrzebę refundacji pembrolizumabu dla pacjentów po radykalnym leczeniu chirurgicznym. Zwraca się uwagę na konieczność podejmowania działań poprawiających rokowania i sytuację chorych. Uwaga nie wpływa na wnioskowanie . Agata Tamara Nowicka W uwadze wskazuje się powszechność problemu zdrowotnego oraz aktualne możliwości terapeutyczne. Podkreśla się znaczenie leczenia adjuwantowego w raku płuca oraz postęp w jego terapii, wskazując na potrzebę refundacji pembrolizumabu dla pacjentów po radykalnym leczeniu chirurgicznym. Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 186/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/186/AW/186_AWA_OT.423.1.62.2024_APD_Keytruda.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "ea85b566e058ae74faa4054bfcae7a084076dcb312e603edf8452a944dbb8fcf",
+   "rozmiar": 19799852,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/186_AW_ea85b566_186_AWA_OT.423.1.62.2024_APD_Keytruda.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 186/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/186/AW/186_AWA_OT.423.1.62.2024_AKL_Keytruda.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "d1d97f3867e1bda374a08c6558a545483205746f525778bc41c54425f02edbbc",
+   "rozmiar": 15114388,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/186_AW_d1d97f38_186_AWA_OT.423.1.62.2024_AKL_Keytruda.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 186/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/186/AW/186_AWA_OT.423.1.62.2024_AE_Keytruda.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "52424d0f250d041d17e99ddef3f683897f4ca2c468c55a72c70dc0428a88b41c",
+   "rozmiar": 11928068,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/186_AW_52424d0f_186_AWA_OT.423.1.62.2024_AE_Keytruda.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 186/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/186/AW/186_AWA_OT.423.1.62.2024_BIA_Keytruda.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e737f4c21d822c296d46fa03987f3dc8bdbada4ade8209c7e5f809d4bf4bb2a6",
+   "rozmiar": 16049018,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/186_AW_e737f4c2_186_AWA_OT.423.1.62.2024_BIA_Keytruda.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 186/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/186/AW/186_AWA_OT.423.1.62.2024_odpowiedź%20na%20minimalne_Keytruda.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "1c686b62f985bc7eb68e7e3dfc2fc10c78993a4b57586cdb34a648021e283bb5",
+   "rozmiar": 2978194,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/186_AW_1c686b62_186_AWA_OT.423.1.62.2024_odpowiedz_20na_20minimalne_Keytruda.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 186/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/186/AWA/186_AWA_OT.423.1.62.2024_Keytruda%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "9adff9fd91fa2eedf3f7bbbb39e577430d6047d41711c5a27c8deb9fcea026b8",
+   "rozmiar": 15871840,
+   "tekst": "teksty/aotmit/2024/186/AWA_9adff9fd91.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/186_AWA_9adff9fd_186_AWA_OT.423.1.62.2024_Keytruda_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 186/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/186/UW/186_UW_FORM_OT.423.1.62.2024_Keytruda.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "92a129610f52fa3018b07d9222e4951b2e06b469203b2f286707e87e980ad414",
+   "rozmiar": 60888,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/186_UW_92a12961_186_UW_FORM_OT.423.1.62.2024_Keytruda.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 17/2025 do zlecenia 186/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/186/SRP/U_34_20250203_s_17_Keytruda_monoterapia_w_ref_zacz%201.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "cad72d90e1902d0e139d1505d02b1b75334ebc86e511c77406d4b73dd3c1b41f",
+   "rozmiar": 277954,
+   "tekst": "teksty/aotmit/2024/186/SRP_cad72d90e1.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/186_SRP_cad72d90_U_34_20250203_s_17_Keytruda_monoterapia_w_ref_zacz_201.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 17/2025 do zlecenia 186/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/186/REK/BIP%20RP%2017_2025%20Keytruda%20ADJ%20%201_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "124dfbeec92cc8e1a8c0f6ecbff423c3dd5966f88978504ad1586273d085fa39",
+   "rozmiar": 431528,
+   "tekst": "teksty/aotmit/2024/186/REK_124dfbeec9.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/186_REK_124dfbee_BIP_20RP_2017_2025_20Keytruda_20ADJ_20_201_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Robert Kieszko",
+  "Anna Kupiecka",
+  "Elżbieta Kozik",
+  "Joanna Konarzewska-Król",
+  "Agata Tamara Nowicka"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego: Keytruda (pembrolizumab) we wskazaniu wynikającym ze złożonego wniosku i uzgodnionej treści programu lekowego B.6 „Leczenie chorych na raka płuca (ICD-10 C34) oraz międzybłoniaka opłucnej (ICD-10 C45)",
+ "awa_nr": "BIP – 186/2024 analiza OT.423.1.61.2024",
+ "utworzono": "2024-10-28 14:13:12",
+ "poprawiono": "2025-02-24 15:22:36",
+ "data_wplyniecia": "2024-10-14",
+ "nr": "186/2024",
+ "lp": 186,
+ "rok": 2024,
+ "produkt_lista": "Keytruda, Pembrolizumabum, Koncentrat do sporządzania roztworu do infuzji, 25 mg/ml, 4 ml, GTIN: 05901549325126",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

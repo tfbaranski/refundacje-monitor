@@ -1,0 +1,110 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8811-227-2024-zlc",
+ "pola": {
+  "produkt": "Erwinase, Crisantaspasum, Proszek do sporządzania roztworu do wstrzykiwań/do infuzji, 10 000 IU, 5 fiol., GTIN: 05056261700055",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.3754.2024.7.PRU; 25.11.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "20.03.2025r. BIP – 227/2024, analiza nr OT.423.2.1.2024 Marta Banaszczyk-Ruś Porton Biopharma Limited Uwaga 1 Uwaga dotyczy dawki kryzantaspazy uwzględnionej w analizach wnioskodawcy. Wnioskodawca m.in. wskazuje, że stosowanie dawki niższej niż wskazano w ChPL Erwinase jest stosowane w polskiej praktyce klinicznej, w protokołach AIEOP-BFM 2017 lub EsPhALL 2017/COGAALL1631, co uzasadnia przyjęcie dawki kryzantaspazy 20 000 j.m./m2 p.c. w scenariuszu podstawowym analizy ekonomicznej i analizy wpływu na budżet. Uwaga nie wpływa na wnioskowanie. Uwaga 2 Uwaga stanowi odpowiedź na ograniczenie wskazane w AWA dotyczące braku możliwości przeprowadzenia porównania pośredniego kryzantaspazy z komparatorem na podstawie wyników badania Gupta 2020. Uwaga nie wpływa na wnioskowanie. Uwaga 3 Sprostowano kwestię włączania publikacji w języku polskim. Uwaga nie wpływa na wnioskowanie. Uwaga 4 Uwaga stanowi odpowiedź na ograniczenie wskazane w AWA dotyczące braku bezpośredniego porównania kryzantaspazy z komparatorem. Uwaga nie wpływa na wnioskowanie. Uwaga 5 Uwaga odnosi się do liczby pacjentów stosujących kryzantaspazę w obliczeniach własnych Agencji. Wnioskodawca zwraca uwagę, że znaczna część pacjentów ma obecnie finansowane leczenie ze środków publicznych. Zdaniem wnioskodawcy faktyczny wpływ na budżet płatnika publicznego nie będzie wiązał się z dodatkowymi wydatkami po stronie płatnika. Uwaga nie wpływa na wnioskowanie."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 227/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/227/AW/227_AW_Erwinase_OT.423.2.1.2024_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e64c2b6efcee68a139559d37a9b061bab88dd002b4753ea5ace5f50341f3bd58",
+   "rozmiar": 17812547,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/227_AW_e64c2b6e_227_AW_Erwinase_OT.423.2.1.2024_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 227/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/227/AW/227_AW_Erwinase_OT.423.2.1.2024_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "7a3636a31f800d009010d06b56729dad67d54be0b33acd4bc1648050201734a9",
+   "rozmiar": 36347057,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/227_AW_7a3636a3_227_AW_Erwinase_OT.423.2.1.2024_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 227/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/227/AW/227_AW_Erwinase_OT.423.2.1.2024_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "a3651806e0ca7b5c274d911e1a0da26d050c1d3009b307c1d21c43d67627a402",
+   "rozmiar": 12130509,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/227_AW_a3651806_227_AW_Erwinase_OT.423.2.1.2024_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 227/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/227/AW/227%20_AW_Erwinase_OT.423.2.1.2024_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "cc5bc1f8e045bf265b90ae54be6153e432e431ab043124c5622bf8ba881009af",
+   "rozmiar": 7649728,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/227_AW_cc5bc1f8_227_20_AW_Erwinase_OT.423.2.1.2024_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 227/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/227/AW/227_AW_Erwinase_OT423.2.1.2024_odp_wym_min.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "7a40d7cf03340a7ae8c2ab3fb439e15fcea799306f96fc2c69368a4c819e820d",
+   "rozmiar": 1341332,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/227_AW_7a40d7cf_227_AW_Erwinase_OT423.2.1.2024_odp_wym_min.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 227/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/227/AWA/227_OT.423.2.1.2024_Erwinase_AWA_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e7a5946838602ce793e33be36b2494acc5d0742259f1180fa2a8ce1818066eda",
+   "rozmiar": 1085302,
+   "tekst": "teksty/aotmit/2024/227/AWA_e7a5946838.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/227_AWA_e7a59468_227_OT.423.2.1.2024_Erwinase_AWA_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 227/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/227/UW/227_UW_FORM_OT.423.2.1.2024_Erwinase.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "cd456e4c147915f1027a16de618b53a0a2fa786a97682ac44b483a9914feaf09",
+   "rozmiar": 56356,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/227_UW_cd456e4c_227_UW_FORM_OT.423.2.1.2024_Erwinase.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 35/2025 do zlecenia 227/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/227/SRP/U_83_20250324_s_35_Erwinase_w_ref_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "9ce0b1ef8d4336d4f4586796507116724018bde3390227aed88456e262cdde9c",
+   "rozmiar": 298202,
+   "tekst": "teksty/aotmit/2024/227/SRP_9ce0b1ef8d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/227_SRP_9ce0b1ef_U_83_20250324_s_35_Erwinase_w_ref_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 35/2025 do zlecenia 227/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/227/REK/2025%2003%2028%20BP%20Rekomendacja%20nr%2035_2025%20Erwinase_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b024f542999e303d2e253044e05b078abb8a9b8522d3c1c5a19d4b1b970f5bc0",
+   "rozmiar": 320392,
+   "tekst": "teksty/aotmit/2024/227/REK_b024f54299.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/227_REK_b024f542_2025_2003_2028_20BP_20Rekomendacja_20nr_2035_2025_20Erwinase_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Marta Banaszczyk-Ruś Porton Biopharma Limited"
+ ],
+ "awa_tytul": "Erwinase (kryzantasapaza) w ramach katalogu chemioterapii: C91.0 ostra białaczka limfoblastyczna w przypadku: stosowania w skojarzeniu z innymi chemioterapeutykami w leczeniu pacjentów pediatrycznych, u których wystąpiła nadwrażliwość (alergia kliniczna lub „cicha inaktywacja\") na pegylowaną L-asparaginazę pochodzącą z E. coli",
+ "awa_nr": "BIP – 227/2024, analiza nr OT.423.2.1.2024",
+ "utworzono": "2024-12-04 10:43:52",
+ "poprawiono": "2025-04-02 15:24:15",
+ "data_wplyniecia": "2024-11-25",
+ "nr": "227/2024",
+ "lp": 227,
+ "rok": 2024,
+ "produkt_lista": "Erwinase, Crisantaspasum, Proszek do sporządzania roztworu do wstrzykiwań/do infuzji, 10 000 IU, 5 fiol., GTIN: 05056261700055",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

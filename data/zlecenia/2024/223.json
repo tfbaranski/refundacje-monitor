@@ -1,0 +1,32 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8801-223-2024-zlc",
+ "pola": {
+  "produkt": "Rozszerzenie zapisów programu lekowego B.70 Leczenie pacjentów z chorobami siatkówki (ICD-10: H35.3, H36.0) o zapisy dotyczące leczenia CRVO i BRVO (zakrzepu żyły i gałęzi żyły środkowej siatkówki) bewacyzumabem oraz oceny zasadności objęcia refundacją bewacyzumabu w przedmiotowym wskazaniu pozarejestracyjnym",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4504.415.2024.EB; 25.11.2024",
+  "dotyczy": "Przygotowania materiałów analitycznych"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/223/RPT/OT.422.1.64.2024_PL_off_bewacyzumab_BIP_REOPTR%20(1).pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "5e6200fd9b1892dad6ade485dedf88c3fd71dab99bb225a000994764cf052b49",
+   "rozmiar": 1117029,
+   "tekst": "teksty/aotmit/2024/223/RPT_5e6200fd9b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/223_RPT_5e6200fd_OT.422.1.64.2024_PL_off_bewacyzumab_BIP_REOPTR_20_1_.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-12-04 10:28:48",
+ "poprawiono": "2025-02-21 15:04:44",
+ "data_wplyniecia": "2024-11-25",
+ "nr": "223/2024",
+ "lp": 223,
+ "rok": 2024,
+ "produkt_lista": "Rozszerzenie zapisów programu lekowego B.70 Leczenie pacjentów z chorobami siatkówki (ICD-10: H35.3, H36.0) o zapisy dotyczące leczenia CRVO i BRVO (zakrzepu żyły i gałęzi żyły środkowej siatkówki) bewacyzumabem oraz oceny zasadności objęcia refundacją bewacyzumabu w przedmiotowym wskazaniu pozarejestracyjnym",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

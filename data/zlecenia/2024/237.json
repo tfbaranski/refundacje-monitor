@@ -1,0 +1,116 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8871-237-2024-zlc",
+ "pola": {
+  "produkt": "Omjjara, Momelotinibum, tabl. powl., 150 mg, 30 szt., kod GTIN: 05909991526184; Omjjara, Momelotinibum, tabl. powl., 100 mg, 30 szt., kod GTIN: 05909991526177; Omjjara, Momelotinibum, tabl. powl., 200 mg, 30 szt., kod GTIN: 05909991526191",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.3741.2024.19.PRU; PLR.4500.3742.2024.19.PRU; PLR.4500.3743.2024.19.PRU; 19.12.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "18.04.2024r. BIP – 237/2024, analiza OT.423.1.80.2024 Dominik Romiński Uwaga stanowi ogólny opis problematyki leczenia mielofibrozy z uwzględnieniem ocenianej technologii. Uwaga nie wpływa na zmianę wnioskowania z AWA. Andrzej Balcerzak Uwaga stanowi ogólny opis problematyki leczenia mielofibrozy z uwzględnieniem ocenianej technologii. Uwaga nie wpływa na zmianę wnioskowania z AWA. Urszula Czerwińska (GSK Services Sp. z o.o.) Uwaga 1 Wybór BMT jako komparatora i niespójność w tym zakresie pomiędzy analizami. Agencja zapoznała się z uwagą wnioskodawcy, jednak w AK zidentyfikowano treści budzące wątpliwości odnośnie do postępowania z BMT jako komparatorem. Cytat strony 16 w AK wnioskodawcy: „W toku prac za odpowiedni komparator dla analizowanej interwencji uznano również najlepszą opiekę medyczną (BMT, ang. best medical treatment), obejmującą hydroksymocznik lub interferon. Jednakże, ze względu na brak dostępnych dowodów naukowych dla tejże interwencji, odstąpiono od jej uwzględnienia w porównaniu. Warto podkreślić, że takie podejście było wcześniej uznane za właściwe zarówno przez ekspertów klinicznych, jak i przez AOTMiT na wszystkich etapach oceny wniosków refundacyjnych. W związku z powyższym zdecydowano o rezygnacji z przeszukiwania danych dla BMT.” Wnioskodawca nie przeprowadził systematycznego przeszukiwania danych dla BMT i jednocześnie stwierdził, iż brak jest dostępnych dowodów dla BMT. Agencja nie uznaje takiego podejścia za „zgodne z dobrymi praktykami oceny technologii medycznych”. Uwaga nie wpływa na zmianę wnioskowania z AWA. Uwaga 2 Zmienność wyników w PSA Komentarz odnosi się do rozrzutu wyników w probabilistycznej analizie wrażliwości Uwaga nie wpływa na zmianę wnioskowania z AWA. Uwaga 3 Czas trwania terapii Uwaga dotyczy wyboru krzywych czasu do przerwania leczenia. Należy podkreślić, iż statystyczne dopasowanie krzywych nie różni się w znaczący sposób, natomiast ocena wizualna dla wskazanych krzywych, w przypadku małej liczby obserwacji w końcowej fazie badania, może nie uwzględniać zmienności w warunkach populacyjnych, dlatego przeprowadzono dodatkowe oszacowania z uwzględnieniem wszelkich możliwych dopasowań. Uwaga nie wpływa na zmianę wnioskowania z AWA. Aleksandra Rudnicka Uwaga stanowi ogólny opis problematyki leczenia mielofibrozy z uwzględnieniem ocenianej technologii. Uwaga nie wpływa na zmianę wnioskowania z AWA. Joanna Góra-Tybor Uwaga stanowi odniesienie do analizy bezpieczeństwa momelotynibu. Uwaga nie wpływa na zmianę wnioskowania z AWA. Cezary Orlikowski Uwaga stanowi opis problematyki leczenia mielofibrozy z perspektywy opiekuna chorego na mielofibrozę. Uwaga nie wpływa na zmianę wnioskowania z AWA. Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 237/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/237/AW/237_AW_OT.423.1.80.2024_Omjjara_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "7f9ddf9fc12b5ef6086f7829599ba48220d88d06e086fd32953a1da0a8fc5fb3",
+   "rozmiar": 6671862,
+   "tekst": "teksty/aotmit/2024/237/AW_7f9ddf9fc1.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/237_AW_7f9ddf9f_237_AW_OT.423.1.80.2024_Omjjara_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 237/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/237/AW/237_AW_OT.423.1.80.2024_Omjjara_AK.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "420e51d10eb51301c16ae2aa405a45a7d1cc9e23fd8733fc11130320a50f8826",
+   "rozmiar": 20850369,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/237_AW_420e51d1_237_AW_OT.423.1.80.2024_Omjjara_AK.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 237/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/237/AW/237_AW_OT.423.1.80.2024_Omjjara_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "d2d3964144b2e9b2801973fe338a6e4fa853e96de26152d66648a035208cf1e7",
+   "rozmiar": 10319961,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/237_AW_d2d39641_237_AW_OT.423.1.80.2024_Omjjara_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 237/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/237/AW/237_AW_OT.423.1.80.2024_Omjjara_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "d4639cd89315de839a23606c10e6437469696c9b10721851910e2be98c18abfe",
+   "rozmiar": 7289727,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/237_AW_d4639cd8_237_AW_OT.423.1.80.2024_Omjjara_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 237/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/237/AW/237_AW_OT.423.1.80.2024_Omjjara_UZUP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b28a2cc3362be622d7b7c5826694be411c9f1a6a8c062ccfd6911d46369a583c",
+   "rozmiar": 195404,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/237_AW_b28a2cc3_237_AW_OT.423.1.80.2024_Omjjara_UZUP.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 237/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/237/AWA/237_AWA_OT.423.1.80.2024_Omjjara_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "88084fce48931253e46277e49f065e1d6b4aa108ac847e4dfb2460a9fc2ede97",
+   "rozmiar": 2503254,
+   "tekst": "teksty/aotmit/2024/237/AWA_88084fce48.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/237_AWA_88084fce_237_AWA_OT.423.1.80.2024_Omjjara_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 237/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/237/UW/237_UW_FORM_OT.423.1.80.2024_Omjjara.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "692ca65297f643cc4b87178d73a639e32ac3422af2dcf5c305596a149205b762",
+   "rozmiar": 56527,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/237_UW_692ca652_237_UW_FORM_OT.423.1.80.2024_Omjjara.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 46/2025 do zlecenia 237/2024",
+   "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2024/237/SRP/U_113_20250422_s_46_Omjara_w_ref_zacz_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "060c450dc004ceed898722fc0596f8c6b28b7aab175f4a81606c49b5bf4b29f8",
+   "rozmiar": 412482,
+   "tekst": "teksty/aotmit/2024/237/SRP_060c450dc0.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/237_SRP_060c450d_U_113_20250422_s_46_Omjara_w_ref_zacz_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 50/2025 do zlecenia 237/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/237/REK/2025%2004%2025%20BP%20Rekomendacja%20nr%2050%202025%20Omjjara%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "fb7b99f290a7f977b9d3039f7768003b09044871fefc0516e4113a0e12a5b519",
+   "rozmiar": 377961,
+   "tekst": "teksty/aotmit/2024/237/REK_fb7b99f290.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/237_REK_fb7b99f2_2025_2004_2025_20BP_20Rekomendacja_20nr_2050_202025_20Omjjara_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Dominik Romiński",
+  "Andrzej Balcerzak",
+  "Urszula Czerwińska (GSK Services Sp. z o.o.)",
+  "Aleksandra Rudnicka",
+  "Joanna Góra-Tybor",
+  "Cezary Orlikowski"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktów leczniczych: - Omjjara, Momelotinibum, tabl. powl., 150 mg, 30 szt., kod GTIN: 05909991526184, - Omjjara, Momelotinibum, tabl. powl., 100 mg, 30 szt., kod GTIN: 05909991526177, - Omjjara, Momelotinibum, tabl. powl., 200 mg, 30 szt., kod GTIN: 05909991526191, w ramach programu lekowego: B.81. Leczenie chorych na nowotwory mieloproliferacyjne Ph (-) (ICD-10: D45, D47.1)",
+ "awa_nr": "BIP – 237/2024, analiza OT.423.1.80.2024",
+ "utworzono": "2025-02-03 16:58:44",
+ "poprawiono": "2025-05-05 10:44:28",
+ "data_wplyniecia": "2024-12-19",
+ "nr": "237/2024",
+ "lp": 237,
+ "rok": 2024,
+ "produkt_lista": "Omjjara, Momelotinibum, tabl. powl., 150 mg, 30 szt., kod GTIN: 05909991526184; Omjjara, Momelotinibum, tabl. powl., 100 mg, 30 szt., kod GTIN: 05909991526177; Omjjara, Momelotinibum, tabl. powl., 200 mg, 30 szt., kod GTIN: 05909991526191",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

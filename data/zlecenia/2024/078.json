@@ -1,0 +1,54 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8503-78-2024-zlc",
+ "pola": {
+  "produkt": "Kuvan, Sapropterinum, tabletki do sporządzania roztworu doustnego 100 mg we wskazaniach: nietypowa postać fenyloketonurii–niedoborytetrahydrobiopteryny (BH4), w tym defekt syntazy 6-pirogronylotetrahydrobiopteryny (6-PTPS), deficyt cyklohydrolazy guanozynotrójfosforanu(GTP-CH)",
+  "wskazanie": "nietypowa postać fenyloketonurii–niedobory tetrahydrobiopteryny (BH4), w tym defekt syntazy 6-pirogronylotetrahydrobiopteryny (6-PTPS), deficyt cyklohydrolazy guanozynotrójfosforanu(GTP-CH)",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.653.2024.2.KSz; 16.04.2024",
+  "dotyczy": "zbadania zasadności wydawania zgód na refundację produktu leczniczego",
+  "REK": "(Dodano: 12.08.2024 r.)"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport do zlecenia 78/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/078/RPT/OT.4211.10.2024_Kuvan_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "da3a680bc9ce09c3cf0a8d6b23d2e0e030b8555b91f29efd52996326cdf4aae8",
+   "rozmiar": 542629,
+   "tekst": "teksty/aotmit/2024/078/RPT_da3a680bc9.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/078_RPT_da3a680b_OT.4211.10.2024_Kuvan_BIP.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 83/2024 do zlecenia 78/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/078/SRP/U_203_20240805_s_83_Kuvan_import.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b33784bff88c17e01f0cf03138d2f6c88ebdbe01dd33510b8b0cc038b98a53ca",
+   "rozmiar": 267440,
+   "tekst": "teksty/aotmit/2024/078/SRP_b33784bff8.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/078_SRP_b33784bf_U_203_20240805_s_83_Kuvan_import.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 86/2024 do zlecenia 78/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/078/REK/2024%2008%2009%20BP%20Rekomendacja%20nr%2086%202024%20Kuvan.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "ae1b57df1548fbab447171b7b82e4292de40076944cc428178a022d142b5f270",
+   "rozmiar": 396289,
+   "tekst": "teksty/aotmit/2024/078/REK_ae1b57df15.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/078_REK_ae1b57df_2024_2008_2009_20BP_20Rekomendacja_20nr_2086_202024_20Kuvan.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-04-24 14:24:32",
+ "poprawiono": "2024-08-21 11:39:35",
+ "data_wplyniecia": "2024-04-16",
+ "nr": "78/2024",
+ "lp": 78,
+ "rok": 2024,
+ "produkt_lista": "Kuvan, Sapropterinum, tabletki do sporządzania roztworu doustnego 100 mg we wskazaniach: nietypowa postać fenyloketonurii–niedoborytetrahydrobiopteryny (BH4), w tym defekt syntazy 6-pirogronylotetrahydrobiopteryny (6-PTPS), deficyt cyklohydrolazy guanozynotrójfosforanu(GTP-CH)",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

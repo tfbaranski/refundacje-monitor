@@ -1,0 +1,43 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8660-153-2024-zlc",
+ "pola": {
+  "produkt": "Przygotowanie materiałów analitycznych, dotyczących zasadności przeniesienia substancji czynnej aksytynibu z programu lekowego B.10. LECZENIE PACJENTÓW Z RAKIEM NERKI (ICD-10: C64) do katalogu leków refundowanych w chemioterapii oraz wydanie opinii Rady Przejrzystości przedmiotowym zakresie",
+  "wskazanie": "LECZENIE PACJENTÓW Z RAKIEM NERKI (ICD-10: C64)",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4504.804.2024.ZL.; 26.07.2024",
+  "dotyczy": "Przygotowania materiałów analitycznych i opinii Rady Przejrzystości"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/153/RPT/OT.422.0.41.2024%20zmiana%20kategorii%20aksytynib%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "f798b588d59eb91932f2410f7c2965b853663f6f0d56a9732d9bf7738c49b1b9",
+   "rozmiar": 513342,
+   "tekst": "teksty/aotmit/2024/153/RPT_f798b588d5.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/153_RPT_f798b588_OT.422.0.41.2024_20zmiana_20kategorii_20aksytynib_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 138/2024 do zlecenia 153/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/153/ORP/U_226_20240826_o_138_%20aksytynib_inna_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "792cc21de579dc46174df539fc16e2b39a4918589e87bf3d9d6b872d287a3b2f",
+   "rozmiar": 254434,
+   "tekst": "teksty/aotmit/2024/153/ORP_792cc21de5.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/153_ORP_792cc21d_U_226_20240826_o_138__20aksytynib_inna_zacz.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-08-23 16:00:22",
+ "poprawiono": "2024-09-26 14:59:30",
+ "data_wplyniecia": "2024-07-26",
+ "nr": "153/2024",
+ "lp": 153,
+ "rok": 2024,
+ "produkt_lista": "Przygotowanie materiałów analitycznych, dotyczących zasadności przeniesienia substancji czynnej aksytynibu z programu lekowego B.10. LECZENIE PACJENTÓW Z RAKIEM NERKI (ICD-10: C64) do katalogu leków refundowanych w chemioterapii oraz wydanie opinii Rady Przejrzystości przedmiotowym zakresie",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

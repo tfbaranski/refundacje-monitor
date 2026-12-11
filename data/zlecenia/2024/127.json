@@ -1,0 +1,114 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8608-127-2024-zlc",
+ "pola": {
+  "produkt": "Nucala, Mepolizumabum, roztwór do wstrzykiwań w ampułko-strzykawce, 100 mg, 1 amp.-strzyk. 1 ml, kod GTIN: 05909991407148,Nucala, Mepolizumabum, roztwór do wstrzykiwań we wstrzykiwaczu, 100 mg, 1 ml, kod GTIN: 05909991407018",
+  "wskazanie": "We wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2350.2023.16.DGO PLR.4500.2353.2023.13.DGO; 26.07.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "24.10.2024r. BIP – 127/2024 analiza OT.423.1.48.2024 Piotr Kuna Brak uwag do AWA. Przedstawiono opinię nt. kryteriów włączenia do programu lekowego oraz skuteczności i bezpieczeństwa leku. Joanna Makowska Uwaga nr 1 do „21” Przedstawiono opinię dot. liczebności populacji w Polsce. Uwaga nr 2 do „Tabela” Wskazano na problemy związane z aktualnie dostępną terapią. Uwaga nr 3 do „Tabela 14” Przedstawiono opinię nt. skuteczności i bezpieczeństwa mepolizumabu. Magdalen Arcimowicz Brak uwag do AWA. Przedstawiono opinię nt. skuteczności i bezpieczeństwa leku, a także doświadczeń związanych z leczeniem pacjentów z EGPA w Polsce. Michał Panek Brak uwag do AWA. Przedstawiono opinię nt. skuteczności i bezpieczeństwa leku, a także uwagę do zapisów proponowanego programu lekowego. Brygida Kwiatkowska Brak uwag do AWA. Przedstawiono opinię dot. składu zespołu Koordynacyjnego. Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 127/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/127/AW/127_AW_OT.423.1.48.2024_Nucala_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "0c6e25f3b90a9e5d06fc718556a2c6701e79baf6a0e6245efe0e23f9e16bdc86",
+   "rozmiar": 16466571,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/127_AW_0c6e25f3_127_AW_OT.423.1.48.2024_Nucala_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 127/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/127/AW/127_AW_OT.423.1.48.2024_Nucala_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "0500236f168f1f95649f92608da5bdee31194e61bfcfc486412f6814560edf79",
+   "rozmiar": 21701726,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/127_AW_0500236f_127_AW_OT.423.1.48.2024_Nucala_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 127/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/127/AW/127_AW_OT.423.1.48.2024_Nucala_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "c28932d560109b2315bac6dbd3accef22db69286136f0719563d64507a403c1f",
+   "rozmiar": 5115533,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/127_AW_c28932d5_127_AW_OT.423.1.48.2024_Nucala_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na budżet do zlecenia 127/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/127/AW/127_AW_OT.423.1.48.2024_Nucala_BIA_AR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "c2b85782ce31c7004e3eda95a8301458f90a363ad17852b4c6abc6dc408c2e18",
+   "rozmiar": 5361413,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/127_AW_c2b85782_127_AW_OT.423.1.48.2024_Nucala_BIA_AR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 127/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/127/AW/127_AW_OT.423.1.48.2024_Nucala_Uzupelnienia.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "50e3784cb0663306efc46348f178780c225ae9169c883ffbd793a892b1fe1fa5",
+   "rozmiar": 2042930,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/127_AW_50e3784c_127_AW_OT.423.1.48.2024_Nucala_Uzupelnienia.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 127/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/127/AWA/127_AWA_OT.423.1.48.2024_Nucala_16.10.2024_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "1fd4d6d49bc462ee56fc16d33082245da5f9b104d02d732231244296b859d6d7",
+   "rozmiar": 2167624,
+   "tekst": "teksty/aotmit/2024/127/AWA_1fd4d6d49b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/127_AWA_1fd4d6d4_127_AWA_OT.423.1.48.2024_Nucala_16.10.2024_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 127/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/127/UW/127_UW_FORM_OT.423.1.48.2024_Nucala.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "21fe7de875f704c0e54cfd785924cd43e7af4c470a5e4fa93bdb003671673d64",
+   "rozmiar": 53777,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/127_UW_21fe7de8_127_UW_FORM_OT.423.1.48.2024_Nucala.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 173/2024 do zlecenia 127/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/127/SRP/U_289_20241028_s_114_Nucala_w_ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "91d1b166e7fb10ca4d9728ce71b925925ffaeaacb061dfbe01ec5995833b332a",
+   "rozmiar": 359277,
+   "tekst": "teksty/aotmit/2024/127/SRP_91d1b166e7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/127_SRP_91d1b166_U_289_20241028_s_114_Nucala_w_ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 121/2024 do zlecenia MZ nr 127/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/127/REK/2024%2011%2005%20BP%20Rekomendacja%20nr%20121_2024%20Nucala%20publikacja%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b03f2a8b2a14d63e502ca8d6970cf994ae75f489be9225e36609a92108444e9b",
+   "rozmiar": 355685,
+   "tekst": "teksty/aotmit/2024/127/REK_b03f2a8b2a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/127_REK_b03f2a8b_2024_2011_2005_20BP_20Rekomendacja_20nr_20121_2024_20Nucala_20publikacja_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Piotr Kuna",
+  "Joanna Makowska",
+  "Magdalen Arcimowicz",
+  "Michał Panek",
+  "Brygida Kwiatkowska"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Nucala (mepolizumab) w ramach programu lekowego „Leczenie chorych z aktywną postacią eozynofilowej ziarniniakowatości z zapaleniem naczyń (EGPA) (ICD-10: M30.1)”.",
+ "awa_nr": "BIP – 127/2024 analiza OT.423.1.48.2024",
+ "utworzono": "2024-08-01 16:19:25",
+ "poprawiono": "2024-12-05 17:15:38",
+ "data_wplyniecia": "2024-07-26",
+ "nr": "127/2024",
+ "lp": 127,
+ "rok": 2024,
+ "produkt_lista": "Nucala, Mepolizumabum, roztwór do wstrzykiwań w ampułko-strzykawce, 100 mg, 1 amp.-strzyk. 1 ml, kod GTIN: 05909991407148,Nucala, Mepolizumabum, roztwór do wstrzykiwań we wstrzykiwaczu, 100 mg, 1 ml, kod GTIN: 05909991407018",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8748-196-2024-zlc",
+ "pola": {
+  "produkt": "Revestive, teduglutidum, proszek i rozpuszczalnik do sporządzania roztworu do wstrzykiwań 5 mg",
+  "wskazanie": "zespół krótkiego jelita",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.2026.2024.3.AB; 24.10.2024",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/196/RPT/OT.4211.38.2024_Revestive_20.12.2024_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "04a117e212454a507f43c132975ea1ff7bbf54e6d63a360e44920e0bf0140610",
+   "rozmiar": 1841381,
+   "tekst": "teksty/aotmit/2024/196/RPT_04a117e212.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/196_RPT_04a117e2_OT.4211.38.2024_Revestive_20.12.2024_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 157/2024 do zlecenia 196/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/196/SRP/U_361_20241223_s_157_Revestive_import_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "8e9884b444002b40dc160dd598cd92c2bb274de86490d2dcfe1fd574b8d6ce3f",
+   "rozmiar": 287828,
+   "tekst": "teksty/aotmit/2024/196/SRP_8e9884b444.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/196_SRP_8e9884b4_U_361_20241223_s_157_Revestive_import_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "1. Rekomendacji nr 165/2024 do zlecenia MZ nr 196/2024 (Revestive)",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/196/REK/2025%2001%2010%20BP%20Rekomendacja%20nr%20165_2024%20Revestive%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "6e35b6044e4ef19fd0d5169efd53ba7fd9e3a939336dde6bf0aef35983abd95e",
+   "rozmiar": 342867,
+   "tekst": "teksty/aotmit/2024/196/REK_6e35b6044e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/196_REK_6e35b604_2025_2001_2010_20BP_20Rekomendacja_20nr_20165_2024_20Revestive_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-11-07 11:55:04",
+ "poprawiono": "2025-01-14 14:53:48",
+ "data_wplyniecia": "2024-10-24",
+ "nr": "196/2024",
+ "lp": 196,
+ "rok": 2024,
+ "produkt_lista": "Revestive, teduglutidum, proszek i rozpuszczalnik do sporządzania roztworu do wstrzykiwań 5 mg",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

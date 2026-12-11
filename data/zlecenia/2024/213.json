@@ -1,0 +1,32 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8783-213-2024-zlc",
+ "pola": {
+  "produkt": "Zasadność wprowadzenia zmian w ramach programu lekowego B.25 LECZENIE MUKOPOLISACHARYDOZY TYPU II (ZESPÓŁ HUNTERA) (ICD-10 E 76.1)",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4504.703.2024.DG; 13.11.2024",
+  "dotyczy": "Przygotowania materiałów analitycznych"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/213/RPT/OT.422.0.73.2024%20zmiany%20PL%20B.25.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "8cba8fe8828102bc7b647de572f031b926591c82a8856be0fae3d5f7061d6e10",
+   "rozmiar": 440825,
+   "tekst": "teksty/aotmit/2024/213/RPT_8cba8fe882.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/213_RPT_8cba8fe8_OT.422.0.73.2024_20zmiany_20PL_20B.25.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-12-04 10:25:08",
+ "poprawiono": "2025-02-14 09:53:22",
+ "data_wplyniecia": "2024-11-13",
+ "nr": "213/2024",
+ "lp": 213,
+ "rok": 2024,
+ "produkt_lista": "Zasadność wprowadzenia zmian w ramach programu lekowego B.25 LECZENIE MUKOPOLISACHARYDOZY TYPU II (ZESPÓŁ HUNTERA) (ICD-10 E 76.1)",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

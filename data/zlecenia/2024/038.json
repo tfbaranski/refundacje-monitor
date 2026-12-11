@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8394-38-2024-zlc",
+ "pola": {
+  "produkt": "Cholesterol Module, proszek, puszka 450 g",
+  "wskazanie": "zespół Smitha-Lemliego-Opitza",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45341.213.2024.2.KB; 21.03.2024",
+  "dotyczy": "zbadania zasadności wydawania zgód na refundację środka spożywczego specjalnego przeznaczenia żywieniowego"
+ },
+ "dokumenty": [
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 44/2024 do zlecenia 38/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/038/SRP/U_116_20240513_s_44_Cholesterol%20module_import.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "9baec264bd60d6be1eccb6fdac1ce511a3580dd98f2a097679e52869d119301c",
+   "rozmiar": 281857,
+   "tekst": "teksty/aotmit/2024/038/SRP_9baec264bd.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/038_SRP_9baec264_U_116_20240513_s_44_Cholesterol_20module_import.pdf"
+  },
+  {
+   "typ": "ORP",
+   "nazwa": "Opracowanie Agencji",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/038/ORP/2024%2005%2008%20WS.4211.9.2024_Opracowanie_Cholesterol_Module%20(IMPORT)_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "c9636286f803106cb939c61bbfd4238a59ad606751b0a2481634b068b12d2b06",
+   "rozmiar": 1293475,
+   "tekst": "teksty/aotmit/2024/038/ORP_c9636286f8.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/038_ORP_c9636286_2024_2005_2008_20WS.4211.9.2024_Opracowanie_Cholesterol_Module_20_IMPORT__REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja Rekomendacja do zlecenia MZ nr 38/2024 (Cholesterol Module).",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/038/REK/2024%2005%2017%20BP%20Rekomendacja%20nr%2046_2024_Cholesterol%20Module_publikacja.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "9306f76a3dafdfb460b70a7e2bcbf9c0c2c7ff18aa9df45b9b81b465e387820a",
+   "rozmiar": 355223,
+   "tekst": "teksty/aotmit/2024/038/REK_9306f76a3d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/038_REK_9306f76a_2024_2005_2017_20BP_20Rekomendacja_20nr_2046_2024_Cholesterol_20Module_publikacja.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-03-27 11:47:32",
+ "poprawiono": "2024-05-20 16:41:02",
+ "data_wplyniecia": "2024-03-21",
+ "nr": "38/2024",
+ "lp": 38,
+ "rok": 2024,
+ "produkt_lista": "Cholesterol Module, proszek, puszka 450 g",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

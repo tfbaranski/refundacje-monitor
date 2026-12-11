@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8501-77-2024-zlc",
+ "pola": {
+  "produkt": "Ferriprox, Deferipronum, tabletki powlekane 500 mg, we wskazaniu: neurodegeneracja z odkładaniem żelaza w mózgu",
+  "wskazanie": "neurodegeneracja z odkładaniem żelaza w mózgu",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.195.2024.6.KB; 16.04.2024",
+  "dotyczy": "zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 87/2024 do zlecenia 77/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/077/SRP/U_230_20240902_s_87_Ferriprox_import.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "9ef9ba921964658bc5e734c870f66dd615bb5f3120a8395872a245ef5091d185",
+   "rozmiar": 260209,
+   "tekst": "teksty/aotmit/2024/077/SRP_9ef9ba9219.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/077_SRP_9ef9ba92_U_230_20240902_s_87_Ferriprox_import.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/077/RPT/OT.4211.9.2024_Ferriprox_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "97b20b516baf868ddf834968faaaad25e63b82b2286a6e8bd60f5ae9113c3abc",
+   "rozmiar": 503353,
+   "tekst": "teksty/aotmit/2024/077/RPT_97b20b516b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/077_RPT_97b20b51_OT.4211.9.2024_Ferriprox_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 90/2024 do zlecenia MZ nr 77/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/077/REK/2024%2009%2006%20BP.410.90.2024.MZ_Ferriprox_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "47eed45d5a4a96c7d481bbe8dc81e2d75a371af4d9314d48c188bba0e0d3cd66",
+   "rozmiar": 371048,
+   "tekst": "teksty/aotmit/2024/077/REK_47eed45d5a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/077_REK_47eed45d_2024_2009_2006_20BP.410.90.2024.MZ_Ferriprox_BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-04-24 14:22:47",
+ "poprawiono": "2024-10-03 14:17:57",
+ "data_wplyniecia": "2024-04-16",
+ "nr": "77/2024",
+ "lp": 77,
+ "rok": 2024,
+ "produkt_lista": "Ferriprox, Deferipronum, tabletki powlekane 500 mg, we wskazaniu: neurodegeneracja z odkładaniem żelaza w mózgu",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

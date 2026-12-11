@@ -1,0 +1,117 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8337-16-2024-zlc",
+ "pola": {
+  "produkt": "Dupixent, Dupilumabum, Roztwór do wstrzykiwań w ampułko-strzykawce, 300 mg (150 mg/ml), 2, amp. -strzyk. 2 ml z osłonką na igłę, GTIN: 05909991341435;Dupixent, Dupilumabum, Roztwór do wstrzykiwań w ampułko-strzykawce, 200 mg (175 mg/ml), 2, amp. -strzyk. 1,14 ml, GTIN: 05909991404741,",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2041.2023.11.RBO; PLR.4500.2042.2023.10.RBO; 06.02.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "18.04.2024r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 16/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/016/AW/016_AW_OT.423.1.8.2024_Dupilumab_APD_bezp.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "f6f1446ab06313a8bfb000c8887609d8325f22c0682bfba09bf1bf29e2d5ff9e",
+   "rozmiar": 15454753,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/016_AW_f6f1446a_016_AW_OT.423.1.8.2024_Dupilumab_APD_bezp.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 16/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/016/AW/016_AW_OT.423.1.8.2024_Dupilumab_AKL_bezp.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "89aae381cf6bbe8246e4cdcf00f4ef62cf95ec6656ac4c6aba29ecb251e01058",
+   "rozmiar": 14087875,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/016_AW_89aae381_016_AW_OT.423.1.8.2024_Dupilumab_AKL_bezp.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 16/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/016/AW/016_AW_OT.423.1.8.2024_Dupilumab_AE_bezp.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "2fe75ea90ce7a7c60b7d6a64feca1aa13af8de1f172afb890875d77466ddfef2",
+   "rozmiar": 7008527,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/016_AW_2fe75ea9_016_AW_OT.423.1.8.2024_Dupilumab_AE_bezp.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 16/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/016/AW/016_AW_OT.423.1.8.2024_Dupilumab_AWB_bezp.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "26e6b3c1be43b5df2edc2b51efdf9f0e953a1c93ec50b4666c45b2a8287870dd",
+   "rozmiar": 5214024,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/016_AW_26e6b3c1_016_AW_OT.423.1.8.2024_Dupilumab_AWB_bezp.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 16/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/016/AW/016_AW_OT.423.1.8.2024_Dupilumab_AR_bezp.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "a6c2f5c056ebbf2dcb34552c9a17fee3ba8630aeeacbd4dbf3ef1262298f35bf",
+   "rozmiar": 1277214,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/016_AW_a6c2f5c0_016_AW_OT.423.1.8.2024_Dupilumab_AR_bezp.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 16/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/016/AW/016_AW_OT.423.1.8.2024_Dupilumab_Uzupełnienia_do%20analiz%20HTA_bezp.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "a027032ed77384286dee3fdbba32b0b5f7e1cbe27fafe9a343998f3b9464a943",
+   "rozmiar": 2250519,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/016_AW_a027032e_016_AW_OT.423.1.8.2024_Dupilumab_Uzupenienia_do_20analiz_20HTA_bezp.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 16/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/016/AWA/OT.423.1.8.2024_Dupixent_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "ec54a48d75183fcc075175d034295f4279ded217e3aa61e03b409e8fae2b76e7",
+   "rozmiar": 1396862,
+   "tekst": "teksty/aotmit/2024/016/AWA_ec54a48d75.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/016_AWA_ec54a48d_OT.423.1.8.2024_Dupixent_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 16/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/016/UW/16_UW_FORM_OT.423.1.8.2024_Dupixent.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "d2b17490b68fcd6c54936b08bb91f1499be39aad8ac44fcc487ab5914112856d",
+   "rozmiar": 56192,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/016_UW_d2b17490_16_UW_FORM_OT.423.1.8.2024_Dupixent.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 33/2024 do zlecenia 016/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/016/SRP/U_88_20240422_s_33_Dupixent_w_ref_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "f0de51dc8f7c513e8c97887b1a9b82dcfa01d992548406bcfb188055484fb3e3",
+   "rozmiar": 412074,
+   "tekst": "teksty/aotmit/2024/016/SRP_f0de51dc8f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/016_SRP_f0de51dc_U_88_20240422_s_33_Dupixent_w_ref_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacji nr 35/2024 do zlecenia MZ nr 16/2024.",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/016/REK/2024%2004%2022%20BP%20Rekomendacja%20nr%2035_2024%20Dupixent%20_publikacja_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "873885953114aad04eae3f2a567ea3cdffb5e06b06bc781668b3b2ca4783ef72",
+   "rozmiar": 365824,
+   "tekst": "teksty/aotmit/2024/016/REK_8738859531.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/016_REK_87388595_2024_2004_2022_20BP_20Rekomendacja_20nr_2035_2024_20Dupixent_20_publikacja_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-02-13 12:27:28",
+ "poprawiono": "2024-08-21 11:49:35",
+ "data_wplyniecia": "2024-02-06",
+ "nr": "16/2024",
+ "lp": 16,
+ "rok": 2024,
+ "produkt_lista": "Dupixent, Dupilumabum, Roztwór do wstrzykiwań w ampułko-strzykawce, 300 mg (150 mg/ml), 2, amp. -strzyk. 2 ml z osłonką na igłę, GTIN: 05909991341435;Dupixent, Dupilumabum, Roztwór do wstrzykiwań w ampułko-strzykawce, 200 mg (175 mg/ml), 2, amp. -strzyk. 1,14 ml, GTIN: 05909991404741,",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

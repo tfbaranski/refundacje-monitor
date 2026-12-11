@@ -1,0 +1,278 @@
+
+ Analiza Problemu Decyzyjnego. Zanubrutynib (Brukinsa®) w terapii nawrotowego lub opornego chłoniaka strefy brzeżnej 
+ HTA Consulting 2024 (www.hta.pl) Strona 2 
+HTA Consulting Spółka z Ograniczoną Odpowiedzialnością Spółka Komandytowa 
+ul. Starowiślna 17/3 
+31-038 Kraków 
+Tel.: +48 (0) 12 421-88-32 
+www.hta.pl 
+ 
+Projekt zakończono:  28 luty 2024 r. 
+ 
+Kierownik projektu:   
+Autorzy: 
+          
+    
+          
+      
+      
+         
+      
+     
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Zgodnie z procedurami firmy HTA Consulting analizę poddano wewnętrznej kontroli jakości 
+w następujących obszarach: 
+ 
+Kontrola merytoryczna i językowa:    
+ 
+ 
+ 
+Powielanie tego dokumentu w całości, w częściach, jak również wykorzystywanie całości tekstu lub 
+jego fragmentów wymaga zgody właściciela praw majątkowych oraz podania źródła. 
+ 
+Analiza została sfinansowana i przeprowadzona na zlecenie: 
+   
+  
+  
+ 
+Zamawiającego reprezentował/a/li: 
+   
+ Analiza Problemu Decyzyjnego. Zanubrutynib (Brukinsa®) w terapii nawrotowego lub opornego chłoniaka strefy brzeżnej 
+ HTA Consulting 2024 (www.hta.pl) Strona 3 
+Spis treści 
+1. WSTĘP ............................................................................................................................. 7 
+1.1. Cel analizy problemu decyzyjnego ........................................................................................................ 7 
+1.2. Uzasadnienie celu analizy ..................................................................................................................... 7 
+2. PROBLEM ZDROWOTNY ................................................................................................. 10 
+2.1. Definicja i klasyfikacja ...........................................................................................................................10 
+2.2. Epidemiologia .......................................................................................................................................11 
+2.2.1. Dane światowe ........................................................................................................................ 12 
+2.2.2. Dane polskie ........................................................................................................................... 14 
+      ....................................................................... 14 
+2.3. Etiopatogeneza .....................................................................................................................................16 
+2.4. Obraz kliniczny i rozpoznanie ...............................................................................................................18 
+2.5. Rokowanie ............................................................................................................................................21 
+2.6. Leczenie ...............................................................................................................................................22 
+2.6.1. Postępowanie terapeutyczne .................................................................................................. 22 
+2.6.2. Ocena skuteczności i bezpieczeństwa terapii ......................................................................... 26 
+2.7. Obciążenie społeczno-ekonomiczne ....................................................................................................27 
+3. WYTYCZNE PRAKTYKI KLINICZNEJ................................................................................ 29 
+4. FINANSOWANIE POSZCZEGÓLNYCH OPCJI TERAPEUTYCZNYCH .................................. 33 
+4.1. Status rejestracyjny i refundacyjny w Polsce ........................................................................................33 
+4.2. Rekomendacje finansowe ....................................................................................................................35 
+4.3. Proponowany program lekowy .............................................................................................................36 
+5. AKTUALNA PRAKTYKA KLINICZNA [DANE POUFNE] ...................................................... 38 
+6. UZASADNIENIE WYBORU KOMPARATORÓW .................................................................. 40 
+7. DEFINIOWANIE PROBLEMU DECYZYJNEGO ................................................................... 42 
+8. CHARAKTERYSTYKA OCENIANYCH INTERWENCJI ........................................................ 43 
+8.1. Zanubrutynib.........................................................................................................................................43 
+8.2. Rytuksymab ..........................................................................................................................................45 
+8.3. Bendamustyna ......................................................................................................................................47 
+8.4. Chlorambucyl........................................................................................................................................49 
+8.5. Cyklofosfamid .......................................................................................................................................50 
+8.6. Lenalidomid ..........................................................................................................................................52 
+8.7. Doksorubicyna ......................................................................................................................................54 
+ Analiza Problemu Decyzyjnego. Zanubrutynib (Brukinsa®) w terapii nawrotowego lub opornego chłoniaka strefy brzeżnej 
+ HTA Consulting 2024 (www.hta.pl) Strona 4 
+8.8. Winkrystyna ..........................................................................................................................................56 
+8.9. Prednizon .............................................................................................................................................58 
+8.10. Ibrutynib ................................................................................................................................................60 
+8.11. Akalabrutynib ........................................................................................................................................62 
+9. BIBLIOGRAFIA ............................................................................................................... 64 
+10. SPIS TABEL I RYSUNKÓW .............................................................................................. 67 
+ANEKS A. DODATKOWE MATERIAŁY ........................................................................... 69 
+A.1. Kryteria oceny odpowiedzi na leczenie w MZL .....................................................................................69 
+A.2. Szczegółowy status rejestracyjny i refundacyjny ..................................................................................72 
+ Analiza Problemu Decyzyjnego. Zanubrutynib (Brukinsa®) w terapii nawrotowego lub opornego chłoniaka strefy brzeżnej 
+ HTA Consulting 2024 (www.hta.pl) Strona 5 
+Indeks skrótów 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+BCR Receptor limfocytów B 
+(B-cell receptor) 
+BSH Brytyjskie Towarzystwo Hematologii 
+(British Haematology Society) 
+BTK Kinaza tyrozynowa Brutona 
+(Bruton tyrosine kinase) 
+BTKi Inhibitor kinazy tyrozynowej Brutona 
+(Bruton tyrosine kinase inhibitor) 
+CADTH Kanadyjska Agencja HTA 
+(Canadian Agency for Drugs and Technologies in Health) 
+CAR-T Zmodyfikowane limfocyty T 
+(Chimeric Antigen Receptor T-Cell) 
+ChPL Charakterystyka produktu leczniczego 
+EMA Europejska Agencja Leków 
+(European Medicines Agency) 
+EMZL Pozawęzłowy chłoniak strefy brzeżnej 
+(Extranodal Marginal Zone Lymphoma) 
+ESMO Europejskie Towarzystwo Onkologii Klinicznej 
+(European Society for Medical Oncology) 
+FDA Amerykańska Agencja ds. Żywności i Leków 
+(Food and Drug Administration) 
+HAS Francuska agencja HTA 
+(Haute Autorité de Santé) 
+HSCT Przeszczepienie krwiotwórczych komórek macierzystych 
+(Hematopoietic Stem Cell Transplantation) 
+HTA Ocena technologii medycznych 
+(Health Technology Assessment) 
+ICD-10 Międzynarodowa Statystyczna Klasyfikacja Chorób i Problemów Zdrowotnych 
+(International Statistical Classification of Diseases and Related Health Problems) 
+ Analiza Problemu Decyzyjnego. Zanubrutynib (Brukinsa®) w terapii nawrotowego lub opornego chłoniaka strefy brzeżnej 
+ HTA Consulting 2024 (www.hta.pl) Strona 6 
+MALT Tkanka limfatyczna związana z błoną śluzową 
+(Mucosa-associated lymphoid tissue) 
+MZL Chłoniak strefy brzeżnej 
+(Marginal Zone Lymphoma) 
+NCCN Amerykański panel ekspertów 
+(National Comprehensive Cancer Network) 
+NHL Chłoniak nieziarniczy 
+(Non-Hodgkin Lymphoma) 
+NICE Brytyjska agencja HTA 
+(National Institute for Health and Clinical Excellence) 
+NMZL Węzłowy chłoniak strefy brzeżnej 
+(Nodal Marginal Zone Lymphoma) 
+ORR Ogólna odpowiedź na leczenie 
+(Overall Response Rate) 
+OS Przeżycie całkowite 
+(Overall Survival) 
+PBAC Australijska agencja HTA 
+(Pharmaceutical Benefits Advisory Committee) 
+PFS Przeżycie wolne od progresji 
+(Progression-Free Survival) 
+PTOK Polskie Towarzystwo Onkologii Klinicznej 
+R-CHOP Schemat rytuksymab, cyklofosfamid, doksorubicyna, winkrystyna, prednizon 
+R-COP Schemat rytuksymab, cyklofosfamid, winkrystyna, prednizon 
+SMC Szkocka Agencja HTA 
+(Scottish Medicines Consortium) 
+SMZL Śledzionowy chłoniak strefy brzeżnej 
+(Splenic Marginal Zone Lymphoma) 
+WHO Światowa Organizacja Zdrowia 
+(World Health Organization) 
+ZAN Zanubrutynib 
+ 
+  
+ Analiza Problemu Decyzyjnego. Zanubrutynib (Brukinsa®) w terapii nawrotowego lub opornego chłoniaka strefy brzeżnej 
+ HTA Consulting 2024 (www.hta.pl) Strona 7 
+1. Wstęp 
+1.1. Cel analizy problemu decyzyjnego 
+Celem analizy problemu decyzyjnego jest zaplanowanie procesu zmierzającego do przygotowania 
+analiz oceny technologii medycznych, które będą częścią wniosku o finansowanie zanubrutynibu 
+(ZAN, Brukinsa®) u dorosłych pacjentów z nawrotowym lub opornym chłoniakiem strefy brzeżnej 
+(MZL, marginal zone lymphoma), u których zastosowano wcześniej co najmniej jedną terapię 
+z uwzględnieniem przeciwciał anty-CD20 i którzy spełniają kryteria kwalifikacji do proponowanego 
+programu lekowego (Rozdz. 4.3.). 
+W ramach analizy problemu decyzyjnego uwzględniono następujące aspekty: 
+ opis problemu zdrowotnego; 
+ aktualne rekomendacje postępowania diagnostyczno-terapeutycznego w Polsce i na świecie, 
+ opcje terapeutyczne dostępne w Polsce, 
+ aktualny status rejestracyjny i refundacyjny poszczególnych opcji terapeutycznych w Polsce, 
+ aktualną praktykę kliniczną w Polsce, 
+ analizę rekomendacji dotyczących finansowania terapii zanubrutynibem wydanych przez 
+agencje HTA w Polsce i na świecie, 
+ wybór opcji terapeutycznych, z którymi należy porównać terapię zanubrutynibem w analizach 
+oceny technologii medycznych wraz z uzasadnieniem. 
+1.2. Uzasadnienie celu analizy 
+Chłoniaki strefy brzeżnej (MZL) obejmują grupę heterogennych, indolentnych chłoniaków 
+nieziarniczych, wywodzących się z dojrzałych, obwodowych limfocytów B, pochodzących ze strefy 
+brzeżnej. Ze względu na lokalizację nowotworu oraz cechy histokliniczne, wyróżnia się trzy główne 
+podtypy MZL, tj. śledzionowy, węzłowy oraz pozawęzłowy [1]. Pomimo że MZL są jednym z 
+najczęściej występujących chłoniaków nieziarniczych (~7%) [2], ich ogólne występowanie w populacji 
+jest bardzo rzadkie (choroba rzadka). Według polskich danych epidemiologicznych, w ciągu 15-
+letniego okresu obserwacji (lata 2000-2015) na MZL zachorowało niespełna 1,5 tys. osób [3]. 
+MZL dotyka głównie osoby w podeszłym wieku, a rokowanie pacjentów jest na ogół korzystne, 
+z medianą przeżycia całkowitego wynoszącą 8–10 lat [4]. Wybór pierwszej linii leczenia zależy od 
+podtypu MZL i stopnia zaawansowania choroby. W przypadku chłoniaków ograniczonych lokalnie 
+możliwe jest zastosowanie leków przeciwwirusowych i antybiotyków, zabiegu chirurgicznego lub 
+ Analiza Problemu Decyzyjnego. Zanubrutynib (Brukinsa®) w terapii nawrotowego lub opornego chłoniaka strefy brzeżnej 
+ HTA Consulting 2024 (www.hta.pl) Strona 8 
+radioterapii, natomiast w zaawansowanych stadiach i chorobie uogólnionej standardem postępowania 
+jest immunoterapia oparta o przeciwciała anty-CD20 – głównie rytuksymab – w skojarzeniu 
+z chemioterapią lub bez [5]. Pomimo wysokiej skuteczności terapii systemowej pierwszej linii, u części 
+pacjentów nie udaje się uzyskać odpowiedzi na leczenie (oporność). Ponadto MZL pozostaje chorobą 
+nieuleczalną, co związane jest z ryzykiem wystąpienia nawrotów choroby. W przypadku pacjentów 
+z opornością lub nawrotem, uprzednio leczonych przeciwciałami anty-CD20, brak jest ujednoliconego 
+schematu postępowania w kolejnych liniach leczenia. Najczęściej w praktyce klinicznej powtarza się 
+leczenie oparte o rytuksymab [6], pomimo ograniczonej dostępności dowodów naukowych na 
+skuteczność takiego postępowania w populacji opornej/nawrotowej. Dodatkowo łagodniejsze 
+schematy (jak np. monoterapia rytuksymabem) u pacjentów z opornością i wielokrotnie przeleczonych 
+bywają niewystarczające, natomiast agresywne schematy ze skojarzoną chemioterapią (np. R-CHOP, 
+R-COP) związane są z wysoką toksycznością, przez co często są niemożliwe do zastosowania u osób 
+w podeszłym wieku i gorszym stanie ogólnym. Stąd poszukuje się nowych możliwości 
+terapeutycznych, wolnych od chemioterapii i cechujących się zarówno wysoką skutecznością, jak i 
+akceptowalnym bezpieczeństwem stosowania [5]. 
+Zanubrutynib (Brukinsa®) jest pierwszą i jedyną, zarejestrowaną w Europie [7] opcją 
+terapeutyczną dla dorosłych pacjentów z MZL, którzy stosowali co najmniej jedną terapię 
+z zastosowaniem przeciwciał anty-CD20 [8]. Decyzja dopuszczeniu do obrotu została podjęta 
+w październiku 2022 r. na podstawie wyników badania II fazy (MAGNOLIA), w ramach którego 
+wykazano, że zastosowanie zanubrutynibu u pacjentów z opornym/nawrotowym MZL pozwala 
+uzyskać odpowiedź na leczenie u wysokiego odsetka chorych w ocenie niezależnej komisji – tj. 68%, 
+natomiast u 26% pacjentów doszło do całkowitej remisji choroby. Mediany przeżycia wolnego od 
+progresji oraz przeżycia całkowitego nie zostały osiągnięte w badaniu MAGNOLIA, z odsetkami 24-
+mies. przeżyć wynoszącymi odpowiednio 71% i 86% [9].  
+O wysokiej wartości klinicznej terapii i zapotrzebowaniu na nowe terapie w MZL świadczy również 
+fakt, iż Europejska Agencja Leków (EMA, European Medicine Agency) nadała zanubrutynibowi status 
+terapii sierocej (orphan designation) na lata 2019–2022 [10], natomiast amerykańska Agencja ds. 
+Żywności i Leków (FDA, Food and Drug Agency) przyznała zanubrutynibowi pierwszeństwo oceny 
+(priority review) [11], zakończone w maju 2021 r. jego przyspieszoną rejestracją (accelerated 
+approval) w MZL. Procedura ta zarezerwowana jest dla poważnych schorzeń o niezaspokojonych 
+potrzebach terapeutycznych w oparciu o zastępcze punkty końcowe     
+           
+            
+            
+            
+            
+             
+        
+ Analiza Problemu Decyzyjnego. Zanubrutynib (Brukinsa®) w terapii nawrotowego lub opornego chłoniaka strefy brzeżnej 
+ HTA Consulting 2024 (www.hta.pl) Strona 9 
+Mając na uwadze powyższe, refundacja zanubrutynibu przyczyni się do poszerzenia 
+możliwości terapeutycznych o skuteczną i bezpieczną opcję, skierowaną dla uprzednio 
+leczonych pacjentów. 
+ Analiza Problemu Decyzyjnego. Zanubrutynib (Brukinsa®) w terapii nawrotowego lub opornego chłoniaka strefy brzeżnej 
+ HTA Consulting 2024 (www.hta.pl) Strona 10 
+2. Problem zdrowotny 
+2.1. Definicja i klasyfikacja 
+Chłoniaki strefy brzeżnej (MZL) to grupa rzadkich nowotworów układu chłonnego, należących do 
+indolentnych chłoniaków nieziarniczych (NHL, Non-Hodgkin Lymphoma) i wywodzących się 
+z obwodowych limfocytów B, pochodzących ze strefy brzeżnej, otaczającej ośrodki rozmnażania 
+grudek chłonnych [1]. W Międzynarodowej Klasyfikacji Chorób w wersji 10 (ICD-10, International 
+Classification of Diseases 10th Revision) brak jest odrębnego kodu przypisanego do MZL. W praktyce 
+do rozpoznawania zwyczajowo stosuje się kody ICD-10: 
+ C83.0 – chłoniak nieziarniczy rozlany z małych komórek lub 
+ C85.7 – inne określone postacie chłoniaka nieziarniczego [14].  
+Ze względu na lokalizację nowotworu oraz cechy biologiczne i klinicznie wyróżnia się trzy główne 
+jednostki histokliniczne MZL, tj.: 
+ śledzionowy chłoniak strefy brzeżnej (SMZL, splenic marginal zone lymphoma),  
+ węzłowy chłoniak strefy brzeżnej (NMZL, nodal marginal zone lymphoma), 
+ pozawęzłowy chłoniak strefy brzeżnej (EMZL, extranodal marginal zone lymphoma), zwany 
+również chłoniakiem strefy brzeżnej tkanki limfatycznej związanej z błoną śluzową (MALT, 
+muscosa-associated lymphoid tissue) [1]. 
+Według najnowszej klasyfikacji histopatologicznej Światowej Organizacji Zdrowia (WHO, World Health 
+Organization) dla nowotworów układu krwiotwórczego i chłonnego, od 2022 r. wyróżniane są jeszcze 
+dwa dodatkowe podtypy MZL, tj.  
+ pierwotnie skórny chłoniak strefy brzeżnej (PCMZL, primary cutaneous marginal zone 
+lymphoma), wyodrębniony z EMZL, ze względu na swoje unikalne cechy patofizjologiczne 
+i kliniczne oraz 
+ pediatryczny węzłowy chłoniak strefy brzeżnej (PNMZL, pediatric marginal zone lymphoma), 
+wyodrębniony z NMZL [15]. 
+Ze względu na definicję populacji docelowej, w dalszych częściach raportu HTA, informacje dotyczące 
+pacjentów z PNMZL zostaną pominięte. 
+ Analiza Problemu Decyzyjnego. Zanubrutynib (Brukinsa®) w terapii nawrotowego lub opornego chłoniaka strefy brzeżnej 
+ HTA Consulting 2024 (www.hta.pl) Strona 11 
+Rysunek 1.  
+MZL w klasyfikacji nowotworów układu krwiotwórczego i chłonnego wg WHO-HAEM5 z 2022 r. [15] 
+ 
+Kolorem zielonym oznaczono podtypy MZL będące przedmiotem zainteresowania dla niniejszego raportu HTA, natomiast kolorem czerwonym – 
+te, które nie będą uwzględniane w raporcie HTA. 
+2.2. Epidemiologia 
+W dostępnej literaturze brak jest szczegółowych wskaźników epidemiologicznych dla populacji 
+docelowej. W poniższym opisie przedstawiono najlepsze dostępne dane dotyczące chorobowości, 
+zapadalności oraz umieralności z powodu MZL ogółem (brak danych dla populacji wyłącznie 
+opornej/nawrotowej). 
+

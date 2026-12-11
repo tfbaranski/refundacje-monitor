@@ -1,0 +1,113 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8521-87-2024-zlc",
+ "pola": {
+  "produkt": "Cablivi, Caplacizumabum, Proszek i rozpuszczalnik do sporządzania roztworu do wstrzykiwań, 10 mg, 1, fiolka i ampułkostrzykawka, GTIN: 05909991413385 we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2940.2023.19.WMO; 06.05.2024",
+  "dotyczy": "przygotowania analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "19.07.2024r. BIP – 87/2024, analiza OT.423.1.34.2024 Katarzyna Lisowska Hematoonkologiczni Uwaga dotycząca sytuacji pacjentów dotkniętych aTTP oraz potrzeby dostępu do nowoczesnego leczenia. Uwaga nie wpływa na zmianę wnioskowania z AWA. Michał Witkowski Uwagi ogólne dotyczące leczenia kaplacyzumabem. Uwagi nie wpływają na zmianę wnioskowania z AWA. Paulina Anna Wyszomierska Sanofi sp. z o.o. Uwaga 1. Uwaga ogólna dotycząca leczenia kaplacyzumabem. Uwaga nie wpływa na zmianę wnioskowania z AWA. Uwaga 2. Uwaga dotyczy definicji odpowiedzi na leczenie zastosowanej w badaniu HERCULES. Agencja zwróciła uwagę, że w publikacji Cuker 2021 (konsensus) zaproponowano nową definicję tego punktu końcowego, rozbudowaną w stosunku do definicji zastosowanej w badaniu HERCULES. W trakcie trwania badania HERCULES obowiązywała definicja sprzed publikacji ww. konsensusu z 2021. Uwaga nie wpływa na zmianę wnioskowania z AWA. Uwaga 3. Agencja zwróciła uwagę, że dowody na skuteczność kaplacyzumabu dla populacji pacjentów w wieku 12–18 lat pochodzą jedynie z opisów pojedynczych przypadków i badań rzeczywistej praktyki klinicznej. Rejestracja kaplacyzumabu przez EMA nastąpiła w oparciu o wyniki przeprowadzonej analizy opartej o model farmakokinetyczno-farmakodynamiczny. W opinii wnioskodawcy ekstrapolowanie wyników uzyskiwanych w populacji pacjentów dorosłych na populację pacjentów pediatrycznych wydaje się być uzasadnione. Agencja uznaje takie podejście za właściwe. Uwaga nie wpływa na zmianę wnioskowania z AWA. Uwaga 4. Agencja zwróciła uwagę, że w badaniu HERCULES, I-rzędowy punkt końcowy (odpowiedź na leczenie) jest surogatem i nie jest jasne jaka wartość różnicy w dniach do uzyskania odpowiedzi należy uznać na klinicznie istotną. Agencja akceptuje uwzględnienie tego punktu końcowego w analizie klinicznej, ale brak jest informacji minimalnej różnicy istotnej klinicznie, co może powodować problem z interpretacją wyniku. Uwaga nie wpływa na zmianę wnioskowania z AWA. Uwaga 5. Agencja przychyla się do uzasadnienia o braku możliwości oceny wpływu stosowanej terapii na przeżycie pacjentów. Uwaga nie wpływa na zmianę wnioskowania z AWA. Uwaga 6. Dotyczy: kwalifikacji do programu pacjentów z niepotwierdzoną aTTP w oczekiwaniu na wynik ADAMTS-13 Agencja przychyla się do stwierdzenia, iż nieuwzględnienie w strukturze modelu wyłączenia ze względu na niepotwierdzenie aTTP ma ograniczony wpływ na oszacowania ICUR – zacytowana publikacja miała na celu wyłącznie przedstawienie możliwości wystąpienia błędnej diagnozy, co w kontekście gwałtowności przebiegu choroby oraz jej rzadkości w warunkach rzeczywistej praktyki medycznej może być problemem powszechniejszym niż w badaniach klinicznych (HERCULES) lub w podmiotach wyspecjalizowanych (Maanaoui 2020, abstrakt konferencyjny). Równocześnie analitycy Agencji zwracają uwagę, iż wpływ parametru na oszacowania ICUR powinien być zbliżony do uwzględnionego w analizie wrażliwości współczynnika compliance. Uwaga nie wpływa na zmianę wnioskowania z AWA. Uwaga 7. Dotyczy: naliczania kosztów ponownego wystąpienia epizodu aTTP w tym samym roku Uwaga odnosi się do wskazanego przez AOTMiT ograniczenia analizy Uwaga nie wpływa na zmianę wnioskowania z AWA. Uwaga 8. Dotyczy oszacowań związanych z kontynuacją leczenia w wariancie bez RSS Przedstawione ograniczenie ma charakter teoretyczno-praktyczny. Brak uwzględnienia alternatywnych parametrów kosztowych ogranicza wnioskowanie o efektywności terapii, można jednak przypuszczać, iż zmiana miałaby charakter konserwatywny względem wariantu z RSS. Uwaga nie wpływa na zmianę wnioskowania z AWA Uwaga 9. Dotyczy struktury modelu w zakresie złożoności formuł i zastosowania formuł warunkowych Przedstawiony model ekonomiczny zawiera wiele formuł odwołujących się do wielu zakresów danych, przykładem jest jedna z formuł w arkuszu ‘Payoff_Capla’ =JEŻELI.BŁĄD(JEŻELI(p_ctrl_gen_dr_QALYs=0;1;((EXP(-LN(1+p_ctrl_gen_dr_QALYs)*MIN(p_eff_dur_depression+$Q44;$R44))/-LN(1+p_ctrl_gen_dr_QALYs))-(EXP(-LN(1+p_ctrl_gen_dr_QALYs)*$Q44)/-LN(1+p_ctrl_gen_dr_QALYs)))/(MIN(p_eff_dur_depression+$Q44;$R44)-$Q44));1) W powyższym przykładzie (jednym z mniej zaawansowanych) stwierdzić można zastosowanie dwóch formuł warunkowych, przekształceń do logarytmów oraz wyboru wartości minimalnej. Prześledzenie zależności pomiędzy odpowiednimi komórkami jest ograniczone co podkreślono w AWA i co wskazywano w raportach innych agencji HTA odnoście zastosowanego modelu ekonomicznego (NICE, CADTH). Uwaga nie wpływa na zmianę wnioskowania z AWA. Uwaga 10. Dotyczy struktury modelu w zakresie modelowania zdarzeń związanych z mikroangiopatiami W ocenie analityków Agencji przedstawione przez wnioskodawcę stanowisko ma realnie charakter konserwatywny. Jednocześnie należy podkreślić, iż wysoce heterogeniczna choroba w rozumieniu przebiegu oraz możliwych komplikacji powinna być oceniona z uwzględnieniem istotnych stanów zdrowia (przykładem mogą być np. analizy dot. cukrzycy typu 2, gdzie modelowane jest np. uszkodzenie nerek). Uwaga nie wpływa na zmianę wnioskowania z AWA. Uwaga 11. Dotyczy struktury modelu w zakresie zastosowanej techniki modelowania Agencja podtrzymuje stanowisko o zasadności modelowania z zastosowaniem metod mikrosymulacji. Wyniki modelu mikrosymulacyjnego pozwoliłby na ocenę efektywności stosowania terapii w różnych kohortach pacjentów, w szczególności chorych z chorobami współistniejącymi (np. hipercholesterolemia, zakrzepica żył głębokich, wcześniejsze udary/zawały serca), u których wczesne zastosowanie leku może przynosić odmienne skutki w porównaniu z pacjentami bez współchorobowości. Zasadniczo wnioskodawca dysponuje danymi indywidualnych pacjentów – danymi gromadzonymi w ramach badania klinicznego (zgodnie z udostępnionym CSR), na podstawie którego zbudowano model. Charakterystyka populacji polskiej, jak przyjęto w AE wnioskodawcy, nie powinna różnić się od tej z badania klinicznego, w związku z czym, w kontekście braku dostosowania parametrów użyteczności stanów zdrowia do warunków polskich, komentarz nie jest uzasadniony. Uwaga nie wpływa na zmianę wnioskowania z AWA. Uwaga 12. Dotyczy modelowania wystąpienia nawrotu po pierwszym epizodzie aTTP W ocenie analityków możliwość jednokrotnego wystąpienia zdarzenia po remisji jest wątpliwe, na co wskazują dane z badania post-HERCULES. Wskazana sugestia, jako że w ramieniu SoC ryzyko ponownego epizodu jest większe może być błędna – przy niewielkiej liczbie zdarzeń nie jest możliwa wiarygodna ocena statystycznych różnic. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga 13. Dotyczy naliczania kosztów stanów zdrowia Agencja akceptuje wyjaśnienie wnioskodawcy i potwierdza, że koszt zaburzeń neuropsychologicznych naliczany jest przez okres roku. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga 14. Dotyczy charakterystyki wejściowej pacjentów Należy podkreślić, że badanie HERCULES nie było prowadzone w Polsce, a ośrodki realizujące badanie kwalifikowały małe ilości pacjentów, co może wpływać na zróżnicowanie standardu opieki nad pacjentem. Uwaga 15. Dotyczy uwzględnienia w analizie kosztów pośrednich Agencja akceptuje stanowisko, perspektywa społeczna ma charakter wyłącznie poglądowy i nie jest wymagana. Jednocześnie należy wskazać, iż choroba dotyczy pacjentów w wieku produkcyjnym i wiąże się z istotnymi kosztami rehabilitacji (w przypadku udaru mózgu/zawału serca). Uwaga nie wpływa na zmianę wnioskowania z AWA. Uwaga 16. Dotyczy użyteczności stanów zdrowia w zakresie użyteczności w stanie remisji i wykorzystania danych z fazy przedłużonej Agencja podtrzymuje stanowisko przedstawione w AWA – zastosowanie funkcji mapującej zawsze wiąże się z ograniczeniami dot. pewności oszacowań, w tym ich niepewności (analiza probabilistyczna). Uwaga nie wpływa na zmianę wnioskowania z AWA. Uwaga 17. Dotyczy użyteczności stanów zdrowia w zakresie dostosowania modelu do warunków polskich Uwaga, w kontekście punktu 11, wiąże się z dodatkowym ograniczeniem. Należy wskazać, iż zmapowanie funkcji względem indeksu EQ-5D miało miejsce dla parametrów uzyskanych dla taryfy brytyjskiej, natomiast surowe dane EQ-5D-3L/5L (z każdej kategorii) mogą być dostosowane do taryfy lokalnej. Uwaga nie wpływa na zmianę wnioskowania z AWA. Uwaga 18. Dotyczy użyteczności stanów zdrowia w zakresie użyteczności dla zdarzeń niepożądanych Agencja podtrzymuje stanowisko, zwracając równocześnie uwagę na podkreślony przez wnioskodawcę fakt, iż zwykle parametry te mają charakter „uzupełniający” do głównych stanów modelu, jednocześnie w przypadku działań w istotny sposób wpływających na jakość życia nie mogą być one pomijalne. W AE wnioskodawcy przyjęto jednokrotne wystąpienie zdarzeń, aczkolwiek nie można pomijać faktu, iż zdarzenia mogą występować u pacjentów wielokrotnie. Uwaga nie wpływa na zmianę wnioskowania z AWA. Uwaga 19. Dotyczy użyteczności stanów zdrowia w zakresie użyteczności związanej z depresją Agencja przychyla się do stanowiska, iż założenie ma charakter konserwatywny. Uwaga nie wpływa na zmianę wnioskowania z AWA. Uwaga 20. Dotyczy walidacji konwergencji i porównania wyników analizowanego modelu i modelu PBAC. Uwaga dotyczy walidacji modelu i nie wpływa na zmianę wnioskowania z AWA. Uwaga 21. Dotyczy konstrukcji modelu i uwzględnionych stanów zdrowia Agencja podtrzymuje stanowisko przedstawione w AWA. Uwaga nie wpływa na zmianę wnioskowania z AWA. Uwaga 22. Dotyczy użyteczności stanów zdrowia Agencja podtrzymuje stanowisko przedstawione w AWA. Uwaga nie wpływa na zmianę wnioskowania z AWA. Uwaga 23. Dotyczy oceny jakości danych literaturowych, w szczególności w odniesieniu do analiz ekonomicznych i źródeł danych o użytecznościach Agencja podtrzymuje stanowisko – należy zaznaczyć, iż model nie uwzględniał parametrów ocenionych jako statystycznie istotne, przyjęto wyłącznie różnice ilościowe, w związku z czym dane literaturowe określono jako niskiej wiarygodności. Uwaga nie wpływa na zmianę wnioskowania z AWA. Uwaga 24. Agencja podtrzymuje stanowisko, że dane dotyczące rocznej wielkości dostaw we wniosku nie są spójne z danymi zamieszczonymi w analizach. Uwaga nie wpływa na zmianę wnioskowania z AWA. Uwaga 25. Dotyczy uwzględnienia rytuksymabu Agencja podtrzymuje stanowisko, iż zasadne w analizie byłoby uwzględnienie rytuksymabu – nie stanowi on kosztu nieróżniącego, podobnie jak koszt pozostałych leków immunosupresyjnych. Uwaga nie wpływa na zmianę wnioskowania z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 87/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/087/AW/87_AW_OT.423.1.34.2024_Cablivi_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "1ce4882740561ac5c1602ef9d3f7c67631a80290edb237b7fa2294c11b5ee1b6",
+   "rozmiar": 8216325,
+   "tekst": "teksty/aotmit/2024/087/AW_1ce4882740.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/087_AW_1ce48827_87_AW_OT.423.1.34.2024_Cablivi_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 87/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/087/AW/87_AW_OT.423.1.34.2024_Cablivi_AK.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "972dcd83c8c11a676647792d7fb68121949acc15191c509a77bb9a7e5fbdc2aa",
+   "rozmiar": 16922697,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/087_AW_972dcd83_87_AW_OT.423.1.34.2024_Cablivi_AK.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 87/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/087/AW/87_AW_OT.423.1.34.2024_Cablivi_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "710719aca46f3feedbf423e7554453d6d4a5d00bd1cbcc4e4f3d6de08dc3f442",
+   "rozmiar": 9208598,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/087_AW_710719ac_87_AW_OT.423.1.34.2024_Cablivi_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 87/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/087/AW/87_AW_OT.423.1.34.2024_Cablivi_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "a56cafd1ed25edd5046b816c332a10ea974b7d27f26060da538e4338e68147cb",
+   "rozmiar": 3078814,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/087_AW_a56cafd1_87_AW_OT.423.1.34.2024_Cablivi_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 87/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/087/AW/87_AW_OT.423.1.34.2024_Cablivi_AK-ZAL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "aa2522df3545b3b94228b83a72f0672471aca5bc52d64ddd8e9f4346bf6afa2a",
+   "rozmiar": 10629744,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/087_AW_aa2522df_87_AW_OT.423.1.34.2024_Cablivi_AK-ZAL.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 87/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/087/AWA/87_AWA_OT.423.1.34.2024_Cablivi_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "85d59733d8af78da7eff1f1d945cfb54f4984dd56d2e5d027db40f70ef37c808",
+   "rozmiar": 1514223,
+   "tekst": "teksty/aotmit/2024/087/AWA_85d59733d8.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/087_AWA_85d59733_87_AWA_OT.423.1.34.2024_Cablivi_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 87/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/087/UW/87_UW_FORM_OT.423.1.34.2024_Cablivi.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b74a8f66ec27cc39ceed9699569fc5abf9cbd37bf720d76533359258e4034dc4",
+   "rozmiar": 55901,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/087_UW_b74a8f66_87_UW_FORM_OT.423.1.34.2024_Cablivi.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 76/2024 do zlecenia 87/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/087/SRP/U_187_20240722_s_76_Cablivi_w%20ref%20BIP%20zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "066d437df13dfb680ac729701d2193c4ac47fffb774a602ebe36b6f7d1cf64b2",
+   "rozmiar": 380856,
+   "tekst": "teksty/aotmit/2024/087/SRP_066d437df1.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/087_SRP_066d437d_U_187_20240722_s_76_Cablivi_w_20ref_20BIP_20zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacji nr 79/2024 do zlecenia MZ nr 87/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/087/REK/2024%2007%2024%20BP%20Rekomendacja%20nr%2079_2024%20Cablivi%20_publikacja_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "1431dd098fec330ad5ef4e240d0ba39994ef740f65f1f0570484f0a515d48875",
+   "rozmiar": 412047,
+   "tekst": "teksty/aotmit/2024/087/REK_1431dd098f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/087_REK_1431dd09_2024_2007_2024_20BP_20Rekomendacja_20nr_2079_2024_20Cablivi_20_publikacja_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Katarzyna Lisowska Hematoonkologiczni",
+  "Michał Witkowski",
+  "Paulina Anna Wyszomierska Sanofi sp. z o.o."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Cablivi (Caplacizumabum) w ramach programu lekowego „B.X Leczenie pacjentów z immunologiczną zakrzepową plamicą małopłytkową (ICD-10: M31.1)”",
+ "awa_nr": "BIP – 87/2024, analiza OT.423.1.34.2024",
+ "utworzono": "2024-05-08 14:56:55",
+ "poprawiono": "2024-08-21 11:36:06",
+ "data_wplyniecia": "2024-05-06",
+ "nr": "87/2024",
+ "lp": 87,
+ "rok": 2024,
+ "produkt_lista": "Cablivi, Caplacizumabum, Proszek i rozpuszczalnik do sporządzania roztworu do wstrzykiwań, 10 mg, 1, fiolka i ampułkostrzykawka, GTIN: 05909991413385 we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

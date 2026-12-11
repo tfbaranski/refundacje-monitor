@@ -1,0 +1,108 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8709-176-2024-zlc",
+ "pola": {
+  "produkt": "Forxiga, Dapagliflozinum, tabl. powl., 10 mg, 30 szt., GTIN: 05909990975884",
+  "wskazanie": "Wynikające ze złożonego wniosku refundacyjnego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "; 09.10.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "17.01.2025 r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 176/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/176/AW/176_AW_OT.423.0.15.2024_Forxiga_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b19dce40a033632364740a319ed0d4c987bdbe0ab328017a147ae49c22751bca",
+   "rozmiar": 13924396,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/176_AW_b19dce40_176_AW_OT.423.0.15.2024_Forxiga_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 176/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/176/AW/176_AW_OT.423.0.15.2024_Forxiga_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "4113bc54496911dedd13001a3d40d692386d40b35b5caafe9e62ef5123cac478",
+   "rozmiar": 14058342,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/176_AW_4113bc54_176_AW_OT.423.0.15.2024_Forxiga_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 176/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/176/AW/176_AW_OT.423.0.15.2024_Forxiga_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "f9ec1c578e9e63247def1fb043ba1150f4e5bac9c4094c236ec68d7a1ae51d9e",
+   "rozmiar": 13853868,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/176_AW_f9ec1c57_176_AW_OT.423.0.15.2024_Forxiga_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 176/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/176/AW/176_AW_OT.423.0.15.2024_Forxiga_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "ea3d73291d980e56178b2a10a1f107fe1c8e0237b138925b0fc266878ead6fd2",
+   "rozmiar": 13774989,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/176_AW_ea3d7329_176_AW_OT.423.0.15.2024_Forxiga_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 176/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/176/AW/176_AW_OT.423.0.15.2024_Forxiga%20_ODP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "6d87b38b29ee4fcef1992c81b073f00a64deaa4dd7e5c00bea4b8bf6ba690c94",
+   "rozmiar": 12482004,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/176_AW_6d87b38b_176_AW_OT.423.0.15.2024_Forxiga_20_ODP.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 176/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/176/AWA/176_AWA_OT.423.0.15.2024_Forxiga_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "70fc65bb390818f617f45217494080da045fbde264e42e39131a38209da4412d",
+   "rozmiar": 1913591,
+   "tekst": "teksty/aotmit/2024/176/AWA_70fc65bb39.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/176_AWA_70fc65bb_176_AWA_OT.423.0.15.2024_Forxiga_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 176/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/176/UW/176_UW_FORM_OT.423.0.15.2024_Forxiga.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "6ab789ebd79e7f756cbc67e5e47403bbf88d7571db226bd5bdfbfd6ac1837d73",
+   "rozmiar": 56670,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/176_UW_6ab789eb_176_UW_FORM_OT.423.0.15.2024_Forxiga.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 7/2025 do zlecenia 176/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/176/SRP/U_20_20250720_s_7_Forxiga_w%20ref_zacz_BIP_REOPTR%201.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "1e67906f2b8d7d09794d5b20c183a3337bfe253745e94353b883dab86cdba6c6",
+   "rozmiar": 369582,
+   "tekst": "teksty/aotmit/2024/176/SRP_1e67906f2b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/176_SRP_1e67906f_U_20_20250720_s_7_Forxiga_w_20ref_zacz_BIP_REOPTR_201.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 7/2025 do zlecenia 176/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/176/REK/BIP%20RP%20nr%207_2025%20Forxiga%20cukrzyca_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "5d846b133e26b09e2cef45c9d7ffee5f5a60c30c309bbcc09d59ccb43ee1811e",
+   "rozmiar": 439499,
+   "tekst": "teksty/aotmit/2024/176/REK_5d846b133e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/176_REK_5d846b13_BIP_20RP_20nr_207_2025_20Forxiga_20cukrzyca_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-10-14 10:30:45",
+ "poprawiono": "2025-02-06 12:15:08",
+ "data_wplyniecia": "2024-10-09",
+ "nr": "176/2024",
+ "lp": 176,
+ "rok": 2024,
+ "produkt_lista": "Forxiga, Dapagliflozinum, tabl. powl., 10 mg, 30 szt., GTIN: 05909990975884",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

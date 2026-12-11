@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8354-20-2024-zlc",
+ "pola": {
+  "produkt": "Calcort, Deflazacort, tabletki 6 mg,",
+  "wskazanie": "zespół nerczycowy, autoimmunologiczne zapalenie wątroby",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.278.2024.1.KB; 26.02.2024",
+  "dotyczy": "zbadanie zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "OT.4211.3.2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/020/RPT/20_OT.4211.3.2024_Calcort_NS_AIH_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "aa653f08fedbc68f8f63b14a69b29ef16958f284f514b9ea4fd78b95ff367090",
+   "rozmiar": 687394,
+   "tekst": "teksty/aotmit/2024/020/RPT_aa653f08fe.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/020_RPT_aa653f08_20_OT.4211.3.2024_Calcort_NS_AIH_BIP.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 27/2024 do zlecenia 20/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/020/SRP/U_67_20240402_s_27_Calcort_deflazacort_import_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "eb9c815308b8114bf82ada663b60a50dbd0209552a537527915992bf0b9e2ec7",
+   "rozmiar": 259691,
+   "tekst": "teksty/aotmit/2024/020/SRP_eb9c815308.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/020_SRP_eb9c8153_U_67_20240402_s_27_Calcort_deflazacort_import_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 29/2024 do zlecenia 20/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/020/REK/2024_04_04_BP_Rekomendacja_nr_29_2024_Calcort_publikacja.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "46ca8165c0c8e3353c41ba82b9cef9a86074175da891d56ffd107593d1631ce2",
+   "rozmiar": 347005,
+   "tekst": "teksty/aotmit/2024/020/REK_46ca8165c0.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/020_REK_46ca8165_2024_04_04_BP_Rekomendacja_nr_29_2024_Calcort_publikacja.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-03-01 11:43:22",
+ "poprawiono": "2024-04-11 13:42:44",
+ "data_wplyniecia": "2024-02-26",
+ "nr": "20/2024",
+ "lp": 20,
+ "rok": 2024,
+ "produkt_lista": "Calcort, Deflazacort, tabletki 6 mg,",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

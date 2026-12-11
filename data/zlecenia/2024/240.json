@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8876-240-2024-zlc",
+ "pola": {
+  "produkt": "Zbadanie zasadności wydawania zgód na refundację produktu leczniczego: Rozebalamin, kapsułki, mecobalamin, roztwór do iniekcji 25 mg",
+  "wskazanie": "stwardnienie zanikowe boczne (ICD-10): G12.2",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.2833.2024.AK; 30.12.2024",
+  "dotyczy": "zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/240/RPT/OT.4211.43.2024_mekobalamina_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "c1a55beaf17e8cbbae0d2508f954cda3353a014cf8e7b02e5209a7674178a07e",
+   "rozmiar": 936403,
+   "tekst": "teksty/aotmit/2024/240/RPT_c1a55beaf1.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/240_RPT_c1a55bea_OT.4211.43.2024_mekobalamina_BIP.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 16/2025 do zlecenia 240/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/240/SRP/U_31_20250127_s_16_Rozebalamin_import_zacz%201.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "48da6d7d96c1d6a7146f2fa12dedfdf8b66b8e12b2b9ba745edc2e3abedde742",
+   "rozmiar": 249942,
+   "tekst": "teksty/aotmit/2024/240/SRP_48da6d7d96.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/240_SRP_48da6d7d_U_31_20250127_s_16_Rozebalamin_import_zacz_201.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 16/2025 do zlecenia 240/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/240/REK/2025%2002%2027%20BP%20RP%20nr%2016_2025%20Rozebalamin%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "789c3eb10db5c2795170f346f3fb39b19019063077a84eba67b6c1b838563c50",
+   "rozmiar": 370086,
+   "tekst": "teksty/aotmit/2024/240/REK_789c3eb10d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/240_REK_789c3eb1_2025_2002_2027_20BP_20RP_20nr_2016_2025_20Rozebalamin_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-02-04 15:10:32",
+ "poprawiono": "2025-04-16 14:47:06",
+ "data_wplyniecia": "2024-12-30",
+ "nr": "240/2024",
+ "lp": 240,
+ "rok": 2024,
+ "produkt_lista": "Zbadanie zasadności wydawania zgód na refundację produktu leczniczego: Rozebalamin, kapsułki, mecobalamin, roztwór do iniekcji 25 mg",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

@@ -1,0 +1,111 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8721-183-2024-zlc",
+ "pola": {
+  "produkt": "Actimodan, modafinilum, tabl., 100 mg, 100 szt., GTIN: 05909991443856, Actimodan, modafinilum, tabl., 100 mg, 30 szt., GTIN: 05909991443849",
+  "wskazanie": "Leczenie nadmiernej senności związanej z narkolepsją z katapleksją lub bez katapleksji u osób dorosłych",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.3641.2024.5.KKL; PLR.4500.3640.2024.4.KKL; 14.10.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "23.01.2025 r. Uwaga dotyczy przejmowania rynku innych leków stosowanych w leczeniu narkolepsji i katapleksji przez Actimodan. Wnioskodawca zwrócił uwagę na niespójności w szacunkach ekspertów klinicznych ankietowanych przez AOTMiT. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga dotyczy omyłki pisarskiej w akapicie 3 rozdz. 5.4 (tekstu zakreślonego). Uwaga nie wpływa na wnioskowanie z AWA. Uwaga dotyczy omyłki pisarskiej w tabeli 1 rozdz. 3. Wnioskowany lek dostępny jest w postaci tabletek. Uwaga nie wpływa na wnioskowanie z AWA. BIP – 183/2024 analiza OT.423.0.17.2024 Jarosław Pasiński Aflofarm Farmacja Polska Sp. z o.o . Uwaga dotyczy niepewności oszacowań populacji docelowej. W opinii wnioskodawcy twierdzenie, że „liczebność populacji uwzględniona w analizie wnioskodawcy może być przeszacowana” nie jest zasadne, ponieważ w jego opinii dane NFZ dla kodów G47.1 i G47.4 są zaniżone. Komentarz Analityków Agencji: Opinia analityków Agencji opiera się również na danych sprzedażowych pitolisantu za 2024 rok. Ponadto wszyscy, ankietowani przez AOTMiT eksperci wskazywali na niższą, od prognozowanej przez wnioskodawcę populację, która będzie stosować Actimodan w scenariuszu nowym. W związku z tym analitycy podtrzymują opinię o możliwym przeszacowaniu populacji, jednocześnie podkreślając (co odnotowano również w AWA), że dostępne dane nie pozwalają na pełną weryfikację populacji docelowej, ponieważ narkolepsja często nie jest podstawowym rozpoznaniem u pacjentów. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga dotyczy przejmowania rynku innych leków stosowanych w leczeniu narkolepsji i katapleksji przez Actimodan. Wnioskodawca zwrócił uwagę na niespójności w szacunkach ekspertów klinicznych ankietowanych przez AOTMiT. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga dotyczy omyłki pisarskiej w akapicie 3 rozdz. 5.4 (tekstu zakreślonego). Uwaga nie wpływa na wnioskowanie z AWA. Uwaga dotyczy omyłki pisarskiej w tabeli 1 rozdz. 3. Wnioskowany lek dostępny jest w postaci tabletek. Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 183/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/183/AW/183_AW_OT.423.0.17.2024_Actimodan_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "f0f9509a69a6b149cf0831a1aa754228b67da117c55fb375d2ae501ff5faf300",
+   "rozmiar": 1023480,
+   "tekst": "teksty/aotmit/2024/183/AW_f0f9509a69.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/183_AW_f0f9509a_183_AW_OT.423.0.17.2024_Actimodan_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 183/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/183/AW/183_AW_OT.423.0.17.2024_Actimodan_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "1f0c183227e5157fcea00d855d85870bba2c505f62f657312bc47c773f6ae8a6",
+   "rozmiar": 2685321,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/183_AW_1f0c1832_183_AW_OT.423.0.17.2024_Actimodan_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 183/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/183/AW/183_AW_OT.423.0.17.2024_Actimodan_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "647a5f7b73112a0b296fdd7f01b9b7509f79dd11951e1f73e20137efe57fc88c",
+   "rozmiar": 894773,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/183_AW_647a5f7b_183_AW_OT.423.0.17.2024_Actimodan_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 183/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/183/AW/183_AW_OT.423.0.17.2024_Actimodan_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "94dfe35eb7b74639c6f7bf102e5b39628516bc0ae2e3218622a57a52bfe80da2",
+   "rozmiar": 914917,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/183_AW_94dfe35e_183_AW_OT.423.0.17.2024_Actimodan_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 183/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/183/AW/183_AW_OT.423.0.17.2024_Actimodan_odp_wym_min.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "bc4ccd9d2fb8a68946df3e8285c77163d49a2fa30888fabb662da368007caf6b",
+   "rozmiar": 221140,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/183_AW_bc4ccd9d_183_AW_OT.423.0.17.2024_Actimodan_odp_wym_min.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 183/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/183/AWA/183_AWA_OT.423.0.17.2024_Actimodan_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "f09f31a6bfbaf21012e44f7340c75ea5ea05ec086dda4edbe54fb17d0fc07552",
+   "rozmiar": 1360655,
+   "tekst": "teksty/aotmit/2024/183/AWA_f09f31a6bf.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/183_AWA_f09f31a6_183_AWA_OT.423.0.17.2024_Actimodan_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 183/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/183/UW/183_UW_OT.423.0.17.2024_Actimodan.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "5243394f4735c0a3d3d2408a2b9a339caa0ac7308c2cd230e621caa04970198c",
+   "rozmiar": 51922,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/183_UW_5243394f_183_UW_OT.423.0.17.2024_Actimodan.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 13/2025 do zlecenia 183/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/183/SRP/U_28_20250127_s_13_Actimodan_w%20ref_zacz_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "76bc64691200ae59f944556e2e05b253fec979ca0a3e1f74fad476101de0b013",
+   "rozmiar": 398113,
+   "tekst": "teksty/aotmit/2024/183/SRP_76bc646912.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/183_SRP_76bc6469_U_28_20250127_s_13_Actimodan_w_20ref_zacz_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 5/2025 do zlecenia MZ nr 183/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/183/REK/2025%2001%2031%20BP%20Rekomendacja%20nr%2013%202025%20Actimodan%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "ccf7b3d3da638aa09a745e50992a546a7c655734073be6e374773480e81fb4cb",
+   "rozmiar": 371997,
+   "tekst": "teksty/aotmit/2024/183/REK_ccf7b3d3da.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/183_REK_ccf7b3d3_2025_2001_2031_20BP_20Rekomendacja_20nr_2013_202025_20Actimodan_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Jarosław Pasiński Aflofarm Farmacja Polska Sp. z o.o ."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Actimodan (modafinil) we wskazaniu: Leczenie nadmiernej senności związanej z narkolepsją z katapleksją lub bez katapleksji u osób dorosłych",
+ "awa_nr": "BIP – 183/2024 analiza OT.423.0.17.2024",
+ "utworzono": "2024-10-28 14:12:10",
+ "poprawiono": "2025-02-05 10:49:28",
+ "data_wplyniecia": "2024-10-14",
+ "nr": "183/2024",
+ "lp": 183,
+ "rok": 2024,
+ "produkt_lista": "Actimodan, modafinilum, tabl., 100 mg, 100 szt., GTIN: 05909991443856, Actimodan, modafinilum, tabl., 100 mg, 30 szt., GTIN: 05909991443849",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

@@ -1,0 +1,127 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8677-161-2024-zlc",
+ "pola": {
+  "produkt": "Talvey, Talquetamabum, roztwór do wstrzykiwań, 40 mg/ml, 1 fiol. 1 ml, kod GTIN: 05413868122510; Talvey, Talquetamabum, roztwór do wstrzykiwań, 2 mg/ml, 1 fiol. 1,5 ml, kod GTIN: 05413868122503 we wskazaniu wynikającym ze złożonego wniosku i treści ustalonego programu lekowego",
+  "wskazanie": "Wynikające ze złożonego wniosku i treści ustalonego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1196.2024.22.PRU; PLR.4500.1197.2024.22.PRU; 20.08.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "22.11.2024 . Zgłoszone uwagi"
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 161/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/161/AW/161_AW_OT.423.1.55.2024_Talvey_APD_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "7efc240002e6afe79ea7e01618c7ab2b2f4f496d1c6689cbf6f12630f5192858",
+   "rozmiar": 6399047,
+   "tekst": "teksty/aotmit/2024/161/AW_7efc240002.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/161_AW_7efc2400_161_AW_OT.423.1.55.2024_Talvey_APD_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 161/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/161/AW/161_AW_OT.423.1.55.2024_Talvey_AKL_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "fe4423249725903ee77be7d4bf151c10f421e25cf274e51c9ae4773502496ce2",
+   "rozmiar": 13182004,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/161_AW_fe442324_161_AW_OT.423.1.55.2024_Talvey_AKL_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 161/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/161/AW/161_AW_OT.423.1.55.2024_Talvey_AE_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "c31b8276e67d239876591a0e965cc025e805f7dde678cbd42d9f5db731a31af3",
+   "rozmiar": 6809271,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/161_AW_c31b8276_161_AW_OT.423.1.55.2024_Talvey_AE_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 161/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/161/AW/161_AW_OT.423.1.55.2024_Talvey_BIA_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "ee1df2e225936e7e099a5b0d96e98a8d95c9c6c593576113261fc99a9fcb41c1",
+   "rozmiar": 3703040,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/161_AW_ee1df2e2_161_AW_OT.423.1.55.2024_Talvey_BIA_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 161/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/161/AW/161_AW_OT.423.1.55.2024_Talvey_Uzupelnienie_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "9d32b3d98792141a7dc3830fcddef0201846b6b28182af71195985ac39ac223d",
+   "rozmiar": 1283281,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/161_AW_9d32b3d9_161_AW_OT.423.1.55.2024_Talvey_Uzupelnienie_czarne.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 161/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/161/AWA/161_AWA_OT.423.1.55.2024_Talvey_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "281cc3e085a2906140350303ad27bda19c3aef1fc55a80dc3720b42e6e87fd89",
+   "rozmiar": 1080169,
+   "tekst": "teksty/aotmit/2024/161/AWA_281cc3e085.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/161_AWA_281cc3e0_161_AWA_OT.423.1.55.2024_Talvey_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 161/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/161/UW/161_UW_FORM_OT_423.1.55.2024_Talvey.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "b22b2a19253d94ee7506f80222a304c37cdc5a7beaba34781f101b42718c62dc",
+   "rozmiar": 60744,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/161_UW_b22b2a19_161_UW_FORM_OT_423.1.55.2024_Talvey.docx"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "161_UW_1_Wodzynska-Kubik_BIP",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/161/UW/161_UW_1_Wodzynska-Kubik_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "f64c5b442c28592189b220907e95bc3b9b4daed89ae839a3b2196d2e4d754491",
+   "rozmiar": 13631553,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/161_UW_f64c5b44_161_UW_1_Wodzynska-Kubik_BIP.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "161_KOM_OT_423.1.55.2024_Talvey_BIP",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/161/UW/161_KOM_OT_423.1.55.2024_Talvey_BIP.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "be9af624256dd87b303c44339c20242274b6bfe693c23ec64dd4211b30cc0c40",
+   "rozmiar": 24767,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/161_UW_be9af624_161_KOM_OT_423.1.55.2024_Talvey_BIP.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 129/2024 do zlecenia 161/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/161/SRP/U_311_20241125_s_129_%20Talvey_w%20ref_zacz_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "83161f6952cd2ea5da0d565f1e4222aa247fed5234db25ca8102910372125b8c",
+   "rozmiar": 383165,
+   "tekst": "teksty/aotmit/2024/161/SRP_83161f6952.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/161_SRP_83161f69_U_311_20241125_s_129__20Talvey_w_20ref_zacz_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 134/2024 do zlecenia MZ nr 161/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/161/REK/2024%2012%2003%20BP%20Rekomendacja%20nr%20134%202024%20Talvey%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "4b93a64f8c736276519aaec38d74aa7c50e72e470f2c39975fc1b41c8d7215f8",
+   "rozmiar": 402244,
+   "tekst": "teksty/aotmit/2024/161/REK_4b93a64f8c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/161_REK_4b93a64f_2024_2012_2003_20BP_20Rekomendacja_20nr_20134_202024_20Talvey_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-08-30 10:56:42",
+ "poprawiono": "2024-12-06 14:34:21",
+ "data_wplyniecia": "2024-08-20",
+ "nr": "161/2024",
+ "lp": 161,
+ "rok": 2024,
+ "produkt_lista": "Talvey, Talquetamabum, roztwór do wstrzykiwań, 40 mg/ml, 1 fiol. 1 ml, kod GTIN: 05413868122510; Talvey, Talquetamabum, roztwór do wstrzykiwań, 2 mg/ml, 1 fiol. 1,5 ml, kod GTIN: 05413868122503 we wskazaniu wynikającym ze złożonego wniosku i treści ustalonego programu lekowego",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

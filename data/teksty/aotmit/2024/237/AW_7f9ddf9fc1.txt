@@ -1,0 +1,177 @@
+
+MOMELOTYNIB (OMJJARA®) W LECZENIU PACJENTÓW Z MIELOFIBROZĄ PIERWOTNĄ LUB WTÓRNĄ 
+ HTA Consulting 2025 (www.hta.pl) Strona 2 
+HTA Consulting  
+ul. Starowiślna 17/3 
+31-038 Kraków 
+Tel.: +48 (0) 12 421-88-32; 
+www.hta.pl 
+ 
+Projekt zakończono:  04.10.2024 
+W dniu 17 lutego 2025 roku analiza została uzupełniona zgodnie z pismem 
+nr OT.423.1.80.2024.2.BLu dotyczącym minimalnych wymagań, jakie muszą spełniać analizy HTA 
+dołączone do wniosku refundacyjnego (wersja 2.0). Listę zmian przedstawiono w rozdziale Aneks B. 
+ 
+ 
+Kierownik projektu:   
+Autorzy: 
+  koordynowanie i nadzorowanie prac, definiowanie problemu zdrowotnego 
+  problem zdrowotny, epidemiologia wytyczne praktyki klinicznej, 
+rekomendacje finansowe, aktualna praktyka kliniczna 
+  Wytyczne praktyki klinicznej, rekomendacje finansowe, aktualna praktyka 
+kliniczna, finansowanie poszczególnych opcji terapeutycznych, 
+charakterystyka interwencji i komparatorów 
+ 
+ 
+ 
+ 
+Zgodnie z procedurami firmy HTA Consulting analizę poddano wewnętrznej kontroli jakości 
+w następujących obszarach: 
+ 
+Kontrola merytoryczna:     
+ 
+ 
+Powielanie tego dokumentu w całości, w częściach, jak również wykorzystywanie całości tekstu lub 
+jego fragmentów wymaga zgody właściciela praw majątkowych oraz podania źródła. 
+ 
+ 
+Analiza została sfinansowana i przeprowadzona na zlecenie: 
+Nazwa firmy 
+GSK Services Sp. z o.o. 
+ul. Rzymowskiego 53 
+02-697 Warszawa 
+ 
+Zamawiającego reprezentowała: 
+  
+MOMELOTYNIB (OMJJARA®) W LECZENIU PACJENTÓW Z MIELOFIBROZĄ PIERWOTNĄ LUB WTÓRNĄ 
+ HTA Consulting 2025 (www.hta.pl) Strona 3 
+Spis treści 
+1. CEL ANALIZY PROBLEMU DECYZYJNEGO ....................................................................... 8 
+2. PROBLEM ZDROWOTNY ................................................................................................... 9 
+2.1. Definicja ................................................................................................................................................. 9 
+2.2. Etiologia i patogeneza ..........................................................................................................................10 
+2.3. Diagnostyka i skale prognostyczne ......................................................................................................12 
+2.4. Epidemiologia .......................................................................................................................................16 
+2.5. Obraz kliniczny, przebieg naturalny i rokowanie ...................................................................................17 
+2.6. Leczenie ...............................................................................................................................................22 
+2.7. Ocena skuteczności leczenia ...............................................................................................................26 
+3. WYTYCZNE PRAKTYKI KLINICZNEJ................................................................................ 28 
+4. FINANSOWANIE POSZCZEGÓLNYCH OPCJI TERAPEUTYCZNYCH .................................. 35 
+4.1. Status refundacyjny w Polsce ...............................................................................................................35 
+4.2. Rekomendacje finansowe ....................................................................................................................37 
+5. AKTUALNA PRAKTYKA KLINICZNA ................................................................................ 39 
+6. DEFINIOWANIE PROBLEMU DECYZYJNEGO ................................................................... 44 
+6.1. Populacja ..............................................................................................................................................44 
+6.2. Interwencja ...........................................................................................................................................44 
+6.3. Komparatory .........................................................................................................................................44 
+6.3.1. Dostępne dowody naukowe dla interwencji ............................................................................ 46 
+6.4. Punkty końcowe ...................................................................................................................................48 
+6.5. Metodyka ..............................................................................................................................................48 
+7. CHARAKTERYSTYKA INTERWENCJI I KOMPARATORÓW ............................................... 49 
+7.1. Charakterystyka interwencji ..................................................................................................................49 
+7.1.1. Momelotynib (Omjjara®) ......................................................................................................... 49 
+7.2. Charakterystyka komparatorów ............................................................................................................56 
+7.2.1. Ruksolitynib (Jakavi®)............................................................................................................. 56 
+7.2.2. Fedratynib (Inrebic®) .............................................................................................................. 63 
+7.2.3. Hydroksymocznik .................................................................................................................... 70 
+7.2.4. Pegylowany interferon alfa-2a ................................................................................................. 75 
+8. BIBLIOGRAFIA ............................................................................................................... 82 
+9. SPIS TABEL, RYSUNKÓW I WYKRESÓW ......................................................................... 87 
+MOMELOTYNIB (OMJJARA®) W LECZENIU PACJENTÓW Z MIELOFIBROZĄ PIERWOTNĄ LUB WTÓRNĄ 
+ HTA Consulting 2025 (www.hta.pl) Strona 4 
+ANEKS A. SZCZEGÓŁOWE DANE DOTYCZĄCE REJESTRACJI I REFUNDACJI .............. 89 
+ANEKS B. LISTA ZMIAN WPROWADZONYCH W ODPOWIEDZI NA MINIMALNE 
+WYMAGANIA DLA ANALIZ HTA ....................................................................................... 92 
+MOMELOTYNIB (OMJJARA®) W LECZENIU PACJENTÓW Z MIELOFIBROZĄ PIERWOTNĄ LUB WTÓRNĄ 
+ HTA Consulting 2025 (www.hta.pl) Strona 5 
+Indeks skrótów 
+AHS Kanadyjski system opieki zdrowotnej (Alberta Health Services) 
+allo-HSCT Allogeniczne przeszczepienie krwiotwórczych komórek macierzystych (Allogenic Hematopoetic Stem-Cell Transplantation) 
+ANC Bezwzględna liczba neutrofili (Absolute neurophil count) 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+BUN Azot mocznika (Blood Urea Nitrogen) 
+CADTH Szkocka agencja HTA (Canadian Agency for Drugs and Technologies in Health) 
+CML Przewlekła białaczka szpikowa (Chronic myeloid leukemia) 
+DIPSS Dynamiczny międzynarodowy wskaźnik prognostyczny (Dynamic International Prognostic Scoring System) 
+DOR Czas trwania odpowiedzi (Duration of response) 
+DVT Zakrzepica żył głębokich (Deep vein thrombosis) 
+ICD-10 Międzynarodowa Statystyczna Klasyfikacja Chorób i Problemów Zdrowotnych (International Statistical Classification of Diseases and Related Health Problems) 
+IPSS Międzynarodowy wskaźnik prognostyczny dla zespołów mielodysplastycznych (International Prognostic Scoring System) 
+ECOG Wschodnia Grupa Wspólpracy Onkologicznej 
+(Eastern Cooperative Oncology Group) 
+ELN Europejski projekt dotyczący białaczki 
+(European LeukemiaNet) 
+EMA Europejska Agencja Leków (European Medicines Agency) 
+ET Nadpłytkowość samoistna (Essential Thrombocythemia) 
+MOMELOTYNIB (OMJJARA®) W LECZENIU PACJENTÓW Z MIELOFIBROZĄ PIERWOTNĄ LUB WTÓRNĄ 
+ HTA Consulting 2025 (www.hta.pl) Strona 6 
+FDA Agencja ds. Żywności i Leków (Food and Drug Agency) 
+FED Fedratynib 
+GCG Międzynarodowa Grupa Ekspertów w dziedzinie hematologii (Global Consensus Group) 
+GIPSS Genetyczny międzynarodowy wskaźnik prognostyczny (Genetically-inspired International Prognostic Scoring System) 
+GvHD Choroba przeszczep przeciwko gospodarzowi (Graft versus Host Disease) 
+HAS Francuska Agencja HTA (Haute Autorité de Santé) 
+HTA Ocena technologii medycznych (Health Technology Assessment) 
+HMR Wysokie ryzyko molekularne (High Molecular Risk) 
+ICD10 Międzynarodowa Statystyczna Klasyfikacja Chorób i Problemów Zdrowotnych (International Statistical Classification of Diseases and Related Health Problems) 
+IQWIG Niemiecka Agencja HTA (Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen) 
+IWG-MRT Międzynarodowa Grupa Robocza ds. Badań i Leczenia Mielofibrozy (International Working Group for Myelofibrosis Research and Treatment) 
+MATE Transporter wielolekowy i wypływu toksyn (Multidrug and toxin extrusion) 
+MF Mielofibroza (Myelofibrosis) 
+MF SAF 
+TSS 
+Formularz objawów specyficzny dla mielofibrozy 
+(Myelofibrosis Symptom Assessment Form) 
+MIPSS70 Rozszerzony międzynarodowy wskaźnik prognostyczny (Mutation Enhanced International Prognostic Scoring System) 
+MMB Momelotynib 
+MPN-SAF 
+TSS 
+Formularz objawów specyficzny dla nowotworów mielodysplastycznych 
+(Myeloproliferative Neoplasm Symptom Assessment Form) 
+NCCN Amerykański panel ekspertów onkologicznych (National Comprehensive Cancer Network) 
+NFZ Narodowy Fundusz Zdrowia 
+MOMELOTYNIB (OMJJARA®) W LECZENIU PACJENTÓW Z MIELOFIBROZĄ PIERWOTNĄ LUB WTÓRNĄ 
+ HTA Consulting 2025 (www.hta.pl) Strona 7 
+NICE Agencja Oceny Technologii Medycznych w Anglii i Walii 
+(The National Institute for Health and Care Excellence) 
+NMSC Nieczerniakowe nowotwory złośliwe skóry (Non-melanoma skin cancer) 
+OCT Transporter kationów organicznych (Organic cation transporter) 
+PBAC Australijska agencja HTA (Pharmaceutical Benefits Advisory Committee) 
+PMF Mielofibroza pierwotna (Primary Myelofibrosis) 
+PML Postępująca wieloogniskowa leukoencefalopatia (Progressive multifocal leukoencephalopathy) 
+Post-ET MF Mielofibroza wtórna rozwijająca się w przebiegu nadpłytkowości samoistnej (Post-Essential Thrombocythemia Myelofibrosis) 
+Post-PV MF Mielofibroza wtórna rozwijająca się w przebiegu czerwienicy prawdziwej (Post-Polycythemia Vera Myelofibrosis) 
+PTOK Polskie Towarzystwo Onkologii Klinicznej 
+PV Czerwienica prawdziwa (Polycythemia Vera) 
+RUX Ruksolitynib (Ruxolitinib) 
+RWD Codzienna praktyka kliniczna 
+(Real World Data) 
+SMC Szkocka Agencja HTA (Scottish Medicine Consortium) 
+SVR Redukcja objętości śledziony (Spleen Volume Reduction) 
+WHO 
+Światowa Organizacja Zdrowia 
+(World Health Organization) 
+ 
+MOMELOTYNIB (OMJJARA®) W LECZENIU PACJENTÓW Z MIELOFIBROZĄ PIERWOTNĄ LUB WTÓRNĄ 
+ HTA Consulting 2025 (www.hta.pl) Strona 8 
+1. Cel analizy problemu decyzyjnego 
+Celem analizy problemu decyzyjnego było zaplanowanie procesu zmierzającego do przygotowania 
+analiz oceny technologii medycznych, które będą częścią wniosku o finansowanie momelotynibu 
+(MMB, produkt leczniczy Omjjara®) w leczeniu dorosłych z mielofibrozą pierwotną (PMF) i wtórną 
+w przebiegu czerwienicy prawdziwej (Post-PF MF) i nadpłytkowości samoistnej (Post-ET MF) 
+z umiarkowaną do ciężkiej anemią z ryzykiem pośrednim-1, pośrednim-2 oraz wysokim: 
+ uprzednio leczonych inhibitorami JAK (populacja JAK-exp.), takimi jak ruksolitynib (RUX) oraz 
+ uprzednio nieleczonych inhibitorami JAK (populacja JAK-naive). 
+W ramach analizy problemu decyzyjnego uwzględniono następujące aspekty: 
+1. opis problemu zdrowotnego, 
+2. aktualne standardy postępowania w omawianym wskazaniu (practice guidelines) w Polsce i na 
+świecie, 
+3. opcje terapeutyczne dostępne w Polsce, 
+4. aktualny status rejestracyjny i refundacyjny poszczególnych opcji terapeutycznych w Polsce, 
+5. analizę rekomendacji dotyczących finansowania wnioskowanej interwencji wydanych przez 
+agencje HTA w Polsce i na świecie, 
+6. wybór opcji terapeutycznych, z którymi należy porównać wnioskowaną interwencję analizach 
+oceny technologii medycznych wraz z uzasadnieniem. 
+
+
+

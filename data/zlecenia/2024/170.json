@@ -1,0 +1,111 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8695-170-2024-zlc",
+ "pola": {
+  "produkt": "Jardiance, Empagliflozinum, tabl. powl., 10 mg, 14 szt., GTIN: 05909991138493, Jardiance, Empagliflozinum, tabl. powl., 10 mg, 30 szt., GTIN: 05909991138516, Jardiance, Empagliflozinum, tabl. powl., 10 mg, 60 szt., GTIN: 05909991138523, Jardiance, Empagliflozinum, tabl. powl., 10 mg, 28 szt., GTIN: 05909991138509",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku refundacyjnego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.3311.2024.2.EBI; PLR.4500.3313.2024.2.EBI; PLR.4500.3319.2024.2.EBI; PLR.4500.3321.2024.2.EBI; 26.09.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "13.12.2024r. BIP – 170/2024 analiza OT.423.0.11.2024 Sebastian Schubert – Boehringer Ingelheim Sp. z o.o W uwadze odniesiono się do komentarza analityków Agencji dotyczącego oceny wyboru komparatora. Wskazano na spełnienie warunków określonych przez Rozporządzenie Ministra Zdrowia w sprawie wymagań minimalnych (MZ 24/10/2023) jak i wytyczne HTA (AOTMiT 2016) zaznaczając, że żaden z wymienionych dokumentów nie obliguje wnioskodawców do porównania się w ramach analiz ze wszystkimi wskazanymi w wytycznych technologiami opcjonalnymi, a zwłaszcza z technologiami nierefundowanymi, a więc niestanowiącymi rzeczywistej praktyki klinicznej. Powtórzono również argumentację przedstawioną w odpowiedzi na pismo w sprawie wymagań minimalnych zaznaczając zasadność uwzględnienia jako komparatora zindywidualizowanego standardowego leczenia przeciwcukrzycowego (doustne leki przeciwcukrzycowe oraz insuliny stosowane w monoterapii lub skojarzeniu), które nie wyklucza możliwości porównania z refundowanymi schematami dwulekowymi. W odniesieniu do porównania z innymi refundowanymi flozynami podkreślono, żeinformacje o potencjalnym rozszerzeniu wskazań refundacyjnych dla innych flozyn nie były publicznie dostępne w chwili tworzenia analiz. Biorąc m.in. pod uwagę, że ogólnie inhibitory SGLT-2 są traktowane w wytycznych jako jedna grupa, o podobnej skuteczności, wskazano, że nie należy rozpatrywać, która z flozyn powinna zostać objęta refundacją w danej populacji, ale czy empagliflozyna jako przedstawiciel klasy leków (i ogólnie flozyny) powinna być refundowana. Zdaniem analityków Agencji dla prawidłowości procesu HTA, kluczowe jest uwzględnienie możliwie najszerszego spektrum technologii opcjonalnych, możliwych do zastosowania w danym stanie klinicznym. Ze względu na tożsamy zakres wskazania refundacyjnego dot. cukrzycy dla flozyn i możliwe jego ujednolicenie oraz fakt, iż flozyny jako grupa są rekomendowane do stosowania w ocenianej populacji należy wskazać na zasadność ich uwzględnienia jako komparatorów. Uwagi nie wpływają na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 170/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/170/AW/170_AW_OT.423.0.11.2024_Jardiance_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "fc5a885737f6baa37f4f1ab401a8e0dc2150dd0b2d2f66ca522c3bcb798ec666",
+   "rozmiar": 2829412,
+   "tekst": "teksty/aotmit/2024/170/AW_fc5a885737.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/170_AW_fc5a8857_170_AW_OT.423.0.11.2024_Jardiance_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 170/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/170/AW/170_AW_OT.423.0.11.2024_Jardiance_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "16a1a1d39dba66fa7f624355146c89c83efb88e061479539862d6900c8921fb9",
+   "rozmiar": 4119351,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/170_AW_16a1a1d3_170_AW_OT.423.0.11.2024_Jardiance_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 170/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/170/AW/170_AW_OT.423.0.11.2024_Jardiance_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e0f8e0ca475e9ffeb38a729792840024c41163874c243029949db253d384cd4e",
+   "rozmiar": 3703016,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/170_AW_e0f8e0ca_170_AW_OT.423.0.11.2024_Jardiance_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 170/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/170/AW/170_AW_OT.423.0.11.2024_Jardiance_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "ad9abbac7682b4bf68d004f67311075dff631b5754921dae6f4f07395f98937c",
+   "rozmiar": 1566359,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/170_AW_ad9abbac_170_AW_OT.423.0.11.2024_Jardiance_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 170/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/170/AW/170_AW_OT.423.0.11.2024_Jardiance_ODP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "3571a08cf7d831ac2e570a6d952376572b7cc720449fb30dcc4cbc8bd5174476",
+   "rozmiar": 528361,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/170_AW_3571a08c_170_AW_OT.423.0.11.2024_Jardiance_ODP.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 170/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/170/AWA/170_AWA_OT.423.0.11.2024_Jardiance_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "f110e4401ecb01d8b496e58ca8a3b4bcad96ec155e8a4d51b7645e9ca78478b4",
+   "rozmiar": 2016450,
+   "tekst": "teksty/aotmit/2024/170/AWA_f110e4401e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/170_AWA_f110e440_170_AWA_OT.423.0.11.2024_Jardiance_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 170/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/170/UW/170_UW_FORM_OT.423.0.11.2024_Jardiance.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "2fb646d22cf7d1af59d3e8f84fb4dcb4c866e1a9a2a4e189832f9e9afbbe20aa",
+   "rozmiar": 52643,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/170_UW_2fb646d2_170_UW_FORM_OT.423.0.11.2024_Jardiance.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 147/2024 do zlecenia 170/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/170/SRP/U_349_20241216_s_147_Jardiance_cukrzyca_w_ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "71b09efc35f4375c3ffdf0e54180f68ab2290d9c1b2fa63ee00cc5e7b39b2fbf",
+   "rozmiar": 386031,
+   "tekst": "teksty/aotmit/2024/170/SRP_71b09efc35.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/170_SRP_71b09efc_U_349_20241216_s_147_Jardiance_cukrzyca_w_ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 154/2024 do zlecenia 170/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/170/REK/BP%20RP%20nr%20154_2024%20Jardiance%20cukrzyca%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "4b7f86a15c5f18a934151d401e5156535de800aed1522e5e3991f03910dbe166",
+   "rozmiar": 472074,
+   "tekst": "teksty/aotmit/2024/170/REK_4b7f86a15c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/170_REK_4b7f86a1_BP_20RP_20nr_20154_2024_20Jardiance_20cukrzyca_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Sebastian Schubert – Boehringer Ingelheim Sp. z o.o"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Jardiance (empagliflozyna), we wskazaniu: cukrzyca typu 2, u pacjentów stosujących co najmniej jeden lek hipoglikemizujący, z HbA1c ≥7% oraz z bardzo wysokim ryzykiem sercowo-naczyniowym rozumianym jako: 1. potwierdzona choroba sercowo-naczyniowa, lub 2.uszkodzenie innych narządów objawiające się poprzez: białkomocz lub przerost lewej komory lub retinopatię, lub 3. obecność 3 lub więcej głównych czynników ryzyka spośród wymienionych poniżej: wiek ≥ 55 lat dla mężczyzn i ≥ 60 lat dla kobiet, dyslipidemia, nadciśnienie tętnicze, palenie tytoniu, otyłość,",
+ "awa_nr": "BIP – 170/2024 analiza OT.423.0.11.2024",
+ "utworzono": "2024-09-30 11:40:34",
+ "poprawiono": "2024-12-30 22:39:15",
+ "data_wplyniecia": "2024-09-26",
+ "nr": "170/2024",
+ "lp": 170,
+ "rok": 2024,
+ "produkt_lista": "Jardiance, Empagliflozinum, tabl. powl., 10 mg, 14 szt., GTIN: 05909991138493, Jardiance, Empagliflozinum, tabl. powl., 10 mg, 30 szt., GTIN: 05909991138516, Jardiance, Empagliflozinum, tabl. powl., 10 mg, 60 szt., GTIN: 05909991138523, Jardiance, Empagliflozinum, tabl. powl., 10 mg, 28 szt., GTIN: 05909991138509",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

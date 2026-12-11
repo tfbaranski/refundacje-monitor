@@ -1,0 +1,127 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8671-158-2024-zlc",
+ "pola": {
+  "produkt": "Shingrix, Szczepionka przeciw półpaścowi (rekombinowana, z adiuwantem), proszek i zawiesina do sporządzania zawiesiny do wstrzykiwań, 50 µg, 1 fiol. proszku + 1 fiol. 0,5 ml zawiesiny, GTIN: 05909991364885 we wskazaniu wynikającym ze złożonego wniosku refundacyjnego",
+  "wskazanie": "Wynikające ze złożonego wniosku refundacyjnego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2333.2023.9.WMO; 18.08.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji.",
+  "termin_uwag": "14.11.2024r. BIP – 158/2024 analiza OT.423.0.7.2024 Stowarzyszenie Ruch Onkologiczny PARS - Elżbieta Kozik W uwadze przedstawiono opinię dotyczącą możliwego ciężkiego przebiegu półpaśca u chorych onkologicznych, szczególnie poddawanych chemioterapii i radioterapii. Wskazano na konieczność zapewnienia tym pacjentom dostępu do odpowiedniej profilaktyki półpaśca. Uwaga nie wpływa na wnioskowanie z AWA. Dr n. med. Dagmara Pokorna-Kałwak W uwadze przedstawiono opinię na temat zasadności szczepienia przeciwko półpaścowi osób w wieku 50 lat i starszych oraz osób w wieku 18 lat i starszych o zwiększonym ryzyku zachorowania na półpasiec. Powołano się na wytyczne kliniczne i zalecenia Programu Szczepień Ochronnych (PSO) oraz doświadczenia ekspertów zajmujących się pacjentami onkologicznymi, pacjentami zakażonymi HIV, pacjentami wymagającymi przeszczepu, chorymi na wrzodziejące zapalenie jelita grubego, chorymi na stwardnienie rozsiane. Uwaga nie wpływa na wnioskowanie z AWA. Fundacji \"Onkocafe - Razem Lepiej\" – Anna Kupiecka W uwadze przedstawiono opinię na temat zasadności szczepienia przeciwko półpaścowi osób chorych onkologicznie. Zaapelowano o jak najszersze udostępnienie szczepień ochronnych wszystkim osobom immunoniekompetentnym. Uwaga nie wpływa na wnioskowanie z AWA. Dr hab. n. med. Bogdan Batko, prof. UAFM W uwadze przedstawiono opinię na temat zasadności szczepienia przeciwko półpaścowi osób z autoimmunizacyjnymi i autozapalnymi chorobami reumatycznymi (AIIRD), powołując się na wytyczne kliniczne American College of Rheumatology (ACR). Ponadto wymieniono grupy szczególnego ryzyka. Uwaga nie wpływa na wnioskowanie z AWA. Hematoonkologiczni - Stowarzyszenie chorych na nowotwory krwi i ich bliskich – Katarzyna Lisowska W uwadze przedstawiono opinię na temat zasadności szczepienia przeciwko półpaścowi osób z obniżoną odpornością, szczególnie z nowotworami krwi, w tym po przeszczepieniu szpiku. Wskazano na niezaspokojoną potrzebę zdrowotną w zakresie profilaktyki półpaśca. Uwaga nie wpływa na wnioskowanie z AWA. Prof. dr hab. n. med. Joanna Zajkowska W uwadze przedstawiono opinię na temat zasadności szczepienia przeciwko półpaścowi osób z obniżoną odpornością należących do grup ryzyka wyszczególnionych w analizie weryfikacyjnej Agencji. Powołano się na wytyczne kliniczne i zalecenia PSO. Uwaga nie wpływa na wnioskowanie z AWA. Prof. dr hab. n. med. Dagmara Mirowska-Guzel W uwadze przedstawiono opinię na temat zasadności szczepienia przeciwko półpaścowi osób z grup ryzyka wyszczególnionych w analizie weryfikacyjnej Agencji, w tym chorych na stwardnienie rozsiane i choroby ze spektrum zapalenia rdzenia kręgowego i nerwów wzrokowych (NMOSD). Powołano się na wytyczne kliniczne i ChPL szczepionki Shingrix. Uwaga nie wpływa na wnioskowanie z AWA. Prof. dr hab. n. med. Alina Kułakowska W uwadze przedstawiono opinię na temat zasadności szczepienia przeciwko półpaścowi osób z grup ryzyka wyszczególnionych w analizie weryfikacyjnej Agencji, w tym pacjentów neurologicznych. Przywołano polskie wytyczne kliniczne. Ponadto przedstawiono stanowisko, że mimo braku badań RCT dotyczących skuteczności szczepienia pacjentów neurologicznych, m.in. chorujących na stwardnienie rozsiane, o skuteczności szczepienia można wnioskować w oparciu o badania obejmujące pacjentów o obniżonej odporności wynikającej z innych jednostek chorobowych. Uwaga nie wpływa na wnioskowanie z AWA. Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych, tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie (oryginał) lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 158/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/158/AW/158_AW_Shingrix_OT.423.0.7.2024_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "975fd512aba6151bd507c772c19a043e166c9a249ab7a2af12218ce6c79b07db",
+   "rozmiar": 2264978,
+   "tekst": "teksty/aotmit/2024/158/AW_975fd512ab.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/158_AW_975fd512_158_AW_Shingrix_OT.423.0.7.2024_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 158/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/158/AW/158_AW_Shingrix_OT.423.0.7.2024_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "4a663ac78cbe864ba3e13657485c026bb001be0496f91103672d310a86a39edf",
+   "rozmiar": 3270706,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/158_AW_4a663ac7_158_AW_Shingrix_OT.423.0.7.2024_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 158/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/158/AW/158_AW_Shingrix_OT.423.0.7.2024_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "bd41c37a9a70475609f2005070f2464445583aa614cbfb4ea60a12804e4ff269",
+   "rozmiar": 3007872,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/158_AW_bd41c37a_158_AW_Shingrix_OT.423.0.7.2024_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 158/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/158/AW/158_AW_Shingrix_OT.423.0.7.2024_BIA_AR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "c1b2558c387ebcffe5a118db7f083a75dd6b59a654c66b08996addadd723a899",
+   "rozmiar": 1637324,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/158_AW_c1b2558c_158_AW_Shingrix_OT.423.0.7.2024_BIA_AR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Aneks do zlecenia 158/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/158/AW/158_AW_Shingrix_OT.423.0.7.2024_Aneks.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "2c68d0eff89b98dcc18623659bb248dae49ecee9dd197d00f0af7d6a0b03910b",
+   "rozmiar": 734591,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/158_AW_2c68d0ef_158_AW_Shingrix_OT.423.0.7.2024_Aneks.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 158/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/158/AW/158_AW_Shingrix_OT.423.0.7.2024_odp%20wym%20min.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "9e63b565cc2f6446a690ba549efd637f9c353bc4dfecc7f41d09e59b3c5bf6de",
+   "rozmiar": 90812,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/158_AW_9e63b565_158_AW_Shingrix_OT.423.0.7.2024_odp_20wym_20min.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 158/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/158/AWA/158_AWA_OT.423.0.7.2024_Shingrix_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "be495b2e9ba399aa51ecf614e2810f346f1b50923c9cff4d9af4c26673ad8333",
+   "rozmiar": 1672145,
+   "tekst": "teksty/aotmit/2024/158/AWA_be495b2e9b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/158_AWA_be495b2e_158_AWA_OT.423.0.7.2024_Shingrix_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 158/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/158/UW/158_UW_OT.423.0.7.2024_Shingrix.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "a61ced7a263961f6551fb2b6a8e2356961747a9794cb0af58c315ff8422baeaa",
+   "rozmiar": 51438,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/158_UW_a61ced7a_158_UW_OT.423.0.7.2024_Shingrix.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 124/2024 do zlecenia 158/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/158/SRP/U_305_20241118_s_124_Shingrix_w_ref_zacz_REOPTR%201.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e32b2e0c8ee02553211747457a5906b1769ef9b3630cdaa4b1e2f82536af5dcd",
+   "rozmiar": 448178,
+   "tekst": "teksty/aotmit/2024/158/SRP_e32b2e0c8e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/158_SRP_e32b2e0c_U_305_20241118_s_124_Shingrix_w_ref_zacz_REOPTR_201.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 129/2024 do zlecenia 158/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/158/REK/2024%2011%2019%20BP%20RP%20129_2024%20Shingrix%20pub%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "2724ae5e54e7187bb818e391ba11f13739f10da1b34ad10e22f6e121fd382a03",
+   "rozmiar": 402481,
+   "tekst": "teksty/aotmit/2024/158/REK_2724ae5e54.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/158_REK_2724ae5e_2024_2011_2019_20BP_20RP_20129_2024_20Shingrix_20pub_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Stowarzyszenie Ruch Onkologiczny PARS - Elżbieta Kozik",
+  "Dr n. med. Dagmara Pokorna-Kałwak",
+  "Fundacji \"Onkocafe - Razem Lepiej\" – Anna Kupiecka",
+  "Dr hab. n. med. Bogdan Batko, prof. UAFM",
+  "Hematoonkologiczni - Stowarzyszenie chorych na nowotwory krwi i ich bliskich – Katarzyna Lisowska",
+  "Prof. dr hab. n. med. Joanna Zajkowska",
+  "Prof. dr hab. n. med. Dagmara Mirowska-Guzel",
+  "Prof. dr hab. n. med. Alina Kułakowska"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją szczepionki Shingrix, szczepionka przeciw półpaścowi (rekombinowana, z adiuwantem), we wskazaniu: profilaktyka półpaśca oraz neuralgii półpaścowej u osób w wieku 18 lat i starszych o zwiększonym ryzyku zachorowania na półpasiec",
+ "awa_nr": "BIP – 158/2024 analiza OT.423.0.7.2024",
+ "utworzono": "2024-08-30 10:55:51",
+ "poprawiono": "2024-12-05 17:24:04",
+ "data_wplyniecia": "2024-08-18",
+ "nr": "158/2024",
+ "lp": 158,
+ "rok": 2024,
+ "produkt_lista": "Shingrix, Szczepionka przeciw półpaścowi (rekombinowana, z adiuwantem), proszek i zawiesina do sporządzania zawiesiny do wstrzykiwań, 50 µg, 1 fiol. proszku + 1 fiol. 0,5 ml zawiesiny, GTIN: 05909991364885 we wskazaniu wynikającym ze złożonego wniosku refundacyjnego",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

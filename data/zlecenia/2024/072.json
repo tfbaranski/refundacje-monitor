@@ -1,0 +1,108 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8491-72-2024-zlc",
+ "pola": {
+  "produkt": "Acarizax, Standaryzowany wyciąg alergenowy roztoczy kurzu domowego (Dermatophagoides pteronyssinus, Dermatophagoides farina), Liofilizat podjęzykowy, 12 SQ-HDM, 30, szt., GTIN: 05909991257521 w kategorii w aptece na receptę we wskazaniu określonym stanem klinicznym, we wskazaniu wynikającym ze złożonego wniosku refundacyjnego",
+  "wskazanie": "we wskazaniu określonym stanem klinicznym, we wskazaniu wynikającym ze złożonego wniosku refundacyjnego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.935.2024.2.RBO; 11.04.2024",
+  "dotyczy": "przygotowania analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji.",
+  "termin_uwag": "20.06.2024r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 72/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/072/AW/APD_Acarizax_bezp.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "993148c8424fa13351c1c393dca67b8d4a384ca98fc360deb288ce50b96c3600",
+   "rozmiar": 5839385,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/072_AW_993148c8_APD_Acarizax_bezp.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 72/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/072/AW/AK_Acarizax_bezp.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "114ab88360a65f9df65c38b54f069f97031c4d635969128937b4aa26e6d36f32",
+   "rozmiar": 8859894,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/072_AW_114ab883_AK_Acarizax_bezp.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 72/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/072/AW/CMA_CUA_Acarizax_bezp.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "83499e9481913f02243fb11285f6819e84760b8c9737261ceb1b7dd9f279751a",
+   "rozmiar": 4174998,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/072_AW_83499e94_CMA_CUA_Acarizax_bezp.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 72/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/072/AW/BIA_Acarizax_bezp.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "2481f50b3ed641065fa82c29f2d738010640963ec9f1872bcc64c957c8e6427d",
+   "rozmiar": 3008364,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/072_AW_2481f50b_BIA_Acarizax_bezp.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 72/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/072/AW/Uzupełnienia_do%20analiz%20HTA_Acarizax_bezp.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "28d6894c90ec6c5afa4977b870a219cfd721b9db458878c20f3dd5d9be8130aa",
+   "rozmiar": 1681788,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/072_AW_28d6894c_Uzupenienia_do_20analiz_20HTA_Acarizax_bezp.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 72/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/072/AWA/2024%2006%2012%20OT%20AWA%20Acarizax%20MZ%20BIA-REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "c472db78b72cc395d39f258de65aa6112d08faaf733c72895f31062b287ea75c",
+   "rozmiar": 1148079,
+   "tekst": "teksty/aotmit/2024/072/AWA_c472db78b7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/072_AWA_c472db78_2024_2006_2012_20OT_20AWA_20Acarizax_20MZ_20BIA-REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 72/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/072/UW/72_UW_FORM_OT.423.0.1.2024_Acarizax.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "6c6dc5271f356fc4c51598e94a5fd5f5b5570247548541e7983d7c60b4098ec7",
+   "rozmiar": 62922,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/072_UW_6c6dc527_72_UW_FORM_OT.423.0.1.2024_Acarizax.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 60/2024 do zlecenia 72/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/072/SRP/U_158_20240624_s_60_Acarizax_w_ref%20zacz%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "5a96d86b5aae60e4572201d1cc0c36ecd6e48c85de6c42464536710ff6a55cc1",
+   "rozmiar": 384680,
+   "tekst": "teksty/aotmit/2024/072/SRP_5a96d86b5a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/072_SRP_5a96d86b_U_158_20240624_s_60_Acarizax_w_ref_20zacz_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 63/2024 do zlecenia 72/2024.",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/072/REK/2024%2006%2027%20BP%20Rekomendacja%20nr%2063_2024%20Acarizax%20publikacja%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e7cfe0d384ac394f27b38ce0ab1d344a1407e661f9a9491cb57ab6e42200a9ad",
+   "rozmiar": 405364,
+   "tekst": "teksty/aotmit/2024/072/REK_e7cfe0d384.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/072_REK_e7cfe0d3_2024_2006_2027_20BP_20Rekomendacja_20nr_2063_2024_20Acarizax_20publikacja_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-04-24 14:15:02",
+ "poprawiono": "2024-08-21 11:41:06",
+ "data_wplyniecia": "2024-04-11",
+ "nr": "72/2024",
+ "lp": 72,
+ "rok": 2024,
+ "produkt_lista": "Acarizax, Standaryzowany wyciąg alergenowy roztoczy kurzu domowego (Dermatophagoides pteronyssinus, Dermatophagoides farina), Liofilizat podjęzykowy, 12 SQ-HDM, 30, szt., GTIN: 05909991257521 w kategorii w aptece na receptę we wskazaniu określonym stanem klinicznym, we wskazaniu wynikającym ze złożonego wniosku refundacyjnego",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

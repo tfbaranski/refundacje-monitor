@@ -1,0 +1,110 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8602-124-2024-zlc",
+ "pola": {
+  "produkt": "Lonsurf, Trifluridinum + Tipiracilum, tabl. powl., 20 mg + 8,19 mg, 60 tabl., GTIN: 05901571320649,Lonsurf, Trifluridinum + Tipiracilum, tabl. powl., 20 mg + 8,19 mg, 20 tabl., GTIN: 05901571320632,Lonsurf, Trifluridinum + Tipiracilum, tabl. powl., 15 mg + 6,14 mg, 60 tabl., GTIN: 05901571320625,Lonsurf, Trifluridinum + Tipiracilum, tabl. powl., 15 mg + 6,14 mg, 20 tabl., GTIN: 05901571320618",
+  "wskazanie": "We wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1382.2024.20.DWI PLR.4500.1383.2024.16.DWI PLR.4500.1384.2024.18.DWI PLR.4500.1385.2024.21.DWI; 23.07.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "25.10.2024r. BIP- 124/20204 analiza Nr: OT.423.1.46.2024 Łukasz Borowiec Uwaga nr 1 W uwadze wskazano na błędny zapis w Tabeli nr 7, str. 17 AWA, dotyczący liczby pacjentów w programie lekowym B.4. Wystąpiło opisane w uwadze przesunięcie wartości w tabeli o 1 rok w prawo. Uwaga zasadna. Uwaga nie wpływa na wnioskowanie. Uwaga nr 2 W uwadze wskazano na błędny zapis w Tabeli nr 9, str. 22 AWA, dotyczący kwoty refundacji dla BEW w 2023 r w programie lekowym B.4. – powinna wynieść 0 zł. Wystąpiło opisane w uwadze przeklejenie kwoty z roku 2014. Uwaga zasadna. Uwaga nie wpływa na wnioskowanie."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 124/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/124/AW/124_AW_OT.423.1.46.2024_Lonsurf_APD_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "3443ed82ae2d7cf7f062ff4e3038adc4e2ac161c91bc6add6ce5345d1372f6b7",
+   "rozmiar": 21467532,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/124_AW_3443ed82_124_AW_OT.423.1.46.2024_Lonsurf_APD_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 124/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/124/AW/124_AW_OT.423.1.46.2024_Lonsurf_AKL_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "31d2961f2801ca2bbab79074df5d9f34d0865b1b1b76adeecb20073217635f6c",
+   "rozmiar": 31736689,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/124_AW_31d2961f_124_AW_OT.423.1.46.2024_Lonsurf_AKL_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 124/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/124/AW/124_AW_OT.423.1.46.2024_Lonsurf_AE_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "0f4749797e6f44f92635b0dfa33e5670bc1cc31b1ef98b43eb77f0e4d8bfd3e6",
+   "rozmiar": 23758305,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/124_AW_0f474979_124_AW_OT.423.1.46.2024_Lonsurf_AE_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 124/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/124/AW/124_AW_OT.423.1.46.2024_Lonsurf_BIA_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "2c09a341dfe3ba061b705f233aaee7882141e76c33221859efb7e07692a9034a",
+   "rozmiar": 10370807,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/124_AW_2c09a341_124_AW_OT.423.1.46.2024_Lonsurf_BIA_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 124/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/124/AW/124_AW_OT.423.1.46.2024_Lonsurf_Uzupełnienie_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "aa0fa542d63619800c07ecaa1e045e106fa88f7cb4a2b9ada93396f784985926",
+   "rozmiar": 18870036,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/124_AW_aa0fa542_124_AW_OT.423.1.46.2024_Lonsurf_Uzupenienie_czarne.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 124/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/124/AWA/124_AWA_OT.423.46.2024_Lonsurf_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "6ae39475e5cb9e5f5c015d76d46a417a6d1da7bd552d2ef4693e60423747a69c",
+   "rozmiar": 1447374,
+   "tekst": "teksty/aotmit/2024/124/AWA_6ae39475e5.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/124_AWA_6ae39475_124_AWA_OT.423.46.2024_Lonsurf_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 124/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/124/UW/124_UW_FORM_OT_423.1.46.2024_Lonsurf.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "3ab7c52beec3fe0973838c092c6bfc5f782a284dd10516b1623cf48bd1ae28a3",
+   "rozmiar": 60824,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/124_UW_3ab7c52b_124_UW_FORM_OT_423.1.46.2024_Lonsurf.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 112/2024 do zlecenia 124/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/124/SRP/U_286_20241028_s_112_Lonsurf_w_ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "39483f8aaf9bd865ebcccfe19d858264bb1afaa15c78148df1bdaa4229c64f96",
+   "rozmiar": 346218,
+   "tekst": "teksty/aotmit/2024/124/SRP_39483f8aaf.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/124_SRP_39483f8a_U_286_20241028_s_112_Lonsurf_w_ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 117/2024 do zlecenia 124/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/124/REK/BP%20RP%20117_2024%20Lonsurf%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "ee400f375ff650ae3e4458896884196f42a7e22f9dba7315c94c1efe96ab0122",
+   "rozmiar": 446174,
+   "tekst": "teksty/aotmit/2024/124/REK_ee400f375f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/124_REK_ee400f37_BP_20RP_20117_2024_20Lonsurf_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Łukasz Borowiec"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Lonsurf (Trifluridinum + Tipiracilum) w ramach programu lekowego B.4: „Leczenie chorych na raka jelita grubego (ICD-10: C18–C20)”",
+ "awa_nr": "BIP- 124/20204 analiza Nr: OT.423.1.46.2024",
+ "utworzono": "2024-08-01 16:14:49",
+ "poprawiono": "2024-11-08 12:36:15",
+ "data_wplyniecia": "2024-07-23",
+ "nr": "124/2024",
+ "lp": 124,
+ "rok": 2024,
+ "produkt_lista": "Lonsurf, Trifluridinum + Tipiracilum, tabl. powl., 20 mg + 8,19 mg, 60 tabl., GTIN: 05901571320649,Lonsurf, Trifluridinum + Tipiracilum, tabl. powl., 20 mg + 8,19 mg, 20 tabl., GTIN: 05901571320632,Lonsurf, Trifluridinum + Tipiracilum, tabl. powl., 15 mg + 6,14 mg, 60 tabl., GTIN: 05901571320625,Lonsurf, Trifluridinum + Tipiracilum, tabl. powl., 15 mg + 6,14 mg, 20 tabl., GTIN: 05901571320618",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

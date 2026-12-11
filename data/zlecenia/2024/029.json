@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8374-29-2024-zlc",
+ "pola": {
+  "produkt": "MCT Oil, płyn doustny",
+  "wskazanie": "padaczka lekooporna, deficyt transportera glukozy GLUT-1",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45341.1450.2023.1.AB; 14.03.2024",
+  "dotyczy": "zbadanie zasadności wydawania zgód na refundację środka spożywczego specjalnego przeznaczenia żywieniowego"
+ },
+ "dokumenty": [
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 42/2024 do zlecenia 29/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/029/SRP/U_101_20240429_s_42_MCT%20Oil_import_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "87b1891233d5f0521935ae00538e64596adef25eb57773c9e0e93fbf2d522f0a",
+   "rozmiar": 259315,
+   "tekst": "teksty/aotmit/2024/029/SRP_87b1891233.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/029_SRP_87b18912_U_101_20240429_s_42_MCT_20Oil_import_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/029/RPT/2024%2004%2024%20WS.4211.8.2024_Import%20docelowy%20MCT%20Oil.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "0789a0f87554ffa324b5d30170dd0c60fa5ff497fcc71605e047caf0436d3ba4",
+   "rozmiar": 755328,
+   "tekst": "teksty/aotmit/2024/029/RPT_0789a0f875.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/029_RPT_0789a0f8_2024_2004_2024_20WS.4211.8.2024_Import_20docelowy_20MCT_20Oil.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 044/2024 do zlecenia 29/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/029/REK/MCT.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "651947fa31b3d6e003b5791a0af5b84023f8f0ca47a93f1bed3d7d3f97d76e5a",
+   "rozmiar": 339708,
+   "tekst": "teksty/aotmit/2024/029/REK_651947fa31.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/029_REK_651947fa_MCT.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-03-19 15:03:00",
+ "poprawiono": "2024-08-21 11:45:52",
+ "data_wplyniecia": "2024-03-14",
+ "nr": "29/2024",
+ "lp": 29,
+ "rok": 2024,
+ "produkt_lista": "MCT Oil, płyn doustny",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

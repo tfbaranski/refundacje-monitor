@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8523-88-2024-zlc",
+ "pola": {
+  "produkt": "Citrulline 200, saszetki 4 g; Citrulline 1000, saszetki 4 g oraz L-Citrulline, proszek, puszka 100 g we wskazaniach: deficyt transkarbamylazy ornitynowej, deficyt syntazy karbamylofosforanu 1, lizynuryczn anietolerancja białka",
+  "wskazanie": "deficyt transkarbamylazy ornitynowej, deficyt syntazy karbamylofosforanu 1, lizynuryczna nietolerancja białka",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45341.395.2024.2.KSz; 07.05.2024",
+  "dotyczy": "zbadania zasadności wydawania zgód na refundację środków spożywczych specjalnego przeznaczenia żywieniowego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/088/RPT/OT.4211.15.2024_Citrulline%20L-Citrulline%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "e5572ca8886937b22e31ec9d4da1e5748ed342ca9a8abc8b0caa3e5afb1070cc",
+   "rozmiar": 761995,
+   "tekst": "teksty/aotmit/2024/088/RPT_e5572ca888.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/088_RPT_e5572ca8_OT.4211.15.2024_Citrulline_20L-Citrulline_20BIP.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 109/2024 do zlecenia 88/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/088/SRP/U_273_20241014_s_109_Citrulline_import_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "816de269ad59deeaf989090787b7a6444a00fb7dab7759b0da837df66f89d93c",
+   "rozmiar": 255576,
+   "tekst": "teksty/aotmit/2024/088/SRP_816de269ad.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/088_SRP_816de269_U_273_20241014_s_109_Citrulline_import_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacji nr 113/2024 do zlecenia MZ nr 88/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/088/REK/2024%2010%2031%20BP.410.113.2024.MZ_Citrulline_L-Citrulline_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "aaa60d93e253dbf4c81b2d5964e6522fb2552c3a836ad56104d8df7808355768",
+   "rozmiar": 342669,
+   "tekst": "teksty/aotmit/2024/088/REK_aaa60d93e2.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/088_REK_aaa60d93_2024_2010_2031_20BP.410.113.2024.MZ_Citrulline_L-Citrulline_BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-05-08 14:58:31",
+ "poprawiono": "2024-11-07 17:23:24",
+ "data_wplyniecia": "2024-05-07",
+ "nr": "88/2024",
+ "lp": 88,
+ "rok": 2024,
+ "produkt_lista": "Citrulline 200, saszetki 4 g; Citrulline 1000, saszetki 4 g oraz L-Citrulline, proszek, puszka 100 g we wskazaniach: deficyt transkarbamylazy ornitynowej, deficyt syntazy karbamylofosforanu 1, lizynuryczn anietolerancja białka",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

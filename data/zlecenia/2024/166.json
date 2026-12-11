@@ -1,0 +1,108 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8687-166-2024-zlc",
+ "pola": {
+  "produkt": "Libtayo, Cemiplimabum, Koncentrat do sporządzania roztworu do infuzji, 350 mg, 7 ml, GTIN: 05909991408329",
+  "wskazanie": "wynikające ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2534.2024.18.MKO; 12.09.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "22.11.2024r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 166/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/166/AW/166_AW_OT.423.1.56.2024_Libtayo_APD_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "fd0de75305eeecb78606fc0abf35509e3720a1b5abed6cd69feb38ec483ae692",
+   "rozmiar": 15335720,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/166_AW_fd0de753_166_AW_OT.423.1.56.2024_Libtayo_APD_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 166/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/166/AW/166_AW_OT.423.1.56.2024_Libtayo_AKL_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "9863d43d970c8e34d1baf437fc40cd634071086684558b5ebf59f0d5c7aaa931",
+   "rozmiar": 20334600,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/166_AW_9863d43d_166_AW_OT.423.1.56.2024_Libtayo_AKL_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 166/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/166/AW/166_AW_OT.423.1.56.2024_Libtayo_AE_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "72fa3eb491c542106e864166cc718b5ebe7e6fc2f4cf6e649b9ee981e6131949",
+   "rozmiar": 13908607,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/166_AW_72fa3eb4_166_AW_OT.423.1.56.2024_Libtayo_AE_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 166/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/166/AW/166_AW_OT.423.1.56.2024_Libtayo_BIA_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "f15e4e88ba5ca5bd3ed9918a46abe21c40538d61e0c04c2db4c7d183d1cf67af",
+   "rozmiar": 8514719,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/166_AW_f15e4e88_166_AW_OT.423.1.56.2024_Libtayo_BIA_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 166/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/166/AW/166_AW_OT.423.1.56.2024_Libtayo_Uzupelnienia_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "a33cee74d2cf97623f9dd420a211640e3a3d39b7b468adb2ff09e5996fa1a9d9",
+   "rozmiar": 2985494,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/166_AW_a33cee74_166_AW_OT.423.1.56.2024_Libtayo_Uzupelnienia_czarne.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 166/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/166/AWA/166_AWA_OT.423.1.56.2024_Libtayo_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "8c94e4123b05ec7d897aea44c0ab430f4533e765b104363bf2f3fcb3d389718f",
+   "rozmiar": 1524440,
+   "tekst": "teksty/aotmit/2024/166/AWA_8c94e4123b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/166_AWA_8c94e412_166_AWA_OT.423.1.56.2024_Libtayo_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 166/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/166/UW/166_UW_FORM_OT_423.1.56.2024_Libtayo.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "5cad9e9060c61e42296747d30d5d0f327ba141ec03ccbd7df8e72b2038472d2b",
+   "rozmiar": 60769,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/166_UW_5cad9e90_166_UW_FORM_OT_423.1.56.2024_Libtayo.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 131/2024 do zlecenia 166/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/166/SRP/U_313_20241125_s_131_Libtayo_rak%20szyjki%20macicy_w%20ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "74b54e6d90c5364314798bb1c6b077e3dbf0c424d33936537998dc89a548a7e7",
+   "rozmiar": 334845,
+   "tekst": "teksty/aotmit/2024/166/SRP_74b54e6d90.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/166_SRP_74b54e6d_U_313_20241125_s_131_Libtayo_rak_20szyjki_20macicy_w_20ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/166/REK/2024%2011%2027%20BP%20Rekomendacja%20nr%20136_2024%20Libtayo%20publikacja%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "1db6ac0eb85508ee97eaed8436dcc64c7f507fe82cb99c33dab19901de15c164",
+   "rozmiar": 350190,
+   "tekst": "teksty/aotmit/2024/166/REK_1db6ac0eb8.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/166_REK_1db6ac0e_2024_2011_2027_20BP_20Rekomendacja_20nr_20136_2024_20Libtayo_20publikacja_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-09-27 11:23:07",
+ "poprawiono": "2024-12-05 17:12:28",
+ "data_wplyniecia": "2024-09-12",
+ "nr": "166/2024",
+ "lp": 166,
+ "rok": 2024,
+ "produkt_lista": "Libtayo, Cemiplimabum, Koncentrat do sporządzania roztworu do infuzji, 350 mg, 7 ml, GTIN: 05909991408329",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

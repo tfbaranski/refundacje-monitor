@@ -1,0 +1,33 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8821-232-2024-zlc",
+ "pola": {
+  "produkt": "Przygotowanie opinii Rady Przejrzystości dotyczącej zastosowania docetakselu we wskazaniu pozarejestracyjnym obejmującym nowotwór złośliwy przełyku (kod ICD-10: C15) w przypadku leczenia pacjentów chorych na gruczolakoraka przełyku w schematach radyklanej chemioterapii oraz paliatywnej chemioterapii, w ramach kategorii dostępności refundacyjnej: lek stosowany w chemioterapii we wskazaniu określonym stanem klinicznym",
+  "wskazanie": "pozarejestracyjne obejmujące nowotwór złośliwy przełyku (kod ICD-10: C15) w przypadku leczenia pacjentów chorych na gruczolakoraka przełyku w schematach radyklanej chemioterapii oraz paliatywnej chemioterapii, w ramach kategorii dostępności refundacyjnej: lek stosowany w chemioterapii we wskazaniu określonym stanem klinicznym",
+  "podstawa": "art. 40 ust. 1 ust. ref.",
+  "znak": "PLR2.4504.1154.2024.DW; 03.12.2024",
+  "dotyczy": "przygotowania opinii Rady Przejrzystości"
+ },
+ "dokumenty": [
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 35/2025 do zlecenia 232/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/232/ORP/U_63_20250224_o_35_docetaksel_off%20label_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "26ef5670a97b9a52d8cfd81d00b81843212a7d6716108679a5d07e03b30a96af",
+   "rozmiar": 273927,
+   "tekst": "teksty/aotmit/2024/232/ORP_26ef5670a9.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024/232_ORP_26ef5670_U_63_20250224_o_35_docetaksel_off_20label_zacz.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2024-12-19 16:59:36",
+ "poprawiono": "2025-03-13 14:23:55",
+ "data_wplyniecia": "2024-12-03",
+ "nr": "232/2024",
+ "lp": 232,
+ "rok": 2024,
+ "produkt_lista": "Przygotowanie opinii Rady Przejrzystości dotyczącej zastosowania docetakselu we wskazaniu pozarejestracyjnym obejmującym nowotwór złośliwy przełyku (kod ICD-10: C15) w przypadku leczenia pacjentów chorych na gruczolakoraka przełyku w schematach radyklanej chemioterapii oraz paliatywnej chemioterapii, w ramach kategorii dostępności refundacyjnej: lek stosowany w chemioterapii we wskazaniu określonym stanem klinicznym",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}

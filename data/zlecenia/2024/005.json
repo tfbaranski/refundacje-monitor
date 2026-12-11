@@ -1,0 +1,128 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2024/1033-materialy-2024/8315-5-2024-zlc",
+ "pola": {
+  "produkt": "Camzyos, Mavacamtenum, kaps. twarde, 2,5 mg, 28 szt., GTIN: 08027950800728,Camzyos, Mavacamtenum, kaps. twarde, 5 mg, 28 szt., GTIN: 08027950800735,Camzyos, Mavacamtenum, kaps. twarde, 15 mg, 28 szt., GTIN: 08027950800759,Camzyos, Mavacamtenum, kaps. twarde, 10 mg, 28 szt., GTIN: 08027950800742",
+  "wskazanie": "we wskazaniu wynikającym ze złożonego wniosku i treści uzgodnionego programu lekowego",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2116.2023.13.DGO; PLR.4500.2117.2023.13.DGO; PLR.4500.2118.2023.16.DGO; PLR.4500.2119.2023.13.DGO; 25.01.2024",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "28.03.2024r. BIP – 5/2024, analiza OT.423.1.3.2024 Wniosek o objęcie refundacją leku Camzyos (mawakamten) w ramach programu lekowego „Leczenie pacjentów z przerostową kardiomiopatią zawężającą (ICD-10 I42.1)” Agnieszka Kubańska-Pachołek W uwadze przedstawiono krótkie podsumowanie problemu zdrowotnego oraz opinię na temat zasadności refundacji mawamkatenu. Uwaga nie wpływa na wnioskowanie. Agnieszka Wołczenko W uwadze przedstawiono opinię na temat zasadności refundacji mawamkatenu. Uwaga nie wpływa na wnioskowanie. Wojciech Wojakowski W uwadze przedstawiono propozycję zmiany w opisie kryteriów kwalifikacji do programu lekowego, pozwalającej na włączenie pacjentów biorących udział w badaniach klinicznych. Uwaga nie wpływa na wnioskowanie. Marta Załęska-Kocięcka W uwadze przedstawiono krótkie podsumowanie problemu zdrowotnego, opinię na temat zasadności refundacji mawamkatenu oraz jego status rejestracyjny. Uwaga nie wpływa na wnioskowanie. Ryszard Roszczyk W uwadze przedstawiono krótkie podsumowanie problemu zdrowotnego oraz opinię na temat zasadności refundacji mawamkatenu. Uwaga nie wpływa na wnioskowanie. Anna Frycz-Kurek W uwadze przedstawiono korzyści wynikające ze stosowania mawamkatenu. Uwaga nie wpływa na wnioskowanie. Łukasz Mazurkiewicz W uwadze przedstawiono korzyści wynikające ze stosowania mawamkatenu. Uwaga nie wpływa na wnioskowanie oraz zwrócono uwagę na podwyższone ryzyko okołozabiegowe zabiegów inwazyjnych stosowanych w leczeniu kardiomiopatii przerostowej. Uwaga nie wpływa na wnioskowanie. Katarzyna Pawluczyk Uwaga: W uwadze odniesiono się założeń przyjętych w reanalizie Agencji. Reanaliza przedstawiania jest wraz z wariantem podstawowym wnioskodawcy. Jej przeprowadzenie miało na celu zaadresowanie ograniczeń związanych z modelowaniem efektów zdrowotnych. Podobne założenia zostały przyjęte w innych zidentyfikowanych przez Agencję modelach ekonomicznych. Uwaga nie wpływa na wnioskowanie. Pozostałe uwagi Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 5/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/005/AW/5_AWA_OT.423.1.3.2024_Camzyos_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "d6b49661fa39735aefc281ccf180e25edfc53f6464c873f6056ba8696e34fe78",
+   "rozmiar": 3417127,
+   "tekst": "teksty/aotmit/2024/005/AW_d6b49661fa.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/005_AW_d6b49661_5_AWA_OT.423.1.3.2024_Camzyos_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 5/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/005/AW/5_AWA_OT.423.1.3.2024_Camzyos_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "220d58b3460a09127bd628afdf15077d3dbb757b0723770077c7612cfbb4eebc",
+   "rozmiar": 3975023,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/005_AW_220d58b3_5_AWA_OT.423.1.3.2024_Camzyos_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 5/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/005/AW/5_AWA_OT.423.1.3.2024_Camzyos_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "2c3206f192fabc88888fab51771e7418214d20db481a7b9397ea51c98d7becd4",
+   "rozmiar": 1597868,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/005_AW_2c3206f1_5_AWA_OT.423.1.3.2024_Camzyos_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 5/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/005/AW/5_AWA_OT.423.1.3.2024_Camzyos_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "f24cf16e66d778f29f33503a2435864cec16c3e4b8b102dc0c284bf79bd93501",
+   "rozmiar": 1072927,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/005_AW_f24cf16e_5_AWA_OT.423.1.3.2024_Camzyos_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza racjonalizacyjna do zlecenia 5/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/005/AW/5_AWA_OT.423.1.3.2024_Camzyos_AR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "9fd2895936ee9ef418f06a9f2be777f45409cbdebc63d2620928bc0f637741aa",
+   "rozmiar": 392976,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/005_AW_9fd28959_5_AWA_OT.423.1.3.2024_Camzyos_AR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Aneks do zlecenia 5/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/005/AW/5_AWA_OT.423.1.3.2024_Camzyos_odpowiedź%20na%20minimalne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "348e85c23f844c15dad9a8c83a205c48e4ccea83b114d2ac410ad5016bca2351",
+   "rozmiar": 347966,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/005_AW_348e85c2_5_AWA_OT.423.1.3.2024_Camzyos_odpowiedz_20na_20minimalne.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 5/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/005/AWA/5_AWA_OT.423.1.3.2024_Camzyos_AOTM_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "d7a27d13103bc3667ad9334cd09d01bc5ee4e496de06cd61e266b7eb1a091d0c",
+   "rozmiar": 879844,
+   "tekst": "teksty/aotmit/2024/005/AWA_d7a27d1310.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/005_AWA_d7a27d13_5_AWA_OT.423.1.3.2024_Camzyos_AOTM_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 5/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/005/UW/5_UW_FORM_OT.423.1.3.2024_Camzyos.docx",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "11d22aa41db737073821cac96090a8fff99f7f3f749978e656965a4244c4f38e",
+   "rozmiar": 59753,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/005_UW_11d22aa4_5_UW_FORM_OT.423.1.3.2024_Camzyos.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 26/2024 do zlecenia 5/2024",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/005/SRP/U_66_20240402_s_26_Camzyos_mavacamtenum_w_ref.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "974ae48309b57aa4339876514ba94f0ced8e33d250abe899f68eca8762b585f8",
+   "rozmiar": 286952,
+   "tekst": "teksty/aotmit/2024/005/SRP_974ae48309.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/005_SRP_974ae483_U_66_20240402_s_26_Camzyos_mavacamtenum_w_ref.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 28/2024 do zlecenia MZ nr 5/2024.",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2024/005/REK/2024%2004%2004%20BP%20RP%2028_2024%20Camzyos%20publikacja%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00",
+   "sha": "08b515dbc531fe0c7c17079cb0148cc0331f2a664b1bc75da51b36f8bea3329d",
+   "rozmiar": 320181,
+   "tekst": "teksty/aotmit/2024/005/REK_08b515dbc5.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2024-2/005_REK_08b515db_2024_2004_2004_20BP_20RP_2028_2024_20Camzyos_20publikacja_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Agnieszka Kubańska-Pachołek",
+  "Agnieszka Wołczenko",
+  "Wojciech Wojakowski",
+  "Marta Załęska-Kocięcka",
+  "Ryszard Roszczyk",
+  "Anna Frycz-Kurek",
+  "Łukasz Mazurkiewicz",
+  "Katarzyna Pawluczyk",
+  "Pozostałe uwagi"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Camzyos (mawakamten) w ramach programu lekowego „Leczenie pacjentów z przerostową kardiomiopatią zawężającą (ICD-10 I42.1)”",
+ "awa_nr": "BIP – 5/2024, analiza OT.423.1.3.2024",
+ "utworzono": "2024-02-05 18:19:38",
+ "poprawiono": "2024-06-04 15:29:52",
+ "data_wplyniecia": "2024-01-25",
+ "nr": "5/2024",
+ "lp": 5,
+ "rok": 2024,
+ "produkt_lista": "Camzyos, Mavacamtenum, kaps. twarde, 2,5 mg, 28 szt., GTIN: 08027950800728,Camzyos, Mavacamtenum, kaps. twarde, 5 mg, 28 szt., GTIN: 08027950800735,Camzyos, Mavacamtenum, kaps. twarde, 15 mg, 28 szt., GTIN: 08027950800759,Camzyos, Mavacamtenum, kaps. twarde, 10 mg, 28 szt., GTIN: 08027950800742",
+ "pierwsze_wykrycie": "2026-12-11T10:38:34+00:00"
+}
