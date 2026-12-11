@@ -105,6 +105,10 @@ def smtp_conf():
     return None
 
 
+DOMYSLNY_NADAWCA = "Monitor refundacji <raporty@programylekowe.info.pl>"
+DARMOWE = {"gmail.com", "googlemail.com", "wp.pl", "o2.pl", "onet.pl", "interia.pl", "outlook.com", "hotmail.com", "yahoo.com", "icloud.com"}
+
+
 def nadawca():
     """Nadawca w formacie przyjmowanym przez Resend: „Nazwa <adres@domena>” (odporny na spacje, cudzysłowy, nową linię)."""
     raw = (os.environ.get("MAIL_FROM") or os.environ.get("SMTP_USER") or "").strip().strip('"\'').strip()
@@ -112,8 +116,10 @@ def nadawca():
     if "@" not in addr:
         m = re.search(r"[\w.+-]+@[\w-]+(\.[\w-]+)+", raw)
         addr = m.group(0) if m else addr
-    if "@" not in addr:
-        sys.exit("MAIL_FROM nie zawiera poprawnego adresu e-mail.")
+    if "@" not in addr or addr.split("@")[1].lower() in DARMOWE:
+        # Resend wysyła tylko z domen zweryfikowanych na koncie – tak jak przetargi NFZ: raporty@programylekowe.info.pl
+        print("MAIL_FROM nie jest adresem w zweryfikowanej domenie – używam", DOMYSLNY_NADAWCA)
+        return DOMYSLNY_NADAWCA
     print("Nadawca: adres w domenie", addr.split("@")[1], "| nazwa:", "tak" if name else "nie")
     return formataddr((name or "Monitor refundacji", addr))
 
