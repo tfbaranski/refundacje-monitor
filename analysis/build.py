@@ -113,7 +113,7 @@ def wnioskodawca(rec, texts, docs_only=False):
                     r"Wnioskodawc[ay][^\n]{0,30}\n\s*([^\n]{3,160})"):
             for m in re.finditer(pat, head, re.I):
                 c = _clean_company(m.group(1))
-                if COMPANY.search(c) and len(c) > 4:
+                if COMPANY.search(c) and len(c) > 4 and not re.search(r"Rekomendacj|Prezes|Agencj|AOTM|z dnia|Stanowisk", c, re.I):
                     return {"nazwa": c, "zrodlo": src}
     if docs_only:
         return None
@@ -447,7 +447,10 @@ def main():
             "obszar": PROG_BY_CODE.get(prog, {}).get("cat") if prog else None,
             "data_wplyniecia": iso(wpl), "data_wniosku": iso(wniosek), "rok_wniosku": wniosek.year if wniosek else int(rec["rok"]), "termin_12m": iso(termin),
             "dni_od_wniosku": elapsed, "po_terminie": bool(termin and TODAY > termin and status != "obwieszczenie"),
-            "status": status, "status_opis": dict(ETAPY)[status], "nastepny": nxt, "flagi": flags,
+            "status": status, "status_opis": dict(ETAPY)[status],
+            "refundacja_od": min((e["wejscie"] for e in ev if e["etap"] == "obwieszczenie" and e.get("wejscie")), default=None),
+            "dlugosc_dni": (parse_date(min(e["wejscie"] for e in ev if e["etap"] == "obwieszczenie" and e.get("wejscie"))) - wniosek).days
+            if wniosek and any(e["etap"] == "obwieszczenie" and e.get("wejscie") for e in ev) else None, "nastepny": nxt, "flagi": flags,
             "rekomendacja": rek, "stanowisko_rp": srp, "zalecenia": zal, "powody": pow_, "zdarzenia": ev,
             "dokumenty": [{"typ": d["typ"], "nazwa": d["nazwa"], "url": d["url"], "archiwum": d.get("archiwum"), "rozmiar": d.get("rozmiar"),
                            "wykryto": (d.get("pierwsze_wykrycie") or "")[:10]} for d in docs],

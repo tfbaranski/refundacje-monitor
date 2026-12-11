@@ -99,7 +99,7 @@ select:focus-visible,.search input:focus-visible,.fbtn:focus-visible{outline:3px
 .det h2{font-size:clamp(22px,2.6vw,28px);margin:2px 0 2px;font-weight:650;line-height:1.2}
 .det h3{font-size:15px;margin:22px 0 8px;padding-bottom:6px;border-bottom:2px solid var(--accent);font-weight:620}
 .close{position:sticky;top:0;float:right;font:inherit;font-size:13.5px;padding:6px 12px;border:1px solid var(--line);border-radius:var(--r-ctl);background:var(--panel);color:var(--ink);cursor:pointer}
-.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:14px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-top:14px}
 .facts div{background:var(--bg);border-radius:8px;padding:8px 10px;font-size:12.5px;color:var(--muted)}
 .facts b{display:block;color:var(--ink);font-size:14.5px;font-weight:600;font-variant-numeric:tabular-nums}
 @media(max-width:700px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -130,6 +130,19 @@ select:focus-visible,.search input:focus-visible,.fbtn:focus-visible{outline:3px
 .empty{padding:30px;text-align:center;color:var(--muted)}
 .more{all:unset;cursor:pointer;display:block;text-align:center;padding:10px;border:1px dashed var(--line);border-radius:var(--r-card);color:var(--muted)}
 .src-ok{color:var(--good)}.src-bad{color:var(--bad)}
+.stats{margin-top:26px;border-top:1px solid var(--line);padding-top:14px}
+.stats h2{font-size:17px;margin:0 0 4px;font-weight:620}
+.stats .kpis{margin-top:10px}
+.stats .kpi b{font-size:clamp(18px,1.7vw,24px);white-space:nowrap}
+.stats .kpi a{color:var(--ink2)}
+.hist{display:flex;gap:8px;align-items:flex-end;margin:14px 0 6px;max-width:520px}
+.hist div{flex:1;display:flex;flex-direction:column;align-items:center;font-size:12px;color:var(--muted);gap:2px}
+.hist .bar{display:block;width:100%;background:var(--good);border-radius:4px 4px 0 0;opacity:.8}
+.hist b{color:var(--ink);font-size:13px;font-variant-numeric:tabular-nums}
+.arch{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}
+.arch summary{cursor:pointer;font-weight:620;font-size:16px;padding:8px 0;list-style-position:inside}
+.arch summary span{font-weight:400;font-size:13px;color:var(--muted);margin-left:6px;font-variant-numeric:tabular-nums}
+.arch .note{margin:2px 0 10px}
 footer{margin:30px 0;color:var(--muted);font-size:12.5px;border-top:1px solid var(--line);padding-top:12px;max-width:980px}
 footer p{margin:0 0 8px}
 /* telefon */
@@ -192,7 +205,11 @@ footer p{margin:0 0 8px}
 
 <main class="wrap">
   <div class="layout">
-    <div><div class="list" id="list"></div></div>
+    <div><div class="list" id="list"></div>
+      <section class="stats" id="stats"></section>
+      <details class="arch" id="arch"><summary>Archiwum – procesy zakończone obwieszczeniem <span id="arch-n"></span></summary>
+        <p class="note">Leki, których obwieszczenie refundacyjne już weszło w życie, od najnowszej refundacji. Nie są wliczane do statystyk powyżej. Kliknij proces, aby zobaczyć pełną historię i dokumenty.</p>
+        <div class="list" id="arch-list"></div></details></div>
     <aside class="side">
       <div class="panel"><h2>Najbliższe 60 dni</h2><div id="upcoming"></div></div>
       <div class="panel"><h2>Ostatnie zmiany</h2><div id="changes"></div></div>
@@ -213,8 +230,8 @@ const $=s=>document.querySelector(s), esc=s=>String(s??'').replace(/[&<>"]/g,c=>
 const COL={wniosek:'var(--c8)',zlecenie:'var(--c5)',awa:'var(--c4)',rp_plan:'var(--c6)',srp:'var(--c7)',rek:'var(--c2)',ke:'var(--c3)',ke_wynik:'var(--c3)',projekt:'color-mix(in srgb,var(--good) 55%,var(--c8))',obwieszczenie:'var(--good)'};
 const fmt=d=>d?d.slice(8,10)+'.'+d.slice(5,7)+'.'+d.slice(0,4):'–', fmtS=d=>d?d.slice(8,10)+'.'+d.slice(5,7)+'.'+d.slice(2,4):'';
 const today=new Date().toISOString().slice(0,10);
-let D,P=[],ETAP={},IDX={},view=[],shown=60,YEARS=[];
-const F={q:'',rok:null};
+let D,ALL=[],P=[],A=[],ETAP={},IDX={},view=[],shown=60,YEARS=[];
+const F={q:'',rok:null,arch:false};
 const TYP_WIDOK='Wniosek refundacyjny';
 
 fetch('data.json?t='+Date.now()).then(r=>r.json()).then(init).catch(e=>{$('#list').innerHTML='<p class="empty">Nie udało się wczytać danych.</p>'});
@@ -222,9 +239,13 @@ fetch('data.json?t='+Date.now()).then(r=>r.json()).then(init).catch(e=>{$('#list
 const rokW=p=>p.rok_wniosku||(p.data_wniosku?+p.data_wniosku.slice(0,4):+p.rok);
 function init(d){
   D=d;d.etapy.forEach(([k,l],i)=>{ETAP[k]=l;IDX[k]=i});
-  P=d.procesy.filter(p=>p.typ===TYP_WIDOK);
+  ALL=d.procesy.filter(p=>p.typ===TYP_WIDOK);
+  // Archiwum: proces zakończony obwieszczeniem, które już weszło w życie – poza statystyką, na dole strony
+  const arch=p=>p.refundacja_od&&p.refundacja_od<=today;
+  P=ALL.filter(p=>!arch(p));A=ALL.filter(arch).sort((a,b)=>b.refundacja_od.localeCompare(a.refundacja_od)||(a.marka||'').localeCompare(b.marka||'','pl'));
   $('#src').textContent='Dane: '+(d.ostatni_przebieg?new Date(d.ostatni_przebieg).toLocaleString('pl-PL',{dateStyle:'short',timeStyle:'short'}):'–');
-  YEARS=[...new Set(P.map(rokW))].sort((a,b)=>b-a);
+  YEARS=[...new Set((P.length?P:ALL).map(rokW))].sort((a,b)=>b-a);
+  $('#arch').addEventListener('toggle',e=>{F.arch=e.target.open;renderArch()});
   const u=+new URLSearchParams(location.search).get('rok');
   F.rok=YEARS.includes(u)?u:YEARS[0];
   $('#q').addEventListener('input',e=>{F.q=e.target.value.trim().toLowerCase();apply()});
@@ -232,7 +253,7 @@ function init(d){
   $('#shade').addEventListener('click',closeDet);
   document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDet()});
   window.addEventListener('hashchange',fromHash);
-  legend();sidebar();apply();fromHash();
+  legend();sidebar();renderStats();apply();fromHash();
 }
 function setYear(y){F.rok=y;const u=new URL(location);u.searchParams.set('rok',y);history.replaceState(null,'',u);apply();
   window.scrollTo({top:Math.min(window.scrollY,$('.filters').offsetTop),behavior:'smooth'})}
@@ -267,7 +288,7 @@ function apply(){
     etap:(a,b)=>IDX[b.status]-IDX[a.status]||lastMove(b).localeCompare(lastMove(a)),ruch:(a,b)=>lastMove(b).localeCompare(lastMove(a)),
     nazwa:(a,b)=>(a.marka||'').localeCompare(b.marka||'','pl'),nr:(a,b)=>b.rok-a.rok||b.lp-a.lp}[s];
   view.sort(by);shown=60;
-  render();
+  render();renderArch();
 }
 function pills(p){
   const out=[];
@@ -283,6 +304,7 @@ function pills(p){
   if(p.zalecenia.length>3)out.push(['','+'+(p.zalecenia.length-3)+' zal.']);
   return out.map(([c,t])=>`<span class="pill ${c}">${esc(t)}</span>`).join('');
 }
+const mies=d=>(d/30.44).toLocaleString('pl-PL',{maximumFractionDigits:1})+' mies.';
 const lab=x=>`left:${x}%;transform:translateX(${x<12?-8:x>88?-92:-50}%)`;
 function pos(d,a,b){return Math.max(0,Math.min(100,(new Date(d)-new Date(a))/(new Date(b)-new Date(a))*100))}
 function miniTL(p){
@@ -301,20 +323,51 @@ function wskHTML(p,full){
 function render(){
   const L=$('#list');
   if(!view.length){L.innerHTML=`<p class="empty">${F.q?'Brak wyników w '+F.rok+' r. – sprawdź liczby przy pozostałych latach.':'Brak procesów.'}</p>`+pager();bindPager();return}
-  L.innerHTML=view.slice(0,shown).map(p=>{
-    const days=p.dni_od_wniosku!=null?`${Math.floor(p.dni_od_wniosku/30.4)} mies.`:'';
+  L.innerHTML=view.slice(0,shown).map(rowHTML).join('')+(view.length>shown?`<button class="more" id="more">Pokaż kolejne (${view.length-shown})</button>`:'')+pager();
+  bindPager();
+  bindRows(L);
+  $('#more')?.addEventListener('click',()=>{shown+=60;render()});
+}
+function rowHTML(p){
+    const days=p.dlugosc_dni!=null&&p.refundacja_od<=today?`<span title="Długość procesu: od wniosku do wejścia w życie obwieszczenia">${mies(p.dlugosc_dni)}</span>`:p.dni_od_wniosku!=null?`${Math.floor(p.dni_od_wniosku/30.4)} mies.`:'';
     return `<div class="row" tabindex="0" data-id="${esc(p.id)}">
       <div><div class="nm">${esc(p.marka||p.produkt?.slice(0,60))}<small>${esc(p.id)}</small></div>
         <div class="meta">${esc(p.substancje.join(', '))}</div>
         <div class="meta"><b>${esc(p.wnioskodawca?.nazwa||'wnioskodawca nieustalony')}</b>${p.wnioskodawca?.mah?' <span class="pw" title="Podmiot odpowiedzialny z Rejestru Produktów Leczniczych – wnioskodawca nie jest jeszcze znany z dokumentów">MAH</span>':''}</div></div>
       <div>${wskHTML(p)}<div class="pills">${pills(p)}</div></div>
-      <div><div class="st">${esc(p.status_opis)}<span>${days}</span></div>${miniTL(p)}
+      <div><div class="st">${p.refundacja_od&&p.refundacja_od<=today?'Refundowany od '+fmt(p.refundacja_od):esc(p.status_opis)}<span>${days}</span></div>${miniTL(p)}
         ${p.nastepny?`<div class="meta">Następnie: ${esc(ETAP[p.nastepny.etap])} · ${fmt(p.nastepny.data)}</div>`:''}</div>
-    </div>`}).join('')+(view.length>shown?`<button class="more" id="more">Pokaż kolejne (${view.length-shown})</button>`:'')+pager();
-  bindPager();
-  L.querySelectorAll('.row').forEach(r=>{r.onclick=()=>location.hash='id='+encodeURIComponent(r.dataset.id);r.onkeydown=e=>{if(e.key==='Enter')r.click()}});
-  $('#more')?.addEventListener('click',()=>{shown+=60;render()});
+    </div>`}
+function renderStats(){
+  const R=ALL.filter(p=>p.dlugosc_dni!=null),d=R.map(p=>p.dlugosc_dni).sort((a,b)=>a-b);
+  if(!d.length){$('#stats').innerHTML='';return}
+  const med=a=>a.length?(a.length%2?a[(a.length-1)/2]:(a[a.length/2-1]+a[a.length/2])/2):null;
+  const avg=d.reduce((a,b)=>a+b,0)/d.length, w12=R.filter(p=>p.refundacja_od<=p.termin_12m).length;
+  const min=R.find(p=>p.dlugosc_dni===d[0]),max=R.find(p=>p.dlugosc_dni===d[d.length-1]);
+  const B=[['do 6 mies.',0,183],['6–9',183,274],['9–12',274,366],['12–18',366,548],['ponad 18',548,1e9]].map(([l,a,b])=>[l,d.filter(x=>x>=a&&x<b).length]);
+  const ob=o=>{const a=R.filter(p=>p.obszar===o).map(p=>p.dlugosc_dni).sort((x,y)=>x-y);return a.length?`${o}: mediana ${mies(med(a))} (${a.length})`:''};
+  const byY={};R.forEach(p=>{const y=p.refundacja_od.slice(0,4);(byY[y]=byY[y]||[]).push(p.dlugosc_dni)});
+  $('#stats').innerHTML=`<h2>Długość procesu do refundacji</h2>
+    <p class="note">Od wniosku (szacunek: wpłynięcie zlecenia − 30 dni roboczych) do wejścia w życie obwieszczenia. ${d.length} refundowanych produktów, w tym ${R.filter(p=>p.refundacja_od>today).length} z obwieszczeniem, które dopiero wejdzie w życie. Dane obejmują zlecenia MZ od 2025 r., więc refundacje z 2025 r. to tylko szybsze procesy (wniosek złożony najwcześniej pod koniec 2024 r.).</p>
+    <div class="kpis st6">
+      <div class="kpi"><b>${mies(med(d))}</b><span>mediana</span></div>
+      <div class="kpi"><b>${mies(avg)}</b><span>średnio</span></div>
+      <div class="kpi"><b>${Math.round(w12/d.length*100)}%</b><span>w ciągu 12 mies. (${w12} z ${d.length})</span></div>
+      <div class="kpi"><b>${mies(d[0])}</b><span>najkrócej: <a href="#id=${encodeURIComponent(min.id)}">${esc(min.marka)}</a></span></div>
+      <div class="kpi"><b>${mies(d[d.length-1])}</b><span>najdłużej: <a href="#id=${encodeURIComponent(max.id)}">${esc(max.marka)}</a></span></div>
+      <div class="kpi"><b>${d.length}</b><span>refundowanych</span></div>
+    </div>
+    <div class="hist">${B.map(([l,n])=>`<div><span class="bar" style="height:${Math.max(2,n/Math.max(...B.map(x=>x[1]))*56)}px"></span><b>${n}</b><span>${l}</span></div>`).join('')}</div>
+    <p class="note">${[ob('onkologiczne'),ob('nieonkologiczne')].filter(Boolean).join(' · ')}${Object.keys(byY).length>1?' · '+Object.keys(byY).sort().map(y=>`refundacja w ${y}: mediana ${mies(med(byY[y].sort((a,b)=>a-b)))} (${byY[y].length})`).join(' · '):''}</p>`;
 }
+function renderArch(){
+  const v=A.filter(match);
+  $('#arch-n').textContent=F.q?`${v.length} z ${A.length}`:A.length;
+  if(!F.arch){$('#arch-list').innerHTML='';return}
+  $('#arch-list').innerHTML=v.length?v.map(rowHTML).join(''):'<p class="empty">Brak procesów w archiwum dla tego wyszukiwania.</p>';
+  bindRows($('#arch-list'));
+}
+function bindRows(el){el.querySelectorAll('.row').forEach(r=>{r.onclick=()=>location.hash='id='+encodeURIComponent(r.dataset.id);r.onkeydown=e=>{if(e.key==='Enter')r.click()}})}
 function pager(){
   const i=YEARS.indexOf(F.rok),nw=YEARS[i-1],od=YEARS[i+1];
   if(!nw&&!od)return '';
@@ -337,7 +390,7 @@ function sidebar(){
 function fromHash(){
   const m=location.hash.match(/id=([^&]+)/);
   if(!m){closeDet(true);return}
-  const p=P.find(x=>x.id===decodeURIComponent(m[1]));if(p)openDet(p);
+  const p=ALL.find(x=>x.id===decodeURIComponent(m[1]))||D.procesy.find(x=>x.id===decodeURIComponent(m[1]));if(p)openDet(p);
 }
 function closeDet(fromhash){$('#det').classList.remove('open');$('#shade').classList.remove('open');document.querySelectorAll('.row.sel').forEach(r=>r.classList.remove('sel'));
   if(fromhash!==true&&location.hash)history.replaceState(null,'',location.pathname+location.search)}
@@ -367,7 +420,7 @@ function openDet(p){
     <div class="pills">${pills(p)}</div>
     <div class="facts">
       <div>Wniosek (szac.)<b>${fmt(p.data_wniosku)}</b></div><div>Wpłynięcie do AOTMiT<b>${fmt(p.data_wplyniecia)}</b></div>
-      <div>Termin 12 mies.<b style="${p.po_terminie?'color:var(--bad)':''}">${fmt(p.termin_12m)}</b></div><div>Etap<b>${esc(p.status_opis)}</b></div>
+      <div>Termin 12 mies.<b style="${p.po_terminie?'color:var(--bad)':''}">${fmt(p.termin_12m)}</b></div>${p.refundacja_od?`<div>Refundacja od<b>${fmt(p.refundacja_od)}</b></div><div>Długość procesu<b>${mies(p.dlugosc_dni)} <span class="note">(${p.dlugosc_dni} dni)</span></b></div>`:`<div>Etap<b>${esc(p.status_opis)}</b></div>`}
     </div>
     ${big}
     <h3>Wskazanie / program lekowy</h3>${wskHTML(p,true)}<p class="note">Źródło: ${esc(w.zrodlo||'—')}${w.nowy_program?' · nowy program lekowy':''}</p>
