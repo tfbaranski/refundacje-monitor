@@ -1,0 +1,216 @@
+ANALIZA PROBLEMU DECYZYJNEGO 
+Tislelizumab (Tevimbra®) w terapii 
+niedrobnokomórkowego raka 
+płuca po uprzednim leczeniu 
+pochodnymi platyny 
+WERSJA 2.0,  
+MARZEC 2025, KRAKÓW 
+  
+  
+  
+  
+  
+Tislelizumab (Tevimbra®) w terapii niedrobnokomórkowego raka płuca po uprzednim leczeniu pochodnymi platyny 
+ HTA Consulting 2025 (www.hta.pl) Strona 2 
+HTA Consulting  
+ul. Starowiślna 17/3, 31-038 Kraków 
+tel.: +48 (0) 12 421-88-32 
+hta.pl 
+ 
+Projekt zakończono:  24 marca 2025 roku 
+ 
+W dniu 19 sierpnia 2025 roku analiza została uzupełniona zgodnie z pismem nr 
+OT.423.1.42.2025.2.MRd dotyczącym minimalnych wymagań, jakie muszą spełniać analizy dołączone 
+do wniosku refundacyjnego (wersja 2.0) 
+ 
+    
+ 
+        
+ 
+        
+       
+     
+        
+      
+    
+ 
+            
+         
+  
+ 
+           
+   
+ 
+      
+ 
+ 
+Powielanie tego dokumentu w całości, w częściach, jak również wykorzystywanie całości tekstu lub 
+jego fragmentów wymaga zgody właściciela praw majątkowych oraz podania źródła. 
+ 
+ 
+Analiza została sfinansowana i przeprowadzona na zlecenie: 
+ 
+BeiGene Poland sp. z o.o.,  
+Rondo Ignacego Daszyńskiego 2 b 
+00-843 Warszawa 
+ 
+  
+  
+Tislelizumab (Tevimbra®) w terapii niedrobnokomórkowego raka płuca po uprzednim leczeniu pochodnymi platyny 
+ HTA Consulting 2025 (www.hta.pl) Strona 3 
+Spis treści 
+Indeks skrótów ......................................................................................................................................................... 5 
+1. Wstęp .............................................................................................................................................................. 7 
+1.1. Cel analizy problemu zdrowotnego ....................................................................................................... 7 
+1.2. Uzasadnienie celu analiz ...................................................................................................................... 7 
+2. Problem zdrowotny ......................................................................................................................................... 9 
+2.1. Definicja i klasyfikacja ........................................................................................................................... 9 
+2.2. Epidemiologia ..................................................................................................................................... 10 
+2.2.1. Świat i Europa ................................................................................................................................ 10 
+2.2.2. Polska ............................................................................................................................................ 12 
+2.3. Etiologia i patogeneza ........................................................................................................................ 15 
+2.4. Rozpoznanie....................................................................................................................................... 16 
+2.4.1. Diagnostyka ................................................................................................................................... 16 
+2.4.2. Ocena stopnia zaawansowania ..................................................................................................... 17 
+2.4.3. Stan sprawności pacjenta .............................................................................................................. 19 
+2.5. Przebieg choroby ................................................................................................................................ 20 
+2.6. Rokowanie .......................................................................................................................................... 21 
+2.7. Obciążenia społeczno-ekonomiczne .................................................................................................. 25 
+2.8. Metody leczenia .................................................................................................................................. 28 
+2.9. Cele terapeutyczne i oceniane punkty końcowe ................................................................................. 30 
+3. Wytyczne praktyki klinicznej ......................................................................................................................... 33 
+4. Finansowanie poszczególnych opcji terapeutycznych .................................................................................. 35 
+4.1. Status refundacyjny w Polsce ............................................................................................................. 35 
+4.2. Rekomendacje agencji HTA ............................................................................................................... 37 
+5. Aktualna praktyka kliniczna ........................................................................................................................... 38 
+5.1. Program lekowy B.6 ........................................................................................................................... 38 
+        
+6. Wstępna analiza kliniczna ............................................................................................................................. 40 
+7. Definiowanie problemu decyzyjnego............................................................................................................. 42 
+7.1. Populacja ............................................................................................................................................ 42 
+7.2. Interwencja ......................................................................................................................................... 42 
+7.3. Komparatory ....................................................................................................................................... 42 
+7.4. Punkty końcowe ................................................................................................................................. 43 
+7.5. Metodyka ............................................................................................................................................ 43 
+8. Charakterystyka interwencji i komparatorów ................................................................................................. 44 
+8.1. Tislelizumab........................................................................................................................................ 44 
+8.2. Atezolizumab ...................................................................................................................................... 47 
+8.3. Niwolumab .......................................................................................................................................... 51 
+8.4. Nintedanib .......................................................................................................................................... 59 
+Tislelizumab (Tevimbra®) w terapii niedrobnokomórkowego raka płuca po uprzednim leczeniu pochodnymi platyny 
+ HTA Consulting 2025 (www.hta.pl) Strona 4 
+8.5. Docetaksel .......................................................................................................................................... 61 
+8.6. Pemetreksed ...................................................................................................................................... 64 
+Bibliografia ............................................................................................................................................................. 68 
+Spis tabel, rysunków i wykresów ........................................................................................................................... 72 
+ 
+ 
+Tislelizumab (Tevimbra®) w terapii niedrobnokomórkowego raka płuca po uprzednim leczeniu pochodnymi platyny 
+ HTA Consulting 2025 (www.hta.pl) Strona 5 
+Indeks skrótów 
+AHS Organ Ochrony Zdrowia kanadyjskiej prowincji Alberta 
+(Alberta Health Services) 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+ASCO Amerykańskie Towarzystwo Onkologii Klinicznej 
+(American Society of Clinical Oncology) 
+CDA-
+AMC/CADTH 
+Kanadyjska Agencja HTA 
+(Canada’s Drug Agency-l'Agence des médicaments du Canada/Canadian Agency for Drugs and 
+Technologies in Health) 
+CTH Chemioterapia 
+DOC Docetaksel 
+EMA Europejska Agencja Leków 
+(European Medicines Agency) 
+ESMO Europejskie Towarzystwo Onkologii Klinicznej 
+(European Society of) 
+FDA Agencja ds. Żywności i Leków 
+(Food and Drug Agency) 
+HAS Francuska Agencja HTA 
+(Haute Autorité de Santé) 
+HTA Ocena technologii medycznych 
+(Health Technology Assessment) 
+ICD-10 Międzynarodowa Statystyczna Klasyfikacja Chorób i Problemów Zdrowotnych 
+(International Statistical Classification of Diseases and Related Health Problems) 
+IQWiG Niemiecki Instytut Jakości i Efektywności w Ochronie Zdrowia 
+(Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen) 
+KRN Krajowy Rejestr Nowotworów 
+NCCN Narodowa Sieć Ośrodków Onkologicznych w Stanach Zjednoczonych Ameryki 
+(National Comperhensive Cancer Network) 
+NCI Narodowy Instytut Raka 
+(National Cancer Institute) 
+NDRP Niedrobnokomórkowy rak płuca 
+NFZ Narodowy Fundusz Zdrowia 
+NICE Brytyjska Agencja HTA 
+(National Institute for Health and Clinical Excellence) 
+OS Przeżycie całkowite 
+(Overall survival) 
+PBAC Australijska Agencja HTA 
+(Pharmaceutical Benefits Advisory Committee) 
+PD-1 Receptor programowanej śmierci komórki 1 
+(Programmed death receptor 1) 
+Tislelizumab (Tevimbra®) w terapii niedrobnokomórkowego raka płuca po uprzednim leczeniu pochodnymi platyny 
+ HTA Consulting 2025 (www.hta.pl) Strona 6 
+PD-L1 Ligand receptora programowanej śmierci 1 
+(Programmed death-ligand 1) 
+PFS Przeżycie wolne od progresji choroby 
+(Progression free survival) 
+PMX Pemetreksed 
+(Pemetrexed) 
+PTOK Polskie Towarzystwo Onkologii Klinicznej 
+SMC Szkocka Agencja HTA 
+(Scottish Medicine Consortium) 
+WHO Światowa Organizacja Zdrowia 
+(Worlsd Health Organization) 
+ZUS Zakład Ubezpieczeń Społecznych 
+ 
+Tislelizumab (Tevimbra®) w terapii niedrobnokomórkowego raka płuca po uprzednim leczeniu pochodnymi platyny 
+ HTA Consulting 2025 (www.hta.pl) Strona 7 
+1. Wstęp 
+1.1. Cel analizy problemu zdrowotnego 
+Celem analizy problemu decyzyjnego jest zaplanowanie procesu zmierzającego do przygotowania 
+analiz oceny technologii medycznych, które będą częścią wniosku o finansowanie monoterapii 
+tislelizumabem (produkt leczniczy Tevimbra®) stosowanej u dorosłych pacjentów z zaawansowanym 
+niedrobnokomórkowym rakiem płuca (NDRP) będących po uprzednim leczeniu pochodnymi platyny. 
+1.2. U zasadnienie celu analiz 
+Rak płuca, jest najczęstszą przyczyną zgonów z powodu nowotworów w Polsce – każdego roku z jego 
+powodu umiera prawie 21 tys. osób [1, 2]. Najgorzej rokującą grupą pacjentów są pacjenci z lokalnie 
+zaawansowanym i przerzutowym stadium choroby, u których mediana przeżycia całkowitego 
+najczęściej nie przekracza roku, a odsetek 5-lenich przeżyć wynosi zaledwie 9% [3, 4]. Z powodu 
+wysokich wskaźników epidemiologicznych rak płuca, w tym jego najczęstszy rodzaj tj. 
+niedrobnokomórkowy rak płuca (NDRP, ang. non-small cell lung cancer) stanowi istotne obciążenie 
+społeczno-ekonomiczne oraz wpływa na jakość życia pacjentów oraz ich rodzin. 
+Według wytycznych praktyki klinicznej praktyki klinicznej każdy pacjent poddany diagnostyce w kierunku 
+raka płuca powinien mieć przeprowadzone badania obejmujące poza badaniami patomorfologicznymi 
+także badania molekularne, które pozwalają wykryć określone mutacje oraz badania 
+immunohistochemiczne pozwalające określić ekspresję liganda receptora programowanej śmierci 
+komórki 1 (PD-L1; ang. Programmed death protein 1 ligand)). 
+Wciąż stosowane w polskiej praktyce klinicznej leczenia 1.linii, schematy chemioterapii oparte na 
+pochodnych platyny zapewniają jedynie około 6-miesięczną medianę przeżycia wolnego od progresji 
+choroby. Ważne jest więc, a więc u takich pacjentów zastosować skuteczne leczenie w kolejnej linii 
+leczenia [4]. 
+Pacjenci z zaawansowanym NDRP po wcześniej przebytej terapii z zastosowaniem chemioterapii 
+opartej na pochodnych platyny mają w Polsce dostęp do finansowanych w ramach Programu lekowego 
+B.6 dwóch przeciwciał monoklonalnych z grupy inhibitorów punktów kontrolnych tj. atezolizumabu i 
+niwolumabu, a także do leczenia skojarzonego z zastosowaniem nintedanibu i docetakselu. U 
+pacjentów, z zawansowanym NDRP możliwe jest także stosowanie jednolekowej chemioterapii np. 
+docetakselem [5]. 
+Tislelizumab (Tevimbra®) w terapii niedrobnokomórkowego raka płuca po uprzednim leczeniu pochodnymi platyny 
+ HTA Consulting 2025 (www.hta.pl) Strona 8 
+W kwietniu 2024 roku Europejska Agencja Leków (EMA; ang. European Medicine Agency) 
+zrejestrowała w NDRP nowy lek immunoterapeutyczny z grupy inhibitorów punktów kontrolnych – 
+tislelizumab [6]. Rejestracja objęła m.in. tislelizumab w monoterapii stosowanym w leczeniu 
+zaawansowanego NDRP po uprzednim leczeniu pochodnymi platyny Tislelizumab wyróżnia się wysoką 
+swoistością i powinowactwem [6, 7]. Ponadto tislelizumab charakteryzuje modyfikacjami, które 
+ograniczają oporność na leczenie poprzez fagocytozę zależną od przeciwciał (zmiana w budowie części 
+Fc minimalizujące wiązanie z FcγR na makrofagach [8]. 
+Skuteczność tislelizumabu w stosowanego w monoterapii u pacjentów z zaawansowanym NDRP po 
+wcześniejszym leczeniu pochodnymi platyny potwierdzają wyniki randomizowanego badania III fazy o 
+akronimie RATIONALE-303. W badaniu wykazano, że tislelizumab w porównaniu docetakselem istotnie 
+statystycznie wydłuża przeżycie całkowite pacjentów, przeżycie wolne od progresji choroby oraz 
+zwiększa prawdopodobieństwo uzyskania odpowiedzi na leczenie [9]. Biorąc pod uwagę wysokie 
+obciążenie epidemiologiczne oraz społeczno-ekonomiczne jakim jest w Polsce rak płuca ważne jest, 
+aby stale zwiększać pacjentom dostęp do nowych terapii, a taką terapią jest tislelizumab. 
+
+
+

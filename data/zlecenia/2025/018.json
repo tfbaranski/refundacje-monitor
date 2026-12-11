@@ -1,0 +1,52 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/8893-18-2025-zlc",
+ "pola": {
+  "produkt": "Zasadność zakwalifikowania świadczenia diagnostyczno-leczniczego dróg żółciowych/trzustkowych z zastosowaniem systemu do bezpośredniej wizualizacji jako świadczenia gwarantowanego z zakresu leczenia szpitalnego",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "DLG.742.23.2023.MGL; 21.02.2025",
+  "dotyczy": "Przygotowanie rekomendacji Prezesa Agencji"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/018/RPT/WS.420.4.2025%20RAPORT%20cholangiopankreatoskopia_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "712ca6dd689cc26bd16fb307faf0ad3ff172892295c80f6b29581b289b5575b8",
+   "rozmiar": 3444525,
+   "tekst": "teksty/aotmit/2025/018/RPT_712ca6dd68.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/018_RPT_712ca6dd_WS.420.4.2025_20RAPORT_20cholangiopankreatoskopia_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 109/2025 do zlecenia 18/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/018/SRP/U_248_20250811_s_109_drogi%20żółciowe_trzustkowe_kw%20św_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "d57ee4cf877308d661d9a37106961821e0fafb502381fcb352a16a0a0a1ae11d",
+   "rozmiar": 310924,
+   "tekst": "teksty/aotmit/2025/018/SRP_d57ee4cf87.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/018_SRP_d57ee4cf_U_248_20250811_s_109_drogi_20zociowe_trzustkowe_kw_20sw_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 116/2025 do zlecenia 18/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/018/REK/RP_116_2025_cholangiopankreatoskopia%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "0f02c7a27a7ce6fa5b306363001d288cec8a3a6d1d08c79cc13120ba2716ffd5",
+   "rozmiar": 524515,
+   "tekst": "teksty/aotmit/2025/018/REK_0f02c7a27a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/018_REK_0f02c7a2_RP_116_2025_cholangiopankreatoskopia_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-03-04 12:30:16",
+ "poprawiono": "2025-08-22 15:03:32",
+ "data_wplyniecia": "2025-02-21",
+ "nr": "18/2025",
+ "lp": 18,
+ "rok": 2025,
+ "produkt_lista": "Zasadność zakwalifikowania świadczenia diagnostyczno-leczniczego dróg żółciowych/trzustkowych z zastosowaniem systemu do bezpośredniej wizualizacji jako świadczenia gwarantowanego z zakresu leczenia szpitalnego",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

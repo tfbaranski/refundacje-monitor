@@ -1,0 +1,111 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/8847-7-2025-zlc",
+ "pola": {
+  "produkt": "Fasenra, Benralizumabum, roztwór do wstrzykiwań, 30 mg/ml, 1 amp.-strzyk., 1 ml, GTIN: 05000456031516, Fasenra, Benralizumabum, roztwór do wstrzykiwań, 30 mg/ml, 1 wstrzykiwacz, 1 ml, GTIN: 05000456059213",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.3270.2024.11.DGO; PLR.4500.3271.2024.11.DGO; 10.01.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "28.02.2025r. BIP – 7/2025 analiza OT.423.1.2.2025 Krzysztof Kornas Uwaga nr 1: „Rozdz. 3.6, str. 39; Rozdz. 11, str. 88” W AWA stwierdzono nieprawidłowy wybór komparatora dokonany przez Wnioskodawcę ze względu na fakt, iż pacjenci chorujący na nawracająco-ustępującą lub oporną na leczenie postać EGPA w większości leczeni są przy wykorzystaniu standardowej opieki zdefiniowanej jako terapia z zastosowaniem stabilnych dawek glikokortykosteroidów w monoterapii lub w skojarzeniu z lekami immunosupresyjnymi (metotreksat, azatiopryna, mykofenolan mofetylu, cyklosporyna, chlorochina). Powyższe potwierdzają opinie ekspertów klinicznych uzyskane na potrzeby realizacji niniejszej AWA. Agencja nie kwestionuje wyboru mepolizumabu jako komparatora, jednakże brak uwzględnienia standardowej opieki jako komparatora, powoduje nieprzedstawienie w przedłożonych przez Wnioskodawcę analizach HTA w pełni konsekwencji finansowych ewentualnej pozytywnej decyzji refundacyjnej dotyczącej stosowania BEN w populacji pacjentów cierpiących na EGPA w Polsce. Uwaga nr 2: „Rozdz. 4.1.1, str. 41; Rozdz. 11, str. 88” W opinii Agencji zmiany wprowadzone do programu lekowego w ramach konsultacji z Ministrem Zdrowia należy uwzględnić w analizach HTA, np. w czasie uzupełniania analiz względem wymagań minimalnych, ponieważ to one ostatecznie definiują docelową populację pacjentów. Należy zaznaczyć, iż Wnioskodawca zaakceptował proponowane zmiany. Wskazane w komentarzu Wnioskodawcy zdanie: „Takie postępowanie zostało zaakceptowane przez AOTMiT i brak formalnego dostosowania definicji populacji docelowej do zapisów uzgodnionego programu lekowego nie został wskazany wśród wykazu niezgodności analiz względem wymagań minimalnych.” nie opiera się na faktach i może wprowadzać czytelnika w błąd. W trakcie prac nad AWA Nucala (OT.423.1.48.2024) w ramach pisma ws. wym. min. uwzględniono konieczność zaktualizowania analiz poprzez ich dostosowanie do treści uzgodnionego programu lekowego, w tym uwzględnienia definicji populacji docelowej zgodnie z kryteriami kwalifikacji. W ramach uzupełnień wymagań minimalnych Wnioskodawca dla produktu leczniczego Nucala dokonał stosownych uzupełnień, w związku z czym w AWA Nucala nie odniesiono się do kwestii braku dostosowania analiz. Natomiast wszelkie różnice pomiędzy populacją docelową a populacją uwzględnioną w analizach Wnioskodawcy dla produktu leczniczego Nucala zostały wskazane i opisane w ramach ograniczeń w AWA. Biorąc powyższe pod uwagę Agencja podtrzymuje stanowisko przedstawione w AWA. Komentarz uznaje się za niezasadny."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 7/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/007/AW/7_AW_OT.423.1.2.2025_Fasenra_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "407c2feb44e28d02e81a387362a54354efad4c42bda29f5fc5030a457901fcaf",
+   "rozmiar": 2173540,
+   "tekst": "teksty/aotmit/2025/007/AW_407c2feb44.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/007_AW_407c2feb_7_AW_OT.423.1.2.2025_Fasenra_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 7/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/007/AW/7_AW_OT.423.1.2.2025_Fasenra_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "af88fb3a6aad8618e7966f1b1a00992fe5e4db7623c1488d5d9c9b4299ab5ca6",
+   "rozmiar": 4029116,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/007_AW_af88fb3a_7_AW_OT.423.1.2.2025_Fasenra_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 7/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/007/AW/7_AW_OT.423.1.2.2025_Fasenra_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "f53f12664ec213f069bc858b115e9f453a9f7ee6fdb8179b25641b4eaa78f503",
+   "rozmiar": 865045,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/007_AW_f53f1266_7_AW_OT.423.1.2.2025_Fasenra_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 7/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/007/AW/7_AW_OT.423.1.2.2025_Fasenra_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "d1eb2641c59f17c9b99142343322b9764a6c0822af92e789e215d5b4810db79f",
+   "rozmiar": 931137,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/007_AW_d1eb2641_7_AW_OT.423.1.2.2025_Fasenra_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 7/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/007/AW/7_AW_OT.423.1.2.2025_Fasenra_Uzupelnienia.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "d313a9a9d6fa03ea3123bdf2d56227ca3aef30777e135d8c87dc0c4bcf80da43",
+   "rozmiar": 388963,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/007_AW_d313a9a9_7_AW_OT.423.1.2.2025_Fasenra_Uzupelnienia.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 7/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/007/AWA/7_AWA_OT.423.1.2.2025_Fasenra_20.02.2025_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "f0ffccb089f2a7920776588fe26530c16f198f3ea9e3ebc03d5a3e329dc3f9b4",
+   "rozmiar": 1308321,
+   "tekst": "teksty/aotmit/2025/007/AWA_f0ffccb089.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/007_AWA_f0ffccb0_7_AWA_OT.423.1.2.2025_Fasenra_20.02.2025_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 7/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/007/UW/7_UW_FORM_OT.423.1.2.2025_Fasenra.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "8919b36426843f44e277bfe4a2bd1001423bda72b0f0f90929cb7ab105d50651",
+   "rozmiar": 50293,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/007_UW_8919b364_7_UW_FORM_OT.423.1.2.2025_Fasenra.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 29/2025 do zlecenia 7/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/007/SRP/U_64_20250303_s_29_Fasenra_w%20ref_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "b793d2e9c35a2f1bd32ad9da557c131f78ce00ca2ccc01ac888c813d0f395419",
+   "rozmiar": 280537,
+   "tekst": "teksty/aotmit/2025/007/SRP_b793d2e9c3.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/007_SRP_b793d2e9_U_64_20250303_s_29_Fasenra_w_20ref_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 29/2025 do zlecenia MZ nr 7/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/007/REK/2025%2003%2012%20BP%20Rekomendacja%20nr%2029_2025%20Fasenra_publikacja%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "1d79801aa54548d1be9364a89a0ead6bcfc06cde04cac995a8730e46864dc2f1",
+   "rozmiar": 331219,
+   "tekst": "teksty/aotmit/2025/007/REK_1d79801aa5.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/007_REK_1d79801a_2025_2003_2012_20BP_20Rekomendacja_20nr_2029_2025_20Fasenra_publikacja_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Krzysztof Kornas"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Fasenra (benralizumab) w ramach programu lekowego „Leczenie pacjentów z układowymi zapaleniami naczyń (ICD-10: M31.3, M31.5, M31.6, M31.7, M31.8)”",
+ "awa_nr": "BIP – 7/2025 analiza OT.423.1.2.2025",
+ "utworzono": "2025-01-23 11:14:20",
+ "poprawiono": "2025-03-17 10:56:53",
+ "data_wplyniecia": "2025-01-10",
+ "nr": "7/2025",
+ "lp": 7,
+ "rok": 2025,
+ "produkt_lista": "Fasenra, Benralizumabum, roztwór do wstrzykiwań, 30 mg/ml, 1 amp.-strzyk., 1 ml, GTIN: 05000456031516, Fasenra, Benralizumabum, roztwór do wstrzykiwań, 30 mg/ml, 1 wstrzykiwacz, 1 ml, GTIN: 05000456059213",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

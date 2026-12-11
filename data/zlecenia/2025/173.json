@@ -1,0 +1,42 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9266-173-2025-zlc",
+ "pola": {
+  "produkt": "Zmiana kategorii dostępności dla substancji czynnej aflibercept z programu lekowego B.4. leczenie chorych na raka jelita grubego (ICD-10: C18-20) do katalogu leków refundowanych w chemioterapii",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4504.474.2025.DW; 16.07.2025",
+  "dotyczy": "Przygotowania materiałów analitycznych"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/173/RPT/2025%2009%2010%20OT%20aflibercept%20zmiana%20kategorii%20raport%205409%20OT%201.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "14626628cc7aa6c213b573ef9f676bbdb8e62517af8c90ad7f05c15b159dc9bd",
+   "rozmiar": 2089098,
+   "tekst": "teksty/aotmit/2025/173/RPT_14626628cc.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/173_RPT_14626628_2025_2009_2010_20OT_20aflibercept_20zmiana_20kategorii_20raport_205409_20OT_201.pdf"
+  },
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 166/2025 do zlecenia 173/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/173/ORP/U_287_20250915_o_166_aflibercept_inna_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "ec9321af7f8461d39bd2543c3ee73f13f9e64c3327b372f3f91aa0c71f0e0ffc",
+   "rozmiar": 282884,
+   "tekst": "teksty/aotmit/2025/173/ORP_ec9321af7f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/173_ORP_ec9321af_U_287_20250915_o_166_aflibercept_inna_zacz.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-09-22 12:32:28",
+ "poprawiono": "2025-09-26 12:47:55",
+ "data_wplyniecia": "2025-07-16",
+ "nr": "173/2025",
+ "lp": 173,
+ "rok": 2025,
+ "produkt_lista": "Zmiana kategorii dostępności dla substancji czynnej aflibercept z programu lekowego B.4. leczenie chorych na raka jelita grubego (ICD-10: C18-20) do katalogu leków refundowanych w chemioterapii",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

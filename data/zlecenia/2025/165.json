@@ -1,0 +1,52 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9249-165-2025-zlc",
+ "pola": {
+  "produkt": "Zasadność zakwalifikowania świadczenia „oznaczenie stężenia chromograniny A, jako świadczenia gwarantowanego",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "DLG.741.76.2025.MK; 11.09.2025",
+  "dotyczy": "Przygotowania rekomendacji Prezesa Agencji"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/165/RPT/2025%2010%2029%20RAPORT%20Chromogranina%20A%201.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "f285d4ce9643dee58115650962399e09badc75ca40850823d8cb9ad4df9a4798",
+   "rozmiar": 892012,
+   "tekst": "teksty/aotmit/2025/165/RPT_f285d4ce96.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/165_RPT_f285d4ce_2025_2010_2029_20RAPORT_20Chromogranina_20A_201.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 158/2025 do zlecenia 165/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/165/SRP/20251103%20uchwała%20355%20stanowisko%20158%20Chromogranina%20A%20%20artykuł%2031c_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "6115be6219d19fd2c695453b19d393e1198fae0cf74b3c6980193d89dddab8ec",
+   "rozmiar": 329798,
+   "tekst": "teksty/aotmit/2025/165/SRP_6115be6219.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/165_SRP_6115be62_20251103_20uchwaa_20355_20stanowisko_20158_20Chromogranina_20A_20_20artyku_2031c_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja Prezesa nr 166/2025 do zlecenia 165/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/165/REK/Rekomendacja%20166_2025%20Oznaczenie%20chromograniny%20A%20-%20kwalifikacja%20świadczenia.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "cc47aafd9323f9603c59da6289ed3603270cca6aa0ec4af05913cb067743b30a",
+   "rozmiar": 199202,
+   "tekst": "teksty/aotmit/2025/165/REK_cc47aafd93.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/165_REK_cc47aafd_Rekomendacja_20166_2025_20Oznaczenie_20chromograniny_20A_20-_20kwalifikacja_20swiadczenia.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-09-11 13:17:30",
+ "poprawiono": "2025-12-01 16:44:33",
+ "data_wplyniecia": "2025-09-11",
+ "nr": "165/2025",
+ "lp": 165,
+ "rok": 2025,
+ "produkt_lista": "Zasadność zakwalifikowania świadczenia „oznaczenie stężenia chromograniny A, jako świadczenia gwarantowanego",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

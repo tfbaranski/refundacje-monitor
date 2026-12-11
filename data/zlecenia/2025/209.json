@@ -1,0 +1,32 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9350-209-2025-zlc",
+ "pola": {
+  "produkt": "Przygotowanie materiałów analitycznych dotyczących zastosowania substancji czynnej blinatumomab we wskazaniu pozarejestracyjnym: leczenie blinatumomabem w fazie konsolidacji w pierwszej linii leczenia pacjentów pediatrycznych z nowozdiagnozowaną ostrą białaczką limfoblastyczną z grupy wysokiego ryzyka",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4506.17.2025.1.PR; 04.11.2025",
+  "dotyczy": "Przygotowania materiałów analitycznych"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/209/RPT/OTOW.422.1.1.2025_PL_B65_Blinatumomab%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "4eb6c937260d88ef3656fdb186b2656aa7b9a5863d22a4f6ddf957f766f9f638",
+   "rozmiar": 1244071,
+   "tekst": "teksty/aotmit/2025/209/RPT_4eb6c93726.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/209_RPT_4eb6c937_OTOW.422.1.1.2025_PL_B65_Blinatumomab_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-11-12 15:34:44",
+ "poprawiono": "2026-02-17 11:38:47",
+ "data_wplyniecia": "2025-11-04",
+ "nr": "209/2025",
+ "lp": 209,
+ "rok": 2025,
+ "produkt_lista": "Przygotowanie materiałów analitycznych dotyczących zastosowania substancji czynnej blinatumomab we wskazaniu pozarejestracyjnym: leczenie blinatumomabem w fazie konsolidacji w pierwszej linii leczenia pacjentów pediatrycznych z nowozdiagnozowaną ostrą białaczką limfoblastyczną z grupy wysokiego ryzyka",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

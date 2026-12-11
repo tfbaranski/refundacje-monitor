@@ -1,0 +1,127 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9037-81-2025-zlc",
+ "pola": {
+  "produkt": "Phesgo, Trastuzumabum + Pertuzumabum, Roztwór do wstrzykiwań, 600 mg + 1200 mg, 1 fiol. 10 ml, GTIN: 07613326036023, Phesgo, Trastuzumabum + Pertuzumabum, Roztwór do wstrzykiwań, 600 mg + 600 mg, 1 fiol. 10ml, GTIN: 07613326036191",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.521.2025.15.MKO; PLR.4500.522.2025.14.MKO; 13.05.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "30.07.2025r. BIP – 81/2025, analiza nr OT.423.1.34.2025 Wniosek o objęcie refundacją leku Phesgo (pertuzumab/trastuzumab) w ramach programu lekowego: „Leczenie chorych na raka piersi (ICD-10: C50)” Lek. Ewa Szombara, Narodowy Instytut Onkologii w Warszawaie, Kierownik Oddziału Zachowawczego Kliniki Nowotworów Piersi i Chirurgii Rekonstrukcyjnej Zwrócono uwagę, że podanie leku drogą podskórną ma skutkować m.in. krótszym czasem podania oraz mniejszym zaangażowaniem personelu pielęgniarskiego, mniejszym obciążeniem infrastruktury szpitalnej (sprzęt i stanowiska do podawania infuzji) i „uwolnieniem zasobów personalnych”, co ma mieć istotne znaczenie w sytuacji niedoboru kadr medycznych oraz infrastruktury szpitalnej. Podanie drogą podskórną ma wiązać się ze zmniejszeniem ryzyka infekcji i innych powikłań, potencjalnie skutkujących hospitalizacjami. Zauważono, że pominięcie drogi dożylnej upraszcza długotrwałą terapię i pozwala na uniknięcie problemów z żyłami oraz z „portami naczyniowymi”, co zdarza się u przewlekle leczonych chorych. Skrócenie czasu podawania terapii, w warunkach ambulatoryjnych, może poprawiać jakość życia pacjentów oraz pozwolić na wykonanie większej ilości świadczeń ochrony zdrowia w tym samym czasie. Odnotowano możliwość prowadzenia leczenia w mniejszych placówkach, co ma skutkować odciążeniem centrów onkologicznych. Należy zaznaczyć, że w AWA odniesiono się do wyników badań wskazujących na korzyści pozakliniczne. Uwagi nie wpływają na wnioskowanie z AWA. Krzysztof Koper Lek. Artur Drobniak, specjalista onkologii klinicznej Lek. Izabela Dębicka, specjalista chorób płuc, specjalista onkologii klinicznej Dr hab. n. med. Wojciech Rogowski, specjalista onkologii klinicznej Dr n. med. Aleksandra Łacko, specjalista onkologii klinicznej Lek. Anna Jakieła, specjalista onkologii klinicznej, specjalista chorób wewnętrznych Dr n. med. Marek Ziobro, Kierownik Kliniki Onkologii Klinicznej Mgr Agata Przywara – Dolnośląskie Stowarzyszenie Rozwoju Pielęgniarstwa Onkologicznego Anna Kupiecka – Fundacja OnkoCafe Zwrócono uwagę na potencjalne korzyści dla świadczeniobiorców oraz świadczeniodawców płynące z krótszego czasu przygotowania i podania leku w jednej iniekcji sc. w miejsce stosowania wlewu iv: zmniejszenie czasu spędzonego w placówce świadczeniodawcy, potencjalna poprawa jakości życia świadczeniobiorców, ułatwienie w pełnieniu ich ról społecznych, zawodowych i rodzinnych, mniejsze obciążenie infrastruktury i personelu świadczeniodawców, potencjalne mniejsze obciążenie opiekunów nieformalnych i pacjentów w związku z odbywaniem podróży do szpitala. Podanie leku drogą podskórną ma być preferowane przez świadczeniobiorców. Oparcie opinii o doświadczenia pacjentów dotkniętych także innymi schorzeniami, stosujący terapie podskórne. Należy zaznaczyć, że w AWA odniesiono się do wyników badań wskazujących na korzyści pozakliniczne. Uwagi nie wpływają na wnioskowanie z AWA. Ewa Grabiec-Raczak Elżbieta Kozik, Stowarzyszenie Ruch Onkologiczny PARS Krystyna Wechmann, Federacja Stowarzyszeń „Amazonki” Joanna Konarzewska-Król, Fundacja Onkologiczna Nadzieja Aleksandra Wilk Aleksandra Nowakowska Magdalena Kardynał Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 81/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/081/AW/Phesgo%20APD%20v_1.0%20(2025)%20(wersja%20czarna)_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "af5eb4df5d2e5161fb45be9563f8459efc60781df77f75288e257a33b1f4c1a5",
+   "rozmiar": 1431538,
+   "tekst": "teksty/aotmit/2025/081/AW_af5eb4df5d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/081_AW_af5eb4df_Phesgo_20APD_20v_1.0_20_2025_20_wersja_20czarna__REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 81/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/081/AW/Phesgo%20AKL%20v_1.0%20(2025)%20(wersja%20czarna)_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "d91dcfef2b2a3ba903fede6f608d155e4c85a3d751ed3a043bbce186f8a8d96a",
+   "rozmiar": 2882825,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/081_AW_d91dcfef_Phesgo_20AKL_20v_1.0_20_2025_20_wersja_20czarna__REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 81/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/081/AW/Phesgo%20AE%20v_1.1%20(2025)%20(wersja%20czarna)_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "024afc4201a96ee7e9ef10d6da7709607122e24241993d1eb2235106d208fdbb",
+   "rozmiar": 1022615,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/081_AW_024afc42_Phesgo_20AE_20v_1.1_20_2025_20_wersja_20czarna__REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 81/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/081/AW/Phesgo%20BIA%20v_1.1%20(2025)%20(wersja%20czarna)_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "72e49df67665b3fdf2884abc1a6b1e912e5b73bdb116f11c1c6ccbbcab9bc280",
+   "rozmiar": 1432949,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/081_AW_72e49df6_Phesgo_20BIA_20v_1.1_20_2025_20_wersja_20czarna__REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 81/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/081/AW/Phesgo%202025%20odpowiedz%20na%20minimalne%202025%2006%2026%20(wersja%20czarna)_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "e28abaecfa2b1aeba7d404fdb055897b198006b7b54c4890cc94a7ee0c0be5bf",
+   "rozmiar": 447725,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/081_AW_e28abaec_Phesgo_202025_20odpowiedz_20na_20minimalne_202025_2006_2026_20_wersja_20czarna__REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 81/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/081/AWA/81_OT.423.1.34.2025_Phesgo_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "c6e59d7e22c57dc53bcfc33b17d7ffe7fdad7ce41448aee6bfbc51f2275b48b2",
+   "rozmiar": 1186175,
+   "tekst": "teksty/aotmit/2025/081/AWA_c6e59d7e22.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/081_AWA_c6e59d7e_81_OT.423.1.34.2025_Phesgo_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 81/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/081/UW/81_UW_FORM_OT.423.1.34.2025_Phesgo.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "6f367c606545547e1a712af8ce5417775fc3421337f350efabf6071f358e497e",
+   "rozmiar": 40762,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/081_UW_6f367c60_81_UW_FORM_OT.423.1.34.2025_Phesgo.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 106/2025 do zlecenia 81/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/081/SRP/U_242_20250805_s_106_Phesgo_w%20ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "1138e2f083890aeefcb1b9ddf976417880d3e8d8e50de15c6736f0a0841bd3df",
+   "rozmiar": 472142,
+   "tekst": "teksty/aotmit/2025/081/SRP_1138e2f083.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/081_SRP_1138e2f0_U_242_20250805_s_106_Phesgo_w_20ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 113/2025 do zlecenia 81/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/081/REK/2025%2008%2007%20BP%20Rekomendacja%20nr%20113%202025%20Phesgo%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "39502d7b3bf263ebd75364245d74c9dea992fd1d3586c7471f951395c6f9fbc0",
+   "rozmiar": 340202,
+   "tekst": "teksty/aotmit/2025/081/REK_39502d7b3b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/081_REK_39502d7b_2025_2008_2007_20BP_20Rekomendacja_20nr_20113_202025_20Phesgo_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Lek. Ewa Szombara, Narodowy Instytut Onkologii w Warszawaie, Kierownik Oddziału Zachowawczego Kliniki Nowotworów Piersi i Chirurgii Rekonstrukcyjnej",
+  "Krzysztof Koper",
+  "Lek. Artur Drobniak, specjalista onkologii klinicznej",
+  "Lek. Izabela Dębicka, specjalista chorób płuc, specjalista onkologii klinicznej",
+  "Dr hab. n. med. Wojciech Rogowski, specjalista onkologii klinicznej",
+  "Dr n. med. Aleksandra Łacko, specjalista onkologii klinicznej",
+  "Lek. Anna Jakieła, specjalista onkologii klinicznej, specjalista chorób wewnętrznych",
+  "Dr n. med. Marek Ziobro, Kierownik Kliniki Onkologii Klinicznej",
+  "Mgr Agata Przywara – Dolnośląskie Stowarzyszenie Rozwoju Pielęgniarstwa Onkologicznego",
+  "Anna Kupiecka – Fundacja OnkoCafe",
+  "Ewa Grabiec-Raczak",
+  "Elżbieta Kozik, Stowarzyszenie Ruch Onkologiczny PARS",
+  "Krystyna Wechmann, Federacja Stowarzyszeń „Amazonki”",
+  "Joanna Konarzewska-Król, Fundacja Onkologiczna Nadzieja",
+  "Aleksandra Wilk",
+  "Aleksandra Nowakowska",
+  "Magdalena Kardynał"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Phesgo (pertuzumab/trastuzumab) w ramach programu lekowego: „Leczenie chorych na raka piersi (ICD-10: C50)”",
+ "awa_nr": "BIP – 81/2025, analiza nr OT.423.1.34.2025",
+ "utworzono": "2025-05-22 13:22:46",
+ "poprawiono": "2025-09-22 09:36:09",
+ "data_wplyniecia": "2025-05-13",
+ "nr": "81/2025",
+ "lp": 81,
+ "rok": 2025,
+ "produkt_lista": "Phesgo, Trastuzumabum + Pertuzumabum, Roztwór do wstrzykiwań, 600 mg + 1200 mg, 1 fiol. 10 ml, GTIN: 07613326036023, Phesgo, Trastuzumabum + Pertuzumabum, Roztwór do wstrzykiwań, 600 mg + 600 mg, 1 fiol. 10ml, GTIN: 07613326036191",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

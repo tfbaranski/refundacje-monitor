@@ -1,0 +1,113 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9306-190-2025-zlc",
+ "pola": {
+  "produkt": "Imfinzi, Durvalumabum, Koncentrat do sporządzania roztworu do infuzji, 50 mg/ml, 1 fiol., GTIN: 05000456031493",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1749.2025.16.MKO; 13.10.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "18.12.2025 r.r. OTAD.423.2.2.2025 Agata Nowicka Uwaga 1 W uwadze przedstawiono zasadność refundacji wnioskowanej interwencji w opinii Stowarzyszenia Walki z Rakiem Płuca (Oddział Szczecin). Uwaga nie wpływa na wnioskowanie. Tomasz Majrański Uwaga 1 W uwadze przedstawiono podsumowanie problemu decyzyjnego oraz zasadność refundacji w opinii autora. Uwaga nie wpływa na wnioskowanie. Krzysztof Kornas Uwaga 1 W uwadze odniesiono się do oceny doboru komparatora przedstawionej w Analizie Weryfikacyjnej Agencji. Uwaga nie wpływa na wnioskowanie. Uwaga 2 W uwadze odniesiono się do oceny doboru komparatora przedstawionej w Analizie Weryfikacyjnej Agencji. Uwaga nie wpływa na wnioskowanie. Uwaga 3 W uwadze przedstawiono odpowiedź do oceny doboru techniki analitycznej w analizie ekonomicznej wnioskodawcy zawartej w Analizie Weryfikacyjnej Agencji. Uwaga nie wpływa na wnioskowanie. Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 190/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/190/AW/190_AW_OTAD.423.2.2.2025_Imfinzi_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "5e6c1e87b6def4dbcefe203ca069956b25daf7489238f39f38a7ba6ea20fc152",
+   "rozmiar": 2905234,
+   "tekst": "teksty/aotmit/2025/190/AW_5e6c1e87b6.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/190_AW_5e6c1e87_190_AW_OTAD.423.2.2.2025_Imfinzi_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 190/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/190/AW/190_AW_OTAD.423.2.2.2025_Imfinzi_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "528febcc2e603f7562fbe519af2bcad998c91cfd06d7ab9eb9ba224142068545",
+   "rozmiar": 3204616,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/190_AW_528febcc_190_AW_OTAD.423.2.2.2025_Imfinzi_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 190/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/190/AW/190_AW_OTAD.423.2.2.2025_Imfinzi_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "ca2fc1963d94378e0247fa65712330ff4ff828f028658327632d1d81b4d522a8",
+   "rozmiar": 1045792,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/190_AW_ca2fc196_190_AW_OTAD.423.2.2.2025_Imfinzi_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 190/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/190/AW/190_AW_OTAD.423.2.2.2025_Imfinzi_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "2695af46cbb9748c6e0046066570bac4a80b63ecf5f04f59b54fd0d249c4c9aa",
+   "rozmiar": 1301542,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/190_AW_2695af46_190_AW_OTAD.423.2.2.2025_Imfinzi_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Odpowiedź na uwagi do analiz w zakresie niespełnienia minimalnych wymagań do zlecenia 190/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/190/AW/190_AW_OTAD.423.2.2.2025_Imfinzi_ODP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "17cbbcff6da81ad93f19c71f1862ce21909b828ff8e3dab1d4e4725f651f4ca4",
+   "rozmiar": 473964,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/190_AW_17cbbcff_190_AW_OTAD.423.2.2.2025_Imfinzi_ODP.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 190/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/190/AWA/190_AWA_OTAD.423.2.2.2025_Imfinzi_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "e2c562760b7b1b19c078006417df72c47baacebfe13efac19edbe921f9f13348",
+   "rozmiar": 873212,
+   "tekst": "teksty/aotmit/2025/190/AWA_e2c562760b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/190_AWA_e2c56276_190_AWA_OTAD.423.2.2.2025_Imfinzi_BIP.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 190/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/190/UW/190_UW_FORM_OTAD.423.2.2.2025_Imfinzi.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "dc58a69a3606e0208e53ce9c8a797a4412f80966006bcb4823849043b26fb95f",
+   "rozmiar": 44303,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/190_UW_dc58a69a_190_UW_FORM_OTAD.423.2.2.2025_Imfinzi.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 192/2025 do zlecenia: 190/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/190/SRP/20251222%20uchwała%20409%20stanowisko%20192%20Imfinzi%20artykuł%2035%20zacz%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "def06538fe171bd60bf77c13cef3d88b88d2406adad2480af7c4366ab809b69e",
+   "rozmiar": 415544,
+   "tekst": "teksty/aotmit/2025/190/SRP_def06538fe.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/190_SRP_def06538_20251222_20uchwaa_20409_20stanowisko_20192_20Imfinzi_20artyku_2035_20zacz_20REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 208/2025 do zlecenia MZ 190/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/190/REK/2025%2012%2023%20Rekomendacja%20208_2025%20Imfinzi%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "a5320034e988a164d5fa67df499c015e73d84308967002eda7a93bc9432c6f49",
+   "rozmiar": 438505,
+   "tekst": "teksty/aotmit/2025/190/REK_a5320034e9.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/190_REK_a5320034_2025_2012_2023_20Rekomendacja_20208_2025_20Imfinzi_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Agata Nowicka",
+  "Tomasz Majrański",
+  "Krzysztof Kornas"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Imfinzi (durvalumabum) w ramach programu lekowego B.6. „Leczenie chorych na raka płuca (ICD-10: C34) oraz międzybłoniaka opłucnej (ICD-10: C45)””",
+ "awa_nr": "OTAD.423.2.2.2025",
+ "utworzono": "2025-10-15 11:27:29",
+ "poprawiono": "2026-01-02 11:00:17",
+ "data_wplyniecia": "2025-10-13",
+ "nr": "190/2025",
+ "lp": 190,
+ "rok": 2025,
+ "produkt_lista": "Imfinzi, Durvalumabum, Koncentrat do sporządzania roztworu do infuzji, 50 mg/ml, 1 fiol., GTIN: 05000456031493",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

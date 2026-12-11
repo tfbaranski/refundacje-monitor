@@ -1,0 +1,495 @@
+    
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PEMBROLIZUMAB (PRODUKT LECZNICZY KEYTRUDA®)  
+W SKOJARZENIU Z GEMCYTABINĄ I CISPLATYNĄ, W LECZENIU 
+PIERWSZEGO RZUTU MIEJSCOWO ZAAWANSOWANEGO  
+LUB Z PRZERZUTAMI RAKA DRÓG ŻÓŁCIOWYCH  
+ 
+ 
+ 
+ANALIZA PROBLEMU DECYZYJNEGO (APD)  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Kraków, czerwiec 2025 (modyfikacja: październik 2025) 
+ 
+
+ 
+LISTA OSÓB ZAANGAŻOWANYCH W OPRACOWANIE ANALIZY PROBLEMU DECYZYJNEGO 
+Analizę problemu decyzyjnego 
+opracowało 
+(nazwa firmy, dane kontaktowe) 
+ 
+Centrum HTA Sp. z o.o.  
+os. Mozarta 1/29, 31 - 232 Kraków 
+e-mail: centrumhta@centrumhta.com 
+telefon: 0 607 345 792 
+ 
+Autorzy analizy problemu 
+decyzyjnego 
+Imię i nazwisko 
+(inicjały) Stanowisko Wkład pracy 
+Analiza problemu decyzyjnego 
+została wykonana na zlecenie  
+i sfinansowana przez 
+(nazwa firmy, dane kontaktowe) 
+MSD Polska Sp. z o.o. 
+Ul. Chłodna 51 
+00-867 Warszawa 
+Konflikt interesów 
+ 
+Autorzy nie zgłosili konfliktu interesów 
+ 
+ 
+ 
+ 
+ 
+ 
+
+Pembrolizumab (produkt leczniczy Keytruda®) w skojarzeniu z gemcytabiną i cisplatyną, w leczeniu pierwszego rzutu 
+miejscowo zaawansowanego lub z przerzutami raka dróg żółciowych. Analiza Problemu Decyzyjnego (APD). 
+ 
+ 
+3 
+ 
+SPIS TREŚCI 
+ 
+INDEKS AKRONIMÓW WYKORZYSTANYCH W RAMACH ANALIZY PROBLEMU DECYZYJNEGO ................................................... 4 
+STRESZCZENIE ................................................................................................................................................................... 7 
+1. CEL I METODY ANALIZY PROBLEMU DECYZYJNEGO (APD) ............................................................................................ 12 
+2. ANALIZOWANA POPULACJA – PROBLEM ZDROWOTNY W KONTEKŚCIE KLINICZNYM ...................................................... 13 
+2.1. OPIS PROBLEMU ZDROWOTNEGO – DEFINICJA ................................................................................................... 16 
+2.2. ETIOLOGIA I PATOGENEZA ROZWOJU RAKA DRÓG ŻÓŁCIOWYCH ........................................................................ 18 
+2.3. OBJAWY I PRZEBIEG I RAKA DRÓG ŻÓŁCIOWYCH ............................................................................................... 19 
+2.4. DIAGNOSTYKA RAKA DRÓG ŻÓŁCIOWYCH .......................................................................................................... 20 
+2.5. ROKOWANIE W RAKU DRÓG ŻÓŁCIOWYCH ......................................................................................................... 23 
+2.6. JAKOŚĆ ŻYCIA CHORYCH Z RAKIEM DRÓG ŻÓŁCIOWYCH .................................................................................... 25 
+2.7. EPIDEMIOLOGIA RAKA DRÓG ŻÓŁCIOWYCH I OBCIĄŻENIE CHOROBĄ .................................................................. 26 
+2.8. METODY LECZENIA RAKA DRÓG ŻÓŁCIOWYCH .................................................................................................... 34 
+2.9. WYTYCZNE PRAKTYKI KLINICZNEJ (ang. practice guidelines)................................................................................ 39 
+2.10. NIEZASPOKOJONE POTRZEBY PACJENTÓW Z ZAAWANSOWANYM LUB ROZSIANYM RAKIEM DRÓG ŻÓŁCIOWYCH .. 46 
+3. INTERWENCJA WNIOSKOWANA ................................................................................................................................... 47 
+4. KOMPARATORY – INTERWENCJE ALTERNATYWNE STOSOWANE W ANALIZOWANYM WSKAZANIU .................................. 54 
+4.1. WYBÓR POTENCJALNYCH KOMPARATORÓW (INTERWENCJI ALTERNATYWNYCH) STOSOWANYCH W ANALIZOWANYM 
+WSKAZANIU ................................................................................................................................................................. 54 
+5. WYNIKI ZDROWOTNE (OCENIANE PUNKTY KOŃCOWE) ................................................................................................ 56 
+6. ANALIZA REKOMENDACJI FINANSOWYCH DLA ANALIZOWANEJ INTERWENCJI I KOMPARATORÓW ................................. 58 
+6.1. PEMBROLIZUMAB I KOMPARATORY W ŚWIETLE STANOWISK RADY PRZEJRZYSTOŚCI PRZY AGENCJI OCENY 
+TECHNOLOGII MEDYCZNYCH I TARYFIKACJI I/LUB REKOMENDACJI PREZESA AGENCJI OCENY TECHNOLOGII MEDYCZNYCH 
+I TARYFIKACJI .............................................................................................................................................................. 58 
+6.2. INTERWENCJA WNIOSKOWANA ORAZ KOMPARATORY W ŚWIETLE REKOMENDACJI ŚWIATOWYCH AGENCJI OCENY 
+TECHNOLOGII MEDYCZNYCH ........................................................................................................................................ 59 
+7. BIBLIOGRAFIA ............................................................................................................................................................ 63 
+8. SPIS TABEL, RYSUNKÓW ............................................................................................................................................. 68 
+9. ANEKS ........................................................................................................................................................................ 70 
+9.1. CHARAKTERYSTYKI PRODUKTÓW LECZNICZYCH ................................................................................................. 70 
+9.2. ANKIETA DOTYCZĄCA ZGODNOŚCI PRZEPROWADZENIA ANALIZY PROBLEMU DECYZYJNEGO Z „WYTYCZNYMI OCENY 
+TECHNOLOGII MEDYCZNYCH” ..................................................................................................................................... 101 
+ 
+ 
+ 
+Indeks akronimów wykorzystywanych w ramach Analizy Problemu Decyzyjnego 
+ 
+ 
+4 
+ 
+INDEKS AKRONIMÓW WYKORZYSTANYCH W RAMACH ANALIZY PROBLEMU DECYZYJNEGO 
+Akronim Rozwinięcie skrótu, interpretacja (pełna nazwa) 
+AHS ang. Alberta Health Service   
+AJCC ang. American Joint Committee on Cancer 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+APD Analiza Problemu Decyzyjnego 
+ASCO ang. American Society of Clinical Oncology; Amerykańskie Towarzystwo Onkologii Klinicznej 
+ASR ang. Age-standardized rate; Standaryzowany względem wieku współczynnik zapadalności 
+AWMSG ang. All Wales Medicines Strategy Group; Walijska Agencja Oceny Technologii Medycznych 
+BCS ang. British Society of Gastroenterology 
+BTC ang. Biliary tract cancer; Rak dróg żółciowych 
+CA-19-9 Antygen węglowodanowy 
+CADTH ang. Canadian Agency for Drugs and Technologies in Health; Kanadyjska Agencja Oceny Technologii Medycznych 
+CCA Łac. Choloangiocarcinoma; Rak dróg [przewodów] żólciowych 
+CEA Antygen karcinoembrionalny 
+ChPL Charakterystyka Produktu Leczniczego 
+CR ang. Complete Response; Całkowita odpowiedź na leczenie 
+EASL-ILCA ang. European Association for the Study of the Liver   
+EBM ang. Evidence Based Medicine; Medycyna oparta na dowodach naukowych 
+eCCA (lub ECC) ang. Extrahepatic cholangiocarcinoma; Rak dróg żółciowych zewnątrzwątrobowych (pozawątrobowych) 
+ECOG (skala/klasyfikacja) ang. Eastern Cooperative Oncology Group; Skala pozwalająca określić stan ogólny i jakość życia pacjenta z chorobą nowotworową 
+ECPW ang. Endoscopic retrograde cholangiopancreatography;  Endoskopowa cholangiopankreatografia wsteczna 
+EMA ang. European Medicines Agency; Europejska Agencja do spraw Leków 
+ESMO ang. European Society for Medical Oncology; Europejskie Towarzystwo Medycyny Onkologicznej 
+EUS Ultrasonografia endoskopowa 
+FDA ang. Food and Drug Administration; Amerykańska Agencja ds. Żywności i Leków 
+HAS fr. Haute Autorité de Santé; Francuska Agencja Oceny Technologii Medycznych 
+HR ang. Hazard Ratio; Hazard względny, współczynnik ryzyka, wskaźnik ryzyka 
+HTA ang. Health Technology Assessment; Ocena Technologii Medycznych 
+iCCA (lub ICC) ang. Intrahepatic cholangiocarcinoma; Rak dróg żółciowych wewnątrzwątrobowych 
+Pembrolizumab (produkt leczniczy Keytruda®) w skojarzeniu z gemcytabiną i cisplatyną, w leczeniu pierwszego rzutu 
+miejscowo zaawansowanego lub z przerzutami raka dróg żółciowych. Analiza Problemu Decyzyjnego (APD). 
+ 
+ 
+5 
+ 
+Akronim Rozwinięcie skrótu, interpretacja (pełna nazwa) 
+ICD-10 
+ang. International Statistical Classification of Diseases and Health Related Problems 10th 
+Revision; 
+Międzynarodowa Statystyczna Klasyfikacja Chorób i Problemów Zdrowotnych, wersja 10. 
+KRN Krajowy Rejestr Nowotworów 
+MCRP Cholangopankreatografia metodą rezonansu magnetycznego 
+MRI Rezonans magnetyczny (obrazowanie metodą rezonansu magnetycznego) 
+MZ Ministerstwo Zdrowia 
+NCCN 
+ang. National Comprehensive Cancer Network; 
+Amerykańska organizacja zajmująca się tematyką onkologiczną (wydająca wytyczne 
+praktyki klinicznej) 
+NCI 
+ang. National Cancer Institute; 
+Dział amerykańskiej rządowej agencji National Institutes of Health, zajmujący się 
+tematyką onkologiczną 
+NFZ Narodowy Fundusz Zdrowia 
+NICE ang. National Institute for Health and Clinical Excellence; Brytyjski Narodowy Instytut Zdrowia i Doskonałości Klinicznej 
+OS ang. Overall Survival; Czas przeżycia całkowitego 
+PBAC ang. Pharmaceutical Benefits Advisory Committee; Australijski Komitet Doradztwa Korzyści Farmaceutycznych 
+pCCA ang. Perihilar cholangiocarcinoma; Okołownękowy rak dróg żółciowych 
+PD-1 Receptor programowanej śmierci komórki 1 
+PD-L1 Ligand receptora programowanej śmierci komórki 1 
+PET Pozytronowa tomografia emisyjna 
+PFS ang. Progression-Free Survival; Czas przeżycia wolny od progresji choroby 
+PICO ang. population, intervention, comparison, outcome; Populacja, interwencja, komparator, wyniki zdrowotne 
+PR ang. Partial Response; Częściowa odpowiedź na leczenie 
+PTOK Polskie Towarzystwo Onkologii Klinicznej 
+QoL ang. Quality of life; Jakość życia 
+RDŻ Rak dróg żółciowych 
+RECIST ang. Response Evaluation Criteria in Solid Tumors; Kryteria odpowiedzi na leczenie w litych guzach 
+RK Rada Konsultacyjna przy Agencji Oceny Technologii Medycznych 
+RP Rada Przejrzystości przy Agencji Oceny Technologii Medycznych i Taryfikacji 
+SD ang. Stable disease; Stabilna choroba 
+SEER ang. Surveillance, Epidemiology and End Results; Amerykańska baza danych epidemiologicznych 
+SMC ang. Scottish Medicines Consortium; Szkockie Agencja Oceny Technologii Medycznych 
+TK Tomografia komputerowa 
+TNM ang. Tumor, nodus, metastases; 
+Indeks akronimów wykorzystywanych w ramach analizy problemu decyzyjnego 
+ 
+ 
+6 
+ 
+Akronim Rozwinięcie skrótu, interpretacja (pełna nazwa) 
+Klasyfikacja zaawansowania nowotworu z uwzględnieniem cech guza, zajęcia węzłów 
+chłonnych i obecności przerzutów odległych 
+Technologia (interwencja) 
+wnioskowana 
+Substancja czynna/ produkt leczniczy, który jest analizowany w ramach przeprowadzanej 
+oceny w danym wskazaniu klinicznym (populacji docelowej) 
+UICC ang. Union for International Cancer Control  
+USG Badanie ultrasonograficzne 
+WHO ang. World Health Organization; Światowa Organizacja Zdrowia 
+ 
+Pembrolizumab (produkt leczniczy Keytruda®) w skojarzeniu z gemcytabiną i cisplatyną, w leczeniu pierwszego rzutu 
+miejscowo zaawansowanego lub z przerzutami raka dróg żółciowych. Analiza Problemu Decyzyjnego (APD). 
+ 
+ 
+7 
+ 
+STRESZCZENIE 
+ 
+CEL ANALIZY 
+ 
+Przedstawienie problemu decyzyjnego oraz określenie kierunków i zakresu analiz: klinicznej, ekonomicznej oraz wpływu na system 
+ochrony zdrowia w odniesieniu do zastosowania pembrolizumabu (produkt leczniczy Keytruda®, koncentrat do sporządzania 
+roztworu do infuzji [1]), stosowanego w skojarzeniu z gemcytabiną i cisplatyną w leczeniu pierwszego rzutu miejscowo 
+zaawansowanego lub z przerzutami raka (gruczolakoraka) dróg żółciowych, u osób dorosłych. 
+ 
+Niniejszy dokument został sporządzony w celu analizy możliwości objęcia finansowaniem ze środków publicznych produktu 
+leczniczego Keytruda® (pembrolizumab, koncentrat do sporządzania roztworu do infuzji), stosowanego z gemcytabiną i cisplatyną, 
+w rozpatrywanym wskazaniu, w ramach proponowanego, zmodyfikowanego programu lekowego B.5 „LECZENIE CHORYCH NA 
+RAKA WĄTROBOWOKOMÓRKOWEGO (ICD-10: C22.0) LUB RAKA DRÓG ŻÓŁCIOWYCH (ICD-10: C22.1, C23, C24.0, C24.1, C24.8, 
+C24.9)” [2]. 
+ 
+PODSUMOWANIE SCHEMATU PICO 
+ 
+Schemat PICO (ang. population, intervention, comparison, outcome; populacja, interwencja, komparator, wynik zdrowotny) 
+określony w ramach niniejszej analizy problemu decyzyjnego obejmuje: 
+(P) populację docelową (populację pacjentów w stanie klinicznym wskazanym we wniosku), którą stanowią dorośli pacjenci  
+z miejscowo zaawansowanym lub przerzutowym gruczolakorakiem dróg żółciowych, zgodnie z kryteriami kwalifikacji do 
+proponowanego zmodyfikowanego programu lekowego B.5 [2]; 
+(I) interwencję wnioskowaną, którą stanowi podanie pembrolizumabu w postaci koncentratu do sporządzania roztworu do 
+infuzji (produkt leczniczy Keytruda®) w skojarzeniu z gemcytabiną i cisplatyną, zgodnie ze schematem dawkowania 
+przedstawionym w Charakterystyce Produktu Leczniczego (ChPL) [1] i w proponowanym zmodyfikowanym programie lekowym 
+B.5 [2]; 
+(C) komparator (interwencję alternatywną stosowaną w analizowanym wskazaniu), który stanowi stosowanie durwalumabu w 
+skojarzeniu z gemcytabiną i cisplatyną. 
+(O) wyniki zdrowotne (punkty końcowe istotne klinicznie) z zakresu skuteczności klinicznej, jakości życia, profilu 
+bezpieczeństwa. 
+ 
+PODSUMOWANIE DOTYCZĄCE ASPEKTÓW KLINICZNO-EPIDEMIOLOGICZNYCH ANALIZY PROBLEMU 
+DECYZYJNEGO  
+ 
+Rak dróg żółciowych (ang. biliary tract cancer; BCT, pl. RDŻ) jest nowotworem złośliwym, wywodzącym się z nabłonka 
+wyścielającego drogi żółciowe. Ponad 90% nowotworów dróg żółciowych stanowią gruczolakoraki (wywodzące się z nabłonka 
+gruczołowego) a pozostałe to zazwyczaj raki płaskonabłonkowe [3].   
+ 
+Pod względem lokalizacji anatomicznej raki dróg żółciowych można sklasyfikować następująco:  
+• cholangiocarcinoma (CCA), znany również jako rak przewodów żółciowych, który występuje w komórkach dróg żółciowych, 
+w tym: 
+o rak dróg żółciowych wewnątrzwątrobowych (ang. intrahepatic cholangiocarcinoma; iCCA), który atakuje przewody 
+żółciowe w wątrobie (około 10-20% wszystkich CCA); 
+o rak dróg żółciowych zewnątrzwątrobowych (ang. extrahepatic cholangiocarcinoma; eCCA), który atakuje przewód 
+żółciowy wspólny poza wątrobą; 
+Streszczenie 
+ 
+ 
+8 
+ 
+ rak okołownękowy CCA (ang. perihilar CCA; pCCA) występuje w obszarze, w którym lewy i prawy 
+przewód wątrobowy wychodzą z wątroby i łączą się, tworząc przewód wątrobowy wspólny (około 50-
+60% wszystkich CCA); 
+ rak dystalny CCA (ang. distal CCA; dCCA) występuje w obszarze, w którym przewody z wątroby i 
+pęcherzyka żółciowego łączą się, tworząc przewód żółciowy wspólny (około 20-30% wszystkich CCA)  
+• rak pęcherzyka żółciowego (ang. gallbladder cancer; GBC), który występuje w komórkach pęcherzyka żółciowego [5], [6], 
+[7]. 
+ 
+Objawy, rokowanie i jakość życia pacjentów z rakiem dróg żółciowych 
+Objawy raka dróg żółciowych są uzależnione od lokalizacji nowotworu w drogach żółciowych jak również od stopnia 
+zaawansowania. We wczesnych stadiach choroba często przebiega bezobjawowo; z uwagi na występowanie 
+wczesnych przerzutów, większość przypadków raka dróg żółciowych jest diagnozowana w zaawansowanym 
+stadium, co znacznie pogarsza rokowanie [3], [14]. Do najczęstszych objawów raka dróg żółciowych należą oznaki 
+niedrożności dróg żółciowych, obejmujące: żółtaczkę, zażółcenie twardówki, jasne stolce, świąd skóry a także dolegliwości bólowe 
+w obrębie brzucha. Pacjenci odczuwają też objawy ogólne, takie jak: przewlekłe zmęczenie, utrata apetytu, zmniejszenie masy 
+ciała [3]. Wieloobjawowe obciążenie i agresywny przebieg choroby prowadzą do szybkiego pogorszenia jakości 
+życia pacjentów. 
+ 
+Rak dróg żółciowych jest trudnym do leczenia nowotworem, a obecnie dostępne metody leczenia są w dużej mierze nieskuteczne, 
+co skutkuje niekorzystnym rokowaniem szczególnie w przypadku choroby zaawansowanej. Rak dróg żółciowych ma wysoki 
+wskaźnik śmiertelności i niski wskaźnik przeżywalności na całym świecie [29]. Pięcioletni wskaźnik przeżycia wynosi mniej niż 20% 
+na wszystkich etapach choroby [7], natomiastpięcioletni wskaźnik przeżycia w przypadku guzów nieoperacyjnych wynosi obecnie 
+mniej niż 5%, a w przypadku guzów resekcyjnych mniej niż 40% [30]. Ponadto, 5-letni wskaźnik przeżycia u pacjentów z 
+zaawansowanym rakiem dróg żółciowych wynosił 2-3% w latach 2012-2018 w USA [28]. Wynika to z faktu, że rak dróg żółciowych 
+jest często diagnozowany w zaawansowanym stadium choroby, kiedy rokowanie jest złe, a opcje leczenia mają ograniczoną 
+skuteczność [3]. 
+ 
+Diagnoza raka dróg żółciowych stanowi duże obciążenie psychiczne dla pacjentów oraz ich rodzin. Problemy 
+natury fizycznej wynikające z objawów chorobowych oraz będące następstwami zastosowanego leczenia, które 
+wiąże się z licznymi działaniami niepożądanymi, przyczyniają się do znacznego obniżenia jakości życia chorych, 
+często uniemożliwiając pełnienie ról społecznych, rodzinnych czy zawodowych. W przypadku, gdy nie ma 
+możliwości całkowitego wyleczenia choroby kluczowe jest poszukiwanie terapii o wysokiej skuteczności i 
+akceptowalnym profilu bezpieczeństwa, jednocześnie niewpływających negatywnie na jakość życia chorych. 
+ 
+Epidemiologia raka dróg żółciowych oraz obciążenie ekonomiczne chorobą 
+Rak dróg żółciowych stanowi <1% wszystkich nowotworów u ludzi [33]. W badaniu GLOBOCAN (ang. Global Cancer Statistics), 
+w 2022 roku [31] na świecie pod względem zapadalności: 
+• rak pęcherzyka żółciowego plasował się na 22 miejscu wśród nowotworów złośliwych, z liczbą 122 491 zdiagnozowanych 
+przypadków, i standaryzowanym względem wieku współczynniku zapadalności wynoszącym 1,2 na 100 000 osób; 
+• rak wątroby i wewnątrzwątrobowych dróg żółciowych plasował się na 6 miejscu wśród nowotworów złośliwych, z liczbą 866 
+136 zdiagnozowanych przypadków, i standaryzowanym względem wieku współczynniku zapadalności wynoszącym 8,6 100 
+000 osób. 
+ 
+W Polsce nowotwory dróg żółciowych stanowią około 1% zachorowań i 2,5% zgonów [3]. Na podstawie danych z Krajowego 
+Rejestru Nowotworów (KRN) w 2022 roku odnotowano łącznie 3011 przypadków nowotworów dróg żółciowych i wątroby 
+(rozpoznania: C22, C23 i C24), w tym 1469 nowotworów złośliwych pęcherzyka żółciowego i innych niedokładnie określonych 
+części dróg żółciowych (C24 i C23) [35]. Nowotwory pęcherzyka żółciowego w polskiej populacji występują częściej wśród kobiet 
+Pembrolizumab (produkt leczniczy Keytruda®) w skojarzeniu z gemcytabiną i cisplatyną, w leczeniu pierwszego rzutu 
+miejscowo zaawansowanego lub z przerzutami raka dróg żółciowych. Analiza Problemu Decyzyjnego (APD). 
+ 
+ 
+9 
+ 
+niż wśród mężczyzn [35]. Dane z Narodowego Funduszu Zdrowia wskazują, że w 2022 roku liczba osób z rozpoznaniem nowotworu 
+złośliwego dróg żółciowych wynosiła 6 985 osób (rozpoznania: C22.1, C23, C24.0, C24.1, C24.8, C24.9) [8]. 
+W latach 2016-2020, w momencie rozpoznania od 47% do 50% nowotworów złośliwych dróg żółciowych było diagnozowanych 
+w uogólnionym (tj. przerzutowym) stopniu zaawansowania, a od 24% do 27% w stadium zaawansowanie regionalnego. Pod 
+względem typu morfologicznego, 92% nowotworów złośliwych dróg żółciowych stanowiły gruczolakoraki, 7% raki 
+nabłonkowe a 0,3% inne rzadkie typy morfologiczne [3]. 
+ 
+Obowiązujące w Polsce regulacje - Rozporządzenie (WE) NR 141/2000 Parlamentu Europejskiego i Rady Europy z dnia 16 grudnia 
+1999 roku [36], załącznik nr 6 do Zarządzenia nr 15/2014/DGL Prezesa Narodowego Funduszu Zdrowia z dnia 7 kwietnia 2014 
+roku [37] definiują choroby rzadkie jako występujące w populacji z częstością nie większą niż 5 przypadków na 10 000 osób. 
+Biorąc pod uwagę przytoczone wyżej dane epidemiologiczne, rak dróg żółciowych spełnia kryteria schorzenia rzadkiego. 
+Rzadkie choroby mają priorytetowe znaczenie w programach Unii Europejskiej dotyczących zdrowia i badań 
+naukowych a osoby na niechorujące powinny być uprawnione do takiej samej jakości i dostępności świadczeń jak 
+inni pacjenci [38]. 
+ 
+Rak dróg żółciowych, pomimo rzadkiego występowania generuje wysokie obciążenie zarówno społeczne jak i 
+ekonomiczne, co wynika przede wszystkim z późnej diagnozy, niezdolności do pracy czy niepełnosprawności 
+chorych, a także z wysokich kosztów terapii, które rosną wraz z kolejnymi liniami leczenia. 
+ 
+Metody leczenia I linii zaawansowanego lub uogólnionego raka dróg żółciowych 
+Położenie anatomiczne dróg żółciowych i umiejscowienie nowotworu w ich obrębie a także stopień zaawansowania w momencie 
+podjęcia interwencji chirurgicznej sprawiają, że u zdecydowanej większości chorych (około 80%) niemożliwa jest radykalna 
+onkologicznie resekcja guza [3]. U pacjentów nieoperacyjnych chorobę leczy się głównie za pomocą paliatywnych podejść 
+terapeutycznych, których celem jest wydłużenie przeżycia, złagodzenie objawów i maksymalizacja jakości życia związanej ze 
+zdrowiem [3]. 
+ 
+Chemioterapia skojarzona cisplatyną i gemcytabiną od dawna jest metodą leczenia pierwszego rzutu zaawansowanego raka dróg 
+żółciowych. U osób z przeciwwskazaniami do podania cisplatyny można także rozważać stosowanie skojarzenia gemcytabiny i 
+fluorouracylu. Oksaliplatyna może być substytutem cisplatyny w przypadku choroby nerek, a monoterapia gemcytabiną może być 
+preferowana u pacjentów w słabym stanie sprawności (tj. stanie sprawności wynoszącym 2 w skali ECOG/WHO) [16], [49], [50]. 
+Przełomem w leczeniu zaawansowanego raka dróg żółciowych było zakończone badanie III fazy TOPAZ-1, które jako pierwsze 
+dostarczyło dowodów na poprawę przeżycia całkowitego przy zastosowaniu inhibitora punktu kontrolnego układu 
+odpornościowego - durwalumabu w połączeniu ze standardem terapeutycznym tj. cisplatyną-gemcytabiną w porównaniu z samą 
+chemioterapią. Podobnie kolejne zakończone badanie III fazy, o akronimie KEYNOTE-966 wykazało, że dodanie 
+immunoterapii w postaci pembrolizumabu do chemioterapii gemcytabiną i cisplatyną istotnie wydłuża wskaźniki 
+przeżycia, w tym przeżycie całkowite w rozpatrywanej populacji pacjentów z zaawansowanym lub przerzutowym 
+rakiem dróg żółciowych [3], [46], [49]. 
+Z tego powodu ww. kombinacja immunoterapii (durwalumabu lub pembrolizumabu) i chemioterapii została 
+uwzględniona w najnowszych wytycznych klinicznych [51], [53], [54], [55], [56], [57], [98] jako zalecane 
+leczenie pierwszego rzutu w rozpatrywanej populacji pacjentów. 
+ 
+Niezaspokojone potrzeby pacjentów z rakiem dróg żółciowych 
+Z uwagi na fakt, że rak dróg żółciowych jest najczęściej diagnozowany w Polsce w stadium zaawansowanym (nieoperacyjnym), 
+w przypadku którego wskaźniki przeżycia są niekorzystne oraz wynikające z tego wysokie obciążenie objawami, prowadzące do 
+szybkiego pogarszania się funkcjonowania fizycznego i jakości życia, kluczowe jest zapewnienie możliwie najskuteczniejszego 
+leczenia już od pierwszej linii. W rozpatrywanej populacji pacjentów z zaawansowanym nieoperacyjnym lub rozsianym rakiem 
+dróg żółciowych istnieje wysoce niezaspokojona potrzeba na: 
+Streszczenie 
+ 
+ 
+10 
+ 
+• wprowadzanie do lecznictwa skutecznych terapii, wydłużających przeżycie przy jednoczesnym minimalnym negatywnym 
+wpływie na jakość życia, w sytuacji, gdy całkowite wyleczenie choroby jest niemożliwe; 
+• zapewnienie jak najszerszej gamy refundowanych immunoterapii – wszystkich rekomendowanych przez 
+wytyczne, w tym opcji wymagających krótszego, mniej obciążającego czasu podania. 
+ 
+Interwencja wnioskowana 
+Ocenianą interwencję wnioskowaną stanowi podanie pembrolizumabu (produkt leczniczy Keytruda®), w skojarzeniu z gemcytabiną 
+i cisplatyną [1]. Pembrolizumab jest humanizowanym przeciwciałem monoklonalnym, które wiąże się z receptorem 
+programowanej śmierci komórki 1 (PD-1) i blokuje jego interakcję z ligandami PD -L1 i PD-L2. Receptor PD-1 jest negatywnym 
+regulatorem aktywności limfocytów T i wykazano, że jest zaangażowany w kontrolowanie odpowiedzi immunologicznej limfocytów 
+T. Nadmierna ekspresja PD-L1 na powierzchni komórek nowotworowych i związanie z receptorem PD-1 na limfocytach są 
+wykorzystywane jako jeden z mechanizmów „ucieczki” komórek nowotworowych spod nadzoru i zahamowanie immunologicznej 
+odpowiedzi przeciwnowotworowej. Pembrolizumab wzmacnia odpowiedź limfocytów T, w tym odpowiedź przeciwnowotworową, 
+poprzez zahamowanie wiązania PD-1 z PD-L1 i PD-L2, które ulegają ekspresji na komórkach prezentujących antygen i mogą 
+ulegać ekspresji na komórkach nowotworowych oraz innych komórkach w mikrośrodowisku guza [1]. 
+ 
+Głównym badaniem klinicznym, w którym oceniano efektywność stosowania pembrolizumabu w I linii leczenia (w skojarzeniu z 
+gemcytabiną i cisplatyną) w populacji pacjentów z zaawansowanym nieoperacyjnym lub z przerzutowym rakiem dróg żółciowych 
+jest badanie III fazy o akronimie KEYNOTE-966, stanowiące podstawę rejestracji pembrolizumabu we wnioskowanym 
+wskazaniu [1], [46]. W badaniu KEYNOTE-966 wykazano, że stosowanie pembrolizumabu w terapii skojarzonej z gemcytabiną 
+i cisplatyną w I linii leczenia miejscowo zaawansowanego nieoperacyjnego lub przerzutowego raka dróg żółciowych w porównaniu 
+z placebo podawanym wraz z gemcytabiną i cisplatyną wiąże się z [1], [46], [47]: 
+• istotnym statystycznie wydłużeniem czasu przeżycia całkowitego i redukcją ryzyka zgonu o 17%; 
+• istotnym statystycznie wydłużeniem czasu przeżycia wolnego od progresji choroby lub zgonu i redukcją 
+ryzyka progresji choroby lub zgonu o 13%; 
+• trendem w kierunku zwiększenia szansy na uzyskanie obiektywnej odpowiedzi na leczenie i wydłużeniem czasu trwania 
+obiektywnej odpowiedzi na leczenie; 
+• porównywalnym wpływem na jakość życia związaną ze zdrowiem. 
+ 
+Należy zaznaczyć, że pembrolizumab jest lekiem o dobrze poznanym profilu bezpieczeństwa, poznanym w toku wieloletnich badań 
+w różnych wskazaniach onkologicznych [1]. Profil bezpieczeństwa pacjentów leczonych pembrolizumabem w skojarzeniu z 
+chemioterapią u pacjentów z zaawansowanym rakiem dróg żółciowych w badaniu jest zasadniczo zgodny z dobrze znanymi 
+profilami bezpieczeństwa monoterapii pembrolizumabem i chemioterapii.  
+Istnieją jednak pewne różnice w dawkowaniu oraz czasie trwania infuzji pomiędzy durwalumabem a pembrolizumabem [1], [94], 
+mianowicie: 
+• w przypadku pembrolizumabu dozwolone są dwa alternatywne schematy dawkowania – co 3 lub co 6 tygodni podczas gdy 
+w przypadku durwalumabu zaledwie jeden schemat (co 3 tygodnie wraz z chemioterapią a następnie co 4 tygodnie); 
+wydłużenie czasu pomiędzy infuzjami pembrolizumabu może być bardziej komfortowe dla pacjenta i wiązać 
+się z rzadszymi wizytami w placówce służby zdrowia; 
+
+Pembrolizumab (produkt leczniczy Keytruda®) w skojarzeniu z gemcytabiną i cisplatyną, w leczeniu pierwszego rzutu 
+miejscowo zaawansowanego lub z przerzutami raka dróg żółciowych. Analiza Problemu Decyzyjnego (APD). 
+ 
+ 
+11 
+ 
+• zalecany czas trwania infuzji pembrolizumabem (30 minut) jest dwukrotnie krótszy od czasu infuzji 
+durwalumabu (60 minut), co jest bardziej komfortowe dla pacjenta i wiąże się krótszym czasem spędzonym w placówce 
+służby zdrowia i potencjalnie mniejszym obciążeniem personelu medycznego. 
+ 
+Wybór komparatora dla pembrolizumabu w rozpatrywanym wskazaniu 
+Uwzględniając polską praktykę kliniczną, zalecenia polskich i światowych wytycznych praktyki klinicznej, zarejestrowane wskazania 
+oraz przeciwwskazania dla porównywanych opcji terapeutycznych, charakterystykę populacji docelowej, za odpowiedni 
+komparator do porównania z produktem leczniczym Keytruda® (pembrolizumab, koncentrat do sporządzania roztworu do infuzji), 
+stosowanym w skojarzeniu z gemcytabiną i cisplatyną, w ramach leczenia I linii dorosłych pacjentów z miejscowo zaawansowanym 
+lub z przerzutami gruczolakorakiem dróg żółciowych wybrano stosowanie durwalumabu w skojarzeniu z gemcytabiną i cisplatyną. 
+ 
+Rekomendacje finansowe dla pembrolizumabu stosowanego wraz z gemcytabiną i cisplatyną we wnioskowanym wskazaniu 
+Pembrolizumab jak dotychczas (październik 2025) nie był poddany ocenie przez AOTMiT w rozpatrywanym 
+wskazaniu. Kanadyjska agencja PBAC [75], francuska HAS [89] oraz niemiecka agencja G-BA [92] finalnie pozytywnie odniosły 
+się do finansowania pembrolizumabu, stosowanego z gemcytabiną i cisplatyną w leczeniu I linii dorosłych pacjentów z miejscowo 
+zaawansowanym nieoperacyjnym lub przerzutowym rakiem dróg żółciowych. Z kolei brytyjska agencja NICE i irlandzka NCPE nie 
+przeprowadziły oceny zasadności finansowania pembrolizumabu stosowanego z gemcytabiną i cisplatyną, w leczeniu I linii 
+zaawansowanego raka dróg żółciowych u dorosłych, z uwagi na brak złożenia wniosku przez Podmiot Odpowiedzialny [77], [81], 
+a walijska agencja AWMSG nie przeprowadza własnej oceny [83], z uwagi na ocenę przeprowadzoną przez NICE [77]. Podobnie 
+szkocka agencja SMC nie rekomenduje refundacji pembrolizumabu stosowanego w skojarzeniu z gemcytabiną i cisplatyną w 
+leczeniu pierwszego rzutu miejscowo zaawansowanego, nieoperacyjnego lub przerzutowego raka dróg żółciowych u dorosłych, z 
+uwagi na brak złożenia wniosku przez Podmiot Odpowiedzialny [79]. 
+ 
+Podsumowując, miejscowo zaawansowany lub przerzutowy rak dróg żółciowych jest praktycznie niemożliwy do 
+wyleczenia. Terapia pembrolizumabem w skojarzeniu z gemcytabiną i cisplatyną w I linii leczenia miejscowo 
+zaawansowanego lub przerzutowego raka dróg żółciowych w porównaniu z placebo podawanym wraz z 
+gemcytabiną i cisplatyną: 
+• wiąże się ze wzrostem skuteczności poprzez istotne wydłużenie czasu przeżycia bez progresji choroby jak i 
+istotne wydłużenie czasu przeżycia całkowitego; 
+• cechuje się akceptowalną toksycznością - bezpieczeństwo i tolerancja terapii jest zgodna ze znanym, dobrze 
+poznanym w toku wieloletnich badań profilem bezpieczeństwa immunoterapii; 
+• wiąże się z porównywalnym wpływem na jakość życia związaną ze zdrowiem względem samej chemioterapii. 
+Skuteczność pembrolizumabu jest porównywalna z inną dostępną immunoterapią, tj. durwalumabem, przy 
+jednocześnie dwukrotnie krótszym czasie trwania infuzji i bardziej dogodnymi schematami dawkowania. 
+ 
+Biorąc pod uwagę, że zapewnienie skuteczniejszego leczenia na jak najwcześniejszym etapie leczenia może 
+potencjalnie prowadzić do największych długoterminowych korzyści dla pacjentów, poszerzenie gamy 
+dostępnych do zastosowania opcji leczenia we wnioskowanej populacji pacjentów zwiększyłoby dostęp do 
+efektywnej terapii, istotnie poprawiającej wskaźniki przeżycia o jednocześnie krótszym czasie podania infuzji, 
+mogącym zmniejszyć obciążenie terapią pacjenta i personel medyczny. 
+1. Cel i metody analizy problemu decyzyjnego (APD) 
+ 
+ 
+12 
+ 
+1. CEL I METODY ANALIZY PROBLEMU DECYZYJNEGO (APD) 
+ 
+Celem niniejszej analizy jest opis zagadnień kontekstu klinicznego zgodnie ze schematem PICO 
+(ang. population, intervention, comparison, outcome; populacja, interwencja, komparator, wynik 
+zdrowotny) w odniesieniu do pembrolizumabu (produkt leczniczy Keytruda®, koncentrat do 
+sporządzania roztworu do infuzji [1]) stosowanego w skojarzeniu z gemcytabiną i cisplatyną w leczeniu 
+pierwszego rzutu miejscowo zaawansowanego lub z przerzutami raka (gruczolakoraka) dróg żółciowych 
+u osób dorosłych. 
+ 
+Niniejszy dokument został sporządzony w celu analizy możliwości objęcia finansowaniem ze środków 
+publicznych produktu leczniczego Keytruda® (pembrolizumab, koncentrat do sporządzania roztworu do 
+infuzji), stosowanego z gemcytabiną i cisplatyną, w rozpatrywanym wskazaniu w ramach 
+proponowanego, zmodyfikowanego programu lekowego B.5 „LECZENIE CHORYCH NA RAKA 
+WĄTROBOWOKOMÓRKOWEGO (ICD-10: C22.0) LUB RAKA DRÓG ŻÓŁCIOWYCH (ICD-10: C22.1, C23, 
+C24.0, C24.1, C24.8, C24.9)” [2]. 
+ 
+Analiza problemu decyzyjnego (APD) ma na celu określenie zakresu i kierunków działań analitycznych 
+odpowiadających analizowanemu zagadnieniu. Umożliwi to wybór najbardziej odpowiednich 
+komparatorów (interwencji alternatywnych stosowanych w analizowanym wskazaniu) do porównania 
+klinicznego oraz farmakoekonomicznego w odniesieniu do stosowania pembrolizumabu w skojarzeniu z 
+gemcytabiną i cisplatyną, w analizowanym wskazaniu, jak również pozwoli określić najbardziej 
+optymalny sposób refundacji w odniesieniu do finansowania ze środków publicznych produktu 
+leczniczego Keytruda® (koncentrat do sporządzania roztworu do infuzji). 
+ 
+W analizie problemu decyzyjnego zostaną uwzględnione następujące aspekty: 
+• opis zagadnień kontekstu klinicznego uwzględniający przedstawienie analizowanej populacji 
+i problemu zdrowotnego (w tym danych epidemiologicznych), 
+• przedstawienie zidentyfikowanych, aktualnych standardów postępowania klinicznego 
+w analizowanym wskazaniu (ang. practice guidelines) w Polsce i na świecie, 
+• przedstawienie interwencji wnioskowanej (produkt leczniczy Keytruda®, pembrolizumab w formie 
+koncentratu do sporządzania roztworu do infuzji) z punktu widzenia farmakologicznego 
+(mechanizm działania i efekty działania leku), 
+• wybór opcji terapeutycznych, z którymi należy porównać interwencję wnioskowaną w ramach 
+oceny technologii medycznych, 
+• przedstawienie wyników zdrowotnych (punktów końcowych) rozpatrywanych w ramach analizy 
+klinicznej, 

@@ -1,0 +1,33 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9551-240-2025-zlc",
+ "pola": {
+  "produkt": "Zastosowanie substancji czynnej Mycophenolas mofetil",
+  "wskazanie": "Choroba śródmiąższowa płuc i zajęcie nerek w przebiegu autoimmunologicznej/autozapalnej choroby reumatycznej",
+  "podstawa": "art. 40 ust. 1 ust. ref.",
+  "znak": "PLR2.4506.10.2025.3.SGÓ; 04.11.2025",
+  "dotyczy": "Przygotowania opinii Rady Przejrzystości"
+ },
+ "dokumenty": [
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 64/2026 do zlecenia: 240/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/240/ORP/260413.108.64%20Mycophenolas%20mofetil%20choroba%20śródmiąższowa%20płuc%20artykuł%2040_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "36c7be852a595d8591a58dbcdfef55d572f92e3784d2f416eef02bc1aa99363f",
+   "rozmiar": 316524,
+   "tekst": "teksty/aotmit/2025/240/ORP_36c7be852a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/240_ORP_36c7be85_260413.108.64_20Mycophenolas_20mofetil_20choroba_20srodmiazszowa_20puc_20artyku_2040_zacz.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-04-07 14:44:32",
+ "poprawiono": "2026-04-17 16:47:54",
+ "data_wplyniecia": "2025-11-04",
+ "nr": "240/2025",
+ "lp": 240,
+ "rok": 2025,
+ "produkt_lista": "Zastosowanie substancji czynnej Mycophenolas mofetil",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

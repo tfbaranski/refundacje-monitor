@@ -1,0 +1,321 @@
+
+Breksukabtagen autoleucel (Tecartus®) w terapii nawrotowego lub opornego na leczenie chłoniaka z komórek płaszcza (MCL) 
+ HTA Consulting 2025 (www.hta.pl) Strona 2 
+HTA Consulting  
+ul. Starowiślna 17/3 
+31-038 Kraków 
+Tel.: +48 (0) 12 421-88-32; 
+Faks: +48 (0) 12 395-38-32 
+www.hta.pl 
+ 
+Projekt zakończono:  24 marca 2025 roku (wersja 1.0) 
+ 
+ 
+         
+ 
+        
+       
+      
+       
+      
+    
+ 
+ 
+ 
+Zgodnie z procedurami firmy HTA Consulting analizę poddano wewnętrznej kontroli jakości 
+w następujących obszarach: 
+ 
+    
+ 
+ 
+Powielanie tego dokumentu w całości, w częściach, jak również wykorzystywanie całości tekstu lub 
+jego fragmentów wymaga zgody właściciela praw majątkowych oraz podania źródła. 
+ 
+ 
+Analiza została sfinansowana i przeprowadzona na zlecenie: 
+ 
+Gilead Sciences Poland Sp. Z o. o. 
+ul. Postepu 17A 
+02-676 Warszawa 
+ 
+Zamawiającego reprezentował: 
+  
+Breksukabtagen autoleucel (Tecartus®) w terapii nawrotowego lub opornego na leczenie chłoniaka z komórek płaszcza (MCL) 
+ HTA Consulting 2025 (www.hta.pl) Strona 3 
+Spis treści 
+INDEKS SKRÓTÓW ................................................................................................................. 5 
+1. WSTĘP ............................................................................................................................. 7 
+1.1. Cel analizy problemu decyzyjnego ........................................................................................................ 7 
+1.2. Uzasadnienie celu analizy ..................................................................................................................... 7 
+2. PROBLEM ZDROWOTNY ................................................................................................. 10 
+2.1. Definicja ................................................................................................................................................10 
+2.2. Epidemiologia .......................................................................................................................................10 
+2.2.1. Świat i Europa ......................................................................................................................... 11 
+2.2.2. Polska ..................................................................................................................................... 12 
+2.3. Obciążenie społeczno-ekonomiczne ....................................................................................................15 
+2.4. Etiologia i patogeneza ..........................................................................................................................17 
+2.5. Rozpoznanie.........................................................................................................................................18 
+2.5.1. Diagnostyka ............................................................................................................................ 18 
+2.5.2. Ocena stopnia zaawansowania .............................................................................................. 19 
+2.5.3. Ocena stanu sprawności ECOG ............................................................................................. 20 
+2.6. Objawy i przebieg choroby ...................................................................................................................20 
+2.7. Rokowanie ............................................................................................................................................21 
+2.8. Leczenie ...............................................................................................................................................23 
+2.8.1. Metody leczenia ...................................................................................................................... 23 
+2.8.2. Cele terapeutyczne i oceniane punkty końcowe ..................................................................... 26 
+3. WYTYCZNE PRAKTYKI KLINICZNEJ................................................................................ 31 
+4. FINANSOWANIE POSZCZEGÓLNYCH OPCJI TERAPEUTYCZNYCH .................................. 33 
+4.1. Status refundacyjny w Polsce ...............................................................................................................33 
+4.2. Rekomendacje finansowe ....................................................................................................................35 
+5. AKTUALNA PRAKTYKA KLINICZNA ................................................................................ 38 
+5.1. Program lekowy B.12.FM .....................................................................................................................38 
+5       .........................................................................................38 
+6. DEFINIOWANIE PROBLEMU DECYZYJNEGO ................................................................... 41 
+6.1. Populacja ..............................................................................................................................................41 
+6.2. Interwencja ...........................................................................................................................................41 
+6.3. Komparator ...........................................................................................................................................41 
+6.4. Punkty końcowe ...................................................................................................................................42 
+Breksukabtagen autoleucel (Tecartus®) w terapii nawrotowego lub opornego na leczenie chłoniaka z komórek płaszcza (MCL) 
+ HTA Consulting 2025 (www.hta.pl) Strona 4 
+6.5. Metodyka badań ...................................................................................................................................42 
+7. CHARAKTERYSTYKA INTERWENCJI ............................................................................... 43 
+7.1. Breksukabtagen autoleucel ..................................................................................................................43 
+7.2. Standardowa terapia ............................................................................................................................47 
+8. BIBLIOGRAFIA ............................................................................................................... 49 
+9. SPIS TABEL, RYSUNKÓW I WYKRESÓW ......................................................................... 53 
+Breksukabtagen autoleucel (Tecartus®) w terapii nawrotowego lub opornego na leczenie chłoniaka z komórek płaszcza (MCL) 
+ HTA Consulting 2025 (www.hta.pl) Strona 5 
+Indeks skrótów 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+BR Bendamustyna + rytuksymab 
+BREX Breksukabtagen autoleucel (Tecartus®) 
+BSH Brytyjska Agencja HTA 
+(British Society for Haematology) 
+CAR-T Limfocyty T z chimerowym receptorem antygenowym 
+(Chimeric Antigen Receptor T-cell Therapy) 
+CDA-AMC/CADTH Kanadyjska Agencja HTA (Canadian Agency for Drugs and Technologies in Health) 
+ChPL Charakterystyka Produktu Leczniczego 
+COP Rytuksymab + cyklofosfamid + doksorubicyna + winkrystyna + prednizon 
+CT Tomografia komputerowa 
+(computed tomography) 
+CTH Chemioterapia 
+(Chemotherapy) 
+CTCAE Powszechne kryteria terminologii dla zdarzeń niepożądanych 
+(Common Terminology Criteria for Adverse Events) 
+DHAP Cisplatyna + wysokie dawki cytarabiny + deksametazon 
+ECOG Skala ogólnej sprawności pacjenta 
+(Eastern Cooperative Oncology Group) 
+EMA Europejska Agencja Leków 
+(European Medicines Agency) 
+ESMO Europejskie Towarzystwo Onkologiczne 
+(European Society for Medical Oncology) 
+FCR Rytuksymab + fludarabina + cyklofosfamid 
+FDA Agencja ds. Żywności i Leków 
+(Food and Drug Administration) 
+HAS Francuska agencja HTA 
+(High Authority on Health) 
+HRQOL Jakość życia związana ze zdrowiem 
+(Health-related quality of life) 
+HTA Ocena technologii medycznych 
+(Health Technology Assessment) 
+Hyper-CVAD Cyklofosfamid + winkrystyna + doksorubicyna + deksametazon 
+IARC Międzynarodową Agencję Badań nad Rakiem 
+(International Agency for Research on Cancer) 
+iBTK Inhibitor kinazy tyrozynowej Brutona 
+(Bruton’s tyrosine kinase inhibitor) 
+Breksukabtagen autoleucel (Tecartus®) w terapii nawrotowego lub opornego na leczenie chłoniaka z komórek płaszcza (MCL) 
+ HTA Consulting 2025 (www.hta.pl) Strona 6 
+ICD-10 Międzynarodowa Statystyczna Klasyfikacja Chorób i Problemów Zdrowotnych wersja 
+10 
+(International Statistical Classification of Diseases and Related Health Problems) 
+ICD-11 Międzynarodowa Statystyczna Klasyfikacja Chorób i Problemów Zdrowotnych wersja 
+11 
+(International Statistical Classification of Diseases and Related Health Problems) 
+IQWIG Niemiecka agencja HTA 
+(Institute for Quality and Efficiency in Health Care) 
+IWG Międzynarodowa Grupa Robocza 
+(International Working Group) 
+KRN Krajowy Rejestr Nowotworów 
+MCL Chłoniak z komórek płaszcza 
+(Mantle cell lymphoma) 
+MIPI Wskaźnik rokowniczy chorych na chłoniaka z komórek płaszcza 
+(Mantle Cell Lymphoma International Prognostic Index) 
+NCCN Narodowa Sieć Ośrodków Onkologicznych w USA 
+(National Comprehensive Cancer Network) 
+NICE Brytyjska agencja HTA 
+(National Institute for Health and Clinical Excellence) 
+NHL Chłoniak nieziarniczy 
+(Non-Hodgkin lymphoma) 
+PBAC Australijska agencja HTA 
+(Pharmaceutical Benefits Advisory Committee) 
+PET Badanie pozytonowej tomografii emisyjnej 
+(Positron emission tomography) 
+PTOK Polskie Towarzystwo Onkologii Klinicznej 
+R-BAC Rytuksymab + bendamustyna + cytarabina 
+R-CHOP Rytuksymab + cyklofosfamid + doksorubicyna + winkrystyna + prednizon 
+R-COP Rytuksymab + cyklofosfamid + winkrystyna + prednizon 
+R-CVP Rytuksymab + cyklofosfamid + winkrystyna + prednizon 
+R-DHAP Rytuksymab + cisplatyna + wysokie dawki cytarabiny + deksametazon 
+R-HAD Rytuksymab + deksametazon + cytarabina 
+SEER Amerykański program ds. epidemiologii nowotworów 
+(Surveillance, Epidemiology, and End Results Program) 
+SMC Szkocka agencja HTA 
+(Scottish Medicine Consortium) 
+SoC Terapia standardowa 
+(Standard of care) 
+ZUS Zakład Ubezpieczeń Społecznych 
+ 
+Breksukabtagen autoleucel (Tecartus®) w terapii nawrotowego lub opornego na leczenie chłoniaka z komórek płaszcza (MCL) 
+ HTA Consulting 2025 (www.hta.pl) Strona 7 
+1. Wstęp 
+1.1. Cel analizy problemu decyzyjnego 
+Celem analizy problemu decyzyjnego jest zaplanowanie procesu zmierzającego do przygotowania 
+analiz oceny technologii medycznych będących częścią wniosku o finansowanie breksukabtagenu 
+autoleucelu (Tecartus®, BREX) stosowanego w leczeniu nawrotowego lub opornego na leczenie 
+chłoniaka z komórek płaszcza (MCL, ang. mantle cel lymphoma) u dorosłych pacjentów, którzy 
+uprzednio otrzymali co najmniej dwie linie leczenia systemowego, w tym inhibitor kinazy tyrozynowej 
+Brutona (iBTK, ang. Bruton’s tyrosine kinase inhibitor). 
+Od 1 września 2023 roku breksukabtagen autoleucel (produkt leczniczy Tecartus®) jest refundowany 
+w Polsce w wyżej wymienionym wskazaniu w ramach Funduszu Medycznego. W związku ze 
+zbliżającą się datą wygaśnięcia decyzji refundacyjnej przeprowadzono aktualizację raportu HTA. 
+W ramach analizy problemu decyzyjnego uwzględniono następujące aspekty: 
+1. opis problemu zdrowotnego, 
+2. przedstawienie aktualnych standardów postępowania we wskazaniu MCL (practice guidelines) w 
+Polsce i na świecie, 
+3. przedstawienie aktualnego statusu refundacyjnego opcji terapeutycznych stosowanych w terapii 
+MCL w Polsce,  
+4. analizę rekomendacji dotyczących finansowania BREX wydanych przez agencje HTA w Polsce i 
+na świecie, 
+5. opis aktualnej praktyki klinicznej w terapii ocenianego wskazania w Polsce, 
+6. wybór opcji terapeutycznych, z którymi należy porównać BREX w analizach oceny technologii 
+medycznych wraz z uzasadnieniem. 
+1.2. Uzasadnienie celu analizy 
+Chłoniak z komórek płaszcza (MCL; ang. mantle cell lymphoma) to rzadka postać nowotworu układu 
+chłonnego należąca do grupy chorób określanych jako chłoniaki nieziarnicze (NHL; ang. non-Hodgkin 
+lymphoma). Każdego roku MCL rozpoznawany jest nawet u ponad 300 pacjentów [1].  
+MCL stanowi wyzwanie dla współczesnej onkologii, gdyż z jednej strony ma agresywny przebieg, a z 
+drugiej jest nieuleczalny co jest typowe dla chłoniaków o powolnym przebiegu [2]. Przewlekła forma 
+MCL dotyka jedynie około 15% chorych, natomiast u pozostałych choroba ma uporczywie nawrotowy i 
+agresywny przebieg. W przypadku nawrotów, wraz z postępem choroby, okresy kolejnych remisji są 
+Breksukabtagen autoleucel (Tecartus®) w terapii nawrotowego lub opornego na leczenie chłoniaka z komórek płaszcza (MCL) 
+ HTA Consulting 2025 (www.hta.pl) Strona 8 
+coraz krótsze, a rozwijająca się oporność na standardowe formy terapii ogranicza możliwość 
+uzyskania kolejnych remisji. Mediana przeżycia dla ogółu pacjentów z MCL mieści się w zakresie 3–7 
+lat, a w przypadku typu indolentnego jest nieco wyższa i wynosi 5–12 lat [3]. Choroba najczęściej jest 
+diagnozowana po 65.roku życia, co ogranicza możliwość stosowania intensywnych schematów 
+chemioterapii. W związku z uporczywym i nawrotowym charakterem choroby jakość życia pacjentów 
+jest na średnim bądź niskim poziomie. Istotne jest aby zadbać o jakość życia pacjentów z MCL [4–6]. 
+Chorzy na MCL mają w Polsce dostęp do leczenia z zastosowaniem immunochemioterapii lub 
+chemioterapii. W przypadku wznowy choroby i oporności na leczenie, która występuje nieuchronnie w 
+miarę trwania choroby i kolejnych nawrotów, dostępne są kolejne programy immunochemioterapii oraz 
+inhibitor kinazy Brutona (iBTK) ibrutynib [7, 8]. Stosowanie ibrutynibu wiąże się z poprawą wyników 
+leczenia pacjentów z opornym lub nawrotowym MCL tzn. z uzyskiwaniem ogólnych odpowiedzi na 
+leczenie na poziomie 68–80% oraz z 12-miesięcznym przeżyciem pacjentów wynoszącym 77%–87% 
+[6, 9].  
+Jednak aż u około 20–30% pacjentów występuje pierwotna oporność na iBTK – pacjenci nie uzyskują 
+nawet częściowej odpowiedzi na leczenie tego rodzaju terapią [10]. Pacjenci oporni lub nawracający 
+po leczeniu iBTK do września 2023 roku nie mieli dostępu do skutecznego leczenia 
+przeciwnowotworowego stwarzającego szansę na uzyskanie odpowiedzi na leczenie i poprawę 
+rokowania. Obecnie zastosować u nich można immunochemioterapię lub chemioterapię złożoną z 
+leków refundowanych w ramach katalogu C lub terapię CAR-T Tecartus stanowiącą przedmiot 
+niniejszej analizy i raportu HTA [11].  
+Według ekspertów w dziedzinie hematoonkologii, przełomowym osiągnięciem w leczeniu 
+nawrotowego lub opornego MCL jest spersonalizowana immunoterapia komórkowa z zastosowaniem 
+limfocytów T z chimerowym receptorem antygenowym (CAR-T; ang. chimeric antygen receptor T-cell).  
+W dniu 14 grudnia 2020 roku Europejska Agencja Leków (EMA; ang. European Medicine Agency) 
+zarejestrowała produkt leczniczy Tecartus® (breksukabtagen autoleucel) – pierwszą w historii terapię 
+CAR-T we wskazaniu obejmującym pacjentów z MCL, a dokładniej, pacjentów z obecnością 
+nawrotowego lub opornego MCL po co najmniej dwóch wcześniejszych terapiach, w tym terapii z 
+zastosowaniem inhibitora kinazy tyrozynowej Brutona [12, 13]. Wcześniej, bo 24 lipca 2020 roku 
+terapia Tecartus® została zarejestrowana przez Amerykańską Agencję ds. Żywności i Leków (FDA; 
+ang. Food and Drug Administration) w nawrotowym i opornym MCL. Rejestracja terapii Tecartus®  
+przez FDA odbywała się w ramach ścieżki przyspieszonego zatwierdzania możliwego poprzez 
+wcześniejsze nadanie tej terapii miana przełomowej (ang. breakthrough therapy). Nadanie miana 
+terapii przełomowej ma miejsce w przypadku, gdy wstępne dowody kliniczne wskazują, że lek może 
+wykazywać znaczną poprawę w porównaniu z dostępną terapią w zakresie klinicznie istotnych 
+punktów końcowych. Leki ze statusem terapii przełomowej oceniane są w przyspieszonym trybie, 
+gdyż dotyczą leczenia poważnego stanu chorobowego [14, 15]. 
+Breksukabtagen autoleucel (Tecartus®) w terapii nawrotowego lub opornego na leczenie chłoniaka z komórek płaszcza (MCL) 
+ HTA Consulting 2025 (www.hta.pl) Strona 9 
+Tecartus uzyskał kwalifikację do programu PRIME (wsparcie naukowe i regulacyjne dla leków, które 
+mają szczególny potencjał w zakresie zaspokojenia niezaspokojonych potrzeb medycznych 
+pacjentów) w czerwcu 2018 roku w leczeniu dorosłych pacjentów z nawrotowym lub opornym na 
+leczenie MCL.  
+Skuteczność terapii Tecartus® została potwierdzona w wieloośrodkowym, jednoramiennym badaniu 
+klinicznym II fazy o akronimie ZUMA-2, w ramach którego włączono 74 pacjentów, a terapię otrzymało 
+68 pacjentów z nawrotem lub opornością po wcześniej zastosowanym leczeniu iBTK (ibrutynib i/lub 
+akalabrutynib). Zgodnie z najnowszymi wynikami badania, obejmującymi medianą obserwacji równą 
+17,5 miesiąca mediana przeżycia całkowitego nie została osiągnięta, natomiast mediana przeżycia 
+wolnego od progresji wyniosła 16,2 miesiąca. Wysoki odsetek pacjentów leczonych produktem 
+Tecartus® uzyskał odpowiedź na leczenie (85% chorych), w tym u około 60% pacjentów odpowiedź 
+miała charakter całkowity. U wszystkich pacjentów leczonych terapią Tecartus® wystąpiło co najmniej 
+1 zdarzenie niepożądane. Najczęściej obserwowano gorączkę i cytopenie. Zdarzenia neurologiczne 
+wystąpiły u 63% pacjentów, a objawy zespołu uwalniania cytokin (CRS, ang. cytokine release 
+syndrome) u 91%. Należy podkreślić, że większość CRS zaklasyfikowano jako zdarzenia łagodne lub 
+umiarkowane (85%) [16, 17]. 
+Od 1 września 2023 roku breksukabtagen autoleucel (produkt leczniczy Tecartus®) jest refundowany 
+w Polsce w MCL w ramach Funduszu Medycznego. W 2023 roku oraz w pierwszym półroczu 2024 
+roku z terapii BREX finansowanej w ramach Funduszu Medycznego skorzystało 12 pacjentów z MCL. 
+W związku ze zbliżającą się datą wygaśnięcia decyzji refundacyjnej przeprowadzono aktualizację 
+pełnego raportu HTA. 
+Breksukabtagen autoleucel (Tecartus®) w terapii nawrotowego lub opornego na leczenie chłoniaka z komórek płaszcza (MCL) 
+ HTA Consulting 2025 (www.hta.pl) Strona 10 
+2. Problem zdrowotny 
+2.1. Definicja 
+Chłoniak z komórek płaszcza (MCL, ang. mantle cell lymphoma) jest rzadkim nowotworem układu 
+chłonnego z dojrzałych komórek B wykazujący cechy z pogranicza chłoniaków o przebiegu 
+przewlekłym i agresywnym. MCL należy do grupy chłoniaków nieziarniczych (NHL, ang. non-Hodgkin 
+lymphoma). Według Międzynarodowej Statystycznej Klasyfikacji Chorób i Problemów Zdrowotnych w 
+wersji 10 (ICD 10; ang. International Statistical Classification of Diseases and Related Health 
+Problems) MCL przypisywany jest do trzech kodów: 
+ C83.1 – chłoniak z komórek płaszcza, 
+ C83.8 – inne postacie chłoniaków nieziarniczych oraz 
+ C85.7 – inne określone postacie chłoniaków nieziarniczych [18, 19]. 
+Zgodnie z obecnie obowiązującym programem lekowym B.12 wskazanie MCL jest przypisane do kodu 
+ICD-10 C85.7 [20], niemniej dawniej MCL był też przypisywany do ww. pozostałych kodów. 
+Zgodnie z opracowaną w 2018 roku przez Światową Organizację Zdrowia (WHO; ang. World Health 
+Organization) i obowiązującą od 2022 roku nową klasyfikacją ICD-111, MCL kwalifikowany jest do 
+kodów 2A85.5 lub XH1VV1 [21].  
+2.2. Epidemiologia 
+Na podstawie dostępnych danych literaturowych nie jest możliwe określenie współczynników 
+epidemiologicznych dla MCL. W związku z powyższym, rozdział poświęcony epidemiologii 
+przygotowano w oparciu o dostępne dane dla chłoniaków nieziarniczych (NHL, C82–86, C96), a tam 
+gdzie to możliwe na podstawie odsetka pacjentów z MCL wśród chorych z NHL oszacowano 
+liczebności chorych z MCL. 
+ 
+1 Klasyfikacja ICD-11 dostępna jest wyłącznie w języku angielskim a prace nad tłumaczeniem jeszcze trwają. Polska tak jak 
+inne kraje ma 5 lat na dostosowanie jej do krajowego systemu opieki zdrowotnej i wdrożenie jej. 
+Breksukabtagen autoleucel (Tecartus®) w terapii nawrotowego lub opornego na leczenie chłoniaka z komórek płaszcza (MCL) 
+ HTA Consulting 2025 (www.hta.pl) Strona 11 
+2.2.1. Świat i Europa 
+Chorobowość 
+Według światowych danych epidemiologicznych GLOBOCAN z 2022 roku, zebranych przez 
+Międzynarodową Agencję Badań nad Rakiem (IARC, ang. International Agency for Research on 
+Cancer), w 5-letnim okresie obserwacji, rozpowszechnienie chłoniaków nieziarniczych (NHL, ICD-10: 
+C82–86, C96) na świecie wynosiło ponad 1,7 mln przypadków, z czego prawie 1 mln przypadków 
+odnotowano u mężczyzn, a blisko 800 tys. u kobiet (Tabela 1) [22]. MCL stanowi około 5–10% 
+wszystkich przypadków NHL [23, 24]. 
+Zgodnie z danymi GLOBOCAN w 2022 roku 5-letnia chorobowość na NHL w Europie wynosiła ponad 
+400 tys. przypadków, a większość chorych stanowili mężczyźni (Tabela 1) [22]. 
+Dane pochodzące z amerykańskiej bazy danych SEER (Surveillance, Epidemiology, and End Results 
+Program) wskazują, że w 2021 roku w USA żyło ponad 800 tys. chorych z NHL [25]. 
+Zachorowalność 
+Na NHL częściej chorują mężczyźni niż kobiety. Dane SEER z lat 2017–2021 wskazują, iż w USA 
+NHL najczęściej diagnozowano w grupie wiekowej 65–74 lat (28%) z medianą wieku w momencie 
+rozpoznania wynoszącą 68 lat [25]. 
+Dane GLOBOCAN wskazują, że w 2022 roku odnotowano ponad 550 tys. nowych zachorowań na 
+NHL na świecie, z czego ponad 300 tys. u mężczyzn i około 240 tys. u kobiet  (Tabela 1). 
+Standaryzowany wiekiem światowy współczynnik zapadalności w 2022 roku wynosił 5,6/100 tys. 
+(6,6/100 tys. u mężczyzn i 4,6/100 tys. u kobiet) [22]. 
+W 2022 roku w Europie odnotowano około 130 tys. nowych zachorowań na NHL (Tabela 1). Zgodnie 
+z danymi GLOBOCAN wskaźniki zachorowalności na NHL w Europie przewyższają średnią światową. 
+Standaryzowany wiekiem współczynnik zapadalności dla NHL w Europie w 2022 roku wynosił 8,4/100 
+tys. (10,5/100 tys. u mężczyzn i 6,6/100 tys. u kobiet) [22]. 
+Zgodnie z danymi SEER dla USA, w 2024 roku spodziewanych było ponad 80 tys. nowych 
+zachorowań na NHL, stanowiących 4% wszystkich nowych zachorowań na nowotwory. 
+Standaryzowany wiekiem współczynnik zapadalności na podstawie danych SEER z lat 2017–2021 
+wynosi 18,6/100 tys./rok. Oszacowywane przez SEER ryzyko rozwoju NHL w ciągu całego życia 
+wynosi około 2% wśród mężczyzn i kobiet [25]. 
+Umieralność 
+Według danych GLOBOCAN w 2022 roku na świecie z powodu NHL zmarło około 250 tys. osób, z 
+czego ponad 140 tys. stanowili mężczyźni, a ponad 105 tys. kobiety (Tabela 1). Standaryzowany 

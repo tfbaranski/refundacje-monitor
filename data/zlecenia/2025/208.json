@@ -1,0 +1,111 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9348-208-2025-zlc",
+ "pola": {
+  "produkt": "Keytruda, Pembrolizumabum, Koncentrat do sporządzania roztworu do infuzji, 25 mg/ml, 1 fiol., GTIN: 05901549325126",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1929.2025.13.DWI; 03.11.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "28.01.2026r. DWOK.423.1.1.2025 Paweł Sobczak Rozdział 2., str. 14; Rozdział 4.1.1.3 str. 31 Rozdział 2., str. 14-15 Rozdział 6.3.1., str. 63 Rozdział 7., str. 66 Uwaga stanowi odpowiedź wnioskodawcy na komentarz analityków Agencji dotyczący potencjalnego nakładania się populacji pacjentów z gruczolakorakiem połączenia żołądkowo-przełykowego (GEJC) objętej obecnie programem B.58 oraz wnioskowanym wskazaniem. W komentarzu zaznaczono, m.in. odmienny sposób kodowania GEJC typu I wg Siewerta (jako nowotwory przełyku tj. C15) oraz typów II i III (jako nowotwory żołądka tj. C16), a także na różnice w sposobie ich leczenia. Podkreślono, że (…) chociaż wnioskowany zapis wydaje się szerszy, w rzeczywistości odnosi się on do populacji pacjentów z rakiem żołądka i GEJC typu II/III, którzy stanowią przeważającą większość chorych w tej grupie. Potencjalne „przenikanie” pacjentów z GEJC typu I o niskiej ekspresji wg CPS jest zjawiskiem o skali marginalnej i nie stanowi zagrożenia dla przejrzystości programu lekowego. Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 208/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/208/AW/208_AW_DWOK.423.1.1.2025_Keytruda_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "3286dca6f2bee5b8bd8c839960a815634b77588b167d493162fd1591b7aa63bb",
+   "rozmiar": 1878122,
+   "tekst": "teksty/aotmit/2025/208/AW_3286dca6f2.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/208_AW_3286dca6_208_AW_DWOK.423.1.1.2025_Keytruda_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 208/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/208/AW/208_AW_DWOK.423.1.1.2025_Keytruda_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "f06079585ed69f654fae68c11105da45a5c22308ae1c91a300877d9e30ed015d",
+   "rozmiar": 4725679,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/208_AW_f0607958_208_AW_DWOK.423.1.1.2025_Keytruda_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 208/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/208/AW/208_AW_DWOK.423.1.1.2025_Keytruda_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "686c62d66be06241aa9366ec38bf7a79659a0f040b85b7ee25200843457ed118",
+   "rozmiar": 2360622,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/208_AW_686c62d6_208_AW_DWOK.423.1.1.2025_Keytruda_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 208/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/208/AW/208_AW_DWOK.423.1.1.2025_Keytruda_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "108e8ccf6abfd82b6d94ae5ddfaec0ad4eac3489c5d81162420985214c57e09a",
+   "rozmiar": 1291053,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/208_AW_108e8ccf_208_AW_DWOK.423.1.1.2025_Keytruda_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 208/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/208/AW/208_AW_DWOK.423.1.1.2025_Keytruda_ODP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "f8ae2568200fa189919ff5b66704c8f6b27c8b7ac13e874c52cde7c5711a6fb8",
+   "rozmiar": 1871563,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/208_AW_f8ae2568_208_AW_DWOK.423.1.1.2025_Keytruda_ODP.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 208/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/208/AWA/208_Keytruda_DWOK.423.1.1.2025_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "1cd8d1ae4ecf75d2b630498a9d46202ef399c176cef9f508b104e029b2838c07",
+   "rozmiar": 1448451,
+   "tekst": "teksty/aotmit/2025/208/AWA_1cd8d1ae4e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/208_AWA_1cd8d1ae_208_Keytruda_DWOK.423.1.1.2025_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 208/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/208/UW/208%20uwagi%20do%20analizy%20DWOK.423.1.1.2025%20Keytruda.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "94cc54b80e7d8cebb82a38af4513b2a5c0a593a7e2f1863c0a38bae60c490deb",
+   "rozmiar": 37037,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/208_UW_94cc54b8_208_20uwagi_20do_20analizy_20DWOK.423.1.1.2025_20Keytruda.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 12/2026 do zlecenia 208/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/208/SRP/260202.025.12%20Keytruda%20B.58%20artykuł%2035%20zacz%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "fe0df6ba161c9d1789e41be7c7bb013232c7f554b772b5253f7f623b2cb2dc6c",
+   "rozmiar": 461496,
+   "tekst": "teksty/aotmit/2025/208/SRP_fe0df6ba16.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/208_SRP_fe0df6ba_260202.025.12_20Keytruda_20B.58_20artyku_2035_20zacz_20REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 16/2026 do zlecenia 208/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/208/REK/2026%2002%2005%20Rekomendacja%2016_2026%20Keytruda_HER2-%20Publikacja_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "3200d0464418d074f4269a529d71b82da5e084e0c07a3aa5eff7de0bd8ae654f",
+   "rozmiar": 428714,
+   "tekst": "teksty/aotmit/2025/208/REK_3200d04644.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/208_REK_3200d046_2026_2002_2005_20Rekomendacja_2016_2026_20Keytruda_HER2-_20Publikacja_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Paweł Sobczak"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Keytruda (pembrolizumab) w ramach programu lekowego: B.58. „Leczenie chorych na raka przełyku, połączenia żołądkowo-przełykowego i żołądka (ICD-10: C15-C16)”",
+ "awa_nr": "DWOK.423.1.1.2025",
+ "utworzono": "2025-11-12 15:32:46",
+ "poprawiono": "2026-02-12 16:14:30",
+ "data_wplyniecia": "2025-11-03",
+ "nr": "208/2025",
+ "lp": 208,
+ "rok": 2025,
+ "produkt_lista": "Keytruda, Pembrolizumabum, Koncentrat do sporządzania roztworu do infuzji, 25 mg/ml, 1 fiol., GTIN: 05901549325126",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

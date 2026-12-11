@@ -1,0 +1,108 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/8979-57-2025-zlc",
+ "pola": {
+  "produkt": "Buccolam, Midazolamum, Roztwór do stosowania w jamie ustnej, 10 mg/2 ml, 4 amp.-strzyk., GTIN: 05909991449599",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.707.2025.2.JWI; 11.04.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "17.07.2025r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 57/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/057/AW/57_AW_Buccolam_OT.423.0.11.2025_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "6509fedf4e147f408838c7681d7ec1bf68fbeb7264fea80d93dac8bf1075e9dd",
+   "rozmiar": 10915697,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/057_AW_6509fedf_57_AW_Buccolam_OT.423.0.11.2025_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 57/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/057/AW/57_AW_Buccolam_OT.423.0.11.2025_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "d6d0f6763cff591122d8c88db83cc9b82f1b067592a84d21424e1847b0e46417",
+   "rozmiar": 26442859,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/057_AW_d6d0f676_57_AW_Buccolam_OT.423.0.11.2025_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 57/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/057/AW/57_AW_Buccolam_OT.423.0.11.2025_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "2a59ee9be33e410214b1fa662b188d863a01845c8e8f815cd71c97cdabf2c24e",
+   "rozmiar": 10132688,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/057_AW_2a59ee9b_57_AW_Buccolam_OT.423.0.11.2025_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 57/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/057/AW/57_AW_Buccolam_OT.423.0.11.2025_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "d958e592488715ed310b42549faa61d06849b6073869f1dceef6c0add4199546",
+   "rozmiar": 9683084,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/057_AW_d958e592_57_AW_Buccolam_OT.423.0.11.2025_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 57/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/057/AW/57_AW_Buccolam_OT.423.0.11.2025_aneks%20do%20analiz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "e2563d1ea2afed1bec457ea75612f54c1b6460cc6d5c40ebce5e6c7dfcbd7281",
+   "rozmiar": 1316867,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/057_AW_e2563d1e_57_AW_Buccolam_OT.423.0.11.2025_aneks_20do_20analiz.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 57/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/057/AWA/57_OT.423.0.11.2025_Buccolam_AWA_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "fa04c116aacf50cc1cc4c3df5f9041581b6e6ec3d8ed91b95a4196bb0687bcf5",
+   "rozmiar": 1133379,
+   "tekst": "teksty/aotmit/2025/057/AWA_fa04c116aa.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/057_AWA_fa04c116_57_OT.423.0.11.2025_Buccolam_AWA_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 57/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/057/UW/57_UW_OT.423.0.11.2025_Buccolam.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "7a5f094e4fe75ed66c3ccc13ef3559062675f3eab51e2aca8899a07ae1d10e59",
+   "rozmiar": 41167,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/057_UW_7a5f094e_57_UW_OT.423.0.11.2025_Buccolam.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 95/2025 do zlecenia 57/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/057/SRP/U_224_20250723_s_95_Buccolam_w_ref_zacz_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "29d4219284a36ea4ab11f405f0f1d4ead2a2a97dff96f77da5f262d9618432fd",
+   "rozmiar": 418327,
+   "tekst": "teksty/aotmit/2025/057/SRP_29d4219284.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/057_SRP_29d42192_U_224_20250723_s_95_Buccolam_w_ref_zacz_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 102/2025 do zlecenia MZ nr 57/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/057/REK/2025%2007%2031%20BP%20Rekomendacja%20nr%20102%202025%20Buccolam%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "d725e7a43f05ba8d813132a1b914751d0e55df4957fac085f18e199470ee76dc",
+   "rozmiar": 370859,
+   "tekst": "teksty/aotmit/2025/057/REK_d725e7a43f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/057_REK_d725e7a4_2025_2007_2031_20BP_20Rekomendacja_20nr_20102_202025_20Buccolam_20BIP_20REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-04-16 14:44:16",
+ "poprawiono": "2025-08-18 15:13:51",
+ "data_wplyniecia": "2025-04-11",
+ "nr": "57/2025",
+ "lp": 57,
+ "rok": 2025,
+ "produkt_lista": "Buccolam, Midazolamum, Roztwór do stosowania w jamie ustnej, 10 mg/2 ml, 4 amp.-strzyk., GTIN: 05909991449599",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

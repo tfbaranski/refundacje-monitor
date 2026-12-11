@@ -1,0 +1,52 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/8987-61-2025-zlc",
+ "pola": {
+  "produkt": "Rentgenodiagnostyka- zdjęcie pantomograficzne z opisem 1 raz na 3 lata” jako świadczenie gwarantowane w ramach świadczeń ogólnostomatologicznych dla osób dorosłych (powyżej 18 r.ż. )",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "DLG.747.21.2025.TK; 31.03.2025",
+  "dotyczy": "Przygotowania rekomendacji Prezesa Agencji"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/061/RPT/61%202025%20ZLC%20RAPORT%20pantomogram%20raz%20na%203_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "cd706c4447bf15a86af663cc005240809d4fd4a10849833e881dd56df98d9e74",
+   "rozmiar": 833315,
+   "tekst": "teksty/aotmit/2025/061/RPT_cd706c4447.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/061_RPT_cd706c44_61_202025_20ZLC_20RAPORT_20pantomogram_20raz_20na_203_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": ": SRP 121/2025 do zlecenia: 61/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/061/SRP/U_286_20250915_s_121_rentgenodiagnostyka_kw%20świadczenia_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "d510cd0cf3a24a2b875347fdf641a1e5be3255af8943e118865af7f9263c644a",
+   "rozmiar": 334059,
+   "tekst": "teksty/aotmit/2025/061/SRP_d510cd0cf3.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/061_SRP_d510cd0c_U_286_20250915_s_121_rentgenodiagnostyka_kw_20swiadczenia_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 128/2025 do zlecenia 61/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/061/REK/RP%20128_2025_pantonogram%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "8cf1576506dfe4d8676767d2a32dee78dd96b9cbb1cc69f0175206b2e4b69d36",
+   "rozmiar": 454640,
+   "tekst": "teksty/aotmit/2025/061/REK_8cf1576506.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/061_REK_8cf15765_RP_20128_2025_pantonogram_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-04-16 14:48:36",
+ "poprawiono": "2025-10-02 11:00:40",
+ "data_wplyniecia": "2025-03-31",
+ "nr": "61/2025",
+ "lp": 61,
+ "rok": 2025,
+ "produkt_lista": "Rentgenodiagnostyka- zdjęcie pantomograficzne z opisem 1 raz na 3 lata” jako świadczenie gwarantowane w ramach świadczeń ogólnostomatologicznych dla osób dorosłych (powyżej 18 r.ż. )",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

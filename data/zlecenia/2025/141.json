@@ -1,0 +1,52 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9198-141-2025-zlc",
+ "pola": {
+  "produkt": "Badanie przesiewowe za pomocą kwestionariusza M-Chat, do diagnozowania nieprawidłowości ze spektrum autyzmu",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "DLG.781.9.2025.EK; 27.06.2025",
+  "dotyczy": "Weryfikacji rekomendacji odnośnie wprowadzenia jako świadczenia gwarantowanego z zakresu podstawowej opieki zdrowotnej świadczenia pt.: Badanie przesiewowe za pomocą kwestionariusza M-Chat, do diagnozowania nieprawidłowości ze spektrum autyzmu"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/141/RPT/2025.08.19%20WS.420.11.2025%20M-CHAT%20do%20zabezpieczenia_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "fbddaecd0598136d5678463bba54ebbd7c523f0657976c1cb509606113eb67f9",
+   "rozmiar": 1893324,
+   "tekst": "teksty/aotmit/2025/141/RPT_fbddaecd05.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/141_RPT_fbddaecd_2025.08.19_20WS.420.11.2025_20M-CHAT_20do_20zabezpieczenia_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 113/2025 do zlecenia: 141/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/141/SRP/U_273_20250825_s_113_M-Chat_spektrum%20autyzmu_kw%20śwad_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "1b94827c7da9eadbcd5b34e3e7c5cfcf7fc1e939b3f1a34b0c0817e8d95f8066",
+   "rozmiar": 293212,
+   "tekst": "teksty/aotmit/2025/141/SRP_1b94827c7d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/141_SRP_1b94827c_U_273_20250825_s_113_M-Chat_spektrum_20autyzmu_kw_20swad_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 120/2025 do zlecenia 141/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/141/REK/2025%2008%2028%20BP%20Rekomendacja%20nr%20120%202025%20M-CHAT%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "92fddca3a8bcea624118f28cdf40dca26ac570440f602ce0dc719a4116dabc94",
+   "rozmiar": 368378,
+   "tekst": "teksty/aotmit/2025/141/REK_92fddca3a8.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/141_REK_92fddca3_2025_2008_2028_20BP_20Rekomendacja_20nr_20120_202025_20M-CHAT_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-08-18 15:23:46",
+ "poprawiono": "2025-09-08 15:32:26",
+ "data_wplyniecia": "2025-06-27",
+ "nr": "141/2025",
+ "lp": 141,
+ "rok": 2025,
+ "produkt_lista": "Badanie przesiewowe za pomocą kwestionariusza M-Chat, do diagnozowania nieprawidłowości ze spektrum autyzmu",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

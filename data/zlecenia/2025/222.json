@@ -1,0 +1,104 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9382-222-2025-zlc",
+ "pola": {
+  "produkt": "Hympavzi, Marstacimabum, Roztwór do wstrzykiwań we wstrzykiwaczu, 150 mg/ml, 1 wstrzykiwacz, GTIN: 05415062127490",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2221.2025.17.WMO; 21.11.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "12.03.2026r. BIP – 222/2025, analiza nr OTAP.423.2.3.2025 Małgorzata Konopka-Pliszka Pfizer Polska sp. z o. o. Uwaga 1: Dotyczy brak uwzględnienia w analizach CMA i CCA dyskontynuacji leczenia. Analitycy Agencji podtrzymują stanowisko dot. tego ograniczenia. Uwaga 2: Dotyczy braku uwzględnienia w analizie ekonomicznej możliwości zwiększenia dawki do 300 mg we wstrzyknięciu podskórnym raz w tygodniu u pacjentów o masie ciała ≥ 50 kg. Analitycy Agencji podtrzymują stanowisko przedstawione w AWA – stosowanie u nieznanego odsetka pacjentów dwukrotnie zwiększonej dawki leku może skutkować znaczącym niedoszacowaniem kosztów związanych ze stosowaniem ocenianej technologii. Uwaga 3: Dotyczy zasadności przyjętego przez wnioskodawcę horyzontu czasowego analizy wpływu na budżet płatnika. Analitycy Agencji podtrzymują stanowisko o wartości przedstawienia analiz w szerszym horyzoncie, zwracając uwagę, że z perspektywy płatnika samodzielne podanie leku nie jest decydującą kategorią oszczędności, a także na finansowanie leczenia hemofilii w populacji polskiej także w ramach pięcioletnich Narodowych Programów Leczenia Hemofilii i Pokrewnych Skaz Krwotocznych, obejmujące moduły pierwotnej i wtórnej profilaktyki krwawień u dzieci i dorosłych. Co do zasady horyzont analizy wpływu na budżet powinien umożliwić ustalenie się równowagi rynkowej. Uwaga 4: XXXXX XXXX XXXX Uwaga 5: Dotyczy konserwatywnego charakteru założeń dot. masy ciała pacjentów przyjętych przez wnioskodawcę w analizie wpływu na budżet (przy możliwym wpływie potencjalnych różnic na udział rynkowy wnioskowanej technologii). Analitycy Agencji podtrzymują stanowisko dot. celowości dopasowania danych wejściowych do modelu do populacji polskiej na podstawie dostępnych źródeł. Rozpatrzono Dominik Romiński Stowarzyszenie Kierunek Zdrowie Uwagi ogólne, wyrażające poparcie dla refundacji wnioskowanej technologii. Prezes Stowarzyszenie zwraca uwagę na sposób podawania wnioskowanej technologii i jej dawkowania (profilaktyka podskórna, raz w tygodniu, brak konieczności dostosowywania dawki do zmieniającej się masy ciała), który będzie miał realny i pozytywny wpływ na jakość życia chorych z hemofilią i ich opiekunów. Uwagi nie wpływają na wnioskowanie z AWA. Rozpatrzono Paulina Szykuła-Woźniak Uwagi ogólne, wyrażające poparcie dla refundacji wnioskowanej technologii ze względu na podskórną drogę podania. Zgłaszająca uwagi podkreśla, że analiza weryfikacyjna w ograniczonym stopniu uwzględnia perspektywę pacjentów oraz rzeczywiste obciążenie związane z codziennym funkcjonowaniem osób chorych na hemofilię. Dodatkowo uwagi do założeń przyjętych w analizach wnioskodawcy, w szczególności perspektywy analiz. Uwagi nie wpływają na wnioskowanie z AWA. Rozpatrzono"
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 222/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/222/AW/Hympavzi%20(marstacymab)_APD_%201.1_wersja%20czarna.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "69b4e517163cdb6766d6bd69374924b8725b9c082e6c1f0aea763171a208a41d",
+   "rozmiar": 1432819,
+   "tekst": "teksty/aotmit/2025/222/AW_69b4e51716.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/222_AW_69b4e517_Hympavzi_20_marstacymab__APD__201.1_wersja_20czarna.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 222/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/222/AW/Hympavzi%20(marstacymab)_AKL_1.1_wersja%20czarna.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "b1d46ed720d5b47504a62ef08d981852c6097af0472d9f41c83d97cc26397a6b",
+   "rozmiar": 3159579,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/222_AW_b1d46ed7_Hympavzi_20_marstacymab__AKL_1.1_wersja_20czarna.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 222/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/222/AW/Hympavzi%20(marstacymab)_AE_1.1_wersja%20czarna.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "6dac1e30f4f199f9aecf9b66d544a9591702d42087d51cba9aa613798529925a",
+   "rozmiar": 2360054,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/222_AW_6dac1e30_Hympavzi_20_marstacymab__AE_1.1_wersja_20czarna.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 222/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/222/AW/Hympavzi%20(marstacymab)_BIA_1.1_wersja%20czarna.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "77f7c0a4248d9de824fe695417054b41db846b676d8b81bb3ccdab05c901ad17",
+   "rozmiar": 1305060,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/222_AW_77f7c0a4_Hympavzi_20_marstacymab__BIA_1.1_wersja_20czarna.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 222/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/222/AWA/2026%2003%2004%20Analiza%20Hympavzi%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "f3eb1f67e89840f6dc8ba0afe553e702ac3f7e14bf61af9abbea4f39d58ab95d",
+   "rozmiar": 7696978,
+   "tekst": "teksty/aotmit/2025/222/AWA_f3eb1f67e8.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/222_AWA_f3eb1f67_2026_2003_2004_20Analiza_20Hympavzi_20BIP.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 222/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/222/UW/222_UW_FORM_OTAP.423.2.3.2025_Hympavzi.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "a2e74a7d8221bb5824fa0e8d6696b0cc3088a90bedbd625209ff4d0a779276ab",
+   "rozmiar": 47405,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/222_UW_a2e74a7d_222_UW_FORM_OTAP.423.2.3.2025_Hympavzi.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 32/2026 do zlecenia: 222/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/222/SRP/260316.064.32%20Hympavzi%20artykuł%2035%20zacz%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "63035c3cc3dcb843e06b102113f0bd1f68c15211b77f8ee9b903511acb189417",
+   "rozmiar": 403667,
+   "tekst": "teksty/aotmit/2025/222/SRP_63035c3cc3.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/222_SRP_63035c3c_260316.064.32_20Hympavzi_20artyku_2035_20zacz_20REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 36/2026 do zlecenia MZ 222/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/222/REK/Rekomendacja%20nr%2036_2026%20do%20zlecenia%20MZ%20nr%20222_2025_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "a82014cd4af6c7291ea6fde02073039fa0f375f7c7166dc22bd3f21972fe3164",
+   "rozmiar": 448658,
+   "tekst": "teksty/aotmit/2025/222/REK_a82014cd4a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/222_REK_a82014cd_Rekomendacja_20nr_2036_2026_20do_20zlecenia_20MZ_20nr_20222_2025_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Małgorzata Konopka-Pliszka Pfizer Polska sp. z o. o.",
+  "Dominik Romiński Stowarzyszenie Kierunek Zdrowie",
+  "Paulina Szykuła-Woźniak"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Hympavzi (marstacymab) we wskazaniu: rutynowa profilaktyka epizodów krwawienia u chorych w wieku 12 lat i starszych, z ciężką hemofilią A bez inhibitorów czynnika VIII (FVIII) lub z ciężką hemofilią B bez inhibitorów czynnika IX (FIX), w ramach programu lekowego B.15 „Zapobieganie krwawieniom u dzieci i dorosłych z hemofilią A i B (ICD-10: D66, D67)”.",
+ "awa_nr": "BIP – 222/2025, analiza nr OTAP.423.2.3.2025",
+ "utworzono": "2025-12-01 12:57:41",
+ "poprawiono": "2026-03-23 12:40:14",
+ "data_wplyniecia": "2025-11-21",
+ "nr": "222/2025",
+ "lp": 222,
+ "rok": 2025,
+ "produkt_lista": "Hympavzi, Marstacimabum, Roztwór do wstrzykiwań we wstrzykiwaczu, 150 mg/ml, 1 wstrzykiwacz, GTIN: 05415062127490",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

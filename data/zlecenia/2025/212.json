@@ -1,0 +1,118 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9356-212-2025-zlc",
+ "pola": {
+  "produkt": "Blenrep, Belantamab mafodotin, Proszek do sporządzania koncentratu roztworu do infuzji, 70 mg, 1 fiol. 6 ml, GTIN: 05901549673029, Blenrep, Belantamab mafodotin, Proszek do sporządzania koncentratu roztworu do infuzji, 100 mg, 1 fiol. 6 ml, GTIN: 05901549673012",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1910.2025.16.PRU PLR.4500.1911.2025.16.PRU; 07.11.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "13.02.2026r. DOWM.423.1.1.2025 Tomasz Wróbel Uwagi mają charakter ogólny i odnoszą się pozytywnie do finansowania ocenianej technologii w ramach programu lekowego B.54. Uwaga nie wpływa na wnioskowanie. Rozpatrzono Elżbieta Kozik Uwagi mają charakter ogólny i odnoszą się pozytywnie do finansowania ocenianej technologii w ramach programu lekowego B.54. Uwaga nie wpływa na wnioskowanie. Rozpatrzono Bartosz Puła Uwagi mają charakter ogólny i odnoszą się pozytywnie do finansowania ocenianej technologii w ramach programu lekowego B.54. Uwaga nie wpływa na wnioskowanie. Rozpatrzono Agata Małgorzata Tyczyńska Uwagi mają charakter ogólny i odnoszą się pozytywnie do finansowania ocenianej technologii w ramach programu lekowego B.54. Uwaga nie wpływa na wnioskowanie. Rozpatrzono Anna Kupiecka Uwagi mają charakter ogólny i odnoszą się pozytywnie do finansowania ocenianej technologii w ramach programu lekowego B.54. Uwaga nie wpływa na wnioskowanie. Rozpatrzono Dominik Romiński Uwagi mają charakter ogólny i odnoszą się pozytywnie do finansowania ocenianej technologii w ramach programu lekowego B.54. Uwaga nie wpływa na wnioskowanie. Rozpatrzono Marta Andrzejczyk GSK Services Sp. z o.o. Uwaga 1 Przedstawiono najnowsze dostępne rekomendacje NICE dla leku Blenrep (drafty). Uwaga nie wpływa na wnioskowanie. Uwaga 2 Wskazano możliwe powody rozbieżności w odniesieniu do wartości inkrementalnych QALY uzyskanych w ramach analizy ekonomicznej wnioskodawcy oraz przedstawionych w rekomendacji kanadyjskiej. Uwaga nie wpływa na wnioskowanie. Uwaga 3 Odniesiono się do uwagi AOTMiT dotyczącej oszacowań przeprowadzonych w ramach analizy wpływu na budżet. Uwaga nie wpływa na wnioskowanie. Rozpatrzono Jarosław Dybko Uwaga 1 oraz Uwaga 2 Wyrażono pozytywne stanowisko w sprawie włączenia belantamabu mafodotinu do programu lekowego B.54. Uwaga nie wpływa na wnioskowanie. Uwaga 3 Zwrócono uwagę na ograniczone wnioskowanie w oparciu o porównania pośrednie. Uwaga nie wpływa na wnioskowanie. Uwaga 4 Odniesiono się do toksyczności rogówkowej belantamabu mafodotinu i jej monitorowaniu w programie B.54. Komentarz AOTMiT: badania okulistyczne są wskazane w projekcie programu B.54. w ramach monitorowania bezpieczeństwa leczenia. Uwaga nie wpływa na wnioskowanie. Uwaga 5 Zwrócono uwagę na konieczność testowania parametru OS w ramach analizy wrażliwości analizy ekonomicznej. Komentarz AOTMiT: w ramach analizy ekonomicznej wnioskodawcy przeprowadzono analizę wrażliwości, w której testowano przyjęcie alternatywnych wartości dla parametru OS. Uwaga nie wpływa na wnioskowanie. Uwaga 6 Uwaga dotyczy braku wskazania w AWA szczegółowych danych dotyczących użyteczności wykorzystanych w modelu ekonomicznym oraz kosztów monitorowania leczenia Komentarz AOTMiT: W ramach AWA wskazano odwołanie do rozdziału analizy wnioskodawcy, w którym szczegółowo opisano źródła danych dotyczących tego parametru (rozdział 8 Analizy ekonomicznej wnioskodawcy). Dane kosztowe zaimplementowane do modelu są aktualne na dzień złożenia wniosku refundacyjnego. Uwaga nie wpływa na wnioskowanie. Uwaga 6 Przedstawiono opinię dotyczącą kluczowych założeń analizy wpływu na budżet w tym analizy wrażliwości. Uwaga nie wpływa na wnioskowanie. Uwaga 7 Zwrócono uwagę na kwestię dotyczącą terminowości i dostępności badań okulistycznych, a także kosztów związanych z tym świadczeniem. Uwaga nie wpływa na wnioskowanie. Rozpatrzone Rozpatrzono"
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 212/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/212/AW/212_AW_Blenrep_OTAD.423.2.6.2025_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "3689a3edd0ed8e49f18b4cbd108d09711c60cff900f85f8089ed1d9a7f8fbd7c",
+   "rozmiar": 3575966,
+   "tekst": "teksty/aotmit/2025/212/AW_3689a3edd0.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/212_AW_3689a3ed_212_AW_Blenrep_OTAD.423.2.6.2025_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 212/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/212/AW/212_AW_Blenrep_OTAD.423.2.6.2025_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "0593d287e571396b7562390fcda88b51cb2010e53717c6473a0d46162fc6b076",
+   "rozmiar": 5515536,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/212_AW_0593d287_212_AW_Blenrep_OTAD.423.2.6.2025_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 212/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/212/AW/212_AW_Blenrep_OTAD.423.2.6.2025_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "d24979eda7e948c2bd2c1e24029ced3261685bb1b4e0665e16bb21dc9ff464cb",
+   "rozmiar": 4615899,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/212_AW_d24979ed_212_AW_Blenrep_OTAD.423.2.6.2025_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 212/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/212/AW/212_AW_Blenrep_OTAD.423.2.6.2025_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "9d61089cf7f60d4de912b34ea8e651144f4132cbb7ff2676b4b2b77b7179ac55",
+   "rozmiar": 2241121,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/212_AW_9d61089c_212_AW_Blenrep_OTAD.423.2.6.2025_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Aneks do zlecenia 212/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/212/AW/212_AW_Blenrep_OTAD.423.2.6.2025_odpowiedz_wym_min.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "bcc591af1a0de3900235abc1697b9fd98f3db68872dc369dbbd5d04a5b90c6aa",
+   "rozmiar": 822933,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/212_AW_bcc591af_212_AW_Blenrep_OTAD.423.2.6.2025_odpowiedz_wym_min.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 212/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/212/AWA/212_Blenrep_OTAD.423.2.6.2025_raport_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "f128b1709f815a7a30e17fac71d8644a80fd9369b08c486315e80db33316b54d",
+   "rozmiar": 8628823,
+   "tekst": "teksty/aotmit/2025/212/AWA_f128b1709f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/212_AWA_f128b170_212_Blenrep_OTAD.423.2.6.2025_raport_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 212/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/212/UW/212_Formularz%20uwag_OTAD.423.2.6.2025_Blenrep.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "433f15a8b3ea372262a7927a1688ac186a4303a2d97227bdccc0b0548de2e153",
+   "rozmiar": 44446,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/212_UW_433f15a8_212_Formularz_20uwag_OTAD.423.2.6.2025_Blenrep.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 22/2026 do zlecenia: 212/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/212/SRP/260216.041.22%20Blenrep%20artykuł%2035_zacz_BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "e769ce36eea673e80ab69044f122e9f4c1645b1677f22f7dee72f182efc3c124",
+   "rozmiar": 511976,
+   "tekst": "teksty/aotmit/2025/212/SRP_e769ce36ee.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/212_SRP_e769ce36_260216.041.22_20Blenrep_20artyku_2035_zacz_BIP_20REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 26/2026 do zlecenia MZ nr 212/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/212/REK/Rekomendacja%20nr%2026_2026%20do%20zlecenia%20MZ%20nr%20212_2025_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "4b81a1d347517a8523de7481052acb6750a45061855725b1b585bbaed6d3e1c4",
+   "rozmiar": 447811,
+   "tekst": "teksty/aotmit/2025/212/REK_4b81a1d347.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/212_REK_4b81a1d3_Rekomendacja_20nr_2026_2026_20do_20zlecenia_20MZ_20nr_20212_2025_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Tomasz Wróbel",
+  "Elżbieta Kozik",
+  "Bartosz Puła",
+  "Agata Małgorzata Tyczyńska",
+  "Anna Kupiecka",
+  "Dominik Romiński",
+  "Marta Andrzejczyk GSK Services Sp. z o.o.",
+  "Jarosław Dybko"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Blenrep (belantamab mafodotin) w ramach programu lekowego B.54. „Leczenie chorych na szpiczaka plazmocytowego (ICD-10: C90.0)”",
+ "awa_nr": "DOWM.423.1.1.2025",
+ "utworzono": "2025-11-12 15:38:04",
+ "poprawiono": "2026-03-09 08:36:10",
+ "data_wplyniecia": "2025-11-07",
+ "nr": "212/2025",
+ "lp": 212,
+ "rok": 2025,
+ "produkt_lista": "Blenrep, Belantamab mafodotin, Proszek do sporządzania koncentratu roztworu do infuzji, 70 mg, 1 fiol. 6 ml, GTIN: 05901549673029, Blenrep, Belantamab mafodotin, Proszek do sporządzania koncentratu roztworu do infuzji, 100 mg, 1 fiol. 6 ml, GTIN: 05901549673012",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

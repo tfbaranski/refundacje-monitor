@@ -1,0 +1,681 @@
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Program wczesnego wykrywania raka płuca 
+u osób ze zwiększonym, zdefiniowanym ryzykiem 
+zachorowania, za pomocą niskodawkowej 
+tomografii komputerowej  
+Ocena zasadności zakwalifikowania świadczenia jako 
+świadczenia gwarantowanego z zakresu 
+programów zdrowotnych 
+Raport w sprawie oceny świadczenia opieki zdrowotnej  
+Nr: DWSGiZS.420.1.2025 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   Data ukończenia: 18.07.2025 r.
+Agencja Oceny Technologii Medycznych i Taryfikacji 
+Wydział Świadczeń Opieki Zdrowotnej 
+ 
+ 
+Wykaz wybranych skrótów 
+ 
+ACR-STR ang. American College of Radiology – Society of Thoracic Radiology 
+Agencja, 
+AOTMiT 
+Agencja Oceny Technologii Medycznych i Taryfikacji 
+AHQR ang. Agency of Healthcare Research and Quality 
+AI Artificial Intelligence 
+ALARA tak nisko jak jest to realnie możliwe ang. As Low As Reasonably Achievable 
+AMSTAR ang. Assessing the Methodological Quality of Systematic Reviews 
+AOS Ambulatoryjna Opieka Specjalistyczna 
+ASCO ang. American Society of Clinical Oncology 
+ATS ang. American Thoracic Society 
+ATTUD/SRNT ang. Association for the Treatment of Tobacco Use and Dependence & Society for Research on Nicotine and Tobacco 
+CHEST ang. American College of Chest Physicians 
+CDC Ang. Centers for Disease Control and Prevention  
+DLCST ang. Danish Lung Cancer Screening Trial  
+EBUS ultrasonografia wewnątrz oskrzelowa  
+ERS/ESR ang. European Respiratory Society & European Society of Radiology 
+ESMO ang. European Society for Medical Oncology 
+ESTS ang. European Society of Thoracic Surgeons 
+EUS ultrasonografia wewnątrz przełykowa  
+EFS Europejskiego Funduszu Społecznego 
+FEV1 Forced Expiratory Volume in 1 second 
+GGN guzy typu mlecznej szyby ang. Ground Glass Nodules 
+GUS Główny Urząd Statystyczny 
+HTA ang. Health technology assessment 
+ICD-10 Dziesiąta wersja Międzynarodowej Klasyfikacji Chorób i Problemów Zdrowotnych (ang. International 
+Statistical Classification of Diseases and Related Health Problems) 
+ICD-9 Dziewiąta wersja Międzynarodowej Klasyfikacji Chorób i Problemów Zdrowotnych (ang. International 
+Statistical Classification of Diseases and Related Health Problems) 
+ICER ang. incremental cost-effectiveness ratio 
+IPF włóknienie płuc 
+KŚOZ Karta Świadczenia Opieki Zdrowotnej 
+KRN Krajowy Rejestr Nowotworów 
+KK Konsultant Krajowy 
+LLPV2 ang. Liverpool Lung Project Vol. 2  
+LOH utrata heterozygotyczności ang. loss of heterozygosity  
+LungRADS Ang. Lung CT Screening Reporting & Data System 
+MR rezonans magnetyczny, ang. magnetic resonance 
+mSv milisiwert 
+MZ Ministerstwo Zdrowia 
+NCCN ang. National Comprehensive Cancer Network 
+Program wczesnego wykrywania raka płuca u osób ze zwiększonym, zdefiniowanym ryzykiem zachorowania, 
+za pomocą niskodawkowej tomografii komputerowej  DWSGiZS.420.1.2025.JrG 
+3 z 82 
+ 
+NDTK / LDCT Niskodawkowa tomografia komputerowa 
+NFZ Narodowy Fundusz Zdrowia 
+NLST National Lung Cancer Screening Trial 
+PA projekcja tylnio-przednia 
+PET/ CT Positron Emission Tomography/ Computed Tomography 
+PICO ang. Patients, Intervention, Comparison, Outcomes 
+PLCO ang. The Prostate, Lung Colorectal and Ovarian Cancer Screening Trial 
+POChP Przewlekła Obturacyjna Choroba Płuc 
+POZ Podstawowa Opieka Zdrowotna 
+Raport 
+AOTMiT 
+z 2019 
+Raportu AOTMiT z 2019 r. „Wczesne wykrywanie raka płuca z wykorzystaniem NDTK” [BIP 233/2018] 
+https://bip.aotm.gov.pl/repozytorium-ppz-2/rekomendacje-do-zalecanych-technologii-ppz poz. 10 - 2020 
+rok 
+RCT kontrolowana próba kliniczna z randomizacją ang. randomised controlled trial 
+RR ryzyko względne ang. risk ratio 
+RTG rentgenografia 
+RTG KLP rentgenografia klatki piersiowej 
+TK tomografia komputerowa 
+USA Stany Zjednoczone Ameryki 
+USG ultrasonografia 
+USPSTF ang. United States Preventive Services Task Force 
+Ustawa Ustawa z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych, Dz. U. z 2019 r., poz. 1373 z późn. zm. 
+WHO ang. World Health Organization 
+WWRP Ogólnopolski Program Wczesnego Wykrywania Raka Płuca 
+Program wczesnego wykrywania raka płuca u osób ze zwiększonym, zdefiniowanym ryzykiem zachorowania, 
+za pomocą niskodawkowej tomografii komputerowej  DWSGiZS.420.1.2025.JrG 
+4 z 82 
+ 
+Spis treści 
+Wykaz wybranych skrótów .................................................................................................................................. 2 
+1. Podstawowe informacje o zleceniu ............................................................................................................. 5 
+2. Streszczenie raportu ..................................................................................................................................... 6 
+3. Przedmiot i historia zlecenia ...................................................................................................................... 20 
+4. Problem decyzyjny ...................................................................................................................................... 21 
+4.1. Problem zdrowotny ................................................................................................................................... 21 
+4.2. Opis proponowanego świadczenia........................................................................................................... 27 
+4.3. Wcześniejsze oceny Agencji związane z przedmiotowym zleceniem ..................................................... 32 
+4.4. Aktualny stan finansowania ze środków publicznych............................................................................... 32 
+4.5. Ewaluacja – KŚOZ oraz raport Rady ds. Oceny i Ewaluacji programu WWRP ...................................... 33 
+4.6. Wskaźniki monitorowania programów przesiewowych raka płuca .......................................................... 35 
+4.7. Zmiana rozkładu stadiów zaawansowania raka płuc w badaniach przesiewowych ................................ 37 
+5. Analiza skuteczności i bezpieczeństwa .................................................................................................... 38 
+5.1. Wyniki analizy klinicznej w ramach wcześniejszej oceny Agencji ............................................................ 38 
+5.2. Aktualizacja przeglądu systematycznego ................................................................................................ 39 
+5.3. Metodyka .................................................................................................................................................. 39 
+5.3.1. Wyniki przeprowadzonego przeglądu systematycznego – opracowania wtórne ................................ 40 
+5.3.2. Wyniki przeprowadzonego przeglądu systematycznego – badania pierwotne analizowane w 
+publikacji Pacheco 2024 ................................................................................................................................ 41 
+5.4. Przegląd rejestrów badań klinicznych ...................................................................................................... 44 
+6. Rekomendacje oraz wytyczne praktyki klinicznej ................................................................................... 45 
+7. Przegląd analiz ekonomicznych ................................................................................................................ 48 
+8. Rozwiązania organizacyjne w innych krajach .......................................................................................... 49 
+9. Opinie eksperckie ........................................................................................................................................ 56 
+10. Analiza wpływu na budżet płatnika publicznego ..................................................................................... 59 
+10.1. Opinia Prezesa Narodowego Funduszu Zdrowia ..................................................................................... 59 
+10.2. Szacowane skutki finansowe – według KŚOZ ......................................................................................... 60 
+10.3. Szacowane skutki finansowe – dane własne Agencji .............................................................................. 61 
+11. Piśmiennictwo ............................................................................................................................................. 64 
+12. Załączniki ..................................................................................................................................................... 66 
+Załącznik 1. Opinie eksperckie .......................................................................................................................... 67 
+Załącznik 2. Strategia wyszukiwania publikacji ................................................................................................. 78 
+Załącznik 3. Diagram selekcji badań ................................................................................................................. 80 
+Załącznik 4. Publikacje wykluczone .................................................................................................................. 81 
+Załącznik 5. Charakterystyka metaanaliz włączonych do analizy w opracowaniu Pacheco 2024 ................... 82 
+Program wczesnego wykrywania raka płuca u osób ze zwiększonym, zdefiniowanym ryzykiem zachorowania, 
+za pomocą niskodawkowej tomografii komputerowej  DWSGiZS.420.1.2025.JrG 
+5 z 82 
+ 
+1. Podstawowe informacje o zleceniu 
+Data wpłynięcia zlecenia do AOTMiT (DD-MM-RRRR) i znak pisma zlecającego: 
+28.06.2025, znak: DLG.781.7.2024.AT 
+Przedmiot zlecenia (z pisma zlecającego): 
+Przygotowanie na podstawie art. 31c ust. 1 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków 
+publicznych(Dz.U. z 2024 r. poz. 146 z późn. zm.) rekomendacji dla zakwalifikowania świadczenia opieki zdrowotnej: Program wczesnego 
+wykrywania raka płuca u osób ze zwiększonym, zdefiniowanym ryzykiem zachorowania, za pomocą niskodawkowej tomografii 
+komputerowej (NDTK) w ramach rozporządzenia Ministra Zdrowia w sprawie świadczeń gwarantowanych z zakresu programów 
+zdrowotnych jako świadczenia gwarantowanego. 
+Typ zlecenia: 
+ zakwalifikowanie jako świadczenia gwarantowanego, wraz z określeniem poziomu finansowania w sposób kwotowy albo 
+procentowy lub sposobu jego finansowania, lub warunków jego realizacji (art. 31c ustawy o świadczeniach) 
+ usunięcie świadczenia opieki zdrowotnej z wykazu świadczeń gwarantowanych albo dokonanie zmiany poziomu lub sposobu 
+finansowania, lub warunków realizacji świadczenia gwarantowanego (art. 31e–f ustawy o świadczeniach) 
+ realizacja innych zadań zleconych przez Ministra właściwego do spraw zdrowia (art. 31n pkt 5 ustawy o świadczeniach) 
+Zlecenie dotyczy świadczenia gwarantowanego z zakresu: 
+ podstawowej opieki zdrowotnej 
+ ambulatoryjnej opieki specjalistycznej 
+ leczenia szpitalnego 
+ opieki psychiatrycznej i leczenia uzależnień 
+ rehabilitacji leczniczej 
+ świadczeń pielęgnacyjnych i opiekuńczych w ramach opieki długoterminowej 
+ leczenia stomatologicznego 
+ lecznictwa uzdrowiskowego 
+ zaopatrzenia w wyroby medyczne, na zlecenie osoby uprawnionej oraz ich naprawy, o których mowa 
+w ustawie o refundacji 
+ ratownictwa medycznego 
+ opieki paliatywnej i hospicyjnej 
+ świadczeń wysokospecjalistycznych 
+ programów zdrowotnych 
+ inne 
+Wnioskodawca (pierwotny): 
+Minister Zdrowia 
+Program wczesnego wykrywania raka płuca u osób ze zwiększonym, zdefiniowanym ryzykiem zachorowania, 
+za pomocą niskodawkowej tomografii komputerowej  DWSGiZS.420.1.2025.JrG 
+6 z 82 
+ 
+2. Streszczenie raportu 
+Problem decyzyjny 
+Niniejsze opracowanie analityczne dotyczy oceny zasadności zakwalifikowania świadczenia opieki zdrowotnej: 
+pn. „Program wczesnego wykrywania raka płuca u osób ze zwiększonym, zdefiniowanym ryzykiem zachorowania, 
+za pomocą niskodawkowej tomografii komputerowej” jako świadczenia gwarantowanego w ramach 
+rozporządzenia Ministra Zdrowia w sprawie świadczeń gwarantowanych z zakresu programów zdrowotnych. 
+Zgodnie z opisem zawartym w Karcie Świadczenia Opieki Zdrowotnej (KŚOZ), zatwierdzonej przez Krajową Radę 
+Onkologiczną (KRO), celem Programu jest wczesne wykrywanie raka płuc przy użyciu niskodawkowej tomografii 
+komputerowej (NDTK), realizowanej według zwalidowanych standardów medycznych w określonych interwałach 
+czasowych ze zintegrowanym, aktywnym poradnictwem antytytoniowym, co pozwala na połączenie działań 
+z zakresu prewencji pierwotnej i wtórnej raka płuca.  
+Program obejmuje profilaktyczne badanie diagnostyczne skierowane do populacji osób o zwiększonym ryzyku 
+zachorowania na raka płuca, określonego na podstawie następujących kryteriów:  
+• wiek: 50-74 r.ż.; 
+• całkowitą konsumpcję tytoniu (≥ 20 paczkolat). 
+Wprowadzenie programu badań przesiewowych z zastosowaniem NDTK może przyczynić się do zwiększenia 
+odsetka pacjentów kwalifikowanych do leczenia radykalnego. W dłuższej perspektywie może to prowadzić 
+do poprawy wskaźnika 5-letnich przeżyć w tej grupie chorych oraz do obniżenia umieralności z powodu raka 
+płuca.  
+W ramach opracowania przeprowadzono następujące działania analityczne:  
+• analizę w zakresie potwierdzenia skuteczności klinicznej i bezpieczeństwa technologii medycznej NDTK, 
+opartej na przeglądzie dostępnych publikacji naukowych;  
+• przegląd i analizę rekomendacji oraz wytycznych praktyki klinicznej opublikowanych w latach 2019–2025 
+dotyczących stosowania NDTK w badaniach przesiewowych w kierunku raka płuca, a także innych 
+interwencji wspierających takich jak edukacja antynikotynowa; 
+• przegląd rozwiązań organizacyjnych i model finansowania programów skriningowych w kierunku raka 
+płuca w innych krajach; 
+• przegląd dostępnych analiz ekonomicznych dotyczących realizacji programów przesiewowych w kierunku 
+raka płuc z wykorzystaniem NDTK; 
+• oszacowanie skutków finansowych dla płatnika publicznego, wynikających z potencjalnego włączenia 
+tego świadczenia do wykazu świadczeń gwarantowanych, w oparciu o wyniki powyższych analiz oraz 
+opinie ekspertów. 
+W ramach części prac analitycznych dokonano aktualizacji informacji wykorzystanych przy opracowywaniu 
+Rekomendacji Prezesa1 AOTMiT nr 10/2020. Zakres aktualizacji obejmował: 
+• analizę skuteczności klinicznej i bezpieczeństwa NDTK,  
+• przegląd aktualnych rekomendacji i wytycznych praktyki klinicznej.  
+Aktualizacja została przeprowadzona zgodnie z metodyką zastosowaną w Raporcie AOTMiT z 2019 r.2, który 
+stanowił podstawę do wydania ww. Rekomendacji nr 10/2020. 
+ 
+1 Rekomendacja nr 10/2020 z dnia 30.11.2020 r. Prezesa AOTMiT w sprawie zalecanych technologii medycznych, działań 
+przeprowadzanych w ramach programów polityki zdrowotnej oraz warunków realizacji tych programów, dotyczących wykrywania raka płuca 
+https://bip.aotm.gov.pl/assets/files/ppz/2020/REK/10_2020.pdf  
+2 Raport „Wczesne wykrywanie raka płuca z wykorzystaniem NDTK”, z listopada 2019 r. na podstawie art. 48aa ust. 1 ustawy z 27 sierpnia 
+2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych 
+https://bip.aotm.gov.pl/assets/files/ppz/2020/RPT/10%20BIP%20RAPORT_zalec_techn_art_48aa_rak_pluca.pdf 
+Program wczesnego wykrywania raka płuca u osób ze zwiększonym, zdefiniowanym ryzykiem zachorowania, 
+za pomocą niskodawkowej tomografii komputerowej  DWSGiZS.420.1.2025.JrG 
+7 z 82 
+ 
+Problem zdrowotny 
+Rak płuca jest najczęstszą przyczyną zgonów z powodu nowotworów złośliwych (KRN 2024). Głównym powodem 
+jest późne rozpoznanie, które uniemożliwia wdrożenie leczenia radykalnego. Dominującym prekursorem 
+w rozwoju raka płuca stanowią substancje zawarte w dymie tytoniowym, których potencjał rakotwórczy potęgują 
+inne czynniki jak predyspozycje genetyczne czy zanieczyszczenia powietrza. W Polsce rak płuca pozostaje 
+najczęstszą przyczyną zgonów nowotworowych, natomiast współczynnik zachorowalności jest zależny od płci 
+– u mężczyzn spada, podczas gdy u kobiet rośnie. Diagnostyka raka płuca opiera się na badaniach obrazowych 
+i morfologicznych. System LungRADS klasyfikuje zmiany według ryzyka złośliwości, a podstawą rozpoznania jest 
+wynik histopatologiczny. Wczesne wykrywanie raka płuca wymaga współpracy zespołu specjalistów oraz 
+wysokiej jakości sprzętu diagnostycznego. 
+Opis proponowanego świadczenia wskazany w Karcie Świadczenia Opieki Zdrowotnej 
+Proponowane świadczenie obejmuje realizację programu wczesnego wykrywania raka płuca u osób 
+ze zwiększonym, zdefiniowanym ryzykiem zachorowania, z wykorzystaniem niskodawkowej tomografii 
+komputerowej (NDTK). Program ma charakter profilaktyczny i jest ukierunkowany na identyfikację zmian 
+nowotworowych we wczesnym stadium zaawansowania choroby, co umożliwia wdrożenie skutecznego leczenia 
+radykalnego.  
+Świadczenie składa się z powtarzanego w odstępach czasowych kilkuetapowego procesu.  
+• Pierwszy etap – obejmuje włączenie pacjenta do programu na podstawie wizyty kwalifikacyjnej podczas 
+której przeprowadzone jest badanie NDTK klatki piersiowej wraz z opisem, ocena wyniku badania przez 
+lekarza specjalistę oraz wizytę wynikową z wyjaśnieniem dalszego postępowania; 
+• Kolejne etapy – po dwóch lub trzech wizytach (kwalifikacja – NDTK z opisem – wizyta wynikowa) 
+obejmują cykl badań przesiewowych (badanie NDTK klatki piersiowej wraz z opisem i wizytę wynikową), 
+w zależności od wielkości guzka według standardów BTS i LungRADS, po 12 miesiącach (po weryfikacji 
+wyników nieokreślonych po 3 lub 6 miesiącach) lub 24 miesiącach (wyniki ujemne). 
+Kryteria włączenia: 
+a) osoby w wieku 55–74 lat z konsumpcją tytoniu ≥ 20 paczkolat i okresem abstynencji tytoniowej ≤ 15 lat;  
+b) osoby w wieku 50–74 lat z konsumpcją tytoniu ≥ 20 paczkolat, okresem abstynencji tytoniowej ≤ 15 lat, 
+u których stwierdza się jeden z czynników ryzyka: 
+o indywidualna historia zachorowania na nowotwory: chłoniak w wywiadzie, rak głowy i szyi lub raki 
+zależne od palenia tytoniu, np. rak pęcherza moczowego;  
+o rak płuca w wywiadzie u krewnych pierwszego stopnia;  
+o historia chorób płuc: przewlekła obturacyjna choroba płuc (POChP) lub włóknienie płuc (IPF); 
+o ekspozycja zawodowa na krzemionkę, beryl, nikiel, chrom, kadm, azbest, związki arsenu, spaliny 
+silników diesla, dym ze spalania węgla kamiennego, sadza; 
+o ekspozycja na radon. 
+Kryteria wyłączenia: 
+a) kliniczne objawy raka płuca; 
+b) schorzenia przewlekłe uniemożliwiające diagnostykę inwazyjną i leczenie miejscowe; 
+c) brak zgody na leczenie z powodu raka płuca wykrytego w badaniu przesiewowym; 
+d) inne aktywne choroby onkologiczne z potencjalnym zajęciem płuc. 
+Ścieżka pacjenta 
+Część wspólna ścieżki (dla pacjentów spełniających kryteria włączenia): 
+• wizyta kwalifikacyjna (Koordynator Programu (KP) lub osoba przeszkolona w poradnictwie 
+antytytoniowym lub lekarz specjalista w dziedzinie medycyny rodzinnej, chirurgii klatki piersiowej, chorób 
+Program wczesnego wykrywania raka płuca u osób ze zwiększonym, zdefiniowanym ryzykiem zachorowania, 
+za pomocą niskodawkowej tomografii komputerowej  DWSGiZS.420.1.2025.JrG 
+8 z 82 
+ 
+płuc, onkologii, medycyny pracy) – objaśnienie zasad włączenia do programu oraz poinformowanie 
+o metodach diagnostycznych, 
+• badanie NDTK z następowym standaryzowanym opisem wszystkich zmian stwierdzanych w płucach, 
+śródpiersiu, sercu, naczyniach wieńcowych, ścianie klatki piersiowej, ze szczególnym uwzględnieniem 
+guzków płuca jako zmian mogących odpowiadać wczesnemu rakowi płuca (wykonywanym przez lekarza 
+specjalistę w dziedzinie radiologii). 
+Część rozdzielna ścieżki (zależna od wyniku badania NDTK): 
+• wynik ujemny: poinformowanie uczestnika o wyniku ujemnym i kontrolnym NDTK za 24 miesiące, wizyta 
+lekarska w przypadku konieczności zalecenia badań konsultacyjnych. 
+• wynik nieokreślony/wątpliwy – wizyta wynikowa (lekarz rodzinny, torakochirurg, pulmonolog, onkolog, 
+lekarz medycyny pracy) – wyjaśnienie uczestnikowi charakteru wykrytych zmian w płucach i zasad 
+dalszego postępowania, w tym dodatkowego badania NDTK po 3 miesiącach (guzki lite) lub 6 miesiącach 
+(guzki nielite), 
+• wynik dodatni – wizyta wynikowa (lekarz rodzinny, torakochirurg, pulmonolog, onkolog, lekarz medycyny 
+pracy) – wyjaśnienie uczestnikowi charakteru wykrytych zmian i dalszego postepowania, w tym 
+skierowanie uczestnika do pogłębionej diagnostyki i leczenia w ramach procedur NFZ. 
+Graficzna prezentacja ścieżki pacjenta znajduje się na końcu streszczenia. 
+Dla każdej kategorii wyniku, w przypadku osoby aktywnie palącej tytoń udzielana jest porada antytytoniowa. 
+W przypadku, gdy z opisu badania NDTK wynika wstrzymanie rozrostu guzka, pacjent wraca do etapu programu 
+badań przesiewowych, z którego został usunięty na czas diagnostyki. 
+Populacja docelowa skriningu raka płuca 
+Liczebność grupy docelowej programu została oszacowana przez analityków Instytutu Zdrowia Publicznego PZH-
+PIB. 
+Na podstawie danych z 2023 roku populacja w wieku 55-74 liczy 9,2 mln osób (GUS Bank Danych Lokalnych). 
+W oparciu o powyższy dokument populacja docelowa podlegająca skriningowi (spełniająca kryteria włączenia) 
+w kierunku raka płuca wynosi 1,9 mln. W oparciu o doświadczenia polskie i europejskie oraz amerykańskie, 
+należy przyjąć, że zgłaszalność do programu przesiewowego na poziomie 10% grupy docelowej zostanie 
+osiągnięta w 3 roku trwania programu, a w początkowych 2 latach wyniesie około 5%. W zarysowanym statycznie 
+scenariuszu skriningu liczba badań NDTK wyniosłaby 95 tys. w pierwszych 2 latach a w roku trzecim 190 tys. 
+Aktualny stan finansowania 
+Świadczenie związane z zastosowaniem NDTK w profilaktyce raka płuca realizowane jest w ramach 
+Ogólnopolskiego Programu Wczesnego Wykrywania Raka Płuca (WWRP) jako jeden z elementów Narodowej 
+Strategii Onkologicznej (NSO) na lata 2020–2030.  
+W latach 2021–2023 program był finansowany ze środków Europejskiego Funduszu Społecznego (EFS) 
+w ramach Programu Operacyjnego Wiedza Edukacja Rozwój (POWER). W tym okresie zrealizowano fazę 
+pilotażową, w ramach której wykonano ponad 39 tys. badań niskodawkowej tomografii komputerowej (NDTK). 
+Od 2024 r. program jest kontynuowany w ramach Narodowej Strategii Onkologicznej, a jego finansowanie przejął 
+Narodowy Fundusz Zdrowia. Program obejmuje działania z zakresu prewencji wtórnej (badania NDTK) oraz 
+prewencji pierwotnej (poradnictwo antytytoniowe i edukacja zdrowotna).  
+W założeniach Ogólnopolskiego programu Wczesnego Wykrywania Raka Płuca 2020-2023 koszt 
+trójskładnikowej procedury (wizyta wstępna – badanie NDTK + opis – wizyta wynikowa) został wyceniony 
+na 381 zł.  
+Podsumowanie wyników Ogólnopolskiego Programu Wczesnego Wykrywania Raka Płuca 
+W ramach Ogólnopolskiego Programu Wczesnego Wykrywania Raka Płuca (WWRP), realizowanego w ramach 
+Programu Operacyjnego Wiedza Edukacja Rozwój (POWER), przebadano prawie 20 000 osób z grupy 
+docelowej, wykonując ponad 39 000 badań NDTK (średnio 2 badania na osobę). Odnotowano wzrost wiedzy 
+na temat raka płuca u 90% uczestników, a w szkoleniach dla personelu medycznego wzięło udział blisko 800 
+osób (87% zakładanej liczby). Zidentyfikowano ponad 13 000 skategoryzowanych guzków oraz wykryto 330 
+Program wczesnego wykrywania raka płuca u osób ze zwiększonym, zdefiniowanym ryzykiem zachorowania, 
+za pomocą niskodawkowej tomografii komputerowej  DWSGiZS.420.1.2025.JrG 
+9 z 82 
+ 
+przypadków raka płuca, z czego 219 było operacyjnych. Pomimo niższej niż planowana adherencji (poniżej 66%), 
+wynik uznano za satysfakcjonujący, biorąc pod uwagę trudności związane z pandemią COVID-19. Program objął 
+od 1 do ponad 2% populacji wymagającej skriningu w zależności od regionu. 
+Wskaźniki monitorowania programów przesiewowych 
+Raport końcowy Rady ds. Oceny i Ewaluacji Programu Przesiewowego WWRP zawiera informacje 
+przedstawiające mierniki efektywności programu, do których należały: odsetek uczestników programu, u których 
+odnotowano wzrost wiedzy na temat raka płuca, liczba przeprowadzonych badań NDTK, odsetek osób, u których 
+wykryto zmiany radiologiczne, odsetek osób, u których nie wykryto zmian radiologicznych, liczba pracowników 
+ochrony zdrowia, którzy wzięli udział w szkoleniach. Przedstawione wskaźniki nie pozwalają na uzyskanie pełnej 
+wiedzy o rzeczywistej skuteczności prowadzenia działań przesiewowych.  
+W odnalezionym badaniu Tammemägi 2025 opracowano zestaw 26 wskaźników jakości (QI) dla programów 
+przesiewowych raka płuca, obejmujących wszystkie etapy ścieżki pacjenta — od rekrutacji, po leczenie i ocenę 
+równości dostępu. Zostały one wyłonione metodą Delphi przez międzynarodowy panel ekspertów IASLC.  
+Najważniejsze obszary objęte wskaźnikami to: 
+• Skuteczność kliniczna: wskaźnik wykrywalności raka, rozkład stadiów zaawansowania, odsetek raków 
+interwałowych. 
+• Bezpieczeństwo: liczba powikłań po inwazyjnych procedurach, odsetek operacji wykonanych z powodu 
+zmian łagodnych. 
+• Dostępność i ciągłość opieki: czas od badania do diagnozy i leczenia, odsetek osób powracających 
+na kolejne badania. 
+• Jakość diagnostyki: odsetek osób kierowanych i poddanych diagnostyce po nieprawidłowym wyniku, 
+liczba interwencji po wynikach fałszywie dodatnich. 
+• Prewencja pierwotna: odsetek palaczy, którym zaproponowano poradnictwo antynikotynowe.  
+Pełen opis wskaźników przedstawiony został w Rozdziale 4.7. 
+Zmiana wykrywanego stadia raka płuc w badaniach przesiewowych  
+Na podstawie wyników przedstawionych w raporcie UK NSC można zauważyć, iż w przypadku stosowania 
+skriningu w kierunku raka płuca zwiększa się odsetek wykrywanych zmian we wcześniejszym stadium (np. brak 
+skriningu 7% wykrytych przypadków raka płuc w stadium I vs. 28% przy częstotliwości badania NDTK co 2 lata 
+[ENZBL] czy 14,5% vs. 52,4% według źródła [UKLS]). W przypadku braku stosowania skriningu odnotowano 
+wyższy wskaźnik wykrywania raka płuca w późniejszych stadiach choroby (brak skriningu 77% wykrytych 
+przypadków raka płuc w stadium IV vs. 47% przy częstotliwości badania NDTK co 2 lata [ENZBL] czy 49,1% 
+vs 4,8% według źródła UKLS). Wczesne wykrycia raka płuc może mieć bezpośredni wpływ na zwiększenie szans 
+na leczenie radykalne, poprawę przeżywalności, zmniejszenie kosztów leczenia oraz ograniczenie obciążenia 
+systemu ochrony zdrowia.  
+ Analiza skuteczności i bezpieczeństwa 
+W ramach przeglądu systematycznego przeprowadzono wyszukiwanie dowodów naukowych dotyczących oceny 
+skuteczności i bezpieczeństwa stosowania niskodawkowej tomografii komputerowej w badaniach przesiewowych 
+w kierunku raka płuca. Przyjęto kryteria włączenia i wykluczenia badań analogicznie do tych zastosowanych 
+w Raporcie AOTMiT z 2019 roku. Przegląd obejmował badania kliniczne opublikowane w latach 2019–2025. 
+Do analizy włączono jedno opracowanie wtórne – przegląd systematyczny Pacheco 2024, w którym 
+zaprezentowano wyniki: sześciu metaanaliz: Hunger 2021, Ebell 2020, Hoffman 2020, Sadate 2020, Tang 2019, 
+Fu 2014; dwóch przeglądów systematycznych: Jonas 2021, Bach 2012 oraz jednego badania RCT: Koning 2020.  
+Dodatkowo, przeanalizowano 13 badań pierwotnych uwzględnionych w powyższych opracowaniach: LUSI 2019, 
+MILD 2019, CHINA 2018, LSS 2018, ITALUNG 2017, DLCST 2016, GERMAN 2015, NLST 2011, DANTE 2009, 
+DANISH 2009, DEPISCAN 2007, GARG 2002. 
+Wyniki odnalezionych badań są spójne z uprzednimi analizami zawartymi w Raporcie AOTMiT z 2019 roku 
+i wskazują, że w zakresie: 
+Program wczesnego wykrywania raka płuca u osób ze zwiększonym, zdefiniowanym ryzykiem zachorowania, 
+za pomocą niskodawkowej tomografii komputerowej  DWSGiZS.420.1.2025.JrG 
+10 z 82 
+ 
+• śmiertelności z powodu raka płuca: 
+• skrining z wykorzystaniem niskodawkowej tomografii komputerowej jest statystycznie istotnie skuteczniejszy 
+od RTG klatki piersiowej lub braku skriningu (Hunger 2021, Hoffman 2020, Sadate 2020, Tang 2019, 
+Fu 2014), 
+o badania przesiewowe za pomocą NDTK mogą zredukować śmiertelność z powodu raka płuca (MILD 
+2019, ITALUNG 2017, NLST 2011);  
+• śmiertelności ogólnej: skrining za pomocą niskodawkowej tomografii komputerowej nie wskazuje 
+statystycznie istotnej przewagi nad RTG klatki piersiowej lub brakiem skriningu (Hunger 2021, Hoffman 2020, 
+Ebell 2020, Sadate 2020, Tang 2019, Fu 2014); 
+• wykrywalności raka płuca: skrining za pomocą NDTK może przyczynić się do wzrostu wykrywalności raka 
+płuc we wczesnym stadium (CHINA 2018). 
+Wytyczne praktyki klinicznej 
+Do analizy włączono 4 dokumenty opublikowane w latach 2019–2025: CAR CSTR 2025, NCCN 2024, ACS 2023 
+oraz USPSTF 2021, dotyczące stosowania niskodawkowej tomografii komputerowej w badaniach przesiewowych 
+w kierunku raka płuca, a także innych interwencji wspierających (w tym edukacji antynikotynowej). Odnalezione 
+dokumenty stanowią aktualizację wytycznych praktyki klinicznej uwzględnionych wcześniej w Raporcie Agencji 
+z 2019 r. 
+W zakresie zasadności stosowania NDTK w profilaktyce raka płuca, wyniki niniejszej analizy pozostają spójne 
+z informacjami zawartymi w Raporcie Agencji z 2019 roku.  
+Odnalezione wytyczne praktyki klinicznej zostały poddane analizie pod kątem zmian w kryteriach kwalifikacji 
+do programu, w szczególności dotyczących: przedziału wiekowego pacjenta oraz progu konsumpcji tytoniu (liczby 
+paczkolat).  
+Wyniki analiz wytycznych praktyki klinicznej przedstawiono poniżej: 
+• CAR CSTR 2025 vs CAR CSTR 2016 – obecnie: 50–80 lat i 20 paczkolat, poprzednio 55–74 lat, 
+30 paczkolat; 
+• NCCN 2024 vs NCCN 2020 – obecnie: 50–80 lat i 20 paczkolat, poprzednio 55–80 lat, 30 paczkolat; 
+• ACS 2023 vs ACS 2013 – obecnie: 50–80 lat i 20 paczkolat, poprzednio 55–74 lat, 30 paczkolat; 
+• USPSTF 2021 vs USPSTF 2014 – obecnie: 50–80 lat i 20 paczkolat, poprzednio 55–80 lat, 30 paczkolat. 
+W analizowanych rekomendacjach podkreślano, że edukacja zdrowotna, w szczególności w zakresie profilaktyki 
+tytoniowej, stanowi nieodłączny element programów badań przesiewowych w kierunku raka płuca. Jej obecność 
+uznawana jest za istotny komponent zwiększający skuteczność interwencji skriningowej. W dokumentach 
+przedstawiono również interpretacje wyników badań obrazowych wraz z zaleceniami dotyczącymi dalszego 
+postępowania diagnostycznego: 
+• w przypadku wykrycia guzka < 6 mm – zaleca się kontrolę NDTK po 12 miesiącach (kontynuacja 
+corocznego przesiewu); 
+• w przypadku wykrycia guzka ≥ 6 mm do < 8 mm – zaleca się kontrolę NDTK po 6 miesiącach; 
+• w przypadku wykrycia guzka ≥ 8 mm do < 15 mm – zaleca się kontrolę NDTK po 3 miesiącach. 
+Przegląd rozwiązań międzynarodowych 
+W ramach przeglądu rozwiązań międzynarodowych dokonano wyszukiwania informacji na temat funkcjonujących 
+programów badań przesiewowych w kierunku raka płuca w wybranych krajach. Odnalezione dokumenty 
+odnoszące się do programów przesiewowych w kierunku raka płuc z wykorzystaniem NDTK pochodzą 
+z następujących państw: Chorwacja, Czechy, Estonia, Francja, Hiszpania, Niemcy, Wielka Brytania. 
+Na podstawie przeglądu dostępnych źródeł dotyczących programów przesiewowych w kierunku raka płuca 
+z wykorzystaniem NDTK w krajach europejskich, do głównych kryteriów włączenia należą:  
+Program wczesnego wykrywania raka płuca u osób ze zwiększonym, zdefiniowanym ryzykiem zachorowania, 
+za pomocą niskodawkowej tomografii komputerowej  DWSGiZS.420.1.2025.JrG 
+11 z 82 
+ 
+• wiek pacjenta: 50–74 lat (Francja), 50–75 lat (Chorwacja, Niemcy, Hiszpania), 55–74 lat (Estonia, Anglia), 
+55–75 lat (Czechy); 
+• okres palenia tytoniu: ≥ 15 paczkolat (Niemcy), ≥ 20 paczkolat (Czechy, Hiszpania, Francja, Estonia), 
+≥ 30 paczkolat (Chorwacja);  
+• okres abstynencji tytoniowej: ≥ 15 lat (Chorwacja, Czechy, Estonia, Francja, Hiszpania, Niemcy, Wielka 
+Brytania). 
+Poradnictwo antytytoniowe dla osób aktywnie palących stanowi integralny element programu badań 
+przesiewowych w krajach takich jak: Chorwacja, Czechy, Francja, Hiszpania, Wielka Brytania. 
+Kwalifikacja pacjentów do programu realizowana jest głównie przez lekarzy podstawowej opieki zdrowotnej 
+(POZ). W niektórych krajach udział w tym procesie biorą również: 
+• lekarze pulmonolodzy – np. w Czechach, 
+• lekarze medycyny pracy – np. w Niemczech. 
+Niezależnie od modelu organizacyjnego, we wszystkich analizowanych krajach interpretacja wyników badań 
+obrazowych należy co najmniej do jednego lekarza radiologa, co zapewnia odpowiedni poziom specjalistycznej 
+oceny. 
+Opinie eksperckie 
+W ramach prac analitycznych pozyskano cztery opinie eksperckie od przedstawicieli środowiska medycznego, 
+reprezentujących kluczowe dziedziny związane z diagnostyką i leczeniem raka płuca: 
+• Konsultanta krajowego w dziedzinie chirurgii klatki piersiowej, 
+• Konsultanta krajowego w dziedzinie radiologii i diagnostyki obrazowej, 
+• Konsultanta krajowego w dziedzinie onkologii klinicznej, 
+• Przewodniczącej Sekcji Diagnostyki Obrazowej Polskiego Towarzystwa Chorób Płuc (PTCHP). 
+Eksperci zgodnie wskazali, że wdrożenie badań przesiewowych raka płuca z wykorzystaniem niskodawkowej 
+tomografii komputerowej (NDTK) jest uzasadnione zarówno z punktu widzenia dowodów naukowych, jak i realiów 
+organizacyjnych. Swoje stanowisko oparli na wynikach kluczowych badań międzynarodowych, takich jak NLST 
+i NELSON, a także na doświadczeniach płynących z realizacji polskiego programu pilotażowego WWRP. 
+Eksperci zgodnie podkreślają, że wdrożenie programu badań przesiewowych w kierunku raka płuca 
+z wykorzystaniem niskodawkowej tomografii komputerowej (NDTK) może istotnie zmniejszyć śmiertelność 
+z powodu tego nowotworu – nawet o 20–24%, dzięki wykrywaniu zmian nowotworowych na wczesnym etapie 
+zaawansowania. Szacują, że populacja docelowa programu w Polsce wynosi około 1,9–2 miliony osób. 
+Wskazano również na kluczową rolę lekarzy podstawowej opieki zdrowotnej (POZ) w procesie kwalifikacji 
+pacjentów do programu. Eksperci rekomendują także: 
+• wdrożenie platformy do standaryzacji oceny radiologicznej, 
+• rozwój mobilnych systemów diagnostycznych NDTK, umożliwiających dotarcie do populacji w mniejszych 
+miejscowościach. 
+W odpowiedzi na pytanie o zalety i ograniczenia programu, eksperci jednomyślnie wskazali, że korzyści dla 
+pacjentów obejmują: 
+• zwiększoną szansę na wyleczenie, 
+• zmniejszenie lęku przed nawrotem choroby, 
+• możliwość skorzystania z interwencji antytytoniowej. 
+• korzyści dla systemu ochrony zdrowia to przede wszystkim: 
+• zmniejszenie kosztów leczenia nowotworów w zaawansowanych stadiach (długofalowe oszczędności 
+budżetowe) 
+Program wczesnego wykrywania raka płuca u osób ze zwiększonym, zdefiniowanym ryzykiem zachorowania, 
+za pomocą niskodawkowej tomografii komputerowej  DWSGiZS.420.1.2025.JrG 
+12 z 82 
+ 
+Wśród potencjalnych wyzwań (problemów) eksperci wymienili m.in. niską zgłaszalność do programu, ograniczoną 
+dostępność sprzętu diagnostycznego oraz ryzyko nadmiernej diagnostyki i związanych z nią interwencji.  
+Analiza ekonomiczna 
+W ramach przeglądu literatury dotyczącej ekonomicznej efektywności badań przesiewowych z zastosowaniem 
+niskodawkowej tomografii komputerowej (NDTK) w kierunku raka płuca, nie zidentyfikowano publikacji 
+spełniających wszystkie przyjęte kryteria włączenia.  
+W celu uzupełnienia analizy, w ramach niesystematycznego przeszukiwania źródeł, włączono raport HTA KCE 
+2024 opracowany w Belgii. 
+Podsumowanie HTA KCE 2024  
+Analiza została przeprowadzona z perspektywy płatnika publicznego, przy założeniu 10-letniego horyzontu 
+czasowego. Obejmowała populację osób w wieku 50–75 lat z udokumentowaną historią palenia tytoniu. Wyniki 
+analizy wskazują, że wdrożenie programu badań przesiewowych z wykorzystaniem NDTK w tej grupie 
+populacyjnej może być kosztowo efektywne: 
+• ICER (koszt uzyskania jednego roku życia skorygowanego jakością – QALY): 78 963,74 PLN/QALY. 
+Wysokość progu kosztu uzyskania dodatkowego roku życia skorygowanego o jakość w Polsce wynosi 
+217 641 zł.3 
+• Zysk zdrowotny: 4,64 QALY na 100 uczestników. 
+• Koszt inkrementalny: 331 311,07 PLN/100 uczestników. 
+Prawdopodobieństwo opłacalności programu wynosiło: 
+• 72% przy progu WTP 85 228,00 PLN/QALY; 
+• 94% przy progu WTP 127 842,00 PLN/QALY. 
+Analiza uwzględniała m.in. nadrozpoznawalność (23,9%), fałszywie dodatnie wyniki, jakość życia, koszty 
+zaproszeń oraz ryzyko związane z promieniowaniem. Nie uwzględniono natomiast wpływu przypadkowych 
+znalezisk z powodu braku danych o ich konsekwencjach klinicznych. 
+Analiza wpływu na budżet płatnika publicznego 
+Analiza kosztów realizacji Programu wczesnego wykrywania raka płuca z wykorzystaniem NDTK 
+Na potrzeby niniejszego opracowania przeprowadzono analizę kosztów realizacji Programu wczesnego 
+wykrywania raka płuc przy użyciu NDTK w oparciu o dane z realizacji Ogólnopolskiego Programu Wczesnego 
+Wykrywania Raka Płuc, dane rozliczeniowe NFZ dotyczące kosztów świadczeń jednostkowych, oszacowania 
+ekspertów klinicznych oraz dane z implementacji analogicznego programu w USA.  
+W analizie uwzględniono zróżnicowanie wysokości kosztów Programu ponoszonych na jednego pacjenta, które 
+zależą od wyniku badania NDTK i częstotliwości wykonywanych badań kontrolnych, zgodnie z ustalonymi 
+ścieżkami postępowania klinicznego.  
+Warianty wyceny świadczeń w analizie kosztów programu 
+Na potrzeby analizy kosztów realizacji Programu wczesnego wykrywania raka płuca z wykorzystaniem NDTK 
+przyjęto dwa warianty wyceny świadczeń, różniące się założonym kosztem procedury diagnostycznej NDTK. 
+W obu wariantach założono stałą wielkość populacji objętej programem.  
+1. Wariant 1 – przyjęto wycenę zgodną z dotychczasową realizacją programu WWRP, gdzie koszt 
+trójskładnikowej procedury (wizyta wstępna, badanie NDTK z opisem, wizyta wynikowa) wynosi 381 zł. 
+2. Wariant 2 – przyjęto wycenę trójskładnikowej procedury na poziomie 401,76 zł. 
+W poniższej tabeli przedstawiono dane przyjęte do analizy wraz z szacowanymi kosztami realizacji programu 
+w zależności od przyjętego wariantu wyceny świadczeń realizowanych w ramach programu: 
+ 
+3 https://www.aotm.gov.pl/aktualnosci/najnowsze/komunikat-prezesa-aotmit-w-sprawie-obowiazujacej-wysokosci-progu-kosztu-uzyskania-
+dodatkowego-roku-zycia-skorygowanego-o-jakosc/ 
+Program wczesnego wykrywania raka płuca u osób ze zwiększonym, zdefiniowanym ryzykiem zachorowania, 
+za pomocą niskodawkowej tomografii komputerowej  DWSGiZS.420.1.2025.JrG 
+13 z 82 
+ 
+Szacowany koszt programu w latach 2026-2029 
+Parametr Rok 
+2026 2027 2028 2029 
+Odsetek pacjentów uczestniczących w badaniu z 2 mln 
+populacji 1% 3% 5% 7% 
+Liczba pacjentów uczestniczących w badaniu 20 000 64 160 112 924 162 132 
+Szacowany koszt roczny programu 
+ 
+Wariant 1 8 396 400 zł 26 603 600 zł 46 364 616 zł 66 265 048 zł 
+Wariant 2 8 919 552 zł 28 259 418 zł 49 248 678 zł 70 386 572 zł 
+Opinia Prezesa NFZ 
+Analiza wpływu na budżet zawarta w opinii Prezesa NFZ została przeprowadzona z wykorzystaniem dwóch 
+wariantów wyceny świadczeń będących elementami programu.  
+• wariant I – oparto na wycenie świadczeń obowiązującej w programie WWRK, tj. wizyta wstępna, badanie 
+NDTK z opisem oraz wizyta wynikowa, zgodną z informacjami zawartymi w KŚOZ.  
+• wariant II – zakłada identyczną wycenę wizyty wstępnej i wynikowej jak w wariancie I, natomiast koszt 
+badania NDTK z opisem odpowiada średniemu kosztowi TK płuc finansowanej przez NFZ w ramach 
+umów w AOS. 
+W analizie przyjęto założenie, że program w pierwszej rundzie skriningu składa się z trzech podstawowych 
+elementów tj.: wizyty kwalifikacyjnej, badania NDTK oraz wizyty wynikowej. Przyjęto, że populacja osób 
+kwalifikujących się do programu wynosi 2 mln osób, wskaźnik zgłaszalności w pierwszym i drugim roku realizacji 
+programu wyniesie 5 %, a w kolejnych latach około 10%. W kalkulacji uwzględniono 2-letni cykl programu, 
+zakładający ponowne wykonanie badania w przypadku wyniku ujemnego po 24 miesiącach. Nie uwzględniono 
+natomiast powtórnych badań kontrolnych po 3, 6 i 12 miesiącach, które są zalecane w przypadku wyników 
+niejednoznacznych lub wymagających obserwacji.  
+Koszty programu oszacowane w opinii Prezesa NFZ mogą wynieść: 
+W latach 2026 i 2027 (przy założeniu zgłaszalności do programu na poziomie 5%): 
+• 38,1 mln zł rocznie dla wariantu I 
+• 40,3 mln zł rocznie dla wariantu II 
+W latach 2028-2030 (przy założeniu zgłaszalności do programu na poziomie 10%): 
+• 72,6 mln zł rocznie dla wariantu I 
+• 80,6 mln zł rocznie dla wariantu II 
+Podsumowanie i kluczowe wnioski 
+1. Zasadność stosowania NDTK w badaniach przesiewowych raka płuca 
+• Odnalezione wytyczne praktyki klinicznej oraz przegląd systematyczny potwierdzają zasadność 
+zastosowania niskodawkowej tomografii komputerowej w badaniach przesiewowych w kierunku raka 
+płuca, szczególnie w kontekście wczesnego wykrywania choroby (I i II stadium choroby).  
+• Zastosowanie NDTK w badaniach przesiewowych w kierunku raka płuca wskazuje na skuteczność 
+w redukcji śmiertelności z powodu raka płuca oraz umożliwia identyfikację nowotworów w fazie, w której 
+możliwe jest wdrożenie leczenia radykalnego. 
+• W analizowanych wytycznych praktyki klinicznej, zauważono trend aktualizacji rekomendacji 
+odnoszących się do kryteriów kwalifikacji do badań przesiewowych, obejmujących rozszerzenie 
+przedziału wiekowego kwalifikującego do badania z wcześniejszych 55–74 lat do obecnie 
+rekomendowanych 50–80 lat oraz obniżenia progu paczkolat z ≥30 do ≥20.  
+Zmiany te zostały również uwzględnione w KŚOZ, co wskazuje na dążenie do poszerzenia grupy 
+docelowej programu. Jednakże wiąże się to ze wzrostem kosztów realizacji badań przesiewowych. 
+Program wczesnego wykrywania raka płuca u osób ze zwiększonym, zdefiniowanym ryzykiem zachorowania, 
+za pomocą niskodawkowej tomografii komputerowej  DWSGiZS.420.1.2025.JrG 
+14 z 82 
+ 
+• Eksperci potwierdzają zasadność przyjętych kryteriów włączenia do programu (zaproponowane 
+w KŚOZ), tj. wiek 55–74 lata (lub od 50. r.ż. w przypadku dodatkowych czynnikach ryzyka) oraz 
+co najmniej 20 paczkolat u osób aktywnie palących lub tych, które rzuciły palenie do 15 lat wstecz.  
+• Wyniki analizy ekonomicznej wskazują, że proponowany program badań przesiewowych 
+z wykorzystaniem NDTK może być kosztowo efektywny – przy koszcie uzyskania QALY poniżej progu 
+efektywności kosztowej, szczególnie w dłuższej perspektywie, dzięki ograniczeniu kosztów leczenia 
+zaawansowanych stadiów raka płuca. 
+Jednocześnie, analiza wpływu na budżet, przeprowadzona przez Agencję oraz zawarta w opinii Prezesa 
+NFZ, wskazuje na znaczące koszty wdrożenia świadczenia do systemu ochrony zdrowia. Ostateczny 
+poziom wydatków będzie uzależniony od rzeczywistego odsetka populacji objętej badaniami 
+przesiewowymi.  
+• Programy skriningowe z zastosowaniem NDTK funkcjonują również w innych krajach o porównywalnym 
+i wyższym poziomie produktu krajowego brutto (PKB) do Polski, takich jak: Chorwacja, Czechy, Estonia, 
+Francja, Hiszpania, Niemcy, Wielka Brytania. Założenia organizacyjne, kryteria kwalifikacji oraz ścieżka 
+pacjenta w tych programach są zbieżne z rozwiązaniami przedstawionymi w Karcie Świadczenia Opieki 
+Zdrowotnej (KŚOZ).  
+2. Implementacja programu w systemie ochrony zdrowia 
+• W kontekście planowanej implementacji programu badań przesiewowych w kierunku raka płuca, zasadne 
+jest:  
+o doprecyzowanie ścieżki pacjenta, w szczególności w zakresie postępowania w przypadku 
+wyników niejednoznacznych, które mogą wymagać dodatkowych badań kontrolnych lub 
+konsultacji specjalistycznych; 
+o określenie wymogów jakościowych dotyczących organizacji i przebiegu programu, jak również 
+zasad postępowania medycznego, z uwzględnieniem doświadczeń i wyników aktualnie 
+realizowanego programu w formie pilotażowej. 
+• Zasadnym jest wdrożenie wskaźników monitorujących efektywność programu, umożliwiających ocenę 
+jego wpływu na zdrowie publiczne oraz optymalizację kosztów.  
+• W procesie wdrażania programu warto również zwrócić uwagę na sugestie przedstawione przez Prezesa 
+NFZ, w szczególności dotyczące: ujęcia świadczenia jako programu kompleksowego, który obejmuje nie 
+tylko diagnostykę raka płuca, ale również: poradnictwo antytytoniowe oraz diagnostykę i profilaktykę 
+przewlekłej obturacyjnej choroby płuc (POChP). 
+• Prezes NFZ wskazał również, iż wstępna kwalifikacja pacjentów do programu powinna być prowadzona 
+na poziomie podstawowej opieki zdrowotnej, np. w ramach istniejących programów takich jak „Moje 
+zdrowie” lub „Profilaktyka chorób układu krążenia (CHUK)”, w których już obecnie jest zbierany wywiad 
+dotyczący statusu nikotynowego, co może stanowić punkt wyjścia do identyfikacji osób kwalifikujących 
+się do badań przesiewowych.  
+3. Wykorzystanie rozwiązań AI w diagnostyce w ramach programu skriningowego 
+• W KŚOZ zaproponowano możliwość wykorzystania rozwiązań opartych na sztucznej inteligencji (AI) jako 
+wsparcia dla lekarzy radiologów w procesie opisu badań NDTK. Zastosowanie AI może przyczynić się 
+do: zwiększenia trafności diagnostycznej, poprzez poprawę czułości i swoistości, zmniejszenia 
+obciążenia pracą lekarzy specjalistów, wsparcia w podejmowaniu decyzji diagnostycznych, 
+potencjalnego obniżenia kosztów jednostkowych oraz skrócenia czasu oczekiwania na wynik badania. 
+Choć w niniejszym raporcie nie dokonano oceny efektywności tych rozwiązań, należy podkreślić ich 
+potencjalną wartość dodaną w kontekście organizacyjnym i kosztowym programu. 
+• Wskazać należy, iż obecnie Centrum e-Zdrowia realizuje w ramach Krajowego Planu Odbudowy projekt 
+Platformy Usług Inteligentnych, koncentrujący się na kluczowych obszarach diagnostycznych, takich jak: 
+wykrywanie raka płuca i piersi, diagnostyka udaru niedokrwiennego, analizie złamań oraz identyfikacji 
+patologii w zdjęciach RTG klatki piersiowej.  
+Program wczesnego wykrywania raka płuca u osób ze zwiększonym, zdefiniowanym ryzykiem zachorowania, 
+za pomocą niskodawkowej tomografii komputerowej  DWSGiZS.420.1.2025.JrG 
+15 z 82 
+ 
+Platforma ta ma umożliwić lekarzom radiologom korzystanie z nowoczesnych, certyfikowanych modeli 
+AI, które mogą być również wykorzystane w ramach programu skriningowego raka płuca. Integracja tych 
+rozwiązań z programem mogłaby znacząco zwiększyć jego efektywność i dostępność. Wsparcie dla 
+lekarzy w postaci AI mogłoby być udostępnione za pośrednictwem ww. platformy.  
+4. Skutki finansowe wdrożenia programu 
+• W przypadku zakwalifikowania przedmiotowego świadczenia jako świadczenia gwarantowanego, 
+zasadne będzie przeprowadzenie formalnego procesu wyceny, uwzględniającego rzeczywiste koszty 
+realizacji poszczególnych elementów programu. Takie podejście pozwoli na precyzyjne oszacowanie 
+wpływu programu na budżet systemu ochrony zdrowia oraz zapewni adekwatność finansowania 
+do zakresu i jakości świadczeń.  
+Propozycja organizacji i realizacji programu przesiewowego w systemie ochrony zdrowia 
+Na podstawie zapisów zawartych w Karcie Świadczenia Opieki Zdrowotnej (KŚOZ), aktualnych wytycznych 
+praktyki klinicznej, doświadczeń organizacyjnych z innych krajów oraz opinii eksperckich, opracowano propozycję 
+modelu organizacyjnego i realizacyjnego programu badań przesiewowych w kierunku raka płuca. 
+W przypadku włączenia analizowanego programu wczesnego wykrywania raka płuca z wykorzystaniem 
+niskodawkowej tomografii komputerowej (NDTK) do finansowania ze środków publicznych, zasadne jest 
+uwzględnienie istniejących rozwiązań systemowych. Dotyczy to w szczególności integracji z funkcjonującymi 
+programami profilaktycznymi i podstawowej opieki zdrowotnej, co może zwiększyć efektywność wdrożenia oraz 
+ułatwić identyfikację populacji docelowej. 
+Świadczenie ma charakter cyklicznego, wieloetapowego procesu, powtarzanego w określonych odstępach 
+czasowych. 
+Zakres świadczeń w proponowanej organizacji programu  
+W ramach proponowanej organizacji programu badań przesiewowych w kierunku raka płuca, przewiduje się 
+uwzględnienie następujących świadczeń: 
+1) Wizyta kwalifikacyjna, której zakres obejmuje: 
+• ocenę spełnienia kryteriów włączenia do programu (wiek, liczba paczkolat, czynniki ryzyka), 
+• przekazanie informacji o zasadach udziału w programie, 
+• działania edukacyjne w zakresie poradnictwa antytytoniowego. 
+• informację o możliwym dalszym postępowaniu, w tym skierowanie do poradni antynikotynowej, jeśli jest 
+to zasadne. 
+2) Badanie NDTK z wystandaryzowanym opisem wszystkich zmian – badania są wykonywane 
+z wykorzystaniem standardowego sprzętu  
+3) Wizyta wynikowa – zakres wizyty wynikowej różnicowany jest w zależności od wyniku badania NDTK 
+i obejmuje: 
+• wynik ujemny – wizyta wynikowa odbywa się wyłącznie w przypadku konieczności przekazania zaleceń 
+dotyczących dodatkowych badań konsultacyjnych lub innych działań profilaktycznych, 
+• wynik nieokreślony/wątpliwy – pacjent otrzymuje szczegółową informację na temat charakteru wykrytych 
+zmian w płucach oraz zasad dalszego postępowania, zgodnie z obowiązującymi standardami (np. Lung-
+RADS). W zależności od charakterystyki zmian, wykonywane są kontrolne badanie po 3, 6 lub 12 
+miesiącach: 
+o guzki lite – zalecane powtórne badanie NDTK po 3 miesiącach  
+o guzki nielite – kontrola po 6 miesiącach 
+W razie potrzeby pacjent kierowany jest na dalszą ścieżkę diagnostyczno-leczniczą w ramach procedur 
+finansowanych przez NFZ,  
+• wynik dodatni – pacjent otrzymuje informację o charakterze wykrytych zmian w płucach oraz dalszym 
+postępowaniu, w tym badań inwazyjnych, które może obejmować badania inwazyjne (np. biopsję, 

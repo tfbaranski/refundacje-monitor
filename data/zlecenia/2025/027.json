@@ -1,0 +1,42 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/8911-27-2025-zlc",
+ "pola": {
+  "produkt": "Zasadność przeniesienia substancji czynnej ewerolimus z programu lekowego: B.89. LECZENIE EWEROLIMUSEM CHORYCH NA STWARDNIENIE GUZOWATE Z NIEKWALIFIKUJĄCYMI SIĘ DO LECZENIA OPERACYJNEGO GUZAMI PODWYŚCIÓŁKOWYMI OLBRZYMIOKOMÓRKOWYMI (SEGA) ICD-10 Q85.1 do katalogu leków refundowanych w chemioterapii",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4504.73.2025.4.JW; 17.02.2025",
+  "dotyczy": "Przygotowania materiałów analitycznych, opinii Rady Przejrzystości"
+ },
+ "dokumenty": [
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 71/2025 do zlecenia 27/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/027/ORP/U_122_20250505_o_71_ewerolimus_inna_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "4dad5e6daf09da52654b4765930e01236c72b54669b2d6c6a34b3d7a6f20ef74",
+   "rozmiar": 282665,
+   "tekst": "teksty/aotmit/2025/027/ORP_4dad5e6daf.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/027_ORP_4dad5e6d_U_122_20250505_o_71_ewerolimus_inna_zacz.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/027/RPT/OT.422.0.18.2025%20zmiana%20kategorii%20ewerolimus_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "51c3866438da0ef91ddf0576d3fd9098408ffdd8640b56d53184d771608bbcfe",
+   "rozmiar": 588219,
+   "tekst": "teksty/aotmit/2025/027/RPT_51c3866438.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/027_RPT_51c38664_OT.422.0.18.2025_20zmiana_20kategorii_20ewerolimus_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-03-10 11:59:21",
+ "poprawiono": "2025-05-27 11:15:24",
+ "data_wplyniecia": "2025-02-17",
+ "nr": "27/2025",
+ "lp": 27,
+ "rok": 2025,
+ "produkt_lista": "Zasadność przeniesienia substancji czynnej ewerolimus z programu lekowego: B.89. LECZENIE EWEROLIMUSEM CHORYCH NA STWARDNIENIE GUZOWATE Z NIEKWALIFIKUJĄCYMI SIĘ DO LECZENIA OPERACYJNEGO GUZAMI PODWYŚCIÓŁKOWYMI OLBRZYMIOKOMÓRKOWYMI (SEGA) ICD-10 Q85.1 do katalogu leków refundowanych w chemioterapii",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

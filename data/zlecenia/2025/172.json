@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9262-172-2025-zlc",
+ "pola": {
+  "produkt": "Inovelon, Rufinamidum",
+  "wskazanie": "padaczka lekooporna, zespół Lennoxa-Gastauta",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.1837.2025.2.KSz; 15.09.2025",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/172/RPT/Inovelon_Raport_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "14c72cd806ae1a148e58caa8e41532898ef95148e10cc23ab044f17dba02cad5",
+   "rozmiar": 561405,
+   "tekst": "teksty/aotmit/2025/172/RPT_14c72cd806.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/172_RPT_14c72cd8_Inovelon_Raport_BIP.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 155/2025 do zlecenia: 172/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/172/SRP/20251027%20uchwała%20352%20stanowisko%20155%20Inovelon%20artykuł%2039_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "5f3206b3b056adbda0b45c7605afef04acfffee6484dbc8f03ee0f0a00a6f35a",
+   "rozmiar": 311079,
+   "tekst": "teksty/aotmit/2025/172/SRP_5f3206b3b0.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/172_SRP_5f3206b3_20251027_20uchwaa_20352_20stanowisko_20155_20Inovelon_20artyku_2039_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 163/2025 do zlecenia 172/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/172/REK/BIP%20RP%20nr%20163%202025%20Inovelon.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "0d2f39cf80ab3b707a142c22f45a39afef22e62bfdb3cd379401854c0dfd15ac",
+   "rozmiar": 369815,
+   "tekst": "teksty/aotmit/2025/172/REK_0d2f39cf80.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/172_REK_0d2f39cf_BIP_20RP_20nr_20163_202025_20Inovelon.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-09-18 17:43:25",
+ "poprawiono": "2025-11-03 15:54:38",
+ "data_wplyniecia": "2025-09-15",
+ "nr": "172/2025",
+ "lp": 172,
+ "rok": 2025,
+ "produkt_lista": "Inovelon, Rufinamidum",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

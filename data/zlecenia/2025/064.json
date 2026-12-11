@@ -1,0 +1,38 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9000-64-2025-zlc",
+ "pola": {
+  "produkt": "Zasadność wprowadzenia zmian w ramach programu lekowego. B.113. LECZENIE PACJENTÓW Z CHOROBAMI NEREK (ICD-10 N.18)",
+  "podstawa": "art. 16 a ust. 5 ust. ref.",
+  "znak": "PLR2.4504.898.2024.PT; 11.03.2025",
+  "dotyczy": "Przygotowania opinii Prezesa Agencji"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/064/RPT/OT.422.0.34.2025%20zmiany%20PL%20B.113%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+  },
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 77/2025 do zlecenia 64/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/064/ORP/U_133_20250512_o_77_zmiany%20w%20PL%20B.113._inna.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "6e27defc89c7d2b9195b865dec5b64f196c6e7e69944f551e644bbc15114b3e2",
+   "rozmiar": 299737,
+   "tekst": "teksty/aotmit/2025/064/ORP_6e27defc89.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/064_ORP_6e27defc_U_133_20250512_o_77_zmiany_20w_20PL_20B.113._inna.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-05-07 11:28:01",
+ "poprawiono": "2025-05-22 13:43:47",
+ "data_wplyniecia": "2025-03-11",
+ "nr": "64/2025",
+ "lp": 64,
+ "rok": 2025,
+ "produkt_lista": "Zasadność wprowadzenia zmian w ramach programu lekowego. B.113. LECZENIE PACJENTÓW Z CHOROBAMI NEREK (ICD-10 N.18)",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

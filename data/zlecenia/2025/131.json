@@ -1,0 +1,32 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9177-131-2025-zlc",
+ "pola": {
+  "produkt": "Zastosowanie rytuksymabu we wskazaniu pozarejestracyjnym w ramach programulekowego B.150 leczenie chorych z toczniem rumieniowatym układowym (TRU, SLE) (ICD-10: M32)",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4506.9.2025.RB; 30.05.2025",
+  "dotyczy": "Przygotowania materiałów analitycznych"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/131/RPT/OT.422.1.8.2025_RTX_off_B.150_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "92d7d4dafb399eff5710547a332d5f8c8d8a252330b9c02f5b78c461483ded91",
+   "rozmiar": 1720180,
+   "tekst": "teksty/aotmit/2025/131/RPT_92d7d4dafb.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/131_RPT_92d7d4da_OT.422.1.8.2025_RTX_off_B.150_BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-08-06 13:36:06",
+ "poprawiono": "2025-09-22 09:07:39",
+ "data_wplyniecia": "2025-05-30",
+ "nr": "131/2025",
+ "lp": 131,
+ "rok": 2025,
+ "produkt_lista": "Zastosowanie rytuksymabu we wskazaniu pozarejestracyjnym w ramach programulekowego B.150 leczenie chorych z toczniem rumieniowatym układowym (TRU, SLE) (ICD-10: M32)",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

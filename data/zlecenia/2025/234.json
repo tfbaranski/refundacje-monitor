@@ -1,0 +1,111 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9450-234-2025-zlc",
+ "pola": {
+  "produkt": "Spevigo, Spesolimabum, Koncentrat do sporządzania roztworu do infuzji, 450 mg, 2 fiolki, GTIN: 05909991498924",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1169.2025.14.RBO; None",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "30.01.2026r. DOWM.423.1.1.2025 Małgorzata Domżał-Bocheńska LEO Pharma Sp. z o.o. Uwaga dotyczy zasadności wyliczenia kosztu technologii wynikającego z art. 13.3. W uwadze przedstawiono opinię, że mimo formalnego spełnienia warunków art. 13.3 ustawy o refundacji, wobec braku dowodów klinicznych dla technologii opcjonalnych oraz faktu, że spesolimab jest pierwszym lekiem zarejestrowanym we wnioskowanym wskazaniu, a także mając na uwadze ułomność art.13.3 w stosunku do leków stosowanych w chorobach rzadkich należy odstąpić od wyliczenia kosztu stosowania refundowanej technologii o najkorzystniejszym współczynniku uzyskiwanych efektów zdrowotnych do kosztów ich uzyskania. Analitycy podtrzymują swoje stanowisko wyrażone w AWA. Uwaga nie wpływa na wnioskowanie z analizy. Uwaga dotyczy wskazania źródła cytowanego fragmentu z analizy. W uwadze zwrócono się z prośbą o wskazanie źródła do cytowanego fragmentu: „W warunkach polskich lekiem pierwszego rzutu jest acytretyna, w przypadku przeciwwskazań lub działań niepożądanych acytertyny, stosowana jest cyklosporyna lub metotreksat. W kolejnych liniach leczenia (II/III) stosuje się infiksymab/adalimumab.” Cytowany fragment został napisany na podstawie opinii ekspertów ankietowanych przez Agencję. Uwaga nie wpływa na wnioskowanie z analizy. Rozpatrzono"
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 234/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/234/AW/234_Spevigo_DOWM.423.1.1.2025_APD_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "e993ba2d7c615232ec8de760aca913c59fcc96e4e6f1cbf61b30ffe98eef81c6",
+   "rozmiar": 1958301,
+   "tekst": "teksty/aotmit/2025/234/AW_e993ba2d7c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/234_AW_e993ba2d_234_Spevigo_DOWM.423.1.1.2025_APD_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 234/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/234/AW/234_Spevigo_DOWM.423.1.1.2025_AKL_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "40c3485f0d2cf8ee206de3ddb6e2cffad531c88ba5f7a0d037d9ea420ead3956",
+   "rozmiar": 1947439,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/234_AW_40c3485f_234_Spevigo_DOWM.423.1.1.2025_AKL_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 234/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/234/AW/234_Spevigo_DOWM.423.1.1.2025_AE_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "c972189d38fb350ec0cc98a6b1c753620767e8c5ec5c76cd6baa5209b00ed28d",
+   "rozmiar": 1641506,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/234_AW_c972189d_234_Spevigo_DOWM.423.1.1.2025_AE_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 234/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/234/AW/234_Spevigo_DOWM.423.1.1.2025_BIA_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "5b50a6550b733f38c3968bdaaa457a9afd9c0f0045cb13cf3de20684c2dba4b0",
+   "rozmiar": 983738,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/234_AW_5b50a655_234_Spevigo_DOWM.423.1.1.2025_BIA_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 234/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/234/AW/234_Spevigo_DOWM.423.1.1.2025_odp_wym_min_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "998f2499befd02f6de07f285351c65a8e1a60cacdb879a104f7cc57347f01748",
+   "rozmiar": 277618,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/234_AW_998f2499_234_Spevigo_DOWM.423.1.1.2025_odp_wym_min_REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 234/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/234/AWA/234_Spevigo_DOWM.423.1.1.2025_AWA_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "030aec93a33d2b599e0dcfa5c166d72c43544b21555c0b336643dca412d370e3",
+   "rozmiar": 1697688,
+   "tekst": "teksty/aotmit/2025/234/AWA_030aec93a3.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/234_AWA_030aec93_234_Spevigo_DOWM.423.1.1.2025_AWA_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 234/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/234/UW/234%20formularz%20uwag%20DOWM.423.1.1.2025%20Spevigo%20leczenie.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "b7f01e752156733961ac9d8e6684362ff9083fad584102046453fd1089e51102",
+   "rozmiar": 46710,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/234_UW_b7f01e75_234_20formularz_20uwag_20DOWM.423.1.1.2025_20Spevigo_20leczenie.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 14/2026 do zlecenia 234/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/234/SRP/260203.029.14%20Spevigo%20koncentrat%20-%20leczenie%20artykuł%2035_zacz_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "9dfb444fe793cc14ccc8d54af01effd48f698c00357b61f870a686a7d2015154",
+   "rozmiar": 473930,
+   "tekst": "teksty/aotmit/2025/234/SRP_9dfb444fe7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/234_SRP_9dfb444f_260203.029.14_20Spevigo_20koncentrat_20-_20leczenie_20artyku_2035_zacz_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 18/2026 do zlecenia MZ nr 234/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/234/REK/234_REK_20260206_Rekomendacja_18_2026_Spevigo_leczenie_Biuletyn_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "849b15fad6cda2c4f0c66389b1eecb232daa6a16503ef7b09ff32425203db9b4",
+   "rozmiar": 537386,
+   "tekst": "teksty/aotmit/2025/234/REK_849b15fad6.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/234_REK_849b15fa_234_REK_20260206_Rekomendacja_18_2026_Spevigo_leczenie_Biuletyn_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Małgorzata Domżał-Bocheńska LEO Pharma Sp. z o.o."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Spevigo (spesolimabum) w ramach programu lekowego „Leczenie chorych z łuszczycą (ICD-10: L40.0, L40.1)” we wskazaniu: leczenie zaostrzeń uogólnionej łuszczycy krostkowej (GPP).",
+ "awa_nr": "DOWM.423.1.1.2025",
+ "utworzono": "2026-01-21 16:04:55",
+ "poprawiono": "2026-02-09 18:17:35",
+ "data_wplyniecia": null,
+ "nr": "234/2025",
+ "lp": 234,
+ "rok": 2025,
+ "produkt_lista": "Spevigo, Spesolimabum, Koncentrat do sporządzania roztworu do infuzji, 450 mg, 2 fiolki, GTIN: 05909991498924",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

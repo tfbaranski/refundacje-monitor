@@ -1,0 +1,112 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/8943-43-2025-zlc",
+ "pola": {
+  "produkt": "Tagrisso, Osimertinibum, tabl. powl., 80 mg, 30 szt., GTIN: 05000456012065, Tagrisso, Osimertinibum, tabl. powl., 40 mg, 30 szt., GTIN: 05000456012058",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.4445.2024.21.MKO; PLR.4500.4446.2024.23.MKO; 21.03.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji.",
+  "termin_uwag": "12.06.2025r. Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym. OT.423.1.24.2025 Sławomir Rynkiewicz Uwaga nr 1 W uwadze wskazano, że chorzy na NDRP z mutacją EGFR nie odnoszą korzyści z konsolidującego leczenia durwalumabem, a skuteczniejszą i uzasadnioną opcją, popartą badaniem LAURA, jest stosowanie ozymertynibu. Podkreślono, że refundacja tej terapii dotyczyłaby niewielkiej, ale istotnej klinicznie grupy chorych i odpowiadała aktualnym standardom międzynarodowym. Uwaga nie wpływa na wnioskowanie. Aleksandra Wilk Uwaga nr 1 Sekcja Raka Płuca w Fundacji „To się leczy” wskazuje, że pacjenci z niedrobnokomórkowym rakiem płuca w III stadium z mutacją EGFR, narażeni na agresywny przebieg choroby i przerzuty do OUN, nadal nie mają dostępu do skutecznej terapii celowanej. Podkreślono, że ozymertynib, stosowany jako leczenie konsolidujące, może istotnie wydłużyć czas wolny od progresji i poprawić rokowania, dając chorym realną szansę na powrót do normalnego życia. Uwaga nie wpływa na wnioskowanie. Krzysztof Kornas Uwaga nr 1 W uwadze odniesiono się do obliczeń własnych przeprowadzonych przez Agencję. Należy zauważyć, że oszacowania nieuwzględniające kolejnych linii leczenia zostały przeprowadzone w ramach analizy wrażliwości, której celem – zgodnie z jej definicją – jest ocena wpływu zmienności poszczególnych założeń modelu na końcowe wyniki analizy Uwaga nie wpływa na wnioskowanie."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 43/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/043/AW/043_AW_Tagrisso_OT.423.1.24.2025_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "2f50e19407d8c1afad3b49196a7edf915c6be0cb3003df0382a73d7b3a0e051b",
+   "rozmiar": 21934900,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/043_AW_2f50e194_043_AW_Tagrisso_OT.423.1.24.2025_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 43/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/043/AW/043_AW_Tagrisso_OT.423.1.24.2025_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "447cb9aea2cc5c0e0d8e1812f4ecdd2cb515620c4c6dd321d6d497267e7d3800",
+   "rozmiar": 24405635,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/043_AW_447cb9ae_043_AW_Tagrisso_OT.423.1.24.2025_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 43/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/043/AW/043_AW_Tagrisso_OT.423.1.24.2025_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "e56b5f97b5e09ecc2d825c74d1b52d1188477a72d04733c258dc72ca2ce6a15a",
+   "rozmiar": 12583140,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/043_AW_e56b5f97_043_AW_Tagrisso_OT.423.1.24.2025_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 43/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/043/AW/043_AW_Tagrisso_OT.423.1.24.2025_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "1fa8943f4b19bc02aa0062272db004202c6301d01784053e9487f2651a9833c1",
+   "rozmiar": 11341414,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/043_AW_1fa8943f_043_AW_Tagrisso_OT.423.1.24.2025_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 43/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/043/AW/043_AW_Tagrisso_OT.423.1.24.2025_odp%20wym%20min.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "16543dfae770aed8acca486791e4eb9d33c52238490b7fc8f993faae6d9a0665",
+   "rozmiar": 589314,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/043_AW_16543dfa_043_AW_Tagrisso_OT.423.1.24.2025_odp_20wym_20min.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 43/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/043/AWA/043_OT.423.1.24.2025_Tagrisso_AWA_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "094254f027fc4f375cebaa342835835f65d9d565427554fb2c9c0eb66671a578",
+   "rozmiar": 1162999,
+   "tekst": "teksty/aotmit/2025/043/AWA_094254f027.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/043_AWA_094254f0_043_OT.423.1.24.2025_Tagrisso_AWA_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 43/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/043/UW/43_UW_FORM_OT.423.1.24.2025_Tagrisso.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "71b74c007a108a1b295e5b637439f740290aee1b053ece596bb11229ade72723",
+   "rozmiar": 61606,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/043_UW_71b74c00_43_UW_FORM_OT.423.1.24.2025_Tagrisso.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 73/2025 do zlecenia 43/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/043/SRP/U_179_20250616_s_73_Tagrisso_w%20ref_zacz_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "e48edf9fff51a5d56ac067264ab89406f7d48966706de099e4b1208c8e19cba7",
+   "rozmiar": 367839,
+   "tekst": "teksty/aotmit/2025/043/SRP_e48edf9fff.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/043_SRP_e48edf9f_U_179_20250616_s_73_Tagrisso_w_20ref_zacz_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 81/2025 do zlecenia 43/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/043/REK/BP%20RP%20nr%2081_2025%20Tagrisso%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "6766944415723ebedc89ebee5ceb32d2a4e903d3b9a313a6c7a3d326b7c62f3a",
+   "rozmiar": 338456,
+   "tekst": "teksty/aotmit/2025/043/REK_6766944415.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/043_REK_67669444_BP_20RP_20nr_2081_2025_20Tagrisso_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Sławomir Rynkiewicz",
+  "Aleksandra Wilk",
+  "Krzysztof Kornas"
+ ],
+ "awa_tytul": "• Tagrisso, osimertinibum, tabl. powl., 80 mg, 30 szt., GTIN: 05000456012065 • Tagrisso, osimertinibum, tabl. powl., 40 mg, 30 szt., GTIN: 05000456012058 w ramach programu lekowego „B.6. „Leczenie chorych na raka płuca (ICD-10: C34) oraz międzybłoniaka opłucnej (ICD-10: C45)”",
+ "awa_nr": "OT.423.1.24.2025",
+ "utworzono": "2025-03-28 10:45:10",
+ "poprawiono": "2025-06-26 11:20:42",
+ "data_wplyniecia": "2025-03-21",
+ "nr": "43/2025",
+ "lp": 43,
+ "rok": 2025,
+ "produkt_lista": "Tagrisso, Osimertinibum, tabl. powl., 80 mg, 30 szt., GTIN: 05000456012065, Tagrisso, Osimertinibum, tabl. powl., 40 mg, 30 szt., GTIN: 05000456012058",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

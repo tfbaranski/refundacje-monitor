@@ -1,0 +1,212 @@
+ANALIZA PROBLEMU DECYZYJNEGO 
+Welireg® (Belzutyfan) w leczeniu 
+dorosłych pacjentów z chorobą 
+von Hippel-Lindau 
+WERSJA 1.1  
+KRAKÓW, 06.11.2025 
+  
+  
+  
+  
+  
+Welireg® (Belzutyfan) w leczeniu dorosłych pacjentów z chorobą von Hippel-Lindau 
+ HTA Consulting 2025 (www.hta.pl) Strona 2 
+HTA Consulting  
+ul. Starowiślna 17/3, 31-038 Kraków 
+tel.: +48 (0) 12 421-88-32 
+hta.pl 
+ 
+Projekt zakończono:  30.07.2025 (v1.0) 
+W dniu 06.11.2025 roku analiza została uzupełniona zgodnie z pismem nr DAS.423.1.10.2025.9.TG 
+dotyczącym minimalnych wymagań, jakie muszą spełniać analizy HTA dołączone do wniosku 
+refundacyjnego (v1.1).  
+ 
+Kierownik projektu:   
+Autorzy: 
+  Koordynowanie i nadzorowanie prac, opracowanie treści analizy, 
+definiowanie problemu zdrowotnego 
+  Problem zdrowotny, epidemiologia, wytyczne praktyki klinicznej, 
+aktualna praktyka kliniczna, rekomendacje finansowe, charakterystyka 
+interwencji 
+ 
+ 
+ 
+Zgodnie z procedurami firmy HTA Consulting analizę poddano wewnętrznej kontroli jakości 
+w następujących obszarach: 
+ 
+Kontrola merytoryczna:     
+ 
+ 
+Powielanie tego dokumentu w całości, w częściach, jak również wykorzystywanie całości tekstu lub 
+jego fragmentów wymaga zgody właściciela praw majątkowych oraz podania źródła. 
+ 
+ 
+ 
+ 
+ 
+Analiza została sfinansowana i przeprowadzona na zlecenie: 
+ 
+ 
+MSD Polska Sp. z o.o. 
+Ul. Chłodna 51 
+00-867 Warszawa 
+Welireg® (Belzutyfan) w leczeniu dorosłych pacjentów z chorobą von Hippel-Lindau 
+ HTA Consulting 2025 (www.hta.pl) Strona 3 
+Spis treści 
+Indeks skrótów ......................................................................................................................................................... 4 
+1. Wstęp .............................................................................................................................................................. 7 
+1.1. Cel analizy problemu decyzyjnego ....................................................................................................... 7 
+2. Problem zdrowotny ......................................................................................................................................... 8 
+2.1. Definicje ................................................................................................................................................ 8 
+2.2. Etiologia i patogeneza .......................................................................................................................... 9 
+2.3. Obraz kliniczny, przebieg naturalny .................................................................................................... 11 
+2.4. Diagnostyka i monitorowanie .............................................................................................................. 15 
+2.5. Epidemiologia ..................................................................................................................................... 18 
+2.6. Postępowanie terapeutyczne.............................................................................................................. 20 
+2.6.1. Ogólne zasady postępowania terapeutycznego ............................................................................ 20 
+2.6.2. Terapie systemowe zarejestrowane w leczeniu VHL ..................................................................... 21 
+2.6.3. Aktywny nadzór pacjentów z VHL .................................................................................................. 22 
+2.6.4. Opcje leczenia wybranych manifestacji VHL ................................................................................. 23 
+3. Wytyczne praktyki klinicznej ......................................................................................................................... 28 
+4. Finansowanie poszczególnych opcji terapeutycznych .................................................................................. 35 
+4.1.1. Terapie systemowe zarejestrowane w leczeniu VHL ..................................................................... 35 
+4.1.2. Leczenie miejscowe guzów związanych z VHL ............................................................................. 35 
+4.1.3. Leczenie systemowe guzów związanych z VHL ............................................................................ 36 
+5. Rekomendacje finansowe ............................................................................................................................. 39 
+6. Aktualna praktyka kliniczna ........................................................................................................................... 42 
+7. Definiowanie problemu decyzyjnego............................................................................................................. 45 
+7.1. PICO ................................................................................................................................................... 45 
+7.2. Uzasadnienie wyboru komparatora .................................................................................................... 46 
+8. Charakterystyka interwencji i komparatorów ................................................................................................. 48 
+8.1. Interwencja – belzutyfan (Welireg®) ................................................................................................... 48 
+8.2. Komparator – aktywny nadzór ............................................................................................................ 54 
+Bibliografia ............................................................................................................................................................. 61 
+Spis elementów ..................................................................................................................................................... 66 
+ 
+ 
+Welireg® (Belzutyfan) w leczeniu dorosłych pacjentów z chorobą von Hippel-Lindau 
+ HTA Consulting 2025 (www.hta.pl) Strona 4 
+Indeks skrótów 
+ACS Amerykańskie Towarzystwo Walki z Rakiem American Cancer Society 
+AE Zdarzenia niepożądane Adverse events 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+CDA Kanadyjska Agencja HTA Canada’s Drug Agency 
+CR Całkowita odpowiedź Complete response 
+DOR Czas trwania odpowiedzi Duration of response 
+EAU Europejskie Stowarzyszenie Urologiczne European Association of Urology 
+ECOG Skala sprawności według Eastern Cooperative Oncology Group 
+EMA Europejska Agencja Leków  European Medicines Agency 
+ESMO Europejskie Towarzystwo Onkologii Medycznej European Society for Medical Oncology 
+EQ-5D Kwestionariusz badania jakości życia The 5-level EQ-5D version 
+FDA Amerykańska Agencja Żywności i Leków U.S. Food and Drug Administration 
+HAS Francuska Agencja HTA Haute Autorité de Santé 
+HIF Czynnik indukujący hipoksję Hypoxia-inducible factor 
+ICD-10/11 Międzynarodowa Klasyfikacja Chorób, wersja 10/11 
+IFN Interferon Interferon 
+IQWIG Niemiecka Agencja HTA Institute for Quality and Efficiency in Health Care 
+JGP Jednorodne Grupy Pacjentów 
+MRI Rezonans magnetyczny Magnetic resonance imaging 
+NCCN Krajowa Kompleksowa Sieć Onkologiczna (USA) National Comprehensive Cancer Network 
+NICE Brytyjska agencja HTA National Institute for Health and Care Excellence 
+nRCT Badania kliniczne nierandomizowane Non-randomized clinical trials 
+Welireg® (Belzutyfan) w leczeniu dorosłych pacjentów z chorobą von Hippel-Lindau 
+ HTA Consulting 2025 (www.hta.pl) Strona 5 
+OS Przeżycie całkowite Overall survival 
+ORR Odsetek odpowiedzi obiektywnej Objective response rate 
+OUN Ośrodkowy układ nerwowy 
+PD Progresja choroby Progressive disease 
+PBAC Australijska Agencja HTA Pharmaceutical Benefits Advisory Committee 
+PFS Czas przeżycia wolny od progresji Progression-free survival 
+pNET Nowotwory neuroendokrynne trzustki Pancreatic neuroendocrine tumor 
+PR Częściowa odpowiedź Partial response 
+RCC Rak nerkowokomórkowy Renal Cell Carcinoma 
+RCT Badania kliniczne randomizowane Randomized clinical trials 
+RECIST Kryteria oceny odpowiedzi w przypadku nowotworów litych 
+RFA Ablacja prądem o częstotliwości radiowej Radiofrequency ablation 
+RWD Dowody z rzeczywistej praktyki klinicznej Real-world data 
+SAE Poważne zdarzenia niepożądane Serious adverse events 
+SD Stabilna choroba Stable disease 
+SMC Szkocka agencja HTA Scottish Medicine Consortium 
+SRS Radioterapia stereotaktyczna 
+SSTR Receptor somatostatynowy Somatostatin receptor 
+TK Tomografia komputerowa Computed tomography 
+TTR Czas do uzyskania odpowiedzi Time to response 
+TTS Czas do leczenia chirurgicznego Time to surgery 
+USG Ultrasonografia Medical ultrasonography 
+VEGF Czynnik wzrostu śródbłonka naczyniowego Vascular endothelial growth factor 
+VHL Von Hippel Lindau 
+Welireg® (Belzutyfan) w leczeniu dorosłych pacjentów z chorobą von Hippel-Lindau 
+ HTA Consulting 2025 (www.hta.pl) Strona 6 
+VHLA Stowarzyszenie Choroby von Hippel–Lindau VHL Alliance 
+VHLSGS Międzynarodowe Konsorcjum ds. Monitorowania Choroby von Hippel–Lindau International VHL Surveillance Guidelines Consortium 
+WHO Międzynarodowa Organizacja Zdrowia World Health Organization 
+ 
+Welireg® (Belzutyfan) w leczeniu dorosłych pacjentów z chorobą von Hippel-Lindau 
+ HTA Consulting 2025 (www.hta.pl) Strona 7 
+1. Wstęp 
+1.1. C el analizy problemu decyzyjnego 
+Celem analizy problemu decyzyjnego (ang. scoping) jest zaplanowanie analiz przeprowadzanych 
+w ramach oceny technologii medycznych, które będą częścią wniosku o finansowanie ze środków 
+publicznych w Polsce produktu leczniczego Welireg® (belzutyfan) u dorosłych pacjentów z chorobą von 
+Hippel-Lindau (VHL), którzy wymagają leczenia z powodu związanego z tą chorobą, miejscowego raka 
+nerkowokomórkowego (RCC, ang. renal cel carcinoma), naczyniaków krwionośnych zarodkowych 
+ośrodkowego układu nerwowego (OUN) lub nowotworów neuroendokrynnych trzustki (pNET, ang. 
+pancreatic neuroendocrine tumor), u których zabiegi miejscowe są nieodpowiednie. 
+Welireg® (Belzutyfan) w leczeniu dorosłych pacjentów z chorobą von Hippel-Lindau 
+ HTA Consulting 2025 (www.hta.pl) Strona 8 
+2. Problem zdrowotny 
+2.1. D efinicje 
+Choroba von Hippel-Lindau (VHL) to rzadki, dziedziczny zespół predyspozycji do nowotworów 
+o autosomalnym dominującym typie dziedziczenia. Schorzenie to jest wynikiem mutacji w genie VHL, 
+który pełni istotną rolę w regulacji procesów angiogenezy, proliferacji komórkowej oraz degradacji białek 
+w warunkach tlenowych. Zaburzenie tych procesów prowadzi do niekontrolowanego wzrostu komórek 
+i rozwoju guzów – zazwyczaj łagodnych, o powolnym, ale stałym wzroście, rzadziej złośliwych – 
+zlokalizowanych w różnych narządach.  
+U pacjentów z VHL guzy mogą pojawiać się w różnym wieku i z różną częstością, co sprawia, 
+że przebieg kliniczny choroby jest bardzo zróżnicowany. Objawy, powikłania i rokowanie zależą głównie 
+od rodzaju oraz umiejscowienia zmian nowotworowych, a także od ich potencjału do transformacji 
+złośliwej [1, 2].  
+Do najczęściej rozwijających się nowotworów w przebiegu VHL należą: 
+ Zmiany w obrębie nerek – u pacjentów z VHL często występują liczne ogniska, zarówno 
+torbielowate, jak i lite. Część z nich może przekształcić się w nowotwory złośliwe, w tym raka 
+nerkowokomórkowego (RCC). Guzy te zazwyczaj rozwijają się powoli, mają obustronny 
+i wieloogniskowy charakter oraz wymagają regularnego monitorowania. W przypadku progresji 
+mogą prowadzić do utraty funkcji nerek lub przerzutów. 
+ Zmiany w obrębie trzustki – obserwowane u 30–70% pacjentów, zwykle w postaci łagodnych 
+torbieli, w tym torbieli surowiczych. U części chorych (5–18%) rozwija się nowotwór 
+neuroendokrynny trzustki (pNET), który zazwyczaj jest dobrze zróżnicowany, ale wymaga 
+monitorowania ze względu na potencjalne ryzyko zezłośliwienia. Niekontrolowany rozwój zmian 
+może prowadzić do zaburzeń metabolicznych lub lokalnych powikłań w jamie brzusznej.  
+ Naczyniaki zarodkowe (inaczej hemangioblastomy) OUN – łagodne, dobrze odgraniczone guzy 
+pochodzenia zarodkowego, bogate w naczynia włosowate. Stanowią najczęstszy typ nowotworu 
+u pacjentów z VHL i występują u około 60–80% chorych. Zmiany te mogą prowadzić do powikłań 
+neurologicznych w zależności od ich lokalizacji i wielkości. 
+Szczególnym rodzajem naczyniaków zarodkowych są naczyniaki zarodkowe siatkówki. Często 
+pojawiają się już w wieku dziecięcym, a ich wczesne wykrycie ma istotne znaczenie diagnostyczne 
+i prognostyczne. Nieleczone mogą prowadzić do poważnych powikłań okulistycznych, takich jak 
+odwarstwienie siatkówki czy utrata widzenia [1–3]. 
+
+Welireg® (Belzutyfan) w leczeniu dorosłych pacjentów z chorobą von Hippel-Lindau 
+ HTA Consulting 2025 (www.hta.pl) Strona 10 
+nasileniem proliferacji komórkowej i angiogenezy (czyli tworzenia nowych naczyń krwionośnych). 
+W efekcie dochodzi do nieprawidłowego nowotworzenia, charakterystycznego dla przebiegu choroby 
+VHL [7, 8].  
+Patogeneza choroby VHL opiera się na tzw. modelu „dwóch uderzeń” Knudsona, który wyjaśnia 
+mechanizm powstawania nowotworów dziedzicznych. W pierwszym etapie dochodzi do mutacji jednej 
+kopii genu VHL. Zmiana ta najczęściej jest dziedziczona od jednego z rodziców (około 80% przypadków; 
+tzw. mutacja germinalna), natomiast w pozostałych ok. 20% pojawia się spontanicznie – na wczesnym 
+etapie rozwoju zarodkowego (tzw. mutacja de novo) (Rysunek 1).  
+Ponieważ mutacja obecna jest już od etapu zarodkowego, występuje we wszystkich komórkach 
+organizmu. W dowolnym narządzie może więc dojść do kolejnej, wtórnej mutacji drugiej kopii genu. To 
+tzw. „drugie uderzenie” prowadzi do całkowitej utraty funkcji białka VHL, które odgrywa istotną rolę 
+w regulacji wzrostu i podziału komórek. Utrata tej kontroli sprzyja nadmiernej aktywacji procesów 
+prowadzących do rozwoju nowotworów. 
+W rezultacie u pacjentów z chorobą VHL dochodzi do powstawania licznych, często mnogich guzów 
+zlokalizowanych w różnych narządach. Obraz kliniczny schorzenia jest zróżnicowany i zależy zarówno 
+od lokalizacji zmian nowotworowych, jak i od rodzaju mutacji, która warunkuje stopień upośledzenia 
+funkcji białka VHL [8, 9]. 
+Rysunek 1.  
+Patogeneza VHL – „schemat dwóch uderzeń” w przypadku mutacji germinalnej (A) lub de novo (B) [9] 
+ 
+
+

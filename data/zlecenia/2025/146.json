@@ -1,0 +1,110 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9208-146-2025-zlc",
+ "pola": {
+  "produkt": "Legrex, Ticagrelorum, Tabletki powlekane, 60 mg, 56 tabl., GTIN: 05900411012164",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1832.2025.2.DŻY; 07.08.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "24.10.2025 r.r. BIP – 146/2025, analiza DAS.423.3.2.2025 Justyna Rogowska Uwaga 1. Komentarz do uwag dot. kryteriów włączenia do przeglądu systematycznego wnioskodawcy. Uwaga nie wpływa na zmianę wnioskowania z AWA. Uwaga 2. Komentarz dotyczy przedstawionych w AWA wyników analizy przeprowadzonej przez AOTMiT. Ograniczenia dotyczące struktury modelu oraz oszacowań wnioskodawcy przedstawiono w odpowiednich rozdziałach analizy weryfikacyjnej. Agencja podtrzymuje stanowisko, iż przedstawiona struktura oraz parametryzacja modelu nie odpowiada przebiegowi klinicznemu choroby, w szczególności podejście analityczne jest niespójne z wnioskiem dla prezentacji leku Legrex 90 mg (por. BIP 105/2025). W celu ograniczenia niepewności skrócono horyzont analizy do okresu obserwacji w badaniu. Przedstawione w komentarzu analizy NICE 2016, CADTH 2016 i Magnuson 2017 charakteryzują się odmienną, istotnie bardziej skomplikowaną strukturą modelu, co nie pozwala na obiektywne porównanie wyników modelowanych we wskazanych publikacjach z przedstawioną analizą ekonomiczną. Uwaga nie wpływa na zmianę wnioskowania z AWA. Uwaga 3. Komentarz dotyczy prognozy udziałów leku Legrex po podjęciu pozytywnej decyzji refundacyjnej. Uwaga nie wpływa na zmianę wnioskowania z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 146/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/146/AW/146_AW_DAS.423.3.2.2025_Legrex_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "160ac9edc703d46ae547fe527db7216f0e66c828a3c5aeb423b7531b0fafb9fa",
+   "rozmiar": 18319901,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/146_AW_160ac9ed_146_AW_DAS.423.3.2.2025_Legrex_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 146/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/146/AW/146_AW_DAS.423.3.2.2025_Legrex_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "801006676727d70044203426664fd7520e167e060ddcd14e7337e2c2425b02d2",
+   "rozmiar": 15880437,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/146_AW_80100667_146_AW_DAS.423.3.2.2025_Legrex_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 146/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/146/AW/146_AW_DAS.423.3.2.2025_Legrex_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "d4932d0ebc6a311677ea31ac27b724c7d90064ca3a5baf9cfe6918033b3ddd78",
+   "rozmiar": 8038334,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/146_AW_d4932d0e_146_AW_DAS.423.3.2.2025_Legrex_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 146/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/146/AW/146_AW_DAS.423.3.2.2025_Legrex_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "5e598c0d122d2cd70ed44ab5f2030f06f53ccd2a69d32f7c0a3978c63a1cb6fd",
+   "rozmiar": 6876810,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/146_AW_5e598c0d_146_AW_DAS.423.3.2.2025_Legrex_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 146/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/146/AW/146_AW_DAS.423.3.2.2025_Legrex_ODP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "9bd1af676af06212579ada03ab021e70c3374549144fcc243c3a5086b122c9d4",
+   "rozmiar": 4106746,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/146_AW_9bd1af67_146_AW_DAS.423.3.2.2025_Legrex_ODP.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 146/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/146/AWA/146_AWA_DAS.423.3.2.2025_Legrex_60_MI_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "170a81571fc7718a22dfa7fea98cb88092ffedefc5e8524f44de8590b62587e3",
+   "rozmiar": 1502119,
+   "tekst": "teksty/aotmit/2025/146/AWA_170a81571f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/146_AWA_170a8157_146_AWA_DAS.423.3.2.2025_Legrex_60_MI_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 146/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/146/UW/146_UW_FORM_DAS.423.3.2.2025_Legrex_60.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "093ed942052842fad9084b3c84338e8db1d5a4227199fbb11c03bff888c565a2",
+   "rozmiar": 37165,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/146_UW_093ed942_146_UW_FORM_DAS.423.3.2.2025_Legrex_60.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 151/2025 do zlecenia: 146/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/146/SRP/20251027%20uchwała%20348%20stanowisko%20151%20Legrex%20zawał%20artykuł%2035_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "b00e5676f4bf7bd4c99306ae932194adac23d7d52b3c3073faa6cfe4938b1271",
+   "rozmiar": 302832,
+   "tekst": "teksty/aotmit/2025/146/SRP_b00e5676f4.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/146_SRP_b00e5676_20251027_20uchwaa_20348_20stanowisko_20151_20Legrex_20zawa_20artyku_2035_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 158/2025 do zlecenia 146/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/146/REK/BIP%20RP%20nr%20158_2025%20Legrex%20_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "14da34202b2d124060c29e827de73cc4e49309c50b3f4b42ce2d0effa479a325",
+   "rozmiar": 460483,
+   "tekst": "teksty/aotmit/2025/146/REK_14da34202b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/146_REK_14da3420_BIP_20RP_20nr_20158_2025_20Legrex_20_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Justyna Rogowska"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leków Legrex (tikagrelor) we wskazaniu: w skojarzeniu z kwasem acetylosalicylowym w zapobieganiu zdarzeniom sercowo-naczyniowym u pacjentów z zawałem serca w wywiadzie",
+ "awa_nr": "BIP – 146/2025, analiza DAS.423.3.2.2025",
+ "utworzono": "2025-08-19 15:38:50",
+ "poprawiono": "2025-11-03 15:56:16",
+ "data_wplyniecia": "2025-08-07",
+ "nr": "146/2025",
+ "lp": 146,
+ "rok": 2025,
+ "produkt_lista": "Legrex, Ticagrelorum, Tabletki powlekane, 60 mg, 56 tabl., GTIN: 05900411012164",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

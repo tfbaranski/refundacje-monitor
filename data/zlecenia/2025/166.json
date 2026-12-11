@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9251-166-2025-zlc",
+ "pola": {
+  "produkt": "Arginine Veyron, arginina, syrop",
+  "wskazanie": "deficyt karbamoilotransferazy ornitynowej (OTC), deficyt syntetazy karbamoilofosforanowej I (CPS 1), argininobursztynuria, cytrulinemia typu I, lizynuryczna nietolerancja białka, padaczka (drgawki) pirydoksynozależna",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.1779.2025.1.KB; 10.09.2025",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/166/RPT/166%20DRe.4211.2.2025%20Arginine%20Veyron.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "b56e744969ed9d73a1a456b15508a8690c4858977dde9c54d534ea0b84978149",
+   "rozmiar": 709895,
+   "tekst": "teksty/aotmit/2025/166/RPT_b56e744969.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/166_RPT_b56e7449_166_20DRe.4211.2.2025_20Arginine_20Veyron.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 172/2025 do zlecenia 166/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/166/SRP/20251124%20uchwała%20379%20stanowisko%20172%20Arginine%20Veyron%20artykuł%2039_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "69f7797b056c7f5a92093652480807ac0e7b81e5c7087809eaf448d61c226880",
+   "rozmiar": 319366,
+   "tekst": "teksty/aotmit/2025/166/SRP_69f7797b05.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/166_SRP_69f7797b_20251124_20uchwaa_20379_20stanowisko_20172_20Arginine_20Veyron_20artyku_2039_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 186/2025 do zlecenia MZ nr 166/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/166/REK/Rekomendacja%20nr%20186_2025%20do%20zlecenia%20MZ%20nr%20166_2025.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "1cc2ff42f358c2db189ca79e82653d149b144d8c015f109d1d3a6745d7de0f8e",
+   "rozmiar": 345949,
+   "tekst": "teksty/aotmit/2025/166/REK_1cc2ff42f3.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/166_REK_1cc2ff42_Rekomendacja_20nr_20186_2025_20do_20zlecenia_20MZ_20nr_20166_2025.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-09-11 13:18:46",
+ "poprawiono": "2025-12-02 11:35:07",
+ "data_wplyniecia": "2025-09-10",
+ "nr": "166/2025",
+ "lp": 166,
+ "rok": 2025,
+ "produkt_lista": "Arginine Veyron, arginina, syrop",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

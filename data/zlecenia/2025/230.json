@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9397-230-2025-zlc",
+ "pola": {
+  "produkt": "Produkty lecznicze zawierające folinian wapnia",
+  "wskazanie": "toksoplazmoza wrodzona, toksoplazmoza oczna, toksoplazmoza ośrodkowego układu nerwowego w przebiegu zakażenia wirusem HIV, hiperhomocysteinemia związana z wrodzonymi chorobami o charakterze defektów metabolicznych (w tym deficyt kobalaminy C, deficyt syntazy metioninowej, deficyt reduktazy syntazy metioniny), mózgowy niedobór kwasu foliowego",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.2589.2025.1.KB; 22.12.2025",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację produktów leczniczych"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/230/RPT/DOWM.414.2.2026%20Folinian%20wapnia%20raport.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "691d7181c86d914ad051cb8bb243e586da1137ef088942d8918546ff2e184f67",
+   "rozmiar": 1264188,
+   "tekst": "teksty/aotmit/2025/230/RPT_691d7181c8.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/230_RPT_691d7181_DOWM.414.2.2026_20Folinian_20wapnia_20raport.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 73/2026 do zlecenia: 230/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/230/SRP/260601.160.73%20folinian%20wapnia%20artykuł%2039_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "a4c11b5ab41bdc7b0479b35ffdc040456e7da9cd5838ca1590ecae3e2c83d865",
+   "rozmiar": 451031,
+   "tekst": "teksty/aotmit/2025/230/SRP_a4c11b5ab4.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/230_SRP_a4c11b5a_260601.160.73_20folinian_20wapnia_20artyku_2039_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 78/2026 do zlecenia 230/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/230/REK/2026%2006%2010%20Rekomendacja%2078_2026%20folinian%20wapnia%20Biuletyn.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "d08c73f9e0fe6e178a2b66f88208e224663cb2adfc01bc7227bfe5e30101402c",
+   "rozmiar": 491608,
+   "tekst": "teksty/aotmit/2025/230/REK_d08c73f9e0.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/230_REK_d08c73f9_2026_2006_2010_20Rekomendacja_2078_2026_20folinian_20wapnia_20Biuletyn.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-12-23 13:36:53",
+ "poprawiono": "2026-06-11 13:57:57",
+ "data_wplyniecia": "2025-12-22",
+ "nr": "230/2025",
+ "lp": 230,
+ "rok": 2025,
+ "produkt_lista": "Produkty lecznicze zawierające folinian wapnia",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

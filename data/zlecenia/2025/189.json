@@ -1,0 +1,109 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9304-189-2025-zlc",
+ "pola": {
+  "produkt": "Calquence, Acalabrutinibum, tabl. powl., 100 mg, 60 szt., GTIN: 05000456071116",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1898.2025.14.PRU; 13.10.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "23.01.2026r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 189/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/189/AW/189_AW_OTOW.423.2.2.2025_Calquence_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "f6c2097f3bd8c3f2fbf7d49e02d95658963a49b6536ef81416bbf45cf2801b52",
+   "rozmiar": 2703950,
+   "tekst": "teksty/aotmit/2025/189/AW_f6c2097f3b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/189_AW_f6c2097f_189_AW_OTOW.423.2.2.2025_Calquence_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 189/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/189/AW/189_AW_OTOW.423.2.2.2025_Calquence_AK.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "ad6365ad7fbea455de44e681c32343b31bb84ca4cd689985f24279f6fa6ed2af",
+   "rozmiar": 4410163,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/189_AW_ad6365ad_189_AW_OTOW.423.2.2.2025_Calquence_AK.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 189/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/189/AW/189_AW_OTOW.423.2.2.2025_Calquence_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "bf43fa04244d80ab0392609ac3cc8e7e9781467ab508061d0663974322d41054",
+   "rozmiar": 1235722,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/189_AW_bf43fa04_189_AW_OTOW.423.2.2.2025_Calquence_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 189/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/189/AW/189_AW_OTOW.423.2.2.2025_Calquence_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "3707a9c96a51fae62621ae5af5745da4f8c254156db0891a61e945d397f411d6",
+   "rozmiar": 1460983,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/189_AW_3707a9c9_189_AW_OTOW.423.2.2.2025_Calquence_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 189/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/189/AW/189_AW_OTOW.423.2.2.2025_Calquence_UZUP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "507ef8bf5442202e7d7398519bda4d8097436a54b41fa51491ec5c668d02109a",
+   "rozmiar": 1391580,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/189_AW_507ef8bf_189_AW_OTOW.423.2.2.2025_Calquence_UZUP.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 189/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/189/AWA/189_OTOW.423.2.2.2025_Calquence_AWA_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "233ee5d917faea1153d764583eda144389694f01fe4224e1d4078e27c136d47e",
+   "rozmiar": 1081193,
+   "tekst": "teksty/aotmit/2025/189/AWA_233ee5d917.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/189_AWA_233ee5d9_189_OTOW.423.2.2.2025_Calquence_AWA_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 189/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/189/UW/189%20uwagi%20do%20analizy%20OTOW.423.2.2.2025%20Calquence.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "c07d00bb9a21a410653a5ec8fca7e90156324a6d146d8bb7c84b0c312b7f788f",
+   "rozmiar": 37117,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/189_UW_c07d00bb_189_20uwagi_20do_20analizy_20OTOW.423.2.2.2025_20Calquence.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 6/2026 do zlecenia: 189/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/189/SRP/260126.014.6%20Calquence%20artykuł%2035_zacz%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "fa6b90dedfcf823b7ba4682c94f29b7ab35656f2028a244fdaa0db84583b66cf",
+   "rozmiar": 446986,
+   "tekst": "teksty/aotmit/2025/189/SRP_fa6b90dedf.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/189_SRP_fa6b90de_260126.014.6_20Calquence_20artyku_2035_zacz_20REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 10/2026 do zlecenia MZ 189/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/189/REK/2026%2001%2027%20Rekomendacja%2010_2026%20Calquence%20Publikacja_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "2d05730e57f703dc17063086b30a91c1664708242752fc2ea5faee677942aa1c",
+   "rozmiar": 443398,
+   "tekst": "teksty/aotmit/2025/189/REK_2d05730e57.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/189_REK_2d05730e_2026_2001_2027_20Rekomendacja_2010_2026_20Calquence_20Publikacja_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-10-15 11:27:13",
+ "poprawiono": "2026-01-30 16:32:38",
+ "data_wplyniecia": "2025-10-13",
+ "nr": "189/2025",
+ "lp": 189,
+ "rok": 2025,
+ "produkt_lista": "Calquence, Acalabrutinibum, tabl. powl., 100 mg, 60 szt., GTIN: 05000456071116",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

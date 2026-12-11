@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/8933-38-2025-zlc",
+ "pola": {
+  "produkt": "Vistogard, uridine triacetate granulat doustny, saszetki 10 g",
+  "wskazanie": "encefalopatia padaczkowa i rozwojowa wrażliwa na urydynę",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.409.2025.AK; 12.03.2025",
+  "dotyczy": "zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 65/2025 do zlecenia 38/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/038/SRP/U_152_20250526_s_65_Vistogard_import_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "b56a86eaf7b98c25942fc2db2a4b4a38426a18825a7e10f141811005af068f18",
+   "rozmiar": 259683,
+   "tekst": "teksty/aotmit/2025/038/SRP_b56a86eaf7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/038_SRP_b56a86ea_U_152_20250526_s_65_Vistogard_import_zacz.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/038/RPT/OT.4211.6.2025%20Vistogard.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "f97606973284529c355f0c18ea1e14c31e402bd0e0ab0bd45bacff365806b5de",
+   "rozmiar": 615712,
+   "tekst": "teksty/aotmit/2025/038/RPT_f976069732.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/038_RPT_f9760697_OT.4211.6.2025_20Vistogard.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 68/2025 do zlecenia MZ nr 38/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/038/REK/2025%2006%2004%20BP%20Rekomendacja%20nr%2068_2025%20Vistogard%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "f2ccf45549acc3f6f9e080c4db1d5338a7b81abde14e63d86cbdbc5982ed37ab",
+   "rozmiar": 347673,
+   "tekst": "teksty/aotmit/2025/038/REK_f2ccf45549.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/038_REK_f2ccf455_2025_2006_2004_20BP_20Rekomendacja_20nr_2068_2025_20Vistogard_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-03-17 14:58:20",
+ "poprawiono": "2025-06-06 09:31:24",
+ "data_wplyniecia": "2025-03-12",
+ "nr": "38/2025",
+ "lp": 38,
+ "rok": 2025,
+ "produkt_lista": "Vistogard, uridine triacetate granulat doustny, saszetki 10 g",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

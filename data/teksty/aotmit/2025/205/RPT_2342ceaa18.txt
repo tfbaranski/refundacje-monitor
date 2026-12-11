@@ -1,0 +1,644 @@
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Badanie genetyczne w kierunku 
+hipercholesterolemii rodzinnej u dzieci do 
+18 roku życia – NGS 
+Raport analityczny  
+DMiOSZ.47.1.2026 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Data ukończenia: 19.03.2026 r. 
+ 
+
+ 
+ 2/88 
+Wykaz wybranych skrótów 
+AOS Ambulatoryjna Opieka Specjalistyczna  
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji  
+ASCVD miażdżycowa choroba sercowo-naczyniowa (ang. atherosclerotic cardiovascular disease) 
+BIA  Analiza wpływu na budżet płatnika (ang. Budget Impact Analysis) 
+BMI wskaźnik masy ciała (ang. Body Mass Index) 
+CAD  choroba wieńcowa (ang. coronary artery disease) 
+CaReHigh ang. Cascade Screening and Registry for High Cholesterol 
+CBA analizy kosztów korzyści (ang. cost benefit analysis) 
+CCA analiz konsekwencji kosztów (ang. cost consequences analysis) 
+CCS ang. Canadian Cardiovascular Society 
+CEA analiz efektywności kosztów (ang. cost effectiveness analysis) 
+CES Sekwencjonowanie eksomu klinicznego (ang. clinical exome sequencing) 
+CMA analiz minimalizacji kosztów (ang. cost minimization analysis) 
+CPCA ang. Canadian Pediatric Cardiology Association 
+CPSS ang. Child-Parent Screening Service 
+CUA analiz użyteczności kosztów (ang. cost utility analysis) 
+CVD  choroba sercowo-naczyniowa (ang. cardiovascular disease) 
+DALY  lata życia skorygowane o niepełnosprawność (ang. disability-adjusted life years) 
+DLCN ang. Dutch Lipid Clinic Network Diagnostic 
+EAS ang. European Atherosclerosis Society 
+EBAC ang. European Board for Accreditation in Cardiology 
+EBM  Medycyna oparta na dowodach naukowych (ang. Evidence-Based Medicine) 
+EBM  niem. Einheitlicher Bewertungsmaßstab 
+EPSDT ang. Early and Periodic Screening, Diagnostic, and Treatment 
+ESC ang. European Society of Cardiology 
+FEL  Forum Ekspertów Lipidowych 
+FH rodzinna hipercholesterolemia (ang. familial hypercholesterolemia) 
+HAS fr. La Haute Autorité de santé 
+HD analiza heterodupleksów( ang. Heteroduplex analysis) 
+HDL lipoproteiny o dużej gęstości (ang. high density lipoprotein) 
+HeFH heterozygotyczna hipercholesterolemia rodzinną (ang. heterozygous familial hypercholesterolemia) 
+HICC ang. The Homozygous Familial Hypercholesterolemia International Clinical Collaboration 
+HoFH homozygotyczna hipercholesterolemia rodzinna (ang. homozygous familial hypercholesterolemia) 
+HTA Ocena technologii medycznych (ang. Health Technology Assessment) 
+ICD-10 Międzynarodowa Statystyczna Klasyfikacja Chorób i Problemów Zdrowotnych, rewizja 10 (ang. the International Classification of Diseases, Tenth Revision) 
+ICER inkrementalny współczynnik efektywności kosztów (ang. Incremental Cost-Effectiveness Ratio) 
+ICRM US ang. Institute of Cardiology and Regenerative Medicine, University of Latvia 
+ICUR inkrementalny współczynnik użyteczności kosztów (ang. Incremental Cost-Utility Ratio) 
+ 
+ 3/88 
+JACC ang. Journal of The American College of Cardiology Expert Panel 
+LDL/LDL-C cholesterol frakcji lipoprotein o niskiej gęstości (ang. low-density lipoprotein cholesterol) 
+LRFH ang. Latvian Registry of Familial Hypercholesterolemia 
+LYG zyskane lata życia (ang. life years gained) 
+MBS ang. Medicare Benefits Schedule 
+MEDPED ang. Make Early Diagnosis to Prevent Early Death 
+NFZ Narodowy Fundusz Zdrowia  
+NGS sekwencjonowanie nowej generacji (ang. next generation sequencin) 
+NHS ang. The National Health Service 
+NICE ang. National Institute for Health and Care Excellence 
+NLA  ang. National Lipid Assocition 
+OPŚ Odwrócona Piramida Świadczeń 
+P/LP wariant patogenny/prawdopodobnie patogenny (ang. pathogenic/likely pathogenic) 
+PCR reakcja łańcuchowa polimerazy (ang. Polymerase Chain Reaction) 
+POZ Podstawowa Opieka Zdrowotna 
+PSCUH ang. Cardiology Centre of Pauls Stradins Clinical University Hospital 
+PSZ Podstawowy System Zabezpieczenia świadczeń opieki zdrowotnej 
+PTK i PTGC Polskie Towarzystwo Kardiologiczne, Polskie Towarzystwo Genetyki Człowieka 
+QALY lata życia skorygowane o jakość (ang. quality-adjusted life years) 
+RFLP polimorfizm długości fragmentów restrykcyjnych (ang. Restriction Fragment Length Polymorphism) 
+SMPT System Monitorowania Programów Terapeutycznych 
+SSCP polimorfizm konformacji jednoniciowych (ang. Single-Strand Conformation Polymorphism) 
+TC cholesterol całkowity (ang. total cholesterol) 
+TERCET ang. TERtiary Cardiological cEnTer 
+VUS warianty genów o niepewnym znaczeniu klinicznym (ang. variants of uncertain significance) 
+WES sekwencjonowanie całego eksomu (ang. whole-exome sequencing) 
+WGS sekwencjonowanie całego genomu (ang. whole-genome sequencing) 
+WHO Światowa Organizacja Zdrowia (ang. World Health Organization) 
+ 
+ 4/88 
+Spis treści 
+Wykaz wybranych skrótów ........................................................................................................................................................ 2 
+Spis treści ........................................................................................................................................................................................ 4 
+1. Podstawowe informacje o zleceniu ........................................................................................................................... 7 
+2. Streszczenie ..................................................................................................................................................................... 8 
+3. Przedmiot i historia zlecenia ...................................................................................................................................... 18 
+4. Analiza problemu decyzyjnego ................................................................................................................................. 20 
+4.1. Problem zdrowotny ................................................................................................................................................. 21 
+4.2. Wytyczne kliniczne ................................................................................................................................................. 26 
+4.2.1. Metodyka ........................................................................................................................................................ 26 
+4.2.2. Opis .................................................................................................................................................................. 26 
+4.2.3. Podsumowanie ............................................................................................................................................... 37 
+4.3. Oceniana technologia medyczna .......................................................................................................................... 40 
+4.4. Wcześniejsze postępowanie administracyjne w Polsce .................................................................................. 41 
+4.5. Alternatywne technologie medyczne .................................................................................................................. 41 
+4.6. Populacja docelowa................................................................................................................................................. 42 
+5. Analiza kliniczna ........................................................................................................................................................... 43 
+5.1. Metodyka przeglądu systematycznego ............................................................................................................... 43 
+5.2. Charakterystyka włączonych badań .................................................................................................................... 44 
+5.3. Wyniki badań ............................................................................................................................................................ 44 
+5.4. Ograniczenia ............................................................................................................................................................. 45 
+5.5. Podsumowanie ......................................................................................................................................................... 46 
+6. Rejestry kliniczne ......................................................................................................................................................... 47 
+6.1. Rejestry polskie ........................................................................................................................................................ 47 
+6.2. Rejestry zagraniczne ............................................................................................................................................... 48 
+6.3. Podsumowanie ......................................................................................................................................................... 52 
+7. Opinie ekspertów klinicznych ................................................................................................................................... 54 
+7.1. Informacje ogólne .................................................................................................................................................... 54 
+7.2. Opinie ekspertów .................................................................................................................................................... 54 
+8. Przegląd rekomendacji refundacyjnych .................................................................................................................. 58 
+8.1. Metodyka .................................................................................................................................................................. 58 
+8.2. Opis rekomendacji refundacyjnych w wybranych krajach .............................................................................. 58 
+8.3. Podsumowanie ......................................................................................................................................................... 62 
+9. Przegląd analiz ekonomicznych ................................................................................................................................ 63 
+9.1. Metodyka .................................................................................................................................................................. 63 
+9.2. Wyniki ........................................................................................................................................................................ 63 
+9.3. Podsumowanie ......................................................................................................................................................... 64 
+ 
+ 5/88 
+10. Aktualny stan finansowania ze środków publicznych w Polsce ........................................................................ 66 
+11. Skutki finansowane dla systemu ochrony zdrowia .............................................................................................. 70 
+11.1. Metodyka analizy ..................................................................................................................................................... 70 
+11.2. Założenia analizy ...................................................................................................................................................... 70 
+11.3. Liczba badań genetycznych ................................................................................................................................... 71 
+11.4. Wyniki analizy .......................................................................................................................................................... 71 
+11.5. Ograniczenia analizy ............................................................................................................................................... 72 
+12. Propozycja kryteriów do badania ............................................................................................................................. 74 
+13. Kluczowe wnioski ........................................................................................................................................................ 75 
+14. Piśmiennictwo............................................................................................................................................................... 77 
+15. Spis tabel i rysunków ................................................................................................................................................... 81 
+16. Załączniki ....................................................................................................................................................................... 82 
+Załącznik 1. Strategia wyszukiwania badań ............................................................................................................... 82 
+Załącznik 2. Diagram selekcji badań ............................................................................................................................ 84 
+Załącznik 3. Charakterystyka badań włączonych do analizy klinicznej ................................................................ 85 
+Załącznik 4. Strategia wyszukiwania badań ekonomicznych ................................................................................. 86 
+Załącznik 5. Diagram selekcji badań ekonomicznych .............................................................................................. 88 
+Badanie genetyczne w kierunku hipercholesterolemii rodzinnej u dzieci do 18 roku życia – NGS  
+ 
+ 
+ 6/88 
+KARTA NIEJAWNOŚCI 
+Dane zakreślone kolorem żółtym stanowią informacje publiczne podlegające wyłączeniu ze względu na tajemnicę przedsiębiorcy (nie dotyczy). 
+Zakres wyłączenia jawności: dane objęte oświadczeniem (nie dotyczy) o zakresie tajemnicy przedsiębiorcy.  
+Podstawa prawna wyłączenia jawności: art. 5 ust. 2 ustawy z dnia 6 września 2001 r. o dostępie do informacji publicznej (Dz.U. z 2022 r., 
+poz.902) w zw. z art. 11 ust. 2 ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji (Dz.U. z 2022 r., poz. 1233), art. 35 
+ust. 4a–4b ustawy z dnia 12 maja 2011 r. o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz 
+wyrobów medycznych (Dz.U. z 2024 r., poz. 930 z późn. zm.)1 i art. 35a ustawy z dnia 12 maja 2011 r. o refundacji leków, środków 
+spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych (Dz.U. z 2025 r., poz. 907 z późn. zm.)2. 
+Organ dokonujący wyłączenia jawności: Agencja Oceny Technologii Medycznych i Taryfikacji. 
+Podmiot, w interesie którego dokonano wyłączenia jawności: nie dotyczy. 
+Dane zakreślone kolorem czarnym stanowią informacje publiczne podlegające wyłączeniu ze względu na tajemnicę przedsiębiorców (nie dotyczy). 
+Zakres wyłączenia jawności: dane (nie dotyczy) stanowiące tajemnicę przedsiębiorcy i dane stanowiące tajemnicę refundacyjną. 
+Podstawa prawna wyłączenia jawności: art. 5 ust. 2 ustawy z dnia 6 września 2001 r. o dostępie do informacji publicznej (Dz.U. z 2022 r., 
+poz. 902) w zw. z art. 11 ust. 2 ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji (Dz.U. z 2022 r., poz. 1233 z późn. 
+zm.), art. 35 ust. 4 –4b ustawy z dnia 12 maja 2011 r. o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego 
+oraz wyrobów medycznych (Dz.U. z 2025 r., poz. 907 z późn. zm.)1 i art. 35a ustawy z dnia 12 maja 2011 r. o refundacji leków, środków 
+spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych (Dz.U. z 2025 r., poz. 907 z późn. zm.)2 oraz art. 30b 
+ust.1 ustawy z dnia 12 maja 2011 r. o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów 
+medycznych (Dz.U. z 2025 r., poz. 907 z późn. zm.)2. 
+Organ dokonujący wyłączenia jawności: Agencja Oceny Technologii Medycznych i Taryfikacji. 
+Podmiot, w interesie którego dokonano wyłączenia jawności: (nie dotyczy). 
+Dane zakreślone kolorem szarym stanowią informacje publiczne podlegające wyłączeniu ze względu na tajemnice przedsiębiorców (nie dotyczy). 
+Zakres wyłączenia jawności: dane objęte oświadczeniem (nie dotyczy) o zakresie tajemnicy przedsiębiorcy. 
+Podstawa prawna wyłączenia jawności: art. 5 ust. 2 ustawy z dnia 6 września 2001 r. o dostępie do informacji publicznej (Dz.U. z 2022 r., 
+poz.902) w zw. z art. 11 ust. 2 ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji (Dz.U. z 2022 r., poz. 1233) i art. 
+35 ust. 4a–4b ustawy z dnia 12 maja 2011 r. o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz 
+wyrobów medycznych (Dz.U. z 2025 r., poz. 907 z późn. zm.)1 i art. 35a ustawy z dnia 12 maja 2011 r. o refundacji leków, środków 
+spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych (Dz.U. z 2025 r., poz. 907 z późn. zm.)2. 
+Organ dokonujący wyłączenia jawności: Agencja Oceny Technologii Medycznych i Taryfikacji. 
+Podmiot, w interesie którego dokonano wyłączenia jawności: nie dotyczy. 
+Dane zakreślone kolorem czerwonym stanowią informacje publiczne podlegające wyłączeniu ze względu na prywatność osoby fizycznej. 
+Zakres wyłączenia jawności: dane osobowe.  
+Podstawa prawna wyłączenia jawności: art. 5 ust.1 ustawy z dnia 6 września 2001 r. o dostępie do informacji publicznej (Dz.U. z 2022 r., 
+poz. 902) w zw. z rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób 
+fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 
+95/46/WE (ogólne rozporządzenie o ochronie danych) (Dz.U. UE.L. z 2016 r. 119.1). 
+Organ dokonujący wyłączenia jawności: Agencja Oceny Technologii Medycznych i Taryfikacji. 
+Podmiot, w interesie którego dokonano wyłączenia jawności: dane osobowe. 
+ 
+1 podstawa prawna zakreśleń danych objętych tajemnicą przedsiębiorcy będącego wnioskodawcą w rozumieniu ustawy z dnia 12 maja 2011 r. o refundacji leków, 
+środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych (Dz.U. z 2025 r., poz. 907 z późn. zm.) 
+2 podstawa prawna zakreśleń w analizie weryfikacyjnej Agencji danych objętych tajemnicą przedsiębiorcy będącego wnioskodawcą w rozumieniu ustawy z dnia 12 
+maja 2011 r. o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych (Dz.U. z 2025 r., poz. 907 z późn. zm.) 
+Badanie genetyczne w kierunku hipercholesterolemii rodzinnej u dzieci do 18 roku życia – NGS  
+ 
+ 
+ 7/88 
+1. Podstawowe informacje o zleceniu 
+Data wpłynięcia zlecenia do AOTMiT (dd.mm.rrrr) i znak pisma zlecającego: 
+Zlecenie Ministra Zdrowia z dnia 30.10.2025 r. i 25.07.2025 r. znak: DLG.7000.70.2025.MK. 
+Pełna nazwa zlecenia: 
+Przygotowanie analizy świadczenia opieki zdrowotnej „Badanie genetyczne w kierunku hipercholesterolemii rodzinnej u dzieci 
+do 18 roku życia – NGS” realizowane jest w nawiązaniu do zlecenia Ministra Zdrowia z dnia 25.07.2025 r.; znak: 
+DLG.7000.70.2025.MK dotyczącego przeglądu oraz przeprowadzenia analiz obszaru badań genetycznych wraz 
+z propozycją ustanowienia szczegółowych procedur medycznych dla badań genetycznych na podstawie art. 31n pkt 5 
+ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz.U. 2024 
+poz. 146 z późn. zm.) oraz w uzupełnieniu do zlecenia Ministra Zdrowia z dnia 30.10.2025 r.; znak DLG.781.5.2025.PM 
+w sprawie zasadności zakwalifikowania świadczeń: „Badanie genomu człowieka metodą sekwencjonowania następnej 
+generacji (NGS) – małe panele celowane NGS w diagnostyce chorób rzadkich spowodowanych mutacjami germinalnymi” oraz 
+„Badanie genomu człowieka metodą sekwencjonowania następnej generacji (NGS) – średnie panele celowane NGS 
+w diagnostyce chorób rzadkich spowodowanych mutacjami germinalnymi” jako świadczeń gwarantowanych z zakresu 
+ambulatoryjnej opieki specjalistycznej na podstawie art. 31c ust. 1 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach 
+opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2024 r. poz. 146, z późn. zm.).  
+Tryb zlecenia: 
+☐ zakwalifikowanie jako świadczenia gwarantowanego, wraz z określeniem poziomu finansowania 
+w sposób kwotowy albo procentowy lub sposobu jego finansowania, lub warunków jego realizacji 
+(art. 31c ustawy o świadczeniach) 
+☐ usunięcie świadczenia opieki zdrowotnej z wykazu świadczeń gwarantowanych albo dokonanie zmiany 
+poziomu lub sposobu finansowania, lub warunków realizacji świadczenia gwarantowanego (art. 31e–f 
+ustawy o świadczeniach) 
+☒ realizacja innych zadań zleconych przez Ministra właściwego do spraw zdrowia (art. 31n pkt 5 ustawy 
+o świadczeniach) 
+Zlecenie dotyczy świadczenia gwarantowanego z zakresu: 
+☐ podstawowej opieki zdrowotnej 
+☒ ambulatoryjnej opieki specjalistycznej 
+☐ leczenia szpitalnego 
+☐ opieki psychiatrycznej i leczenia uzależnień 
+☐ rehabilitacji leczniczej 
+☐ świadczeń pielęgnacyjnych i opiekuńczych w ramach opieki długoterminowej 
+☐ leczenia stomatologicznego 
+☐ lecznictwa uzdrowiskowego 
+☐ zaopatrzenia w wyroby medyczne, na zlecenie osoby uprawnionej oraz ich naprawy, o których mowa 
+w ustawie o refundacji 
+☐ ratownictwa medycznego 
+☐ opieki paliatywnej i hospicyjnej 
+☐ świadczeń wysokospecjalistycznych 
+☐ programów zdrowotnych 
+Wnioskodawca: Minister Zdrowia 
+Badanie genetyczne w kierunku hipercholesterolemii rodzinnej u dzieci do 18 roku życia – NGS  
+ 
+ 
+ 8/88 
+2. Streszczenie  
+Cel opracowania analitycznego 
+Niniejszy raport realizowany jest w nawiązaniu do zlecenia Ministra Zdrowia z dnia 25.07.2025 r.; znak: 
+DLG.7000.70.2025.MK dotyczącego przeprowadzenia analiz obszaru badań genetycznych wraz z propozycją 
+ustanowienia szczegółowych procedur medycznych dla badań genetycznych na podstawie art. 31n pkt 5 ustawy z dnia 
+27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz.U. 2024 poz. 146 
+z późn. zm.) oraz w uzupełnieniu do zlecenia Ministra Zdrowia z dnia 30.10.2025 r.; znak DLG.781.5.2025.PM w sprawie 
+oceny zasadności zakwalifikowania świadczeń: „Badanie genomu człowieka metodą sekwencjonowania następnej generacji 
+(NGS) – małe panele celowane NGS w diagnostyce chorób rzadkich spowodowanych mutacjami germinalnymi” oraz „Badanie 
+genomu człowieka metodą sekwencjonowania następnej generacji (NGS) – średnie panele celowane NGS w diagnostyce chorób 
+rzadkich spowodowanych mutacjami germinalnymi” jako świadczeń gwarantowanych z zakresu ambulatoryjnej opieki 
+specjalistycznej na podstawie art. 31c ust. 1 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej 
+finansowanych ze środków publicznych (Dz. U. z 2024 r. poz. 146, z późn. zm.). 
+W ramach zlecenia znak: znak DLG.781.5.2025.PM dot. małych i średnich paneli celowanych NGS Minister Zdrowia 
+przekazał dodatkowy materiał, który odnosi się również do hipercholesterolemii rodzinnej (Stanowisko Polskiego 
+Towarzystwa Kardiologicznego z 2024 r.). Zlecenie dot. małych i średnich paneli celowanych NGS obejmuje wyłącznie 
+choroby rzadkie o podłożu germinalnym, natomiast analizowane świadczenie „Badanie genetyczne w kierunku 
+hipercholesterolemii rodzinnej u dzieci do 18 roku życia – NGS” dotyczy szerszej populacji pacjentów (jedynie 
+homozygotyczna postać hipercholesterolemii rodzinnej jest chorobą ultrarzadką, natomiast postać heterozygotyczna 
+jest dziedziczną chorobą występującą z dużą częstością tj. ok. 1:250 przypadków). Uwzględniając powyższe, aby w pełni 
+ocenić zastosowanie badania genetycznego NGS w kierunku hipercholesterolemii rodzinnej u dzieci do 18. roku życia 
+przeprowadzono odrębną analizę HTA dla tego wskazania. Tym samym analiza obejmuje zasadność rozszerzenia 
+wskazań dla procedury sekwencjonowanie NGS – małe panele celowane (do 40 genów) o badania w kierunku 
+hipercholesterolemii rodzinnej u dzieci do 18. roku życia. 
+Ponadto niniejsze świadczenie opieki zdrowotnej „Badanie genetyczne w kierunku hipercholesterolemii rodzinnej u dzieci do 
+18 roku życia – NGS” zostało zgłoszone przez ekspertów w ramach prac nad Odwróconą Piramidą Świadczeń i jest 
+analizowane w kontekście prowadzonych prac w zakresie przygotowania przez AOTMiT propozycji wspólnej 
+kategoryzacji badań genetycznych w chorobach nowotworowych i nienowotworowych. 
+Analiza problemu decyzyjnego 
+Problem zdrowotny 
+Hipercholesterolemia rodzinna (FH) to najczęstsza choroba monogenowa, klasyfikowana w ICD-10 pod kodem E78.1, 
+charakteryzuje się utrzymującym się od urodzenia znacznym podwyższeniem stężenia LDL-cholesterolu. Nieleczona 
+prowadzi do przedwczesnej miażdżycy oraz zwiększonego ryzyka zawału serca i chorób sercowo-naczyniowych, 
+dlatego wymaga wczesnej diagnostyki i leczenia przez całe życie. Choroba dziedziczona jest głównie autosomalnie 
+dominująco i wynika najczęściej z mutacji w genach LDLR, APOB, PCSK9. Wyróżnia się dwie postaci FH: 
+o HeFH (heterozygotyczna) – najczęstsza, o umiarkowanym przebiegu, 
+o HoFH (homozygotyczna) – rzadka, ciężka, z bardzo wysokim poziomem cholesterolu i ryzykiem wczesnych 
+powikłań sercowych. 
+HoFH występuje u 1/160 000–1/300 000 osób, natomiast HeFH u 1/250 osób. W Polsce opisano dotychczas jedynie 
+kilka przypadków HoFH, a wykrywalność HeFH pozostaje bardzo niska (4–5%). Obraz kliniczny HeFH u dzieci jest 
+zwykle bezobjawowy, natomiast u dorosłych mogą pojawiać się charakterystyczne objawy, takie jak żółtaki ścięgien czy 
+rąbek starczy rogówki. W HoFH objawy mogą wystąpić już w pierwszych miesiącach życia. FH istotnie zwiększa ryzyko 
+rozwoju miażdżycy i incydentów sercowo-naczyniowych oraz przedwczesnego zgonu. 
+Badanie genetyczne w kierunku hipercholesterolemii rodzinnej u dzieci do 18 roku życia – NGS  
+ 
+ 
+ 9/88 
+Diagnostyka FH obejmuje wywiad, ocenę czynników rodzinnych, badania profilu lipidowego oraz badania genetyczne. 
+Podejrzenie FH stawia się na podstawie fenotypu – podwyższonego stężenia LDL-C (≥130 mg/dl w dwóch badaniach) 
+i dodatniego wywiadu rodzinnego oraz objawów, jeśli występują. W populacji polskiej do postawienia diagnozy 
+(prawdopodobnej lub pewnej) stosuje się kryteria Simon Broome Register Group (najbardziej praktyczne podejście 
+w populacji pediatrycznej) i DLCN (pewna, prawdopodobna, możliwa FH), z modyfikacją dostosowaną do populacji 
+pediatrycznej. Jednak stanowisko Polskiego Towarzystwa Kardiologicznego 2024 (dalej PTK) wskazuje, że kryteria 
+DLCN bez uwzględnienia badania genetycznego mają niską czułość, przy stosunkowo wysokiej swoistości. Natomiast 
+do postawienia pewnej diagnozy FH wg kryteriów Simon Broome Register Group konieczne jest wykonanie badania 
+genetycznego. 
+Od 2025 r. w ramach rocznych badań bilansu zdrowia dziecka w wieku 5–7 lat z zakresu podstawowej opieki 
+zdrowotnej, wprowadzono badanie przesiewowe w kierunku FH, obejmujące oznaczenie cholesterolu całkowitego, 
+HDL, LDL, trójglicerydów oraz cholesterolu nie HDL. 
+Choć wytyczne wskazują, że podejrzenie FH można postawić na podstawie obrazu klinicznego to wartością dodaną 
+testowania genetycznego jest możliwość postawienia pewnej diagnozy we wczesnym wieku, a w konsekwencji bardziej 
+precyzyjna stratyfikacja ryzyka sercowo-naczyniowego, jak również przeprowadzenie diagnostyki kaskadowej wśród 
+wszystkich potencjalnie zagrożonych krewnych. 
+Leczenie FH obejmuje modyfikację stylu życia i wczesne włączenie farmakoterapii. U dzieci zaleca się dietę, regularną 
+aktywność fizyczną, kontrolę masy ciała. Leczenie statynami rozważa się zwykle w wieku 6–10 lat. W przypadku 
+pediatrycznych pacjentów z homozygotyczną lub heterozygotyczną FH po spełnieniu określonych kryteriów, w tym m. 
+in. z całkowitą nietolerancją statyn dostępne jest leczenie ewolokumabem lub alirokumabem dla pacjentów 
+z heterozygotyczną FH w ramach programu lekowego. Pacjenci powinni pozostawać pod opieką zespołu 
+wielospecjalistycznego (pediatra, endokrynolog, dietetyk, psycholog, pielęgniarka).  
+Jak najwcześniejsza diagnostyka zaburzeń lipidowych pozwala na zmniejszenie ryzyka przedwczesnego zgonu oraz 
+incydentów sercowo naczyniowych. 
+Stanowisko PTK przy wsparciu Polskiego Towarzystwa Genetyki Człowieka oraz Towarzystw Pacjentów z Chorobami 
+Sercowo-Naczyniowymi wskazuje, że wykonywanie badań genetycznych w kierunku FH (dotyczy populacji ogółem) jest 
+uzasadnione z uwagi na: 
+o niską czułość kryteriów diagnostycznych Lipid Clinic Network (ang. Dutch Lipid Clinic Network Diagnostic, 
+DLCN) 
+o nie wszystkie osoby z FH charakteryzują się znacznie podwyższonym stężeniem LDL-C, ale niezależnie od 
+stężenia LDL-C osoby z wariantami P/LP FH mają wyższe ryzyko rozwoju choroby sercowo-naczyniowej na 
+podłożu miażdżycy (ASCVD) niż osoby z tym samym stężeniem LDL-C bez obecności przyczynowych 
+wariantów FH; 
+o powszechne stosowanie statyn prowadzi do rzadszego występowania „klasycznego” fenotypu FH, który 
+obejmuje obecność żółtaków ścięgien i łuku rogówki; 
+o rodzaj patogennego wariantu FH przekłada się na ryzyko rozwoju ASCVD — ryzyko jest wyższe u osób 
+z wariantami LDLR null niż u osób z wariantami LDLR non-null, a także z wariantami patogennymi APOB 
+i PCSK9; 
+o FH jest chorobą dziedziczoną w sposób autosomalny dominujący, więc znalezienie wariantu patogennego 
+umożliwia skuteczną diagnostykę kaskadową; 
+o badanie genetyczne pozytywnie wpływa na rozpoczęcie leczenia obniżającego stężenie lipidów, jego 
+skuteczność i przestrzeganie terapii. 
+Wytyczne kliniczne  
+W wyniku wyszukiwania wytycznych klinicznych odnaleziono 11 dokumentów dotyczących diagnostyki rodzinnej 
+hipercholesterolemii. W wytycznych wskazano, że diagnostyka FH wśród dzieci i dorosłych opiera się głównie na 
+podstawie kryteriów fenotypowych, obejmujących ocenę i monitorowanie stężenia cholesterolu LDL, wywiad osobisty 
+i rodzinny oraz cechy kliniczne (np. żółtaki, przedwczesne CAD). Stosowane są także ustrukturyzowane kryteria lub ich 
+Badanie genetyczne w kierunku hipercholesterolemii rodzinnej u dzieci do 18 roku życia – NGS  
+ 
+ 
+ 10/88 
+adaptacje – m. in. the Dutch Lipid Clinic Network (DLCN), Simon Broome. Stanowisko Polskiego Towarzystwa 
+Kardiologicznego wskazuje, że najbardziej praktycznym podejściem w populacji pediatrycznej jest podejście opracowane 
+przez Simona Brooma (FEL 2024). Większość rekomendacji podkreśla konieczność jak najwcześniejszego wykrywania 
+zaburzeń lipidowych również w grupie osób z podwyższony ryzykiem rodzinnym wskazując, że jest to kluczowy element 
+dla podjęcia właściwej opieki nad pacjentem. Jednakże wytyczne z poszczególnych krajów różnią się pod względem 
+rekomendowanego wieku i kryteriów dodatkowych określających czas rozpoczęcia badań przesiewowych, w tym 
+uwzgledniających badania genetyczne u dzieci. 
+We wszystkich analizowanych dokumentach wskazano istotną rolę badań genetycznych w diagnostyce FH, jednak 
+w większości nie wskazując rekomendowanej konkretnej metody, którą powinny badania zostać wykonane. 
+We wszystkich dokumentach wytycznych wskazano, że zakres badania genetycznego powinien obejmować geny LDLR, 
+APOB, PCSK9, a jeżeli jest to możliwe, również geny związane z fenokopiami FH, takie jak: LDLRAP1, LIPA, APOE, 
+ABCG5 i ABCG8. W części wytycznych podkreślono, że badania genetyczne nie są konieczne do rozpoznania 
+hipercholesterolemii rodzinnej. Są natomiast wskazane w przypadku podejrzenia FH lub rozpoznania klinicznego, 
+wspierając prowadzenie kaskadowych badań przesiewowych u członków rodziny oraz pozwalają na stratyfikację ryzyka. 
+Jeśli ich wykonanie nie jest jednak możliwe, diagnozę należy postawić na podstawie kryteriów fenotypowych 
+(NLA 2026, CCS/CPCA 2022, FH Australasia Network Consensus Working Group 2021, ESC/EAS 2019, CCS 2018). 
+Wykonywanie badań genetycznych zalecane jest w ramach spersonalizowanego postępowania klinicznego (PTK i PTGC 
+2024), należy wykonać je u osób z pewnym lub prawdopodobnym rozpoznaniem FH, a także u krewnych obciążonych 
+ryzykiem FH (Sousa 2020). Polskie stanowisko PTK i PTGC 2024 zaleca badania genetyczne: 
+o u dzieci ze stężeniem cholesterolu LDL ≥160 mg/dl lub u dorosłych ze stężeniem LDL ≥190 mg/dl, z co najmniej 
+jednym krewnym pierwszego stopnia dotkniętym podobną chorobą lub z przedwczesną CAD lub gdy wywiad 
+rodzinny nie jest znany, 
+o u dzieci ze stężeniem cholesterolu LDL ≥190 mg/dl lub u dorosłych ze stężeniem LDL ≥250 mg/dl przy braku 
+wtórnej przyczyny dodatniego wywiadu rodzinnego, 
+o u pacjentów z klinicznym podejrzeniem FH na podstawie badania fizykalnego – żółtaki ścięgien w każdym 
+wieku i/lub obwódka starcza rogówki w wieku poniżej 45 lat. 
+Ponadto w stanowisku PTK i PTGC 2024 oraz amerykańskim konsensusie JACC 2018 wskazano, że badania genetyczne 
+można rozważyć:  
+o u dzieci z utrzymującym się (≥ 2 pomiary) poziomem LDL ≥160 mg/dl (bez widocznej wtórnej przyczyny 
+hipercholesterolemii), u których co najmniej u jednego z rodziców stwierdza się poziom LDL ≥190 mg/dl lub 
+występuje obciążenie rodzinne w wywiadzie hipercholesterolemią i przedwczesną CAD, 
+o u dorosłych, u których nie są dostępne wyniki poziomu LDL sprzed leczenia, ale u których występuje osobista 
+historia przedwczesnej CAD oraz obciążający wywiad rodzinny obejmujący hipercholesterolemię 
+i przedwczesną CAD oraz u dorosłych z hipercholesterolemią bez widocznej wtórnej przyczyny, z obciążającym 
+wywiadem rodzinnym.  
+Polskie stanowisko wskazuje, że w przypadku ujemnych wyników należy okresowo badania NGS powtarzać z uwagi na 
+poszerzającą się wiedzę na temat korelacji genotypowo-fenotypowych (PTK i PTGC 2024). 
+W czterech dokumentach nie zaleca się stosowania paneli obejmujących jedynie ograniczony zestaw wariantów 
+w obrębie genu LDLR, wprost wskazując, że kompleksowe sekwencjonowanie/NGS jest niezbędne/optymalne do 
+zapewnienia dokładnej diagnozy genetycznej (NLA 2026, PTK i PTGC 2024, EAS 2023, FH Australasia Network 
+Consensus Working Group 2021). W wytycznych EAS 2023 wskazano, że obecnie panele NGS są powszechnie 
+stosowane w diagnostyce HoFH, jednak ostatecznie zostaną zastąpione przez wysokoprzepustowe sekwencjonowanie 
+egzomu lub genomu. 
+Badania genetyczne w kierunku FH, zgodnie z analizowanymi wytycznymi, powinny być zlecane, wykonywane 
+i interpretowane w warunkach poradni zaburzeń lipidowych/kardiologicznej/genetycznej (PTK i PTGC 2024, FH 
+Australasia Network Consensus Working Group 2021, ESC/EAS 2019, CCS 2018). 
+ 
+Badanie genetyczne w kierunku hipercholesterolemii rodzinnej u dzieci do 18 roku życia – NGS  
+ 
+ 
+ 11/88 
+Opis ocenianej technologii medycznej/świadczenia zdrowotnego  
+Metoda sekwencjonowania następnej generacji (NGS) to wysokoprzepustowa technika umożliwiająca jednoczesną 
+analizę tysięcy do milionów cząsteczek DNA lub RNA, zapewniając znacznie większą czułość i dokładność niż tradycyjna 
+metoda Sangera. Polega na odczytywaniu sekwencji nukleotydów z precyzją do pojedynczej zasady, co czyni ją 
+kluczowym narzędziem w diagnostyce chorób genetycznych, szczególnie tych o dużej heterogeniczności klinicznej 
+i genetycznej. NGS jest szczególnie użyteczne, gdy potencjalnych genów kandydujących jest wiele, brak jest 
+jednoznacznej korelacji genotyp–fenotyp lub analizowane geny są duże. 
+Wyróżnia się trzy główne typy NGS: panele celowane (małe, średnie, duże), sekwencjonowanie eksomu (WES/CES) oraz 
+sekwencjonowanie całego genomu (WGS). Jakość wyników zależy od parametrów technicznych, takich jak głębokość 
+i pokrycie sekwencjonowania (np. ≥25× dla WGS, ≥80× dla WES, ≥100× dla paneli genowych; pokrycie ≥95–98%). 
+Technologia NGS diagnostyce hipercholesterolemii rodzinnej, umożliwia identyfikację mutacji w licznych genach 
+związanych z chorobą (m.in. LDLR, APOB, PCSK9, ABCG5/8, LDLRAP1, APOE, LPL). W przeciwieństwie do metod 
+tradycyjnych potrafi wykryć rzadkie, złożone oraz nietypowe warianty genetyczne. Jej zastosowanie pozwala na szybkie 
+potwierdzenie mutacji u pacjenta, bardziej precyzyjną stratyfikację ryzyka sercowo-naczyniowego oraz na rozpoczęcie 
+screeningu kaskadowego w rodzinie, co zwiększa wykrywalność FH i umożliwia wczesne wdrożenie leczenia zarówno 
+u pacjentów jak i krewnych z mutacją.  
+Wcześniejsze postępowanie administracyjne 
+Niniejsze świadczenie zostało zgłoszone przez ekspertów w toku projektu pn. „Odwrócona Piramida Świadczeń”. Na 
+podstawie raportu analitycznego AOTMiT pn. „Analiza propozycji nowych świadczeń dotyczących diagnostyki i leczenia 
+chorób układu dokrewnego w ramach ambulatoryjnej opieki specjalistycznej (opracowanie analityczne na potrzeby 
+Ministerstwa Zdrowia w ramach projektu: „Odwrócona Piramida Świadczeń” z dnia 18 czerwca 2025 r.) Prezes AOTMiT 
+wydał opinię. Prezes m in. uznał potrzebę dodatkowych konsultacji z ekspertami klinicznymi oraz płatnikiem publicznym 
+celem doprecyzowania zakresu świadczeń, miejsca jego realizacji lub zasad finansowania w odniesieniu do 
+29 analizowanych świadczeń zdrowotnych w tym badań genetycznych w kierunku hipercholesterolemii rodzinnej 
+u dzieci do 18 roku życia – NGS” co do których brak jest jednoznacznych zaleceń wytycznych klinicznych, a także istnieją 
+ograniczenia co do populacji i zakresu badań, w kontekście ich uwzględnienia w pakietach AOS w ramach projektu OPŚ. 
+Alternatywne technologie medyczne 
+Do genów związanych z występowaniem FH należą między innymi: LDLR, LDLRAP1, APOB, PCSK9, ABCG5, ABCG8, 
+APOB, APOE, APOA5, APOC2, LPL. W przypadku gdy nie jest znana mutacja u członków rodziny wykonanie badania 
+genetycznego metodą NGS pozwala wykonać panel genowy ukierunkowany na ww. geny w celu identyfikacji tego, 
+który jest odpowiedzialny za chorobę. NGS wykrywa mutacje punktowe, małe insercje/delecje, warianty splice-site m. in. 
+w LDLR, APOB, PCSK9. Panele NGS zapewniają szerokie pokrycie genów i wysoką wykrywalność zmian FH. 
+Oprócz paneli wielogenowych możliwe jest wykonanie testów ukierunkowanych na konkretny – znany wariat mutacji 
+lub testów analizujących niewielką liczbę wariantów patogennych w FH. Badania takie jak sekwencjonowanie metodą 
+Sangera, które jest klasyczną metodą sekwencjonowania pojedynczych egzonów/genów najczęściej stosowane jest 
+w przypadku, gdy znany jest wariant patogenny FH u krewnego I lub II stopnia. W takiej sytuacji wystarczające może 
+być przeprowadzenie badania genetycznego ukierunkowanego na ten konkretny gen metodami prostszymi i tańszymi 
+niż NGS. MLPA (ang. Multiplex Ligation-dependent Probe Amplification) to metoda, która wykrywa duże delecje i duplikacje 
+w genach związanych z FH i często jest wykorzystywana jako uzupełnienie badania NGS. 
+Większość wytycznych nie wskazuje metody genetycznej rekomendowanej do identyfikacji mutacji. W czterech z 11 
+wytycznych nie zaleca się stosowania paneli obejmujących jedynie ograniczony zestaw wariantów w obrębie genu LDLR, 
+wprost wskazując, że kompleksowe sekwencjonowanie/NGS jest niezbędne/optymalne do zapewnienia dokładnej 
+diagnozy genetycznej. 
+W opinii ekspertów klinicznych „badanie genetyczne z zastosowaniem metody NGS stanowi obecnie złoty standard 
+diagnostyczny w wykrywaniu hipercholesterolemii rodzinnej, umożliwiając wykrycie zarówno mutacji o charakterze 
+Badanie genetyczne w kierunku hipercholesterolemii rodzinnej u dzieci do 18 roku życia – NGS  
+ 
+ 
+ 12/88 
+SNV (ang. Single Nucleotide Variants – warianty pojedynczego nukleotydu), jak i CNV (ang. Copy Number Variant – 
+warianty liczby kopii). Ich identyfikacja w niektórych przypadkach może być związana z koniecznością potwierdzenia 
+obecności wariantu SNV metodą Sangera, a wariantu CNV metodą MLPA.” 
+Podsumowując komparatory dla panelu celowanego NGS stanowić mogą strategie etapowej diagnostyki, w tym 
+z wykorzystaniem metod takich jak sekwencjonowanie metodą Sangera, MLPA. 
+Wybór populacji docelowej 
+Populacja, której dotyczy zlecenie obejmuje dzieci i młodzież poniżej 18 r. ż. z podejrzeniem hipercholesterolemii 
+rodzinnej. Wytyczne europejskie ESC&EAS wskazują, że testy genetyczne powinny być wykonywane w dzieciństwie od 
+5. roku życia, jako element diagnostyki i kaskadowego badania rodzin. Przegląd pozostałych wytycznych wskazuje na 
+zróżnicowany wiek, od którego zaleca się wykonywanie badań. Jednakże należy podkreślić, że hipercholesterolemia 
+rodzinna jest chorobą dziedziczną i wczesne wykrycie pozwala po pierwsze wdrożyć skuteczne postępowanie 
+terapeutyczne a także zidentyfikować krewnych, którzy również mogą być obciążeni chorobą – w tym przede wszystkim 
+krewnych I i II stopnia.  
+Analiza kliniczna 
+Metodyka 
+W wyniku wyszukiwania systematycznego do analizy włączono 2 badania – Klancar 2015, Luirink 2019 
+Charakterystyka badań pierwotnych 
+Do badania Klancar 2015 włączono 272 dzieci z narodowego, powszechnego programu przesiewowego w wieku 5 lat 
+(średnia wieku: 7,3 ± 3,1 lat) z podwyższonym stężeniem TC >6 mmol/l (231,7 mg/dl) lub podwyższonym stężeniem TC 
+>5 mmol/l (193,1 mg/dl) oraz dodatnim wywiadem rodzinnym w kierunku przedwczesnych powikłań 
+sercowo‑naczyniowych. W populacji tej wykonano badanie NGS obejmujące sekwencjonowanie regionów kodujących 
+i promotorowych genów LDLR, PCSK9, APOE oraz część eksonu 26 genu APOB. 
+Populację badania Luirink 2019 stanowili pacjenci w wieku 0-19 lat (średnia wieku 9,6 ± 3,6 lat) zidentyfikowani podczas 
+skriningu kaskadowego z potwierdzonym molekularnie rozpoznaniem HeFH (przynajmniej jeden patogenny wariant 
+w genie LDLR wykryty w badaniu kaskadowym z zastosowaniem metody PCR) oraz stężeniem LD-C > 8,36 mmol/L). 
+W populacji tej wykonano badanie NGS obejmujące sekwencjonowanie 29 genów, w tym: ABCA1, ABCG5, ABCG8, 
+APOA5, APOB, CYP27A1, CYP7A1, LDLR, LDLRAP1, LMF1, LPL, MTTP, PCSK9. 
+Wyniki badań 
+U 57% dzieci (155 dzieci), u których wykonano badanie NGS w badaniu Klancar 2015 potwierdzono genetyczne 
+rozpoznanie hipercholesterolemii rodzinnej. Warianty patogenne (heterozygotyczne) związane z FH zidentyfikowano 
+u 38,6% dzieci (105 dzieci) w genie LDLR oraz u 18,4% dzieci (50 dzieci) w genie APOB. U żadnego dziecka nie wykryto 
+wariantów patogennych w genie PCSK9. Oszacowany na podstawie uzyskanych wyników oraz wartości dotyczących 
+częstości występowania FH w populacji (1:500) szacowany odsetek wykrywania FH w programie badań przesiewowych 
+prowadzonych w latach 2009–2013 (5 lat) wyniósł – 53,6% (95% CI: 34,5%–72,8%). 
+Heterozygotyczne patogenne warianty zidentyfikowane metodą PCR w badaniu Luirink 2019 w ramach skriningu 
+kaskadowego zostały potwierdzone metodą NGS u wszystkich pacjentów z HeFH (n=43). U żadnego z 43 pacjentów 
+nie zidentyfikowano dodatkowych patogennych wariantów w genach LDLR ani APOB. U 2 spokrewnionych pacjentów 
+wykryto mutację typu „gain‑of‑function” w genie PCSK9 (c.658G>A, p.Ala220Thr). Istotnym ograniczeniem 
+odnalezionych badań jest brak grupy kontrolnej oraz rozbieżność w zakresie liczby ocenianych w panelu genów. 
+Rejestry kliniczne 
+Na świecie funkcjonuje szereg rejestrów dedykowanych pacjentom z hipercholesterolemią rodzinną (FH), obejmujących 
+zarówno populacje krajowe, jak i międzynarodowe. Rejestry te stanowią kluczowe narzędzie w doskonaleniu 
+diagnostyki, monitorowaniu wyników leczenia oraz rozwoju badań nad FH. Ich wspólną cechą jest systematyczne 
+Badanie genetyczne w kierunku hipercholesterolemii rodzinnej u dzieci do 18 roku życia – NGS  
+ 
+ 
+ 13/88 
+gromadzenie danych klinicznych, demograficznych, rodzinnych oraz laboratoryjnych, co umożliwia ocenę praktyki 
+klinicznej i identyfikację luk w opiece nad pacjentami.  
+Rejestry międzynarodowe 
+Globalne rejestry, takie jak HICC (pacjenci z HoFH) oraz EAS FHSC (pacjenci z HoFH i HeFH), integrują dane z wielu 
+krajów, pozwalając na analizę dużych populacji pacjentów z HoFH i HeFH, tym samym dokładne i wiarygodne określenie 
+występowania schorzenia oraz porównywanie praktyk terapeutycznych między regionami.  
+Familial Hypercholesterolaemia Studies Collaboration to globalny rejestr, który w ramach badania przekrojowego 
+przeanalizował dane dzieci i młodzież poniżej 18. roku życia z kliniczną lub genetyczną diagnozą HeFH w okresie od 
+1.10. 2015 r. do 31.01.2021 r. pochodzące z 48 krajów, w tym również z Polski. Główne wyniki badania wskazują, że 
+mediana wieku w momencie rejestracji w rejestrze wynosiła 9,6 lat (IQR 5,8–13,2). U 89,9% włączonych osób 
+ostatecznie potwierdzono genetycznie diagnozę rodzinnej hipercholesterolemii, a u 10,1% postawiono diagnozę 
+kliniczną. Diagnoza genetyczna była częstsza u dzieci i nastolatków z krajów o wysokich dochodach (92,4%) niż u dzieci 
+i nastolatków z krajów o niskich dochodach. Objawy fizyczne związane z rodzinną hipercholesterolemią, czynniki ryzyka 
+sercowo-naczyniowego i choroby sercowo-naczyniowe były rzadkie. W porównaniu z diagnostyką genetyczną, 
+stosowanie niedostosowanych kryteriów klinicznych przeznaczonych dla osób dorosłych i opierających się na bardziej 
+skrajnych fenotypach może spowodować, że 50–75% dzieci i nastolatków z rodzinną hipercholesterolemią nie zostanie 
+zidentyfikowanych. 
+Rejestry polskie 
+Rejestr Hipercholesterolemii Rodzinnej w Polsce został utworzony na mocy rozporządzenia Ministra Zdrowia z dnia 
+8 stycznia 2020 r. w sprawie Rejestru Hipercholesterolemii Rodzinnej. Akt ten ustanowił ramy prawne funkcjonowania 
+rejestru, określając zarówno podmiot odpowiedzialny za jego prowadzenie – Uniwersyteckie Centrum Kliniczne 
+w Gdańsku, jak i zasady gromadzenia, przetwarzania oraz udostępniania danych medycznych. Utworzenie rejestru 
+stanowiło element odpowiedzi systemu ochrony zdrowia na szeroko udokumentowany problem niedodiagnozowania 
+hipercholesterolemii rodzinnej w populacji polskiej. Dane pacjentów z FH zbierane są również w ramach rejestru 
+pacjentów kardiologicznych TERCET prowadzonego w Śląskim Centrum Chorób Serca w Zabrzu od 2006 r. Rolę 
+rejestru pełni również System Monitorowania Programów Terapeutycznych NFZ w ramach którego zbierane są dane 
+kliniczne o pacjentach (dorosłych i dzieciach) zakwalifikowanych do programu lekowego B. 101 „Leczenie pacjentów 
+z zaburzeniami lipidowymi (ICD-10: E78.01, I21, I22, I25).  
+Rejestry krajowe zagraniczne 
+W wielu krajach funkcjonują krajowe rejestry FH, m. in. USA (CASCADE FH® Registry – Clinical), Wielkiej Brytanii (The 
+Simon Broome register, Paediatric FH Register), Kanadzie (FH Canada), Niemczech (CaReHigh), Łotwie (LRFH), Francji 
+(REFERCHOL), Czechach (MedPed Database). Rejestry te mają kluczowe znaczenie w zakresie organizacji opieki nad 
+pacjentami na poziomie lokalnym.  
+W większości krajów rejestry zawierają dane zarówno dla dorosłych jak i dzieci. Wyjątek stanowi Wielka Brytania, 
+w której zidentyfikowano odrębny rejestr dla populacji pediatrycznej, który powstał, w odpowiedzi na zalecenia NICE, 
+w 2012 r., jego celem jest ocena skuteczności i bezpieczeństwa terapii obniżającej poziom cholesterolu, stan zdrowia 
+i rozwój młodych osób z FH.  
+Zakres danych gromadzonych w ramach rejestrów obejmuje najczęściej: informacje demograficzne, szczegóły dotyczące 
+rozpoznania klinicznego i/lub genetycznego, wyniki badań laboratoryjnych i obrazowych, historię rodzinną, stosowaną 
+farmakoterapię oraz dane dotyczące zdarzeń klinicznych. Zebrany materiał umożliwia prowadzenie badań 
+obserwacyjnych, analiz porównawczych oraz tworzenie zaleceń praktyki klinicznej. W części rejestrów wskazano 
+również na gromadzenie danych z zakresu wykonywania testów genetycznych (HICC, EAS FHSC, REFERCHOL). 
+Wspólnym elementem większości rejestrów jest wdrażanie i ocena skuteczności badań kaskadowych, które stanowią 
+najefektywniejszą metodę wykrywania nowych przypadków FH.  
+ 
+ 
+Badanie genetyczne w kierunku hipercholesterolemii rodzinnej u dzieci do 18 roku życia – NGS  
+ 
+ 
+ 14/88 
+Opinie ekspertów klinicznych 
+Otrzymano opinie od 3 konsultantów krajowych: w dziedzinie kardiologii dziecięcej, laboratoryjnej genetyki medycznej 
+oraz endokrynologii i diabetologii dziecięcej.  
+Zasadność finansowania badania ze środków publicznych 
+Eksperci kliniczni podkreślają, że finansowanie badania genetycznego NGS w kierunku hipercholesterolemii rodzinnej 
+u dzieci jest uzasadnione ze względu na możliwość wczesnej identyfikacji chorych oraz wdrożenie odpowiedniego 
+leczenia i stylu życia, co może zapobiec powikłaniom sercowo‑naczyniowym. W opinii konsultanta krajowego 
+w dziedzinie endokrynologii i diabetologii dziecięcej badania genetyczne stanowią jedyne skuteczne potwierdzenie 
+rodzinnej hipercholesterolemii i odróżnienie jej od innych hipercholesterolemii. Zdaniem konsultant krajowej 
+w dziedzinie laboratoryjnej genetyki medycznej z uwagi na trwające prace dotyczące przygotowania katalogu badań 
+genetycznych w AOS, świadczenie będzie mieścić się w kategorii małego panelu NGS i nie powinno stanowić odrębnej 
+technologii wymagającej oddzielnej procedury. W opinii ekspertki utworzenie osobnej procedury dla FH mogłoby 
+prowadzić do niepotrzebnej fragmentacji katalogu świadczeń i powielania technologii diagnostycznych. 
+Trafność metody diagnostycznej wnioskowanego badania 
+Wszyscy eksperci (3/3) zgodnie wskazują, że najbardziej trafną metodą diagnostyczną w kierunku FH u dzieci jest 
+sekwencjonowanie nowej generacji (NGS). Metoda NGS umożliwia jednoczesną analizę najważniejszych genów 
+odpowiedzialnych za hipercholesterolemię rodzinną. Panel genowy obejmujący geny LDLR, APOB, PCSK9, LDLRAP1 
+i APOE odpowiada obowiązującym standardom diagnostycznym. Eksperci podkreślają wysoką czułość NGS 
+w wykrywaniu wariantów punktowych oraz małych insercji i delecji. W diagnostyce, w tym różnicowej dodatkową 
+wartość stanowi analiza genów ABCG5, ABCG8, APOB, APOA5, APOC2, GPIHBP1, LMF1 oraz LPL. 
+Szacowana liczebność populacji docelowej 
+Konsultant krajowa w dziedzinie kardiologii dziecięcej zaznacza, że w Polsce na hipercholesterolemię rodzinną choruje 
+kilka tysięcy dzieci. Ekspertka jednocześnie wskazuje, że dokładna liczba kwalifikujących się dzieci będzie możliwa do 
+oszacowania dopiero po wprowadzeniu przesiewu lipidowego w bilansie 6‑latka. Konsultant krajowa w dziedzinie 
+laboratoryjnej genetyki medycznej szacuje, że rocznie do badania NGS kwalifikować się może około 300–500 
+pacjentów. Zdaniem ekspertki liczba ta może rosnąć wraz z rozwojem diagnostyki i programów wykrywania rodzinnego. 
+W opinii konsultanta krajowego w dziedzinie pediatrii oraz endokrynologii i diabetologii dziecięcej liczbę dzieci 
+kierowanych na badanie można szacować na około 150-200 dzieci rocznie. 
+Kryteria włączenia i wykluczenia do badania 
+Eksperci wskazują, że do badania powinny być kwalifikowane dzieci z utrzymującym się podwyższonym LDL‑C oraz 
+z dodatnim wywiadem rodzinnym. Włączenie do badania uzasadnia także potrzeba diagnostyki kaskadowej w rodzinach 
+z potwierdzonymi mutacjami. Kryteria wykluczenia obejmują wtórne przyczyny hipercholesterolemii, takie jak 
+niedoczynność tarczycy, zespół nerczycowy czy choroby wątroby. 
+Poradnie specjalistyczne kierujące na badania 
+Zdaniem ekspertów świadczenie powinno być realizowane w poradniach genetycznych, endokrynologicznych, 
+diabetologicznych, metabolicznych oraz – w zakresie interpretacji wyników – z udziałem poradni genetycznej. 
+Przegląd rekomendacji refundacyjnych 
+W ramach analizy wytycznych refundacyjnych zidentyfikowano informacje dotyczące finansowania diagnostyki 
+hipercholesterolemii rodzinnej u dzieci i młodzieży przy użyciu testów genetycznych, w tym szczególnie NGS, dla 
+Wielkiej Brytanii, Francji, Austrii, Czech, Niemiec, USA. W Wielkiej Brytanii, Czechach i Niemczech oraz USA 
+uwzględniono metodę NGS, natomiast w Australii określono jedynie zakres badanych genów, bez wskazania metody. 
+W USA refundacja badań genetycznych zależy od konkretnego ubezpieczyciela oraz spełniania określonych kryteriów 
+klinicznych. Rekomendowane panele genetyczne najczęściej obejmują geny LDLR, PCSK9 i APOB, oraz inne dodatkowe 
+geny w zależności od kraju. W części państw, tj. Wielkiej Brytanii, Czechach, Niemczech prowadzone są programy 
+przesiewowe u dzieci w kierunku FH oparte na testach genetycznych w ściśle określonej populacji. We Francji badania 
+Badanie genetyczne w kierunku hipercholesterolemii rodzinnej u dzieci do 18 roku życia – NGS  
+ 
+ 
+ 15/88 
+NGS u dzieci nie są refundowane, jednak HAS wydało pozytywną opinię w zakresie tworzenia programów badań 
+przesiewowych w kierunku FH, w tym uwzględniających badania genetyczne wskazując, że obszar ten zostanie 
+uwzględniony przy tworzeniu wytycznych klinicznych.  
+Przegląd analiz ekonomicznych 
+W wyniku przeprowadzonego przegląd analiz ekonomicznych nie zidentyfikowano badań spełniających wszystkie 
+przyjęte kryteria włączenia, tj. odnoszących się jednocześnie do populacji pediatrycznej (≤18 r.ż.) z podejrzeniem FH lub 
+rozpoznaniem HeFH oraz do interwencji w postaci paneli celowanych NGS. Główne ograniczenia dostępnych badań 
+obejmowały: analizę populacji mieszanych wiekowo, brak możliwości wyodrębnienia wyników dla dzieci, ocenę 
+szerokich strategii badań przesiewowych zamiast konkretnych technologii diagnostycznych oraz niedostateczne 
+raportowanie rodzaju zastosowanych testów genetycznych. 
+Dostępne dowody koncentrują się przede wszystkim na szerokich strategiach identyfikacji przypadków, w tym 
+kaskadowym screeningu FH, często w połączeniu z oznaczeniami lipidowymi lub ogólnymi testami genetycznymi. 
+Wyniki wskazują, że strategie obejmujące badanie krewnych osób z rozpoznanym FH mogą być potencjalnie efektywne 
+kosztowo, jednak skuteczność zależy od organizacji programu i stosowanych metod diagnostycznych. Ponadto 
+dostępne dane wskazują, że powszechne badania przesiewowe w wybranych grupach wiekowych, a także połączenie 
+wczesnego screeningu dzieci i dalszego badania członków rodziny w przypadku zidentyfikowania mutacji, mogą 
+stanowić potencjalnie efektywne kosztowo podejścia na poziomie populacyjnym, choć szczegółowe porównania 
+i jednoznaczne wnioski są ograniczone. 
+Analiza wpływu na budżet płatnika publicznego 
+Aktualny stan finansowania 
+Warunki realizacji oraz finansowania badań genetycznych w kierunku chorób metabolicznych w ramach ambulatoryjnej 
+opieki specjalistycznej określają:  
+o Rozporządzenie Ministra Zdrowia z dnia 6 listopada 2013 r. w sprawie świadczeń gwarantowanych z zakresu 
+ambulatoryjnej opieki specjalistycznej (t.j. Dz. U. z 2016 r. poz. 357 z późn. zm.); 
+o Zarządzenie Nr 167/2019/DSOZ Prezesa Narodowego Funduszu Zdrowia z dnia 29 listopada 2019 r. 
+w sprawie określenia warunków zawierania i realizacji umów w rodzaju świadczenia zdrowotne kontraktowane 
+odrębnie (NFZ z 2019 r. poz. 167 z późn. zm.). 
+Zgodnie z rozporządzeniem finansowaniu podlegają, w ramach kompleksowej diagnostyki genetycznej chorób 
+nienowotworowych, „Badania metodami biologii molekularnej (PCR i jej modyfikacje, RFLP, SSCP, HD, 
+sekwencjonowanie i inne) dobranymi w zależności od wielkości i rodzaju mutacji” przy czym kryteria kwalifikacji do 
+świadczenia obejmują „choroby metaboliczne uwarunkowane genetycznie (dla których nie ma odrębnych poradni 
+specjalistycznych)”. Jednocześnie diagnostyka i leczenie pacjentów z podejrzeniem i rozpoznaniem hipercholesterolemii 
+rodzinnej odbywa się w ramach poradni metabolicznych, poradni endokrynologicznych oraz poradni diabetologicznych. 
+Tym samym kryterium to nie jest możliwe do spełnienia „per se”. Z informacji uzyskanych od ekspertów klinicznych 
+z uwagi na konieczność potwierdzenia badaniami genetycznymi rozpoznania hipercholesterolemii rodzinnej diagnostyka 
+genetyczna zaburzeń lipidowych u dzieci jest realizowane w laboratoriach genetycznych w zakresie finansowania 
+pokrywanego z hospitalizacji pacjentów lub na podstawie skierowania z poradni specjalistycznych (AOS) w ramach 
+kompleksowej diagnostyki genetycznej w kierunku chorób nienowotworowych (SOK). 
+W związku z powyższym, celem oceny obecnej skali finansowania badań genetycznych w przedmiotowej populacji 
+uwzględniono dane sprawozdawczo-rozliczeniowe NFZ pozyskane za lata 2019- październik 2025 obejmujące 
+realizację świadczeń (produktów rozliczeniowych) 5.10.00.0000043 „kompleksowa diagnostyka genetyczna chorób 
+nienowotworowych z uwzględnieniem cytogenetycznych badań molekularnych” finansowanych w ramach SOK u dzieci 
+do 18 roku życia z rozpoznaniem głównym ICD-10 „E78.0 Czysta hipercholesterolemia”. Analiza objęła pacjentów 
+w następujących zakresach (produkty kontraktowe) :  
+o badania genetyczne - świadczenia diagnostyki genetycznej udzielane osobom do ukończenia 18 roku życia 
+(11.1210.160.02); 

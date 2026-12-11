@@ -1,0 +1,129 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9272-175-2025-zlc",
+ "pola": {
+  "produkt": "Carvykti, Ciltacabtagene autoleucel, dyspersja do infuzji, 3,2 × 10^6 - 1,0 × 10^8 komórek, 1 worek, GTIN: 05413868121568",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1831.2025.15.PRU; 23.09.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "19.12.2025r. DPL.423.1.7.2025 Paweł Trelski Janssen-Cilag Polska Sp.z o.o. Wnioskodawca odniósł się do przedstawionej skuteczności Carvykti w zakresie PFS w badaniu CARTITUDE-4. Wnioskodawca potwierdził uwzględnienie wskazanej przez Agencję niepewności dotyczącej równoważności terapeutycznej między PCd i Pd. Wyjaśniono, iż w analizie ekonomicznej zróżnicowano efektywności PCd i Pd - uwzględniono wyższą skuteczność dla PCd w porównaniu do Pd zarówno w odniesieniu do PFS jak i OS. Uwaga nie wpływa na wnioskowanie."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 175/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/175/AW/175_AW_Carvykti_DPL.423.1.7.2025_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "2fdfa87b919d4105b5ecbd214990e7e670f460bf1b9f953976fbbade441f91b6",
+   "rozmiar": 6937453,
+   "tekst": "teksty/aotmit/2025/175/AW_2fdfa87b91.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/175_AW_2fdfa87b_175_AW_Carvykti_DPL.423.1.7.2025_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 175/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/175/AW/175_AW_Carvykti_DPL.423.1.7.2025_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "133473dace67f364bb98db64d082d2d695798f0ef72ffb56aa2ae32441203e9f",
+   "rozmiar": 12188489,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/175_AW_133473da_175_AW_Carvykti_DPL.423.1.7.2025_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna Aneks do zlecenia 175/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/175/AW/175_AW_Carvykti_DPL.423.1.7.2025_AKL_ANEKS.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "32f2f0f11904d8fe52715535e128c7b89ba6bfe6f16ec59b7d1f74e5326fb539",
+   "rozmiar": 2942583,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/175_AW_32f2f0f1_175_AW_Carvykti_DPL.423.1.7.2025_AKL_ANEKS.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna Dodatkowa do zlecenia 175/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/175/AW/175_AW_Carvykti_DPL.423.1.7.2025_Analiza_dodatkowa.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "60bca2e95cf3a0d786ca31b96262473a162ca0dc0f5ac3fe3e7f6d6c7d02d02a",
+   "rozmiar": 8695999,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/175_AW_60bca2e9_175_AW_Carvykti_DPL.423.1.7.2025_Analiza_dodatkowa.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 175/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/175/AW/175_AW_Carvykti_DPL.423.1.7.2025_CUA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "dbf0c1f0c93043d743873b1035d49cc3a6001c6268a14f427e4b7b119d3486cc",
+   "rozmiar": 9878082,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/175_AW_dbf0c1f0_175_AW_Carvykti_DPL.423.1.7.2025_CUA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 175/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/175/AW/175_AW_Carvykti_DPL.423.1.7.2025_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "31088b3eb721611c417ec696b7117d501a105151d9f6ba30779e83d6bcff59b1",
+   "rozmiar": 3018574,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/175_AW_31088b3e_175_AW_Carvykti_DPL.423.1.7.2025_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 175/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/175/AW/175_AW_Carvykti_DPL.423.1.7.2025_odpowiedz%20na%20minimalne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "6bd3b283bf7dd9478a4a6af69aa0943612fe8b7154ee73356122f101a84b8065",
+   "rozmiar": 3427857,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/175_AW_6bd3b283_175_AW_Carvykti_DPL.423.1.7.2025_odpowiedz_20na_20minimalne.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 175/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/175/AWA/175_DPL.423.1.7.2025_AWA_Carvykti_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "5256e35b26e28af0df60f15513067ce298b4373592014aa4dd511bee03ab3beb",
+   "rozmiar": 1099939,
+   "tekst": "teksty/aotmit/2025/175/AWA_5256e35b26.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/175_AWA_5256e35b_175_DPL.423.1.7.2025_AWA_Carvykti_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 175/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/175/UW/175_UW_Carvykti_DPL.423.1.7.2025.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "2d3a18d2f18954b8984a82ce2fb57c730c56410df3d2cac17c14c607871e13b4",
+   "rozmiar": 43864,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/175_UW_2d3a18d2_175_UW_Carvykti_DPL.423.1.7.2025.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 191/2025 do zlecenia: 175/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/175/SRP/20251222%20uchwała%20408%20stanowisko%20191%20Carvykti%20artykuł%2035%20zacz%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "c9dbc0b63ae789a96893ad95db21c02afdfc50a7a0c74e003c714c07e7611c65",
+   "rozmiar": 425804,
+   "tekst": "teksty/aotmit/2025/175/SRP_c9dbc0b63a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/175_SRP_c9dbc0b6_20251222_20uchwaa_20408_20stanowisko_20191_20Carvykti_20artyku_2035_20zacz_20REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 207/2025 do zlecenia MZ 175/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/175/REK/Rekomendacja%20207_2025%20Carvykti%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "7b759b42e3e2451b6a63adc588c4a55fd17771834099d289dc42adcf3d505c6a",
+   "rozmiar": 433798,
+   "tekst": "teksty/aotmit/2025/175/REK_7b759b42e3.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/175_REK_7b759b42_Rekomendacja_20207_2025_20Carvykti_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Paweł Trelski Janssen-Cilag Polska Sp.z o.o."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Carvykti (ciltacabtagene autoleucel) w ramach programu lekowego B.54. „Leczenie chorych na szpiczaka plazmocytowego (ICD-10: C90.0)””",
+ "awa_nr": "DPL.423.1.7.2025",
+ "utworzono": "2025-09-24 14:11:04",
+ "poprawiono": "2026-01-02 11:01:40",
+ "data_wplyniecia": "2025-09-23",
+ "nr": "175/2025",
+ "lp": 175,
+ "rok": 2025,
+ "produkt_lista": "Carvykti, Ciltacabtagene autoleucel, dyspersja do infuzji, 3,2 × 10^6 - 1,0 × 10^8 komórek, 1 worek, GTIN: 05413868121568",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

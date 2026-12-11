@@ -1,0 +1,111 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/8965-50-2025-zlc",
+ "pola": {
+  "produkt": "Trodelvy, Sacituzumabum govitecanum, Proszek do sporządzania koncentratu roztworu do infuzji, 200 mg, 1 fiol., GTIN: 05391507146816",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.4447.2024.15.MKO; 28.03.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "17.07.2025r. OT.423.1.26.2025 Piotr Miazga Gilead Sciences Poland Sp. z o.o. Uwaga nr 1 Rozdz. 4.1.3.2, str. 38, Rozdz. 4.1.4, str. 39, Rozdz. 10 str. 85 Wnioskodawca podtrzymuje stanowisko, że metaanaliza badań zgodnych z populacją docelową objętą wnioskiem o refundację w pełny i wyczerpujący sposób przedstawia oczekiwane efekty kliniczne możliwe do uzyskania w populacji docelowej i stanowi odpowiednią podstawę do wnioskowania o efektywności klinicznej i kosztowej terapii sacytuzumabem gowitekanem. Agencja podtrzymuje swoje stanowisko, że wnioski oparte o badanie rejestracyjne TROPiCS-02 są najbardziej adekwatne dla podejmowania decyzji w zakresie refundowania wnioskowanego leku w polskiej populacji. Należy zaznaczyć, że różnicę odnotowano nie tylko w zakresie rasy pacjentów, ale również w zakresie komparatora – ramię chemioterapii w badaniu rejestracyjnym bardziej odpowiada praktyce klinicznej w Polsce. Uwaga nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 50/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/050/AW/50_APD_Trodelvy_HR+_HER2-_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "1ea898efc2d20f8417b7c578b628d669dcd05dabe2a90f9a6e2449f24bd6469a",
+   "rozmiar": 7195277,
+   "tekst": "teksty/aotmit/2025/050/AW_1ea898efc2.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/050_AW_1ea898ef_50_APD_Trodelvy_HR__HER2-_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 50/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/050/AW/50_AKL_Trodelvy_HR+_HER2-_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "2175d15939294557e11bac57b733e77385da5328bb45a91c693077f5e0a508f3",
+   "rozmiar": 14386938,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/050_AW_2175d159_50_AKL_Trodelvy_HR__HER2-_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 50/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/050/AW/50_AE_Trodelvy_HR+HER2-_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "658b45f88703682eaa2d8a49896397a7934eee58d792ac512643c27a80f877a7",
+   "rozmiar": 9103640,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/050_AW_658b45f8_50_AE_Trodelvy_HR_HER2-_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 50/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/050/AW/50_BIA_Trodelvy_HR+HER2-_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "e66c155570f5009adc19c79dd69631b98dd817aae0404b789f9f711e9db880ac",
+   "rozmiar": 8917908,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/050_AW_e66c1555_50_BIA_Trodelvy_HR_HER2-_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 50/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/050/AW/50_Trodelvy_HR+HER2-_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "24c80a7909ea37e8ed9072f776f74e6e00a064d28cbcfef725a329e8bbb261fb",
+   "rozmiar": 658805,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/050_AW_24c80a79_50_Trodelvy_HR_HER2-_czarne.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 50/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/050/AWA/50_OT.423.1.26.2025_Trodelvy_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "3c85c56c22bf73350d5e970c35857f0de4c2e96992c4ae3fd574cd7b3099e741",
+   "rozmiar": 1682173,
+   "tekst": "teksty/aotmit/2025/050/AWA_3c85c56c22.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/050_AWA_3c85c56c_50_OT.423.1.26.2025_Trodelvy_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 50/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/050/UW/50_UW_FORM_OT.423.1.26.2025_Trodelvy.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "b38595a6680e4b6eff1d749eeb5761f1c933c7c556247923ad51589a3e42b723",
+   "rozmiar": 41122,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/050_UW_b38595a6_50_UW_FORM_OT.423.1.26.2025_Trodelvy.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 93/2025 do zlecenia 50/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/050/SRP/U_222_20250723_s_93_Trodelvy_w_ref_zacz_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "be99e19dd27d254b6432515481bf3bb296a82306a23e5acc8ca5492d56a6a1e9",
+   "rozmiar": 485823,
+   "tekst": "teksty/aotmit/2025/050/SRP_be99e19dd2.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/050_SRP_be99e19d_U_222_20250723_s_93_Trodelvy_w_ref_zacz_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 99/2025 do zlecenia 50/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/050/REK/2025%2007%2025%20BP%20Rekomendacja%20nr%2099%202025%20Trodelvy%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "82fccd3e82b1eb7e99a0fad9d42283f1b63baceea78119b6bebc5175c62f1671",
+   "rozmiar": 360784,
+   "tekst": "teksty/aotmit/2025/050/REK_82fccd3e82.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/050_REK_82fccd3e_2025_2007_2025_20BP_20Rekomendacja_20nr_2099_202025_20Trodelvy_20BIP_20REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Piotr Miazga Gilead Sciences Poland Sp. z o.o."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Trodelvy (sacituzumabum govitecanum) w ramach programu lekowego: „Leczenie chorych na raka piersi (ICD-10: C50)”",
+ "awa_nr": "OT.423.1.26.2025",
+ "utworzono": "2025-04-16 14:43:20",
+ "poprawiono": "2025-08-18 15:06:05",
+ "data_wplyniecia": "2025-03-28",
+ "nr": "50/2025",
+ "lp": 50,
+ "rok": 2025,
+ "produkt_lista": "Trodelvy, Sacituzumabum govitecanum, Proszek do sporządzania koncentratu roztworu do infuzji, 200 mg, 1 fiol., GTIN: 05391507146816",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

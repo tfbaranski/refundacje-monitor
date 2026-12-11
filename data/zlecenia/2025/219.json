@@ -1,0 +1,102 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9371-219-2025-zlc",
+ "pola": {
+  "produkt": "Beyonttra, Acoramidisum, tabl. powl., 356 mg, 120 szt., GTIN: 04057598029926",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2318.2025.10.DGO; 21.11.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "26.02.2026r. DOWM.423.1.1.2025 Zbigniew Pawłowski Stowarzyszenie Rodzin z Amyloidozą TTR Uwagi ogólne, wyrażające poparcie dla refundacji wnioskowanej technologii. Prezes Stowarzyszenie podkreśla, że ATTR-CM jest chorobą postępującą a nawet umiarkowane zahamowanie progresji przekłada się na istotne kliniczne i społeczne korzyści. Uwagi nie wpływają na wnioskowanie z AWA. Rozpatrzono Krzysztof Orłowski Bayer sp. z o.o. Uwaga 1: Dotyczy zasadności wyboru przedstawionej przez wnioskodawcę techniki analitycznej w analizie ekonomicznej. Analitycy Agencji podtrzymują stanowisko dot. ograniczeń wykorzystanej metody. Uwaga 2: Dotyczy zasadności założeń i liczby czynników wpływających na wynik, przyjętych w analizie ekonomicznej wnioskodawcy. Analitycy Agencji podtrzymują stanowisko przedstawione w AWA – uwaga dotyczy zastrzeżeń wynikających z przyjętej techniki analitycznej. Uwaga 3: Dotyczy braku danych nt. różnic w compliance dla porównywalnych leków oraz zasadności założeń przyjętych przez wnioskodawcę w analizie wpływu na budżet (przy możliwym wpływie potencjalnych różnic na udział rynkowy wnioskowanej technologii). Analitycy Agencji podtrzymują stanowisko dot. celowości oszacowania wpływu ww. czynnika w analizie wpływu na budżet. Uwaga 4: Dotyczy zasad naliczania kosztów przyjętych w modelu obliczeniowym analizy wpływu na budżet. Analitycy Agencji podtrzymują stanowisko zawarte w AWA i zwracają uwagę, że: • w zaktualizowanej wersji modelu wnioskodawcy pacjentom rozpoczynającym leczenie w dwunastym miesiącu I roku analizy przypisano 365,25 dnia leczenia w II roku, to jest nie zliczono kosztów leczenia w ostatnim miesiącu roku poprzedniego; • deklarowany mechanizm naliczania kosztów prowadzi do całkowitego pominięcia kosztów leczenia pacjentów rozpoczynających leczenie w 12. miesiącu II roku analizy. Uwaga 5: Dotyczy źródeł danych wykorzystanych do oszacowania wielkości populacji docelowej oraz wpływu proponowanego RSS na wyniki inkrementalne analizy wpływu na budżet, zmniejszającej różnice między wariantami obliczeń dla populacji różnych wielkości. Analitycy Agencji podtrzymują stanowisko opisane w AWA. Uwaga 6: Dotyczy uzasadnienia braku uwzględnienia w analizie wrażliwości zmiany leku z komparatora na wnioskowaną technologię. Analitycy Agencji podtrzymują stanowisko przedstawione w AWA i podkreślają, że zastrzeżenie wynika z testowania wpływu wyłącznie jednego parametru, co nie odpowiada właściwej analizie wrażliwości. Uwaga 7: Dotyczy przyjęcia udziału rynkowego wnioskowanej technologii w oparciu o najlepsze możliwe informacje oraz przetestowania zmian udziału w analizie wrażliwości. Analitycy Agencji podtrzymują stanowisko zawarte w AWA. Rozpatrzono"
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 219/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/219/AW/Beyonttra_APD@2026.01.19_zaczernione_bezpieczne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "095ecb5f0119ff6fbb951cb60bf2500c507965c14114b600d3073ae8f69728aa",
+   "rozmiar": 9774433,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/219_AW_095ecb5f_Beyonttra_APD_2026.01.19_zaczernione_bezpieczne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 219/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/219/AW/Beyonttra_AKL@2026.02.03_czarne_bezpieczne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "d0cb0612e07720ec944c8020400be665dc117a161c4d9e874aed90cb81ab5f88",
+   "rozmiar": 20413013,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/219_AW_d0cb0612_Beyonttra_AKL_2026.02.03_czarne_bezpieczne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 219/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/219/AW/Beyonttra_CMA@2025.02.17_czarne_bezpieczne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "a6428e69efb485ec29503b9a0080ca290cfb0012974a26b5de3db051e4f33d56",
+   "rozmiar": 3014653,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/219_AW_a6428e69_Beyonttra_CMA_2025.02.17_czarne_bezpieczne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 219/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/219/AW/Beyonttra_BIA@2026.02.17_czarne_bezpieczne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "d4d603df657d53bf61b0152aea6ac95718867ddbd8260d83935d9a5645718e3f",
+   "rozmiar": 4597375,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/219_AW_d4d603df_Beyonttra_BIA_2026.02.17_czarne_bezpieczne.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 219/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/219/AWA/2026%2002%2017%20Analiza%20Beyonttra%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "9fc0e5f687e1cd28c5d64e71ccba83b62d5bf060c035e78a1ee2049bcf95212b",
+   "rozmiar": 8061132,
+   "tekst": "teksty/aotmit/2025/219/AWA_9fc0e5f687.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/219_AWA_9fc0e5f6_2026_2002_2017_20Analiza_20Beyonttra_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 219/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/219/UW/219_UW_FORM_OTAP.423.2.4.2025_Beyonttra.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "a676a29a376513959196462c6ea427608e3fb76b4247897659b08a300b58ee44",
+   "rozmiar": 47135,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/219_UW_a676a29a_219_UW_FORM_OTAP.423.2.4.2025_Beyonttra.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 28/2026 do zlecenia: 219/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/219/SRP/260302.051.28%20Beyonttra%20artykuł%2035%20zacz%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "3babac5c7ac948cb5c9ff1c7babdc872380c06e636eef9668ff6046df5be5d12",
+   "rozmiar": 404887,
+   "tekst": "teksty/aotmit/2025/219/SRP_3babac5c7a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/219_SRP_3babac5c_260302.051.28_20Beyonttra_20artyku_2035_20zacz_20REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 32/2026 do zlecenia 219/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/219/REK/2026%2003%2002%20Rekomendacja%20Beyonttra%20Publikacja_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "0385cbdf7084a9c5155bb98bd23445da86f81d5fb47f7eb68c84a77b1dfbda7c",
+   "rozmiar": 444734,
+   "tekst": "teksty/aotmit/2025/219/REK_0385cbdf70.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/219_REK_0385cbdf_2026_2003_2002_20Rekomendacja_20Beyonttra_20Publikacja_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Zbigniew Pawłowski Stowarzyszenie Rodzin z Amyloidozą TTR",
+  "Krzysztof Orłowski Bayer sp. z o.o."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Spevigo (spesolimabum) w ramach programu lekowego „Leczenie chorych z łuszczycą (ICD-10: L40.0, L40.1)” we wskazaniu: leczenie zaostrzeń uogólnionej łuszczycy krostkowej (GPP).",
+ "awa_nr": "DOWM.423.1.1.2025",
+ "utworzono": "2025-11-21 11:26:56",
+ "poprawiono": "2026-03-06 11:58:35",
+ "data_wplyniecia": "2025-11-21",
+ "nr": "219/2025",
+ "lp": 219,
+ "rok": 2025,
+ "produkt_lista": "Beyonttra, Acoramidisum, tabl. powl., 356 mg, 120 szt., GTIN: 04057598029926",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

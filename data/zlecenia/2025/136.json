@@ -1,0 +1,52 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9188-136-2025-zlc",
+ "pola": {
+  "produkt": "Leczenie chirurgiczne nowotworu złośliwego nerki z zastosowaniem systemu robotowego",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "DLG.0210.21.2024.; 12.06.2025",
+  "dotyczy": "Kwalifikacja świadczenia opieki zdrowotnej jako świadczenia gwarantowanego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/136/RPT/WS.420.8.2025%20chirurgia%20robotowa%20C64%20Raport%20-%20zakreslenia_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "ba589bf01da0c0ce464a274322c45ed5fd964fcfb18a87f0e2d81fc09fd5aa55",
+   "rozmiar": 4386676,
+   "tekst": "teksty/aotmit/2025/136/RPT_ba589bf01d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/136_RPT_ba589bf0_WS.420.8.2025_20chirurgia_20robotowa_20C64_20Raport_20-_20zakreslenia_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 118/2025 do zlecenia 136/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/136/SRP/U_282_20250908_s_118_nowotwór%20złośliwy%20nerki_kw%20św_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "fdaf4dbdb655e8df42f15c5c0af69bd40568bf6a32615d9fd21851070810a435",
+   "rozmiar": 338951,
+   "tekst": "teksty/aotmit/2025/136/SRP_fdaf4dbdb6.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/136_SRP_fdaf4dbd_U_282_20250908_s_118_nowotwor_20zosliwy_20nerki_kw_20sw_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 125/2025 do zlecenia 136/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/136/REK/RP%20nr%20125%202025%20chir%20robot%20nerka%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "82fea6e28bbd93c0b87b3d376108f8dde6aa904553a05d442a5026c55bacddee",
+   "rozmiar": 402935,
+   "tekst": "teksty/aotmit/2025/136/REK_82fea6e28b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/136_REK_82fea6e2_RP_20nr_20125_202025_20chir_20robot_20nerka_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-08-14 13:52:22",
+ "poprawiono": "2025-09-24 16:03:57",
+ "data_wplyniecia": "2025-06-12",
+ "nr": "136/2025",
+ "lp": 136,
+ "rok": 2025,
+ "produkt_lista": "Leczenie chirurgiczne nowotworu złośliwego nerki z zastosowaniem systemu robotowego",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

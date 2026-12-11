@@ -1,0 +1,32 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9292-183-2025-zlc",
+ "pola": {
+  "produkt": "Zasadność wprowadzenia zmian w ramach programu lekowego B.129.FM leczenie chorych na pierwotną hiperoksalurię typu 1 (ICD-10:E74.8)",
+  "podstawa": "art. 16 a ust. 5 ust. ref.",
+  "znak": "PLR2.4504.1085.2024.DG; 27.03.2025",
+  "dotyczy": "Przygotowania opinii Rady Przejrzystości, opinii Prezesa Agencji Opinia Prezesa"
+ },
+ "dokumenty": [
+  {
+   "typ": "OPZ",
+   "nazwa": "Opinia nr 99/2025 do zlecenia 183/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/183/OPZ/BIP%20zmiana%20w%20PL%20B.129.FM.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "31ffa91e0cb254dabae03898ebba3817805e61b4fc1096d51132edde12f1098c",
+   "rozmiar": 291129,
+   "tekst": "teksty/aotmit/2025/183/OPZ_31ffa91e0c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/183_OPZ_31ffa91e_BIP_20zmiana_20w_20PL_20B.129.FM.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-10-10 09:15:48",
+ "poprawiono": "2025-10-28 08:22:34",
+ "data_wplyniecia": "2025-03-27",
+ "nr": "183/2025",
+ "lp": 183,
+ "rok": 2025,
+ "produkt_lista": "Zasadność wprowadzenia zmian w ramach programu lekowego B.129.FM leczenie chorych na pierwotną hiperoksalurię typu 1 (ICD-10:E74.8)",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

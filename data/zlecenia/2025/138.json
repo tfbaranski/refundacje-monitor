@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9192-138-2025-zlc",
+ "pola": {
+  "produkt": "Ethide, Ethionamid, tabletki 250 mg",
+  "wskazanie": "gruźlica płuc wielolekooporna",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.1258.2025.2.KSz; 30.07.2025",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/138/RPT/DCh.4211.1.2025%20Ethide%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "84ceb1a7cf44eda92cd513d8d139af2862379aabe30108ef8d1d37a66e5d3690",
+   "rozmiar": 652731,
+   "tekst": "teksty/aotmit/2025/138/RPT_84ceb1a7cf.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/138_RPT_84ceb1a7_DCh.4211.1.2025_20Ethide_20BIP.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 146/2025 do zlecenia 138/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/138/SRP/20251020%20uchwała%20338%20stanowisko%20146%20Ethide%20artykuł%2039.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "66a6b4422f9e453170f9c70c3fb349ac36b4fd63fe3537003107a009f1fed4c2",
+   "rozmiar": 310487,
+   "tekst": "teksty/aotmit/2025/138/SRP_66a6b4422f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/138_SRP_66a6b442_20251020_20uchwaa_20338_20stanowisko_20146_20Ethide_20artyku_2039.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 154/2025 do zlecenia 138/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/138/REK/BP%20Rekomendacja%20154%202025%20Ethide.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "b9f44932d74add93df0cdef0fade2de60b5eeef0277d1a3303cb6a3b84bd9afe",
+   "rozmiar": 196594,
+   "tekst": "teksty/aotmit/2025/138/REK_b9f44932d7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/138_REK_b9f44932_BP_20Rekomendacja_20154_202025_20Ethide.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-08-14 13:52:56",
+ "poprawiono": "2025-10-30 17:24:41",
+ "data_wplyniecia": "2025-07-30",
+ "nr": "138/2025",
+ "lp": 138,
+ "rok": 2025,
+ "produkt_lista": "Ethide, Ethionamid, tabletki 250 mg",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

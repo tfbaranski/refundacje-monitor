@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9216-150-2025-zlc",
+ "pola": {
+  "produkt": "Zasadność dokonania zmian w zasadach zaopatrzenia pacjentów w systemy monitorowania glikemii (CGM)",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.452.18.2025.AK.3; 11.06.2025",
+  "dotyczy": "Przygotowania opinii Rady Przejrzystości, opinii Prezesa Agencji",
+  "ORP": "Opinia Prezesa"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/150/RPT/2025%2008%2020%20WS%20RAPORT%20CGM%20BIP%20aktualizacja%202025%2009%2024_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "3b8ba6017cff75261bfeda769d4f3532d2e967d23938a8306e46fa7c96ab6376",
+   "rozmiar": 2350999,
+   "tekst": "teksty/aotmit/2025/150/RPT_3b8ba6017c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/150_RPT_3b8ba601_2025_2008_2020_20WS_20RAPORT_20CGM_20BIP_20aktualizacja_202025_2009_2024_REOPTR.pdf"
+  },
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 160/2025 do zlecenia: 150/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/150/ORP/U_272_20250825_o_160_CGM_inna_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "48d0f89cce2bb9af0d0af2fd588ec9fb8eed6f5adc7dff2d66b893fcdb5c05df",
+   "rozmiar": 470298,
+   "tekst": "teksty/aotmit/2025/150/ORP_48d0f89cce.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/150_ORP_48d0f89c_U_272_20250825_o_160_CGM_inna_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "OPZ",
+   "nazwa": "Opinia 83/2025 do zlecenia 150/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/150/OPZ/2025%2008%2028%20BP%20opinia%20ws%20zmian%20zaopatrzenia%20CGM%20BIP_publikacja_REOTRP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "593cdbece5c79bffc3c1573d4d79af0287ff9991f53061a98204522d7aeb6136",
+   "rozmiar": 305507,
+   "tekst": "teksty/aotmit/2025/150/OPZ_593cdbece5.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/150_OPZ_593cdbec_2025_2008_2028_20BP_20opinia_20ws_20zmian_20zaopatrzenia_20CGM_20BIP_publikacja_REOTRP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-08-19 17:36:05",
+ "poprawiono": "2025-09-25 09:18:48",
+ "data_wplyniecia": "2025-06-11",
+ "nr": "150/2025",
+ "lp": 150,
+ "rok": 2025,
+ "produkt_lista": "Zasadność dokonania zmian w zasadach zaopatrzenia pacjentów w systemy monitorowania glikemii (CGM)",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

@@ -1,0 +1,458 @@
+ 
+Wersja 2.0 
+Poznań, maj 2025 
+ANALIZA PROBLEMU DECYZYJNEGO 
+PIASKY® (KROWALIMAB) 
+W LECZENIU NOCNEJ NAPADOWEJ 
+HEMOGLOBINURII (PNH) U DZIECI ≥ 12 ROKU 
+ŻYCIA I DOROSŁYCH 
+ 
+  
+ 
+1 
+ 
+ 
+Wykonawca 
+HTA FORMEDIS Sp. z o. o.  
+ul. Matejki 6/4 
+60-770 Poznań 
+NIP / VAT 783-178-09-84 
+tel. + 48 799 048 842 
+biuro@formedis.pl 
+ 
+AUTORZY 
++           
+       
+     
+     
+      
+ 
++        
++          
+ 
++      
++       
+ 
+ZAMAWIAJĄCY 
+Roche Polska Sp. z o.o. 
+KONFLIKT INTERESÓW  
+Opracowanie przygotowane na zlecenie i sfinansowane przez Roche Polska Sp. z o.o.  
+Brak innego konfliktu interesów u wszystkich autorów.  
+OŚWIADCZENIA 
+Wykonawca przy sporządzeniu niniejszego Opracowania: 
++ Dołożył należytej staranności zawodowej wymaganej przy opracowywaniu tego typu 
+dokumentów. 
++ Współpracował z osobami, które dołożyły należytej staranności zawodowej wymaganej 
+przy opracowywaniu tego typu dokumentów. 
++ Przedmiot Umowy został wykonany zgodnie z ustaleniami, przepisami prawa oraz jest 
+kompletny z punktu widzenia celu, któremu ma służyć.  
+ 
+  
+ 
+2 
+ 
+Spis treści 
+ 
+WYKAZ SKRÓTÓW ....................................................................................................................................... 3 
+STRESZCZENIE ............................................................................................................................................. 5 
+1. CEL ANALIZY .......................................................................................................................................... 8 
+2. PROBLEM ZDROWOTNY ........................................................................................................................ 9 
+2.1. DEFINICJA POPULACJI DOCELOWEJ ..................................................................................................................................................... 9 
+2.2. ETIOLOGIA I PATOGENEZA ................................................................................................................................................................... 9 
+2.3. KLASYFIKACJA .................................................................................................................................................................................... 11 
+2.4. ROZPOZNANIE ................................................................................................................................................................................... 11 
+2.5. OBRAZ KLINICZNY, PRZEBIEG NATURALNY, POWIKŁANIA I ROKOWANIA .......................................................................................... 13 
+2.6. EPIDEMIOLOGIA ................................................................................................................................................................................ 17 
+2.7. AKTUALNE POSTĘPOWANIE MEDYCZNE / WYTYCZNE KLINICZNE ..................................................................................................... 19 
+2.8. NIEZASPOKOJONA POTRZEBA LECZNICZA ......................................................................................................................................... 41 
+3. INTERWENCJA – KROWALIMAB (PIASKY)............................................................................................. 42 
+3.1. DAWKOWANIE .................................................................................................................................................................................. 43 
+3.2. SPOSÓB PODANIA LEKU PIASKY ......................................................................................................................................................... 43 
+3.3. REKOMENDACJE REFUNDACYJNE DLA LEKU PIASKY .......................................................................................................................... 45 
+3.3.1. Rekomendacje Prezesa AOTMiT .................................................................................................................................. 45 
+3.3.2. Rekomendacje organizacji zagranicznych .................................................................................................................... 45 
+3.4. UZASADNIENIE GRUPY LIMITOWEJ DLA KROWALIMABU .................................................................................................................. 46 
+4. DOBÓR KOMPARATORA ...................................................................................................................... 47 
+5. EFEKTY ZDROWOTNE ........................................................................................................................... 49 
+6. RODZAJ I JAKOŚĆ DOWODÓW ............................................................................................................. 52 
+7. PROJEKT PROPONOWANEGO PROGRAMU LEKOWEGO ....................................................................... 53 
+8. SPIS TABEL ........................................................................................................................................... 75 
+9. BIBLIOGRAFIA ...................................................................................................................................... 76 
+ 
+  
+ 
+  
+ 
+3 
+ 
+Wykaz skrótów 
+WYKAZ SKRÓTÓW METODYCZNYCH 
+AE Zdarzenie niepożądane  adverse event 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji  
+CEA Analiza efektywności kosztów  cost-effectiveness analysis 
+CFB Zmiana od poziomu wyjściowego  change from baseline 
+CI Przedział ufności  confidence interval 
+CMA Analiza minimalizacji kosztów  cost-minimization analysis 
+CUA Analiza użyteczności kosztów  cost-utility analysis 
+EMA Europejska Agencja Leków European Medicines Agency 
+EPAR Europejskie publiczne sprawozdania oceniające European Public Assessment Report 
+FAERS  FDA Adverse Event Reporting System 
+FDA Amerykańska Agencja ds. Żywności i Leków Food and Drug Administration 
+GGN Górna granica normy  
+GHS  Global Health Status 
+HCP Pracownik ochrony zdrowia / personel medyczny health care professional 
+HR Współczynnik ryzyka  hazard ratio 
+HTA Ocena technologii medycznych Health Technology Assessment 
+ICUR Inkrementalny współczynnik użyteczności kosztów, 
+inkrementalny współczynnik kosztów-użyteczności  
+incremental cost-utility ratio 
+IS Istotność statystyczna statistical significance 
+LY Rok życia  life year 
+LYG Zyskane lata życia  life years gained 
+MAIC Porównanie pośrednie z dopasowaniem populacji matching-adjusted indirect comparison 
+MD Różnica średnich, średnia różnica  mean difference 
+MZ Ministerstwo Zdrowia  
+NFZ Narodowy Fundusz Zdrowia  
+NICE  National Institute for Health and Care 
+Excellence 
+OLE Faza przedłużona badania open-label extension 
+OR Iloraz szans  odds ratio 
+PKB Produkt Krajowy Brutto Gross Domestic Product 
+PLN Polski złoty (ISO 4217:985)  
+QALY Rok życia skorygowany o jakość  quality-adjusted life year 
+RCT Kontrolowane badanie kliniczne z randomizacją  randomized controlled trial 
+REMS  Risk Evaluation and Mitigation Strategy 
+RR Ryzyko względne, iloraz ryzyk  risk ratio 
+RWE Dane z rzeczywistej praktyki klinicznej  real-world evidence 
+SD Odchylenie standardowe  standard deviation 
+SE Błąd standardowy  standard error 
+SMD Standaryzowana różnica średnich  standardized mean difference 
+URPL Urząd Rejestracji Produktów Leczniczych, Wyrobów 
+Medycznych i Produktów Biobójczych 
+ 
+WD Różnica ważona weighted difference 
+WHO Światowa Organizacja Zdrowia World Health Organization 
+VBA  Visual Basic for Applications 
+WYKAZ SKRÓTÓW DZIEDZINOWYCH 
+AA Anemia aplastyczna aplastic anemia 
+ADA Przeciwciała przeciw lekom anti drug antibodies 
+aHUS Atypowy zespół hemolityczno - mocznicowy atypical hemolytic uremic syndrome 
+ 
+  
+ 
+4 
+ 
+allo-HSCT Allogeniczne przeszczepienie komórek macierzystych allogeneic hematopoietic stem cell 
+transplantation 
+BMF Niewydolność szpiku kostnego bone marrow failure 
+BTH Przełom hemolityczny breakthrough hemolysis 
+C5i Inhibitor składnika C5 dopełniacza C5 complement inhibitor 
+CAC Czynnik aktywujący układ dopełniacza complement-amplifying condition 
+CAP Droga alternatywna aktywacji dopełniacza complement alternative pathway 
+CCP Klasyczna droga aktywacji układu dopełniacza  classical complement pathway 
+CKD Przewlekła choroba nerek chronic kidney disease 
+CROV krowalimab crovalimab 
+DAF Czynnik przyspieszający rozkład  decay-accelerating factor 
+DTDC Kompleksy lek-białko-lek drug-target-drug complexes 
+ECU ekulizumab eculizumab 
+EORTC  European Organisation for Research and 
+Treatment of Cancer 
+ESRF Schyłkowa niewydolność nerek end-stage renal failure 
+FACIT-F Kwestionariusz oceny zmęczenia w skali FACIT-F Functional Assessment of Chronic Illness 
+Therapy – Fatigue 
+G-CSF Czynnik wzrostu granulocytów granulocyte colony stimulating factor 
+Hb Hemoglobina  
+LDH Dehydrogenaza mleczanowa lactate dehydrogenase 
+MAVE Poważne zdarzenia naczyniowe  
+MDS Zespół mielodysplastyczny myelodysplastic syndrome 
+OAiIT Oddział anestezjologii i intensywnej terapii  
+PNH Nocna napadowa hemoglobinuria  paroxysmal nocturnal hemoglobinuria 
+pRBC Jednostka (do przetoczenia) krwinek czerwonych  
+RAV rawulizumab  
+RBC Krwinki czerwone red blood cells 
+SARS-CoV-2  Severe acute respiratory syndrome- 
+Coronavirus-2 
+TA Unikanie przetoczenia krwi transfusion avoidance 
+TE Choroba zakrzepowo-zatorowa thromboembolism 
+TICR Przejściowe kompleksy immunologiczne transient immune complement reactions 
+TISS Terapeutyczna skala interwencji medycznych therapeutic intervention scoring system 
+TSQM Treatment Satisfaction Questionnaire for Medication 
+WYKAZ PRZYWOŁANYCH AKTÓW PRAWNYCH I DOKUMENTÓW 
+Analiza Kliniczna Analiza Kliniczna Piasky (krowalimab w leczeniu nocnej napadowej hemoglobinurii (PNH) u dzieci 
+≥12. roku życia i dorosłych 
+Obwieszczenie 
+refundacyjne 
+Obwieszczenie Ministra Zdrowia z dnia 18 grudnia 2024 r. w sprawie wykazu refundowanych leków, 
+środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych. 
+(Dziennik Urzędowy Ministra Zdrowia z 2024 r. poz. 137) 
+Rozporządzenie w 
+sprawie wymagań 
+minimalnych  
+Rozporządzenie Ministra Zdrowia z dnia 24 października 2023 r. w sprawie minimalnych wymagań, 
+jakie muszą spełniać analizy uwzględnione we wnioskach o objęcie refundacją i ustalenie ceny zbytu 
+netto, o objęcie refundacją i ustalenie ceny zbytu netto technologii lekowej o wysokiej wartości 
+klinicznej oraz o podwyższenie ceny zbytu netto leku, środka spożywczego specjalnego 
+przeznaczenia żywieniowego i wyrobu medycznego, które nie mają odpowiednika refundowanego 
+w danym wskazaniu (Dz.U. z 2023 r. poz. 2345). 
+Ustawa o refundacji Ustawa z dnia 12 maja 2011 r. o refundacji leków, środków spożywczych specjalnego przeznaczenia 
+żywieniowego oraz wyrobów medycznych. (Dz.U. z 2024 r. poz. 930 z późn. zm.) 
+Ustawa o świadczeniach Ustawa z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków 
+publicznych. (Dz.U. z 2024 r. poz. 2561 z późn. zm.)  
+Wytyczne HTA Wytyczne oceny technologii medycznych, wersja 3.0. Agencja Oceny Technologii Medycznych i 
+Taryfikacji, Warszawa, sierpień 2016 
+Wytyczne oceny technologii medycznych. Wyroby medyczne. Część I. Wyroby o zastosowaniu 
+profilaktycznym u terapeutycznym, wersja 1.0. Agencja Oceny Technologii Medycznych i Taryfikacji, 
+Warszawa, czerwiec 2021 
+ 
+  
+ 
+5 
+ 
+Streszczenie 
+CEL 
+Celem niniejszej Analizy Problemu Decyzyjnego (APD) jest ocena zasadności finansowania leku 
+Piasky (krowalimab) w leczeniu nocnej napadowej hemoglobinurii (PNH, ang. paroxysmal nocturnal 
+hemoglobinuria) u pacjentów zarówno wcześniej nieleczonych jak i wcześniej leczonych 
+inhibitorami C5 (C5i). Analiza obejmuje zdefiniowanie docelowej populacji pacjentów, 
+przedstawienie mechanizmów choroby, a także porównanie leku Piasky z dostępnymi terapiami, w 
+szczególności ekulizumabem oraz rawulizumabem, stanowiącymi obecnie standard leczenia PNH. 
+PROBLEM ZDROWOTNY 
+Nocna napadowa hemoglobinuria (PNH) (ICD-10 D59.5) jest chorobą o charakterze klonalnym, 
+związaną z defektem w syntezie kotwicy glikozylfosfatydyloinozytolowej (GPI) oraz brakiem 
+wiązania białek zakotwiczonych w GPI (GPI-AP) w błonach plazmatycznych komórek 
+hematopoetycznych. Prowadzi to do niedokrwistości hemolitycznej, niewydolności szpiku kostnego 
+(BMF), zakrzepicy, a także niewydolności nerek, serca i płuc. Może wystąpić również dystonia mięśni 
+gładkich. Diagnostyka PNH opiera się na identyfikacji klonu komórek z defektem GPI (zmniejszona 
+ekspresja lub całkowity brak) za pomocą cytometrii przepływowej, w co najmniej dwóch liniach 
+komórek krwi. Obecność komórek GPI(-) w jednej linii komórkowej może być wynikiem powstania 
+mutacji na późniejszym etapie różnicowania, co obserwuje się w niektórych przypadkach zespołów 
+mielodysplastycznych (MDS). Obecność nieprawidłowych komórek może być wtedy tymczasowa.  
+Zachorowalność na PNH szacuje się na około 1,59 do 1,86 przypadków na 100 000 osób [1]. 
+Z danych epidemiologicznych wynika, że około 35% pacjentów leczonych objawowo umiera w ciągu 
+5 lat od rozpoznania, a główną przyczyną zgonów są powikłania zakrzepowo-zatorowe wynikające 
+przede wszystkim z przewlekłej, niekontrolowanej hemolizy wewnątrznaczyniowej. 
+Zgodnie z Danymi NFZ [2] w roku 2022 było leczonych w sumie 64 pacjentów, a w 2023 ok. 75 
+pacjentów (rozpoczęcie refundacji rawulizumabu – istnieje możliwość podwójnego raportowania 
+nr PESEL między refundowanymi substancjami w Programie Lekowym B.96 w ramach zmiany 
+leczenia z terapii ekulizumabem na rawulizumab, dlatego dokładna liczebność pacjentów leczonych 
+w roku 2023 nie jest pewna). W pierwszym półroczu (do czerwca) 2024 r. zaraportowano leczenie 
+79 pacjentów, z których 14 pacjentów stosowało ekulizumab, a sumarycznie, do czerwca 2024 roku 
+65 pacjentów leczono, za pomocą rawulizumabu. 
+OPIS INTERWENCJI 
+Krowalimab jest rekombinowanym humanizowanym przeciwciałem monoklonalnym klasy 
+immunoglobulin G1 (IgG1), wytwarzanym z zastosowaniem technologii rekombinacji DNA 
+w komórkach jajnika chomika chińskiego, które w sposób swoisty i z wysokim powinowactwem 
+wiąże się ze składową 5 (C5) układu dopełniacza, hamując jej podział na C5a i C5b i zapobiegając 
+w ten sposób tworzeniu kompleksu atakującego błonę (MAC). Krowalimab powoduje zahamowanie 
+końcowej aktywacji dopełniacza. U pacjentów z PNH krowalimab hamuje hemolizę 
+wewnątrznaczyniową zależną od końcowej aktywacji dopełniacza. 
+ 
+  
+ 
+6 
+ 
+Podanie leku Piasky prowadzi do skutecznego kontrolowania hemolizy, co przekłada się na redukcję 
+ryzyka powikłań zakrzepowych oraz poprawę jakości życia pacjentów z PNH. Wykazano, że dzięki 
+terapii opartej na tym leku, stanowczo zmniejsza się zapotrzebowanie na przetaczanie krwi 
+(uniknięcie przetoczeń u 51% pacjentów, redukcja całkowitej liczby przetoczeń o 64,8%), ogranicza 
+się występowanie przełomu hemolitycznego, a także minimalizuje powikłania związane 
+z przewlekłą hemolizą, co jest kluczowe w terapii PNH. Lek ten przyczynia się również 
+do zmniejszenia ryzyka powikłań zakrzepowych, które są jedną z głównych przyczyn zgonów w tej 
+grupie pacjentów oraz do zmniejszenia odczuwanego zmęczenia przez pacjentów. Dzięki 
+podskórnemu wstrzykiwaniu, jego zastosowanie może znacząco poprawić jakość życia pacjentów 
+poprzez umożliwienie im przeprowadzenia iniekcji leku bez konieczności wizyty w szpitalu. 
+Wykazano również poprawę parametrów jakości życia, takich jak zmęczenie i osłabienie. 
+W przypadku pacjentów nieleczonych wcześniej C5i w PNH zalecany schemat dawkowania 
+obejmuje pojedynczą dawkę nasycającą, podawaną w infuzji dożylnej, po której podaje się 4 
+dodatkowe dawki nasycające podawane co tydzień we wstrzyknięciu podskórnym (w dniu 2., 8., 15. 
+oraz 22.). Pierwszą dawkę podtrzymującą podaje się w dniu 29., a kolejne co 4 tygodnie we 
+wstrzyknięciu podskórnym. Dawkowanie uzależnione jest od masy ciała pacjenta. W sytuacji 
+pacjenta leczonego wcześniej innymi C5i, u którego następuje zmiana metody leczenia na 
+krowalimab, pierwszą dożylną dawkę nasycającą należy podać w terminie kolejnego 
+zaplanowanego podania inhibitora układu dopełniacza. 
+DOBÓR KOMPARATORA 
+Na podstawie obecnej sytuacji refundacyjnej oraz treści odnalezionych wytycznych, jako 
+komparatory dla produktu leczniczego Piasky przyjęto ekulizumab oraz rawulizumab. Ekulizumab 
+(Soliris, Bekemv) jest stosowany zgodnie z zapisami Programu Lekowego B.96 „Leczenie nocnej 
+napadowej hemoglobinurii (PNH)” i stanowi on obecną opiekę standardową. Schemat leczenia 
+u pacjentów składa się z 4-tygodniowej fazy nasycającej, po której następuje faza terapii 
+podtrzymującej, przy czym wielkość podawanej dawki dostosowywana jest do masy ciała pacjenta. 
+Mechanizm działania inhibitorów C5 polega na precyzyjnym wiązaniu białka C5, kluczowego 
+elementu układu dopełniacza, co blokuje jego rozpad na podjednostki C5a i C5b, zapobiegając 
+wytwarzaniu kompleksu atakującego błonę (C5b-9). Jednocześnie inhibitory C5 nie zakłócają 
+wczesnych etapów aktywacji układu dopełniacza, co pozwala na zachowanie zdolności do 
+opsonizacji patogenów i eliminacji kompleksów immunologicznych. Zarówno ekulizumab jak 
+i rawulizumab podaje się dożylnie. Analiza porównawcza z tymi lekami, wskazuje na potencjalne 
+korzyści kliniczne i ekonomiczne stosowania leku Piasky. Lek wymieniany jest w aktualnych 
+wytycznych klinicznych, zarówno krajowych, jak i międzynarodowych, dotyczących leczenia PNH. 
+Lek podawany jest co 4 tygodnie, ekulizumab natomiast co 2 tygodnie. W związku z tym może być 
+uznany za odpowiednią alternatywę terapeutyczną. 
+DODATKOWA KORZYŚĆ KLINICZNA I SPOŁECZNA PŁYNĄCA Z WPROWADZENIA LEKU PIASKY DO 
+REFUNDACJI 
+W ciągu ostatnich dwóch dekad leczenie PNH uległo znaczącej poprawie, zwiększając skuteczność 
+terapii, a także jakość oraz długość życia pacjentów. Pomimo tego nadal występują istotne 
+wyzwania w terapii, szczególnie w odniesieniu do pacjentów z rzadkim polimorfizmem białka C5 
+ 
+  
+ 
+7 
+ 
+(R885H polymorphism), u których stosowanie ekulizumabu i rawulizumabu jest nieskuteczne. 
+Krowalimab, który wykazał skuteczność w tej populacji, stanowi nową opcję terapeutyczną. 
+Dodatkowo krowalimab wyróżnia się podskórną formą podania, co w przeciwieństwie 
+do ekulizumabu i rawulizumabu podawanych dożylnie, może być stosowany przez pacjentów 
+w domu, minimalizując konieczność wizyt w placówkach medycznych, oszczędzając przez to czas 
+i pokrywane koszty. Dzięki temu terapia ta oferuje większą swobodę i komfort pacjentom oraz 
+redukuje obciążenie systemu opieki zdrowotnej, w szczególności uwzględniając fakt nawarstwiania 
+się potencjalnych obciążeń związanych z dożywotnim podawaniem leków podawanych dożylnie. 
+W ramach badań klinicznych również chorzy wskazali, iż preferują stosowanie krowalimabu 
+względem ekulizumabu. 
+ISTOTNE KLINICZNIE EFEKTY ZDROWOTNE  
+Jako punkty końcowe brane pod uwagę w niniejszej analizie wyznaczono:  
++ unikanie przetoczeń; 
++ normalizację aktywności dehydrogenazy mleczanowej (LDH); 
++ częstość występowania przełomu hemolitycznego; 
++ stabilizację stężenia hemoglobiny (Hb); 
++ zmianę stężenia wolnej Hb; 
++ zmianę częstości konieczności przetoczenia koncentratu czerwonych krwinek; 
++ duże zdarzenia naczyniowe; 
++ jakość życia; 
++ profil bezpieczeństwa. 
+RODZAJ I JAKOŚĆ DOWODÓW WŁĄCZANYCH DO ANALIZY SKUTECZNOŚCI KLINICZNEJ 
+Wyszukiwano badania randomizowane, badania eksperymentalne z grupą kontrolną, badania 
+obserwacyjne z grupą kontrolną, badania jednoramienne. Do analizy włączano publikacje 
+pełnotekstowe. W przypadku odnalezienia abstraktu konferencyjnego przedstawiającego wyniki 
+dla dłuższego okresu obserwacji lub analizę z podziałem w podgrupach, taki abstrakt włączano 
+do analizy. Włączano jedynie publikacje w języku polskim i angielskim. 
+Wnioski z analizy potwierdzają zasadność finansowania leku Piasky w leczeniu PNH, z uwagi na jego 
+korzystny profil skuteczności i bezpieczeństwa, co przekłada się na potencjalne oszczędności 
+dla systemu ochrony zdrowia oraz lepsze wyniki zdrowotne u pacjentów. 
+  
+ 
+  
+ 
+8 
+ 
+1. Cel analizy 
+Celem analizy problemu decyzyjnego jest zdefiniowanie elementów schematu PICOS (ang. 
+population, intervention, comparator, outcome, study), zaprezentowanie obecnych zaleceń 
+polskich i międzynarodowych stowarzyszeń, dotyczących praktyki medycznej oraz przedstawienie 
+zakresu analizy klinicznej, ekonomicznej oraz wpływu na system ochrony zdrowia, związanych 
+z oceną zasadności finansowania produktu leczniczego Piasky w leczeniu pacjentów dorosłych oraz 
+dzieci i młodzieży w wieku 12 lat i starszych, których masa ciała wynosi 40 kg i więcej, z napadową 
+nocną hemoglobinurią (ang. paroxysmal nocturnal haemoglobinuria, PNH): 
++ u pacjentów z hemolizą z objawami klinicznymi wskazującymi na dużą aktywność choroby; 
++ u pacjentów, którzy są stabilni klinicznie po leczeniu inhibitorem składowej C5 dopełniacza 
+przez co najmniej 6 ostatnich miesięcy, 
+którzy spełniają kryteria kwalifikacji do wnioskowanego Programu Lekowego B.96. 
+  
+ 
+  
+ 
+9 
+ 
+2. Problem zdrowotny 
+2.1. Definicja populacji docelowej 
+Populację docelową stanowi populacja zarejestrowana zgodnie z Charakterystyką Produktu 
+Leczniczego (ChPL) Piasky, tj. pacjenci dorośli oraz dzieci i młodzież w wieku 12 lat i starsi, których 
+masa ciała wynosi 40 kg i więcej, z nocną napadową hemoglobinurią (ang. paroxysmal nocturnal 
+haemoglobinuria, PNH):  
++ pacjenci z hemolizą z objawami klinicznymi wskazującymi na dużą aktywność choroby, 
++ pacjenci stabilni klinicznie po leczeniu inhibitorem składowej C5 dopełniacza przez 
+co najmniej 6 ostatnich miesięcy, 
+jednocześnie zdefiniowaną przez kryteria kwalifikacji i kryteria wyłączenia z wnioskowanego 
+Programu Lekowego B.96. 
+2.2. Etiologia i patogeneza 
+Nocna napadowa hemoglobinuria (PNH) (ICD-10 D59.5) jest chorobą o charakterze klonalnym, 
+związaną z defektem w syntezie kotwicy glikozylfosfatydyloinozytolowej (GPI-AP, ang. anchored 
+proteins) oraz brakiem wiązania białek zakotwiczonych w GPI-AP w błonach plazmatycznych 
+komórek hematopoetycznych. Klon PNH wywodzi się z komórki macierzystej z nabytą mutacją, 
+najczęściej dezaktywującą gen PIGA (phosphatidylinositol glycan class A) na krótkim ramieniu 
+chromosomu X. Bardzo rzadko za rozwój choroby odpowiada mutacja genów na innych 
+chromosomach. Gen PIGA koduje podjednostkę enzymu początkowego szlaku syntezy GPI-AP, od 
+której zależy ekspresja na błonie komórkowej wielu ważnych białek. Do najważniejszych białek GPI-
+AP należą białka błonowe CD55 (czynnik przyspieszający rozkład (DAF, ang. decay-accelerating 
+factor)) i CD59 (błonowy inhibitor lizy reaktywnej (MIRL, membrane inhibitor of reactive lysis)), 
+które są inhibitorami układu dopełniacza [1]. 
+CD55 (DAF) przyspiesza rozkład konwertaz C3, dzięki czemu ogranicza opsonizację krwinek przez 
+składową C3b i jej pochodne (C3d) oraz niszczenie pozanaczyniowe krwinek. 
+CD59 (MIRL) blokuje generację C5b-C8, czyli tak zwanego kompleksu atakującego błonę (MAC, ang. 
+membrane attack complex), ograniczając hemolizę wewnątrznaczyniową [3]. 
+Wzrost ilości klonów zawierających mutację w genie PIGA może być związany z klonalną selekcją 
+komórek hematopoetycznych, w wyniku której komórki bez GPI-AP nadmiernie proliferują 
+w porównaniu z komórkami posiadającymi prawidłową wersję genu. Wykazano również, że klon 
+GPI(-) jest bardziej oporny na działanie limfocytów T oraz komórek NK (ang. natural killer cells). 
+W tych komórkach również rzadziej występuje apoptoza [1]. W innym modelu klon PNH wypiera 
+prawidłowe komórki krwiotwórcze dzięki zwiększonej mobilności. Istnieje również 
+prawdopodobieństwo, że to sama cząsteczka GPI jest celem ataku autoimmunologicznego, 
+ponieważ u pacjentów z PNH zidentyfikowano GPI-reaktywne limfocyty CD8+ [3]. 
+ 
+  
+ 
+10 
+ 
+PNH objawia się niedokrwistością hemolityczną, niewydolnością szpiku kostnego (BMF, ang. bone 
+marrow failure), zakrzepicą, a także niewydolnością nerek, serca i płuc. Do objawów należy również 
+dystonia mięśni gładkich [1]. 
+Przyczyną hemolizy jest brak lub niedobór na powierzchni erytrocytów inhibitorów układu 
+dopełniacza (CD55 i CD59) wywołany zaburzoną syntezą GPI, co prowadzi do ciągłej aktywacji 
+dopełniacza drogą alternatywną (CAP, ang. complement alternative pathway) na erytrocytach. 
+W patofizjologię powikłań zaangażowane są również płytki krwi, granulocyty i śródbłonki naczyń, 
+których aktywacja przez układ dopełniacza pośrednio i bezpośrednio nasila wywołany hemolizą stan 
+nadkrzepliwości [3]. 
+ 
+ 
+MAC — kompleks atakujący błonę; PS — fosfatydyloseryna; Hb —hemoglobina; Fe — żelazo; NO — tlenek azotu; RBC — krwinka 
+czerwona (erytrocyt); Hem - hemoliza 
+Rysunek 1 Patofizjologia powikłań obserwowanych w nocnej napadowej hemoglobinurii (PNH) — wybrane skutki 
+niekontrolowanej aktywacji układu dopełniacza; [2] 
+Wyjątkowa podatność erytrocytów z defektem PNH na hemolizę indukowaną układem dopełniacza 
+wynika z tego, że nie mają one na powierzchni innych czynników kontrolujących aktywność układu 
+dopełniacza, takich jak bezpośrednio związany z błoną komórkową CD46 (MCP, ang. membrane 
+cofactor protein), które chroniłyby komórkę przy deficycie CD55 i CD59. Podłożem większości 
+objawów i powikłań PNH jest hemoliza wewnątrznaczyniowa, ale również aktywacja płytek, 
+granulocytów i komórek śródbłonka naczyniowego [3]. 
+  
+
+ 
+  
+ 
+11 
+ 
+2.3. Klasyfikacja 
+Klasyfikacja PNH zaproponowana przez Międzynarodową Grupę Zainteresowań PNH (ang. 
+International PNH Interest Group) opiera się na obecności objawów klinicznych oraz dowodach 
+laboratoryjnych na hemolizę lub zakrzepicę, objawach niewydolności szpiku kostnego takich jak 
+anemia aplastyczna (AA), zespoły mielodysplastyczne (MDS), oraz analizie cytometrycznej rozmiaru 
+klonu komórek dotkniętych defektem GPI [1]. 
+Wyróżnia się trzy postacie kliniczne PNH: 
+1) Klasyczną, charakteryzującą się dużą populacją komórek z defektem GPI-AP (najczęściej 
+>50% granulocytów), z aktywną hemolizą wewnątrznaczyniową oraz występowaniem 
+epizodów hemoglobinurii. Niedokrwistości hemolitycznej może towarzyszyć cytopenia, 
+najczęściej bez cech dysplazji w szpiku kostnym [3]. Brak istotnych objawów niewydolności 
+szpiku kostnego. W morfologii krwi obwodowej liczba leukocytów i płytek krwi jest 
+zazwyczaj prawidłowa. Aktywność dehydrogenazy mleczanowej (LDH) w surowicy 
+i stężenie bilirubiny mogą być podwyższone [1]. 
+2) Niewydolność szpiku kostnego z towarzyszącym klonem komórek GPI(-) na poziomie 10-
+50% (PNH aplastyczna) [1]. W tej postaci występuje mniejsze nasilenie hemolizy, a objawy 
+wynikają głównie z cytopenii wtórnych do choroby podstawowej: anemii aplastycznej 
+(AA, aplastic anemia) lub zespołu mielodysplastycznego (MDS, myelodysplastic syndrome) 
+[3]. Występuje również leukopenia i/lub małopłytkowość [1]. 
+3) Subkliniczna postać PNH, która przebiega bez jawnej klinicznie hemolizy. Zawartość klonów 
+zazwyczaj nie przekracza 25%, najczęściej jest to wartość poniżej 1% komórek. W przypadku 
+tej postaci obserwuje się systematyczne zwiększanie się odsetka komórek pozbawionych 
+GPI i pojawienie się cech istotnej klinicznie hemolizy charakterystycznej dla postaci 
+klasycznej. Możliwy jest też zanik klonu szczególnie w przypadku, gdy do mutacji genu PIGA 
+dochodzi w komórkach o ograniczonych możliwościach do samoodtwarzania, na przykład 
+jednostkach tworzących kolonię (CFU, ang. colony-forming union) [3]. 
+2.4. Rozpoznanie 
+Diagnostykę w kierunku PNH kieruje się pacjentów, u których stwierdza się: 
++ hemolizę i ujemny wynik bezpośredni testu antyglobulinowego (BTA), którym mogą 
+towarzyszyć: hemoglobinuria lub hemosyderynuria, neutropenia lub małopłytkowość, 
+niewydolność nerek, zmęczenie, duszność, bóle jamy brzusznej, dysfagia, zaburzenia 
+erekcji, zakrzepica żylna lub tętnicza; 
++ dysfunkcję szpiku kostnego (hipoplazją szpiku, MDS, niewyjaśnionymi cytopeniami), której 
+towarzyszą cechy hemolizy, niedobór żelaza, oporność na leczenie, niewyjaśniona 
+zakrzepica oraz przesiewowo wszystkich pacjentów z AA; 
++ niewyjaśnioną zakrzepicę tętniczą lub żylną w przypadku młodego wieku chorego i/lub 
+nietypowej lokalizacji (żyły wątrobowe — zespół Budda-Chiariego, inne naczynia 

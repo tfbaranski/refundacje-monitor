@@ -1,0 +1,120 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/8937-40-2025-zlc",
+ "pola": {
+  "produkt": "Praluent, Alirocumabum, Roztwór do wstrzykiwań we wstrzykiwaczu, 300 mg, 1 wstrzykiwacz, kod GTIN: 05909991441166, Praluent, Alirocumabum, Roztwór do wstrzykiwań, 150 mg, 2 wstrzykiwacze 1 ml, kod GTIN: 05909991236618",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.4039.2024.14.SGÓ; PLR.4500.4040.2024.13.SGÓ; 18.03.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "18.07.2025r. OT.423.1.22.2025 prof. dr hab. n. med. Marlena Broncel Klinika Chorób Wewnętrznych i Farmakologii Klinicznej Uniwesytet Medyczny w Łodzi Uwaga nr 1 Dotyczy informacji zawartej na stronie 23 AWA – Problem zdrowotny E78.0 – Hipercholesterolemia. Odniesiono się do wielkości populacji chorych z HeFH w kontekście najbardziej wiarygodnych danych dla tego wskazania w populacji polskiej. Uwaga nie wpływa na wnioskowanie. Uwaga nr 2 Dotyczy informacji zawartej na stronie 129 AWA - 7. Uwagi do zapisów programu lekowego. Ekspert odnosi się do zasadności zmiany kryterium kwalifikacji z potwierdzonej HeFH>8 pkt na prawdopodobną lub pewną >6 pkt i obniżenie progowego stężenia LDL-C >100 mg/dl do >70mg/d. Ponadto zwraca uwagę na konieczność podjęcia dyskusji nad wprowadzeniem diagnostyki genetycznej w kierunku FH. Obecnie z uwagi na brak laboratoriów z odpowiednim zapleczem diagnostycznym wprowadzenie wymogu testowania może istotnie ograniczyć dostąp do leczenia w ramach programu lekowego B.101 chorym z HeFH. Zwrócono także uwagę na fakt, iż u pewnego odsetka pacjentów z pewną diagnozą HeFH test genetyczny może dać wynik ujemny, co może być związane ze zmiennością genetyczna choroby oraz niską czułością/swoistością wykonywanej diagnostyki. Uwaga nie wpływa na wnioskowanie. Uwaga nr 3 Dotyczy kwalifikacji pacjentów pediatrycznych do programu B.101 (strona 130 AWA - AWA - 7. Uwagi do zapisów programu lekowego. Zwrócono uwagę, iż zgodnie z wytycznymi rekomendowane jest dodanie inhibitora PCSK9, jeśli po około 4–6 tygodniach maksymalnej tolerowanej dawki statyny ± ezetymibu nie osiągnięto docelowego LDL-C. U dzieci z FH bez innych obciążeń docelowe LDL-C rzędu 3,5 mmol/l (~135 mg/dl) jest uznawane za właściwe, natomiast przy wysokim ryzyku (np. dodatni wywiad rodzinny przedwczesnej ChNS, współistniejące czynniki ryzyka) niektórzy eksperci rekomendują dążenie nawet do < 100 mg/dl (2,6 mmol/l). Uwaga nie wpływa na wnioskowanie. Uwaga nr 4 Dotyczy Uwag dodatkowych przedstawionych na stronie 149 AWA - 7. Uwagi do zapisów programu lekowego. Uwaga nie wpływa na wnioskowanie. Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 40/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/040/AW/40_AW_Praluent_OT.423.1.22.2025_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "c590a34c61e6107f33b21160a2701586dee6c7dd32d66279040aa138a4b8403d",
+   "rozmiar": 17056418,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/040_AW_c590a34c_40_AW_Praluent_OT.423.1.22.2025_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 40/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/040/AW/40_AW_Praluent_OT.423.1.22.2025_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "76861c509d2e6bcc8a1d61b6920c63e48113fa7b63c25bc3f3aaa1be96c52176",
+   "rozmiar": 14363031,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/040_AW_76861c50_40_AW_Praluent_OT.423.1.22.2025_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 40/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/040/AW/40_AW_Praluent_OT.423.1.22.2025_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "0bcda16683b181cc7bce6b7783671572dc8339ae3b6795eb99991e462853e7bb",
+   "rozmiar": 22069114,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/040_AW_0bcda166_40_AW_Praluent_OT.423.1.22.2025_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 40/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/040/AW/40_AW_Praluent_OT.423.1.22.2025_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "e1a14052fcf17a86f9c755c783911ea7d45e607fa86645217a32b6cb9a9fd482",
+   "rozmiar": 13015879,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/040_AW_e1a14052_40_AW_Praluent_OT.423.1.22.2025_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 40/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/040/AW/40_AW_Praluent_OT.423.1.22.2025_odp_wym_min.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "e7c2a779b7879db05c681d7b29fd3b012f53810654a06cd2253b7719fd204a55",
+   "rozmiar": 3198219,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/040_AW_e7c2a779_40_AW_Praluent_OT.423.1.22.2025_odp_wym_min.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 40/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/040/AWA/40_OT.423.1.22.2025_Praluent_AWA_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "3a536be4a2c114804956144a9463d0949d02f6c03f77dcd7b9ddd1d2beffc5b2",
+   "rozmiar": 2676137,
+   "tekst": "teksty/aotmit/2025/040/AWA_3a536be4a2.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/040_AWA_3a536be4_40_OT.423.1.22.2025_Praluent_AWA_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Errata do Analizy weryfikacyjnej Agencji do zlecenia 40/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/040/AWA/40_OT.423.1.22.2025_ERRATA_AWA_Praluent_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "76f112cce26fbc4b79491dfc8b127350acc1932ed9ade99cbb720dcb384b485c",
+   "rozmiar": 175992,
+   "tekst": "teksty/aotmit/2025/040/AWA_76f112cce2.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/040_AWA_76f112cc_40_OT.423.1.22.2025_ERRATA_AWA_Praluent_BIP.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 40/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/040/UW/40_UW_OT.423.1.22.2025_Praluent.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "2fefd726960d3c05ceefad6b9450aac8536c82bcbbd0e66a4ff89982a47e6534",
+   "rozmiar": 51845,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/040_UW_2fefd726_40_UW_OT.423.1.22.2025_Praluent.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 87/2025 do zlecenia 40/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/040/SRP/U_213_20250721_s_87_Praluent_w_ref_zacz_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "828c2306dd92261134838a71de925c9ea9c9b17ce73d53f746436dffd83254e5",
+   "rozmiar": 527620,
+   "tekst": "teksty/aotmit/2025/040/SRP_828c2306dd.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/040_SRP_828c2306_U_213_20250721_s_87_Praluent_w_ref_zacz_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 95/2025 do zlecenia MZ nr 40/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/040/REK/2025%2007%2025%20BP%20RP%20nr%2095_2025%20Praluent%20publikacja%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "fdae023b998f07a76acc8ccd7295f3dd1e0788541f46fb06985bf460b0e36976",
+   "rozmiar": 463023,
+   "tekst": "teksty/aotmit/2025/040/REK_fdae023b99.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/040_REK_fdae023b_2025_2007_2025_20BP_20RP_20nr_2095_2025_20Praluent_20publikacja_20BIP_20REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "prof. dr hab. n. med. Marlena Broncel Klinika Chorób Wewnętrznych i Farmakologii Klinicznej Uniwesytet Medyczny w Łodzi"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Praluent (alirokumab) w ramach programu lekowego B.101. „Leczenie pacjentów z zaburzeniami lipidowymi (ICD-10: E78.01, I21, I22, I25)”",
+ "awa_nr": "OT.423.1.22.2025",
+ "utworzono": "2025-03-28 10:44:30",
+ "poprawiono": "2025-09-29 17:03:47",
+ "data_wplyniecia": "2025-03-18",
+ "nr": "40/2025",
+ "lp": 40,
+ "rok": 2025,
+ "produkt_lista": "Praluent, Alirocumabum, Roztwór do wstrzykiwań we wstrzykiwaczu, 300 mg, 1 wstrzykiwacz, kod GTIN: 05909991441166, Praluent, Alirocumabum, Roztwór do wstrzykiwań, 150 mg, 2 wstrzykiwacze 1 ml, kod GTIN: 05909991236618",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

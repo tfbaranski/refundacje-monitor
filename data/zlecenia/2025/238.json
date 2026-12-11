@@ -1,0 +1,33 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9547-238-2025-zlc",
+ "pola": {
+  "produkt": "Zastosowanie substancji czynnej Mycophenolas mofetil",
+  "wskazanie": "Leczenie zapalenia płuc związanego z nadwrażliwością na pył organiczny, sarkoidozy płucnej i zapalnych chorób reumatycznych; inne śródmiąższowe choroby płuc",
+  "podstawa": "art. 40 ust. 1 ust. ref.",
+  "znak": "PLR2.4506.15.2025.3.SGÓ; 04.11.2025",
+  "dotyczy": "Przygotowania opinii Rady Przejrzsytości"
+ },
+ "dokumenty": [
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 63/2026 do zlecenia: 238/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/238/ORP/260413.107.63%20Mycophenolas%20mofetil%20zapalenia%20płuc%20artykuł%2040_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "84bcb8be2f608fcb700f953c8a4af11ab73b0fa8f84c72bb108aa42802bf4a33",
+   "rozmiar": 334604,
+   "tekst": "teksty/aotmit/2025/238/ORP_84bcb8be2f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/238_ORP_84bcb8be_260413.107.63_20Mycophenolas_20mofetil_20zapalenia_20puc_20artyku_2040_zacz.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2026-04-07 14:43:25",
+ "poprawiono": "2026-04-17 16:45:32",
+ "data_wplyniecia": "2025-11-04",
+ "nr": "238/2025",
+ "lp": 238,
+ "rok": 2025,
+ "produkt_lista": "Zastosowanie substancji czynnej Mycophenolas mofetil",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

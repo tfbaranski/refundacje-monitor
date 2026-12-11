@@ -1,0 +1,42 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9074-88-2025-zlc",
+ "pola": {
+  "produkt": "Przygotowanie opinii Rady Przejrzystości dla substancji czynnej cetuksymab finansowanej w ramach katalogu chemioterapii C.95.b. w zakresie wskazań do stosowania lub dawkowania, lub sposobu podawania odmiennych niż określone w Charakterystyce Produktu Leczniczego",
+  "podstawa": "art. 40 ust. 1 ust. ref.",
+  "znak": "PLR2.4506.19.2.2024.KK; 21.03.2025",
+  "dotyczy": "Przygotwania opinii Rady Przejrzystości"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/088/RPT/88_OT.422.1.4.2025_cetuksymab_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "67d29752ea64ff1d56dccf6d98a9dd030d2fb074ad41194be488d63d842e970a",
+   "rozmiar": 869009,
+   "tekst": "teksty/aotmit/2025/088/RPT_67d29752ea.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/088_RPT_67d29752_88_OT.422.1.4.2025_cetuksymab_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 109/2025 do zlecenia 88/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/088/ORP/U_184_20250616_o_109_cetuksymab_off%20label_zacz_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "db67329cdae91b56b62edc4e92b68d104eba4c7bcd90a8f7f9454f1ab2a07873",
+   "rozmiar": 425603,
+   "tekst": "teksty/aotmit/2025/088/ORP_db67329cda.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/088_ORP_db67329c_U_184_20250616_o_109_cetuksymab_off_20label_zacz_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-06-20 09:28:30",
+ "poprawiono": "2025-06-26 12:34:57",
+ "data_wplyniecia": "2025-03-21",
+ "nr": "88/2025",
+ "lp": 88,
+ "rok": 2025,
+ "produkt_lista": "Przygotowanie opinii Rady Przejrzystości dla substancji czynnej cetuksymab finansowanej w ramach katalogu chemioterapii C.95.b. w zakresie wskazań do stosowania lub dawkowania, lub sposobu podawania odmiennych niż określone w Charakterystyce Produktu Leczniczego",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

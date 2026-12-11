@@ -1,0 +1,113 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9031-78-2025-zlc",
+ "pola": {
+  "produkt": "Pluvicto, Lutetii (177Lu) vipivotidi tetraxetanum, Roztwór do wstrzykiwań / do infuzji, 1000 MBq/ml, 1 fiol., GTIN: 05909991502836",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.720.2025.17.MKO; 09.05.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "01.08.2025r. BIP – 38/2025, analiza OT.423.1.33.2025 Anna Radziwilska-Muc Uwaga 1 Uwaga stanowi wskazanie na niezaspokojone potrzeby pacjentów z populacji docelowej analizy. Uwaga nie wpływa na zmianę wnioskowania z AWA. Uwaga 2 Uwaga dotyczy nieuwzględnienia radu-223 oraz denosumabu w analizach wnioskodawcy. Analitycy wskazują, iż istnieje część wspólna między populacjami kwalifikującymi się do terapii lutetem i radem, tj. chorzy wyłącznie z przerzutami kostnymi, którzy równocześnie mają ekspresję PSMA na komórkach nowotworowych. Dlatego wskazano (w rozdziale 5.3.), iż rad-223 może stanowić komparator dla części populacji. Należy mieć również na uwadze komentarz eksperta klinicznego (rozdział. 3.4. AWA), który wskazuje na komplementarność technologii, a nie ich substytucyjność. Odnośnie denosumabu analitycy Agencji wskazują, iż przedstawiony komentarz jest niezasadny, a założenie nie jest konserwatywne. Należy zauważyć, iż BSC stosowane jest w obu ramionach terapii, tj. jeśli pacjenci stosują BSC dłużej w ramieniu interwencji z powodu przewagi w przeżyciu całkowitym względem komparatora, to koszt terapii w ramieniu interwencji będzie naliczany w dłuższym horyzoncie, co powoduje wzrost ICUR. Należy także podkreślić, iż denosumab w badaniu klinicznym VISION stosowało ok. 36% chorych https://www.nejm.org/doi/suppl/10.1056/NEJMoa2107322/suppl_file/nejmoa2107322_appendix.pdf , tabela S9 Uwaga nie wpływa na zmianę wnioskowania z AWA. Uwaga 3 Uwaga dotyczy nieuwzględnienia możliwości równoczesnej terapii inhibitorami szlaku androgenowego W badaniu klinicznym VISION w ramach BSC pacjenci stosowali ARPI (patrz powyższy suplement, tabela 9.) Nie jest znany wpływ uwzględnienia stosowania leków ARPI na oszacowania, jednakże przyjmując wyłącznie koszt terapii, podobnie jak w przypadku denosumabu, należy spodziewać się wzrostu współczynnika ICUR. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga 4 Uwaga odnosi się do przeglądu użyteczności Analitycy Agencji wskazują, iż parametry użyteczności stanów zdrowia dla zdarzeń niepożądanych pochodzą z problemów zdrowotnych nieodnoszących się do analizowanego problemu zdrowotnego. Należy także zaznaczyć, iż parametry dotyczące dekrementów to często tak naprawdę użyteczności stanów zdrowia w przypadku występowania innej choroby, które stanowią różnicę między stanem zdrowia w populacji/próbie bez obciążenia chorobą i z obciążeniem. W przypadku modeli PSM zwykle parametry dla zdarzeń niepożądanych nie mają istotnego znaczenia, jednak w przypadku bardziej skomplikowanych metod modelowania – jak np. mikrosymulacje – każde takie zdarzenie może efektywnie przyczynić się do zmiany wnioskowania. Dlatego cytowane użyteczności powinny być związane ze stanem zdrowia i być właściwie ekstrahowane/dostosowane. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga 5 Uwaga dotyczy nieuwzględnienia śmiertelności w populacji generalnej Analitycy zgadzają się, że uwzględnienie tablic trwania życia nie ma w tym przypadku wpływu na oszacowania. Jednakże poprawnie opracowany model powinien uwzględniać ograniczenie modelowanego przeżycia całkowitego o przeżycie obserwowane w populacji generalnej – metodyka ta stanowi częstą praktykę, również dla analiz nieonkologicznych. Uwaga nie wpływa na wnioskowanie z AWA> Uwaga 6 Dotyczy ograniczeń zidentyfikowanych przez Agencję Analitycy Agencji, w ramach procedury weryfikacji analiz, przedstawiają ograniczenia przyjętych założeń i danych zastosowanych w modelowaniu w celu oceny niepewności przedstawionych oszacowań. Każda niepewność może mieć istotny wpływ na wnioskowanie, w szczególności gdy różnice inkrementalne są nieduże. Uwaga nie wpływa na wnioskowanie z AWA. Zbigniew Augustynek Uwaga 1 Uwaga 1 Uwaga stanowi wskazanie na problem zdrowotny i potencjalnych korzyści dla pacjentów. Uwaga nie wpływa na zmianę wnioskowania z AWA. Uwaga 2 Uwaga stanowi komentarz do wyników analizy klinicznej z podkreśleniem korzyści w zakresie jakości życia i wydłużenie życia chorych wynikającym ze stosowania ocenianej terapii. Uwaga nie wpływa na zmianę wnioskowania z AWA. Uwaga 3 Uwaga stanowi komentarz do analizy ekonomicznej wnioskodawcy Uwaga nie wpływa na zmianę wnioskowania z AWA. Uwaga 4 Uwaga stanowi komentarz do analizy wnioskodawcy dot. wpływu na budżet płatnika Uwaga nie wpływa na zmianę wnioskowania z AWA. Pozostałe uwagi Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 78/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/078/AW/78_AW_OT.423.1.33.2025_Pluvicto_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "447f988b87adca93da5cf8d713fcd061892c72ce9e2a7fbc75e63833aecd71ba",
+   "rozmiar": 4405083,
+   "tekst": "teksty/aotmit/2025/078/AW_447f988b87.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/078_AW_447f988b_78_AW_OT.423.1.33.2025_Pluvicto_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 78/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/078/AW/78_AW_OT.423.1.33.2025_Pluvicto_AK.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "ba4e4b0fd0a57f9bd192d4ee2fd71fbe475c7c0bafd0ebb26a3975c6a8fe40ac",
+   "rozmiar": 9907059,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/078_AW_ba4e4b0f_78_AW_OT.423.1.33.2025_Pluvicto_AK.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 78/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/078/AW/78_AW_OT.423.1.33.2025_Pluvicto_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "8e20e4011ed609359d8e36a89ea2d875daf0e56465a62abd56459c3e6f630f06",
+   "rozmiar": 5993419,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/078_AW_8e20e401_78_AW_OT.423.1.33.2025_Pluvicto_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 78/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/078/AW/78_AW_OT.423.1.33.2025_Pluvicto_AWB.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "c02ae48fe5d7ddc8a1c1da7d662f06e7c6ed7defd6c0ea2489f73d3f4b51b3db",
+   "rozmiar": 4013047,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/078_AW_c02ae48f_78_AW_OT.423.1.33.2025_Pluvicto_AWB.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 78/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/078/AW/78_AW_OT.423.1.33.2025_Pluvicto_odp_wym_min.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "f90b833f6ab54b8bd9b478eb25635f6f3713984001dafbe7bf21a6eb833237de",
+   "rozmiar": 1494861,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/078_AW_f90b833f_78_AW_OT.423.1.33.2025_Pluvicto_odp_wym_min.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 78/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/078/AWA/78_AWA_OT.423.1.33.2025_Pluvicto_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "edf71e33ccd037853b980e643c8d5b6c13317e4d152b1e52dad7673b1f1eedb0",
+   "rozmiar": 2168706,
+   "tekst": "teksty/aotmit/2025/078/AWA_edf71e33cc.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/078_AWA_edf71e33_78_AWA_OT.423.1.33.2025_Pluvicto_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 78/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/078/UW/78_UW_FORM_OT.423.1.33.2025_Pluvicto.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "698b91ee0927d135be71cfcadd8e0317b137638db5d58cb95df540ba0c13a6eb",
+   "rozmiar": 40968,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/078_UW_698b91ee_78_UW_FORM_OT.423.1.33.2025_Pluvicto.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 103/2025 do zlecenia 78/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/078/SRP/U_235_20250804_s_103_Pluvicto_w%20ref_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "5892bc9e8418561a0403c864013877e972e8901b5d22cfa8a589e88f04409462",
+   "rozmiar": 318113,
+   "tekst": "teksty/aotmit/2025/078/SRP_5892bc9e84.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/078_SRP_5892bc9e_U_235_20250804_s_103_Pluvicto_w_20ref_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 110/2025 do zlecenia MZ nr 78/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/078/REK/2025%2008%2006%20BP%20Rekomendacja%20nr%20110%202025%20Pluvicto%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "c1d04f99fdb61cf77f286380ff6fa5d7f0a8dfef12d01e23d3ea5a27499ea0f3",
+   "rozmiar": 383698,
+   "tekst": "teksty/aotmit/2025/078/REK_c1d04f99fd.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/078_REK_c1d04f99_2025_2008_2006_20BP_20Rekomendacja_20nr_20110_202025_20Pluvicto_20BIP_20REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Anna Radziwilska-Muc",
+  "Zbigniew Augustynek",
+  "Pozostałe uwagi"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Pluvicto (lutetu [177Lu] wipiwotyd-tetraksetan) w programie lekowym: B.56. Leczenie chorych na raka gruczołu krokowego (ICD-10: C61)",
+ "awa_nr": "BIP – 38/2025, analiza OT.423.1.33.2025",
+ "utworzono": "2025-05-22 13:21:48",
+ "poprawiono": "2025-08-19 18:14:15",
+ "data_wplyniecia": "2025-05-09",
+ "nr": "78/2025",
+ "lp": 78,
+ "rok": 2025,
+ "produkt_lista": "Pluvicto, Lutetii (177Lu) vipivotidi tetraxetanum, Roztwór do wstrzykiwań / do infuzji, 1000 MBq/ml, 1 fiol., GTIN: 05909991502836",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

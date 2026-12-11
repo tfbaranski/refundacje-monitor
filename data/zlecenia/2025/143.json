@@ -1,0 +1,42 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9202-143-2025-zlc",
+ "pola": {
+  "produkt": "Zasadność przeniesienia substancji czynnej pazopanibum z programu lekowego B.8. leczenie chorych na mięsaki tkanek miękkich (ICD-10: C48, C49), do katalogu leków refundowanych w chemioterapii (zmiana kategorii dostępności refundacyjnej)",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4503.4.2.2025.KK; 09.07.2025",
+  "dotyczy": "Przygotowania materiałów analitycznych, opinii Rady Przejrzystości"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/143/RPT/2025%2008%2020%20OT%20pazopanib%20zmiana%20kategorii%20raport%205226.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "b392a0cd82125b7b4a4c9844ec3f14ac12b24d059f072de8e22ad5c0c92bb216",
+   "rozmiar": 522913,
+   "tekst": "teksty/aotmit/2025/143/RPT_b392a0cd82.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/143_RPT_b392a0cd_2025_2008_2020_20OT_20pazopanib_20zmiana_20kategorii_20raport_205226.pdf"
+  },
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 159/2025 do zlecenia: 143/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/143/ORP/U_271_20250825_o_159_pazopanibum_inna_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "78d2c84612687617426d4942e2c608fdb5f09cc85f8ff29cca3ffd6020977cf8",
+   "rozmiar": 364296,
+   "tekst": "teksty/aotmit/2025/143/ORP_78d2c84612.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/143_ORP_78d2c846_U_271_20250825_o_159_pazopanibum_inna_zacz.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-08-19 15:35:56",
+ "poprawiono": "2025-09-22 16:19:43",
+ "data_wplyniecia": "2025-07-09",
+ "nr": "143/2025",
+ "lp": 143,
+ "rok": 2025,
+ "produkt_lista": "Zasadność przeniesienia substancji czynnej pazopanibum z programu lekowego B.8. leczenie chorych na mięsaki tkanek miękkich (ICD-10: C48, C49), do katalogu leków refundowanych w chemioterapii (zmiana kategorii dostępności refundacyjnej)",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

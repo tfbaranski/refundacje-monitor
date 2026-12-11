@@ -1,0 +1,113 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9162-124-2025-zlc",
+ "pola": {
+  "produkt": "Lazcluze, Lazertinib, tabl. powl., 80 mg, 56 szt., kod GTIN: 05413868125795, Lazcluze, Lazertinib, tabl. powl., 240 mg, 28 szt., kod GTIN: 05413868125788",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.961.2025.14.MKO PLR.4500.962.2025.14.MKO PLR.4500.963.2025.14.MKO PLR.4500.964.2025.14.MKO PLR.4500.965.2025.14.MKO; 24.06.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "26.09.2025r. BIP – 124/2025, analiza nr OT.423.1.44.2025 Aleksandra Wilk Uwaga 1 Ekspertka apeluje o refundację terapii amiwantamabem i lazertynibem w pierwszej linii leczenia chorych z EGFR+ NDRP, podkreślając jej wyższą skuteczność oraz korzyści kliniczne i jakościowe w porównaniu do obecnie dostępnych opcji. Zwraca uwagę, że dostęp do tej terapii oznaczałby wyrównanie szans polskich pacjentów względem standardów europejskich oraz poprawę komfortu leczenia. Uwaga nie wpływa na wnioskowanie. Kinga Suchecka Uwaga 1 Przedstawicielka firmy podkreśla znaczenie profilaktyki w ograniczaniu działań niepożądanych, zwłaszcza zmian skórnych i reakcji w miejscu podania, podczas terapii amiwantamabem i lazertynibem, wskazując na dane z badań potwierdzających jej skuteczność. Uwaga 2 [uwaga niejawna] Uwaga 3 Przedstawicielka firmy odnosi się do przyjętych w dokumencie AWA założeń dotyczących porównywalności efektów terapeutycznych inhibitorów EGFR pierwszej i drugiej generacji, stosowanych w Polsce, z terapiami ocenianymi w badaniach klinicznych. Podkreśla także, że raport HTA uwzględnia szeroki zakres komparatorów, w tym aktualny standard leczenia, co pozwala na kompleksową ocenę skuteczności i wartości terapeutycznej nowej interwencji Uwaga 4 Przedstawicielka firmy wyjaśnia, że w analizie ekonomicznej pierwotnie wskazano błędną referencję, lecz faktycznie wykorzystano właściwy komunikat DGL z 26 marca 2025 r., a odnośnik został skorygowany w uzupełnieniach. Uwagi nie wpływają na wnioskowanie Pozostałe uwagi Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 124/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/124/AW/124_Lazcluze_Rybrevant_OT.423.1.44.2025_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "55ef6e11abf479613eccc4e1bb97e076bbf86200b0cc5f6550a560441ef8679e",
+   "rozmiar": 8230533,
+   "tekst": "teksty/aotmit/2025/124/AW_55ef6e11ab.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/124_AW_55ef6e11_124_Lazcluze_Rybrevant_OT.423.1.44.2025_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 124/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/124/AW/124_Lazcluze_Rybrevant_OT.423.1.44.2025_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "39f6fcbb984f54e25359c82ff21560ee8f3afaca7041d8d6034d1ace1b75c117",
+   "rozmiar": 13436608,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/124_AW_39f6fcbb_124_Lazcluze_Rybrevant_OT.423.1.44.2025_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 124/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/124/AW/124_Lazcluze_Rybrevant_OT.423.1.44.2025_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "b6128ae12f435154d652301d466c4754d459e7b6a4da9dc4af4ec90c85d0d252",
+   "rozmiar": 10208948,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/124_AW_b6128ae1_124_Lazcluze_Rybrevant_OT.423.1.44.2025_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 124/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/124/AW/124_Lazcluze_Rybrevant_OT.423.1.44.2025_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "fb517e3889f28893f654892196174c5ada04361e14ee2e3f305ce5a197d1f6fc",
+   "rozmiar": 7050664,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/124_AW_fb517e38_124_Lazcluze_Rybrevant_OT.423.1.44.2025_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 124/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/124/AW/124_Lazcluze_Rybrevant_OT.423.1.44.2025_uzupełnienia.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "b62f6eacd3a2e706facc1d8258d39702d3d532345844f67e66608e3469f3719f",
+   "rozmiar": 514074,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/124_AW_b62f6eac_124_Lazcluze_Rybrevant_OT.423.1.44.2025_uzupenienia.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 124/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/124/AWA/124_AWA_OT.423.1.44.2025_Lazcluze%20Rybrevant%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "bb945cc0111fc93cca10aae2e9cc777eb758b3716b37ff361950399d9600c45b",
+   "rozmiar": 895050,
+   "tekst": "teksty/aotmit/2025/124/AWA_bb945cc011.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/124_AWA_bb945cc0_124_AWA_OT.423.1.44.2025_Lazcluze_20Rybrevant_20BIP.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 124/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/124/UW/124_UW_OT.423.1.44.2025_Lazcluze%20Rybrevant.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "3df16aa7bc6189f6f57a59a54efd8807ec18aab0f9d38e52dd210848a462d7f6",
+   "rozmiar": 41785,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/124_UW_3df16aa7_124_UW_OT.423.1.44.2025_Lazcluze_20Rybrevant.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 131/2025 do zlecenia: 124/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/124/SRP/20250930%20uchwała%20312%20stanowisko%20131%20Lazcluze%20artykuł%2035_zacz_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "14f60cbec79f03d1c1b667a63b7620d94191e43fea416362d384940a9c3b84a8",
+   "rozmiar": 409082,
+   "tekst": "teksty/aotmit/2025/124/SRP_14f60cbec7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/124_SRP_14f60cbe_20250930_20uchwaa_20312_20stanowisko_20131_20Lazcluze_20artyku_2035_zacz_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 138/2025 do zlecenia 124/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/124/REK/BIP%20RP%20nr%20138_2025%20Lazcluze%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "10672b47780dc2b0573f6bf150bda4850bab2e5b40d5e2d6a5e314005dc12676",
+   "rozmiar": 431853,
+   "tekst": "teksty/aotmit/2025/124/REK_10672b4778.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/124_REK_10672b47_BIP_20RP_20nr_20138_2025_20Lazcluze_20REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Aleksandra Wilk",
+  "Kinga Suchecka",
+  "Pozostałe uwagi"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Lazcluze (lazertynib) w skojarzeniu z amiwantamabem w ramach programu lekowego B.6. „LECZENIE CHORYCH NA RAKA PŁUCA (ICD-10: C34) ORAZ MIĘDZYBŁONIAKA OPŁUCNEJ (ICD-10: C45)”",
+ "awa_nr": "BIP – 124/2025, analiza nr OT.423.1.44.2025",
+ "utworzono": "2025-07-24 13:52:17",
+ "poprawiono": "2025-10-16 14:59:23",
+ "data_wplyniecia": "2025-06-24",
+ "nr": "124/2025",
+ "lp": 124,
+ "rok": 2025,
+ "produkt_lista": "Lazcluze, Lazertinib, tabl. powl., 80 mg, 56 szt., kod GTIN: 05413868125795, Lazcluze, Lazertinib, tabl. powl., 240 mg, 28 szt., kod GTIN: 05413868125788",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

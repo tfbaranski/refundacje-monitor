@@ -1,0 +1,52 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9119-107-2025-zlc",
+ "pola": {
+  "produkt": "Zasadność zmiany kategorii dostępności refundacyjnej dla produktu leczniczego z substancją czynną beksaroten z lek stosowany w ramach programu lekowego: B.66. „Leczenie chorych na chłoniaki T-komórkowe (ICD-10: C84)” na lek stosowany w ramach chemioterapii: we wskazaniu określonym stanem klinicznym, oraz jednocześnie, objęcia refundacją produktu leczniczego z substancją czynną beksaroten w nowym wskazaniu, dotychczas nieobjętym refundacją, w ramach kategorii dostępności refundacyjnej: lek stosowany w ramach chemioterapii: we wskazaniu określonym stanem klinicznym",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4504.71.2025.2.PR; 24.03.2025",
+  "dotyczy": "Przygotowanie materiałów analitycznych, stanowiska Rady Przejrzystości, opinii Prezesa Agencji"
+ },
+ "dokumenty": [
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 119/2025 do zlecenia 107/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/107/ORP/U_202_20250714_o_119_beksaroten_inna_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "018880e448619dd29e6ade758d9e5dafff11759d17f4e181b3c3a0f0003e4701",
+   "rozmiar": 260168,
+   "tekst": "teksty/aotmit/2025/107/ORP_018880e448.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/107_ORP_018880e4_U_202_20250714_o_119_beksaroten_inna_zacz.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/107/RPT/2025%2007%2009%20OT%20beksaroten%20zmiana%20kategorii%20raport%20OT%202252%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "c0ae976dc3a098656cb999e55b03ad659ce48fc8fb05168efc28e9aa189735f8",
+   "rozmiar": 818059,
+   "tekst": "teksty/aotmit/2025/107/RPT_c0ae976dc3.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/107_RPT_c0ae976d_2025_2007_2009_20OT_20beksaroten_20zmiana_20kategorii_20raport_20OT_202252_20BIP.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Opinia nr 63/2025 do zlecenia MZ nr 107/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/107/REK/2025%2007%2016%20BP%20zmiana%20kategorii%20beksaroten%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "2bfe9fc054be0906a6761f0dbca8aece94bf24de7b133abbb9107ee4cbdbd980",
+   "rozmiar": 339388,
+   "tekst": "teksty/aotmit/2025/107/REK_2bfe9fc054.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/107_REK_2bfe9fc0_2025_2007_2016_20BP_20zmiana_20kategorii_20beksaroten_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-07-11 13:42:13",
+ "poprawiono": "2025-07-30 16:47:52",
+ "data_wplyniecia": "2025-03-24",
+ "nr": "107/2025",
+ "lp": 107,
+ "rok": 2025,
+ "produkt_lista": "Zasadność zmiany kategorii dostępności refundacyjnej dla produktu leczniczego z substancją czynną beksaroten z lek stosowany w ramach programu lekowego: B.66. „Leczenie chorych na chłoniaki T-komórkowe (ICD-10: C84)” na lek stosowany w ramach chemioterapii: we wskazaniu określonym stanem klinicznym, oraz jednocześnie, objęcia refundacją produktu leczniczego z substancją czynną beksaroten w nowym wskazaniu, dotychczas nieobjętym refundacją, w ramach kategorii dostępności refundacyjnej: lek stosowany w ramach chemioterapii: we wskazaniu określonym stanem klinicznym",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

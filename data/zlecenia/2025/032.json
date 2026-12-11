@@ -1,0 +1,113 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/8921-32-2025-zlc",
+ "pola": {
+  "produkt": "Keytruda, Pembrolizumabum, Koncentrat do sporządzania roztworu do infuzji, 25 mg/ml, 4 ml, GTIN: 05901549325126",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.4396.2024.15.MKO; 05.03.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "06.06.2025r. OT.423.1.16.2025 Magdalena Kardynał Uwaga ogólna W komentarzu podkreślono, że nowotwory ginekologiczne są nadal wyzwaniem, mimo pojawienia się w ostatnich latach działań, mających na celu poprawię stanu zdrowia kobiet. Przytoczono dane epidemiologiczne dot. raka endometrium w Polsce oraz zaznaczono, że profilaktyka, wczesne rozpoznanie i dostęp do zaawansowanych terapii powinny być priorytetem. W imieniu Fundacji OmeaLife wyrażono poparcie dla rozszerzenia programu lekowego B.148 o kolejne opcje leczenia systemowego. Uwaga nie wpływa na wnioskowanie z AWA. Rozpatrzone Elżbieta Kozik Uwaga ogólna W komentarzu podkreślono, że rak endometrium stanowi jeden z najczęstszych nowotworów u kobiet w Polsce, jednocześnie przywołując dane epidemiologiczne KRN. Zaznaczono m.in., że ok. 15-20% pacjentek jest diagnozowanych w zaawansowanym stadium choroby. W imieniu Stowarzyszenia Ruchu Onkologicznego PARS wskazano na zasadność zapewnienia dostępu do ocenianej terapii w I linii leczenia, również dla pacjentek z rakiem endometrium, niezależnie od statusu MMR. Uwaga nie wpływa na wnioskowanie z AWA. Rozpatrzone Lucyna Jaworska-Wojtas Uwaga ogólna W komentarzu podkreślono, że rak endometrium to jeden z najczęściej występujących nowotworów kobiecych oraz fakt, że Polska jest jednym z nielicznych państw europejskich, które zmaga się z rosnąca liczbą zachorowań i zgonów na ten nowotwór. Wskazano również, że pembrolizumab znajduje się wśród leków, które wykazały się skutecznością w leczeniu raka endometrium i obecnie posiada rejestrację umożliwiającą włączenie tej terapii w ramach I linii leczenia. Uwaga nie wpływa na wnioskowanie z AWA. Rozpatrzone Pozostałe uwagi Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym. Nie rozpatrzono"
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 32/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/032/AW/32_AW_OT.423.1.16.2025_Keytruda_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "d274bfb0b99c309b75ea059c21126638f3b875fb0aff35e3db2e4b2b94e56d2f",
+   "rozmiar": 20057478,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/032_AW_d274bfb0_32_AW_OT.423.1.16.2025_Keytruda_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 32/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/032/AW/32_AW_OT.423.1.16.2025_Keytruda_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "f64d44777d294388890aa00da65c507862952224d59051a83b3151c56bbf554d",
+   "rozmiar": 24036162,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/032_AW_f64d4477_32_AW_OT.423.1.16.2025_Keytruda_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 32/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/032/AW/32_AW_OT.423.1.16.2025_Keytruda_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "926268d97c0e33800b98cf60601b96a57641442ccdc140f406e5b26caffe79a3",
+   "rozmiar": 10766278,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/032_AW_926268d9_32_AW_OT.423.1.16.2025_Keytruda_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 32/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/032/AW/32_AW_OT.423.1.16.2025_Keytruda_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "50f79d25521287a800a0353e3f0321f2e49412dffd99b93158042b455d26d2a2",
+   "rozmiar": 13075008,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/032_AW_50f79d25_32_AW_OT.423.1.16.2025_Keytruda_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 32/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/032/AW/32_AW_OT.423.1.16.2025_Keytruda_ODP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "4202ded2ecb95b4f3ffdc389758a3369970784623e1d7a7f83ccefd4beea9650",
+   "rozmiar": 7467446,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/032_AW_4202ded2_32_AW_OT.423.1.16.2025_Keytruda_ODP.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 32/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/032/AWA/32_AWA_OT.423.1.16.2025_Keytruda_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "370a9b0804b9dcc75ffa80eae94c72b383caabe82bcc26a44d67f3b6ca9b1fc3",
+   "rozmiar": 1518336,
+   "tekst": "teksty/aotmit/2025/032/AWA_370a9b0804.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/032_AWA_370a9b08_32_AWA_OT.423.1.16.2025_Keytruda_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 32/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/032/UW/032_UW_FORM_OT.423.1.16.2025_Keytruda.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "517c7eda1dd17d56687c40628daca3a5ab4faec8ff52258ba1004d56fb5ef898",
+   "rozmiar": 52305,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/032_UW_517c7eda_032_UW_FORM_OT.423.1.16.2025_Keytruda.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 69/2025 do zlecenia 32/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/032/SRP/U_165_20250609_s_69_Keytruda_w%20ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "850230d88a50161bb95e003f30618f5cbd63668835d8a8f083ac6036c5e09b2d",
+   "rozmiar": 454603,
+   "tekst": "teksty/aotmit/2025/032/SRP_850230d88a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/032_SRP_850230d8_U_165_20250609_s_69_Keytruda_w_20ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 75/2025 do zlecenia 32/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/032/REK/BP%20RP%2075_2025%20Keytruda%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "f0129e67684c807a890fc2c4991343cfb28ad464b0c7a515ed878ba353e273a8",
+   "rozmiar": 412125,
+   "tekst": "teksty/aotmit/2025/032/REK_f0129e6768.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/032_REK_f0129e67_BP_20RP_2075_2025_20Keytruda_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Magdalena Kardynał",
+  "Elżbieta Kozik",
+  "Lucyna Jaworska-Wojtas",
+  "Pozostałe uwagi"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Keytruda (pembrolizumab) w ramach programu lekowego B.148 „Leczenie chorych na raka endometrium (ICD-10: C54)”",
+ "awa_nr": "OT.423.1.16.2025",
+ "utworzono": "2025-03-13 09:04:40",
+ "poprawiono": "2025-06-18 15:52:43",
+ "data_wplyniecia": "2025-03-05",
+ "nr": "32/2025",
+ "lp": 32,
+ "rok": 2025,
+ "produkt_lista": "Keytruda, Pembrolizumabum, Koncentrat do sporządzania roztworu do infuzji, 25 mg/ml, 4 ml, GTIN: 05901549325126",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

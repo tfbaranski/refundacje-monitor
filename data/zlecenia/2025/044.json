@@ -1,0 +1,109 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/8945-44-2025-zlc",
+ "pola": {
+  "produkt": "PKU GMPro Mix In, Dieta eliminacyjna w fenyloketonurii, proszek, 12,5 g x 30 saszetek (375 gram), GTIN: 5016533658293",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.544.2025.2.DGO; 21.03.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "10.07.2025r. BIP – 44/2025, analiza nr OT.423.0.8.2025 PKU GMPro Mix In, w ramach refundacji aptecznej we wskazaniu: postępowanie dietetyczne u chorych na fenyloketonurię powyżej 3. roku życia"
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 44/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/044/AW/44_AW_PKU_GMPro_Mix_In_OT.423.0.8.2025_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "8402ceb208320509cf595e93b633df66419b89a5e4dc99a04da8e8b439ce23eb",
+   "rozmiar": 7323629,
+   "tekst": "teksty/aotmit/2025/044/AW_8402ceb208.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/044_AW_8402ceb2_44_AW_PKU_GMPro_Mix_In_OT.423.0.8.2025_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 44/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/044/AW/44_AW_PKU_GMPro_Mix_In_OT.423.0.8.2025_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "5acaaf35cda836fa7252da5b1f964e373da321fc2c79d95db00c50a9d89aff12",
+   "rozmiar": 16915749,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/044_AW_5acaaf35_44_AW_PKU_GMPro_Mix_In_OT.423.0.8.2025_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 44/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/044/AW/44_AW_PKU_GMPro_Mix_In_OT.423.0.8.2025_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "ca5e36ea18dc8193655b53e127becd032406db4fa7d9ca41530850bf025a672c",
+   "rozmiar": 4643927,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/044_AW_ca5e36ea_44_AW_PKU_GMPro_Mix_In_OT.423.0.8.2025_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 44/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/044/AW/44_AW_PKU_GMPro_Mix_In_OT.423.0.8.2025_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "51683ba1faec92cca80dc488e95de87808c557f2cab7fb29b7e0dfe55dffeace",
+   "rozmiar": 5359877,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/044_AW_51683ba1_44_AW_PKU_GMPro_Mix_In_OT.423.0.8.2025_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 44/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/044/AW/44_AW_PKU_GMPro_Mix_In_OT.423.0.8.2025_odp_wym_min.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "6c5dc4f169a0a62cd1ecc97818a77612028d91cdddb1d24aa64915cf68fc44a1",
+   "rozmiar": 508124,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/044_AW_6c5dc4f1_44_AW_PKU_GMPro_Mix_In_OT.423.0.8.2025_odp_wym_min.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 44/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/044/AWA/44_OT.423.0.8.2025_PKU_GMPro_Mix_In_AWA_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "3cee0448e0d5e503f69789de6e5e35032e7e970e0fce3ad2b1fb1fa838dd5f16",
+   "rozmiar": 1010707,
+   "tekst": "teksty/aotmit/2025/044/AWA_3cee0448e0.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/044_AWA_3cee0448_44_OT.423.0.8.2025_PKU_GMPro_Mix_In_AWA_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 44/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/044/UW/44_UW_FORM_OT.423.0.8.2025_PKU_GMPro_Mix_In.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "3191847b5134fe4f05dabc86c2f7befe2230a713c64cca5c6bfeafb873ae2828",
+   "rozmiar": 33099,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/044_UW_3191847b_44_UW_FORM_OT.423.0.8.2025_PKU_GMPro_Mix_In.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 92/2025 do zlecenia 44/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/044/SRP/U_221_20250723_s_92_PKU%20GMPro%20Mix%20In_w_ref_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "8c3522e5f0aa26c934c94ec23bb1421212c963a4fdeaf3f32139d5504f81b3b6",
+   "rozmiar": 311349,
+   "tekst": "teksty/aotmit/2025/044/SRP_8c3522e5f0.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/044_SRP_8c3522e5_U_221_20250723_s_92_PKU_20GMPro_20Mix_20In_w_ref_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 99/2025 do zlecenia 44/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/044/REK/2025%2007%2025%20BP%20RP%2099_2025%20PKU%20GMPro%20Mix%20In%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "2e9a80aaf2439c95d3dca08acb6f4c1450146aa8c60162204e7e727529c63abe",
+   "rozmiar": 408638,
+   "tekst": "teksty/aotmit/2025/044/REK_2e9a80aaf2.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/044_REK_2e9a80aa_2025_2007_2025_20BP_20RP_2099_2025_20PKU_20GMPro_20Mix_20In_20BIP_20REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": "PKU GMPro Mix In, w ramach refundacji aptecznej we wskazaniu: postępowanie dietetyczne u chorych na fenyloketonurię powyżej 3. roku życia",
+ "awa_nr": "BIP – 44/2025, analiza nr OT.423.0.8.2025",
+ "utworzono": "2025-03-28 10:45:24",
+ "poprawiono": "2025-09-15 13:30:07",
+ "data_wplyniecia": "2025-03-21",
+ "nr": "44/2025",
+ "lp": 44,
+ "rok": 2025,
+ "produkt_lista": "PKU GMPro Mix In, Dieta eliminacyjna w fenyloketonurii, proszek, 12,5 g x 30 saszetek (375 gram), GTIN: 5016533658293",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

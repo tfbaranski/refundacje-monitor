@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9243-162-2025-zlc",
+ "pola": {
+  "produkt": "Ospolot, Sultiam, tabletki",
+  "wskazanie": "padaczka, padaczka lekooporna, padaczka lekooporna w przebiegu zespołu Retta",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.1588.2025.3.KB; 02.09.2025",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/162/RPT/Ospolot_Raport_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "e0d9fb1dfe18cef5865ac0e61754bb0968fb2c67123d4bc84b0de733ddc0f24a",
+   "rozmiar": 326488,
+   "tekst": "teksty/aotmit/2025/162/RPT_e0d9fb1dfe.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/162_RPT_e0d9fb1d_Ospolot_Raport_BIP.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 154/2025 do zlecenia: 162/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/162/SRP/20251027%20uchwała%20351%20stanowisko%20154%20Ospolot%20artykuł%2039%20zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "acf768e1f0f1c0291b6623da489f79bdfa49158f81957f983e64920f72dcc60f",
+   "rozmiar": 300713,
+   "tekst": "teksty/aotmit/2025/162/SRP_acf768e1f0.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/162_SRP_acf768e1_20251027_20uchwaa_20351_20stanowisko_20154_20Ospolot_20artyku_2039_20zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 162/2025 do zlecenia 162/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/162/REK/Rekomendacja%20Ospolot.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "23da2e1cb2a32e8dc7816429d2653d78cc812a11acc1e2ae7d8fa82b6255be39",
+   "rozmiar": 199878,
+   "tekst": "teksty/aotmit/2025/162/REK_23da2e1cb2.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/162_REK_23da2e1c_Rekomendacja_20Ospolot.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-09-10 16:08:48",
+ "poprawiono": "2025-11-03 15:36:33",
+ "data_wplyniecia": "2025-09-02",
+ "nr": "162/2025",
+ "lp": 162,
+ "rok": 2025,
+ "produkt_lista": "Ospolot, Sultiam, tabletki",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

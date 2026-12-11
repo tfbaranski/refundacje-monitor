@@ -1,0 +1,111 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9149-118-2025-zlc",
+ "pola": {
+  "produkt": "Altuvoct, efanesoctocog alfa, Proszek i rozpuszczalnik do sporządzania roztworu do wstrzykiwań, 250 j.m., 1 amp.-strzyk. 3 ml rozpuszczalnika + fiol. proszku, GTIN: 07350031444261, Altuvoct, efanesoctocog alfa, Proszek i rozpuszczalnik do sporządzania roztworu do wstrzykiwań, 500 j.m., 1 amp.-strzyk. 3 ml rozpuszczalnika + fiol. proszku, GTIN: 07350031444322, Altuvoct, efanesoctocog alfa, Proszek i rozpuszczalnik do sporządzania roztworu do wstrzykiwań, 1000 j.m., 1 amp.-strzyk. 3 ml rozpuszczalnika + fiol. proszku, GTIN: 07350031444346, Altuvoct, efanesoctocog alfa, Proszek i rozpuszczalnik do sporządzania roztworu do wstrzykiwań, 2000 j.m., 1 amp.-strzyk. 3 ml rozpuszczalnika + fiol. proszku, GTIN: 07350031444353 Altuvoct, efanesoctocog alfa, Proszek i rozpuszczalnik do sporządzania roztworu do wstrzykiwań, 3000 j.m., 1 amp.-strzyk. 3 ml rozpuszczalnika + fiol. proszku, GTIN: 07350031444360, Altuvoct, efanesoctocog alfa, Proszek i rozpuszczalnik do sporządzania roztworu do wstrzykiwań, 4000 j.m., 1 amp.-strzyk. 3 ml rozpuszczalnika + fiol. proszku, GTIN: 07350031444377",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.852.2025.15.WMO PLR.4500.853.2025.13.WMO PLR.4500.854.2025.13.WMO PLR.4500.855.2025.13.WMO PLR.4500.856.2025.13.WMO PLR.4500.857.2025.13.WMO; 04.06.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "31.07.2025r. BIP – 118/2025, analiza nr OT.423.1.40.2025 Joanna Nycz Swedish Orphan Biovitrum AB (publ) Uwaga nr 1 dotyczy zwrócenia uwagi na specyficzne/wyróżniające względem komparatorów cechy/właściwości efanezoktokogu alfa Wnioskodawca zwraca szczególną uwagę na wysoki, stały poziom aktywności FVIII (zbliżony do prawidłowego przez znaczną część tygodnia); korzystny profil farmakokinetyczny leku, który może zapewnić znormalizowaną hemostazę i możliwość stosowania raz w tygodniu; przeznaczenie leku nie tylko do profilaktyki, ale i do leczenia krwawień epizodycznych i postępowania okołooperacyjnego; skuteczność i korzystny profil bezpieczeństwa względem komparatorów. Uwaga nie wpływa ostatecznie na wnioskowanie z AWA. Uwaga nr 2 dotyczy ograniczeń porównań pośrednich efanezoktokogu alfa z komparatorami Wnioskodawca podkreśla, że brak porównań bezpośrednich wnioskowanej technologii z komparatorami nie jest sytuacją odosobnioną, dlatego też wykonywane są porównania pośrednie. Jednak obowiązkiem analityka Agencji jest podkreślenie wszelkich zastrzeżeń co do przeprowadzonych analiz, a jednym z nich było zwrócenie uwagi na wątpliwości metodologiczne dot. m.in. porównań pośrednich. Uwaga ta nie wpływa ostatecznie na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 118/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/118/AW/Altuvoct%20APD%204.04.2025%20zaczernione%2010.07.2025.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "644df84b00ef2ff07eccd8f357a68199cb87284beeea38e6caad2b62cefe0157",
+   "rozmiar": 1506887,
+   "tekst": "teksty/aotmit/2025/118/AW_644df84b00.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/118_AW_644df84b_Altuvoct_20APD_204.04.2025_20zaczernione_2010.07.2025.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 118/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/118/AW/Altuvoct%20AKl%204.04.2025%20zaczernione%2010.07.2025.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "904a19dc95e1a489dbbe17aa5b79c8844c926c7cf8499ff135a5df36b9dda0f3",
+   "rozmiar": 3985793,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/118_AW_904a19dc_Altuvoct_20AKl_204.04.2025_20zaczernione_2010.07.2025.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 118/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/118/AW/Altuvoct%20raport%20AE%20Centrum%20HTA%2004.04.2025%20zaczernione%2010.07.2025.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "1927941ed77ee652c1efe6c45e649862198800f4b354f5515465296250b81bbd",
+   "rozmiar": 1259047,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/118_AW_1927941e_Altuvoct_20raport_20AE_20Centrum_20HTA_2004.04.2025_20zaczernione_2010.07.2025.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 118/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/118/AW/Altuvoct%20raport%20BIA%20Centrum%20HTA%2004.04.2025%20zaczernione%2010.07.2025.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "4ec3bf1e0b1f9e0115947a5d6ed042ad70c828905ea4ba77439cce4f3bc7ab50",
+   "rozmiar": 894161,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/118_AW_4ec3bf1e_Altuvoct_20raport_20BIA_20Centrum_20HTA_2004.04.2025_20zaczernione_2010.07.2025.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Odpowiedzi do zlecenia 118/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/118/AW/Altuvoct%20odpowiedzi%20na%20minimalne%20wymogi%2001.07.2025%20Centrum%20HTA%20zaczernione%2010.07.2025.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "6e6985e17c95c5c38294db6ab9885be4c98971aa4acb83093f98bb637e81bca9",
+   "rozmiar": 539694,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/118_AW_6e6985e1_Altuvoct_20odpowiedzi_20na_20minimalne_20wymogi_2001.07.2025_20Centrum_20HTA_20zaczernione_2010.07.2025.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 118/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/118/AWA/2025%2007%2004%20OT%20AWA%20Altuvoct%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "af1be6e4b1dc4f802fb98d9ea9e33a4827abf5bc76f4cb38743fc95c1e2437f2",
+   "rozmiar": 8229959,
+   "tekst": "teksty/aotmit/2025/118/AWA_af1be6e4b1.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/118_AWA_af1be6e4_2025_2007_2004_20OT_20AWA_20Altuvoct_20BIP.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 118/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/118/UW/118_UW_FORM_Altuvoct.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "0e6e7c88c42d491e034a0121e362e04b2a95e87d19a8696bad30e91b9bd21f79",
+   "rozmiar": 47219,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/118_UW_0e6e7c88_118_UW_FORM_Altuvoct.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 105/2025 do zlecenia 118/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/118/SRP/U_241_20250805_s_105_Altuvoct_w%20ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "8eee2c4505b7802ffd2332a58b49b5bf69df945bf787666cf23658e3d826ed2c",
+   "rozmiar": 484439,
+   "tekst": "teksty/aotmit/2025/118/SRP_8eee2c4505.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/118_SRP_8eee2c45_U_241_20250805_s_105_Altuvoct_w_20ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 112/2025 do zlecenia MZ nr 118/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/118/REK/2025%2008%2008%20BP%20RP%20nr%20112_2025%20Altuvoct%20publikacja%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "e32396cc8fa606f85ea9b4d5480bd57ffb1af8eb56e2098b28293ff7377ff3f3",
+   "rozmiar": 387071,
+   "tekst": "teksty/aotmit/2025/118/REK_e32396cc8f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/118_REK_e32396cc_2025_2008_2008_20BP_20RP_20nr_20112_2025_20Altuvoct_20publikacja_20REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Joanna Nycz Swedish Orphan Biovitrum AB (publ)"
+ ],
+ "awa_tytul": "Altuvoct (efanezoktokog alfa) w ramach programu lekowego „Zapobieganie krwawieniom u dzieci z hemofilią A i B (ICD-10: D66, D67)”",
+ "awa_nr": "BIP – 118/2025, analiza nr OT.423.1.40.2025",
+ "utworzono": "2025-07-22 13:17:26",
+ "poprawiono": "2025-08-19 18:19:46",
+ "data_wplyniecia": "2025-06-04",
+ "nr": "118/2025",
+ "lp": 118,
+ "rok": 2025,
+ "produkt_lista": "Altuvoct, efanesoctocog alfa, Proszek i rozpuszczalnik do sporządzania roztworu do wstrzykiwań, 250 j.m., 1 amp.-strzyk. 3 ml rozpuszczalnika + fiol. proszku, GTIN: 07350031444261, Altuvoct, efanesoctocog alfa, Proszek i rozpuszczalnik do sporządzania roztworu do wstrzykiwań, 500 j.m., 1 amp.-strzyk. 3 ml rozpuszczalnika + fiol. proszku, GTIN: 07350031444322, Altuvoct, efanesoctocog alfa, Proszek i rozpuszczalnik do sporządzania roztworu do wstrzykiwań, 1000 j.m., 1 amp.-strzyk. 3 ml rozpuszczalnika + fiol. proszku, GTIN: 07350031444346, Altuvoct, efanesoctocog alfa, Proszek i rozpuszczalnik do sporządzania roztworu do wstrzykiwań, 2000 j.m., 1 amp.-strzyk. 3 ml rozpuszczalnika + fiol. proszku, GTIN: 07350031444353 Altuvoct, efanesoctocog alfa, Proszek i rozpuszczalnik do sporządzania roztworu do wstrzykiwań, 3000 j.m., 1 amp.-strzyk. 3 ml rozpuszczalnika + fiol. proszku, GTIN: 07350031444360, Altuvoct, efanesoctocog alfa, Proszek i rozpuszczalnik do sporządzania roztworu do wstrzykiwań, 4000 j.m., 1 amp.-strzyk. 3 ml rozpuszczalnika + fiol. proszku, GTIN: 07350031444377",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

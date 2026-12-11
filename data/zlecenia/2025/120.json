@@ -1,0 +1,32 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9154-120-2025-zlc",
+ "pola": {
+  "produkt": "Zasadność wprowadzenia zmian w programie lekowym B.59 Leczenie chorych na czerniaka skóry lub błon śluzowych (ICD-10: C43)",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4504.1012.2024.EB; 18.04.2025",
+  "dotyczy": "Przygotowania materiałów analitycznych"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/120/RPT/OT.422.1.7.2025_PL_NIV+IPI_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "bbac86bf604d40b4708c4c509909f15bf4539f7ab611acf7195bc9edeae7bb0f",
+   "rozmiar": 1213589,
+   "tekst": "teksty/aotmit/2025/120/RPT_bbac86bf60.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/120_RPT_bbac86bf_OT.422.1.7.2025_PL_NIV_IPI_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-07-23 10:19:05",
+ "poprawiono": "2025-08-01 09:35:17",
+ "data_wplyniecia": "2025-04-18",
+ "nr": "120/2025",
+ "lp": 120,
+ "rok": 2025,
+ "produkt_lista": "Zasadność wprowadzenia zmian w programie lekowym B.59 Leczenie chorych na czerniaka skóry lub błon śluzowych (ICD-10: C43)",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

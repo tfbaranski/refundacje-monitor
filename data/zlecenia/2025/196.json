@@ -1,0 +1,118 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9320-196-2025-zlc",
+ "pola": {
+  "produkt": "Brukinsa, Zanubrutinibum, kaps. twarde, 80 mg, 120 szt., GTIN: 08720598340112",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2015.2025.13.PRU; 23.10.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "30.01.2026r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 196/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/196/AW/196_OTOW.423.2.3.2025_Brukinsa_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "6f5eacaff5b4cd790b38e4aa20b1cf9f418fbc531886d6426a4528ffb9bd5ac1",
+   "rozmiar": 7064922,
+   "tekst": "teksty/aotmit/2025/196/AW_6f5eacaff5.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/196_AW_6f5eacaf_196_OTOW.423.2.3.2025_Brukinsa_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 196/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/196/AW/196_OTOW.423.2.3.2025_Brukinsa_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "8d6fc462e9c7f61fff5683244a162dcc25cc87a80bd545b7d5f6cd37bf7fbcb6",
+   "rozmiar": 11042285,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/196_AW_8d6fc462_196_OTOW.423.2.3.2025_Brukinsa_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 196/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/196/AW/196_OTOW.423.2.3.2025_Brukinsa_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "4fb90ff6f3cd52958953c0bf73e9b2ca0adb0ea551d093c2c4bfde173c0dc35b",
+   "rozmiar": 3749005,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/196_AW_4fb90ff6_196_OTOW.423.2.3.2025_Brukinsa_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 196/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/196/AW/196_OTOW.423.2.3.2025_Brukinsa_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "8833040a6e1b4a68fff0d63c831eee8f87fda669742b0689ec6f5bff25cb618e",
+   "rozmiar": 6380129,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/196_AW_8833040a_196_OTOW.423.2.3.2025_Brukinsa_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 196/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/196/AW/196_OTOW.423.2.3.2025_Brukinsa_ODP_1.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "b7768538c50c8a569791721b89eb7b8033a0211641ea8efa359e7e0e5dc0e1ca",
+   "rozmiar": 3428223,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/196_AW_b7768538_196_OTOW.423.2.3.2025_Brukinsa_ODP_1.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 196/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/196/AW/196_OTOW.423.2.3.2025_Brukinsa_ODP_2.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "5c3c8689231c079357c68e596d86a8be24196faed7a2cbdff11688a14513791d",
+   "rozmiar": 797090,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/196_AW_5c3c8689_196_OTOW.423.2.3.2025_Brukinsa_ODP_2.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 196/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/196/AWA/196_OTOW.423.2.3.2025_Brukinsa_AWA_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "fe89a94bb4463211b62eff1ac0c1c5a84649c9338f579d9623153f97282dcdcf",
+   "rozmiar": 2157375,
+   "tekst": "teksty/aotmit/2025/196/AWA_fe89a94bb4.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/196_AWA_fe89a94b_196_OTOW.423.2.3.2025_Brukinsa_AWA_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 196/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/196/UW/196_F_UW_OTOW.423.2.3.2025%20Brukinsa.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "adbcd575cff4148e26ae1437c6749fa3e26862f681bbfa89fe554d022471118d",
+   "rozmiar": 37219,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/196_UW_adbcd575_196_F_UW_OTOW.423.2.3.2025_20Brukinsa.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 16/2026 do zlecenia 196/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/196/SRP/260203.031.16%20Brukinsa%20artykuł%2035_zacz_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "887795ea8ecda3bfaed048499afdb5d627f3430d94a7e8883baa66bb6d17c50c",
+   "rozmiar": 466479,
+   "tekst": "teksty/aotmit/2025/196/SRP_887795ea8e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/196_SRP_887795ea_260203.031.16_20Brukinsa_20artyku_2035_zacz_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 20/2026 do zlecenia MZ nr 196/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/196/REK/2026%2002%2006%20Rekomendacja%2020_2026%20Brukinsa_Publikacja_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "7e853a29c704ad0dfc6deb4e62ccc2593a5307aed3ff4ca2b0c66e2fc19d0e52",
+   "rozmiar": 447711,
+   "tekst": "teksty/aotmit/2025/196/REK_7e853a29c7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/196_REK_7e853a29_2026_2002_2006_20Rekomendacja_2020_2026_20Brukinsa_Publikacja_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-10-24 15:27:08",
+ "poprawiono": "2026-02-10 08:22:45",
+ "data_wplyniecia": "2025-10-23",
+ "nr": "196/2025",
+ "lp": 196,
+ "rok": 2025,
+ "produkt_lista": "Brukinsa, Zanubrutinibum, kaps. twarde, 80 mg, 120 szt., GTIN: 08720598340112",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

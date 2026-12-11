@@ -1,0 +1,117 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9280-179-2025-zlc",
+ "pola": {
+  "produkt": "Tremfya, Guselkumabum, Roztwór do wstrzykiwań we wstrzykiwaczu, 200 mg, 1 wstrzykiwacz, GTIN: 05413868126150, Tremfya, Guselkumabum, Koncentrat do sporządzania roztworu do infuzji, 200 mg, 1 fiol., GTIN: 05413868126143, Tremfya, Guselkumabum, Roztwór do wstrzykiwań, 100 mg/ml, 1 amp.-strzyk., GTIN: 05413868113006",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1508.2025.16.DWI PLR.4500.1509.2025.16.DWI PLR.4500.1510.2025.16.DWI; 19.09.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "11.12.2025r. OTAD.423.2.3.2025 Aleksandra Frołow Uwaga 1 Wnioskodawca odniósł się do opisu wyników analizy bezpieczeństwa w AWA. Wskazano, iż ciężkie zakażenia ogółem w badaniu QUASAR IS-3 występowały z częstością 0,7% chorych w grupie GUS oraz 0,4% chorych w grupie PLC. Natomiast w AWA przytoczono je w sposób prowadzący do błędnej interpretacji wyników. Uwaga nie wpływa na wnioskowanie. Uwaga 2 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx Uwaga nie wpływa na wnioskowanie. Uwaga 3 Wnioskodawca odniósł się do uwagi Agencji dotyczącej użyteczności. Wskazał, że nie zastosowano polskich skali EQ-5D, ponieważ dostępne publikacje dostarczają jedynie średnich wartości użyteczności bez danych jednostkowych potrzebnych do przeliczenia ich na taryfy krajowe. Uwaga nie wpływa na wnioskowanie. Uwaga 4 Wnioskodawca odniósł się do komentarza Agencji dotyczącego walidacji konwergencji. xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx Uwaga nie wpływa na wnioskowanie. Uwaga 5 Wnioskodawca odniósł się do uwagi Agencji dot. przyjętych pespektyw analiz BIA i AE. Uwaga nie wpływa na wnioskowanie. Uwaga 6 Wnioskodawca odniósł się do zastrzeżenia Agencji dotyczącego wyboru innego zakresu kosztów w AE i BIA. Uwaga nie wpływa na wnioskowanie. Uwaga 7 Wnioskodawca przedstawił swoje zdanie odnośnie komentarza Agencji dotyczącego faktu, iż analiza Wnioskodawcy nie uwzględnia pacjentów, którzy wyczerpali dotychczasowe możliwości terapeutyczne i mogliby powrócić do leczenia wraz z wprowadzeniem nowej technologii. Uwaga nie wpływa na wnioskowanie. Uwaga 8 Wnioskodawca przedstawił swoje zdanie odnośnie komentarza Agencji dotyczącego faktu, iż ze względu na to, że koszty analizy wpływu na budżet opierają się na oszacowaniach AE wnioskodawcy, wszelkie nieprawidłowości i ograniczenia AE mają również wpływ na BIA. Uwaga nie wpływa na wnioskowanie. Uwaga 9 Wnioskodawca przedstawił rozważania na temat liczebności populacji docelowej w nawiązaniu do przedstawionych w AWA oszacowań wskazanych przez ankietowanego eksperta klinicznego. Uwaga nie wpływa na wnioskowanie. Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 179/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/179/AW/179_AW_Tremfya_OTAD.423.2.3.2025_APD_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "191e04e710d00a92353815742803199d22d3b00936e5f5f0b5bba489f82243a9",
+   "rozmiar": 1801753,
+   "tekst": "teksty/aotmit/2025/179/AW_191e04e710.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/179_AW_191e04e7_179_AW_Tremfya_OTAD.423.2.3.2025_APD_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 179/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/179/AW/179_AW_Tremfya_OTAD.423.2.3.2025_AKL_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "b1c753214fa40f85a7da6495fd52d55dad4049150a7929aced6cce4485495c16",
+   "rozmiar": 3553302,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/179_AW_b1c75321_179_AW_Tremfya_OTAD.423.2.3.2025_AKL_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 179/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/179/AW/179_AW_Tremfya_OTAD.423.2.3.2025_AE_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "98901d6da4e7518722ed6c37c6a9a5b0731b8f7ab0dcf36df5cac616c5e055dc",
+   "rozmiar": 3818092,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/179_AW_98901d6d_179_AW_Tremfya_OTAD.423.2.3.2025_AE_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 179/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/179/AW/179_AW_Tremfya_OTAD.423.2.3.2025_BIA_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "06b80cb503da1daa8df30af82a58f0cdb8657a076c04c0ba6d7aabfa7a379814",
+   "rozmiar": 966746,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/179_AW_06b80cb5_179_AW_Tremfya_OTAD.423.2.3.2025_BIA_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 179/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/179/AW/179_AW_Tremfya_OTAD.423.2.3.2025_odp_wym_min.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "517a0f3414eb5ef24c77419b10143b97b574f99d51758f3c73dd7b17c416a65a",
+   "rozmiar": 690567,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/179_AW_517a0f34_179_AW_Tremfya_OTAD.423.2.3.2025_odp_wym_min.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 179/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/179/AWA/179_Tremfya_OTAD.423.2.3.2025_AWA_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "6d49a259011dfadd1ccc1c7843df132e3819ef434c9ea9cca72ab59baed57743",
+   "rozmiar": 1117545,
+   "tekst": "teksty/aotmit/2025/179/AWA_6d49a25901.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/179_AWA_6d49a259_179_Tremfya_OTAD.423.2.3.2025_AWA_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 179/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/179/UW/179_UW_FORM_OTAD.423.2.3.2025_Tremfya.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "317afbdf8761e10546992f2f5e550478d33e5a3e644af2264a7cc4d2d7ca45dc",
+   "rozmiar": 44034,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/179_UW_317afbdf_179_UW_FORM_OTAD.423.2.3.2025_Tremfya.docx"
+  },
+  {
+   "typ": "inne",
+   "nazwa": "Plik PDF",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/179/179_UW_1_Frołow.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 179/2025 do zlecenia 179/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/179/SRP/20251215%20uchwała%20392%20stanowisko%20179%20Tremfya%20B.55%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "626b41d2d17481233b5a3c1d4d9a8ac6c8d927f1ebdf3eb607861e5407aea314",
+   "rozmiar": 434405,
+   "tekst": "teksty/aotmit/2025/179/SRP_626b41d2d1.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/179_SRP_626b41d2_20251215_20uchwaa_20392_20stanowisko_20179_20Tremfya_20B.55_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 195/2025 do zlecenia MZ nr 179/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/179/REK/2025%2012%2017%20Rekomendacja%20195_2025%20Tremfya%20B.55%20Publikacja_REOTPR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "0bc7031aa178c1b30b6d015e1693f846f74a6888389838a4fb3f5ed2263c43fb",
+   "rozmiar": 400186,
+   "tekst": "teksty/aotmit/2025/179/REK_0bc7031aa1.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/179_REK_0bc7031a_2025_2012_2017_20Rekomendacja_20195_2025_20Tremfya_20B.55_20Publikacja_REOTPR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Aleksandra Frołow"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Tremfya (guselkumabum) w ramach programu lekowego B.55. „Leczenie pacjentów z wrzodziejącym zapaleniem jelita grubego (WZJG) (ICD-10: K51)”",
+ "awa_nr": "OTAD.423.2.3.2025",
+ "utworzono": "2025-09-24 14:14:54",
+ "poprawiono": "2025-12-19 16:22:09",
+ "data_wplyniecia": "2025-09-19",
+ "nr": "179/2025",
+ "lp": 179,
+ "rok": 2025,
+ "produkt_lista": "Tremfya, Guselkumabum, Roztwór do wstrzykiwań we wstrzykiwaczu, 200 mg, 1 wstrzykiwacz, GTIN: 05413868126150, Tremfya, Guselkumabum, Koncentrat do sporządzania roztworu do infuzji, 200 mg, 1 fiol., GTIN: 05413868126143, Tremfya, Guselkumabum, Roztwór do wstrzykiwań, 100 mg/ml, 1 amp.-strzyk., GTIN: 05413868113006",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

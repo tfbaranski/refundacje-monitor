@@ -1,0 +1,253 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9268-174-2025-zlc",
+ "pola": {
+  "produkt": "Zasadność objęcia refundacją w ramach rozporządzenia Ministra Zdrowia, wyrobów medycznych: jednorazowe systemy do podciśnieniowej terapii leczenia ran (NPWT), systemy kontrlateralnego przekazywania sygnału (CROS), lampa grzebieniowa UVB, monitory oddechu dziecka z pulsoksymetrem, pikflometry, system wykrywania napadów epileptycznych, ciśnieniomierze naramienne mówiące w języku polskim, termometry mówiące w języku polskim",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.452.1.2025.AK.14; 28.07.2025",
+  "dotyczy": "Przygotowania opinii Rady Przejrzystości, opinii Prezesa Agencji",
+  "ORP": "ORP 174-181/2025 do zlecenia: 174/2025 Opinie Prezesa"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport 1",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/174/RPT/DOWM.422.1.2025%20RAPORT_NPWT.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "6604a8ff9dfcd7cd225d63ff4a91c1da16f8dc9e3537f27aec37b9506c98d9bc",
+   "rozmiar": 608786,
+   "tekst": "teksty/aotmit/2025/174/RPT_6604a8ff9d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/174_RPT_6604a8ff_DOWM.422.1.2025_20RAPORT_NPWT.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport 2",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/174/RPT/DOWM.422.3.2025%20RAPORT%20System%20CROS.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "eece82f8514dea295abc597c0d900ea83f7d64eeb3b92cb12f654e9f45a2838d",
+   "rozmiar": 765361,
+   "tekst": "teksty/aotmit/2025/174/RPT_eece82f851.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/174_RPT_eece82f8_DOWM.422.3.2025_20RAPORT_20System_20CROS.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport 3",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/174/RPT/DOWM.422.4.2025%20RAPORT_Lampy%20UVB.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "61f342aa42c447bb11e7ed34cb7de10bc66fe433e6a173e514da18619dad1665",
+   "rozmiar": 674109,
+   "tekst": "teksty/aotmit/2025/174/RPT_61f342aa42.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/174_RPT_61f342aa_DOWM.422.4.2025_20RAPORT_Lampy_20UVB.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport 4",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/174/RPT/DOWM.422.5.2025%20RAPORT_Monitory%20oddechu.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "435b1db0f625e8718f1567c5c8aa905beb8ee19f46fce77592e8f2c244da7b76",
+   "rozmiar": 438878,
+   "tekst": "teksty/aotmit/2025/174/RPT_435b1db0f6.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/174_RPT_435b1db0_DOWM.422.5.2025_20RAPORT_Monitory_20oddechu.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport 5",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/174/RPT/DOWM.422.6.2025%20RAPORT_Pikflometry.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "b3c15c199ef3612681088445e4ae9d45fb26fbe03109b8101cb6b463e985b21a",
+   "rozmiar": 444230,
+   "tekst": "teksty/aotmit/2025/174/RPT_b3c15c199e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/174_RPT_b3c15c19_DOWM.422.6.2025_20RAPORT_Pikflometry.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport 6",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/174/RPT/DOWM.422.7.2025%20RAPORT%20Systemy%20do%20wykrywania%20epilepsji.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "e5ef77e051378bf8b9338976d8f8c41453bf77233b515e3d41183d674129aeef",
+   "rozmiar": 1069897,
+   "tekst": "teksty/aotmit/2025/174/RPT_e5ef77e051.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/174_RPT_e5ef77e0_DOWM.422.7.2025_20RAPORT_20Systemy_20do_20wykrywania_20epilepsji.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport 7",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/174/RPT/DOWM.422.8.2025%20RAPORT_Ciśnieniomierze.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "7234b75155e17a0148f7bd391b7dadace12c1deb9a195eae8ea8dd21a5b61860",
+   "rozmiar": 582001,
+   "tekst": "teksty/aotmit/2025/174/RPT_7234b75155.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/174_RPT_7234b751_DOWM.422.8.2025_20RAPORT_Cisnieniomierze.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport 8",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/174/RPT/DOWM.422.9.2025%20RAPORT_Termometry.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "b8688f946c0ed41851c5273f1d379f408219b05e4f50f2af6254569bc5c2465c",
+   "rozmiar": 502228,
+   "tekst": "teksty/aotmit/2025/174/RPT_b8688f946c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/174_RPT_b8688f94_DOWM.422.9.2025_20RAPORT_Termometry.pdf"
+  },
+  {
+   "typ": "ORP",
+   "nazwa": "Opinia 175",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/174/ORP/20250929%20uchwała%20297%20opinia%20175%20CROS%20artykuł%2031s_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "47abb8df308150bf4b79f9f1ce9aaa3d8d900bb3839b6ae331d89acefe19d4ca",
+   "rozmiar": 328729,
+   "tekst": "teksty/aotmit/2025/174/ORP_47abb8df30.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/174_ORP_47abb8df_20250929_20uchwaa_20297_20opinia_20175_20CROS_20artyku_2031s_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "ORP",
+   "nazwa": "Opinia 176",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/174/ORP/20250929%20uchwała%20298%20opinia%20176%20lampa%20UVB%20artykuł%2031s_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "038c63557ed153052f56ee545cc00bf42722587a40019280b09ebd7a13264284",
+   "rozmiar": 318816,
+   "tekst": "teksty/aotmit/2025/174/ORP_038c63557e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/174_ORP_038c6355_20250929_20uchwaa_20298_20opinia_20176_20lampa_20UVB_20artyku_2031s_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "ORP",
+   "nazwa": "Opinia 177",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/174/ORP/20250929%20uchwała%20299%20opinia%20177%20monitor%20oddechu%20artykuł%2031s_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "c4e97067d10c96c6273ee3277149c7aebbc6f8b5b376d9f6a422481766addf54",
+   "rozmiar": 321119,
+   "tekst": "teksty/aotmit/2025/174/ORP_c4e97067d1.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/174_ORP_c4e97067_20250929_20uchwaa_20299_20opinia_20177_20monitor_20oddechu_20artyku_2031s_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "ORP",
+   "nazwa": "Opinia 178",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/174/ORP/20250929%20uchwała%20300%20opinia%20178%20systemy%20epilepsja%20artykuł%2031s_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "e172dfb3c1522bad45a85243871277c484dd30e8f630ad902f65fccdb306b9e2",
+   "rozmiar": 316720,
+   "tekst": "teksty/aotmit/2025/174/ORP_e172dfb3c1.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/174_ORP_e172dfb3_20250929_20uchwaa_20300_20opinia_20178_20systemy_20epilepsja_20artyku_2031s_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "ORP",
+   "nazwa": "Opinia 179",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/174/ORP/20250929%20uchwała%20301%20opinia%20179%20pikflometr%20artykuł%2031s_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "5df221511efb62a5c10272e12e5c617158b0ef2c9a06e392d512cced6f0e01ed",
+   "rozmiar": 314692,
+   "tekst": "teksty/aotmit/2025/174/ORP_5df221511e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/174_ORP_5df22151_20250929_20uchwaa_20301_20opinia_20179_20pikflometr_20artyku_2031s_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "ORP",
+   "nazwa": "Opinia 180",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/174/ORP/20250929%20uchwała%20302%20opinia%20180%20ciśnieniomierz%20artykuł%2031s_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "c897e6e6b36d69ecb47059523331c886a0bd84c9dfa51672de1e421c3540047d",
+   "rozmiar": 316537,
+   "tekst": "teksty/aotmit/2025/174/ORP_c897e6e6b3.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/174_ORP_c897e6e6_20250929_20uchwaa_20302_20opinia_20180_20cisnieniomierz_20artyku_2031s_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "ORP",
+   "nazwa": "Opinia 181",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/174/ORP/20250929%20uchwała%20303%20opinia%20181%20termometr%20artykuł%2031s_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "3b4b66a0f78281d2e012ce71ca3a402d7c39cae9b21aa9846d47e15e001f1dfb",
+   "rozmiar": 304438,
+   "tekst": "teksty/aotmit/2025/174/ORP_3b4b66a0f7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/174_ORP_3b4b66a0_20250929_20uchwaa_20303_20opinia_20181_20termometr_20artyku_2031s_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "OPZ",
+   "nazwa": "Opinia nr 88/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/174/OPZ/Opinia%2088_2025%20w%20sprawie%20wyrobu%20medycznego%20jednorazowe%20systemy%20do%20podciśnieniowej%20terapii%20leczenia%20ran.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "2b536c55bc53b616a07fed69ddb68ab135987eb84341f439b747c1a5fe53fcd2",
+   "rozmiar": 171528,
+   "tekst": "teksty/aotmit/2025/174/OPZ_2b536c55bc.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/174_OPZ_2b536c55_Opinia_2088_2025_20w_20sprawie_20wyrobu_20medycznego_20jednorazowe_20systemy_20do_20podcisnieniowej_20terapii_20leczenia_20ran.pdf"
+  },
+  {
+   "typ": "OPZ",
+   "nazwa": "Opinia nr 89/2025/a> (Dodano: 08.10.2025 r.)",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/174/OPZ/2025%2009%2030%20BP%20opinia%20ws%20systemu%20CROS_BiCROS.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "4a8e9feb6e6ab65a60baeecbb7843a06f8708a6fc92c80e486c4b806dab5c162",
+   "rozmiar": 225547,
+   "tekst": "teksty/aotmit/2025/174/OPZ_4a8e9feb6e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/174_OPZ_4a8e9feb_2025_2009_2030_20BP_20opinia_20ws_20systemu_20CROS_BiCROS.pdf"
+  },
+  {
+   "typ": "OPZ",
+   "nazwa": "Opinia nr 90/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/174/OPZ/Opinia%20nr%2090_2025%20w%20sprawie%20zasadności%20objęcia%20refundacją%20wyrobu%20medycznego%20lampa%20grzebieniowa.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "709335c7987543307f3cdb516ceb7df0d8ed5a66085e2b5230fed3cb8f6e54f0",
+   "rozmiar": 171011,
+   "tekst": "teksty/aotmit/2025/174/OPZ_709335c798.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/174_OPZ_709335c7_Opinia_20nr_2090_2025_20w_20sprawie_20zasadnosci_20objecia_20refundacja_20wyrobu_20medycznego_20lampa_20grzebieniowa.pdf"
+  },
+  {
+   "typ": "OPZ",
+   "nazwa": "Opinia nr 91/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/174/OPZ/2025%2009%2030%20BP%20opinia%2091_2025%20wyroby%20medyczne%20monitory%20oddechu%20z%20pulsoksymetrem.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "de7594f1c249e1cc7ca5e9ae89ec3fcd3ceae892ab3d812443ca7d757926723e",
+   "rozmiar": 194957,
+   "tekst": "teksty/aotmit/2025/174/OPZ_de7594f1c2.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/174_OPZ_de7594f1_2025_2009_2030_20BP_20opinia_2091_2025_20wyroby_20medyczne_20monitory_20oddechu_20z_20pulsoksymetrem.pdf"
+  },
+  {
+   "typ": "OPZ",
+   "nazwa": "Opinia nr 92/2025 (Dodano: 08.10.2025 r.)",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/174/OPZ/2025%2009%2030%20Opinia%2092_2025%20wyroby%20medyczne%20pikloflometry.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "12a3286ec7a5b02102942a2c3fc971e64739c60296388618e860c8bea47b94ff",
+   "rozmiar": 187497,
+   "tekst": "teksty/aotmit/2025/174/OPZ_12a3286ec7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/174_OPZ_12a3286e_2025_2009_2030_20Opinia_2092_2025_20wyroby_20medyczne_20pikloflometry.pdf"
+  },
+  {
+   "typ": "OPZ",
+   "nazwa": "Opinia nr 93/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/174/OPZ/2025%2009%2030%20BP%20opinia%20ws%20systemu%20do%20wykrywania%20epilepsji.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "ca8410810255bec08cd4031b1a08b37e10dce8ca947cef243d8992167966bfca",
+   "rozmiar": 227393,
+   "tekst": "teksty/aotmit/2025/174/OPZ_ca84108102.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/174_OPZ_ca841081_2025_2009_2030_20BP_20opinia_20ws_20systemu_20do_20wykrywania_20epilepsji.pdf"
+  },
+  {
+   "typ": "OPZ",
+   "nazwa": "Opinia nr 94/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/174/OPZ/2025%2009%2030%20BP%20opinia%2094_2025%20wyroby%20medyczne%20cisnieniomierze.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "2bceeb394f97c7f8e14d14f892fd71582730589034595f7ad8a38b8ad6886950",
+   "rozmiar": 200690,
+   "tekst": "teksty/aotmit/2025/174/OPZ_2bceeb394f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/174_OPZ_2bceeb39_2025_2009_2030_20BP_20opinia_2094_2025_20wyroby_20medyczne_20cisnieniomierze.pdf"
+  },
+  {
+   "typ": "OPZ",
+   "nazwa": "Opinia nr 95/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/174/OPZ/2025%2009%2030%20BP%20opinia%2095_2025%20wyroby%20medyczne%20termometry.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "85e83eb0161f2db0c6fa6c3d57981fa7a14fb01448da0fd5393ca96e5400e7ff",
+   "rozmiar": 197897,
+   "tekst": "teksty/aotmit/2025/174/OPZ_85e83eb016.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/174_OPZ_85e83eb0_2025_2009_2030_20BP_20opinia_2095_2025_20wyroby_20medyczne_20termometry.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-09-22 12:33:06",
+ "poprawiono": "2025-10-08 12:21:32",
+ "data_wplyniecia": "2025-07-28",
+ "nr": "174/2025",
+ "lp": 174,
+ "rok": 2025,
+ "produkt_lista": "Zasadność objęcia refundacją w ramach rozporządzenia Ministra Zdrowia, wyrobów medycznych: jednorazowe systemy do podciśnieniowej terapii leczenia ran (NPWT), systemy kontrlateralnego przekazywania sygnału (CROS), lampa grzebieniowa UVB, monitory oddechu dziecka z pulsoksymetrem, pikflometry, system wykrywania napadów epileptycznych, ciśnieniomierze naramienne mówiące w języku polskim, termometry mówiące w języku polskim",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

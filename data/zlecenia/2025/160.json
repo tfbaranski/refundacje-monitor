@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9239-160-2025-zlc",
+ "pola": {
+  "produkt": "K.Quik, roztwór doustny",
+  "wskazanie": "deficyt transportera glukozy GLUT-1, deficyt LCHAD, deficyt VLCAD, deficyt CPT1, deficyt MTP, deficyt dehydrogenazy pirogronianowej, padaczka lekooporna",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45341.940.2025.1.KB; 05.09.2025",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację środka spożywczego specjalnego przeznaczenia żywieniowego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/160/RPT/DCh.4211.3.2025_K.Quik_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "ab5d790848175829de2d5aed971af368420588d33dabb77f18bc91858e266617",
+   "rozmiar": 648802,
+   "tekst": "teksty/aotmit/2025/160/RPT_ab5d790848.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/160_RPT_ab5d7908_DCh.4211.3.2025_K.Quik_BIP.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 160/2025 do zlecenia 160/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/160/SRP/20251103%20uchwała%20358%20stanowisko%20160%20K.Quik%20artykuł%2039_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "b00fdf3872509a8c9e2fc8503feff8a1c48ab2c1337f0ef018488fdd9f3e443a",
+   "rozmiar": 350170,
+   "tekst": "teksty/aotmit/2025/160/SRP_b00fdf3872.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/160_SRP_b00fdf38_20251103_20uchwaa_20358_20stanowisko_20160_20K.Quik_20artyku_2039_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 169/2025 do zlecenia MZ nr 160/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/160/REK/2025%2011%2014%20Rekomendacja%20169_2025%20K.Quik%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "a8a2f5999d2f8083dcec6a610c9b44635d6fadf8e74c3d36b30d5c706f53f4fe",
+   "rozmiar": 351095,
+   "tekst": "teksty/aotmit/2025/160/REK_a8a2f5999d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/160_REK_a8a2f599_2025_2011_2014_20Rekomendacja_20169_2025_20K.Quik_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-09-10 14:51:27",
+ "poprawiono": "2025-11-20 15:26:39",
+ "data_wplyniecia": "2025-09-05",
+ "nr": "160/2025",
+ "lp": 160,
+ "rok": 2025,
+ "produkt_lista": "K.Quik, roztwór doustny",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

@@ -1,0 +1,52 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/8891-17-2025-zlc",
+ "pola": {
+  "produkt": "Wprowadzenie do świadczeń gwarantowanych z zakresu podstawowej opieki zdrowotnej świadczenia pt.: Wprowadzenie testowania przesiewowego anty-HIV testem przesiewowym IV generacji",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "DLG.740.22.2025.TK; 18.02.2025",
+  "dotyczy": "Przygotowania rekomendacji Prezesa Agencji"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/017/RPT/WS.420.3.2025%20RAPORT%20HIV_screening-sig-sig.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "975aac0d87392692b7fa702961d8b85cd8d9ec566a59e65b2432052aba06b69d",
+   "rozmiar": 1637031,
+   "tekst": "teksty/aotmit/2025/017/RPT_975aac0d87.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/017_RPT_975aac0d_WS.420.3.2025_20RAPORT_20HIV_screening-sig-sig.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 30/2025 do zlecenia 17/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/017/SRP/U_66_20250303_s_30_anty-HIV_kw%20świad_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "783a255fce7b479829806e75533d9e2fe116343f4d82639893eebaa7a23f9ea2",
+   "rozmiar": 297128,
+   "tekst": "teksty/aotmit/2025/017/SRP_783a255fce.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/017_SRP_783a255f_U_66_20250303_s_30_anty-HIV_kw_20swiad_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 31/2025 do zlecenia 17/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/017/REK/BIP%20RP_31_2024_HIV%20w%20POZ.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "34a9c4206a25172548b9d367b90f0692fef123ff130caa7c532db67274c78875",
+   "rozmiar": 451267,
+   "tekst": "teksty/aotmit/2025/017/REK_34a9c4206a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/017_REK_34a9c420_BIP_20RP_31_2024_HIV_20w_20POZ.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-03-04 12:29:49",
+ "poprawiono": "2025-03-10 12:32:59",
+ "data_wplyniecia": "2025-02-18",
+ "nr": "17/2025",
+ "lp": 17,
+ "rok": 2025,
+ "produkt_lista": "Wprowadzenie do świadczeń gwarantowanych z zakresu podstawowej opieki zdrowotnej świadczenia pt.: Wprowadzenie testowania przesiewowego anty-HIV testem przesiewowym IV generacji",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

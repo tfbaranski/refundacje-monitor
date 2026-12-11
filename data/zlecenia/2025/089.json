@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9076-89-2025-zlc",
+ "pola": {
+  "produkt": "Emcitate 350 micrograms tablets, Tiratricol, tabletki 350 μg",
+  "wskazanie": "zespół Allana-Herndona-Dudleya",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.1195.2025.1.KB; 19.06.2025",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 85/2025 do zlecenia 89/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/089/SRP/U_205_20250714_s_85_Emcitate_import_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "1928c09aa3c1d1106e4299f069552bb9eec93670ea90c7bd69ef0a03d590aaa5",
+   "rozmiar": 291258,
+   "tekst": "teksty/aotmit/2025/089/SRP_1928c09aa3.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/089_SRP_1928c09a_U_205_20250714_s_85_Emcitate_import_zacz.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/089/RPT/89_OT.4211.15.2025%20Emcitate_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "6c449d19dca6e08bf7259a337102a8fa804246347a1bafc8e2372ee510782bab",
+   "rozmiar": 454175,
+   "tekst": "teksty/aotmit/2025/089/RPT_6c449d19dc.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/089_RPT_6c449d19_89_OT.4211.15.2025_20Emcitate_BIP.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 92/2024 do zlecenia 89/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/089/REK/2025%2007%2022%20BP%20RP%20nr%2092%202025%20Emcitate%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "24ae543a82fc3e40c4b31aa34b1ecfc3c9522eb6a7284631a501e17705aa0949",
+   "rozmiar": 398065,
+   "tekst": "teksty/aotmit/2025/089/REK_24ae543a82.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/089_REK_24ae543a_2025_2007_2022_20BP_20RP_20nr_2092_202025_20Emcitate_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-06-23 13:23:37",
+ "poprawiono": "2025-07-25 09:21:28",
+ "data_wplyniecia": "2025-06-19",
+ "nr": "89/2025",
+ "lp": 89,
+ "rok": 2025,
+ "produkt_lista": "Emcitate 350 micrograms tablets, Tiratricol, tabletki 350 μg",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

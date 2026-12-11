@@ -1,0 +1,42 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9141-114-2025-zlc",
+ "pola": {
+  "produkt": "Ujednolicenie zapisów programu lekowego B.101. leczenie pacjentów z zaburzeniami lipidowymi (ICD-10: E78.01, I21, I22, I25)",
+  "podstawa": "art. 16 a ust. 5 ust. ref.",
+  "znak": "PLR2.4504.1442.2024.PT; 11.03.2025",
+  "dotyczy": "Przygotowania opinii Prezesa Agencji"
+ },
+ "dokumenty": [
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 127/2025 do zlecenia 114/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/114/ORP/U_215_20250721_o_127_PL%20B.101_inna%20zacz%20(2)_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "e46bab64c739d77bcebca2b40c11f773e615cc522b4e11ae27e37e89eef19c2b",
+   "rozmiar": 454706,
+   "tekst": "teksty/aotmit/2025/114/ORP_e46bab64c7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/114_ORP_e46bab64_U_215_20250721_o_127_PL_20B.101_inna_20zacz_20_2__BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "OPZ",
+   "nazwa": "Opinia Prezesa nr 65/2025 do zlecenia nr 114/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/114/OPZ/2025%2007%2025%20BP%20zmiany%20w%20PL%20B.101%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "0431c0cf57537c11cc0e720fbb41ce5a79d81225c74b1337497b281746f5cba7",
+   "rozmiar": 354282,
+   "tekst": "teksty/aotmit/2025/114/OPZ_0431c0cf57.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/114_OPZ_0431c0cf_2025_2007_2025_20BP_20zmiany_20w_20PL_20B.101_20BIP_20REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-07-21 13:58:02",
+ "poprawiono": "2025-10-08 11:03:03",
+ "data_wplyniecia": "2025-03-11",
+ "nr": "114/2025",
+ "lp": 114,
+ "rok": 2025,
+ "produkt_lista": "Ujednolicenie zapisów programu lekowego B.101. leczenie pacjentów z zaburzeniami lipidowymi (ICD-10: E78.01, I21, I22, I25)",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

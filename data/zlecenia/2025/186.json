@@ -1,0 +1,108 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9298-186-2025-zlc",
+ "pola": {
+  "produkt": "Lecigon, Levodopum + Carbidopum + Entacaponum, żel do podania dojelitowego, (20 mg + 5 mg + 20 mg)/ml, 7 wkładów, GTIN: 05909991474553",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1916.2025.10.JWI; 06.10.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "07.01.2026r. BIP – DCh.423.1.4.2025 Uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 186/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/186/AW/Lecigon_APD_20250731_minimalne_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "714171af9d430787d254b2aac6307d6bd61b3fab21a5148c4380e006ca2934d2",
+   "rozmiar": 12226665,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/186_AW_714171af_Lecigon_APD_20250731_minimalne_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 186/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/186/AW/Lecigon_AKL_20250731_minimalne_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "41627be883e3346d629cc2344b4f2ff178fcaebef525d3ee919e501ab526a931",
+   "rozmiar": 27772597,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/186_AW_41627be8_Lecigon_AKL_20250731_minimalne_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 186/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/186/AW/Lecigon_AE_20250731_minimalne_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "66017291002b22f86d1c69698e51c5045372d6de6c003ce5340c5639ca0c1a94",
+   "rozmiar": 10938615,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/186_AW_66017291_Lecigon_AE_20250731_minimalne_czarne.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 186/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/186/AW/Lecigon_BIA_20250731_minimalne_czarne_popr.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "b35a44d74f8f2cd915637bb1b4a27d545f6e8b13098f0b9b3996c49207afe005",
+   "rozmiar": 12187114,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/186_AW_b35a44d7_Lecigon_BIA_20250731_minimalne_czarne_popr.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 186/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/186/AW/Lecigon_odpowiedź%20na%20minimalne_20251114_czarne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "f3e498d139d75028173fb9c4f14cffdf26e6b82557af0bc011cd3a2d96dfd33a",
+   "rozmiar": 8027058,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/186_AW_f3e498d1_Lecigon_odpowiedz_20na_20minimalne_20251114_czarne.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 186/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/186/AWA/DCh.423.1.4.2025%20Lecigon_BIP_1_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "d16213224435b488f6a09f3f8fc6ddae905b4b23d199caa7cce03bda004b81e6",
+   "rozmiar": 1008728,
+   "tekst": "teksty/aotmit/2025/186/AWA_d162132244.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/186_AWA_d1621322_DCh.423.1.4.2025_20Lecigon_BIP_1_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 186/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/186/UW/186%20uwagi%20do%20analizy%20DCh.423.1.4.2025%20Lecigon.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "c8175b2933f4ab31d9e3c1dbd2accbdf59e9818cd2d4cd6439f860256d018c13",
+   "rozmiar": 44056,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/186_UW_c8175b29_186_20uwagi_20do_20analizy_20DCh.423.1.4.2025_20Lecigon.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 1/2026 do zlecenia 186/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/186/SRP/260112.001.1%20Lecigon%20artykuł%2035_zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "8c91d5b07ae27bbdd4cb4f3cde3e4c98e036030800296e89ccbf2d4f0eb8f2aa",
+   "rozmiar": 403327,
+   "tekst": "teksty/aotmit/2025/186/SRP_8c91d5b07a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/186_SRP_8c91d5b0_260112.001.1_20Lecigon_20artyku_2035_zacz_20BIP_20REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 5/2026 do zlecenia MZ 186/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/186/REK/Rekomendacja%20nr%205_2026%20do%20zlecenia%20MZ%20nr%20186_2025_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "41d86c1928d443b88ff6ad8830d02ca758052412880d7937c03a76b1b0f2f395",
+   "rozmiar": 423941,
+   "tekst": "teksty/aotmit/2025/186/REK_41d86c1928.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/186_REK_41d86c19_Rekomendacja_20nr_205_2026_20do_20zlecenia_20MZ_20nr_20186_2025_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": "Lecigon (lewodopa + karbidopa + entakapon) we wskazaniu: Leczenie zaburzeń motorycznych w przebiegu zaawansowanej choroby Parkinsona (ICD-10: G.20)",
+ "awa_nr": "BIP – DCh.423.1.4.2025",
+ "utworzono": "2025-10-15 11:25:49",
+ "poprawiono": "2026-03-19 16:20:03",
+ "data_wplyniecia": "2025-10-06",
+ "nr": "186/2025",
+ "lp": 186,
+ "rok": 2025,
+ "produkt_lista": "Lecigon, Levodopum + Carbidopum + Entacaponum, żel do podania dojelitowego, (20 mg + 5 mg + 20 mg)/ml, 7 wkładów, GTIN: 05909991474553",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

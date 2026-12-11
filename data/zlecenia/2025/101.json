@@ -1,0 +1,111 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9105-101-2025-zlc",
+ "pola": {
+  "produkt": "Tevimbra, Tislelizumabum, Koncentrat do sporządzania roztworu do infuzji, 100, 100 mg, GTIN: 08720598340280",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.745.2025.17.MKO; 25.06.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "25.09.2025r. OT.423.1.42.2025 Bojków BeOne Medicines Poland Sp. z o.o. Rozdz. 2, str. 9 Dotyczy: bazy dowodowej dla tislelizumabu Wnioskodawca wskazuje, iż badanie RATIONALE-303, a także porównania pośrednie opisane w ramach analizy klinicznej stanowią wiarygodne źródło do określenia efektywności tislelizumabu względem komparatorów. Uwaga nie wpływa na wnioskowanie z AWA. Rozdz, 4.2.1, str. 22 Dotyczy: wyników badania RATIONALE 303 w podgrupach w zależności od poziomu ekspresji PD-L1. Wnioskodawca wskazuje, że tislelizumab jest skuteczny w każdej z populacji, w tym wśród chorych z ekspresją PD-L1 <1%. Analitycy Agencji zwracają uwagę, iż w publikacji Zhou 2022 wskazano, iż w zakresie OS w podgrupie chorych z PD-L1 <1% wskazują na brak IS różnicy pomiędzy TIS a DOC: HR=0,78 (95% CI: 0,60; 1,03). Uwaga nie wpływa na wnioskowanie z AWA. Str. 34, Rozdz. 5.3, tabela 21, Str. 35, Rozdz. 5.3.1 Dotyczy: skuteczności pemetreksedu i docetakselu Wnioskodawca wskazuje, iż założenie o porównywalnej skuteczności PMX i DOC jest zasadne. Uwaga nie wpływa na wnioskowanie z AWA. Str. 11, str. 40 tabela 25 Dotyczy: założeń dotyczących udziałów rynkowych Uwaga nie wpływa na wnioskowanie z AWA. Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 101/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/101/AW/101_AW_Tevimbra_2L_OT.423.1.42.2025_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "2fbe9e48165b380acecce931ece5edfef8f2bdec47fc31e01d84521719ed7127",
+   "rozmiar": 5396541,
+   "tekst": "teksty/aotmit/2025/101/AW_2fbe9e4816.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/101_AW_2fbe9e48_101_AW_Tevimbra_2L_OT.423.1.42.2025_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 101/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/101/AW/101_AW_Tevimbra_2L_OT.423.1.42.2025_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "c516a619b56b62c26ef3e4d81225d71bee7b961dd5b65c10501fe901aa127462",
+   "rozmiar": 10995842,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/101_AW_c516a619_101_AW_Tevimbra_2L_OT.423.1.42.2025_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 101/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/101/AW/101_AW_Tevimbra_2L_OT.423.1.42.2025_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "fad2c52dfe9df491238542ba53b9126c77a11373596e63620ca96120092abefd",
+   "rozmiar": 10824212,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/101_AW_fad2c52d_101_AW_Tevimbra_2L_OT.423.1.42.2025_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 101/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/101/AW/101_AW_Tevimbra_2L_OT.423.1.42.2025_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "1bb5b76620795ddd1c323112d3aa7470ed58115f3fd8c52650bcbd8a42f4f093",
+   "rozmiar": 5772881,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/101_AW_1bb5b766_101_AW_Tevimbra_2L_OT.423.1.42.2025_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 101/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/101/AW/101_AW_Tevimbra_2L_OT.423.1.42.2025_odp_wym_min.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "d224003b2645b0037d4270cdb2d498799f5400548e2a63796a062fe372028474",
+   "rozmiar": 416832,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/101_AW_d224003b_101_AW_Tevimbra_2L_OT.423.1.42.2025_odp_wym_min.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 101/2025",
+   "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/101/AWA/101%20OT.423.1.42.2025_Tevimbra_2L_AWA_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "50be3cf0275fb3143f74237861ce605c55c6f7715119517bf7b6f4902099cd89",
+   "rozmiar": 857049,
+   "tekst": "teksty/aotmit/2025/101/AWA_50be3cf027.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/101_AWA_50be3cf0_101_20OT.423.1.42.2025_Tevimbra_2L_AWA_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 101/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/101/UW/101_UW_FORM_OT.423.1.42.2025_Tevimbra.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "776625cd14c2966b823faeb7b0286e5b24483f84cc2f8fb1f16820b8dd16683a",
+   "rozmiar": 36973,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/101_UW_776625cd_101_UW_FORM_OT.423.1.42.2025_Tevimbra.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 124/2025 do zlecenia: 101/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/101/SRP/20250929%20u%20305%20s%20124%20Tevimbra%20kolejna%20linia%20zacz%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "f2ec4154463385c5a9e87216d53c11726c21c1462565cefcb017fda109070c80",
+   "rozmiar": 467315,
+   "tekst": "teksty/aotmit/2025/101/SRP_f2ec415446.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/101_SRP_f2ec4154_20250929_20u_20305_20s_20124_20Tevimbra_20kolejna_20linia_20zacz_20BIP_20REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 132/2025 do zlecenia 101/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/101/REK/BIP%20RP%20nr%20132_2025%20Tevimbra%20II%20wnioskodawca%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "4db0350ea63ae705cbaee4c5ceaec8d4e9d5dc772fc5128620becb10e465bb83",
+   "rozmiar": 441937,
+   "tekst": "teksty/aotmit/2025/101/REK_4db0350ea6.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/101_REK_4db0350e_BIP_20RP_20nr_20132_2025_20Tevimbra_20II_20wnioskodawca_20REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Bojków BeOne Medicines Poland Sp. z o.o."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Tevimbra (tislelizumab) w ramach programu lekowego „Leczenie chorych na raka płuca (ICD-10: C34) oraz międzybłoniaka opłucnej (ICD-10: C45)”",
+ "awa_nr": "OT.423.1.42.2025",
+ "utworzono": "2025-07-02 11:59:09",
+ "poprawiono": "2025-10-08 13:52:26",
+ "data_wplyniecia": "2025-06-25",
+ "nr": "101/2025",
+ "lp": 101,
+ "rok": 2025,
+ "produkt_lista": "Tevimbra, Tislelizumabum, Koncentrat do sporządzania roztworu do infuzji, 100, 100 mg, GTIN: 08720598340280",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/8903-23-2025-zlc",
+ "pola": {
+  "produkt": "Mestinon Retard, pyridostigmini bromidum, tabletki o przedłużonym uwalnianiu 180 mg oraz Mestinon, pyridostigmini bromidum, syrop 60 mg/ml",
+  "wskazanie": "miastenia",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.171.2025.1.AB; 12.02.2025",
+  "dotyczy": "Zbadanie zasadności wydawania zgód na refundację produktów leczniczych"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport do zlecenia 23/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/023/RPT/OT.4211.5.2025_Mestinon_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "b4f5f7ad2b14fa07c340f1956fc8cadb04fed27e137384959d911cec344b5d63",
+   "rozmiar": 657213,
+   "tekst": "teksty/aotmit/2025/023/RPT_b4f5f7ad2b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/023_RPT_b4f5f7ad_OT.4211.5.2025_Mestinon_BIP.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 40/2025 do zlecenia 23/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/023/SRP/U_97_20250407_s_40_Mestinon%20Retard_import_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "9097709324f6e6e8e816acd3ca54a0a9793905b5d68c7fcc0bbf6ce73b8ee889",
+   "rozmiar": 255568,
+   "tekst": "teksty/aotmit/2025/023/SRP_9097709324.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/023_SRP_90977093_U_97_20250407_s_40_Mestinon_20Retard_import_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 41/2025 do zlecenia 23/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/023/REK/2025%2004%2025%20BP%20Rekomendacja%20nr%2041_2025%20Mestinon%20Retard%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "176fd28bd5545b0771d2650c22e02bcd0247d585eac08b482fc31f6e5fd7500b",
+   "rozmiar": 330060,
+   "tekst": "teksty/aotmit/2025/023/REK_176fd28bd5.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/023_REK_176fd28b_2025_2004_2025_20BP_20Rekomendacja_20nr_2041_2025_20Mestinon_20Retard_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-03-04 13:42:41",
+ "poprawiono": "2025-05-09 09:39:30",
+ "data_wplyniecia": "2025-02-12",
+ "nr": "23/2025",
+ "lp": 23,
+ "rok": 2025,
+ "produkt_lista": "Mestinon Retard, pyridostigmini bromidum, tabletki o przedłużonym uwalnianiu 180 mg oraz Mestinon, pyridostigmini bromidum, syrop 60 mg/ml",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

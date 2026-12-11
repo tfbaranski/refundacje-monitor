@@ -1,0 +1,619 @@
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Programowanie wewnątrzczaszkowego neurostymulatora mózgu 
+oraz monitorowanie pacjentów z wszczepionym 
+wewnątrzczaszkowym neurostymulatorem 
+  
+Ocena zasadności wprowadzenia do wykazu świadczeń 
+gwarantowanych jako świadczenia gwarantowanego 
+Raport w sprawie oceny świadczenia opieki zdrowotnej 
+ 
+Nr: DWSGiZS.420.6.2025 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Data ukończenia: 12.11.2025 r. 
+
+„Programowanie i monitorowanie pacjentów z DBS” – ocena zasadności zakwalifikowania świadczenia jako 
+świadczenia gwarantowanego 
+DWSGiZS.420.6.2025 
+ 
+ 
+Ocena świadczenia opieki zdrowotnej 2/65 
+ 
+ KARTA NIEJAWNOŚCI 
+Dane zakreślone kolorem żółtym stanowią informacje publiczne podlegające wyłączeniu ze względu na tajemnicę przedsiębiorcy 
+(nie dotyczy). 
+Zakres wyłączenia jawności: dane objęte oświadczeniem (nie dotyczy) o zakresie tajemnicy przedsiębiorcy.  
+Podstawa prawna wyłączenia jawności: art. 5 ust. 2 ustawy z dnia 6 września 2001 r. o dostępie do informacji publicznej 
+(Dz.U. z 2022 r., poz.902) w zw. z art. 11 ust. 2 ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji (Dz.U. 
+z 2022 r., poz. 1233), art. 35 ust. 4a–4b ustawy z dnia 12 maja 2011 r. o refundacji leków, środków spożywczych specjalnego 
+przeznaczenia żywieniowego oraz wyrobów medycznych (Dz.U. z 2024 r., poz. 930 z późn. zm.)1 i art. 35a ustawy z dnia 
+12 maja 2011 r. o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów 
+medycznych (Dz.U. z 2025 r., poz. 907 z późn. zm.)2. 
+Organ dokonujący wyłączenia jawności: Agencja Oceny Technologii Medycznych i Taryfikacji. 
+Podmiot, w interesie którego dokonano wyłączenia jawności: nie dotyczy. 
+Dane zakreślone kolorem czarnym stanowią informacje publiczne podlegające wyłączeniu ze względu na tajemnicę przedsiębiorców 
+(nie dotyczy). 
+Zakres wyłączenia jawności: dane (nie dotyczy) stanowiące tajemnicę przedsiębiorcy i dane stanowiące tajemnicę 
+refundacyjną. 
+Podstawa prawna wyłączenia jawności: art. 5 ust. 2 ustawy z dnia 6 września 2001 r. o dostępie do informacji publicznej 
+(Dz.U. z 2022 r., poz. 902) w zw. z art. 11 ust. 2 ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji 
+(Dz.U. z 2022 r., poz. 1233 z późn. zm.), art. 35 ust. 4 –4b ustawy z dnia 12 maja 2011 r. o refundacji leków, środków spożywczych 
+specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych (Dz.U. z 2025 r., poz. 907 z późn. zm.)1 i art. 35a ustawy 
+z dnia 12 maja 2011 r. o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów 
+medycznych (Dz.U. z 2025 r., poz. 907 z późn. zm.)2 oraz art. 30b ust.1 ustawy z dnia 12 maja 2011 r. o refundacji leków, środków 
+spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych (Dz.U. z 2025 r., poz. 907 z późn. zm.)2. 
+Organ dokonujący wyłączenia jawności: Agencja Oceny Technologii Medycznych i Taryfikacji. 
+Podmiot, w interesie którego dokonano wyłączenia jawności: (nie dotyczy). 
+Dane zakreślone kolorem szarym stanowią informacje publiczne podlegające wyłączeniu ze względu na tajemnice przedsiębiorców 
+(nie dotyczy). 
+Zakres wyłączenia jawności: dane objęte oświadczeniem (nie dotyczy) o zakresie tajemnicy przedsiębiorcy. 
+Podstawa prawna wyłączenia jawności: art. 5 ust. 2 ustawy z dnia 6 września 2001 r. o dostępie do informacji publicznej 
+(Dz.U. z 2022 r., poz.902) w zw. z art. 11 ust. 2 ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji (Dz.U. 
+z 2022 r., poz. 1233) i art. 35 ust. 4a–4b ustawy z dnia 12 maja 2011 r. o refundacji leków, środków spożywczych specjalnego 
+przeznaczenia żywieniowego oraz wyrobów medycznych (Dz.U. z 2025 r., poz. 907 z późn. zm.)1 i art. 35a ustawy z dnia 
+12 maja 2011 r. o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów 
+medycznych (Dz.U. z 2025 r., poz. 907 z późn. zm.)2. 
+Organ dokonujący wyłączenia jawności: Agencja Oceny Technologii Medycznych i Taryfikacji. 
+Podmiot, w interesie którego dokonano wyłączenia jawności: nie dotyczy. 
+Dane zakreślone kolorem czerwonym stanowią informacje publiczne podlegające wyłączeniu ze względu na prywatność osoby fizycznej. 
+Zakres wyłączenia jawności: dane osobowe.  
+Podstawa prawna wyłączenia jawności: art. 5 ust.1 ustawy z dnia 6 września 2001 r. o dostępie do informacji publicznej (Dz.U. 
+z 2022 r., poz. 902) w zw. z rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie 
+ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz 
+uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Dz.U. UE.L. z 2016 r. 119.1). 
+Organ dokonujący wyłączenia jawności: Agencja Oceny Technologii Medycznych i Taryfikacji. 
+Podmiot, w interesie którego dokonano wyłączenia jawności: dane osobowe. 
+ 
+ 
+1 podstawa prawna zakreśleń danych objętych tajemnicą przedsiębiorcy będącego wnioskodawcą w rozumieniu ustawy z dnia 12 maja 2011 r. o refundacji leków, 
+środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych (Dz.U. z 2025 r., poz. 907 z późn. zm.) 
+2 podstawa prawna zakreśleń w analizie weryfikacyjnej Agencji danych objętych tajemnicą przedsiębiorcy będącego wnioskodawcą w rozumieniu ustawy z dnia 12 maja 
+2011 r. o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych (Dz.U. z 2025 r., poz. 907 z późn. zm.) 
+„Programowanie i monitorowanie pacjentów z DBS” – ocena zasadności zakwalifikowania świadczenia jako 
+świadczenia gwarantowanego 
+DWSGiZS.420.6.2025 
+ 
+ 
+Ocena świadczenia opieki zdrowotnej 3/65 
+Wykaz wybranych skrótów 
+ 
+ADL Aktywności dnia codziennego (ang. activities of daily living) 
+Agencja, 
+AOTMiT 
+Agencja Oceny Technologii Medycznych i Taryfikacji 
+AOS Ambulatoryjna opieka specjalistyczna 
+CEA Analiza koszt-efektywności (ang. cost-effectiveness analysi) 
+CUA Analiza koszt-użyteczności (ang. cost-utility analysis) 
+DBS Głeboka stymulacja mózgu (ang. deep brain stimulation) 
+DRG Diagnosis-Related Groups 
+EMG Elektromiografia 
+ET Drżenie samoistne (ang. Essential Tremor) 
+GPi Wewnętrzna części gałki bladej (ang. globus pallidus interna) 
+ICD-10 Dziesiąta wersja Międzynarodowej Klasyfikacji Chorób i Problemów Zdrowotnych (ang. 
+International Statistical Classification of Diseases and Related Health Problems) 
+ICD-9 Dziewiąta wersja Międzynarodowej Klasyfikacji Chorób i Problemów Zdrowotnych (ang. 
+International Statistical Classification of Diseases and Related Health Problems) 
+ICER Wskaźnik koszt-efektywność (ang. Incremental Cost-Effectiveness Ratio) 
+JGP Jednorodne Grupy Pacjentów 
+KŚOZ Karta Świadczeń Opieki Zdrowotnej 
+LSZ Leczenie szpitalne 
+MDS Movement Disorder Society 
+MRI Obrazowanie metodą rezonansu magnetycznego (ang. magnetic resonance imaging) 
+MZ Ministerstwo Zdrowia 
+NFZ Narodowy Fundusz Zdrowia 
+NICE National Institute for Health and Care Excellence 
+NMSS Skala oceny objawów pozaruchowych w chorobie Parkinsona (ang. Non-Motor Symptoms 
+Scale) 
+OUN Ośrodkowy układ nerwowy 
+PD Choroba Parkinsona (ang. Parkinson disease) 
+PDQ-39 Kwestionariusz Choroby Parkinsona (ang. The Parkinson’s Disease Questionnaire) 
+PICOS Populacja, Interwencja, Komparator, Punkt końcowy, Rodzaj badania (ang. Population, 
+Intervention, Comparison, Outcome, Study design) 
+PLN/QALY Koszt w polskich złotych uzyskania jednego roku życia w pełnym zdrowiu (ang. Quality-
+Adjusted Life Year) 
+PTChPiIZR Polskie Towarzystwo Choroby Parkinsona i Innych Zaburzeń́  Ruchowych 
+NA Neurology Academy 
+NHS National Health Service 
+RM Rezonans magnetyczny 
+STN Jądro podwzgórzowe (ang. subthalamic nucleus) 
+TK Tomografia komputerowa 
+„Programowanie i monitorowanie pacjentów z DBS” – ocena zasadności zakwalifikowania świadczenia jako 
+świadczenia gwarantowanego 
+DWSGiZS.420.6.2025 
+ 
+ 
+Ocena świadczenia opieki zdrowotnej 4/65 
+UPDRS Ujednolicona Skala Oceny Choroby Parkinsona (ang. Unified Parkinson's Disease Rating 
+Scale) 
+VIM Jądro pośrednie brzuszne (ang. ventral intermediate nucleus) 
+„Programowanie i monitorowanie pacjentów z DBS” – ocena zasadności zakwalifikowania świadczenia jako 
+świadczenia gwarantowanego 
+DWSGiZS.420.6.2025 
+ 
+ 
+Ocena świadczenia opieki zdrowotnej 5/65 
+Spis treści 
+Wykaz wybranych skrótów .................................................................................................................................. 3 
+Spis treści .............................................................................................................................................................. 5 
+1. Podstawowe informacje o zleceniu ............................................................................................................. 7 
+2. Streszczenie raportu ..................................................................................................................................... 8 
+3. Przedmiot i historia zlecenia ...................................................................................................................... 16 
+4. Problem decyzyjny ...................................................................................................................................... 18 
+4.1. Problem zdrowotny .............................................................................................................................. 19 
+4.2. Opis świadczenia opieki zdrowotnej – na podstawie Karty Świadczenia Opieki Zdrowotnej ............. 24 
+4.3. Rekomendacje i wytyczne praktyki klinicznej ..................................................................................... 27 
+4.3.1. Podsumowanie wytycznych praktyki klinicznej przedstawionych  w opracowaniu nr 
+WS.422.4.2023 oraz opracowaniu nr WS.422.5.2025 ........................................................ 27 
+4.3.2. Aktualizacja analizy wytycznych praktyki klinicznej ............................................................. 28 
+4.4. Rozwiązania organizacyjne i refundacyjne przyjęte w innych krajach ................................................ 29 
+4.5. Opinie ekspertów klinicznych .............................................................................................................. 34 
+4.6. Alternatywne świadczenia ................................................................................................................... 38 
+4.7. Wcześniejsze oceny AOTMiT związane merytorycznie z przedmiotowym zleceniem ....................... 38 
+5. Analiza skuteczności i bezpieczeństwa .................................................................................................... 40 
+5.1. Programowanie DBS ........................................................................................................................... 40 
+5.1.1. Metodyka przeglądu systematycznego................................................................................ 40 
+5.1.2. Wyniki przeglądu systematycznego ..................................................................................... 40 
+5.2. Monitorowanie DBS............................................................................................................................. 41 
+5.2.1. Metodyka przeglądu systematycznego................................................................................ 41 
+5.2.2. Wyniki przeglądu systematycznego ..................................................................................... 42 
+5.3. Rejestry kliniczne ................................................................................................................................ 42 
+6. Analiza ekonomiczna .................................................................................................................................. 44 
+7. Propozycja warunków realizacji procedury programowania wewnątrzczaszkowego 
+neurostymulatora mózgu oraz monitorowania pacjentów z wszczepionym neurostymulatorem ...... 46 
+8. Analiza wpływu finansowania świadczenia opieki zdrowotnej ze środków publicznych na system 
+ochrony zdrowia .......................................................................................................................................... 51 
+8.1. Obowiązujące warunki realizacji i zasady finansowania świadczeń związanych z głęboką stymulacją 
+mózgu .................................................................................................................................................. 51 
+8.2. Aktualny stan realizacji świadczeń finansowanych ze środków publicznych ...................................... 54 
+8.3. Opinia Prezesa Narodowego Funduszu Zdrowia ............................................................................... 55 
+8.4. Szacowane skutki finansowe dla systemu ochrony zdrowia – oszacowanie własne AOTMiT ........... 55 
+9. Piśmiennictwo ............................................................................................................................................. 59 
+10. Załączniki...................................................................................................................................................... 61 
+Załącznik 1. Strategia wyszukiwania publikacji – programowanie ................................................................ 61 
+Załącznik 2. Diagram selekcji badań ............................................................................................................. 62 
+Załącznik 3. Strategia wyszukiwania publikacji – monitorowanie ................................................................. 63 
+„Programowanie i monitorowanie pacjentów z DBS” – ocena zasadności zakwalifikowania świadczenia jako 
+świadczenia gwarantowanego 
+DWSGiZS.420.6.2025 
+ 
+ 
+Ocena świadczenia opieki zdrowotnej 6/65 
+Załącznik 4. Diagram selekcji badań ............................................................................................................. 64 
+11. Spis tabel ...................................................................................................................................................... 65 
+„Programowanie i monitorowanie pacjentów z DBS” – ocena zasadności zakwalifikowania świadczenia jako 
+świadczenia gwarantowanego 
+DWSGiZS.420.6.2025 
+ 
+7 
+ 
+1. Podstawowe informacje o zleceniu  
+Data wpłynięcia zlecenia do AOTMiT (dd.mm.rrrr) i znak pisma zlecającego: 
+• zlecenie Ministra Zdrowia z dnia 19.03.2025 r. (znak: DLG.742.91.2024.GK) – uzupełnione pismem z dnia 
+20.10.2025 r. DLGT.742.33.2025.GK) 
+Pełna nazwa świadczenia opieki zdrowotnej (z pisma zlecającego) /przedmiot zlecenia: 
+• Przygotowanie rekomendacji w zakresie zakwalifikowania do wykazu świadczeń gwarantowanych procedury 
+programowania wewnątrzczaszkowego neurostymulatora mózgu oraz monitorowania pacjentów 
+z wszczepionym wewnątrzczaszkowym neurostymulatorem mózgu, wraz z określeniem warunków realizacji 
+tego świadczenia na podstawie art. 31 c ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej 
+finansowanych ze środków publicznych (Dz.U. z 2025 r. poz. 1461, z późn. zm.) 
+Typ zlecenia: 
+☒ zakwalifikowanie jako świadczenia gwarantowanego, wraz z określeniem poziomu finansowania 
+w sposób kwotowy albo procentowy lub sposobu jego finansowania, lub warunków jego realizacji 
+(art. 31c ustawy o świadczeniach) 
+☐ usunięcie świadczenia opieki zdrowotnej z wykazu świadczeń gwarantowanych albo dokonanie zmiany 
+poziomu lub sposobu finansowania, lub warunków realizacji świadczenia gwarantowanego (art. 31e–f 
+ustawy o świadczeniach) 
+☐ realizacja innych zadań zleconych przez Ministra właściwego do spraw zdrowia (art. 31n pkt 5 ustawy 
+o świadczeniach) 
+Zlecenie dotyczy świadczenia gwarantowanego z zakresu: 
+☐ podstawowej opieki zdrowotnej 
+☒ ambulatoryjnej opieki specjalistycznej 
+☒ leczenia szpitalnego 
+☐ opieki psychiatrycznej i leczenia uzależnień 
+☐ rehabilitacji leczniczej 
+☐ świadczeń pielęgnacyjnych i opiekuńczych w ramach opieki długoterminowej 
+☐ leczenia stomatologicznego 
+☐ lecznictwa uzdrowiskowego 
+☐ zaopatrzenia w wyroby medyczne, na zlecenie osoby uprawnionej oraz ich naprawy, o których mowa 
+w ustawie o refundacji 
+☐ ratownictwa medycznego 
+☐ opieki paliatywnej i hospicyjnej 
+☐ świadczeń wysokospecjalistycznych 
+☐ programów zdrowotnych 
+Wnioskodawca (pierwotny):  
+Minister Zdrowia 
+Producent / podmiot odpowiedzialny dla ocenianego świadczenia: 
+Nie dotyczy 
+„Programowanie i monitorowanie pacjentów z DBS” – ocena zasadności zakwalifikowania świadczenia jako 
+świadczenia gwarantowanego 
+DWSGiZS.420.6.2025 
+ 
+8 
+ 
+2. Streszczenie raportu 
+Problem decyzyjny 
+Celem niniejszego opracowania jest ocena zasadności włączenia do wykazu świadczeń gwarantowanych dwóch 
+elementów procesu terapeutycznego w ramach głębokiej stymulacji mózgu (DBS): 
+• procedury programowania wewnątrzczaszkowego neurostymulatora mózgu, 
+• świadczenia obejmującego monitorowanie pacjentów z wszczepionym neurostymulatorem,  
+wraz z określeniem warunków ich realizacji. 
+Głęboka stymulacja mózgu (ang. Deep Brain Stimulation, DBS) obejmuje zabieg chirurgiczny polegający na implantacji 
+cienkich elektrod w wybrane, głęboko położone obszary mózgu, połączonych z generatorem impulsów wszczepionym 
+w ciele pacjenta. Zasadniczym etapem terapii jest programowanie stymulatora oraz systematyczne monitorowanie 
+pacjenta, które warunkują skuteczność leczenia i pozwalają na optymalne dostosowanie parametrów stymulacji. 
+W ramach organizacji opieki implantacja stymulatora wykonywana jest przez zespoły neurochirurgiczne, natomiast dalsze 
+postępowanie, obejmujące programowanie urządzenia, kontrolę jego funkcjonowania oraz monitorowanie stanu 
+pacjenta, realizowane jest przez lekarzy specjalistów w dziedzinie neurologii. Poszczególne etapy tworzą spójny proces 
+terapeutyczny, w którym każdy element jest niezbędny dla osiągnięcia optymalnego efektu terapeutycznego.  
+Obecnie świadczenie obejmujące wszczepienie wewnątrzczaszkowego neurostymulatora mózgu (procedura ICD-9: 
+02.931) finansowane jest ze środków publicznych w ramach świadczeń gwarantowanych z zakresu leczenia szpitalnego 
+w ramach systemu jednorodnych grup pacjentów (JGP). Natomiast kluczowe etapy postępowania związane 
+z programowaniem urządzenia i systematycznego monitorowanie pacjenta po wszczepieniu, stanowiące integralną 
+część terapii głębokiej stymulacji mózgu, nie zostały wyszczególnione w wykazie świadczeń gwarantowanych jako 
+odrębne procedury. Proces programowania DBS polega na precyzyjnym dostosowywaniu parametrów stymulacji w celu 
+uzyskania optymalnych ustawień dla danego pacjenta. Proces pierwszego programowania stymulatora odbywa się w 
+okresie 4 do 10 tygodni po zabiegu w trybie stacjonarnym w oddziale neurologii ośrodka, który uprzednio zakwalifikował 
+pacjenta do zabiegu. Następnie wizyty kontrolne w celu modyfikacji leczenia farmakologicznego oraz systematycznego 
+dostosowania parametrów stymulacji do stanu klinicznego pacjenta odbywają się w ramach ambulatoryjnej opieki 
+specjalistycznej (AOS) w poradni neurologicznej ośrodka kwalifikującego, w ramach monitorowania pacjenta. 
+Brak formalnego ujęcia w wykazie świadczeń gwarantowanych procedur związanych z programowaniem DBS 
+i monitorowaniem pacjenta, podczas którego następuje dostosowywanie parametrów stymulacji do stanu pacjenta. 
+skutkuje:  
+• niemożnością jednoznacznej identyfikacji pacjentów, 
+• utrudnieniem wprowadzenia jednolitych standardów postępowania, 
+• ograniczeniem nadzoru nad bezpieczeństwem i skutecznością leczenia. 
+Decyzja dotyczy zatem określenia, czy wskazane procedury powinny zostać ujęte w wykazie świadczeń gwarantowanych 
+jako integralne elementy procesu DBS, oraz jakie warunki realizacji należy przyjąć, aby zapewnić efektywność kliniczną, 
+bezpieczeństwo pacjentów i spójność organizacyjną. 
+Niniejsze opracowanie stanowi kontynuację wcześniejszych analiz AOTMiT w obszarze świadczenia dotyczącego 
+głębokiej stymulacji mózgu (DBS), w szczególności: 
+• opracowania nr WS.422.4.2023 z dnia 27.02.2023 r., w którym zaproponowano modyfikację warunków realizacji 
+świadczenia „Implantacja, założenie, umiejscowienie lub przemieszczenie wewnątrzczaszkowego neurostymulatora 
+mózgu” oraz wskazano potrzebę uwzględnienia dwóch dodatkowych etapów: 
+o programowania stymulatora po wszczepieniu (w trybie stacjonarnym); 
+o monitorowania pacjenta po implantacji (w trybie ambulatoryjnym); 
+• opracowania nr WS.422.5.2025 z dnia 29.04.2025 r., stanowiącego aktualizację wcześniejszego materiału 
+i rozszerzającego zakres wskazań klinicznych do DBS o dystonię, drżenie samoistne oraz drżenie zamiarowe. 
+„Programowanie i monitorowanie pacjentów z DBS” – ocena zasadności zakwalifikowania świadczenia jako 
+świadczenia gwarantowanego 
+DWSGiZS.420.6.2025 
+ 
+9 
+ 
+Zakres prac analitycznych w ramach niniejszego zlecenia obejmował: 
+• przegląd i analizę wytycznych praktyki klinicznej dotyczących głębokiej stymulacji mózgu (DBS), ze szczególnym 
+uwzględnieniem zagadnień związanych z programowaniem i monitorowaniem pacjentów po wszczepieniu 
+neurostymulatora; 
+• analizę rozwiązań organizacyjnych stosowanych w innych krajach w zakresie realizacji procedury DBS, w tym 
+sposobu prowadzenia opieki nad pacjentami po implantacji urządzenia; 
+• analizę aktualnego stanu finansowania świadczeń związanych z DBS w Polsce; 
+• oszacowanie prognozowanych wydatków płatnika publicznego w przypadku zakwalifikowania wnioskowanych 
+procedur jako świadczeń gwarantowanych. 
+Problem zdrowotny 
+Choroba Parkinsona (ICD-10: G20) jest postępującą, zwyrodnieniową chorobą ośrodkowego układu nerwowego, 
+należącą do chorób układu pozapiramidowego, której typowymi objawami są spowolnienie ruchowe, drżenie 
+spoczynkowe, sztywność mięśniowa oraz zaburzenia równowagi. Objawy najczęściej pojawiają się około 60. roku życia, 
+a w miarę postępu choroby, po około 8–10 latach, standardowe leczenie farmakologiczne przestaje być wystarczająco 
+skuteczne. W zaawansowanych stadiach, rozważa się zastosowanie głębokiej stymulacji mózgu (DBS), której 
+efektywność zależy nie tylko od precyzyjnego umiejscowienia elektrod, ale również od odpowiedniego monitorowania 
+i indywidualnego programowania parametrów stymulacji. 
+Dystonia (ICD-10: G24.0 – Dystonia wywołana przez leki, G24.1 Dystonia samoistna rodzinna, G24.2 Dystonia 
+samoistna niedziedziczna, G24.3 Kurczowy kręcz karku, G24.4 Dystonia samoistna w obrębie twarzy, G24.5 Kurcz 
+powiek, G24.8 Inne dystonie, G24.9 Dystonia, nieokreślona) jest chorobą układu nerwowego, której wiodącym, 
+a nierzadko jedynym objawem są ruchy dystoniczne, których nie można uznać za objawy innej choroby ośrodkowego 
+układu nerwowego. Może występować w każdym wieku, a jej przebieg jest zróżnicowany – od postaci ogniskowych po 
+uogólnione. Leczenie dystonii zależy od jej typu i nasilenia; w postaciach uogólnionych stosuje się farmakoterapię, 
+a w postaciach opornych na leczenie zachowawcze stosuje się DBS, z odpowiednim dostosowaniem parametrów 
+stymulacji do indywidualnych potrzeb pacjenta. 
+Drżenie samoistne (ICD - 10: G25.0) wiąże się z występowaniem mimowolnych ruchów w dystalnych częściach 
+kończyn, zazwyczaj górnych, głowy lub żuchwy, powstałych w następstwie rytmicznych skurczów mięśni agonistów 
+i antagonistów u osoby bez innych zaburzeń neurologicznych. Drżenie samoistne może pojawić się we wczesnej 
+młodości, ale częściej w 5.–6. dekadzie życia. Oprócz farmakoterapii w leczeniu drżenia samoistnego stosuje się toksynę 
+botulinową lub głęboką stymulację mózgu. Podobnie jak w innych wskazaniach, skuteczność DBS zależy od 
+precyzyjnego programowania urządzenia, które może być modyfikowane w zależności od odpowiedzi klinicznej pacjenta. 
+Drżenie zamiarowe (ICD-10: G25.2) jest zaburzeniem ruchowym, które pojawia się podczas wykonywania ruchu 
+celowego, najczęściej w wyniku uszkodzenia móżdżku lub jego połączeń, np. w przebiegu stwardnienia rozsianego. Może 
+współwystępować z drżeniem samoistnym, szczególnie u osób, u których choroba rozpoczęła się wcześnie i trwa długo. 
+Leczenie drżenia zamiarowego jest trudne i ukierunkowane głównie na eliminację przyczyny; obejmuje fizjoterapię, 
+terapię zajęciową, leczenie farmakologiczne – zwłaszcza w kontekście chorób współistniejących – oraz w wybranych 
+przypadkach głęboką stymulację mózgu. Wdrożenie DBS w leczeniu drżenia zamiarowego wymaga szczególnej 
+ostrożności, a jego skuteczność zależy od dokładnej lokalizacji stymulacji oraz indywidualnego dostosowania 
+parametrów, które są monitorowane i modyfikowane w trakcie kolejnych wizyt kontrolnych. 
+Opis proponowanego świadczenia wskazany w Karcie Świadczenia Opieki Zdrowotnej 
+Elementy leczenia za pomocą DBS 
+DBS jest uznaną i rekomendowaną metodą leczenia zaawansowanej choroby Parkinsona oraz opornych na leczenie 
+dystonii i drżenia, polegającą na wszczepieniu elektrod do głęboko położonych struktur mózgu i stymulowaniu ich 
+aktywności za pomocą impulsów elektrycznych. Programowanie DBS jest procesem wyboru obszarów stymulacji, 
+dostosowywania parametrów stymulacji, takich jak częstotliwość, amplituda i szerokość impulsu, aby zoptymalizować 
+efekty terapeutyczne i zminimalizować działania niepożądane. Metoda ta ma na celu redukcję objawów ruchowych, takich 
+jak drżenie, spowolnienie ruchów i sztywność oraz ruchów dystonicznych. 
+„Programowanie i monitorowanie pacjentów z DBS” – ocena zasadności zakwalifikowania świadczenia jako 
+świadczenia gwarantowanego 
+DWSGiZS.420.6.2025 
+ 
+10 
+ 
+Cały proces leczenia za pomocą DBS obejmuje: 
+1. Kwalifikację pacjenta do zabiegu DBS – proces wieloetapowy, wymagający oceny pacjenta przez neurologa 
+i neurochirurga oraz psychologa i psychiatrę. Pod uwagę brane są m.in. przebieg choroby, wiek, ogólny stan 
+zdrowia, funkcje poznawcze, historię choroby i odpowiedź na leczenie farmakologiczne. Wstępna kwalifikacja 
+odbywa się w ramach AOS, natomiast ostateczną decyzję o zakwalifikowaniu pacjenta podejmuje się podczas 
+hospitalizacji w oddziale neurologicznym. 
+2. Wszczepienie elektrod – precyzyjne umieszczenie elektrod w docelowych strukturach mózgu; zabieg 
+wykonywany jest przez neurochirurga z użyciem technik stereotaktycznych. 
+3. Uruchomienie stymulatora – po upływie co najmniej 4 tygodni następuje aktywacja stymulatora i ustawienie 
+parametrów stymulacji przez neurologa: ze względu na ryzyko wystąpienia powikłań ruchowych pierwsze 
+włączenie oraz programowanie urządzenia przeprowadza się w warunkach szpitalnych, w oddziale 
+neurologicznym ośrodka, który uprzednio zakwalifikował pacjenta do zabiegu.  
+4. Regularne wizyty kontrolne i dostrajanie parametrów – proces programowania DBS obejmuje systematyczne 
+dostosowywanie parametrów stymulacji; kontrole zaleca się przeprowadzać po 3, 6 i 12 miesiącach od 
+pierwszego uruchomienia stymulatora, a następnie co najmniej raz na pół roku, wizyty kontrolne i regulacja 
+parametrów odbywają się w ramach AOS w poradni neurologicznej. 
+Populacja docelowa 
+Populację docelową stanowią pacjenci po przebytym leczeniu neurochirurgicznym z zastosowaniem głębokiej stymulacji 
+mózgu (DBS), uprzednio zakwalifikowani do zabiegu na podstawie oceny neurologicznej. Do grupy tej zalicza się osoby 
+z rozpoznaniami według klasyfikacji ICD-10: choroba Parkinsona (G20), dystonia (G24), drżenie samoistne (G25.0) oraz 
+inne określone formy drżenia (G25.2). 
+Warunki realizacji świadczenia 
+Realizacja świadczenia związanego z programowaniem stymulatora DBS obejmuje dwa etapy: 
+• proces programowania stymulatora po wszczepieniu – pierwsze programowanie stymulatora realizowane 
+jest w trybie stacjonarnym w oddziale neurologii ośrodka, który wcześniej zakwalifikował pacjenta do zabiegu. 
+Ten etap obejmuje m.in.: krótką hospitalizację,  uruchomienie układu stymulującego DBS, kontrolę impedancji 
+układu i stanu baterii urządzenia, ustawienie optymalnych parametrów stymulacji, ustalenie progów modyfikacji 
+stymulacji przez pacjenta, obserwację powikłań ruchowych i psychotycznych oraz modyfikację leczenia 
+farmakologicznego; 
+• monitorowanie pacjenta po implantacji stymulatora DBS z programowaniem – realizowane w trybie 
+ambulatoryjnym w formie wizyt kontrolnych, obejmuje systematyczne dostosowywanie parametrów stymulacji 
+oraz modyfikacja leczenia farmakologicznego w zależności od stanu pacjenta; harmonogram wizyt w pierwszym 
+roku obejmuje okresy po 3, 6 i 12 miesiącach od zaprogramowania stymulatora, a następnie wizyty odbywają 
+się co najmniej raz na pół roku. W ramach wizyty wykonywane są m.in.: kontrola impedancji układu i stanu baterii 
+urządzenia, dostosowanie parametrów stymulacji, ustalenie progów modyfikacji stymulacji przez pacjenta, 
+modyfikacja leczenia farmakologicznego. 
+Świadczenie wymaga obecności neurologa ze specjalizacją i doświadczeniem w programowaniu stymulatorów DBS oraz 
+dostępu do wszystkich platform programujących stosowanych w Polsce. Zgodnie z KŚOZ, realizacja w ramach AOS 
+w poradni neurologicznej powinna odbywać się w ośrodkach uczestniczących w Programie Lekowym B.90 – „Leczenie 
+zaburzeń motorycznych w przebiegu zaawansowanej choroby Parkinsona” (ICD-10: G20). 
+Proponowany sposób finansowania świadczenia 
+Świadczenie pierwszego programowania stymulatora po wszczepieniu, realizowane w leczeniu szpitalnym, proponuje 
+się w KŚOZ na poziomie nie niższym niż 3 661 pkt., a wizyty kontrolne mające na celu modyfikację leczenia 
+farmakologicznego oraz dostosowywanie parametrów stymulacji do stanu pacjenta, realizowane w ambulatoryjnej opiece 
+specjalistycznej, na poziomie nie niższym niż 173,72 pkt. 
+„Programowanie i monitorowanie pacjentów z DBS” – ocena zasadności zakwalifikowania świadczenia jako 
+świadczenia gwarantowanego 
+DWSGiZS.420.6.2025 
+ 
+11 
+ 
+Rekomendacje i wytyczne praktyki klinicznej 
+Do analizy rekomendacji oraz wytycznych praktyki klinicznej włączono 2 dokumenty z lat 2021-2022 (PTChPiIZR 2022 
+oraz NA 20213), dotyczące programowania neurostymulatorów DBS oraz monitorowania pacjentów po wszczepieniu 
+wewnątrzczaszkowego neurostymulatora mózgu. 
+Odnalezione wytyczne wskazują, że: 
+• programowanie – w ramach opieki nad pacjentem z DBS należy uruchomić i zaprogramować stymulator (PTChPiIZR 
+2022, NA 2021); 
+• monitorowanie – opieka nad pacjentem z wszczepionym neurostymulatorem powinna obejmować systematycznie 
+dostosowywanie parametrów stymulacji i leczenia farmakologicznego do stanu pacjenta (PTChPiIZR 2022), a korekty 
+ustawień urządzenia należy dokonywać wg potrzeb (NA 2021). 
+Szczegółowy opis zaleceń oraz procedur zawartych w zidentyfikowanych wytycznych praktyki klinicznej przedstawiono 
+w treści niniejszego opracowania analitycznego.  
+Rozwiązania organizacyjne w wybranych krajach  
+W ramach przeglądu rozwiązań międzynarodowych przeprowadzono wyszukiwanie wolnotekstowe w celu identyfikacji 
+rozwiązań organizacyjnych przyjętych w innych krajach w zakresie programowania oraz monitorowania pacjentów 
+z wszczepionym neurostymulatorem mózgu. W wyniku analizy uzyskano informacje na temat zasad realizacji 
+i finansowania wnioskowanego świadczenia w ośmiu państwach: Belgii, Czechach, Francji, Grecji, Łotwie, Niemczech, 
+Norwegii oraz Stanach Zjednoczonych Ameryki. 
+Analiza rozwiązań organizacyjnych wykazała, że: 
+• we wszystkich analizowanych krajach programowanie i monitorowanie pacjentów z wszczepionym 
+neurostymulatorem mózgu są finansowane ze środków publicznych i stanowią integralną część procesu 
+terapeutycznego; 
+• pierwsze programowanie stymulatora:  
+o w odniesieniu do trybu wykonania procedury: 
+− we Francji, na Łotwie, w Norwegii i w Stanach Zjednoczonych Ameryki programowanie odbywa się 
+zazwyczaj w warunkach ambulatoryjnych, a w przypadku bardziej złożonych ustawień w ramach 
+krótkotrwałej hospitalizacji; 
+− w Stanach Zjednoczonych Ameryki procedura realizowana jest w ośrodkach neurologicznych 
+specjalizujących się w zaburzeniach ruchu, natomiast w Norwegii – w wyspecjalizowanych oddziałach 
+neurologicznych lub centrach DBS zapewniających kompleksową opiekę obejmującą kwalifikację do 
+zabiegu, implantację urządzenia, programowanie oraz monitorowanie efektów leczenia; 
+− w przypadku pozostałych krajów (Belgia, Czechy, Grecja i Łotwa) nie odnaleziono informacji 
+dotyczących poziomu opieki, w ramach którego realizowane jest pierwsze programowanie;  
+o dostosowanie parametrów stymulacji przeprowadza zazwyczaj neurolog specjalizujący się w zaburzeniach 
+ruchu, we współpracy z neurochirurgiem oraz personelem wspierającym, np. specjalistą ds. 
+neuromodulacji (Belgia, Norwegia); 
+o czas rozpoczęcia programowania różni się w zależności od kraju – zwykle przypada między 2.–4. a 10. 
+tygodniem po implantacji (Czechy, Francja, Norwegia), natomiast w Grecji i Belgii urządzenie może być 
+aktywowane już w pierwszych dniach po zabiegu; 
+o zakres czynności obejmuje uruchomienie urządzenia, ocenę efektów stymulacji w poszczególnych 
+punktach elektrody oraz dobór biegunowości, częstotliwości, amplitudy i szerokości impulsu. 
+• monitorowanie pacjentów z DBS: 
+o ma charakter ciągły i zindywidualizowany, opiera się na regularnych wizytach kontrolnych, dostosowywaniu 
+parametrów stymulacji oraz równoległej optymalizacji leczenia farmakologicznego; 
+o częstotliwość wizyt różni się w zależności od kraju, etapu terapii i indywidualnych potrzeb pacjenta: 
+ 
+3 Polskie Towarzystwo Choroby Parkinsona i Innych Zaburzeń́  Ruchowych, Neurology Academy 
+„Programowanie i monitorowanie pacjentów z DBS” – ocena zasadności zakwalifikowania świadczenia jako 
+świadczenia gwarantowanego 
+DWSGiZS.420.6.2025 
+ 
+12 
+ 
+− w pierwszych miesiącach po implantacji wizyty są częste, zwykle co kilka tygodni do kilku miesięcy, 
+w celu optymalizacji ustawień stymulatora, oceny efektów leczenia i ewentualnej modyfikacji 
+farmakoterapii; 
+− po ustabilizowaniu parametrów kontrolne wizyty odbywają się rzadziej:  
+o we Francji i Grecji: 2–5 wizyt w pierwszych miesiącach, następnie 1–2 razy w roku;  
+o w Belgii: 1–3 razy w roku, w razie potrzeby częściej;  
+o w Niemczech: regularnie co 3–6 miesięcy;  
+o w Norwegii; wizyty w pierwszych 3–6 miesiącach odbywają się 2–5 razy, a po tym okresie kontrole 
+są rzadsze;  
+o w Stanach Zjednoczonych Ameryki: po ustabilizowaniu parametrów raz lub dwa razy w roku. 
+o w większości krajów kontrola obejmuje zarówno ocenę kliniczną skuteczności stymulacji, jak 
+i monitorowanie stanu urządzenia (poziom baterii, trwałość elektrod); 
+o w Czechach wizyty kontrolne odbywają się w ośrodkach neurologicznych, natomiast w Norwegii po 
+ustabilizowaniu ustawień pacjent pozostaje pod stałą opieką centrum DBS. 
+Opinie ekspertów klinicznych w sprawie zasadności włączenia wnioskowanego świadczenia do wykazu 
+świadczeń gwarantowanych 
+W toku przeprowadzonych prac Agencja otrzymała dwie opinie ekspertów klinicznych, będących współautorami Karty 
+Świadczenia Opieki Zdrowotnej, odnoszące się do warunków realizacji świadczenia określonych w tejże Karcie.  
+oraz  potwierdzili, że pierwsze 
+programowanie stymulatora mózgu powinno odbywać się w warunkach leczenia szpitalnego, w wyspecjalizowanym 
+oddziale neurologicznym, z udziałem lekarza specjalisty w dziedzinie neurologii posiadającego doświadczenie w leczeniu 
+pacjentów z zaburzeniami ruchowymi oraz w ustawianiu parametrów stymulacji mózgu. 
+Wskazali również na konieczność zapewnienia ciągłego monitorowania pacjentów z wszczepionym systemem stymulacji 
+mózgu w poradni neurologicznej, z zachowaniem ustalonych odstępów czasowych wizyt kontrolnych. Podkreślili ponadto 
+znaczenie odpowiedniego wyposażenia ośrodka w sprzęt i oprogramowanie umożliwiające programowanie i kontrolę pracy 
+urządzeń.  
+W ocenie ekspertów realizacja wizyt kontrolnych oraz systematyczne dostosowywanie parametrów stymulacji 
+po wszczepieniu stymulatorów w ośrodkach realizujących Program Lekowy B.90. „Leczenie zaburzeń motorycznych 
+w przebiegu zaawansowanej choroby Parkinsona” pozwoli na zapewnienie kompleksowej, wysokospecjalistycznej opieki 
+nad pacjentami oraz efektywne wykorzystanie zasobów i doświadczenia personelu. 
+Alternatywne świadczenia  
+W odniesieniu do świadczeń dotyczących programowania wewnątrzczaszkowego neurostymulatora mózgu (DBS) oraz 
+monitorowania pacjentów po jego implantacji, nie zidentyfikowano procedur o analogicznym profilu terapeutycznym 
+i sposobie realizacji. Istniejące świadczenia, takie jak farmakoterapia czy rehabilitacja neurologiczna mogą stanowić 
+jedynie uzupełnienie procesu leczenia, jednak nie zapewniają funkcjonalnego odpowiednika procedur programowania 
+i systematycznego monitorowania parametrów stymulacji, które stanowią integralny element terapii z zastosowaniem 
+głębokiej stymulacji mózgu (DBS). 
+Analiza skuteczności i bezpieczeństwa 
+W ramach analizy skuteczności i bezpieczeństwa przeprowadzono dwa przeglądy systematyczne dotyczące oceny 
+skuteczności i bezpieczeństwa stosowania następujących interwencji u pacjentów z chorobą Parkinsona, dystonią, 
+drżeniem samoistnym lub drżeniem zamiarowym: programowania wewnątrzczaszkowego neurostymulatora mózgu oraz 
+monitorowania pacjenta po jego wszczepieniu.  
+Wyniki w zakresie programowania stymulatora DBS 
+W ramach przeglądu systematycznego dotyczącego programowania DBS nie odnaleziono badań porównujących 
+programowanie stymulatora DBS w przedziale czasowym od 4 do 10 tygodni po zabiegu u pacjentów z chorobą 
+Parkinsona, dystonią, drżeniem samoistnym lub drżeniem zamiarowym z programowaniem, które odbyło się w innym 
+przedziale czasowym lub jego brakiem. Wynika to z faktu, że programowanie stymulatora jest częścią całościowej opieki 
+nad pacjentem z wszczepionym układem DBS i stanowi jej nieodłączny element. 
+„Programowanie i monitorowanie pacjentów z DBS” – ocena zasadności zakwalifikowania świadczenia jako 
+świadczenia gwarantowanego 
+DWSGiZS.420.6.2025 
+ 
+13 
+ 
+Wyniki w zakresie monitorowania stymulatora DBS 
+W ramach przeglądu systematycznego dotyczącego monitorowania pacjenta po wszczepieniu DBS nie odnaleziono 
+badań porównujących monitorowanie pacjenta z wszczepionym stymulatorem DBS po 3, 6 i 12 miesiącach 
+od pierwszego zaprogramowania z monitorowaniem w innych punktach czasowych lub jego brakiem. Może być to 
+związane z tym, że systematyczne monitorowanie oraz dostosowywanie parametrów stymulacji jest niezbędnym 
+elementem procesu implantacji DBS. 
+Analiza ekonomiczna 
+W niniejszym opracowaniu odstąpiono od przeprowadzenia formalnej analizy ekonomicznej, gdyż poszczególne 
+interwencje wchodzące w skład analizowanego świadczenia, m.in. programowanie stymulatora DBS oraz monitorowanie 
+pacjenta po jego wszczepieniu, są elementami świadczenia związanego z implantacją stymulatora i stanowią jego 
+integralne części. 
+W ramach wyszukiwania systematycznego przeprowadzonego na potrzeby analizy klinicznej, nie odnaleziono analiz 
+ekonomicznych oceniających efektywność kosztową zastosowania programowania oraz monitorowania stymulatora 
+DBS. W związku z tym wykonano dodatkowe wyszukiwanie niesystematyczne w tym zakresie. Odnaleziono jedną 
+publikację Dang 2019, będącą przeglądem systematycznym, dotyczącą koszt-efektywności stosowania 
+DBS   zaburzeniach ruchowych, z której wynika, że: 
+• w chorobie Parkinsona – wskaźniki ICER dla DBS w porównaniu z najlepszą praktyką medyczną w analizach 
+opartych na modelach zawierały się w niższym przedziale w porównaniu z wartościami uzyskanymi z publikacji 
+opartych o badania klinicznych (205 206– 2 720 210 PLN/QALY4 w porównaniu z 34 414 – 240 911 PLN/QALY4); 
+• w dystonii – wskaźnik ICER przed i po dla DBS wynosił 239 545 PLN4/QALY; 
+• w drżeniu samoistnym – porównując DBS z talamotomią ultradźwiękowej pod kontrolą rezonansu magnetycznego 
+wykazano wzrost QALY o 0,06 przy koszcie dodatkowym wynoszącym -79 602 PLN4, co wskazuje, że DBS nie był 
+opłacalny w leczeniu ET w porównaniu z chirurgią z wykorzystaniem skoncentrowanej ultrasonografii. 
+Skutki finansowe dla systemu ochrony zdrowia 
+Opinia Prezesa NFZ.  
+W przekazanej opinii Prezes NFZ poinformował, że „ewentualne zakwalifikowania do wykazu świadczeń 
+gwarantowanych procedury programowania wewnątrzczaszkowego neurostymulatora mózgu oraz monitorowania 
+pacjentów z wszczepionym wewnątrzczaszkowym neurostymulatorem mózgu skutkujące, zgodnie z informacjami 
+AOTMiT, zwiększeniem kosztów świadczeń opieki zdrowotnej ponoszonych przez NFZ nie było znane i nie było brane 
+pod uwagę na etapie opracowywania struktury kosztów świadczeń opieki zdrowotnej w prognozie kosztów NFZ na lata 
+2026-2028 oraz w planie finansowym NFZ na 2026 r. i w konsekwencji struktura kosztów świadczeń opieki zdrowotnej 
+ujętych w planie finansowym NFZ na 2026 rok nie uwzględnia ewentualnego zakwalifikowania do wykazu świadczeń 
+gwarantowanych powyższej procedury.” 
+Analiza wpływu na budżet – oszacowanie własne AOTMiT 
+Analiza miała na celu oszacowanie przewidywanych wydatków płatnika publicznego związanych z włączeniem  
+do wykazu świadczeń gwarantowanych procedury programowania wewnątrzczaszkowego neurostymulatora mózgu 
+oraz monitorowania pacjentów z wszczepionym neurostymulatorem w ramach ambulatoryjnej opieki specjalistycznej.  
+Uwzględniono populację pacjentów z rozpoznaniami ICD-10: G20, G24 (z rozszerzeniami), G25.0 i G25.2, przy 
+horyzoncie czasowym dwóch lat i perspektywie płatnika publicznego. Liczebność populacji oszacowano na podstawie 
+danych sprawozdawczo-rozliczeniowych w ramach JGP (A03, A04) z lat 2022–2024, przyjmując średni roczny wzrost  
+o 3%. W analizie uwzględniono częstotliwość wizyt kontrolnych: trzy wizyty w roku dla pacjentów po wszczepieniu 
+stymulatora  oraz dwie wizyty w roku dla pacjentów po wymianie urządzenia.  
+ 
+4 Narodowy Bank Polski, Kursy średnie walut obcych – tabela A, Tabela nr 214/A/NBP/2025 z dnia 2025-11-04, 1 USD=3,7 PLN, 
+https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/tabela-a/ [dostęp: 04.11.2025] 
+„Programowanie i monitorowanie pacjentów z DBS” – ocena zasadności zakwalifikowania świadczenia jako 
+świadczenia gwarantowanego 
+DWSGiZS.420.6.2025 
+ 
+14 
+ 
+Zgodnie z rekomendacją nr 72/2025 Prezesa AOTMiT z 24 czerwca 2025 r. w sprawie zmiany sposobu lub poziomu 
+finansowania świadczeń opieki zdrowotnej obejmujących leczenie chorób układu nerwowego, uwzględniającą 
+wcześniejsze zlecenie Ministra w sprawie określenia produktów rozliczeniowych i poziomu finansowania poszczególnych 
+procesów przedmiotowego świadczenia, od 1 lipca 2025 r. procedura programowania DBS została objęta finansowaniem 
+w ramach produktu odrębnego, z jednostkowym kosztem na poziomie 4 022,00 zł.  Natomiast koszt świadczenia 
+związany z monitorowaniem pacjentów z wszczepionym wewnątrzczaszkowym neurostymulatorem mózgu w ramach 
+AOS, po aktualizacji poprzez zastosowanie odpowiednich mnożników wzrostu kosztów od 1 lipca 2025 r. wyniósł  
+320,22 zł. Wycenę oparto na danych finansowo-księgowych, danych dotyczących wynagrodzeń personelu medycznego 
+analizach taryfikacyjnych, informacjach od Polskiego Towarzystwa Neuromodulacji oraz danych zawartych w Karcie 
+Świadczenia Opieki Zdrowotnej, przy założeniu niezmienności kosztów w kolejnych latach. 
+Zgodnie z powyższym oszacowaniem można przyjąć, że łączny koszt tych świadczeń będzie wynosił: 
+• w I roku 3 300 891,36 zł; 
+• w II roku 3 566 227,56 zł. 
+Należy jednak podkreślić, że koszty programowania DBS w oddziale neurologii są już ponoszone przez NFZ w ramach 
+wprowadzonego w lipcu 2025 r. produktu rozliczeniowego o kodzie: 5.52.01.0001593 Programowanie 
+wewnątrzczaszkowego neurostymulatora mózgu (DBS).  
+Szczegółowe informacje przedstawiono w rozdziale 8.4. 
+Wnioski 
+Na podstawie przeprowadzonych analiz można stwierdzić, że: 
+• Programowanie stymulatora oraz monitorowanie pacjenta po jego implantacji są kluczowymi etapami procesu 
+terapeutycznego w zakresie głębokiej stymulacji mózgu (DBS), warunkującymi prawidłowe funkcjonowanie systemu 
+i osiągnięcie optymalnych efektów klinicznych. 
+• Wytyczne praktyki klinicznej wskazują, że opieka nad pacjentem z wszczepionym układem DBS stanowi proces 
+całościowy, obejmujący zarówno uruchomienie i zaprogramowanie stymulatora, jak i systematyczne monitorowanie 
+oraz dostosowywanie parametrów stymulacji i leczenia farmakologicznego, co zapewnia spójną i skuteczną terapię 
+dostosowaną do indywidualnych potrzeb pacjenta. 
+• W innych krajach programowanie i monitorowanie pacjentów z wszczepionym DBS stanowi integralny element terapii 
+finansowany w ramach publicznych systemów ochrony zdrowia, przy czym sposób organizacji opieki, czas 
+rozpoczęcia stymulacji, częstotliwość wizyt kontrolnych oraz trybu realizacji procedury programowania różnią się w 
+zależności od kraju i indywidualnych potrzeb pacjenta. W szczególności we Francji, na Łotwie, w Norwegii i Stanach 
+Zjednoczonych proces uruchomienia stymulatora może być realizowany zarówno warunkach ambulatoryjnych, jak 
+i w ramach krótkiej hospitalizacji.  
+• W opinii ekspertów klinicznych realizacja świadczenia obejmującego programowanie wewnątrzczaszkowego 
+neurostymulatora mózgu oraz monitorowanie pacjentów z wszczepionym neurostymulatorem w wyspecjalizowanych 
+ośrodkach neurologicznych, z zapewnieniem odpowiedniego wyposażenia i doświadczonego personelu, umożliwia 
+zapewnienie kompleksowej i wysokospecjalistycznej opieki nad pacjentem. 
+• Wyodrębnienie procedur w wykazie świadczeń gwarantowanych pozwoliłoby na formalne ujęcie tych etapów 
+postępowania w systemie sprawozdawczo‑rozliczeniowym, co usprawniłoby zarządzanie procesem i wspierałoby 
+systemowe monitorowanie terapii głębokiej stymulacji mózgu. 
+• Wprowadzenie świadczenia do katalogu świadczeń gwarantowanych wiąże się z koniecznością dokonania zmian 
+legislacyjnych, polegających na nowelizacji: 
+o rozporządzenia Ministra Zdrowia w sprawie świadczeń gwarantowanych z zakresu leczenia szpitalnego 
+poprzez: 
+− dodanie do załącznika nr 1 „Wykaz świadczeń gwarantowanych” w części I „Świadczenia 
+scharakteryzowane procedurami medycznymi” procedury ICD -9: 89.157 Programowanie stymulatora 
+mózgu; 
+− modyfikację załącznika nr 4 „Wykaz świadczeń gwarantowanych z zakresu leczenia szpitalnego, 
+które są udzielane po spełnieniu dodatkowych warunków ich realizacji, oraz dodatkowe warunki 
+realizacji tych świadczeń”, w lp. 1: „Implantacja, założenie, umiejscowienie lub przemieszczenie 
+„Programowanie i monitorowanie pacjentów z DBS” – ocena zasadności zakwalifikowania świadczenia jako 
+świadczenia gwarantowanego 
+DWSGiZS.420.6.2025 
+ 
+15 
+ 
+wewnątrzczaszkowego neurostymulatora mózgu”, poprzez rozszerzenie zakresu świadczenia 
+o kryteria kwalifikacji pacjenta do zabiegu oraz proces programowania stymulatora po jego 
+wszczepieniu; 
+o rozporządzenia Ministra Zdrowia w sprawie świadczeń gwarantowanych ambulatoryjnej opieki 
+specjalistycznej poprzez dodanie w załączniku nr 5 „Wykaz świadczeń gwarantowanych w przypadku 
+innych świadczeń ambulatoryjnych oraz warunki ich realizacji” świadczenia obejmującego monitorowanie 
+pacjenta po zabiegu implantacji stymulatora struktur głębokich mózgu z programowaniem. 
+Proponowane warunki realizacji świadczeń przedstawione zostały w rozdziale 7 niniejszego opracowania. 
+ 

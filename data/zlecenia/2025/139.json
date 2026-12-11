@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9194-139-2025-zlc",
+ "pola": {
+  "produkt": "Revuforj, Revumenib, tabletki",
+  "wskazanie": "leczenie nawracającej lub opornej na leczenie ostrej białaczki z translokacją genu KMT2A",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.1525.2025.2.KSz; 07.08.2025",
+  "dotyczy": "Zbadania zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/139/RPT/139_DIPOTM.4211.1.2025_Revuforj_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "74c1c9026b801bc6759fc8ee591ce1075ef3f47f0d1af5f663eaa6d75c6e93fe",
+   "rozmiar": 926978,
+   "tekst": "teksty/aotmit/2025/139/RPT_74c1c9026b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/139_RPT_74c1c902_139_DIPOTM.4211.1.2025_Revuforj_BIP.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 139/2025 do zlecenia: 139/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/139/SRP/20251006%20uchwała%20322%20stanowisko%20139%20Revuforj%20artykuł%2039%20zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "c2455af8435bc4f9f7c9802e08727b050c5b8b1514187ba7cfdcea378900f278",
+   "rozmiar": 322034,
+   "tekst": "teksty/aotmit/2025/139/SRP_c2455af843.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/139_SRP_c2455af8_20251006_20uchwaa_20322_20stanowisko_20139_20Revuforj_20artyku_2039_20zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 146/2025 do zlecenia 139/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/139/REK/BIP%20Rekomendacja%20nr%20146_2025%20Import%20docelowy%20Revuforj.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "de42f283c1f839e7033c0f8e533321e403792783e5a84893ff235ea39a6ded24",
+   "rozmiar": 200290,
+   "tekst": "teksty/aotmit/2025/139/REK_de42f283c1.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/139_REK_de42f283_BIP_20Rekomendacja_20nr_20146_2025_20Import_20docelowy_20Revuforj.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-08-14 13:53:15",
+ "poprawiono": "2025-10-21 16:56:52",
+ "data_wplyniecia": "2025-08-07",
+ "nr": "139/2025",
+ "lp": 139,
+ "rok": 2025,
+ "produkt_lista": "Revuforj, Revumenib, tabletki",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

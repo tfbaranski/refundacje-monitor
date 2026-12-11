@@ -1,0 +1,111 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9276-177-2025-zlc",
+ "pola": {
+  "produkt": "Darzalex, Daratumumabum, Roztwór do wstrzykiwań, 1800 mg (120 mg/ml), 1 fiol., GTIN: 05413868119596",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1812.2025.13.PRU; 19.09.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji Oceny Technologii Medycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "18.12.2025r. DPL.423.1.4.2025 Weronika Brzoszczyk Janssen-Cilag Polska Sp. z o. o. Uwagi mają charakter ogólny i odnoszą się do źródeł danych oraz spójności analiz. W uwagach zaznaczono, że wyniki badania CEPHEUS dla populacji TIE zostały również opublikowane w dokumentacji rejestracyjnej EMA, uwzględniającej profil bezpieczeństwa DVRd w porównaniu do VRd oraz dane dot. zaprzestania terapii. Ponadto odniesiono się do uwzględnienia schematu Rd w analizie wpływu na budżet, zaznaczając jednocześnie, że spójność komparatorów między analizami została zachowana. Uwaga nie wpływa na wnioskowanie."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 177/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/177/AW/177_AW_Darzalex_DPL.423.1.4.2025_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "35c8eec242551d93d0671d4ed391daec028b52bb514cba7ded979adfa7b2d8ad",
+   "rozmiar": 6489641,
+   "tekst": "teksty/aotmit/2025/177/AW_35c8eec242.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/177_AW_35c8eec2_177_AW_Darzalex_DPL.423.1.4.2025_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 177/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/177/AW/177_AW_Darzalex_DPL.423.1.4.2025_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "cfa0aa1569a6b98e532defc44b65a3e61e9547f58eb7366b738c31a992ab437b",
+   "rozmiar": 15624875,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/177_AW_cfa0aa15_177_AW_Darzalex_DPL.423.1.4.2025_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 177/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/177/AW/177_AW_Darzalex_DPL.423.1.4.2025_CUA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "b13fba54a1e8dec591945490eb832ec5a7263270cbced62c7eadf81d09a5b885",
+   "rozmiar": 5425980,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/177_AW_b13fba54_177_AW_Darzalex_DPL.423.1.4.2025_CUA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 177/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/177/AW/177_AW_Darzalex_DPL.423.1.4.2025_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "7b6c402f0282465f694cdf65b03dbd5c643f10d19a2b1f1dd0b36e792191b1ae",
+   "rozmiar": 2957081,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/177_AW_7b6c402f_177_AW_Darzalex_DPL.423.1.4.2025_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 177/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/177/AW/177_AW_Darzalex_DPL.423.1.4.2025_odpowiedz_minimalne.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "394d98f740d1a2285b78c866c3b55f744493d49c7fe01f58b807b169c0671ccc",
+   "rozmiar": 1096417,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/177_AW_394d98f7_177_AW_Darzalex_DPL.423.1.4.2025_odpowiedz_minimalne.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 177/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/177/AWA/177_DPL.423.1.4.2025_AWA_Darzalex_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "136519fa685bde0a7d0fb873859b014eb1144533a4013a38eb0046b39a0a3344",
+   "rozmiar": 1388926,
+   "tekst": "teksty/aotmit/2025/177/AWA_136519fa68.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/177_AWA_136519fa_177_DPL.423.1.4.2025_AWA_Darzalex_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 177/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/177/UW/177_UW_Darzalex_DPL.423.1.4.2025.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "3d9ecebe68896074277e84706f5b59fd87edd6944d6964f4bdb40b83a332a480",
+   "rozmiar": 44304,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/177_UW_3d9ecebe_177_UW_Darzalex_DPL.423.1.4.2025.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 190/2025 do zlecenia: 177/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/177/SRP/20251222%20uchwała%20407%20stanowisko%20190%20Darzalex%20artykuł%2035%20zacz%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "49c147707d37cf5aa0ea1fda7458ccbd18a5a46a72dfc78228ead954f001a1ab",
+   "rozmiar": 437676,
+   "tekst": "teksty/aotmit/2025/177/SRP_49c147707d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/177_SRP_49c14770_20251222_20uchwaa_20407_20stanowisko_20190_20Darzalex_20artyku_2035_20zacz_20REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 206/2025 do zlecenia 177/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/177/REK/2025%2012%2029%20Rekomendacja%20206_2025%20Darzalex%20Biuletyn_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "2dbbb89b2710d7671f09cc7d432ac16e3774f9822a44f4a5070d4d367f4365b5",
+   "rozmiar": 432462,
+   "tekst": "teksty/aotmit/2025/177/REK_2dbbb89b27.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/177_REK_2dbbb89b_2025_2012_2029_20Rekomendacja_20206_2025_20Darzalex_20Biuletyn_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Weronika Brzoszczyk Janssen-Cilag Polska Sp. z o. o."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Darzalex (daratumumab) w ramach programu lekowego B.54. „Leczenie chorych na szpiczaka plazmocytowego (ICD-10: C90.0)””",
+ "awa_nr": "DPL.423.1.4.2025",
+ "utworzono": "2025-09-24 14:12:53",
+ "poprawiono": "2025-12-30 15:49:02",
+ "data_wplyniecia": "2025-09-19",
+ "nr": "177/2025",
+ "lp": 177,
+ "rok": 2025,
+ "produkt_lista": "Darzalex, Daratumumabum, Roztwór do wstrzykiwań, 1800 mg (120 mg/ml), 1 fiol., GTIN: 05413868119596",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

@@ -1,0 +1,100 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/8963-49-2025-zlc",
+ "pola": {
+  "produkt": "Staloral 300, Mieszanki wyciągów alergenowych, Roztwór do stosowania podjęzykowego, (10 IR lub 300 IR) nie więcej niż 40 mg, 3 fiol., GTIN: 05909991061210, Staloral 300, Mieszanki wyciągów alergenowych, Roztwór do stosowania podjęzykowego, (10 IR lub 300 IR) nie więcej niż 40 mg, 2 fiol., GTIN: 05909991061227",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.218.2025.4.RBO; PLR.4500.219.2025.4.RBO; 28.03.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "23.07.2025r."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 49/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/049/AW/49_AW_OT.423.0.9.2025_Staloral_HDM_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "097920d9953f2be2b7d0daf328650b25e8d6922a20ad71c1e58744880ade081e",
+   "rozmiar": 7097554,
+   "tekst": "teksty/aotmit/2025/049/AW_097920d995.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/049_AW_097920d9_49_AW_OT.423.0.9.2025_Staloral_HDM_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 49/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/049/AW/49_AW_OT.423.0.9.2025_Staloral_HDM_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "6570addee038d9511a063a7f544caa70edb25f7024e8643a779bc98a8e6e05b6",
+   "rozmiar": 6688727,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/049_AW_6570adde_49_AW_OT.423.0.9.2025_Staloral_HDM_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 49/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/049/AW/49_AW_OT.423.0.9.2025_Staloral_HDM_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "a51ece43b27ba46e253ce1ca07f53e384d1d5d613710a28e0e812d24f9fb94ae",
+   "rozmiar": 6219021,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/049_AW_a51ece43_49_AW_OT.423.0.9.2025_Staloral_HDM_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 49/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/049/AW/49_AW_OT.423.0.9.2025_Staloral_HDM_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "74007d06364bd31ad798d325c8810643db72705a30fc7ad70ebb8d1cd215aacc",
+   "rozmiar": 11420510,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/049_AW_74007d06_49_AW_OT.423.0.9.2025_Staloral_HDM_BIA.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 49/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/049/AWA/49_AWA_OT.423.0.9.2025_Staloral_kurz_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "5f4bcef4cf6119fee9609a842bde53d284dd7a24d3c1926af4ed336c0002369b",
+   "rozmiar": 2370712,
+   "tekst": "teksty/aotmit/2025/049/AWA_5f4bcef4cf.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/049_AWA_5f4bcef4_49_AWA_OT.423.0.9.2025_Staloral_kurz_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 49/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/049/UW/49_UW_OT.423.0.7.2025_Staloral_kurz.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "4bd4bca41e91ddc23bb25ca99debc9ed1b986d6093b52652398bf6e26b4e19a2",
+   "rozmiar": 34157,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/049_UW_4bd4bca4_49_UW_OT.423.0.7.2025_Staloral_kurz.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 100/2025 do zlecenia 49/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/049/SRP/U_229_20250728_s_100_Staloral%20300_w%20ref_zacz_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "f7b74c84dedf7809f354d8fce8af230f7d8b559b5773857f8361929bfb2bf19d",
+   "rozmiar": 406886,
+   "tekst": "teksty/aotmit/2025/049/SRP_f7b74c84de.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/049_SRP_f7b74c84_U_229_20250728_s_100_Staloral_20300_w_20ref_zacz_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 107/2025 do zlecenia MZ nr 49/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/049/REK/2025%2008%2001%20BP%20RP%20nr%20107_2025%20Staloral%20300%20publikacja%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "20c4c4d3ea3ecf528d04af6b341fc2c567908322b640fb5542f5a85988fdb230",
+   "rozmiar": 371202,
+   "tekst": "teksty/aotmit/2025/049/REK_20c4c4d3ea.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/049_REK_20c4c4d3_2025_2008_2001_20BP_20RP_20nr_20107_2025_20Staloral_20300_20publikacja_20REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-04-16 14:43:10",
+ "poprawiono": "2025-08-18 13:28:58",
+ "data_wplyniecia": "2025-03-28",
+ "nr": "49/2025",
+ "lp": 49,
+ "rok": 2025,
+ "produkt_lista": "Staloral 300, Mieszanki wyciągów alergenowych, Roztwór do stosowania podjęzykowego, (10 IR lub 300 IR) nie więcej niż 40 mg, 3 fiol., GTIN: 05909991061210, Staloral 300, Mieszanki wyciągów alergenowych, Roztwór do stosowania podjęzykowego, (10 IR lub 300 IR) nie więcej niż 40 mg, 2 fiol., GTIN: 05909991061227",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

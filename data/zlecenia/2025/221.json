@@ -1,0 +1,95 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9380-221-2025-zlc",
+ "pola": {
+  "produkt": "Alyftrek, Deutivacaftor + Tezacaftorum + Vanzacaftor, tabl. powl., 50 + 20 + 4 mg, 84 szt., GTIN: 00351167179000; Alyftrek, Deutivacaftor + Tezacaftorum + Vanzacaftor, tabl. powl., 125 + 50 + 10 mg, 56 szt., GTIN: 00351167178904",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2120.2025.20.SGÓ PLR.4500.2121.2025.19.SGÓ; 25.11.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "06.02.2026r. OTAD.423.2.9.2025 Maciej Piotr Niewada Uwaga 1 W uwadze odniesiono się do przytoczonej w ramach AWA rekomendacji kanadyjskiej, w której stwierdzono że SwCl nie jest rutynowo oznaczane w praktyce klinicznej. Podkreślono, że parametr SwCl jest wykorzystywany w praktyce klinicznej w Polsce i jest wykorzystywany do monitorowania efektów leczenia w ramach programu lekowego B.112. Zwrócono uwagę, że SwCl jest bezpośrednim biomarkerem aktywności CFTR in vivo w gruczole potowym (im niższe SwCl, tym lepsza funkcja CFTR w tym narządzie). Dlatego test potowy jest od dekad kluczowy w diagnostyce CF. Komentarz AOTMiT: w ramach AWA przytoczono wnioski kanadyjskiej Agencji dotyczące leku Alyftrek, które są aktualne dla warunków kanadyjskich. W ramach AWA nie podważono słuszności wyboru parametru SwCl do oceny skuteczności leczenia. Uwaga nie wpływa na wnioskowanie. Uwaga 2 W uwadze odniesiono się do wyboru komparatorów i podtrzymano argumentację przedstawioną w analizach Wnioskodawcy. Komentarz AOTMiT: w AWA wskazano wszystkie technologie będące potencjalnymi komparatorami w ujęciu formalno-prawnym. Jednocześnie w AWA zaznaczono, że komparator wskazany przez Wnioskodawcę w 2025 roku stosowało 96,8% pacjentów leczonych w programie lekowym B.112. Uwaga nie wpływa na wnioskowanie. Uwaga 3 W uwadze podkreślono, że dane refundacyjne NFZ dotyczące ELX/TEZ/IVA + IVA z 2025 roku nie są kompletne. Zaznaczono również, iż w kwietniu 2025 roku zakres refundacji ELX/TEZ/IVA + IVA został znacząco poszerzony (wzrost liczby pacjentów leczonych ELX/TEZ/IVA + IVA w 2025 roku w porównaniu do 2024 oraz 2023 roku). Komentarz AOTMiT: Fakt, iż dane z 2025 roku nie są kompletne wskazano również w ramach AWA. Uwaga nie wpływa na wnioskowanie. Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 221/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/221/AW/221_AW_Alyftrek_OTAD.423.2.9.2025_APDh.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 221/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/221/AW/221_AW_Alyftrek_OTAD.423.2.9.2025_AKLh.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 221/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/221/AW/221_AW_Alyftrek_OTAD.423.2.9.2025_AEh.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 221/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/221/AW/221_AW_Alyftrek_OTAD.423.2.9.2025_BIAh.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Aneks do zlecenia 221/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/221/AW/221_AW_Alyftrek_OTAD.423.2.9.2025_odpowiedz_minimalneh.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 221/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/221/AWA/221_OTAD.423.2.9.2025_AWA_Alyftrek_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "9658fbafa9f8faa64dcf4e9ad883e1843c7735ef67b54d4cbbfd778e33ff2462",
+   "rozmiar": 1353440,
+   "tekst": "teksty/aotmit/2025/221/AWA_9658fbafa9.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/221_AWA_9658fbaf_221_OTAD.423.2.9.2025_AWA_Alyftrek_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 221/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/221/UW/221_UW_Alyftrek_OTAD.423.2.9.2025.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "47d7eb06ca0f1fa05a70ceec0d5449e8eceff6c4290252eb9b08bf8875b7bfe4",
+   "rozmiar": 46257,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/221_UW_47d7eb06_221_UW_Alyftrek_OTAD.423.2.9.2025.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 20/2026 do zlecenia 221/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/221/SRP/260209.036.20%20Alyftrek%20artykuł%2035%20zacz%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "700314236096f312c0d69898c2f00204b289dad31516c13d753d2448b75a1d81",
+   "rozmiar": 465170,
+   "tekst": "teksty/aotmit/2025/221/SRP_7003142360.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/221_SRP_70031423_260209.036.20_20Alyftrek_20artyku_2035_20zacz_20REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 24/2026 do zlecenia 221/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/221/REK/2026%2002%2017%20Rekomendacja%2024_2026%20Alyftrek%20Publikacja_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "d6e6e71d342fe4eab78edf50e4f6479cc44452b25973c9063430ccab1273ae93",
+   "rozmiar": 433324,
+   "tekst": "teksty/aotmit/2025/221/REK_d6e6e71d34.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/221_REK_d6e6e71d_2026_2002_2017_20Rekomendacja_2024_2026_20Alyftrek_20Publikacja_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Maciej Piotr Niewada"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Alyftrek (deutiwakaftor, tezakaftor, wanzakaftor) w ramach programu lekowego B.112. „Leczenie chorych na mukowiscydozę (ICD-10: E84)”",
+ "awa_nr": "OTAD.423.2.9.2025",
+ "utworzono": "2025-12-01 12:57:30",
+ "poprawiono": "2026-03-18 16:27:55",
+ "data_wplyniecia": "2025-11-25",
+ "nr": "221/2025",
+ "lp": 221,
+ "rok": 2025,
+ "produkt_lista": "Alyftrek, Deutivacaftor + Tezacaftorum + Vanzacaftor, tabl. powl., 50 + 20 + 4 mg, 84 szt., GTIN: 00351167179000; Alyftrek, Deutivacaftor + Tezacaftorum + Vanzacaftor, tabl. powl., 125 + 50 + 10 mg, 56 szt., GTIN: 00351167178904",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

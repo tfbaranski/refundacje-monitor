@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9041-83-2025-zlc",
+ "pola": {
+  "produkt": "Zasadność wydawania zgód na refundację środków spożywczych specjalnego przeznaczenia żywieniowego: HCU Anamix Infant, HCU Anamix Junior, HCU Cooler, HCU Express, HCU gel, HCU Lophlex, HCU Lophlex LQ",
+  "wskazanie": "homocystynuria, deficyt hydrolazy S-adenozylohomocysteiny, deficyt adenozylotransferazy metioninowej I/III (MAT I/III)",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45341.463.2025.1.KB; 09.05.2025",
+  "dotyczy": "Zbadanie zasadności wydawania zgód na refundację środków spożywczych specjalnego przeznaczenia żywieniowego"
+ },
+ "dokumenty": [
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 80/2025 do zlecenia 83/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/083/SRP/U_192_20250630_s_80_HCU_Import_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "79e470e264ab499a0b59119f5a35798a9e9b86fd3c53fa2a6e1e07dfa25af3c1",
+   "rozmiar": 279649,
+   "tekst": "teksty/aotmit/2025/083/SRP_79e470e264.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/083_SRP_79e470e2_U_192_20250630_s_80_HCU_Import_zacz.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/083/RPT/OT.4211.12.2025_HCU.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "509b5ecef2f4a16020d97c1df7857ed48ea6a0310e7c7aeb3e9972740730360c",
+   "rozmiar": 924863,
+   "tekst": "teksty/aotmit/2025/083/RPT_509b5ecef2.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/083_RPT_509b5ece_OT.4211.12.2025_HCU.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 87/2025 do zlecenia MZ nr 83/2025.",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/083/REK/2025%2007%2001%20BP%20Rekomendacja%20nr%2087_2025%20HCU%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "afb4462b1aa9b58ae99de1027cd158e8b0e5e22ed9b616c5217ac2de7c636e59",
+   "rozmiar": 348272,
+   "tekst": "teksty/aotmit/2025/083/REK_afb4462b1a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/083_REK_afb4462b_2025_2007_2001_20BP_20Rekomendacja_20nr_2087_2025_20HCU_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-05-22 13:23:46",
+ "poprawiono": "2025-07-03 12:33:36",
+ "data_wplyniecia": "2025-05-09",
+ "nr": "83/2025",
+ "lp": 83,
+ "rok": 2025,
+ "produkt_lista": "Zasadność wydawania zgód na refundację środków spożywczych specjalnego przeznaczenia żywieniowego: HCU Anamix Infant, HCU Anamix Junior, HCU Cooler, HCU Express, HCU gel, HCU Lophlex, HCU Lophlex LQ",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

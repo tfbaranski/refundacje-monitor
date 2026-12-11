@@ -1,0 +1,32 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9008-68-2025-zlc",
+ "pola": {
+  "produkt": "Zasadność wprowadzenia zmian zgodnie z projektem programu B.158.FM. Leczenie chorych z niedoborem kwaśnej sfingomielinazy (ASMD) typu a/b i b (ICD-10: E75.241, E75.244)",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4504.31.2025.DG; 24.02.2025",
+  "dotyczy": "Przygotowania materiałów analitycznych"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "RPT",
+   "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/068/RPT/OT.422.0.20.2025_zmiany_B.158.FM_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "5661a4a0ad06d99f53df7e9b864190861b39db0a2cc453817cabe5c121934315",
+   "rozmiar": 620875,
+   "tekst": "teksty/aotmit/2025/068/RPT_5661a4a0ad.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/068_RPT_5661a4a0_OT.422.0.20.2025_zmiany_B.158.FM_BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-05-08 09:38:50",
+ "poprawiono": "2025-05-21 10:51:36",
+ "data_wplyniecia": "2025-02-24",
+ "nr": "68/2025",
+ "lp": 68,
+ "rok": 2025,
+ "produkt_lista": "Zasadność wprowadzenia zmian zgodnie z projektem programu B.158.FM. Leczenie chorych z niedoborem kwaśnej sfingomielinazy (ASMD) typu a/b i b (ICD-10: E75.241, E75.244)",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

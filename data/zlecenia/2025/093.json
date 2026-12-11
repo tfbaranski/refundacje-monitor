@@ -1,0 +1,42 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9087-93-2025-zlc",
+ "pola": {
+  "produkt": "Zasadność przeniesienia substancji czynnej pazopanibum z programu lekowego B.10. LECZENIE PACJENTÓW Z RAKIEM NERKI (ICD-10 C64) do katalogu leków refundowanych w chemioterapii",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4503.2.2.2025.KK; 10.03.2025",
+  "dotyczy": "Przygotowania materiałów analitycznych, opinii Rady Przejrzystości"
+ },
+ "dokumenty": [
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 111/2025 do zlecenia 93/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/093/ORP/U_188_20250630_o_111_pazopanibum_inna_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "50ea2b6a040ccbf0a84c66ccfcf255068075b7c2b312dabacc325377173f562e",
+   "rozmiar": 256021,
+   "tekst": "teksty/aotmit/2025/093/ORP_50ea2b6a04.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/093_ORP_50ea2b6a_U_188_20250630_o_111_pazopanibum_inna_zacz.pdf"
+  },
+  {
+   "typ": "RPT",
+   "nazwa": "RPT",
+   "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/093/RPT/93_OT.422.0.30.2025_Pazopanib_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "22231b49a4add824b1518d86c501affaebe7d1451099a3729906308fe0162dd8",
+   "rozmiar": 628221,
+   "tekst": "teksty/aotmit/2025/093/RPT_22231b49a4.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/093_RPT_22231b49_93_OT.422.0.30.2025_Pazopanib_BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-06-27 13:51:03",
+ "poprawiono": "2025-07-11 12:55:29",
+ "data_wplyniecia": "2025-03-10",
+ "nr": "93/2025",
+ "lp": 93,
+ "rok": 2025,
+ "produkt_lista": "Zasadność przeniesienia substancji czynnej pazopanibum z programu lekowego B.10. LECZENIE PACJENTÓW Z RAKIEM NERKI (ICD-10 C64) do katalogu leków refundowanych w chemioterapii",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

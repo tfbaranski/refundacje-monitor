@@ -1,0 +1,234 @@
+RSVPreF3 OA (AREXVY®) w prewencji RSV u pacjentów dorosłych w wieku 60 lat lub starszych 
+ 
+ 
+ANALIZA PROBLEMU DECYZYJNEGO 
+RSVPreF3 OA (AREXVY®) w prewencji 
+RSV u pacjentów dorosłych w wieku 
+60 lat lub starszych  
+WERSJA 2.0,  
+KRAKÓW, 24.10.2024 / UZUPEŁNIENIE ANALIZY: 14.04.2025 
+ 
+ 
+  
+  
+  
+   
+RSVPreF3 OA (AREXVY®) w prewencji RSV u pacjentów dorosłych w wieku 60 lat lub starszych 
+ HTA Consulting 2025 (www.hta.pl) Strona 2 
+HTA Consulting  
+ul. Starowiślna 17/3, 31-038 Kraków 
+tel.: +48 (0) 12 421-88-32 
+hta.pl 
+ 
+Projekt zakończono:  24.10.2024 (wersja 1.0) 
+W dniu 14.04.2025 roku analiza została uzupełniona zgodnie z pismem nr OT.423.0.1.2025.11.KO 
+dotyczącym minimalnych wymagań, jakie muszą spełniać analizy dołączone do wniosku 
+refundacyjnego.  
+Biorąc pod uwagę, że od momentu złożenia wniosku uległy zmianie warunki refundacyjne, w tym dla 
+głównego komparatora (produkt leczniczy Abrysvo®), podjęto decyzję o modyfikacji wnioskowanej 
+populacji. Zmiana ta nie wpłynęła istotnie na treść analizy ani na wnioskowanie, ponieważ w większości 
+aspektów analizy pierwotnie przygotowano dla szerszej populacji, zgodnie z aktualnym zakresem 
+wskazań. 
+Analiza została zaktualizowana wyłącznie w zakresie statusu finansowania poszczególnych opcji 
+terapeutycznych, zaleceń dotyczących finansowania, zmian wynikających z modyfikacji wnioskowanej 
+populacji oraz kwestii wskazanych przez Agencję w piśmie odnoszącym się do minimalnych wymagań. 
+ 
+Kierownik projektu:     
+Autorzy: 
+   Koordynowanie i nadzorowanie prac, problem zdrowotny, podsumowanie 
+niezaspokojonych potrzeb, definiowanie problemu zdrowotnego 
+  Problem zdrowotny, epidemiologia, wytyczne praktyki klinicznej, aktualna 
+praktyka kliniczna, rekomendacje finansowe, charakterystyka interwencji 
+i komparatorów 
+ 
+ 
+Zgodnie z procedurami firmy HTA Consulting analizę poddano wewnętrznej kontroli jakości 
+w następujących obszarach: 
+ 
+Kontrola merytoryczna:     
+ 
+Powielanie tego dokumentu w całości, w częściach, jak również wykorzystywanie całości tekstu lub jego 
+fragmentów wymaga zgody właściciela praw majątkowych oraz podania źródła. 
+ 
+ 
+Analiza została sfinansowana i przeprowadzona na zlecenie: 
+ 
+GSK Services Sp. z o.o. 
+Ul. Rzymowskiego 53 
+02-697 Warszawa 
+ 
+Zamawiającego reprezentował/a/li: 
+  
+RSVPreF3 OA (AREXVY®) w prewencji RSV u pacjentów dorosłych w wieku 60 lat lub starszych 
+ HTA Consulting 2025 (www.hta.pl) Strona 3 
+Spis treści 
+1. Wstęp .............................................................................................................................................................. 6 
+1.1. Cel analizy problemu decyzyjnego ............................................................................................................ 6 
+2. Problem zdrowotny ......................................................................................................................................... 7 
+2.1. Definicje ..................................................................................................................................................... 7 
+2.2. Etiologia i patogeneza ............................................................................................................................... 8 
+2.3. Obraz kliniczny, przebieg naturalny ........................................................................................................... 9 
+2.4. Diagnostyka ............................................................................................................................................. 10 
+2.5. Epidemiologia i obciążenie chorobą ........................................................................................................ 12 
+2.5.1. Dane światowe ................................................................................................................................ 12 
+2.5.2. Dane polskie ................................................................................................................................... 18 
+2.6. Profilaktyka i leczenie .............................................................................................................................. 21 
+2.6.1. Szczepienia ochronne ..................................................................................................................... 21 
+2.6.2. Immunoprofilaktyka bierna .............................................................................................................. 23 
+2.6.3. Opcje terapeutyczne ....................................................................................................................... 23 
+3. Wytyczne praktyki klinicznej ......................................................................................................................... 24 
+4. Finansowanie poszczególnych opcji terapeutycznych .................................................................................. 30 
+5. Rekomendacje finansowe ............................................................................................................................. 31 
+6. Aktualna praktyka kliniczna ........................................................................................................................... 34 
+7. Niezaspokojone potrzeby zdrowotne w populacji docelowej ......................................................................... 36 
+8. Definiowanie problemu decyzyjnego............................................................................................................. 39 
+8.1. Populacja ................................................................................................................................................. 39 
+8.2. Interwencja .............................................................................................................................................. 39 
+8.3. Komparatory ............................................................................................................................................ 39 
+8.4. Punkty końcowe ...................................................................................................................................... 40 
+8.5. Metodyka ................................................................................................................................................. 41 
+9. Charakterystyka interwencji i komparatorów ................................................................................................. 42 
+9.1. RSVPreF3 OA (Arexvy®) ........................................................................................................................ 42 
+9.2. RSVPreF (Abrysvo®) .............................................................................................................................. 46 
+10. Bibliografia .................................................................................................................................................... 51 
+11. Spis tabel, rysunków i wykresów................................................................................................................... 56 
+ 
+RSVPreF3 OA (AREXVY®) w prewencji RSV u pacjentów dorosłych w wieku 60 lat lub starszych 
+ HTA Consulting 2025 (www.hta.pl) Strona 4 
+Indeks skrótów 
+AAFP Amerykańska Akademia Lekarzy Rodzinnych 
+The American Academy of Family Physicians 
+ACIP-CDC Amerykański Komitet Doradczy ds. Szczepień Ochronnych przy Amerykańskim Centrum Kontroli i 
+Zapobiegania Chorób 
+Advisory Committee on Immunization Practices – US Centers for Disease Control and Prevention 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+ARI Ostra infekcja dróg oddechowych 
+Acute respiratory infection 
+ASMR Wskaźnik standaryzowany wiekiem 
+Age-standarized mortality rate 
+ATAGI Australijska Grupa Doradcza ds. Szczepień 
+Australian Technical Advisory Group on Immunisation 
+BASiW Bazy Analiz Systemowych i Wdrożeniowych 
+CADTH Kanadyjska agencja HTA 
+Canadian Agency for Drugs and Technologies in Health 
+CDC Amerykańskie Centrum Kontroli i Zapobiegania Chorób 
+US Centers for Disease Control and Prevention 
+CHMP Komitet ds. Produktów Leczniczych Stosowanych u Ludzi 
+Comittee for Medicinal Products for Human Use 
+CHPL Charakterystyka Produktu Leczniczego 
+DALY Lata życia skorygowane niesprawnością 
+Disability-adjusted life years 
+FDA Agencji Rejestracji Leków i Produktów Spożywczych Stanów Zjednoczonych Ameryki 
+U.S. Food and Drug Administration 
+GBD Globalne obciążenie chorobami 
+Global Burden of Disease 
+HAS Francuska agencja HTA 
+Haute Autorité de Santé 
+HTA Ocena technologii medycznych 
+Health Technology Assessment 
+IgE Immunoglobulina E 
+Immunoglobulin E 
+IQWIG Niemiecka agencja HTA 
+Institute for Quality and Efficiency in Health Care 
+IR Współczynnik zapadalności 
+Incidence rate 
+JCVI Brytyjski komitet ds. szczepień i immunizacji 
+Joint Committee on Vaccination and Immunisation 
+LRTD Choroba dolnych dróg oddechowych 
+Lower Respiratory Tract Disease 
+RSVPreF3 OA (AREXVY®) w prewencji RSV u pacjentów dorosłych w wieku 60 lat lub starszych 
+ HTA Consulting 2025 (www.hta.pl) Strona 5 
+NACI Kanadyjski komitet ds. szczepień 
+National Advisory Committee on Immunization 
+NEPG Grupa prewencyjna NeumoExperts 
+The NeumoExperts Prevention Group 
+NICE Brytyjska agencja HTA 
+National Institute for Health and Care Excellence 
+NIZP-PZH Narodowy Instytut Zdrowia Publicznego – Państwowy Zakład Higieny 
+PBAC Australijska agencja HTA 
+Pharmaceutical Benefits Advisory Committee 
+pIMD Choroby o możliwym podłożu immunologicznym 
+Potential immune-mediated disease 
+POChP Przewlekła Obturacyjna Choroba Płuc 
+POC-PCR Testy molekularne do zastosowania w miejscu opieki 
+Point-of-care polymerase chain reaction 
+PTMR Polskie Towarzystwo Medycyny Rodzinnej 
+RESCEU Europejskie konsorcjum ds. wirusa RS 
+REspiratory Syncytial virus Consortium in EUrope 
+RNA Kwas rybonukleinowy 
+Ribonucleic acid 
+RSV Syncytialny wirus oddechowy 
+Respiratory syncytial virus 
+RWD Dane z rzeczywistej praktyki klinicznej 
+Real-world data 
+SARS-CoV2 Koronawirus ciężkiego ostrego zespołu oddechowego-2 
+Severe acute respiratory syndrome coronavirus 2 
+SMC Szkocka agencja HTA 
+Scottish Medicine Consortium 
+URTD Choroba górnych dróg oddechowych 
+Upper respiratory tract disease 
+RT-PCR Ilościowa reakcja łańcuchowa polimerazy w czasie rzeczywistym 
+Real-Time Polymerase Chain Reaction 
+WHO Międzynarodowa Organizacja Zdrowia 
+World Health Organization 
+ 
+RSVPreF3 OA (AREXVY®) w prewencji RSV u pacjentów dorosłych w wieku 60 lat lub starszych 
+ HTA Consulting 2025 (www.hta.pl) Strona 6 
+1. Wstęp 
+1.1. C el analizy problemu decyzyjnego 
+Celem analizy problemu decyzyjnego (ang. scoping) jest zaplanowanie analiz przeprowadzanych 
+w ramach oceny technologii medycznych, które będą częścią wniosku o finansowanie ze środków 
+publicznych w Polsce produktu leczniczego Arexvy® (szczepionki przeciw syncytialnemu wirusowi 
+oddechowemu (RSV, ang. respiratory syncytial virus); rekombinowanej, z adiuwantem) w czynnym 
+uodparnianiu dorosłych pacjentów w wieku 60 lat lub starszych w celu zapobiegania chorobie dolnych 
+dróg oddechowych (LRTD, ang. ang. Lower Respiratory Tract Disease) wywoływanej przez RSV. 
+W ramach analizy problemu decyzyjnego uwzględniono następujące aspekty: 
+1. opis problemu zdrowotnego, 
+2. przedstawienie aktualnych standardów postępowania we wskazaniu (practice guidelines) w Polsce 
+i na świecie, 
+3. prezentację opcji terapeutycznych dostępnych w Polsce, 
+4. przedstawienie aktualnego statusu refundacyjnego Arexvy® oraz poszczególnych opcji 
+terapeutycznych w Polsce,  
+5. przedstawienie aktualnej praktyki klinicznej w prewencji zakażeń RSV w Polsce, 
+6. analizę rekomendacji dotyczących finansowania Arexvy® wydanych przez agencje oceny 
+technologii medycznych (HTA) w Polsce i na świecie, 
+7. definiowanie populacji docelowej, interwencji, komparatorów, ocenianych punktów końcowych 
+i metodyki badań (PICOS) na potrzeby HTA, 
+8. proponowany zakres oraz metodykę analiz na rzecz oceny technologii medycznej, ustawowo 
+wymaganej do wnioskowania o finansowanie Arexvy® ze środków publicznych. 
+
+RSVPreF3 OA (AREXVY®) w prewencji RSV u pacjentów dorosłych w wieku 60 lat lub starszych 
+ HTA Consulting 2025 (www.hta.pl) Strona 8 
+ 
+2.2. Etiologia i patogeneza 
+Wirus RS to otoczkowy, jednosegmentowy wirus RNA (ang. ribonucleic acid) posiadający genom 
+w postaci jednoniciowego kwasu rybonukleinowego. Wyróżnia się dwa podtypy wirusów RSV: A i B. 
+Obraz kliniczny zakażeń jest podobny w przypadku obu podtypów, przy czym przyjmuje się, że podtyp 
+A częściej odpowiedzialny jest za zakażenia o cięższym przebiegu. Dominujące w populacji szczepy 
+zmieniają się co roku, co może być przyczyną częstych ponownych zakażeń [3]. 
+Źródłem zakażenia RSV jest człowiek – osoba chora lub zakażona bezobjawowo. Drogą zakażenia 
+zazwyczaj jest inokulacja (wprowadzenie patogenu) błony śluzowej nosowej części gardła lub spojówek 
+oczu po kontakcie z wydzieliną zawierającą patogen. Najczęściej wirus przenoszony jest drogą 
+kropelkową, poprzez kaszel i kichanie, ale można się również zakazić poprzez wydzieliny pozostałe na 
+rękach albo przedmiotach codziennego użytku, na których RSV przeciętnie utrzymuje się kilka godzin, 
+a w skrajnych przypadkach, przy odpowiedniej temperaturze i wilgotności, nawet dobę lub dłużej. Okres 
+wylęgania wirusa wynosi zwykle 4-6 dni, a średni czas wydalania wirusa przez zarażonego pacjenta od 
+3 do 11 dni. Zakaźność wirusa RSV jest duża, jedna osoba zaraża średnio 3 inne osoby ze swojego 
+środowiska [3]. 
+Elementami mającymi kluczowe znaczenie dla zakaźności wirusa są dwa białka powierzchniowe: 
+glikoproteina (G), która umożliwia przytwierdzanie się wirusa do komórek nabłonka oddechowego oraz 
+białko fuzyjne (F), umożliwiające fuzję błon wirusa z błonami komórkowymi komórek gospodarza [7]. 
+Wirus RS po przedostaniu się do ustroju przechodzi do komórek nabłonka oddechowego, w których 
+uwalnia swój materiał genetyczny do cytoplazmy, co pozwala na jego replikację oraz produkcję 
+kolejnych wirusów potomnych. W obrazie mikroskopowym komórki zakażone zlewają się ze sobą, 
+tworząc wielojądrowe struktury zwane syncytiami [3]. 
+Organizm zwalcza wirusa RSV za pomocą wielu mechanizmów układu immunologicznego. Odpowiedź 
+humoralna wiąże się z namnożeniem w organizmie przeciwciał neutralizujących (immunoglobulina E, 
+IgE (ang. immunoglobulin E)  specyficznych dla RSV, natomiast odpowiedź komórkowa obejmuje m.in. 
+wytwarzanie cytokin prozapalnych. U osób z obniżoną odpornością mechanizmy układu 
+immunologicznego nie działają wystarczająco efektywnie, dlatego tacy pacjenci są bardziej narażeni na 
+ciężki przebieg zakażenia RSV. Dodatkowo wykazano, że wraz z wiekiem następuje spadek odporności 
+komórkowej, stąd zaawansowany wiek może być również czynnikiem ryzyka [3, 8, 9].  
+
+
+

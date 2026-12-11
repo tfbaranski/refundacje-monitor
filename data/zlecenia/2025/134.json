@@ -1,0 +1,104 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9184-134-2025-zlc",
+ "pola": {
+  "produkt": "Imfinzi, Durvalumabum, Koncentrat do sporządzania roztworu do infuzji, 50 mg/ml, 1 fiol., GTIN: 05000456031493",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1163.2025.16.MKO; 04.08.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "09.10.2025r. BIP – 134/2025, analiza nr DAS.423.1.4.2025 Wniosek o objęcie refundacją leku Imfinzi (durwalumab) we wskazaniu leczenie konsolidujące w ramach programu lekowego B.6 „Leczenie chorych na raka płuca (ICD-10 C34) oraz międzybłoniaka opłucnej (ICD-10 C45)” Joanna Konarzewska-Król, Fundacja Onkologiczna Nadzieja Uwagi ogólne, organizacje pacjenckie wyrażają poparcie dla refundacji wnioskowanej terapii Agata Nowicka, Stowarzyszenie Walki z Rakiem Płuca, Oddział Szczecin Aleksandra Wilk, Sekcja Raka Płuca, Fundacja To się Leczy dr hab. n. med. Damian Tworek Uwagi ogólne, ekspert wyraża poparcie dla refundacji wnioskowanej terapii. Ekspert potwierdził również prawidłowość wyboru komparatora oraz przytacza wyniki badania ADRIATIC."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 134/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/134/AW/APD_Imfinzi_DRP_FV_zaczerniona%201_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "cc749c416a7f0453594d2f7b19de227aa1d445f266aa6c14da0a6a0ff27b7dfe",
+   "rozmiar": 17341825,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/134_AW_cc749c41_APD_Imfinzi_DRP_FV_zaczerniona_201_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 134/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/134/AW/AKL_Imfinzi_DRP_FV_zaczerniona_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "9429e2541383fcd42ff48bb3f9b29feea9e054a62d916403881a986d153c3f10",
+   "rozmiar": 25150122,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/134_AW_9429e254_AKL_Imfinzi_DRP_FV_zaczerniona_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 134/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/134/AW/AE_Imfinzi_DRP_FV_zaczerniona_po%20MW.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "8583098cc98f2e9f20d9b11c28e33101d27e6db5b66ab438f979659f1326042c",
+   "rozmiar": 12412867,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/134_AW_8583098c_AE_Imfinzi_DRP_FV_zaczerniona_po_20MW.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 134/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/134/AW/BIA_Imfinzi_DRP_FV_zaczerniona_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "cee934a962ae293ca2a6644363e629efd96589024f0df6694c98477acfba93b0",
+   "rozmiar": 9815044,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/134_AW_cee934a9_BIA_Imfinzi_DRP_FV_zaczerniona_REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 134/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/134/AWA/2025%2010%2001%20OT%20AWA%20Imfinzi%20BIP%201_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "494ea4da132e215d4f220b63c7ef14dae2960bb3ddd0890e8cc8ab598bcbce71",
+   "rozmiar": 4927552,
+   "tekst": "teksty/aotmit/2025/134/AWA_494ea4da13.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/134_AWA_494ea4da_2025_2010_2001_20OT_20AWA_20Imfinzi_20BIP_201_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 134/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/134/UW/134_UW_FORM_Imfinzi.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "f7c8368ad4ccf06eb9ed034357ea5f40a1461c03acdb26964e2d72855e6d5065",
+   "rozmiar": 47145,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/134_UW_f7c8368a_134_UW_FORM_Imfinzi.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 140/2025 do zlecenia: 134/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/134/SRP/20251013%20uchwała%20324%20stanowisko%20140%20Imfinzi%20artykuł%2035_zacz_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "00d9ec388a7de76e8e0a3ee89406e242e9cfb351cf9e58683248a84664be699b",
+   "rozmiar": 423085,
+   "tekst": "teksty/aotmit/2025/134/SRP_00d9ec388a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/134_SRP_00d9ec38_20251013_20uchwaa_20324_20stanowisko_20140_20Imfinzi_20artyku_2035_zacz_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 147/2025 do zlecenia MZ nr 134/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/134/REK/2025%2010%2016%20Rekomendacja%20147_2025%20Imfinzi%20publikacja%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "466c998d36ce2dac71315de4f45ce00bb39316742c920361ff58faad30f67ab3",
+   "rozmiar": 344163,
+   "tekst": "teksty/aotmit/2025/134/REK_466c998d36.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/134_REK_466c998d_2025_2010_2016_20Rekomendacja_20147_2025_20Imfinzi_20publikacja_20REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Joanna Konarzewska-Król, Fundacja Onkologiczna Nadzieja",
+  "Agata Nowicka, Stowarzyszenie Walki z Rakiem Płuca, Oddział Szczecin",
+  "Aleksandra Wilk, Sekcja Raka Płuca, Fundacja To się Leczy",
+  "dr hab. n. med. Damian Tworek"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Imfinzi (durwalumab) we wskazaniu leczenie konsolidujące w ramach programu lekowego B.6 „Leczenie chorych na raka płuca (ICD-10 C34) oraz międzybłoniaka opłucnej (ICD-10 C45)”",
+ "awa_nr": "BIP – 134/2025, analiza nr DAS.423.1.4.2025",
+ "utworzono": "2025-08-13 12:38:28",
+ "poprawiono": "2025-10-20 12:04:56",
+ "data_wplyniecia": "2025-08-04",
+ "nr": "134/2025",
+ "lp": 134,
+ "rok": 2025,
+ "produkt_lista": "Imfinzi, Durvalumabum, Koncentrat do sporządzania roztworu do infuzji, 50 mg/ml, 1 fiol., GTIN: 05000456031493",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

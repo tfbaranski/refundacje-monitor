@@ -1,0 +1,133 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9158-122-2025-zlc",
+ "pola": {
+  "produkt": "Rybrevant, Amivantamabum, koncentrat do sporządzania roztworu do infuzji, 350 mg, 1 fiol. 7 ml., kod GTIN: 05413868120646",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.961.2025.14.MKO PLR.4500.962.2025.14.MKO PLR.4500.963.2025.14.MKO PLR.4500.964.2025.14.MKO PLR.4500.965.2025.14.MKO; 24.06.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "26.09.2025r. BIP – 122/2025, analiza nr OT.423.1.45.2025 Aleksandra Wilk Uwaga 1 Ekspertka zwraca uwagę, że pacjenci z niedrobnokomórkowym rakiem płuca z mutacją EGFR po progresji na ozymertynibie mają ograniczone możliwości leczenia i że połączenie amiwantamabu z chemioterapią (lub z lazertynibem) znacząco poprawia wyniki. Zdaniem analityków, uwaga ekspertki, choć odnosi się do chorych z mutacjami w genie EGFR po niepowodzeniu leczenia inhibitorami kinazy tyrozynowej (TKI), ma również zastosowanie w odniesieniu do populacji pacjentów z delecją w eksonie 19 lub substytucją p.L858R w eksonie 21 genu EGFR, kwalifikowanych do leczenia skojarzonego amiwantamabem i lazertynibem (sprawy AOTMIT nr BIP 123/2025 oraz 124/2025). Uwaga nie wpływa na wnioskowanie. Kinga Suchecka Uwaga 1 Przedstawicielka firmy podkreśla znaczenie profilaktyki w ograniczaniu działań niepożądanych, zwłaszcza zmian skórnych i reakcji w miejscu podania, podczas terapii amiwantamabem i lazertynibem, wskazując na dane z badań potwierdzających jej skuteczność. Uwaga 2 Przedstawicielka firmy zaznacza, że dane dotyczące czasu do zaprzestania terapii zostały uwzględnione w AKL wnioskodawcy w Aneksie E. Zaprezentowano również wybrane wyniki. Uwaga 3 Przedstawicielka firmy wyjaśnia, że analiza jakości życia pacjentów w badaniu PAPILLON została oparta na pełniejszych danych z prezentacji i posteru konferencyjnego Paz-Ares 2024 (obejmujących 6- i 12-miesięczny okres). Zaprezentowano również wybrane wyniki. Uwaga 4 Przedstawicielka firmy podkreśla, że mimo zastosowania mechanizmu cross-over w badaniu PAPILLON przeprowadzono odpowiednie analizy uwzględniające ten fakt, które potwierdziły przewagę terapii z amiwantamabem nad samą chemioterapią, a samo dopuszczenie cross-over uznano za etycznie uzasadnione. Zaprezentowano również wybrane wyniki. Uwaga 5 Przedstawicielka firmy wyjaśnia, że w analizie ekonomicznej pierwotnie wskazano błędną referencję, lecz faktycznie wykorzystano właściwy komunikat DGL z 26 marca 2025 r., a odnośnik został skorygowany w uzupełnieniach. Uwaga 6 Przedstawicielka firmy wyjaśnia, że koszty leczenia po progresji w populacji cEGFR 1L pominięto, aby uniknąć podwójnego naliczania i zachować spójność modelowania w stosunku do kosztów uwzględnianych dla populacji cEGFR 2L+. Uwagi nie wpływają na wnioskowanie Pozostałe uwagi Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 122/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/122/AW/122_Rybrevant_KarboPem_OT.423.1.45.2025_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "55ef6e11abf479613eccc4e1bb97e076bbf86200b0cc5f6550a560441ef8679e",
+   "rozmiar": 8230533,
+   "tekst": "teksty/aotmit/2025/122/AW_55ef6e11ab.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/122_AW_55ef6e11_122_Rybrevant_KarboPem_OT.423.1.45.2025_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 122/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/122/AW/122_Rybrevant_KarboPem_OT.423.1.45.2025_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "39f6fcbb984f54e25359c82ff21560ee8f3afaca7041d8d6034d1ace1b75c117",
+   "rozmiar": 13436608,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/122_AW_39f6fcbb_122_Rybrevant_KarboPem_OT.423.1.45.2025_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 122/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/122/AW/122_Rybrevant_KarboPem_OT.423.1.45.2025_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "b6128ae12f435154d652301d466c4754d459e7b6a4da9dc4af4ec90c85d0d252",
+   "rozmiar": 10208948,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/122_AW_b6128ae1_122_Rybrevant_KarboPem_OT.423.1.45.2025_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 122/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/122/AW/122_Rybrevant_KarboPem_OT.423.1.45.2025_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "fb517e3889f28893f654892196174c5ada04361e14ee2e3f305ce5a197d1f6fc",
+   "rozmiar": 7050664,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/122_AW_fb517e38_122_Rybrevant_KarboPem_OT.423.1.45.2025_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 122/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/122/AW/122_Rybrevant_KarboPem_OT.423.1.45.2025_uzupełnienia.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "b62f6eacd3a2e706facc1d8258d39702d3d532345844f67e66608e3469f3719f",
+   "rozmiar": 514074,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/122_AW_b62f6eac_122_Rybrevant_KarboPem_OT.423.1.45.2025_uzupenienia.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 122/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/122/AWA/122_AWA_OT.423.1.45.2025_Rybrevant%20KarboPem%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "3ead45e0a70b87191f0ee3fb6d3cd7ca17f2024981ef4c8b2d304dc0b1cbd526",
+   "rozmiar": 1331809,
+   "tekst": "teksty/aotmit/2025/122/AWA_3ead45e0a7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/122_AWA_3ead45e0_122_AWA_OT.423.1.45.2025_Rybrevant_20KarboPem_20BIP.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 122/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/122/UW/122_UW_OT.423.1.45.2025_Rybrevant_KarboPem.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "266f33f3e85c06419f0dbf4f925b252117bc6257f02ac73d5c8306037280d40d",
+   "rozmiar": 41753,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/122_UW_266f33f3_122_UW_OT.423.1.45.2025_Rybrevant_KarboPem.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 128/2025 do zlecenia: 122/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/122/SRP/20250930%20uchwała%20309%20stanowisko%20128%20Rybrevant%201.1%20artykuł%2035_zacz_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "448e50a4af02e9e0ff48601b4f05bfb03b83dd6b0b3dd99a498b2cbbb6905eba",
+   "rozmiar": 412184,
+   "tekst": "teksty/aotmit/2025/122/SRP_448e50a4af.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/122_SRP_448e50a4_20250930_20uchwaa_20309_20stanowisko_20128_20Rybrevant_201.1_20artyku_2035_zacz_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 129/2025 do zlecenia: 122/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/122/SRP/20250930%20uchwała%20310%20stanowisko%20129%20Rybrevant%201.2%20artykuł%2035_zacz_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "946688d8092e74a22bb64ff35d413f7fb59a64da315934683fb04f27ff0f67ae",
+   "rozmiar": 411226,
+   "tekst": "teksty/aotmit/2025/122/SRP_946688d809.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/122_SRP_946688d8_20250930_20uchwaa_20310_20stanowisko_20129_20Rybrevant_201.2_20artyku_2035_zacz_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "1. Rekomendacja nr 135/2025 do zlecenia 122/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/122/REK/BIP%20RP%20nr%20135%202025%20Rybrevant%20EGFRex20%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "0eea1023e5dc8334c2333eb39c9b668ddc390f51de04a20fe57bfa51ebf3cc32",
+   "rozmiar": 494618,
+   "tekst": "teksty/aotmit/2025/122/REK_0eea1023e5.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/122_REK_0eea1023_BIP_20RP_20nr_20135_202025_20Rybrevant_20EGFRex20_20REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "2. Rekomendacja nr 136/2025 do zlecenia 122/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/122/REK/BIP%20RP%20nr%20136%202025%20Rybrevant%20cEGFR%202L+%20%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "1cab4aaf88609465cba9f9061d3e7801b858ffac061e2749b5ce19cfaeea3c6c",
+   "rozmiar": 457389,
+   "tekst": "teksty/aotmit/2025/122/REK_1cab4aaf88.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/122_REK_1cab4aaf_BIP_20RP_20nr_20136_202025_20Rybrevant_20cEGFR_202L_20_20REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Aleksandra Wilk",
+  "Kinga Suchecka",
+  "Pozostałe uwagi"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Rybrevant (amiwantamab) we wskazaniu: niedrobnokomórkowy rak płuca z mutacjami w genie EGFR",
+ "awa_nr": "BIP – 122/2025, analiza nr OT.423.1.45.2025",
+ "utworzono": "2025-07-24 13:51:57",
+ "poprawiono": "2025-10-10 16:05:33",
+ "data_wplyniecia": "2025-06-24",
+ "nr": "122/2025",
+ "lp": 122,
+ "rok": 2025,
+ "produkt_lista": "Rybrevant, Amivantamabum, koncentrat do sporządzania roztworu do infuzji, 350 mg, 1 fiol. 7 ml., kod GTIN: 05413868120646",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

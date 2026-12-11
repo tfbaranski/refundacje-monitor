@@ -1,0 +1,112 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9068-86-2025-zlc",
+ "pola": {
+  "produkt": "Orladeyo, berotralstatum, kaps. twarde, 150 mg, 28 szt., GTIN: 05391540110096",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.412.2025.12.KKL; 25.05.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "15.08.2025 r.r. BIP – 86/2025 analiza OT.423.1.39.2025 Iwona Dobrowolska Uwaga pozostaje bez rozpatrzenia, ze względu na to, że odnoszą się do treści analiz wnioskodawcy przedstawionych w AWA. Michał Opuchnik Rozdział 4.1.3.2 (str. 26); Rozdział 4.3 (str. 40) - Uwaga 1. Uwaga stanowi powtórzenia argumentów przytoczonych w analizie problemu decyzyjnego i analizy klinicznej. Wnioskodawca podkreśla zasadność przyjętej metody porównania berotralstatu z lanadelumabem oraz przywołuje międzynarodowe wytyczne kliniczne dla HAE oraz pozytywne rekomendacje finansowe (CDA-AMC 2023, SMC 2022, NICE 2021) wskazujące na wartość kliniczną BER. Uwaga nie wpływa na wnioskowanie z AWA. Rozdział 5.3., Tab. 28, str. 49; Rozdział 5.3.1., str. 50; Rozdział 5.3.4., str. 52 - Uwaga 2. Uwaga dotyczy komentarzy analityków Agencji w zakresie zasadności przeprowadzenia CMA w analizie ekonomicznej. Analitycy Agencji pragną podkreślić, iż celem komentarza nie było wskazanie braku akceptacji metody porównania pośredniego dla wnioskowania o non-inferiority. Niemniej, analitycy pozostają na stanowisku, że w ocenianym problemie decyzyjnym ze względu na niepewność danych klinicznych wynikających m.in. z małej liczby pacjentów, różnic i ograniczeń metodologicznych badań uwzględnionych w porównaniu pośrednim stwierdzenie tożsamości wyników klinicznych obarczone jest niepewnością. Uwaga nie wpływa na wnioskowanie z AWA. Rozdział 5.3.1., str. 50 - Uwaga 3. W uwadze przedstawiono uzasadnienie przyjęcia wartości compliance dla BER. Analitycy Agencji przyjęli uzasadnienie wnioskodawcy. Uwaga nie wpływa na wnioskowanie z AWA. Rozdział 6.3.1., str. 58 - Uwaga 4. W uwadze przedstawiono uzasadnienie przyjętego w AWB wnioskodawcy odsetka pacjentów leczonych aktualnie lanadelumabem (z dobrą kontrolą choroby), którzy zmienią terapię na BER w I i II roku. Analitycy Agencji przyjęli uzasadnienie wnioskodawcy. Uwaga nie wpływa na wnioskowanie z AWA. Rozdział 6.4., str. 60 - Uwaga 5. W uwadze przedstawiono wyjaśnienie dot. komentarzy analityków Agencji w zakresie oszacowań liczebności populacji. Wnioskodawca podkreśla ograniczoną niepewność oszacowań AWB. Komentarz nie wpływa na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 86/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/086/AW/86_AW_OT.423.1.39.2025_Orladeyo_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "280c1d354ad8baff598ec501db5cc02251d7477ee884c860a409b7ae42880792",
+   "rozmiar": 906121,
+   "tekst": "teksty/aotmit/2025/086/AW_280c1d354a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/086_AW_280c1d35_86_AW_OT.423.1.39.2025_Orladeyo_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 86/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/086/AW/86_AW_OT.423.1.39.2025_Orladeyo_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "38a32bf23f9b0c98470755bf6badfe7f5cbc242477f1a441c7917c0762e8e5e2",
+   "rozmiar": 3941888,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/086_AW_38a32bf2_86_AW_OT.423.1.39.2025_Orladeyo_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 86/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/086/AW/86_AW_OT.423.1.39.2025_Orladeyo_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "2a858201688281a460f2676b6303d5460abaf4fe7ac43e27dd792f29eb42231c",
+   "rozmiar": 1045135,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/086_AW_2a858201_86_AW_OT.423.1.39.2025_Orladeyo_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 86/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/086/AW/86_AW_OT.423.1.39.2025_Orladeyo_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "de62e81f47abbe5bb9d32f8ca468f17e95eb4245ccc3101f35e45c234db876a6",
+   "rozmiar": 797217,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/086_AW_de62e81f_86_AW_OT.423.1.39.2025_Orladeyo_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 86/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/086/AW/86_AW_OT.423.1.39.2025_Orladeyo_ODP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "41ec5993d1c408b8f65a23c5ad31ec8586effa38189257539123c404af0ed169",
+   "rozmiar": 289372,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/086_AW_41ec5993_86_AW_OT.423.1.39.2025_Orladeyo_ODP.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 86/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/086/AWA/OT.423.1.39.2025_OT_AWA_Orladeyo_raport_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "563472aee421d44ac30647b9c8d34373429012c881f30a8e69abd72bded70747",
+   "rozmiar": 1376987,
+   "tekst": "teksty/aotmit/2025/086/AWA_563472aee4.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/086_AWA_563472ae_OT.423.1.39.2025_OT_AWA_Orladeyo_raport_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 86/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/086/UW/086_UW_FORM_OT.423.1.39.2025_Orladeyo.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "4d35e43f69b6e83be47273ddc396c44bd4639024b164eb49ebc4ec70e9f39aec",
+   "rozmiar": 36941,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/086_UW_4d35e43f_086_UW_FORM_OT.423.1.39.2025_Orladeyo.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 111/2025 do zlecenia: 86/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/086/SRP/U_258_20250818_s_111_Orladeyo_w_ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "2a215acc59364cb3f557294a7c0a34bb0b0f7074d450aa18a30010451acbbc60",
+   "rozmiar": 438108,
+   "tekst": "teksty/aotmit/2025/086/SRP_2a215acc59.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/086_SRP_2a215acc_U_258_20250818_s_111_Orladeyo_w_ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 118/2025 do zlecenia 86/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/086/REK/RP%20nr%20118_2025%20Orladeyo%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "36eec42c7970f67e7a8872a64e211769c0d62bdc0b13baf3430adcafcd0fcad5",
+   "rozmiar": 518834,
+   "tekst": "teksty/aotmit/2025/086/REK_36eec42c79.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/086_REK_36eec42c_RP_20nr_20118_2025_20Orladeyo_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Iwona Dobrowolska",
+  "Michał Opuchnik"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Orladeyo (berotralstat) w ramach programu lekowego: B.122. „Leczenie zapobiegawcze chorych z nawracającymi napadami dziedzicznego obrzęku naczynioruchowego o ciężkim przebiegu (ICD 10: D84.1)",
+ "awa_nr": "BIP – 86/2025 analiza OT.423.1.39.2025",
+ "utworzono": "2025-06-11 14:35:40",
+ "poprawiono": "2025-09-24 15:58:39",
+ "data_wplyniecia": "2025-05-25",
+ "nr": "86/2025",
+ "lp": 86,
+ "rok": 2025,
+ "produkt_lista": "Orladeyo, berotralstatum, kaps. twarde, 150 mg, 28 szt., GTIN: 05391540110096",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

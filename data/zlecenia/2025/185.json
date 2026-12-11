@@ -1,0 +1,52 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9296-185-2025-zlc",
+ "pola": {
+  "produkt": "Zasadność zakwalifikowania świadczenia „oznaczenie przeciwciał przeciwko transglutaminazie tkankowej w klasie IgA jako wstępne badanie przesiewowe (u osób z normalnym stężeniem całkowitego IgA), oraz przeciwciał przeciwko transglutaminazie tkankowej w klasie IgG jako drugą linię diagnostyczną (u osób z niskim stężeniem całkowitego IgA)”, jako świadczenia gwarantowanego",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "DLG.72.8.2025.MK; 03.10.2025",
+  "dotyczy": "Przygotowania materiałów analitycznych, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/185/RPT/DOZKiWJ.420.2.2025%20raport%20zabezpieczony_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "cb5ecbbe59a3b5f7fd02949b11a886bea8ce053f8297f0f007d97b584b6c6293",
+   "rozmiar": 1949190,
+   "tekst": "teksty/aotmit/2025/185/RPT_cb5ecbbe59.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/185_RPT_cb5ecbbe_DOZKiWJ.420.2.2025_20raport_20zabezpieczony_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 170/2025 do zlecenia 185/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/185/SRP/20251124%20uchwała%20377%20stanowisko%20170%20przeciwciała%20IgA%20artykuł%2031c_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "6c8d4f6fac4799bec3ef98e8e9a689cf955f6a31d3d1201c31b68f6310915f83",
+   "rozmiar": 315464,
+   "tekst": "teksty/aotmit/2025/185/SRP_6c8d4f6fac.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/185_SRP_6c8d4f6f_20251124_20uchwaa_20377_20stanowisko_20170_20przeciwciaa_20IgA_20artyku_2031c_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja Prezesa nr 184/2025 do zlecenia 185/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/185/REK/Rekomendacja%20184%202025%20Oznaczenie%20przeciwciał%20przeciwko%20transglutaminazie%20tkankowej%20-%20kwalifikacja%20świadczenia.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "bef77b4ab218d50ffc2129dfc7d50c59d3f910f9ebff0e52bf367ea65059cc63",
+   "rozmiar": 197091,
+   "tekst": "teksty/aotmit/2025/185/REK_bef77b4ab2.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/185_REK_bef77b4a_Rekomendacja_20184_202025_20Oznaczenie_20przeciwcia_20przeciwko_20transglutaminazie_20tkankowej_20-_20kwalifikacja_20swiadczenia.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-10-15 11:25:23",
+ "poprawiono": "2025-11-28 09:28:07",
+ "data_wplyniecia": "2025-10-03",
+ "nr": "185/2025",
+ "lp": 185,
+ "rok": 2025,
+ "produkt_lista": "Zasadność zakwalifikowania świadczenia „oznaczenie przeciwciał przeciwko transglutaminazie tkankowej w klasie IgA jako wstępne badanie przesiewowe (u osób z normalnym stężeniem całkowitego IgA), oraz przeciwciał przeciwko transglutaminazie tkankowej w klasie IgG jako drugą linię diagnostyczną (u osób z niskim stężeniem całkowitego IgA)”, jako świadczenia gwarantowanego",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

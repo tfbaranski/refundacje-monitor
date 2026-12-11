@@ -1,0 +1,42 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9021-73-2025-zlc",
+ "pola": {
+  "produkt": "Zasadność wprowadzenia zmian w ramach refundacji aptecznej polegającej na dodaniu wskazania, lub zmiany jako wskazanie rejestracyjne które nie zawarte jest w ChPL danego leku o brzmieniu F64.0 (wg ICD-10)",
+  "podstawa": "art. 40 ust. 1 ust. ref.",
+  "znak": "PLR2.4504.1275.2024.ZL; 28.01.2025",
+  "dotyczy": "Przygotowanie opinii Rady Przejrzystości"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/073/RPT/73_OT.422.1.1.2025%20off%20transplciowosc%20raport.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "e47e28467dbbd1645152450b6f76f69d20a29ca2f91bba2974e7af6e1ef90e23",
+   "rozmiar": 964355,
+   "tekst": "teksty/aotmit/2025/073/RPT_e47e28467d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/073_RPT_e47e2846_73_OT.422.1.1.2025_20off_20transplciowosc_20raport.pdf"
+  },
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 82/2025 do zlecenia 73/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/073/ORP/U_142_20250513_o_82_F64.0_transpłciowosc_off%20label_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "9ba09722cadada39c2ee23662b48d568d8769d10f6125b3b335e29b8061dcd66",
+   "rozmiar": 309281,
+   "tekst": "teksty/aotmit/2025/073/ORP_9ba09722ca.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/073_ORP_9ba09722_U_142_20250513_o_82_F64.0_transpciowosc_off_20label_zacz.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-05-14 18:17:31",
+ "poprawiono": "2025-06-20 11:08:14",
+ "data_wplyniecia": "2025-01-28",
+ "nr": "73/2025",
+ "lp": 73,
+ "rok": 2025,
+ "produkt_lista": "Zasadność wprowadzenia zmian w ramach refundacji aptecznej polegającej na dodaniu wskazania, lub zmiany jako wskazanie rejestracyjne które nie zawarte jest w ChPL danego leku o brzmieniu F64.0 (wg ICD-10)",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

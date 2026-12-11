@@ -1,0 +1,102 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9093-95-2025-zlc",
+ "pola": {
+  "produkt": "Pemazyre, Pemigatinibum, Tabletki, 4,5 mg, 14 tabl., GTIN: 07640159430742, Pemazyre, Pemigatinibum, Tabletki, 9 mg, 14 tabl., GTIN: 07640159430759, Pemazyre, Pemigatinibum, Tabletki, 13,5 mg, 14 tabl., GTIN: 07640159430766",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "Pemazyre, Pemigatinibum, Tabletki, 4,5 mg, 14 tabl., GTIN: 07640159430742, Pemazyre, Pemigatinibum, Tabletki, 9 mg, 14 tabl., GTIN: 07640159430759, Pemazyre, Pemigatinibum, Tabletki, 13,5 mg, 14 tabl., GTIN: 07640159430766; 30.06.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "02.10.2025r. BIP – 95/2025, analiza nr DAS.423.1.3.2025 Michał Opuchlik Incyte Biosciences Distribution B.V. Uwaga nr 1 Dotyczy oceny jakości uwzględnionych w analizie badań za pomocą zalecanych narzędzi przez obowiązujące wytyczne AOTMiT 2016 Analitycy Agencji podtrzymują swoje stanowisko w zakresie oceny jakości uwzględnionych w analizie weryfikacyjnej (AWA) badań pierwotnych. Uwaga nie wpływa ostatecznie na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 95/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/095/AW/Pemazyre%20(pemigatynib)_APD_wersja%201.1_czarna_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "ca0b18253a7bb161c425cf012b61d5215e43852e21256c1ef9295951ccbaa962",
+   "rozmiar": 1256185,
+   "tekst": "teksty/aotmit/2025/095/AW_ca0b18253a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/095_AW_ca0b1825_Pemazyre_20_pemigatynib__APD_wersja_201.1_czarna_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 95/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/095/AW/Pemazyre%20(pemigatynib)_AKL_wersja%201.1_czarna_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "58a25dcb849d359bea009c9e0c9451c86a0cf70a2c75b899c62063f5c2d13fe2",
+   "rozmiar": 4018033,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/095_AW_58a25dcb_Pemazyre_20_pemigatynib__AKL_wersja_201.1_czarna_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 95/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/095/AW/Pemazyre%20(pemigatynib)_AE_wersja%201.1_czarna_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "97368dee8036785232b454cd4369f2e320173fd92ee603e31fe3ac992fe70bd9",
+   "rozmiar": 1625516,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/095_AW_97368dee_Pemazyre_20_pemigatynib__AE_wersja_201.1_czarna_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 95/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/095/AW/Pemazyre%20(pemigatynib)_BIA_wersja_1.1_czarna_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "34c978de4b8378008a7bee054393eff0ba4e1eea8f8c0af9e60c928dafe84952",
+   "rozmiar": 793843,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/095_AW_34c978de_Pemazyre_20_pemigatynib__BIA_wersja_1.1_czarna_REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 95/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/095/AWA/2025%2009%2024%20OT%20AWA%20Pemazyre%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "472b41789e7317739de116e27f43234c1765b15d9c98ef33dd1fb38a65ed5539",
+   "rozmiar": 5975426,
+   "tekst": "teksty/aotmit/2025/095/AWA_472b41789e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/095_AWA_472b4178_2025_2009_2024_20OT_20AWA_20Pemazyre_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 95/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/095/UW/95_UW_FORM_Pemazyre.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "ef05e78062518dadcefcc967e6c1e1880137ec02ce375f1f2ef9b39e108e8979",
+   "rozmiar": 47230,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/095_UW_ef05e780_95_UW_FORM_Pemazyre.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 138/2025 do zlecenia: 95/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/095/SRP/20251006%20uchwała%20321%20stanowisko%20138%20Pemazyre%20artykuł%2035%20zacz%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "de4ccbf336dafd42dd607db491aa80807492837a0e8d93c84fe96cb5f4f3b95e",
+   "rozmiar": 400547,
+   "tekst": "teksty/aotmit/2025/095/SRP_de4ccbf336.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/095_SRP_de4ccbf3_20251006_20uchwaa_20321_20stanowisko_20138_20Pemazyre_20artyku_2035_20zacz_20REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 144/2025 do zlecenia 95/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/095/REK/2025%2010%2009%20Rekomendacja%20144_2025%20Pemazyre%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "0d339c621ba22e310989bfd2b5b9531e7e21ed2f24933d6748461bad4046d1fd",
+   "rozmiar": 421299,
+   "tekst": "teksty/aotmit/2025/095/REK_0d339c621b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/095_REK_0d339c62_2025_2010_2009_20Rekomendacja_20144_2025_20Pemazyre_20BIP_20REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Michał Opuchlik Incyte Biosciences Distribution B.V."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Pemazyre (pemigatynib) we wskazaniu „Leczenie chorych na raka wątrobowokomórkowego (ICD-10 C22.0) lub raka dróg żółciowych (ICD-10: C22.1, C23, C24.0, C24.1, C24.8, C24.9)”",
+ "awa_nr": "BIP – 95/2025, analiza nr DAS.423.1.3.2025",
+ "utworzono": "2025-07-02 11:54:39",
+ "poprawiono": "2025-10-22 15:38:56",
+ "data_wplyniecia": "2025-06-30",
+ "nr": "95/2025",
+ "lp": 95,
+ "rok": 2025,
+ "produkt_lista": "Pemazyre, Pemigatinibum, Tabletki, 4,5 mg, 14 tabl., GTIN: 07640159430742, Pemazyre, Pemigatinibum, Tabletki, 9 mg, 14 tabl., GTIN: 07640159430759, Pemazyre, Pemigatinibum, Tabletki, 13,5 mg, 14 tabl., GTIN: 07640159430766",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

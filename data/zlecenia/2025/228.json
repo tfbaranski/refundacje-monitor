@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9391-228-2025-zlc",
+ "pola": {
+  "produkt": "MSUD Anamix Infant, MSUD Anamix Junior, MSUD Anamix Junior LQ, MSUD Gel, MSUD Cooler, MSUD Express, MSUD Lophlex LQ",
+  "wskazanie": "choroba syropu klonowego, deficyt beta-ketotiolazy, deficyt hydrolazy 3-hydroksyizobutyrylo-CoA",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45341.1229.2025.2.KSz; 08.12.2025",
+  "dotyczy": "Zbadanie zasadności wydawania zgód na refundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/228/RPT/228%20OTOW.4211.1.2025%20Anamix%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "f68742ccebe93e381f961f1a6997942faf5bf8380a3413d1ea4dd64bd248c34d",
+   "rozmiar": 537968,
+   "tekst": "teksty/aotmit/2025/228/RPT_f68742cceb.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/228_RPT_f68742cc_228_20OTOW.4211.1.2025_20Anamix_20BIP.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 33/2026 do zlecenia: 228/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/228/SRP/260316.065.33%20MSUD%20artykuł%2039%20zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "10d7f2a052476f92b18a9b9cf8669e9d1c58fa2eb39639c9df00ef27e353cb07",
+   "rozmiar": 289806,
+   "tekst": "teksty/aotmit/2025/228/SRP_10d7f2a052.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/228_SRP_10d7f2a0_260316.065.33_20MSUD_20artyku_2039_20zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 37/2026 do zlecenia MZ 228/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/228/REK/2026%2003%2020%20BP%20Rekomendacja%20nr%2037_2026%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "563dedc0a6041abf85085adce894c4f65533809b9833caef1334c5ce4a6a00db",
+   "rozmiar": 311771,
+   "tekst": "teksty/aotmit/2025/228/REK_563dedc0a6.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/228_REK_563dedc0_2026_2003_2020_20BP_20Rekomendacja_20nr_2037_2026_20BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-12-10 10:33:30",
+ "poprawiono": "2026-03-23 12:33:52",
+ "data_wplyniecia": "2025-12-08",
+ "nr": "228/2025",
+ "lp": 228,
+ "rok": 2025,
+ "produkt_lista": "MSUD Anamix Infant, MSUD Anamix Junior, MSUD Anamix Junior LQ, MSUD Gel, MSUD Cooler, MSUD Express, MSUD Lophlex LQ",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

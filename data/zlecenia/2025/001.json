@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/8832-1-2025-zlc",
+ "pola": {
+  "produkt": "Zakwalifikowanie świadczenia ”Moje zdrowie - bilans zdrowia osoby dorosłej” jako świadczenia gwarantowanego",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 31 c ust. 1 ust. o św.",
+  "znak": "DLG.740.7.2025.TK; 30.01.2025",
+  "dotyczy": "Przygotowania rekomendacji"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/001/RPT/2025%2002%2027%20WS.420.2.2025%20RAPORT%20Bilans%20zdrowia_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "9568fa9e3c4c32bc48a6f80e80369c2c836209630b7849bd118fc0be651e5d70",
+   "rozmiar": 1899047,
+   "tekst": "teksty/aotmit/2025/001/RPT_9568fa9e3c.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/001_RPT_9568fa9e_2025_2002_2027_20WS.420.2.2025_20RAPORT_20Bilans_20zdrowia_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 31/2025 do zlecenia 1/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/001/SRP/U_67_20250303_s_31_Moje%20zdrowie_kw%20świad_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "627beee826c3ad349043c7a8f208fea694a235d0ee8bf153c2cc1af6a1a25be1",
+   "rozmiar": 294062,
+   "tekst": "teksty/aotmit/2025/001/SRP_627beee826.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/001_SRP_627beee8_U_67_20250303_s_31_Moje_20zdrowie_kw_20swiad_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 30/2025 do zlecenia 1/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/001/REK/BIP%20RP_30_2024_Bilans%20osoby%20dorosłej.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "fef39b772d57352ae447cf9e4c8bf33b7171a10a5f9221d20db9de44c555eeb0",
+   "rozmiar": 473352,
+   "tekst": "teksty/aotmit/2025/001/REK_fef39b772d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/001_REK_fef39b77_BIP_20RP_30_2024_Bilans_20osoby_20dorosej.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-01-14 14:20:05",
+ "poprawiono": "2025-03-10 15:03:49",
+ "data_wplyniecia": "2025-01-30",
+ "nr": "1/2025",
+ "lp": 1,
+ "rok": 2025,
+ "produkt_lista": "Zakwalifikowanie świadczenia ”Moje zdrowie - bilans zdrowia osoby dorosłej” jako świadczenia gwarantowanego",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

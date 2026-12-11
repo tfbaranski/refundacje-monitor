@@ -254,6 +254,124 @@
   "gtin_plik": "obwieszczenia/obwieszczenie_2026-01-01.v2.json"
  },
  {
+  "rodzaj": "obwieszczenie",
+  "tytul": "Obwieszczenie Ministra Zdrowia z dnia 17 września 2025 r. w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych na 1 października 2025 r.",
+  "url": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-17-wrzesnia-2025-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-pazdziernika-2025-r",
+  "wejscie": "2025-10-01",
+  "publikacja": "2025-09-17",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "80W obwieszczenie - podsumowanie i nowości",
+    "plik": "80W_obwieszczenie_-_podsumowanie_i_nowości.docx",
+    "url": "https://www.gov.pl/attachment/6176290e-f9c8-47ce-8ce0-d1b5ea066596"
+   },
+   {
+    "nazwa": "80W podstawa limitu apteka",
+    "plik": "80W__podstawa_limitu_apteka.xlsx",
+    "url": "https://www.gov.pl/attachment/096ded4b-5ea8-4cd9-957a-34d69bbec533"
+   },
+   {
+    "nazwa": "80W podstawy programy i chemia",
+    "plik": "80W__podstawy_programy_i_chemia.xlsx",
+    "url": "https://www.gov.pl/attachment/852e30ad-de99-4e3b-98b5-78ea6f594d4e"
+   },
+   {
+    "nazwa": "80W zalacznik do obwieszczenia",
+    "plik": "80W__zalacznik_do_obwieszczenia.pdf",
+    "url": "https://www.gov.pl/attachment/de1d87b4-8645-49e5-8ec3-f0db81eb05b1"
+   },
+   {
+    "nazwa": "80W zalacznik do obwieszczenia",
+    "plik": "80W__zalacznik_do_obwieszczenia.xlsx",
+    "url": "https://www.gov.pl/attachment/cac66160-30c9-4e05-bb65-2ab59b714da2"
+   },
+   {
+    "nazwa": "80W zmiany cen detalicznych i doplat pacjenta",
+    "plik": "80W__zmiany_cen_detalicznych_i_doplat_pacjenta.xlsx",
+    "url": "https://www.gov.pl/attachment/c8246ef1-73dc-4267-8151-ba85f85eb7c2"
+   },
+   {
+    "nazwa": "80W zmiany cen zbytu netto nowe produkty",
+    "plik": "80W__zmiany_cen_zbytu_netto_nowe_produkty.xlsx",
+    "url": "https://www.gov.pl/attachment/316aa935-6648-4175-8160-58e35f15ff95"
+   },
+   {
+    "nazwa": "Chemioterapia 2025-10",
+    "plik": "Chemioterapia_2025-10.zip",
+    "url": "https://www.gov.pl/attachment/7dd14c9f-3ec6-499d-a77a-8260ada17767"
+   },
+   {
+    "nazwa": "Programy lekowe 2025-10",
+    "plik": "Programy_lekowe_2025-10.zip",
+    "url": "https://www.gov.pl/attachment/eb595eb4-54d6-4fbf-bde0-83d0ed6a7c55"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+  "klucz": "obwieszczenie_2025-10-01",
+  "tekst": "teksty/obwieszczenia/obwieszczenie_2025-10-01_podsumowanie.txt",
+  "gtin_plik": "obwieszczenia/obwieszczenie_2025-10-01.v2.json"
+ },
+ {
+  "rodzaj": "obwieszczenie",
+  "tytul": "Obwieszczenie Ministra Zdrowia z dnia 17 czerwca 2025 r. w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych na 1 lipca 2025 r.",
+  "url": "https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-17-czerwca-2025-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-lipca-2025-r",
+  "wejscie": "2025-07-01",
+  "publikacja": "2025-06-17",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "79W - podsumowanie i nowości",
+    "plik": "79W_-_podsumowanie_i_nowości.docx",
+    "url": "https://www.gov.pl/attachment/a8c3a419-cb86-4c63-b588-1ce0bc1c35dd"
+   },
+   {
+    "nazwa": "79W podstawa limitu apteka",
+    "plik": "79W_podstawa_limitu_apteka .xlsx",
+    "url": "https://www.gov.pl/attachment/f82a7c00-57c1-465d-8893-064b234c0606"
+   },
+   {
+    "nazwa": "79W podstawy programy i chemia",
+    "plik": "79W_podstawy_programy_i_chemia .xlsx",
+    "url": "https://www.gov.pl/attachment/6d31658b-343a-463d-87c0-75d686434309"
+   },
+   {
+    "nazwa": "79W zalacznik do obwieszczenia",
+    "plik": "79W_zalacznik_do_obwieszczenia .pdf",
+    "url": "https://www.gov.pl/attachment/57383b39-0348-4cf8-abf8-d554b9a93585"
+   },
+   {
+    "nazwa": "79W zalacznik do obwieszczenia",
+    "plik": "79W_zalacznik_do_obwieszczenia .xlsx",
+    "url": "https://www.gov.pl/attachment/1b24d0f9-7c57-4f10-b94b-6794405d502d"
+   },
+   {
+    "nazwa": "79W zmiany cen detalicznych i doplat pacjenta",
+    "plik": "79W_zmiany_cen_detalicznych_i_doplat_pacjenta .xlsx",
+    "url": "https://www.gov.pl/attachment/0c3d2fda-4a9f-4754-ab4c-67d50d366b05"
+   },
+   {
+    "nazwa": "79W zmiany cen zbytu netto nowe produkty",
+    "plik": "79W_zmiany_cen_zbytu_netto_nowe_produkty .xlsx",
+    "url": "https://www.gov.pl/attachment/8a29a731-7a6c-4a4f-9f3e-ffad81dd358c"
+   },
+   {
+    "nazwa": "Chemioterapia 2025-07",
+    "plik": "Chemioterapia_2025-07 .zip",
+    "url": "https://www.gov.pl/attachment/f1ff32d3-b975-4e15-84d5-ddfced05fd96"
+   },
+   {
+    "nazwa": "Programy lekowe 2025-07",
+    "plik": "Programy_lekowe_2025-07.zip",
+    "url": "https://www.gov.pl/attachment/8a82fe3b-f245-4810-8085-9444c799e6a4"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+  "klucz": "obwieszczenie_2025-07-01",
+  "tekst": "teksty/obwieszczenia/obwieszczenie_2025-07-01_podsumowanie.txt",
+  "gtin_plik": "obwieszczenia/obwieszczenie_2025-07-01.v2.json"
+ },
+ {
   "rodzaj": "projekt",
   "tytul": "Projekt obwieszczenia Ministra Zdrowia w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych, który wejdzie w życie 1 października 2026 r.",
   "url": "https://www.gov.pl/web/zdrowie/projekt-obwieszczenia-ministra-zdrowia-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-ktory-wejdzie-w-zycie-1-pazdziernika-2026-r",
@@ -448,5 +566,219 @@
   "klucz": "projekt_2026-01-01",
   "tekst": "teksty/obwieszczenia/projekt_2026-01-01_podsumowanie.txt",
   "gtin_plik": "obwieszczenia/projekt_2026-01-01.v2.json"
+ },
+ {
+  "rodzaj": "projekt",
+  "tytul": "Projekt obwieszczenia Ministra Zdrowia w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych, który wejdzie w życie 1 października 2025 r.",
+  "url": "https://www.gov.pl/web/zdrowie/projekt-obwieszczenia-ministra-zdrowia-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-ktory-wejdzie-w-zycie-1-pazdziernika-2025-r",
+  "wejscie": "2025-10-01",
+  "publikacja": "2025-09-15",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "80W podstawa limitu apteka",
+    "plik": "80W_podstawa_limitu_apteka.xlsx",
+    "url": "https://www.gov.pl/attachment/5ea1f5f0-d68d-4e04-83fb-6178d9c9a1b4"
+   },
+   {
+    "nazwa": "80W podstawy programy i chemia",
+    "plik": "80W_podstawy_programy_i_chemia.xlsx",
+    "url": "https://www.gov.pl/attachment/9d593968-1142-4c9f-91b1-05be7e113f82"
+   },
+   {
+    "nazwa": "80W zalacznik do obwieszczenia",
+    "plik": "80W_zalacznik_do_obwieszczenia.pdf",
+    "url": "https://www.gov.pl/attachment/6d97dcd8-86ab-45b0-8068-88fd1c61603a"
+   },
+   {
+    "nazwa": "80W zalacznik do obwieszczenia",
+    "plik": "80W_zalacznik_do_obwieszczenia.xlsx",
+    "url": "https://www.gov.pl/attachment/9c90be78-8cb8-45f0-a763-c8becf159f26"
+   },
+   {
+    "nazwa": "80W zmiany cen detalicznych i doplat pacjenta",
+    "plik": "80W_zmiany_cen_detalicznych_i_doplat_pacjenta.xlsx",
+    "url": "https://www.gov.pl/attachment/319a3d45-fa01-42bf-a976-d169d2ad9531"
+   },
+   {
+    "nazwa": "80W zmiany cen zbytu netto nowe produkty",
+    "plik": "80W_zmiany_cen_zbytu_netto_nowe_produkty.xlsx",
+    "url": "https://www.gov.pl/attachment/d47b5803-e825-46f4-a33e-f96773415529"
+   },
+   {
+    "nazwa": "80W projekt - podsumowanie i nowości",
+    "plik": "80W_projekt_-_podsumowanie_i_nowości.docx",
+    "url": "https://www.gov.pl/attachment/ba47dda0-3112-4bf6-8646-c3daeaf2a1d1"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+  "klucz": "projekt_2025-10-01",
+  "tekst": "teksty/obwieszczenia/projekt_2025-10-01_podsumowanie.txt",
+  "gtin_plik": "obwieszczenia/projekt_2025-10-01.v2.json"
+ },
+ {
+  "rodzaj": "projekt",
+  "tytul": "Projekt obwieszczenia Ministra Zdrowia w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych, który wejdzie w życie 1 lipca 2025 r.",
+  "url": "https://www.gov.pl/web/zdrowie/projekt-obwieszczenia-ministra-zdrowia-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-ktory-wejdzie-w-zycie-1-lipca-2025-r",
+  "wejscie": "2025-07-01",
+  "publikacja": "2025-06-12",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "79W podstawa limitu apteka",
+    "plik": "79W_podstawa_limitu_apteka.xlsx",
+    "url": "https://www.gov.pl/attachment/76296e0c-c1da-4e87-9cec-51857abf71e1"
+   },
+   {
+    "nazwa": "79W podstawy programy i chemia",
+    "plik": "79W_podstawy_programy_i_chemia.xlsx",
+    "url": "https://www.gov.pl/attachment/3b094693-ab71-4568-966b-152e90c6bb96"
+   },
+   {
+    "nazwa": "79W zalacznik do obwieszczenia",
+    "plik": "79W_zalacznik_do_obwieszczenia.pdf",
+    "url": "https://www.gov.pl/attachment/d9e9ce95-4ef5-45c9-8983-5077d6f9a8b1"
+   },
+   {
+    "nazwa": "79W zalacznik do obwieszczenia",
+    "plik": "79W_zalacznik_do_obwieszczenia.xlsx",
+    "url": "https://www.gov.pl/attachment/7395cbf7-a78f-4612-91c6-4795a4a6eb97"
+   },
+   {
+    "nazwa": "79W zmiany cen detalicznych i doplat pacjenta",
+    "plik": "79W_zmiany_cen_detalicznych_i_doplat_pacjenta.xlsx",
+    "url": "https://www.gov.pl/attachment/f57fb914-2ce1-455e-961d-39be8a43c2ec"
+   },
+   {
+    "nazwa": "79W zmiany cen zbytu netto nowe produkty",
+    "plik": "79W_zmiany_cen_zbytu_netto_nowe_produkty.xlsx",
+    "url": "https://www.gov.pl/attachment/27a8a1d9-f0f0-41c4-925c-9c54de880c05"
+   },
+   {
+    "nazwa": "79W projekt - podsumowanie i nowości",
+    "plik": "79W_projekt_-_podsumowanie_i_nowości.docx",
+    "url": "https://www.gov.pl/attachment/2e2f9f38-a5cc-4ed1-9a14-3b7e143e5bcb"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+  "klucz": "projekt_2025-07-01",
+  "tekst": "teksty/obwieszczenia/projekt_2025-07-01_podsumowanie.txt",
+  "gtin_plik": "obwieszczenia/projekt_2025-07-01.v2.json"
+ },
+ {
+  "rodzaj": "projekt",
+  "tytul": "Projekt obwieszczenia Ministra Zdrowia w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych, który wejdzie w życie 1 kwietnia 2025 r.",
+  "url": "https://www.gov.pl/web/zdrowie/projekt-obwieszczenia-ministra-zdrowia-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-ktory-wejdzie-w-zycie-1-kwietnia-2025-r",
+  "wejscie": "2025-04-01",
+  "publikacja": "2025-03-12",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "78 podstawa limitu apteka",
+    "plik": "78_podstawa_limitu_apteka.xlsx",
+    "url": "https://www.gov.pl/attachment/3cfbdb99-71cb-4a93-8b9b-98dca70709dd"
+   },
+   {
+    "nazwa": "78 podstawy programy i chemioterapia",
+    "plik": "78_podstawy_programy_i_chemioterapia.xlsx",
+    "url": "https://www.gov.pl/attachment/b4511b0d-e9a3-4ef7-acf9-f6a039c3b963"
+   },
+   {
+    "nazwa": "78 załącznik do obwieszczenia",
+    "plik": "78_zalacznik_do_obwieszczenia.pdf",
+    "url": "https://www.gov.pl/attachment/9b28299b-70df-4d71-9ded-d3127fd39c40"
+   },
+   {
+    "nazwa": "78 załącznik do obwieszczenia",
+    "plik": "78_zalacznik_do_obwieszczenia.xlsx",
+    "url": "https://www.gov.pl/attachment/878e070b-d627-4a0a-8265-bf2687cbe23d"
+   },
+   {
+    "nazwa": "78 zmiany cen detalicznych i dopłat pacjenta",
+    "plik": "78_zmiany_cen_detalicznych_i_doplat_pacjenta.xlsx",
+    "url": "https://www.gov.pl/attachment/de371e67-d66d-4081-8dec-105c3352c4db"
+   },
+   {
+    "nazwa": "78 zmiany cen zbytu netto nowe produkty",
+    "plik": "78_zmiany_cen_zbytu_netto_nowe_produkty.xlsx",
+    "url": "https://www.gov.pl/attachment/47d4f17f-d5b5-47ca-8eca-e8fb2d0d71da"
+   },
+   {
+    "nazwa": "78 projekt obwieszczenia - podsumowanie i nowości",
+    "plik": "78_projekt_obwieszcznia_-_podsumowanie_i_nowości.docx",
+    "url": "https://www.gov.pl/attachment/c8f870cf-52a0-4a16-8a4d-7708ee3999da"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+  "klucz": "projekt_2025-04-01",
+  "tekst": "teksty/obwieszczenia/projekt_2025-04-01_podsumowanie.txt",
+  "gtin_plik": "obwieszczenia/projekt_2025-04-01.v2.json"
+ },
+ {
+  "rodzaj": "projekt",
+  "tytul": "Projekt obwieszczenia Ministra Zdrowia w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych, który wejdzie w życie 1 stycznia 2025 r.",
+  "url": "https://www.gov.pl/web/zdrowie/projekt-obwieszczenia-ministra-zdrowia-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-ktory-wejdzie-w-zycie-1-stycznia-2025-r2",
+  "wejscie": "2025-01-01",
+  "publikacja": "2024-12-13",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "77 podstawa limitu apteka",
+    "plik": "77_podstawa_limitu_apteka.xlsx",
+    "url": "https://www.gov.pl/attachment/2d9a0037-4df5-4b08-b68a-f4b0bcd76d21"
+   },
+   {
+    "nazwa": "77 podstawy limitu - programy lekowe i chemioterapia",
+    "plik": "77_podstawy_limitu_-_programy_lekowe_i_chemioterapia.xlsx",
+    "url": "https://www.gov.pl/attachment/678186e0-64ac-4963-9865-d77bea6b2334"
+   },
+   {
+    "nazwa": "77 zalacznik do obwieszczenia",
+    "plik": "77_zalacznik_do_obwieszczenia.pdf",
+    "url": "https://www.gov.pl/attachment/d5dd665a-512c-444e-b85d-1fb52fcb2ce7"
+   },
+   {
+    "nazwa": "77 zalacznik do obwieszczenia",
+    "plik": "77_zalacznik_do_obwieszczenia.xlsx",
+    "url": "https://www.gov.pl/attachment/7635b737-3054-4ee7-b396-3d4ef02d486b"
+   },
+   {
+    "nazwa": "77 zmiany cen detalicznych i doplat pacjenta",
+    "plik": "77_zmiany_cen_detalicznych_i_doplat_pacjenta.xlsx",
+    "url": "https://www.gov.pl/attachment/8356f99f-7205-4ef6-9cea-1b1098864bd4"
+   },
+   {
+    "nazwa": "77 zmiany cen zbytu netto nowe produkty",
+    "plik": "77_zmiany_cen_zbytu_netto_nowe_produkty.xlsx",
+    "url": "https://www.gov.pl/attachment/ac2dc9cf-4ba2-4a3e-8229-0ef0ef363cbe"
+   },
+   {
+    "nazwa": "77 projekt obwieszczenia - podsumowanie i nowości",
+    "plik": "77_projekt_obwieszczenia_-_podsumowanie_i_nowości.docx",
+    "url": "https://www.gov.pl/attachment/ec9cb85c-1b59-48f2-b70b-4370d6e2a37d"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+  "klucz": "projekt_2025-01-01",
+  "tekst": "teksty/obwieszczenia/projekt_2025-01-01_podsumowanie.txt",
+  "gtin_plik": "obwieszczenia/projekt_2025-01-01.v2.json"
+ },
+ {
+  "rodzaj": "projekt",
+  "tytul": "Projekt obwieszczenia Ministra Zdrowia w sprawie wykazu refundowanych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych, który wejdzie w życie 1 stycznia 2025 r.",
+  "url": "https://www.gov.pl/web/zdrowie/projekt-obwieszczenia-ministra-zdrowia-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-ktory-wejdzie-w-zycie-1-stycznia-2025-r",
+  "wejscie": "2025-01-01",
+  "publikacja": "2024-12-02",
+  "zmieniajace": false,
+  "zalaczniki": [
+   {
+    "nazwa": "77W Projekt, Zalacznik do obwieszczenia",
+    "plik": "77W_Projekt,_Zalacznik_do_obwieszczenia.xlsx",
+    "url": "https://www.gov.pl/attachment/d0aef035-c146-4d23-9a64-0e5123cd5eb5"
+   }
+  ],
+  "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+  "klucz": "projekt_2025-01-01",
+  "gtin_plik": "obwieszczenia/projekt_2025-01-01.v2.json"
  }
 ]

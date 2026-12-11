@@ -1,0 +1,42 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9290-182-2025-zlc",
+ "pola": {
+  "produkt": "Zasadność wprowadzenia zmian w ramach programu lekowego B.129.FM leczenie chorych na pierwotną hiperoksalurię typu 1 (ICD-10:E74.8)",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4504.1085.2024.DG; 27.03.2025",
+  "dotyczy": "Przygotowania materiałów analitycznych"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/182/RPT/OT.422.0.42.2025%20zmiany%20PL%20B.129.FM_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "80d2d0e5692194a3143d00ec0d1bbb52c71bff89414660ae4a4a1ff9f1236c81",
+   "rozmiar": 675920,
+   "tekst": "teksty/aotmit/2025/182/RPT_80d2d0e569.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/182_RPT_80d2d0e5_OT.422.0.42.2025_20zmiany_20PL_20B.129.FM_BIP.pdf"
+  },
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 129/2025 do zlecenia: 182/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/182/ORP/20251013%20uchwała%20328%20opinia%20187%20B.129%20hiperoksaluria%20artykuł%2031s_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "70b2895c371bf534bd51f85c3068126bd63e4e1f491c1c51be046b47213e023b",
+   "rozmiar": 303389,
+   "tekst": "teksty/aotmit/2025/182/ORP_70b2895c37.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/182_ORP_70b2895c_20251013_20uchwaa_20328_20opinia_20187_20B.129_20hiperoksaluria_20artyku_2031s_zacz.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-10-10 09:15:39",
+ "poprawiono": "2025-10-17 14:55:44",
+ "data_wplyniecia": "2025-03-27",
+ "nr": "182/2025",
+ "lp": 182,
+ "rok": 2025,
+ "produkt_lista": "Zasadność wprowadzenia zmian w ramach programu lekowego B.129.FM leczenie chorych na pierwotną hiperoksalurię typu 1 (ICD-10:E74.8)",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

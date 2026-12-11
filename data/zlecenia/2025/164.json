@@ -1,0 +1,136 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9247-164-2025-zlc",
+ "pola": {
+  "produkt": "Opdivo, Nivolumabum, Koncentrat do sporządzania roztworu do infuzji, 10mg/ml, 1 fiol., GTIN: 05909991220518, Opdivo, Nivolumabum, Koncentrat do sporządzania roztworu do infuzji, 10 mg/ml, 1 fiol., GTIN: 05909991220501, Yervoy, Ipilimumabum, Koncentrat do sporządzania roztworu do infuzji, 5 mg/ml, 1 fiol., GTIN: 05909990872459, Yervoy, Ipilimumabum, Koncentrat do sporządzania roztworu do infuzji, 5 mg/ml, 1 fiol., GTIN: 05909990872442",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1125.2025.16.DWI PLR.4500.1126.2025.15.DWI PLR.4500.1127.2025.16.DWI PLR.4500.1128.2025.16.DWI; 31.08.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "28.11.2025r. DCh.423.1.3.2025 Pola Król Uwaga przedstawia perspektywę pacjentów oraz podkreśla potrzebę wprowadzenia leczenia skojarzonego niwolumab + ipilimumab w omawianej populacji pacjentów. Brak uwag do analizy Agencji. Uwaga nie wpływa na wnioskowanie z AWA. Rozpatrzono Joanna Konarzewska-Król W uwadze wskazano na innowacyjność terapii w kontekście raka jelita grubego MSI H/dMMR i korzyści jakie z refundacji terapii odniosą pacjenci. Brak uwag do analizy Agencji. Uwaga nie wpływa na wnioskowanie z AWA. Rozpatrzono Agnieszka Chmielewska W uwadze wskazano na bardzo korzystne wyniki badania CheckMate 8HW w populacji z rakiem dMMR/MSI-H w fazie rozsiewu choroby i podkreślono zasadność wprowadzenia leczenia skojarzonego niwolumab + ipilimumab w Polsce. Brak uwag do analizy Agencji. Uwaga nie wpływa na wnioskowanie z AWA. Rozpatrzono Łukasz Hajac W uwadze podkreślono przełomowość stosowania ocenianej terapii w I linii leczenia, względem dostępnych opcji terapeutycznych z perspektywy klinicysty – praktyka. Podkreślono skuteczność leczenia oraz zmniejszenie ryzyka dodatkowych interwencji medycznych związanych z progresją nowotworu Brak uwag do analizy Agencji. Uwaga nie wpływa na wnioskowanie z AWA. Rozpatrzono Aleksandra Rudnicka W uwadze wskazano na korzystne wyniki badania CheckMate 8HW oraz wytyczne międzynarodowe i legislację w innych krajach jako argumenty przemawiające na korzyść objęcia omawianej terapii refundacją. Brak uwag do analizy Agencji. Uwaga nie wpływa na wnioskowanie z AWA. Rozpatrzono Katarzyna Pawluczyk Bristol-Myers Squibb Polska Sp. z o.o. Uwaga odnosi się do kluczowych informacji i wniosków dotyczących skuteczności klinicznej i praktycznej niwolumabu i ipilimumabu. Podkreślono, że kryterium włączenia do badania CheckMate 8HW obejmowało pacjentów w III stadium zaawansowania i mimo braku tej populacji w badaniu, a EMA uznała ekstrapolację wyników dla IV stadium za zasadne. Podkreślono też zawarcie ocenianej technologii w wytycznych przygotowanych przez Narodowy Instytut Onkologii (NCCN Poland Edition) zarówno dla III jak i IV stadium choroby. Uwaga w sposób błędny odnosi się do rekomendacji francuskiej Agencji HAS. W rzeczywistości decyzja dla III stadium jest negatywna, ze względu na brak dowodów klinicznych. W uwadze wskazuje się, że brak danych dotyczących OS jest wynikiem „wysokiej skuteczności immunoterapii u pacjentów z dMMR/MSI-H mCRC oraz faktu, że w grupie kontrolnej badania w przypadku wystąpienia progresji dopuszczalny był cross-over”. Uwaga nie wpływa na wnioskowanie z AWA. Rozpatrzono"
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 164/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/164/AW/164__DCh.423.1.3.2025_Opdivo_Yervoy_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "ab44d0fbacbdab82210791769f5ef554ff41444eec8d204c5fec09ca19b43a8c",
+   "rozmiar": 8532778,
+   "tekst": "teksty/aotmit/2025/164/AW_ab44d0fbac.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/164_AW_ab44d0fb_164__DCh.423.1.3.2025_Opdivo_Yervoy_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 164/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/164/AW/164_DCh.423.1.3.2025_Opdivo_Yervoy_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "f4995337d0a04d6619b586193f336b042df8dbe0a168d40ebe7e48aa710f1c33",
+   "rozmiar": 15247694,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/164_AW_f4995337_164_DCh.423.1.3.2025_Opdivo_Yervoy_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 164/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/164/AW/164_DCh.423.1.3.2025_Opdivo_Yervoy_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "626340bd6037c02ec4a7cba52a5143b338d79a63d93b986229ab604ff7c61d94",
+   "rozmiar": 9541443,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/164_AW_626340bd_164_DCh.423.1.3.2025_Opdivo_Yervoy_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 164/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/164/AW/164_DCh.423.1.3.2025_Opdivo_Yervoy_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "b0479a6ee65db6259b8834f89490a68ca8eeef4d34a9b59f318c40fe7a9f9296",
+   "rozmiar": 5065988,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/164_AW_b0479a6e_164_DCh.423.1.3.2025_Opdivo_Yervoy_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Odpowiedź do zlecenia 164/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/164/AW/164_DCh.423.1.3.2025_Opdivo_Yervoy_odp_wym_min.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "f0f853d24f35e568a2514e7605c8356f1c77a8a1a337bc043ec9ed20f425f307",
+   "rozmiar": 1897839,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/164_AW_f0f853d2_164_DCh.423.1.3.2025_Opdivo_Yervoy_odp_wym_min.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 164/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/164/AWA/164%20DCh.423.1.3.2025%20Opdivo%20Yervoy%20AWA%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "0e10c879d0e86df4401d4344f5bf047b93afcd926635b3474780a354c24be308",
+   "rozmiar": 976375,
+   "tekst": "teksty/aotmit/2025/164/AWA_0e10c879d0.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/164_AWA_0e10c879_164_20DCh.423.1.3.2025_20Opdivo_20Yervoy_20AWA_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 164/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/164/UW/164_uwagi%20do%20analizy_DCh.423.1.3.2025%20Opdivo%20Yervoy.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "f04fbce4660b90dd6db81d5b19073a0f97e07a7059301ca9b5c3721679154410",
+   "rozmiar": 37035,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/164_UW_f04fbce4_164_uwagi_20do_20analizy_DCh.423.1.3.2025_20Opdivo_20Yervoy.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 174/2025 do zlecenia: 164/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/164/SRP/20251201%20uchwała%20383%20stanowisko%20174%20Opdivo%20artykuł%2035_zacz_BIP%20(2)%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "f62cbf16cf71a1f8acd1b1b51cbee6293b7b6f89519642dba09bb06b791259c8",
+   "rozmiar": 471371,
+   "tekst": "teksty/aotmit/2025/164/SRP_f62cbf16cf.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/164_SRP_f62cbf16_20251201_20uchwaa_20383_20stanowisko_20174_20Opdivo_20artyku_2035_zacz_BIP_20_2_20REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 175/2025 do zlecenia: 164/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/164/SRP/20251201%20uchwała%20384%20stanowisko%20175%20Yervoy%20artykuł%2035_zacz_BIP%20(2)%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "b97c4707a1bb96546e89430adef674dfe7352171864f90c575e279d863e17461",
+   "rozmiar": 471160,
+   "tekst": "teksty/aotmit/2025/164/SRP_b97c4707a1.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/164_SRP_b97c4707_20251201_20uchwaa_20384_20stanowisko_20175_20Yervoy_20artyku_2035_zacz_BIP_20_2_20REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 188/2025 do zlecenia 164/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/164/REK/Rekomendacja%20nr%20188_2025%20do%20zlecenia%20MZ%20nr%20164_2025_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "ff6ec012d73ebb57eb167fef00df1a0fe42d1914e80c4f722f9dd6d8f02aa89a",
+   "rozmiar": 417959,
+   "tekst": "teksty/aotmit/2025/164/REK_ff6ec012d7.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/164_REK_ff6ec012_Rekomendacja_20nr_20188_2025_20do_20zlecenia_20MZ_20nr_20164_2025_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 189/2025 do zlecenia 164/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/164/REK/Rekomendacja%20nr%20189_2025%20do%20zlecenia%20MZ%20nr%20164_2025_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "de27f9ca4b5a8b31cd0220178c8c5efb2cc7169e4f14b8af10baf55f178e9846",
+   "rozmiar": 419712,
+   "tekst": "teksty/aotmit/2025/164/REK_de27f9ca4b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/164_REK_de27f9ca_Rekomendacja_20nr_20189_2025_20do_20zlecenia_20MZ_20nr_20164_2025_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Pola Król",
+  "Joanna Konarzewska-Król",
+  "Agnieszka Chmielewska",
+  "Łukasz Hajac",
+  "Aleksandra Rudnicka",
+  "Katarzyna Pawluczyk Bristol-Myers Squibb Polska Sp. z o.o."
+ ],
+ "awa_tytul": "Tytuł analizy weryfikacyjnej Wniosek o objęcie refundacją leków Opdivo (niwolumab) oraz Yervoy (ipilimumab) w ramach programu lekowego „Leczenie chorych na raka jelita grubego (ICD 10: C18 C20)”.",
+ "awa_nr": "DCh.423.1.3.2025",
+ "utworzono": "2025-09-10 16:09:18",
+ "poprawiono": "2025-12-05 14:01:42",
+ "data_wplyniecia": "2025-08-31",
+ "nr": "164/2025",
+ "lp": 164,
+ "rok": 2025,
+ "produkt_lista": "Opdivo, Nivolumabum, Koncentrat do sporządzania roztworu do infuzji, 10mg/ml, 1 fiol., GTIN: 05909991220518, Opdivo, Nivolumabum, Koncentrat do sporządzania roztworu do infuzji, 10 mg/ml, 1 fiol., GTIN: 05909991220501, Yervoy, Ipilimumabum, Koncentrat do sporządzania roztworu do infuzji, 5 mg/ml, 1 fiol., GTIN: 05909990872459, Yervoy, Ipilimumabum, Koncentrat do sporządzania roztworu do infuzji, 5 mg/ml, 1 fiol., GTIN: 05909990872442",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

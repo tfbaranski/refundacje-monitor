@@ -1,0 +1,112 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/8975-55-2025-zlc",
+ "pola": {
+  "produkt": "Blincyto, Blinatumomabum, Proszek do koncentratu i roztwór, do sporządzania roztworu do infuzji, 38,5 mcg, 1 fiol. proszku + 1 fiol. roztworu stabilizującego 10 ml, kod GTIN: 05909991256371",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.343.2025.14.PRU; 04.04.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "31.07.2025r. BIP – 55/2025 analiza OT.423.1.29.2025 Magdalena Cysewska Uwaga nr 1: „Uwagi dotyczące wyboru komparatorów (str. 26-27/106, 78/106, 93-94/106, 99,” Zgodnie z informacjami przedstawionymi w AWA: wytyczne ESMO 2024 i NCCN 2025 rekomendują zastosowanie blinatumomabu w fazie konsolidacji w połączeniu ze standardową terapią konsolidacyjną. W polskich rekomendacjach wskazuje się na obowiązujący protokół leczenia ostrej białaczki limfoblastycznej, tj.: PALG-ALL7. Przyjęcie przez Wnioskodawcę, iż właściwym komparatorem jest „standardowa chemioterapia konsolidująca”, nie jest właściwe, gdyż pojęcie to zawiera w sobie również schematy, które nie są stosowane w Polsce. Jak wskazano w AWA Agencja uważa, że nominalnie wybór komparatora dokonany przez Wnioskodawcę jest prawidłowy. Jednakże sposób zaimplementowania wyboru w analizach budzi wątpliwości: w ramach kryteriów włączenia i wykluczenia pierwotnych badań klinicznych jako komparator uwzględniono standardową terapię konsolidująca (standardowe protokoły chemioterapii zgodne z regionalną praktyką). W analizie ekonomicznej i analizie wpływu na budżet za koszty chemioterapii konsolidującej przyjęto koszty chemioterapii konsolidującej uwzględnionej w badaniu E1910 (wg protokołu MRC UKALL XII/ECOG E2993). W ramach pisma ws. wym. min. Agencja wskazała, iż należy przedstawić dowody wskazujące na równorzędność kliniczną schematu chemioterapii konsolidującej z badania E1910 ze schematem PALG-ALL7. Wnioskodawca nie przeprowadził szczegółowego porównania schematu PALG-ALL7 ze schematem zastosowanym w badaniu E1910. Biorąc powyższe pod uwagę Agencja podtrzymuje stanowisko przedstawione w AWA. Pozostałe uwagi Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 55/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/055/AW/55_AW_OT.423.1.29.2025_Blincyto_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "b5f39af8a517d0e8cff12ffb7ebf2c0b821c3c4c2333298792fa4cd0f17bc1c7",
+   "rozmiar": 2118436,
+   "tekst": "teksty/aotmit/2025/055/AW_b5f39af8a5.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/055_AW_b5f39af8_55_AW_OT.423.1.29.2025_Blincyto_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 55/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/055/AW/55_AW_OT.423.1.29.2025_Blincyto_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "3bac9a816f8f127695a1c1ee1928a4037e586098f0c611ab7f46f70a2f6ace96",
+   "rozmiar": 2131266,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/055_AW_3bac9a81_55_AW_OT.423.1.29.2025_Blincyto_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 55/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/055/AW/55_AW_OT.423.1.29.2025_Blincyto_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "9e4ca3d3a2643ee6e42e0aecd1332bef4252f19ce685c3e60d2ecf936548b914",
+   "rozmiar": 2072142,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/055_AW_9e4ca3d3_55_AW_OT.423.1.29.2025_Blincyto_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 55/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/055/AW/55_AW_OT.423.1.29.2025_Blincyto_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "2563d59741325978791d6acd517154eb0a80f25b5f73acea42ce182ab06f475d",
+   "rozmiar": 1297177,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/055_AW_2563d597_55_AW_OT.423.1.29.2025_Blincyto_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Odpowiedzi do zlecenia 55/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/055/AW/55_AW_OT.423.1.29.2025_Blincyto_Uzupelnienia.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "e02fda2547128c59607ab6ec4fed41a07f45e8ae83766e5abf32fd1f1163c7c0",
+   "rozmiar": 1073700,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/055_AW_e02fda25_55_AW_OT.423.1.29.2025_Blincyto_Uzupelnienia.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 55/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/055/AWA/55_AWA_OT.423.1.29.2025_Blincyto_23.07.2025_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "f5af67e48172c96720cf6fb8302129b69125bcb20f350ab6dca3e8cdb25d631b",
+   "rozmiar": 2411473,
+   "tekst": "teksty/aotmit/2025/055/AWA_f5af67e481.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/055_AWA_f5af67e4_55_AWA_OT.423.1.29.2025_Blincyto_23.07.2025_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 55/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/055/UW/55_UW_FORM_OT.423.1.29.2025_Blincyto.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "3b23746a174ca83dcd93e89a3f8dcb0de6307170539c5a91bed75990a404a441",
+   "rozmiar": 34580,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/055_UW_3b23746a_55_UW_FORM_OT.423.1.29.2025_Blincyto.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 107/2025 do zlecenia 55/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/055/SRP/U_243_20250805_s_107_Blincyto_w%20ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "56f37eaa09be15e018042a98a9ef704f11db9e0ba6f31dca583c5849c8d9d627",
+   "rozmiar": 441235,
+   "tekst": "teksty/aotmit/2025/055/SRP_56f37eaa09.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/055_SRP_56f37eaa_U_243_20250805_s_107_Blincyto_w_20ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 114/2025 do zlecenia 55/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/055/REK/BP%20RP%20nr%20114_2025%20Blincyto%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "157e2bd89eeeff6683d73bde39ae6b24eb30ae02bc18c4e9fe94766b6961de93",
+   "rozmiar": 503173,
+   "tekst": "teksty/aotmit/2025/055/REK_157e2bd89e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/055_REK_157e2bd8_BP_20RP_20nr_20114_2025_20Blincyto_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Magdalena Cysewska",
+  "Pozostałe uwagi"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Blincyto (blinatumomab) w ramach programu lekowego B.65. „Leczenie chorych na ostrą białaczkę limfoblastyczną (ICD-10: C91.0)”",
+ "awa_nr": "BIP – 55/2025 analiza OT.423.1.29.2025",
+ "utworzono": "2025-04-16 14:44:02",
+ "poprawiono": "2025-08-22 15:05:07",
+ "data_wplyniecia": "2025-04-04",
+ "nr": "55/2025",
+ "lp": 55,
+ "rok": 2025,
+ "produkt_lista": "Blincyto, Blinatumomabum, Proszek do koncentratu i roztwór, do sporządzania roztworu do infuzji, 38,5 mcg, 1 fiol. proszku + 1 fiol. roztworu stabilizującego 10 ml, kod GTIN: 05909991256371",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

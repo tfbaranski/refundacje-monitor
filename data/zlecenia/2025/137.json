@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9190-137-2025-zlc",
+ "pola": {
+  "produkt": "Aquipta, atogepantum, tabletki, nazwa podmiotu odpowiedzialnego: AbbVie Deutschland GmbH & Co. KG",
+  "wskazanie": "migrena oporna na leczenie",
+  "podstawa": "art. 39 ust. 3 ust. ref.",
+  "znak": "PLD.45340.1628.2025.2.AD; 13.08.2025",
+  "dotyczy": "Zbadanie zasadności wydawania zgód narefundację produktu leczniczego"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/137/RPT/Raport%20import%20Aquipta.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "52d7f34f2fd10b98f6b24257bfeabf491cf9301ad539d9c45d83a91cf0902794",
+   "rozmiar": 687341,
+   "tekst": "teksty/aotmit/2025/137/RPT_52d7f34f2f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/137_RPT_52d7f34f_Raport_20import_20Aquipta.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 147/2025 do zlecenia 137/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/137/SRP/20251020%20uchwała%20339%20stanowisko%20147%20Aquipta%20artykuł%2039%20zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "9aa30ea607629737d73f51f936a2ad53ca93a0e786f286cc107f5090b4119d07",
+   "rozmiar": 307244,
+   "tekst": "teksty/aotmit/2025/137/SRP_9aa30ea607.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/137_SRP_9aa30ea6_20251020_20uchwaa_20339_20stanowisko_20147_20Aquipta_20artyku_2039_20zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 155/2025 do zlecenia 137/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/137/REK/Rekomendacja%20Aquipta%20155_2025.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "7d51be42ad747b840dd9994743550eb976212a9c62bf71a602fec4e651e54e03",
+   "rozmiar": 199519,
+   "tekst": "teksty/aotmit/2025/137/REK_7d51be42ad.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/137_REK_7d51be42_Rekomendacja_20Aquipta_20155_2025.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-08-14 13:52:39",
+ "poprawiono": "2025-11-03 12:48:14",
+ "data_wplyniecia": "2025-08-13",
+ "nr": "137/2025",
+ "lp": 137,
+ "rok": 2025,
+ "produkt_lista": "Aquipta, atogepantum, tabletki, nazwa podmiotu odpowiedzialnego: AbbVie Deutschland GmbH & Co. KG",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

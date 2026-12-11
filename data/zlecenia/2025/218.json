@@ -1,0 +1,111 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9369-218-2025-zlc",
+ "pola": {
+  "produkt": "Bupropion Neuraxpharm, Bupropioni hydrochloridum, Tabletki o zmodyfikowanym uwalnianiu, 150 mg, 30 tabl., GTIN: 05909991454562, Bupropion Neuraxpharm, Bupropioni hydrochloridum, Tabletki o zmodyfikowanym uwalnianiu, 300 mg, 30 tabl., GTIN: 05909991450892",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.2411.2025.2.KKL PLR.4500.2412.2025.2.KKL; 19.11.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "13.03.2026r. OTOW.423.4.2.2025 Karolina Hinc Neuraxpharm Polska Sp. z o.o. Uwaga dotyczy opinii eksperta w zakresie stosowania bupropioniu u chorych z towarzyszącymi zaburzeniami lękowymi. Wnioskodawca odwołał się do publikacji wskazujących na możliwość stosowania bupropionu w tej grupie pacjentów. Uwaga nie wpływa na wnioskowanie z analizy. Rozpatrzono Uwaga dotyczy wyników analizy klinicznej W uwadze wskazano, że w badaniach typu head-to-head, pomimo odnotowania niewielkich różnic w niektórych punktach końcowych, wykazano porównywalną skuteczność oraz podobny profil bezpieczeństwa bupropionu w porównaniu z wenlafaksyną oraz trazodonem. Podkreślono również, że wyniki opracowań wtórnych potwierdzają ich wiarygodność. W uwadze podkreślono, że obserwowane różnice w zakresie skuteczności i bezpieczeństwa nie mają znaczenia klinicznego, co zgodnie z obowiązującymi wytycznymi jest wystarczającą przesłanką do przeprowadzenia CMA. Analitycy Agencji przyjęli wyjaśnienia wnioskodawcy, jednak pozostają na stanowisku, że analiza minimalizacji kosztów nie powinna stanowić podstawowej techniki analityczne w AE. Uwaga nie wpływa na wnioskowanie z analizy. Rozpatrzono Uwaga dotyczy metodologii przeglądu systematycznego W uwadze wskazano, że przegląd systematyczny obejmował porównania bupropionu ze wszystkimi refundowanymi lekami przeciwdepresyjnymi. Porównania oparto na wysokiej jakości przeglądach systematycznych i metaanalizach z ostatnich 10 lat, ponieważ wykonywanie odrębnych, autorskich porównań pośrednich nie byłoby metodologicznie zasadne ani efektywne w kontekście HTA. Dla wszystkich leków refundowanych w Polsce wykorzystano metaanalizy, natomiast dla leków z grupy limitowej 187.0, tj. duloksetyny, wenlafaksyny, trazodonu i tianeptyny przeprowadzono dodatkowo szczegółową analizę bezpośrednich badań RCT porównujących je z bupropionem. Analitycy Agencji przyjęli wyjaśnienia wnioskodawcy, jednak pozostają na stanowisku, że wnioskodawca powinien przedstawić wyniki własnego porównania pośredniego, w przypadkach, w których brak jest badań bezpośrednio przedstawiających porównanie ocenianej technologii z komparatorem. Uwaga nie wpływa na wnioskowanie z analizy. Rozpatrzono Uwaga dotyczy jednego z ograniczeń dotyczącego liczebności populacji, w ramach oceny analizy wpływu na budżet. Analitycy Agencji podtrzymują stanowisko przedstawione w AWA. Uwaga nie wpływa na wnioskowanie z analizy. Rozpatrzono Uwaga dotyczy doprecyzowania wnioskowanego wskazania, tj. leczenie dużych epizodów depresji u dorosłych. Uwaga nie wpływa na wnioskowanie z analizy. Rozpatrzono Małgorzata Urban-Kowalczyk Uwaga ogólna dotycząca skuteczności i bezpieczeństwa bupropionu. W uwadze wskazano, że bupropion wyróżnia się korzystnym profilem bezpieczeństwa. Rzadziej wywołuje stłumienie emocji i dysfunkcje seksualne, może również łagodzić te objawy indukowane przez SSRI. Zaznaczono, że lek nie wykazuje istotnego działania sedacyjnego, nie pogarsza funkcji poznawczych i nie sprzyja przyrostowi masy ciała, a długoterminowo obserwuje się obniżenie masy ciała o ok. 1,5-2 kg. Podkreślono, że bupropion jest skuteczny zarówno w monoterapi, jak i w połączeniu z innymi lekami, co jest szczególnie ważne, ponieważ znaczna grupa pacjentów nie odpowiada na pierwszą terapię lub wykazuje cechy lekooporności. Omówiono, że w takich przypadkach rekomenduje się łączenie leków o odmiennych mechanizmach działania. Badania, w tym kluczowe, tj. STAR*D, potwierdziły skuteczność bupropionu po niepowodzeniu terapii citalopramem. Wskazano, że bupropion działa aktywizująco i jest szczególnie pomocny w depresji ze spowolnieniem i anhedonią, a w połączeniu z SSRI może być skuteczny także przy objawach lękowych. Zaznaczono również, że jest jedynym lekiem zarejestrowanym do leczenia depresji sezonowej. Rozpatrzono"
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 218/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/218/AW/218_AW_OTOW.423.4.2.2025_Bupropion%20APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "10466f59b4715a7060a931fd5d8fe62a91d516111235019e2b0bec3c960bccc0",
+   "rozmiar": 20183504,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/218_AW_10466f59_218_AW_OTOW.423.4.2.2025_Bupropion_20APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 218/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/218/AW/218_AW_OTOW.423.4.2.2025_Bupropion%20AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "4b78f336350575a2b2ba9c7f27878069df43bb094b7eaf67e04c50e40baf0601",
+   "rozmiar": 18106317,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/218_AW_4b78f336_218_AW_OTOW.423.4.2.2025_Bupropion_20AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 218/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/218/AW/218_AW_OTOW.423.4.2.2025_Bupropion%20AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "8f80dd3d0fa73cdb38ebb672ff55633e973727483ef960f53962849b6be63c36",
+   "rozmiar": 9929363,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/218_AW_8f80dd3d_218_AW_OTOW.423.4.2.2025_Bupropion_20AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 218/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/218/AW/218_AW_OTOW.423.4.2.2025_Bupropion%20BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "7d70a0d1f5b06e54b5bcbfb5cfd17215c07b397887a00a0560b840009fe22470",
+   "rozmiar": 10095031,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/218_AW_7d70a0d1_218_AW_OTOW.423.4.2.2025_Bupropion_20BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Aneks do zlecenia 218/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/218/AW/218_AW_OTOW.423.4.2.2025_Bupropion%20Aneks.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "871a0ef67ce77792d31dcaedf51602ae37f492272bdbf3c533b31ca6b97274dc",
+   "rozmiar": 17055585,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/218_AW_871a0ef6_218_AW_OTOW.423.4.2.2025_Bupropion_20Aneks.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 218/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/218/AWA/AWA%20Bupropion%20Neuraxpharm_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "c925d79a6bfb3b29c9c6664cf5e748d250e4a4e760e12744d4a1d469e823a9c9",
+   "rozmiar": 1036967,
+   "tekst": "teksty/aotmit/2025/218/AWA_c925d79a6b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/218_AWA_c925d79a_AWA_20Bupropion_20Neuraxpharm_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 218/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/218/UW/218%20formularz%20do%20uwag%20OTOW.423.4.2.2025_Bupropion.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "8f7fff8c33d99f95f9de023f69027b01e302bb4a5d9f74bb04284341aa2a3356",
+   "rozmiar": 44513,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/218_UW_8f7fff8c_218_20formularz_20do_20uwag_20OTOW.423.4.2.2025_Bupropion.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 31/2026 do zlecenia: 218/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/218/SRP/260316.063.31%20Bupropion%20Neuraxpharm%20artykuł%2035%20zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "b3ba575d947402741506a526b20367351eb7b02348e138eb9a5e8b6060bb83b4",
+   "rozmiar": 278268,
+   "tekst": "teksty/aotmit/2025/218/SRP_b3ba575d94.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/218_SRP_b3ba575d_260316.063.31_20Bupropion_20Neuraxpharm_20artyku_2035_20zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 35/2026 do zlecenia MZ 218/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/218/REK/2026%2003%2017%20Rekomendacja%2035_2026%20Bupropion%20Neuraxpharm%20Biuletyn_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "2996b3965f910fd6d68f78d34de69339addd57cd741422ae0626cf262d14edb2",
+   "rozmiar": 415233,
+   "tekst": "teksty/aotmit/2025/218/REK_2996b3965f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/218_REK_2996b396_2026_2003_2017_20Rekomendacja_2035_2026_20Bupropion_20Neuraxpharm_20Biuletyn_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Karolina Hinc Neuraxpharm Polska Sp. z o.o.",
+  "Małgorzata Urban-Kowalczyk"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Bupropion Neuraxpharm (bupropionu chlorowodorek) we wskazaniu określonym stanem klinicznym, tj. leczenie dużych epizodów depresji",
+ "awa_nr": "OTOW.423.4.2.2025",
+ "utworzono": "2025-11-21 11:26:29",
+ "poprawiono": "2026-03-20 09:54:53",
+ "data_wplyniecia": "2025-11-19",
+ "nr": "218/2025",
+ "lp": 218,
+ "rok": 2025,
+ "produkt_lista": "Bupropion Neuraxpharm, Bupropioni hydrochloridum, Tabletki o zmodyfikowanym uwalnianiu, 150 mg, 30 tabl., GTIN: 05909991454562, Bupropion Neuraxpharm, Bupropioni hydrochloridum, Tabletki o zmodyfikowanym uwalnianiu, 300 mg, 30 tabl., GTIN: 05909991450892",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

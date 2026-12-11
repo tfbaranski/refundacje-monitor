@@ -1,0 +1,102 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/8941-42-2025-zlc",
+ "pola": {
+  "produkt": "Piasky, Crovalimab, Roztwór do wstrzykiwań / do infuzji, 340 mg, 2 ml, GTIN: 07613326085861",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.4049.2024.13.RBO; 20.03.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "20.06.2025r. BIP – 42/2025, analiza nr OT.423.1.23.2025 Krzysztof Adamcewicz Roche Polska sp. z o.o. Uwaga 1 Dotyczy obliczeń własnych Agencji, w których udziały pacjentów stosujących EKU i RAW oparto o dane NFZ; w obliczeniach własnych wykorzystano dane za 2024 rok. Uwaga częściowo zasadna. Po otrzymaniu uwagi wnioskodawcy analitycy pozyskali dane za pierwszy kwartał 2025 roku. Wskazują one na blisko 20% udział ekulizumabu. Analitycy Agencji zgadzają się, że można oczekiwać spadku udziału ekulizumabu w przyszłości. Należy jednak zaznaczyć, że przedstawiony scenariusz był jednym z wariantów obliczeń własnych, w drugim udziały przyjęto zgodnie z propozycją wnioskodawcy. Uwaga 2 Dotyczy finansowania leku Piasky w innych krajach. Wnioskodawca uzupełnił informacje z wniosku refundacyjnego, zgodnie z którą aktualnie lek jest refundowany, nie w 2 a 4 krajach UE i EFTA. Uwagi nie wpływają na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 42/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/042/AW/Piasky%20APD%20czarne_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "028e44408108270c382be198441b93729e1c213bf65e213ed42d1b09591217cc",
+   "rozmiar": 1499406,
+   "tekst": "teksty/aotmit/2025/042/AW_028e444081.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/042_AW_028e4440_Piasky_20APD_20czarne_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 42/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/042/AW/Piasky%20AKL%20czarne_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "2a4e5e4940dd79a63e392a80b11e6eb497e599bd6cb68ade505ef2372a3bd3b0",
+   "rozmiar": 3013818,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/042_AW_2a4e5e49_Piasky_20AKL_20czarne_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 42/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/042/AW/Piasky%20AE%20czarne_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "c681e6d824224343ecd7cb2c647f9abe0a76a6fc69e79c5310b47f83bfc6c29e",
+   "rozmiar": 983897,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/042_AW_c681e6d8_Piasky_20AE_20czarne_REOPTR.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 42/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/042/AW/Piasky%20AWB%20czarne_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "373b77aa709526cbec26504651578a103125ae94172fd7313f5df2921a60d5cd",
+   "rozmiar": 817486,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/042_AW_373b77aa_Piasky_20AWB_20czarne_REOPTR.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 42/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/042/AWA/2025%2006%2011%20OT%20AWA%20Piasky%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "90899d731ebf57fb74d4625fa779942b71074374c036c17bf08e9a97967f4638",
+   "rozmiar": 7148386,
+   "tekst": "teksty/aotmit/2025/042/AWA_90899d731e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/042_AWA_90899d73_2025_2006_2011_20OT_20AWA_20Piasky_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 42/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/042/UW/42_UW_FORM_Piasky.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "356955749d4b3fa679876097cf31f9cc06ebaf78b32d82d1788f8d9584f6afd0",
+   "rozmiar": 47131,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/042_UW_35695574_42_UW_FORM_Piasky.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 77/2025 do zlecenia 42/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/042/SRP/U_186_20251623_s_77_Piasky_w_ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "b158c1ce9734ff7be0edcc6b425448c70fe1750aa4ac6082efd8f634e7602799",
+   "rozmiar": 398294,
+   "tekst": "teksty/aotmit/2025/042/SRP_b158c1ce97.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/042_SRP_b158c1ce_U_186_20251623_s_77_Piasky_w_ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 84/2025 do zlecenia MZ nr 42/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/042/REK/2025%2006%2026%20BP%20Rekomendacja%20nr%2084%202025%20Piasky%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "7c122f41bd40924e68cb7d446da366baef5d44851df27485090d8045dc063850",
+   "rozmiar": 348844,
+   "tekst": "teksty/aotmit/2025/042/REK_7c122f41bd.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/042_REK_7c122f41_2025_2006_2026_20BP_20Rekomendacja_20nr_2084_202025_20Piasky_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Krzysztof Adamcewicz Roche Polska sp. z o.o."
+ ],
+ "awa_tytul": "Piasky (krowalimab) w ramach programu lekowego B.96 „Leczenie chorych z nocną napadową hemoglobinurią (PNH) (ICD-10 D59.5)”",
+ "awa_nr": "BIP – 42/2025, analiza nr OT.423.1.23.2025",
+ "utworzono": "2025-03-28 10:45:02",
+ "poprawiono": "2025-07-03 12:11:42",
+ "data_wplyniecia": "2025-03-20",
+ "nr": "42/2025",
+ "lp": 42,
+ "rok": 2025,
+ "produkt_lista": "Piasky, Crovalimab, Roztwór do wstrzykiwań / do infuzji, 340 mg, 2 ml, GTIN: 07613326085861",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

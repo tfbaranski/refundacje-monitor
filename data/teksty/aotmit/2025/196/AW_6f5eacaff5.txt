@@ -1,0 +1,296 @@
+Analiza problemu decyzyjnego. Leczenie przewlekłej białaczki limfocytowej lub chłoniaka z małych limfocytów B z wykorzystaniem zanubrutynibu (Brukinsa®). 
+ 
+ANALIZA PROBLEMU DECYZYJNEGO 
+Leczenie przewlekłej białaczki 
+limfocytowej lub chłoniaka z małych 
+limfocytów B  
+z wykorzystaniem zanubrutynibu 
+(Brukinsa®) 
+WERSJA 2.0,  
+GRUDZIEŃ 2025 
+  
+  
+  
+Analiza problemu decyzyjnego. Leczenie przewlekłej białaczki limfocytowej lub chłoniaka z małych limfocytów B z wykorzystaniem zanubrutynibu (Brukinsa®). 
+ HTA Consulting 2025 (www.hta.pl) Strona 2 
+HTA Consulting  
+ul. Starowiślna 17/3, 31-038 Kraków 
+tel.: +48 (0) 12 421-88-32 
+www.hta.pl 
+ 
+Projekt zakończono:  14 sierpnia 2025 r. 
+Dnia 03.12.2025 r. analizę zaktualizowano zgodnie z uwagami zawartymi w piśmie z dnia 26 listopada 
+2025 r. znak OTOW.423.2.3.2025.9.AM dotyczącym spełnienia minimalnych wymagań stawianym 
+analizom HTA dołączanych do wniosków refundacyjnych.  
+ 
+Kierownik projektu:   
+Autorzy: 
+   koordynowanie i nadzorowanie prac, analiza wytycznych 
+praktyki klinicznej, analiza rzeczywistej praktyki klinicznej, 
+uzasadnienie wyboru komparatorów, definiowanie problemu 
+decyzyjnego, zakres analiz HTA 
+   uzasadnienie celu analizy, opis problemu zdrowotnego, 
+charakterystyka interwencji i komparatorów, status 
+rejestracyjny i refundacyjny, aktualna praktyka kliniczna, 
+analiza wytycznych praktyki klinicznej, rekomendacje 
+finansowe 
+ 
+ 
+ 
+ 
+ 
+ 
+Zgodnie z procedurami firmy HTA Consulting analizę poddano wewnętrznej kontroli jakości 
+w następujących obszarach: 
+ 
+Kontrola merytoryczna i językowa:    
+ 
+Powielanie tego dokumentu w całości, w częściach, jak również wykorzystywanie całości tekstu lub 
+jego fragmentów wymaga zgody właściciela praw majątkowych oraz podania źródła. 
+ 
+Analiza została sfinansowana i przeprowadzona na zlecenie: 
+ 
+BeOne Medicines I GmbH 
+Aeschengraben 27 
+CH-4051 Basel 
+ 
+Zamawiającego reprezentował: 
+  
+Analiza problemu decyzyjnego. Leczenie przewlekłej białaczki limfocytowej lub chłoniaka z małych limfocytów B z wykorzystaniem zanubrutynibu (Brukinsa®). 
+ HTA Consulting 2025 (www.hta.pl) Strona 3 
+Spis treści 
+Indeks skrótów ......................................................................................................................................................... 4 
+1. Wstęp ................................................................................................................................................................. 7 
+1.1. Cel analizy problemu decyzyjnego ............................................................................................................... 7 
+1.2. Uzasadnienie celu analizy ............................................................................................................................ 8 
+2. Problem zdrowotny .......................................................................................................................................... 10 
+2.1. Definicja i klasyfikacja ................................................................................................................................ 10 
+2.2. Epidemiologia ............................................................................................................................................. 12 
+2.2.1. Dane światowe .................................................................................................................................. 12 
+2.2.2. Dane polskie ...................................................................................................................................... 14 
+2.2.3. Liczebność populacji docelowej ......................................................................................................... 15 
+2.3. Etiopatogeneza .......................................................................................................................................... 16 
+2.4. Obraz kliniczny i rozpoznanie ..................................................................................................................... 17 
+2.5. Rokowanie.................................................................................................................................................. 21 
+2.6. Leczenie ..................................................................................................................................................... 30 
+2.6.1. Postępowanie terapeutyczne ............................................................................................................. 30 
+2.6.2. Ocena skuteczności i bezpieczeństwa terapii .................................................................................... 34 
+2.7. Obciążenie społeczno-ekonomiczne .......................................................................................................... 36 
+3. Wytyczne praktyki klinicznej ............................................................................................................................. 42 
+4. Finansowanie poszczególnych opcji terapeutycznych ..................................................................................... 50 
+4.1. Status refundacyjny w Polsce..................................................................................................................... 50 
+4.2. Rekomendacje finansowe .......................................................................................................................... 54 
+5. Aktualna praktyka kliniczna .............................................................................................................................. 58 
+5.1. Stanowiska ekspertów klinicznych ............................................................................................................. 58 
+5.2. Realizacja programów lekowych w CLL ..................................................................................................... 59 
+5.2.1. Sprawozdania prezesa NFZ .............................................................................................................. 59 
+5.2.2. Dane NFZ z portalu e-zdrowie ........................................................................................................... 65 
+5.3. Podsumowanie ........................................................................................................................................... 67 
+6. Definiowanie problemu decyzyjnego ................................................................................................................ 68 
+7. Charakterystyka interwencji i komparatorów .................................................................................................... 71 
+7.1. Oceniana interwencja - Zanubrutynib (Brukinsa®) ..................................................................................... 71 
+7.2. Komparatory ............................................................................................................................................... 73 
+Bibliografia ............................................................................................................................................................. 74 
+Spis tabel, wykresów i rysunków ........................................................................................................................... 79 
+Aneks A. Dodatkowe materiały .......................................................................................................................... 81 
+A.1. Szczegółowy status rejestracyjny i refundacyjny ........................................................................................ 81 
+A.2. Skala CIRS ................................................................................................................................................. 84 
+ 
+Analiza problemu decyzyjnego. Leczenie przewlekłej białaczki limfocytowej lub chłoniaka z małych limfocytów B z wykorzystaniem zanubrutynibu (Brukinsa®). 
+ HTA Consulting 2025 (www.hta.pl) Strona 4 
+Indeks skrótów 
+allo-HSCT Allogeniczne przeszczepienie krwiotwórczych komórek macierzystych (Allogenic Hematopoietic Stem Cell Transplantation) 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+BCL-2 Białko antyapoptotyczne BCL-2 (B-cell Lymphoma 2) 
+BCR Receptor limfocytów B (B-cell Receptor) 
+bd Brak danych 
+BTK Kinaza tyrozynowa Brutona  (Bruton tyrosine kinase) 
+BTKi Inhibitor kinazy tyrozynowej Brutona 
+CADTH Kanadyjska Agencja HTA (Canadian Agency for Drugs and Technologies in Health) 
+ChPL Charakterystyka produktu leczniczego 
+CIRS Skala oceny chorób współistniejących (Cumulative Illness Rasting Scale) 
+CLL Przewlekła białaczka limfocytowa (Chronic Lymphocytic Leukemia) 
+CR Odpowiedź całkowita (Complete Response) 
+CrCl Klirens kreatyniny 
+Del17p Delecja fragmentu krótkiego ramienia chromosomu 17 
+ECOG 
+(WHO) 
+Skala sprawności chorego wg ECOG (Eastern Cooperative Oncology Group), nazywana 
+inaczej skalą WHO 
+EMA Europejska Agencja Leków (European Medicines Agency) 
+ESMO Europejskie Towarzystwo Onkologii Klinicznej (European Society for Medical Oncology) 
+FCR Schemat chemioimmunoterapii złożony z fludarabiny, cyklofosfamidu i rytuksymabu 
+FDA Amerykańska Agencja ds. Żywności i Leków (Food and Drug Administration) 
+FIT Pacjenci kwalifikujący się do leczenia schematem FCR 
+HAS Francuska agencja HTA (Haute Autorité de Santé) 
+Analiza problemu decyzyjnego. Leczenie przewlekłej białaczki limfocytowej lub chłoniaka z małych limfocytów B z wykorzystaniem zanubrutynibu (Brukinsa®). 
+ HTA Consulting 2025 (www.hta.pl) Strona 5 
+HDMP Wysokie dawki metyloprednizolonu (High-dose Methylprednisolone) 
+HSCT Przeszczepienie krwiotwórczych komórek macierzystych (Hematopoietic Stem Cell Transplantation) 
+HTA Ocena technologii medycznych (Health Technology Assessment) 
+ICD-10 Międzynarodowa Statystyczna Klasyfikacja Chorób i Problemów Zdrowotnych (International Statistical Classification of Diseases and Related Health Problems) 
+IGVH Geny kodujące zmienne części łańcucha ciężkiego immunoglobulin (Immunoglobulin Variable Heavy Chain) 
+iwCLL Międzynarodowe warsztaty CLL (International Workshop on Chronic Lymphocytic Leukemia) 
+KRN Krajowy Rejestr Nowotworów 
+mIGVH Mutacja genu IGVH 
+MRD Choroba resztkowa (Minimal Residual Disease) 
+mTP53 Mutacja genu TP53 
+NCCN Amerykański panel ekspertów (National Comprehensive Cancer Network) 
+NFZ Narodowy Fundusz Zdrowia 
+NICE Brytyjska agencja HTA (National Institute for Health and Clinical Excellence) 
+ORR Ogólna/obiektywna odpowiedź na leczenie (Overall Response Rate) 
+OS Przeżycie całkowite (Overall Survival) 
+PALG Stowarzyszenie Polskiej Grupy ds. Leczenia Białaczek u Dorosłych 
+PBAC Australijska agencja HTA (Pharmaceutical Benefits Advisory Committee) 
+PFS Przeżycie wolne od progresji (Progression-free Survival) 
+PR Odpowiedź częściowa (Partial Response) 
+PTHiT Grupa Robocza Polskiego Towarzystwa Hematologów i Transfuzjologów 
+PTOK Polskie Towarzystwo Onkologii Klinicznej 
+PrL Program lekowy 
+RCD Schemat terapii rytuksymab + cyklofosfamid + deksametazon 
+RTX Rytuksymab 
+Analiza problemu decyzyjnego. Leczenie przewlekłej białaczki limfocytowej lub chłoniaka z małych limfocytów B z wykorzystaniem zanubrutynibu (Brukinsa®). 
+ HTA Consulting 2025 (www.hta.pl) Strona 6 
+SEER Amerykański program ds. epidemiologii nowotworów (Surveillance, Epidemiology, and End Results) 
+SLL Chłoniak z małych limfocytów B (Small Lymphocytic Lymphoma) 
+SMC Szkocka Agencja HTA (Scottish Medicines Consortium) 
+umIGVH Brak mutacji genu IGVH 
+umTP53 Brak mutacji genu TP53 
+UNFIT Pacjenci niekwalifikujący się do leczenia schematem FCR 
+VEN Wenetoklaks 
+WHO Światowa Organizacja Zdrowia (World Health Organization) 
+ZAN Zanubrutynib 
+ 
+Analiza problemu decyzyjnego. Leczenie przewlekłej białaczki limfocytowej lub chłoniaka z małych limfocytów B z wykorzystaniem zanubrutynibu (Brukinsa®). 
+ HTA Consulting 2025 (www.hta.pl) Strona 7 
+1. Wstęp 
+1.1. Cel analizy problemu decyzyjnego 
+Celem analizy problemu decyzyjnego jest zaplanowanie procesu zmierzającego do przygotowania 
+analiz oceny technologii medycznych, które będą częścią wniosku o finansowanie zanubrutynibu 
+(Brukinsa®) w monoterapii dorosłych uprzednio nieleczonych pacjentów z przewlekłą białaczką 
+limfocytową (CLL), w tym z chłoniakiem z małych limfocytów B (SLL) zgodnie z poniższymi kryteriami: 
+ wiek 18 lat lub powyżej;  
+ stan sprawności wg ECOG (WHO): 0-2; 
+ obecność wskazań do rozpoczęcia leczenia wg International Workshop on Chronic Lymphocytic 
+Leukemia updating (the National Cancer Institute-Working Group (iwCLL); 
+ brak wcześniejszego leczenia CLL lub SLL; 
+ brak przeciwwskazań do stosowania zanubrutynibu, które wynikają z charakterystyki produktu 
+leczniczego (ChPL); 
+ brak nadwrażliwości na którykolwiek lek lub białka mysie lub którąkolwiek substancję pomocniczą 
+leku; 
+ wykluczenie ciąży i okresu karmienia piersią; 
+ zgoda pacjenta na prowadzenie antykoncepcji zgodnie z odpowiednią, aktualną ChPL; 
+ nieobecność aktywnych, ciężkich zakażeń; 
+ nieobecność istotnych schorzeń współistniejących lub stanów klinicznych stanowiących 
+przeciwwskazanie do terapii stwierdzonych przez lekarza prowadzącego w oparciu o odpowiednie, 
+aktualne ChPL; 
+ adekwatna wydolność narządowa określona na podstawie wyników badań laboratoryjnych krwi 
+umożliwiająca w opinii lekarza prowadzącego bezpieczne rozpoczęcie terapii. 
+Tak zdefiniowana populacja będzie w dalszej części analizy określana jako populacja docelowa. 
+Warto jednocześnie zaznaczyć, że zanubrutynib jest już finansowany ze środków publicznych 
+w części wskazanej populacji – w ramach programu lekowego B.79 (Rozdz. 5.2.1, Tabela 20), 
+który umożliwia jego stosowanie u pacjentów należących do tzw. subpopulacji UNFIT. Jednakże, 
+z uwagi na dostępność danych naukowych dotyczących również subpopulacji FIT (obecnie 
+nierefundowanej), niniejszy raport HTA obejmuje całą populację pacjentów z CLL kwalifikującą 
+się do leczenia pierwszej linii. Takie podejście pozwala na przedstawienie pełnego 
+i kompleksowego obrazu zastosowania zanubrutynibu w populacji docelowej. 
+W ramach analizy problemu decyzyjnego uwzględniono następujące aspekty: 
+ opis problemu zdrowotnego, 
+ aktualne standardy postępowania we wskazaniu (practice guidelines) w Polsce i na świecie, 
+Analiza problemu decyzyjnego. Leczenie przewlekłej białaczki limfocytowej lub chłoniaka z małych limfocytów B z wykorzystaniem zanubrutynibu (Brukinsa®). 
+ HTA Consulting 2025 (www.hta.pl) Strona 8 
+ opcje terapeutyczne dostępne w Polsce, 
+ aktualny status rejestracyjny i refundacyjny poszczególnych opcji terapeutycznych w Polsce, 
+ analizę rekomendacji dotyczących finansowania terapii zanubrutynibem wydanych przez agencje 
+HTA w Polsce i na świecie, 
+ wybór opcji terapeutycznych, z którymi należy porównać terapię zanubrutynibem w analizach oceny 
+technologii medycznych wraz z uzasadnieniem. 
+1.2. U zasadnienie celu analizy 
+CLL w tym SLL należą do grona najczęściej występujących białaczek (25–35%) u osób dorosłych rasy 
+kaukaskiej. Polegają one na nadmiernym namnażaniu się oraz gromadzeniu zmienionych nowotworowo 
+limfocytów B we krwi obwodowej, szpiku kostnym i węzłach chłonnych [1, 2]. Zgodnie z obowiązującą 
+klasyfikacją, CLL i SLL stanowią jedną jednostkę chorobową i są klasyfikowane pod wspólnym kodem 
+ICD-10: C91.1. Wynika to z faktu, że komórki nowotworowe w obu postaciach mają identyczny obraz 
+fenotypowy oraz wykazują podobne objawy kliniczne i przebieg choroby. Główna różnica dotyczy 
+lokalizacji dominującego nacieku — w CLL limfocyty B przeważają we krwi obwodowej i szpiku kostnym, 
+natomiast w SLL gromadzą się głównie w węzłach chłonnych [2, 3]. W Polsce CLL (w tym SLL) stanowi 
+istotne wyzwanie epidemiologiczne. W 2019 roku Polska zajmowała 9. miejsce w Europie pod 
+względem liczby nowych zachorowań, co wskazuje na rosnące obciążenie populacji tym nowotworem 
+[4].  
+Do niedawna standardem postępowania u pacjentów z nową rozpoznaną CLL/SLL była 
+chemioimmunoterapia z wykorzystaniem schematu FCR (fludarabina, cyklofosfamid, rytuksymab), 
+stosowana głównie u młodszych chorych (<65 lat) i bez chorób współtowarzyszących. Wyniki 
+najnowszych badań wykazały jednak, że również i ta grupa chorych może odnieść istotne korzyści 
+kliniczne ze stosowania terapii celowanych, w tym inhibitorów kinazy Brutona oraz schematów opartych 
+o antagonistów białka BCL-2 [5–7]. W oparciu o te dane, zarówno wytyczne międzynarodowe (NCCN, 
+ESMO) jak i wytyczne polskie zostały zaktualizowane i obecnie rekomendują stosowanie terapii 
+celowanych, u wszystkich pacjentów z CLL/SLL w pierwszej linii leczenia, wskazując je jako opcje 
+preferowane [8–10]. Pomimo postępu jaki miał miejsce w polskiej opiece nad pacjentami CLL 
+w ostatnich latach tj. stopniowego rozszerzenia wskazań refundacyjnych dla terapii celowanych 
+w programie lekowym B.79. (np. dla wenetoklaksu i ibrutynibu) czy refundacji nowych cząsteczek 
+(np. zanubrutynib, akalabrutynib), dotychczasowe wysiłki zmierzające do poprawy dostępu do terapii 
+chorym na CLL/SLL nadal pozostają niewystarczające i nie odzwierciedlają w pełni aktualnych zaleceń 
+terapeutycznych międzynarodowych i krajowych organizacji czy towarzystw zajmujących się tym 
+zagadnieniem. Przykładowo, niektóre terapie celowane, jak np. zanubrutynib, pozostają dostępne 
+jedynie dla wąskiej grupy pacjentów, co powoduje, że wielu chorych, którzy mogliby odnieść znaczące 
+korzyści kliniczne z tej terapii, jest zmuszonych do stosowania alternatywnych, mniej optymalnych 
+schematów leczenia.   
+Analiza problemu decyzyjnego. Leczenie przewlekłej białaczki limfocytowej lub chłoniaka z małych limfocytów B z wykorzystaniem zanubrutynibu (Brukinsa®). 
+ HTA Consulting 2025 (www.hta.pl) Strona 9 
+Odpowiedzią na te ograniczenia może być rozszerzenie refundacji zanubrutynibu, należącego do grona 
+inhibitorów BTK drugiej generacji, na pełen zakres wskazania rejestracyjnego (a nie jak dotychczas – 
+wyłącznie na subpopulację UNFIT). Zanubrutynib w porównaniu z BTKi pierwszej generacji (np. 
+ibrutynib) cechuje się większą biodostępnością w osoczu oraz selektywnym mechanizmem działania, 
+czego efektem jest korzystniejszy profil bezpieczeństwa oraz większa skuteczność terapeutyczna [11, 
+12]. Potwierdzają to dotychczas opublikowane wyniki badań klinicznych, a także badań z zakresu 
+rzeczywistej praktyki klinicznej czy opracowań wtórnych [13–15]. U pacjentów uprzednio nieleczonych, 
+zanubrutynib wydłuża przeżycie wolne od progresji, jak również zmniejsza ryzyko wystąpienia ciężkich 
+zdarzeń niepożądanych, zdarzeń niepożądanych ≥3 stopnia i specjalnego zainteresowania 
+w porównaniu z chemioimmunoterapią, opartą o bendamustynę i rytuksymab [13]. Korzyści ze 
+stosowania zanubrutynibu obserwowano we wszystkich podgrupach, niezależnie od stanu sprawności 
+ogólnej, wieku czy obecności zaburzeń cytogenetycznych [13]. Co istotne, ostatnio przeprowadzone 
+analizy wskazują także na skuteczność zanubrutynibu u pacjentów, u których wcześniej wystąpiła 
+nietolerancja leczenia ibrutynibem lub akalabrutynibem, co dodatkowo podkreśla jego wartość kliniczną 
+[16].  
+Podsumowując, objęcie zanubrutynibu refundacją w pełnym zakresie wskazania rejestracyjnego 
+w pierwszej linii leczenia CLL/SLL stanowi istotny krok w kierunku poprawy dostępności nowoczesnych 
+i skutecznych terapii dla szerokiej niż dotychczas grupy pacjentów. Takie rozwiązanie umożliwi 
+indywidualizację leczenia, zwiększy elastyczność w planowaniu ścieżki terapeutycznej, 
+a w konsekwencji – przyczyni się do poprawy rokowania i jakości życia chorych z CLL/SLL. 
+Analiza problemu decyzyjnego. Leczenie przewlekłej białaczki limfocytowej lub chłoniaka z małych limfocytów B z wykorzystaniem zanubrutynibu (Brukinsa®). 
+ HTA Consulting 2025 (www.hta.pl) Strona 10 
+2. Problem zdrowotny 
+2.1. Definicja i klasyfikacja 
+Przewlekła białaczka limfocytowa (CLL, chronic lymphocytic leukemia) oraz chłoniak z małych 
+limfocytów B (SLL, small lymphocytic lymphoma), opisywane są pod wspólnym kodem ICD-10: 
+C91.1. CLL, w tym SLL to choroby nowotworowe układu chłonnego, których cechą charakterystyczną 
+jest niekontrolowane namnażanie się limfocytów B, wykazujących powierzchniową ekspresję 
+antygenów CD19, CD20, CD5, CD23, a następnie gromadzenie tychże komórek we krwi obwodowej, 
+szpiku kostnym, narządach limfatycznych i znacznie rzadziej – w narządach pozalimfatycznych [1, 17]. 
+Według najnowszej klasyfikacji nowotworów tkanek krwiotwórczych i limfoidalnych Światowej 
+Organizacji Zdrowia (WHO, World Health Organization), CLL należy do grupy nowotworów dojrzałych 
+z komórek B (Rysunek 1) [18]. Zgodnie z obowiązującymi kryteriami, CLL definiowana jest przez 
+obecność limfocytozy B-komórkowej w liczbie ≥5,0×109/l we krwi obwodowej, utrzymującej się przez co 
+najmniej 3 miesiące i o potwierdzonej klonalności limfocytów w cytometrii przepływowej oraz ich 
+właściwym wyglądzie w rozmazie (Rysunek 2) [2, 18]. Według aktualnego podziału, CLL tworzy 
+z chłoniakiem z małych limfocytów B (SLL, small lymphocytic lymphoma) wspólną jednostkę 
+chorobową, ze względu na taki sam fenotyp zmienionych nowotworowo limfocytów B, zbliżone objawy 
+i przebieg kliniczny. Czynnikiem różnicującym oba schorzenia jest miejsce gromadzenia się 
+limfocytów B – w przypadku CLL jest to krew obwodowa i szpik kostny, natomiast dla SLL – węzły 
+chłonne. Wobec powyższego limfocytoza we krwi obwodowej w SLL wynosi <5,0×109/l [2, 3]. 
+W kontekście wcześniej stosowanych opcji terapeutycznych CLL / SLL dzieli się na: 
+ uprzednio nieleczoną (TN, treatment naive), występującą u chorych z nowo rozpoznaną CLL / SLL 
+lub u których nie stosowano uprzednio żadnego leczenia przeciwbiałaczkowego oraz 
+ oporną/nawrotową (R/R, relapsed/refractory), dotyczącą pacjentów, u których zastosowano już co 
+najmniej jedną linię leczenia przeciwnowotworowego [2]. 
+Analiza problemu decyzyjnego. Leczenie przewlekłej białaczki limfocytowej lub chłoniaka z małych limfocytów B z wykorzystaniem zanubrutynibu (Brukinsa®). 
+ HTA Consulting 2025 (www.hta.pl) Strona 11 
+Rysunek 1.  
+CLL w klasyfikacji nowotworów układu krwiotwórczego i chłonnego wg WHO [18] 
+ 
+ 
+Rysunek 2.  
+Kryteria diagnostyczne CLL/ SLL [2, 18] 
+  
+ 
+

@@ -1,0 +1,32 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/8998-63-2025-zlc",
+ "pola": {
+  "produkt": "Zasadność wprowadzenia zmian w ramach programu lekowego. B.113. LECZENIE PACJENTÓW Z CHOROBAMI NEREK (ICD-10 N.18)",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4504.898.2024.PT; 11.03.2025",
+  "dotyczy": "Przygotowania materiałów analitycznych"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/063/RPT/OT.422.0.34.2025%20zmiany%20PL%20B.113%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "9672ae7bfde3951f1f4516165aa03643b2dab89aa1a4b6c33f020105dbf65f57",
+   "rozmiar": 696388,
+   "tekst": "teksty/aotmit/2025/063/RPT_9672ae7bfd.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/063_RPT_9672ae7b_OT.422.0.34.2025_20zmiany_20PL_20B.113_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-05-07 11:27:49",
+ "poprawiono": "2025-05-22 13:41:17",
+ "data_wplyniecia": "2025-03-11",
+ "nr": "63/2025",
+ "lp": 63,
+ "rok": 2025,
+ "produkt_lista": "Zasadność wprowadzenia zmian w ramach programu lekowego. B.113. LECZENIE PACJENTÓW Z CHOROBAMI NEREK (ICD-10 N.18)",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

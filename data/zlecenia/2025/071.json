@@ -1,0 +1,111 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9014-71-2025-zlc",
+ "pola": {
+  "produkt": "Tecartus, Brexucabtagene autoleucel, dyspersja do infuzji, 0,4 x 10^8 – 2 x 10^8 komórek, 1 worek po 68 ml, kod GTIN: 05909991460662",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.756.2025.3.PRU; 06.05.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "17.07.2025r. OT.423.1.32.2025 Piotr Miazga – Gilead Sciences Poland Sp. z o.o. Uwaga nr 1 Dotyczy bazy dowodowej i efektów terapeutycznych produktu leczniczego Tecartus w źle rokującej populacji pacjentów z MCL po niepowodzeniu inhibitora BTK. Uwaga nie wpływa na wnioskowanie. Uwaga nr 2 Dotyczy rekomendacji finansowej francuskiej agencji HTA (HAS). W uwadze podkreślono, że w przywołanym dokumencie Komitet uznał korzyść kliniczną ze stosowania preparatu TECARTUS (breksukabtagenu autoleucel) w zarejestrowanym wskazaniu za znaczącą. Należy jednak zauważyć, że w tym samym dokumencie stwierdzono również, iż na podstawie dostępnych danych TECARTUS zapewnia jedynie niewielką dodatkową wartość kliniczną w porównaniu z aktualnie stosowanymi terapiami w tej populacji chorych. Uwaga nie wpływa na wnioskowanie. Uwaga nr 3 Dotyczy braku wykonania analizy progowej, zgodnie z zapisami art. 13 ustawy o refundacji, w ramach której wnioskodawca powinien wyłonić technologię opcjonalną o najkorzystniejszym współczynniku uzyskiwanych efektów zdrowotnych do kosztów ich uzyskania. W uwadze podkreślono, że skuteczność terapii SoC nie zależy od przypisanych udziałów dla schematów terapeutycznych, a dane dotyczące efektywności pochodzą z metaanalizy danych literaturowych lub z badania SCHOLAR-2. Wskazano również który schemat terapii jest schematem o najkorzystniejszym współczynniku uzyskiwanych efektów zdrowotnych do kosztów ich uzyskania. Agencja akceptuje wyjaśnienie Wnioskodawcy zaznaczając jednocześnie, że informacje te powinny zostać przedstawione i opisane w sposób szczegółowy w dostarczonej analizie Uwaga nie wpływa na wnioskowanie."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 71/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/071/AW/71_AW_Tecartus_OT.423.1.32.2025_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "752275da7f170c70d1e2f96607312c27d0e064cb0a0053ebc99b81fda517baf6",
+   "rozmiar": 4457668,
+   "tekst": "teksty/aotmit/2025/071/AW_752275da7f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/071_AW_752275da_71_AW_Tecartus_OT.423.1.32.2025_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 71/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/071/AW/71_AW_Tecartus_OT.423.1.32.2025_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "5283dc722a7f4937b796624926287d531a7cc0887be1dfbfdc99cfbcf6294e06",
+   "rozmiar": 9700698,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/071_AW_5283dc72_71_AW_Tecartus_OT.423.1.32.2025_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 71/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/071/AW/71_AW_Tecartus_OT.423.1.32.2025_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "e4f3eb80aea578db74dc9173dad607289f3e15c840733243a825e65976736c32",
+   "rozmiar": 9103129,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/071_AW_e4f3eb80_71_AW_Tecartus_OT.423.1.32.2025_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 71/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/071/AW/71_AW_Tecartus_OT.423.1.32.2025_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "cba3058a3c5357dd5120a62e8727690dca1db6c2f41a0b257bab6f10192d51e6",
+   "rozmiar": 4188269,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/071_AW_cba3058a_71_AW_Tecartus_OT.423.1.32.2025_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 71/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/071/AW/71_AW_Tecartus_OT.423.1.32.2025_odp_wym_min.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "281a685798dcea0047c64281bce259dd246b08cb0d12e5e828f773bf4ea1cd37",
+   "rozmiar": 478793,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/071_AW_281a6857_71_AW_Tecartus_OT.423.1.32.2025_odp_wym_min.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 71/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/071/AWA/71_OT.423.1.32.2025_Tecartus_AWA_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "11fcdea86ee565dea3b07b32d94bdabc7d18cbe732e094b991d6f5071e4e12ce",
+   "rozmiar": 1249472,
+   "tekst": "teksty/aotmit/2025/071/AWA_11fcdea86e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/071_AWA_11fcdea8_71_OT.423.1.32.2025_Tecartus_AWA_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 71/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/071/UW/71_UW_OT.423.1.32.2025_Tecartus.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "b40081f6e13998b49ed4211595c3dff6fec69d8293ac7b758112c35ff4cb1da1",
+   "rozmiar": 41670,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/071_UW_b40081f6_71_UW_OT.423.1.32.2025_Tecartus.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 94/2025 do zlecenia 71/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/071/SRP/U_223_20250723_s_94_Tecartus_w_ref_zacz_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "bc4b520f9842a23ff09fd6e543f7cc91672c249f40f005b109f33ebc3485caa4",
+   "rozmiar": 414835,
+   "tekst": "teksty/aotmit/2025/071/SRP_bc4b520f98.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/071_SRP_bc4b520f_U_223_20250723_s_94_Tecartus_w_ref_zacz_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 101/2025 do zlecenia 71/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/071/REK/BP%20RP%20nr%20101_2025%20Tecartus%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "4ee8631a8207e0bd5817d77c6157fbf68d29d96e786ce978ece2fd117ecc00b6",
+   "rozmiar": 446011,
+   "tekst": "teksty/aotmit/2025/071/REK_4ee8631a82.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/071_REK_4ee8631a_BP_20RP_20nr_20101_2025_20Tecartus_20BIP_20REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Piotr Miazga – Gilead Sciences Poland Sp. z o.o."
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Tecartus (breksukabtagen autoleucel) w ramach programu lekowego B.12.FM. Leczenie chorych na chłoniaki B-komórkowe (ICD-10: C82, C83, C85)",
+ "awa_nr": "OT.423.1.32.2025",
+ "utworzono": "2025-05-09 09:42:26",
+ "poprawiono": "2025-08-22 15:03:36",
+ "data_wplyniecia": "2025-05-06",
+ "nr": "71/2025",
+ "lp": 71,
+ "rok": 2025,
+ "produkt_lista": "Tecartus, Brexucabtagene autoleucel, dyspersja do infuzji, 0,4 x 10^8 – 2 x 10^8 komórek, 1 worek po 68 ml, kod GTIN: 05909991460662",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

@@ -1,0 +1,112 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9210-147-2025-zlc",
+ "pola": {
+  "produkt": "Rystiggo, Rozanolixizumabum, Roztwór do wstrzykiwań, 140 mg/ml, 1 fiol. 3 ml, GTIN: 05413787222780, Rystiggo, Rozanolixizumabum, Roztwór do wstrzykiwań, 140 mg/ml, 2 ml, GTIN: 05413787222551",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.1192.2025.12.JWI PLR.4500.1193.2025.12.JWI; 08.08.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "06.11.2025r. DRe.423.1.5.2025 Monika Andrzejczak Uwaga ogólna W uwadze podkreślono indywidualny sposób podejścia do leczenia pacjentów z miastenią. Rozanoliksyzumab został wskazany jako nowoczesna i obiecująca terapia poszerzająca wachlarz dostępnych terapii. Wskazano na potrzebę uznania zróżnicowanych potrzeb terapeutycznych chorych na miastenię w systemie ochrony zdrowia – podobnie jak ma to miejsce w innych dziedzinach medycyny, takich jak reumatologia czy onkologia. Rozszerzenie dostępnych opcji terapeutycznych dla pacjentów z miastenią zwiększa szansę na skuteczne leczenie, poprawę jakości życia i realne uczestnictwo w życiu społecznym i zawodnym. Uwaga nie wpływa na wnioskowanie z AWA. Jolanta Siporska Uwaga dot. rozdz. 6.3.1. str. 52 W uwadze przytoczono ograniczenie do analizy wpływu na budżet wskazane przez analityków Agencji, w którym zaznaczono, że duża liczba sprawozdanych pacjentów stosujących RTX, sugeruje, zastosowanie nie tylko u pacjentów z MuSK+, ale również u pacjentów z AChR+. W uwadze wskazano, iż duża liczba sprawozdanych pacjentów leczonych rytuksymabem w 2025 r. może wynikać z szerszych kryteriów włączenia w programie lekowym dla tego leku. Powołując się na opinię prof. Kostery-Pruszczyk podkreślono, iż rytuksymab ma najniższą skuteczność wśród wymienionych leków. Ponadto, nie został wymieniony przez ekspertów klinicznych ankietowanych przez wnioskodawcę jako terapia stosowana w scenariuszu istniejącym w populacji chorych z AChR+. Uwaga nie wpływa na wnioskowanie z AWA Uwaga dot. rozdz. 4.1.1.2., str. 26 Uwaga dotyczy komentarza analityków Agencji, w którym zaznaczono, że RCT MycarginG obejmowało jeden 6-tygodniowy cykl terapii rozanoliksizumabem. Przy czym w przypadku terapii rozanoliksyzumabem, zgodnie z proponowanymi w PL kryteriami wyłączenia, brak skuteczności terapii definiowany jest jako brak co najmniej 2-punktowej redukcji całkowitego wyniku w skali MG-ADL ocenianej w tygodniu po zakończeniu pełnego drugiego i każdego kolejnego cyklu leczenia w porównaniu do wartości z punktu początkowego. Wyjaśniono, iż propozycja kryteriów wyłączenia z programu wynika z faktu, iż chorzy, którzy początkowo nie uzyskali odpowiedzi na leczenie mogą odnieść korzyści z dodatkowych cykli leczenia rozanoliksyzumabem (na podstawie wyników analizy OLE - spośród 33 (26,0%) chorych nieodpowiadających na leczenie w skali MG-ADL w cyklu 1, 63,6% (21/33) odpowiedziało na leczenie w cyklu 2). Analitycy uznają przekazane wyjaśnienia za uzasadnione, jednak zwracają uwagę na brak wyników badań porównawczych (RCT) w tym zakresie. Robert Prosiński W uwadze podkreślono negatywny wpływ miastenii na życie pacjenta oraz indywidualny sposób podejścia do leczenia. Wskazano, że miastenia ma znaczny wpływ na jakość życia i codzienne funkcjonowanie pacjentów i ich opiekunów, a jej niewłaściwe leczenie stanowi obciążenie dla systemu opieki zdrowotnej. Dostępny program lekowy B.157 udostępnia innowacyjne leczenie chorym z bardzo dużym nasileniem choroby, tj. po ściśle zdefiniowanym przeleczeniu i ciężkim zaostrzeniu przełomie miastenicznym w historii choroby. Wskazano, że niezwykle istotne dla tej wyjątkowo obciążonej grupy pacjentów jest fakt, aby były dostępne wszystkie zarejestrowane leki, w tym rozanoliksyzumab, który zapewnia możliwość samodzielnego podania przez pacjentów lub opiekunów w warunkach domowych."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 147/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/147/AW/147_AW_DRe.423.1.5.2025_Rystiggo_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "03b064f1751819af936289b51ed4d9635692f5f5b7eb5e12a2bb039502408e8f",
+   "rozmiar": 19484487,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/147_AW_03b064f1_147_AW_DRe.423.1.5.2025_Rystiggo_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 147/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/147/AW/147_AW_DRe.423.1.5.2025_Rystiggo_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "81017804cdb491ae872f628c251d272791beeff41fdd116fb8b55119edaf75c0",
+   "rozmiar": 17295728,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/147_AW_81017804_147_AW_DRe.423.1.5.2025_Rystiggo_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 147/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/147/AW/147_AW_DRe.423.1.5.2025_Rystiggo_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "a43a0b8839bc3fac332e94c13846735bad0df3a16ce944a1805d8039635758f9",
+   "rozmiar": 12323474,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/147_AW_a43a0b88_147_AW_DRe.423.1.5.2025_Rystiggo_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 147/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/147/AW/147_AW_DRe.423.1.5.2025_Rystiggo_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "77cb82600a733d5dce5409296d8feb378479fddf90a8806c39e0bf49b899314d",
+   "rozmiar": 8836317,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/147_AW_77cb8260_147_AW_DRe.423.1.5.2025_Rystiggo_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Aneks do zlecenia 147/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/147/AW/147_AW_DRe.423.1.5.2025_Rystiggo_Aneks.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "2e208098cb82ad774b88f2db3ceff95bc4281dea28ca484396e73ed55941e408",
+   "rozmiar": 10873246,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/147_AW_2e208098_147_AW_DRe.423.1.5.2025_Rystiggo_Aneks.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 147/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/147/AWA/DRe.423.1.5.2025_Rystiggo_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "edf4cd30853ced7cdd725db63b375ad7d6b5dd704097b24d59d06dfed11aef38",
+   "rozmiar": 1175993,
+   "tekst": "teksty/aotmit/2025/147/AWA_edf4cd3085.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/147_AWA_edf4cd30_DRe.423.1.5.2025_Rystiggo_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 147/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/147/UW/147%20uwagi%20do%20analizy%20DRe.423.1.5.2025_Rystiggo.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "fcc7433f951ef867a9a5e9875ffffe264f43562c1deea7f8a6472a294f2380d1",
+   "rozmiar": 36858,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/147_UW_fcc7433f_147_20uwagi_20do_20analizy_20DRe.423.1.5.2025_Rystiggo.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 164/2025 do zlecenia: 147/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/147/SRP/20251112%20uchwała%20363%20stanowisko%20164%20Rystiggo%20artykuł%2035_zacz_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "1802f52aa3852774b7df414b92d7cc33ac7aaa101dffc9d49e8235771c5afc9f",
+   "rozmiar": 420891,
+   "tekst": "teksty/aotmit/2025/147/SRP_1802f52aa3.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/147_SRP_1802f52a_20251112_20uchwaa_20363_20stanowisko_20164_20Rystiggo_20artyku_2035_zacz_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 173/2025 do zlecenia 147/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/147/REK/2025%2011%2017%20Rekomendacja%20173_2025%20Rystiggo%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "8e4d68ec06ca468219ff428329e878f5fb575d9182517a5563113f3f25f05a39",
+   "rozmiar": 436592,
+   "tekst": "teksty/aotmit/2025/147/REK_8e4d68ec06.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/147_REK_8e4d68ec_2025_2011_2017_20Rekomendacja_20173_2025_20Rystiggo_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Monika Andrzejczak",
+  "Jolanta Siporska",
+  "Robert Prosiński"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Rystiggo (rozanoliksyzumab) w ramach programu lekowego B.157. „Leczenie chorych z uogólnioną postacią miastenii (ICD-10: G.70.0)”.",
+ "awa_nr": "DRe.423.1.5.2025",
+ "utworzono": "2025-08-19 17:32:53",
+ "poprawiono": "2025-11-21 09:47:26",
+ "data_wplyniecia": "2025-08-08",
+ "nr": "147/2025",
+ "lp": 147,
+ "rok": 2025,
+ "produkt_lista": "Rystiggo, Rozanolixizumabum, Roztwór do wstrzykiwań, 140 mg/ml, 1 fiol. 3 ml, GTIN: 05413787222780, Rystiggo, Rozanolixizumabum, Roztwór do wstrzykiwań, 140 mg/ml, 2 ml, GTIN: 05413787222551",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

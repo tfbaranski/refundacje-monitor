@@ -1,0 +1,135 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/8919-31-2025-zlc",
+ "pola": {
+  "produkt": "Imfinzi, durvalumabum, koncentrat do sporządzania roztworu do infuzji, 50 mg/ml, 1 fiol.a 10 ml, GTIN: 05000456031493, Imfinzi, durvalumabum, koncentrat do sporządzania roztworu do infuzji, 50 mg/ml, 1 fiol.a 2,4 ml, GTIN: 05000456031486, Lynparza, olaparibum, tabl. powl., 100 mg, 56, tabl., kod GTIN: 05000456031325, Lynparza, olaparibum, tabl. powl., 150 mg, 56, tabl., kod GTIN: 05000456031318",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.3971.2024.16.MKO; PLR.4500.3972.2024.17.MKO; PLR.4500.3974.2024.18.MKO; PLR.4500.3973.2024.16.MKO; 05.03.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "06.06.2025r. BIP – 31/2025, analiza OT.423.1.17.2025 Włodzimierz Sawicki Uwaga stanowi ogólny opis problematyki immunoterapii w leczeniu raka endometrium z punktu widzenia klinicysty i wyniki badania DUO-E. Uwaga nie wpływa na wnioskowanie z AWA. Dagmara Klasa-Mazurkiewicz Uwaga stanowi wskazanie na niezaspokojoną potrzebę w leczeniu pacjentek z rakiem endometrium i wyniki badania DUO-E. Uwaga nie wpływa na wnioskowanie z AWA. Joanna Konarzewska-Król Uwaga stanowi wskazanie na niezaspokojoną potrzebę w leczeniu pacjentek z rakiem endometrium i wyniki badania DUO-E. Uwaga nie wpływa na wnioskowanie z AWA. Beata Maćkowiak-Maciejczyk Uwaga stanowi wskazanie na niezaspokojoną potrzebę w leczeniu pacjentek z rakiem endometrium i wyniki badania DUO-E. Zwrócono uwagę na nierówny dostęp pacjentów do terapii. Uwaga nie wpływa na wnioskowanie z AWA. Krzysztof Kornas (AstraZeneca AB) Uwaga 1 Uwaga dotycząca uzasadnienia dla przyjęcia wyników dla łącznej populacji pacjentek (dMMR i pMMR) Agencja podtrzymuje stanowisko, że prezentacja wyników w AE odnosząca się do łącznej populacji utrudnia formułowanie wniosków dotyczących efektywności kosztowej w wybranej populacji, takie podejście nadal stanowi ograniczenie analizy, w szczególności z perspektywy decydenta. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga 2 Uwaga przedstawiająca uzasadnienie od odstąpienia przeprowadzenia pełnej analizy inkrementalnej. Agencja podtrzymuje swoje stanowisko, że taka analiza mogła zostać przeprowadzona. Uwaga nie wpływa na wnioskowanie z AWA. Uwaga 3 Uwaga dotycząca oceny Agencji odnoszącej się do przeprowadzenia dodatkowych obliczeń wnioskodawcy w ramach uzupełnienia wymagań minimalnych. W przypadku populacji pMMR koszty durwalumabu są wyższe od kosztów pembrolizumabu zarówno w przypadku obliczeń Agencji jak i wnioskodawcy. W przypadku populacji dMMR, w obliczeniach Agencji najniższe koszty leczenia wykazano w przypadku dostarlimabu, a najwyższe w przypadku pembrolizumabu. W obliczeniach wnioskodawcy, w zależności od przejętej metodyki, najdroższą opcją stanowi durwalumab (a najtańszą pembrolizumab) lub pembrolizumab (a najtańszą dostarlimab). Uwaga nie wpływa na wnioskowanie z AWA. Uwaga 4 Uwaga dotycząca przyjęcia udziału chorych w populacji dMMR na poziomie 43%. Agencja podtrzymuje swoje stanowisko o wpływie wartosci tego parametru na efektywność kosztową ocenianych terapii, na co wskazuje analiza wrażliwości wnioskodawcy. Uwaga nie wpływa na wnioskowanie z AWA. Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 31/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/031/AW/31_AW_OT_423.1.17.2025_Imfinzi_Lynparza_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "3eb1246031a675fbe470cfbb0617889091593afd808ef3154f2860fbc89b804b",
+   "rozmiar": 2285826,
+   "tekst": "teksty/aotmit/2025/031/AW_3eb1246031.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/031_AW_3eb12460_31_AW_OT_423.1.17.2025_Imfinzi_Lynparza_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 31/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/031/AW/31_AW_OT_423.1.17.2025_Imfinzi_Lynparza_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "ef21d48646665704b6cb36094008702a3deab18e0b89aab2467b8d80e360ff34",
+   "rozmiar": 2235065,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/031_AW_ef21d486_31_AW_OT_423.1.17.2025_Imfinzi_Lynparza_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 31/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/031/AW/31_AW_OT_423.1.17.2025_Imfinzi_Lynparza_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "dc16e56ffc8504c29c4fe38d43ee4792cfcf469446261729522fb3d988b2857a",
+   "rozmiar": 2595918,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/031_AW_dc16e56f_31_AW_OT_423.1.17.2025_Imfinzi_Lynparza_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 31/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/031/AW/31_AW_OT_423.1.17.2025_Imfinzi_Lynparza_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "f80de5a854d9d390838622a452251f68f45f16f59db2a05e9fe770481b837a1f",
+   "rozmiar": 1313794,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/031_AW_f80de5a8_31_AW_OT_423.1.17.2025_Imfinzi_Lynparza_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 31/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/031/AW/31_AW_OT_423.1.17.2025_Imfinzi_Lynparza_odp_wym_min.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "05c27f963d6aa4804d3c1feed42603cfb71cda845951f41f9e7d973f08a5626c",
+   "rozmiar": 1228310,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/031_AW_05c27f96_31_AW_OT_423.1.17.2025_Imfinzi_Lynparza_odp_wym_min.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 31/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/031/AWA/AWA_OT_423.1.17.2025_Imfinzi_Lynparza_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "08d123f492c160ae74531c3f0a5bca3cf27a12e1e45f83a4a5395b9d3a8fc3fe",
+   "rozmiar": 1764751,
+   "tekst": "teksty/aotmit/2025/031/AWA_08d123f492.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/031_AWA_08d123f4_AWA_OT_423.1.17.2025_Imfinzi_Lynparza_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 31/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/031/UW/31_UW_FORM_OT.423.1.17.2025_Imfinzi_Lynparza.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "190d74e3f9dd05cb32a1f6c1f5bd5fb02754237c6568745c4dfabec3fed846a0",
+   "rozmiar": 57138,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/031_UW_190d74e3_31_UW_FORM_OT.423.1.17.2025_Imfinzi_Lynparza.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 67/2025 do zlecenia 31/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/031/SRP/U_163_20250609_s_67_Imfinzi_w%20ref_zacz_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "2f03b14243fb226e1a01d3c91d1abe94d6819e8a7e83947e7368ee876d48edab",
+   "rozmiar": 360596,
+   "tekst": "teksty/aotmit/2025/031/SRP_2f03b14243.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/031_SRP_2f03b142_U_163_20250609_s_67_Imfinzi_w_20ref_zacz_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 68/2025 do zlecenia 31/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/031/SRP/U_164_20250609_s_68_Lymparza_w%20ref_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "d0c0db0358b073600f3972fae02c45ca58beaffa6c4c33c368f26360b7ba2ac7",
+   "rozmiar": 265291,
+   "tekst": "teksty/aotmit/2025/031/SRP_d0c0db0358.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/031_SRP_d0c0db03_U_164_20250609_s_68_Lymparza_w_20ref_zacz.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 73/2025 do zlecenia MZ nr 31/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/031/REK/2025%2006%2010%20BP%20Rekomendacja%20nr%2073%202025%20Imfinzi+Lynparza%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "43e464bf1da39f202ed69e29b15c6bb7c7c42985e947d17f56672dafe69fe529",
+   "rozmiar": 387759,
+   "tekst": "teksty/aotmit/2025/031/REK_43e464bf1d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/031_REK_43e464bf_2025_2006_2010_20BP_20Rekomendacja_20nr_2073_202025_20Imfinzi_Lynparza_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 74/2025 do zlecenia MZ nr 31/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/031/REK/2025%2006%2010%20BP%20Rekomendacja%20nr%2074%202025%20Lynparza+Imfinzi%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "57f556dd079a23e69dd4ed949e16d3cca864db2e3d609d6ab1c6a09762215ab6",
+   "rozmiar": 367218,
+   "tekst": "teksty/aotmit/2025/031/REK_57f556dd07.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/031_REK_57f556dd_2025_2006_2010_20BP_20Rekomendacja_20nr_2074_202025_20Lynparza_Imfinzi_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Włodzimierz Sawicki",
+  "Dagmara Klasa-Mazurkiewicz",
+  "Joanna Konarzewska-Król",
+  "Beata Maćkowiak-Maciejczyk",
+  "Krzysztof Kornas (AstraZeneca AB)"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leków Imfinzi (durwalumab) + Lynparza (olaparyb) w programie lekowym: B.148. Leczenie chorych na raka endometrium (ICD-10: C54)",
+ "awa_nr": "BIP – 31/2025, analiza OT.423.1.17.2025",
+ "utworzono": "2025-03-13 09:04:24",
+ "poprawiono": "2025-06-23 13:41:50",
+ "data_wplyniecia": "2025-03-05",
+ "nr": "31/2025",
+ "lp": 31,
+ "rok": 2025,
+ "produkt_lista": "Imfinzi, durvalumabum, koncentrat do sporządzania roztworu do infuzji, 50 mg/ml, 1 fiol.a 10 ml, GTIN: 05000456031493, Imfinzi, durvalumabum, koncentrat do sporządzania roztworu do infuzji, 50 mg/ml, 1 fiol.a 2,4 ml, GTIN: 05000456031486, Lynparza, olaparibum, tabl. powl., 100 mg, 56, tabl., kod GTIN: 05000456031325, Lynparza, olaparibum, tabl. powl., 150 mg, 56, tabl., kod GTIN: 05000456031318",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

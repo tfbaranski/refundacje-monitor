@@ -1,0 +1,113 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9160-123-2025-zlc",
+ "pola": {
+  "produkt": "Rybrevant, Amivantamabum, roztwór do wstrzykiwań, 1600 mg, 1 fiol. 10 ml, kod GTIN: 05413868125801, Rybrevant, Amivantamabum, roztwór do wstrzykiwań, 2240 mg, 1 fiol. 10 ml, kod GTIN: 05413868125818",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.961.2025.14.MKO PLR.4500.962.2025.14.MKO PLR.4500.963.2025.14.MKO PLR.4500.964.2025.14.MKO PLR.4500.965.2025.14.MKO; 24.06.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "26.09.2025r. BIP – 123/2025, analiza nr OT.423.1.43.2025 Aleksandra Wilk Uwaga 1 Ekspertka podkreśla, że refundacja amiwantamabu w skojarzeniu z chemioterapią dla pacjentów z insercjami w eksonie 20 genu EGFR to długo wyczekiwana opcja terapeutyczna, która znacząco poprawia rokowania oraz jakość życia tej szczególnie trudnej grupy chorych. Zdaniem analityków, uwaga ekspertki w całości odnosi się do równolegle prowadzonej przez AOTMiT sprawy dotyczącej zastosowania amiwantamabu w skojarzeniu z karboplatyną i pemetreksedem w pierwszej linii leczenia dorosłych pacjentów z niedrobnokomórkowym rakiem płuca (NDRP) z obecną aktywującą insercją lub duplikacją w eksonie 20 genu EGFR (nr BIP 122/2025). Uwaga nie wpływa na wnioskowanie. Kinga Suchecka Uwaga 1 PPrzedstawicielka firmy podkreśla znaczenie profilaktyki w ograniczaniu działań niepożądanych, zwłaszcza zmian skórnych i reakcji w miejscu podania, podczas terapii amiwantamabem i lazertynibem, wskazując na dane z badań potwierdzających jej skuteczność. Uwaga 2 [uwaga niejawna] Uwaga 3 Przedstawicielka firmy odnosi się do przyjętych w dokumencie AWA założeń dotyczących porównywalności efektów terapeutycznych inhibitorów EGFR pierwszej i drugiej generacji, stosowanych w Polsce, z terapiami ocenianymi w badaniach klinicznych. Podkreśla także, że raport HTA uwzględnia szeroki zakres komparatorów, w tym aktualny standard leczenia, co pozwala na kompleksową ocenę skuteczności i wartości terapeutycznej nowej interwencji. Uwaga 4 Przedstawicielka firmy wyjaśnia, że w analizie ekonomicznej pierwotnie wskazano błędną referencję, lecz faktycznie wykorzystano właściwy komunikat DGL z 26 marca 2025 r., a odnośnik został skorygowany w uzupełnieniach. Uwagi nie wpływają na wnioskowanie Pozostałe uwagi Pozostałe uwagi pozostawiono bez rozpoznania ze względów formalnych – tj. niewpłynięcie do Agencji w wymaganym terminie poprawnie wypełnionych dokumentów, podpisanych własnoręcznie lub kwalifikowanym podpisem elektronicznym."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 123/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/123/AW/123_Rybrevant_Lazcluze_OT.423.1.43.2025_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "55ef6e11abf479613eccc4e1bb97e076bbf86200b0cc5f6550a560441ef8679e",
+   "rozmiar": 8230533,
+   "tekst": "teksty/aotmit/2025/123/AW_55ef6e11ab.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/123_AW_55ef6e11_123_Rybrevant_Lazcluze_OT.423.1.43.2025_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 123/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/123/AW/123_Rybrevant_Lazcluze_OT.423.1.43.2025_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "39f6fcbb984f54e25359c82ff21560ee8f3afaca7041d8d6034d1ace1b75c117",
+   "rozmiar": 13436608,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/123_AW_39f6fcbb_123_Rybrevant_Lazcluze_OT.423.1.43.2025_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 123/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/123/AW/123_Rybrevant_Lazcluze_OT.423.1.43.2025_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "b6128ae12f435154d652301d466c4754d459e7b6a4da9dc4af4ec90c85d0d252",
+   "rozmiar": 10208948,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/123_AW_b6128ae1_123_Rybrevant_Lazcluze_OT.423.1.43.2025_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 123/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/123/AW/123_Rybrevant_Lazcluze_OT.423.1.43.2025_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "fb517e3889f28893f654892196174c5ada04361e14ee2e3f305ce5a197d1f6fc",
+   "rozmiar": 7050664,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/123_AW_fb517e38_123_Rybrevant_Lazcluze_OT.423.1.43.2025_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 123/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/123/AW/123_Rybrevant_Lazcluze_OT.423.1.43.2025_uzupełnienia.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "b62f6eacd3a2e706facc1d8258d39702d3d532345844f67e66608e3469f3719f",
+   "rozmiar": 514074,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/123_AW_b62f6eac_123_Rybrevant_Lazcluze_OT.423.1.43.2025_uzupenienia.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 123/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/123/AWA/123_AWA_OT.423.1.43.2025_Rybrevant%20Lazcluze%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "723187d95e92f001482410e5e9485b1a3fa0acde740807910677268ece4b59bd",
+   "rozmiar": 909881,
+   "tekst": "teksty/aotmit/2025/123/AWA_723187d95e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/123_AWA_723187d9_123_AWA_OT.423.1.43.2025_Rybrevant_20Lazcluze_20BIP.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 123/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/123/UW/123_UW_OT.423.1.44.2025_%20Rybrevant_Lazcluze.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "87770c167a6464725f9cfb57dfdf7038c7b018d2a9ffc918aa1ddb6fd21399d1",
+   "rozmiar": 41435,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/123_UW_87770c16_123_UW_OT.423.1.44.2025__20Rybrevant_Lazcluze.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 130/2025 do zlecenia: 123/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/123/SRP/20250930%20uchwała%20311%20stanowisko%20130%20Rybrevant%20w%20skartykuł%2035_zacz_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "9ff0566a6d3075d260d4e73655e9d3e8353c80fb934209ad08f49ac75986a5cc",
+   "rozmiar": 414765,
+   "tekst": "teksty/aotmit/2025/123/SRP_9ff0566a6d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/123_SRP_9ff0566a_20250930_20uchwaa_20311_20stanowisko_20130_20Rybrevant_20w_20skartyku_2035_zacz_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 137/2025 do zlecenia 123/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/123/REK/BIP%20RP%20nr%20137_2025%20Rybrevant%20podskórnie%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "37d75b93f2df4e40aaf699d8de52de91039e7db4afebaef10ecddabe4a2aa43f",
+   "rozmiar": 426502,
+   "tekst": "teksty/aotmit/2025/123/REK_37d75b93f2.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/123_REK_37d75b93_BIP_20RP_20nr_20137_2025_20Rybrevant_20podskornie_20REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Aleksandra Wilk",
+  "Kinga Suchecka",
+  "Pozostałe uwagi"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Rybrevant (amiwantamab) w skojarzeniu z lazertynibem w ramach programu lekowego B.6. „LECZENIE CHORYCH NA RAKA PŁUCA (ICD-10: C34) ORAZ MIĘDZYBŁONIAKA OPŁUCNEJ (ICD-10: C45)”",
+ "awa_nr": "BIP – 123/2025, analiza nr OT.423.1.43.2025",
+ "utworzono": "2025-07-24 13:52:04",
+ "poprawiono": "2025-10-16 15:00:39",
+ "data_wplyniecia": "2025-06-24",
+ "nr": "123/2025",
+ "lp": 123,
+ "rok": 2025,
+ "produkt_lista": "Rybrevant, Amivantamabum, roztwór do wstrzykiwań, 1600 mg, 1 fiol. 10 ml, kod GTIN: 05413868125801, Rybrevant, Amivantamabum, roztwór do wstrzykiwań, 2240 mg, 1 fiol. 10 ml, kod GTIN: 05413868125818",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

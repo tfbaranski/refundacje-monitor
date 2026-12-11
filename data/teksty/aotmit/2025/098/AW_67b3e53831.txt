@@ -1,0 +1,293 @@
+Analiza problemu decyzyjnego. Tislelizumab (Tevimbra®) w I linii leczenia raka żołądka i połączenia przełykowo-żołądkowego 
+ HTA Consulting 2025 (www.hta.pl) Strona 1 
+ANALIZA PROBLEMU DECYZYJNEGO 
+Tislelizumab (Tevimbra®) w I linii 
+leczenia raka żołądka i połączenia 
+przełykowo-żołądkowego 
+WERSJA 2.0, 
+KRAKÓW 2025 
+  
+  
+  
+  
+  
+Analiza problemu decyzyjnego. Tislelizumab (Tevimbra®) w I linii leczenia raka żołądka i połączenia przełykowo-żołądkowego 
+ HTA Consulting 2025 (www.hta.pl) Strona 2 
+HTA Consulting  
+ul. Starowiślna 17/3, 31-038 Kraków 
+tel.: +48 (0) 12 421-88-32 
+www.hta.pl 
+ 
+Projekt zakończono:  14 marca 2025 r.  
+ 
+ 
+Kierownik projektu:   
+Autorzy: 
+         
+     
+  
+        
+     
+    
+          
+     
+     
+    
+   
+           
+ 
+ 
+Nazwiska ekspertów biorących udział w opracowaniu analizy do wiadomości AOTM i ewentualnych 
+innych zainteresowanych urzędów dostępne u wykonawcy. Konflikt interesów ekspertów 
+zewnętrznych nieznany. 
+ 
+Zgodnie z procedurami firmy HTA Consulting analizę poddano wewnętrznej kontroli jakości 
+w następujących obszarach: 
+ 
+Kontrola merytoryczna i językowa:   
+Powielanie tego dokumentu w całości, w częściach, jak również wykorzystywanie całości tekstu lub 
+jego fragmentów wymaga zgody właściciela praw majątkowych oraz podania źródła. 
+ 
+ 
+Analiza została sfinansowana i przeprowadzona na zlecenie: 
+ 
+      
+    
+  
+ 
+Zamawiającego reprezentował: 
+   
+Analiza problemu decyzyjnego. Tislelizumab (Tevimbra®) w I linii leczenia raka żołądka i połączenia przełykowo-żołądkowego 
+ HTA Consulting 2025 (www.hta.pl) Strona 3 
+Spis treści 
+Indeks skrótów ......................................................................................................................................................... 5 
+1. Wstęp .............................................................................................................................................................. 8 
+1.1. Cel analizy problemu decyzyjnego ....................................................................................................... 8 
+1.2. Uzasadnienie celu analizy .................................................................................................................... 8 
+2. Problem zdrowotny ....................................................................................................................................... 10 
+2.1. Definicja i klasyfikacja ......................................................................................................................... 10 
+2.2. Dodatkowe aspekty związane z klasyfikacją ...................................................................................... 11 
+2.3. Epidemiologia ..................................................................................................................................... 13 
+2.3.1. Dane światowe .............................................................................................................................. 13 
+2.3.2. Dane polskie .................................................................................................................................. 15 
+      .............................................................................. 16 
+2.4. Etiopatogeneza ................................................................................................................................... 16 
+2.5. Obraz kliniczny i rozpoznanie ............................................................................................................. 18 
+2.6. Rokowanie .......................................................................................................................................... 20 
+2.7. Leczenie ............................................................................................................................................. 22 
+2.7.1. Postępowanie terapeutyczne ......................................................................................................... 22 
+2.7.2. Ocena skuteczności i bezpieczeństwa leczenia ............................................................................ 24 
+2.8. Obciążenie społeczno-ekonomiczne .................................................................................................. 26 
+3. Wytyczne praktyki klinicznej ......................................................................................................................... 33 
+4. Finansowanie poszczególnych opcji terapeutycznych .................................................................................. 38 
+4.1. Status rejestracyjny i refundacyjny w Polsce ...................................................................................... 38 
+4.2. Rekomendacje finansowe .................................................................................................................. 40 
+4.3. Proponowany program lekowy ........................................................................................................... 41 
+5. Aktualna praktyka kliniczna ........................................................................................................................... 44 
+5.1. Dane publiczne ................................................................................................................................... 44 
+5.1.1. Program lekowy ............................................................................................................................. 44 
+5.1.2. Publiczne dane nt. chemioterapii (AWA nr OT.4231.68.2022, OT.4231.7.2022) ........................... 45 
+      ............................................................................... 47 
+6. Wstępna analiza kliniczna ............................................................................................................................. 49 
+7. Uzasadnienie wyboru komparatorów ............................................................................................................ 52 
+8. Definiowanie problemu decyzyjnego............................................................................................................. 54 
+9. Charakterystyka ocenianych interwencji i komparatorów .............................................................................. 56 
+9.1. Tislelizumab........................................................................................................................................ 56 
+9.2. Niwolumab .......................................................................................................................................... 58 
+9.3. Pembrolizumab ................................................................................................................................... 60 
+9.4. Chemioterapia standardowa ............................................................................................................... 62 
+10. Bibliografia .............................................................................................................................................. 64 
+11. Spis tabel, rysunków i wykresów ............................................................................................................. 68 
+Analiza problemu decyzyjnego. Tislelizumab (Tevimbra®) w I linii leczenia raka żołądka i połączenia przełykowo-żołądkowego 
+ HTA Consulting 2025 (www.hta.pl) Strona 4 
+Aneks A. Dodatkowe dane do wstępnej analizy klinicznej ................................................................................. 70 
+A.1. Wyniki przeszukania źródeł informacji medycznej oraz metodyka wstępnej analizy klinicznej ........... 70 
+A.2. Szczegółowe wyniki przeglądu systematycznego Cai 2024 ............................................................... 81 
+Aneks B. Szczegółowy status rejestracyjny i refundacyjny ................................................................................ 83 
+ 
+Analiza problemu decyzyjnego. Tislelizumab (Tevimbra®) w I linii leczenia raka żołądka i połączenia przełykowo-żołądkowego 
+ HTA Consulting 2025 (www.hta.pl) Strona 5 
+Indeks skrótów 
+AHS Rządowa agencja zdrowia kanadyjskiej prowincji Alberta Alberta Health Services 
+AOTMiT Agencja Oceny Technologii Medycznych i Taryfikacji 
+ASR Wskaźnik standaryzowany wiekiem Age-standarized ratio 
+AWA Analiza weryfikacyjna 
+CADTH Kanadyjska Agencja HTA Canadian Agency for Drug and Technologies in Health 
+CAPOX Schemat chemioterapii kapecytabina i oksaliplatyna 
+ChPL Charakterystyka produktu leczniczego 
+CPS Łączny wskaźnik pozytywny ekspresji PD-L1 Combined positive score 
+CR Odpowiedź całkowita Complete response 
+CTCAE Kryteria terminologiczne dla zdarzeń niepożądanych Common terminology criteria for adverse events 
+CX Schemat chemioterapii: cisplatyna i kapecytabina 
+DCF Schemat chemioterapii: docetaksel, cisplatyna i 5-fluorouracyl 
+DOR Czas trwania odpowiedzi Duration of response 
+ECOG Skala sprawności wg Eastern Cooperative Oncology Group 
+ECX Schemat chemioterapii: epirubicyna, cisplatyna i kapecytabina 
+EFC Schemat chemioterapii epirubicyna, cisplatyna i 5-fluorouracyl 
+EOX Schemat chemioterapii: epirubicyna, oksaliplatyna i kapecytabina 
+ESCC Płaskonabłonkowy rak przełyku 
+ESMO Europejskie Towarzystwo Onkologii Medycznej European Society for Medical Oncology 
+FDA Agencja ds. Żywności i Leków Food and Drug Agency 
+FISH Fluorescencyjna hybrydyzacja in situ Fluorescence in situ hybridisation 
+FOLFIRI Schemat chemioterapii: 5-fluorouracyl, irynotekan  kwas folinowy 
+FOLFOX Schemat chemioterapii: oksaliplatyna, 5-fluorouracyl i kwas folinowy 
+FU Fluoropirymidyna 
+GC Rak żołądka Gastric cancer 
+Analiza problemu decyzyjnego. Tislelizumab (Tevimbra®) w I linii leczenia raka żołądka i połączenia przełykowo-żołądkowego 
+ HTA Consulting 2025 (www.hta.pl) Strona 6 
+GEJC Rak połączenia przełykowo-żołądkowego Gastroesphageal junction carcinoma 
+HAS Francuska agencja HTA Haute Autorité de Santé 
+HER2 Receptor typu 2 dla ludzkiego czynnika wzrostu naskórka Human epidermal growth factor receptor 2  
+HTA Ocena technologii medycznych Health Technology Assessment 
+ICD-10 Międzynarodowa Statystyczna Klasyfikacja Chorób i Problemów Zdrowotnych International Statistical Classification of Diseases and Related Health Problems 
+IHC Metoda immunohistochemiczna określania ekspresji HER2 Immunohistochemistry 
+IQWIG Niemiecka Agencja HTA Institute for Quality and Efficiency in Health Care 
+KRN Krajowy Rejestr Nowotworów 
+mFLOT / T-FOX Schemat chemioterapii: docetaksel, platyna i fluoropirymidyna 
+NCCN Amerykański panel ekspertów onkologicznych  National Comprehensive Cancer Network 
+NFZ Narodowy Fundusz Zdrowia 
+NICE Brtyjski Narodowy Instytut Zdrowia i Doskonalenia Opieki Zdrowotnej National Lintitute for Helath and Care Excellence 
+Onkopedia Niemieckie Towarzystwo Hematologii i Onkologii Medycznej Deutsche Gesellschaft für Hämatologie und Medizinische Onkologie 
+OS Przeżycie całkowite Overall survival 
+PBAC Australijska agencja HTA Pharmaceutical Benefits Advisory Committee 
+PD Progresja choroby Progressive disease 
+PD-1 Receptor programowanej śmierci komórki 1 Programmed death cel receptor 1 
+PD-L1 Ligand receptora programowanej śmierci komórki 1 Programmed death cel receptor ligand 1 
+PFS Przeżycie wolne od progresji Progression-free survival 
+PR Częściowa odpowiedź Partial response 
+PTOK Polskie Towarzystwo Onkologii Klinicznej 
+RCT Randomizowane badanie kliniczne Randomized controlled trial  
+RECIST Kryteria odpowiedzi na leczenie schorzeń nowotworowych Response Evaluation Criteria In Solid Tumors 
+RWD Dane z rzeczywistej praktyki Real-world data 
+S-1 Tegafur, gimeracl, oteracyl 
+Analiza problemu decyzyjnego. Tislelizumab (Tevimbra®) w I linii leczenia raka żołądka i połączenia przełykowo-żołądkowego 
+ HTA Consulting 2025 (www.hta.pl) Strona 7 
+SD Stabilizacja choroby Stable disease 
+SEER Amerykański program ds. epidemiologii nowotworów Surveillance, Epidemiology and End Results Program 
+SMC Szkocka agencja HTA Scottish Medicines Consortium 
+TAP Wskaźnik dodatniego wyniku w obszarze guza Tumor area positivity 
+TIS Tislelizumab 
+TK Tomografia komputerowa 
+TNM Klasyfikacja zaawansowania nowotworu Tumor, Lymp Nodles, Metastasesh 
+TPS Wskaźnik proporcji guza Tumor proportion score 
+UICC Międzynarodowa Unia Walki z Rakiem Union for International Cancer Control 
+ZUS Zakład Ubezpieczeń Społecznych 
+ 
+Analiza problemu decyzyjnego. Tislelizumab (Tevimbra®) w I linii leczenia raka żołądka i połączenia przełykowo-żołądkowego 
+ HTA Consulting 2025 (www.hta.pl) Strona 8 
+1. Wstęp 
+1.1. Cel analizy problemu decyzyjnego 
+Celem niniejszej analizy problemu decyzyjnego jest zaplanowanie procesu zmierzającego do 
+przygotowania analiz oceny technologii medycznych, które będą częścią wniosku o finansowanie 
+tislelizumabu (TIS, Tevimbra®) w skojarzeniu z chemioterapią opartą na fluoropirymidynie (FU) 
+i pochodnej platyny (cisplatyna+5-fluorouracyl lub schemat CAPOX [kapecytabina+oksaliplatyna]) 
+w porównaniu do zdefiniowanych komparatorów, u dorosłych pacjentów z HER2-ujemnym, 
+nieoperacyjnym, miejscowo zaawansowanym lub przerzutowym gruczolakorakiem żołądka (GC, gastric 
+cancer) lub połączenia przełykowo-żołądkowego (GEJC, gastroesophageal junction adenocarcinoma) 
+z ekspresją białka ligandu receptora programowanej śmierci 1 (PD-L1, programmed death ligand 1) 
+≥5% w I linii leczenia, którzy spełniają kryteria kwalifikacji do proponowanego programu lekowego 
+(Rozdz. 4.3). 
+W ramach analizy problemu decyzyjnego uwzględniono:  
+ opis problemu zdrowotnego, 
+ wytyczne postępowania diagnostyczno-terapeutycznego w Polsce i na świecie,  
+ aktualną praktykę kliniczną w Polsce, 
+ aktualny status refundacyjny i rejestracyjny poszczególnych opcji terapeutycznych w Polsce,  
+ podsumowanie rekomendacji dotyczących finansowania terapii tislelizumabem wydanych przez 
+agencje HTA w Polsce i na świecie,  
+ wybór opcji terapeutycznych z uzasadnieniem, z którymi należy porównać terapię tislelizumabem 
+w analizach oceny technologii medycznych, 
+ wstępną analizę kliniczną. 
+1.2. U zasadnienie celu analizy 
+Nowotwór złośliwy żołądka (ICD-10: C16), w tym połączenia przełykowo-żołądkowego (ICD-10: C16.0), 
+stanowi 5. najczęściej diagnozowany nowotwór oraz 5. przyczynę zgonów na świecie u pacjentów 
+onkologicznych [1, 2]. Odsetek przeżyć u pacjentów ze zdiagnozowanym GC/GEJC jest zróżnicowany 
+w zależności od regionu oraz stadium zaawansowania [2]. Ze względu na niespecyficzność 
+początkowych objawów, diagnozowany jest najczęściej dopiero w momencie występowania przerzutów 
+[3]. W Polsce i innych krajach Europy rozpoznanie raka żołądka stawiane jest przeważnie 
+w zaawansowanym stadium (80% przypadków), co znacząco obniża szanse na wyleczenie i przeżycie 
+pacjentów nawet do 10% [4]. Przykładowo w USA ogólne 5-letnie przeżycie całkowite wynosi jedynie 
+Analiza problemu decyzyjnego. Tislelizumab (Tevimbra®) w I linii leczenia raka żołądka i połączenia przełykowo-żołądkowego 
+ HTA Consulting 2025 (www.hta.pl) Strona 9 
+20-30%, a w Japonii – 52%, co przypisywane jest prowadzonym tam programom profilaktycznym, które 
+umożliwiają wykrycie GC/GEJC we wczesnym stadium [2].  
+U chorych z GC lub GEJC głównym postępowaniem w stadium resekcyjnym są zabiegi chirurgiczne [5]. 
+Z kolei u chorych w zaawansowanych stadiach, w tym u chorych z przerzutami regionalnymi lub 
+odległymi, jeszcze do niedawna, stosowana była wyłącznie chemioterapia o ograniczonej skuteczności 
+i wysokiej toksyczności [6, 7]. Nowością w terapii GC oraz GEJC, szczególnie dla pacjentów 
+z nieoperacyjnym rakiem jest immunoterapia oparta na przeciwciałach monoklonalnych skierowanych 
+przeciw receptorowi programowanej śmierci komórki 1 (PD-1, programmed cell death receptor 1). 
+Mechanizm działania tej grupy leków polega na wzmocnieniu odpowiedzi immunologicznej limfocytów 
+T przeciwko komórkom guza, poprzez blokowanie receptora PD-1 [8–10]. Obecnie w Polsce dla 
+uprzednio nieleczonych pacjentów z nieoperacyjnym, zaawansowanym lub przerzutowym, HER2-
+ujemnym GC/GEJC, z grupy przeciwciał anty-PD1 refundowany jest niwolumab w skojarzeniu 
+z chemioterapią opartą na fluoropirymidynie i pochodnej platyny w ramach programu lekowego B.58. 
+„Leczenie chorych na raka przełyku, połączenia żołądkowo-przełykowego i żołądka (ICD-10: C15-C16)” 
+[11]. Ponadto, w ramach tego samego programu lekowego (B.58.), refundowany jest również 
+pembrolizumab w skojarzeniu z chemioterapią opartą na fluoropirymidynie i pochodnej platyny 
+u pacjentów uprzednio nieleczonych z nieoperacyjnym lub przerzutowym, HER2-ujemnym GEJC. 
+Refundacja niwolumabu oraz pembrolizumabu w skojarzeniu z chemioterapią w tej grupie pacjentów 
+została dodatkowo ograniczona wymaganym poziomem ekspresji PD-L1 oznaczonym metodą CPS 
+tj. ≥5 dla niwolumabu oraz ≥10 dla pembrolizumabu [11]. 
+Tislelizumab (Tevimbra®) jest nowym lekiem z grupy przeciwciał anty-PD-L1, zarejestrowanym 
+w Europie od 25.11.2024 r. w leczeniu pierwszego rzutu dorosłych pacjentów z miejscowo 
+zaawansowanym, nieresekcyjnym lub przerzutowym GC lub GEJC HER-2-ujemnym, których guzy 
+wykazują ekspresję PD-L1 z wynikiem dodatnim w obszarze guza (TAP, Tumor Area Positivity score) 
+≥ 5% [8, 12]. Podstawą rejestracji leku były wyniki badania RATIONALE-305 wskazujące, że stosowanie 
+tislelizumabu w skojarzeniu z chemioterapią u pacjentów z nieoperacyjnym, zaawansowanym lub 
+przerzutowym GC/GEJC pozwala uzyskać istotne statystycznie wydłużenie przeżycia całkowitego, 
+przeżycia wolnego od progresji oraz przyczynia się do poprawy jakości życia w porównaniu z pacjentami 
+otrzymującymi samą chemioterapię skojarzoną (pochodna platyny w skojarzeniu z fluoropirymidyną), 
+przy poznanym i akceptowalnym profilu bezpieczeństwa terapii [13]. 
+Mając na uwadze powyższe, decyzja o objęciu refundacją tislelizumabu pozwoli rozszerzyć spektrum 
+opcji terapeutycznych dla pacjentów w I linii leczenia z HER2-ujemnym, nieoperacyjnym, miejscowo 
+zaawansowanym lub przerzutowym GC/GEJC oraz z ekspresją PD-L1 ≥5%, przyczyniając się do 
+dalszego podnoszenia standardu opieki nad pacjentami dotkniętymi tą poważną chorobą nowotworową. 
+Analiza problemu decyzyjnego. Tislelizumab (Tevimbra®) w I linii leczenia raka żołądka i połączenia przełykowo-żołądkowego 
+ HTA Consulting 2025 (www.hta.pl) Strona 10 
+2. Problem zdrowotny 
+2.1. Definicja i klasyfikacja 
+RAK ŻOŁĄDKA I POŁĄCZENIA PRZEŁYKOWO-ŻOŁĄDKOWEGO 
+Rak żołądka (ICD-10: C16) i połączenia przełykowo-żołądkowego (ICD-10: C16.0) to nowotwory 
+złośliwe przewodu pokarmowego. Najczęściej występującym (90%) typem histologicznym nowotworu 
+żołądka jest gruczolakorak (rak gruczołowy żołądka), rzadziej diagnozowanymi typami są: chłoniak, 
+nowotwór podścieliskowy przewodu pokarmowego (GIST, gastrointestinal stromal tumors), mięsak 
+(sarcoma) lub nowotwór neuroendokrynny (NET, neuroendocrine tumor) [14]. Wyróżnia się dwa 
+podstawowe typy gruczolakoraka żołądka według klasyfikacji Laurena: 
+ rak typu jelitowego, o morfologicznym podobieństwie do błony śluzowej jelita, którego struktura 
+jest przeważnie gruczołowa, charakteryzujący się rozprężającym typem naciekania i lepszym 
+rokowaniem, 
+ rak rozlany, który rozrasta się śródściennie, z rozproszonymi komórkami nowotworowymi, 
+którego rokowania są gorsze, ze względu na wysoki stopień złośliwości [6, 7]. 
+Klasyfikacja Siewerta wyróżnia trzy typy raka połączenia przełykowo-żołądkowego opierając się na 
+topograficznej lokalizacji raka:  
+ typ I, w którym zmiana umiejscowiona jest w dolnym odcinku przełyku, 1-5 cm powyżej wpustu 
+żołądka, rozwijający się na podłożu metaplazji jelitowej, naciekając połączenie przełykowo-
+żołądkowe. Ten typ guza powstaje zazwyczaj na podłożu choroby refluksowej, 
+ typ II, uznawany za właściwego guza wpustu, rozwijający się do 1 cm powyżej i do 2 cm poniżej 
+wpustu, na podłożu nabłonka wpustu, 
+ typ III, który jest pierwotnym guzem podwpustowym, zlokalizowanym 2-5 cm poniżej wpustu, 
+uznawany za typowy rak żołądka (Rysunek 1) [15]. 
+Analiza problemu decyzyjnego. Tislelizumab (Tevimbra®) w I linii leczenia raka żołądka i połączenia przełykowo-żołądkowego 
+ HTA Consulting 2025 (www.hta.pl) Strona 11 
+Rysunek 1.  
+Klasyfikacja raka połączenia przełykowo-żołądkowego [16] 
+ 
+2.2. Dodatkowe aspekty związane z klasyfikacją 
+STATUS HER2 
+Receptor ludzkiego naskórkowego czynnika wzrostu typu 2 (HER2, human epidermal receptor) jest 
+przezbłonowym receptorem kinazy tyrozynowej zaangażowanym w patogenezę nowotworów, w tym 
+raka żołądka i połączenia przełykowo-żołądkowego [17]. Ekspresja genu HER2 zależy od typu 
+nowotworu, najczęściej występując w typie jelitowym raka żołądka (34%) oraz od lokalizacji guza, 
+występując częściej w połączeniu przełykowo-żołądkowym (32%) niż w trzonie żołądka (18%). 
+Ekspresję HER2 można określić metodą immunohistochemiczną (IHC, immunohistochemistry) lub 
+fluorescencyjnej hybrydyzacji in situ (FISH, fluoroscence in situ hybridisation) [17, 18]. Skala barwienia 
+IHC obejmuje 4 stopnie mówiące o wyniku badana: 0 i 1+ (wynik negatywny), 2+ (wynik wątpliwy) oraz 
+3+ (wynik dodatni = nadekspresja HER2), natomiast wynik badania FISH przyjmuje się za dodatni, jeśli 
+stosunek liczby kopii genu HER2 w komórce nowotworowej do liczby centromerów chromosomu 17 jest 
+≥2. Pozytywny wynik HER2 daje gorsze rokowania, ale umożliwia zastosowanie leczenia 
+ukierunkowanego molekularnie [18]. 
+EKSPRESJA PD-L1 
+Powszechnie stosowaną w Polsce metodą oceny ekspresji PD-L1 (programmed death cel ligand 1) jest 
+łączny wskaźnik pozytywny (CPS, combined positive score), który określa stosunek liczby wszystkich 
+komórek wykazujących ekspresję PD-L1 (komórek nowotworowych, makrofagów i limfocytów) do liczby 
+

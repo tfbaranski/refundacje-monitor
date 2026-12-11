@@ -1,0 +1,114 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/8899-21-2025-zlc",
+ "pola": {
+  "produkt": "Truqap, Capivasertibum, tabl. powl., 200 mg, 64 szt., GTIN: 05000456083126; Truqap, Capivasertibum, tabl. powl., 160 mg, 64 szt. GTIN: 05000456083119",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.4029.2024.15.MKO; PLR.4500.4030.2024.14.MKO; 19.02.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "02.05.2025r. OT.423.1.11.2025 Aleksandra Konieczna Uwagi identyczne w treści: Uwaga nr 1: „Rozdz. 8, Tab. 55 Odpowiedź ekspertów na dodatkowe pytanie MZ” Przedstawiono opinię ws. dodatkowego pytania MZ dotyczącego kwestii zawężenia populacji docelowej do pacjentek wyłącznie po menopauzie. Joanna Kufel-Grabowska Uwaga nr 2: „Rozdz. 3.6, Tab. 11 Zestawienie komparatorów wybranych przez Wnioskodawcę i ocena ich wyboru” Odniesiono się do wyboru komparatora. Brak wpływu na wnioskowanie z AWA. Anna Kupiecka Przedstawiono stanowisko Fundacji Onkocafe nt. sytuacji pacjentek z populacji docelowej w Polsce oraz stanowisko Fundacji ws. finansowania ocenianej interwencji ze środków publicznych. Krzysztof Kornas Uwaga nr 1: „Rozdział 3.4.1, str. 31-32/123; Tabela 12, str. 43/123” Przedstawiono opinię odnośnie zapisów programu lekowego oraz opinię ws. dodatkowego pytania MZ dotyczącego kwestii zawężenia populacji docelowej do pacjentek wyłącznie po menopauzie. Uwaga nie wpływa na wnioskowanie Uwaga nr 2: „Tabela 11, str. 42/123” W uwadze odniesiono się do komentarza AWA dot. wyboru komparatora oraz odniesiono się do technologii aktualnie stosowanych wskazanych przez ankietowanych w toku prac nad AWA ekspertów klinicznych. Uwaga nr 3: „Tabela 6, str. 21-23/123 Rozdział 6.3.1, str. 100” Przedłożono komentarz do szacunkowej liczby pacjentów, u których oceniana technologia byłaby stosowana po objęciu jej refundacją. Brak wpływu na wnioskowanie z AWA."
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 21/2025",
+   "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/021/AW/21_AW_OT.423.1.11.2025_Truqap_APD.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "527294d22bb0ccc178563adb031172ae11bfb8accb6bdfd6da62e387317aa22c",
+   "rozmiar": 3198217,
+   "tekst": "teksty/aotmit/2025/021/AW_527294d22b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/021_AW_527294d2_21_AW_OT.423.1.11.2025_Truqap_APD.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 21/2025",
+   "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/021/AW/21_AW_OT.423.1.11.2025_Truqap_AKL.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "552db43d86302604565bfc72bed16f3b22af5f55205d9d9d38723439025a5675",
+   "rozmiar": 5250787,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/021_AW_552db43d_21_AW_OT.423.1.11.2025_Truqap_AKL.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 21/2025",
+   "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/021/AW/21_AW_OT.423.1.11.2025_Truqap_AE.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "f2e4dae0f4a93bb2d0b9274b9026cfe975d86af4573649bf1eae774a0213127f",
+   "rozmiar": 2165916,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/021_AW_f2e4dae0_21_AW_OT.423.1.11.2025_Truqap_AE.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 21/2025",
+   "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/021/AW/21_AW_OT.423.1.11.2025_Truqap_BIA.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "d8418f6fca1045c41614eed07b92dbb0fc208c7514810bc6d2034809a242d106",
+   "rozmiar": 1357730,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/021_AW_d8418f6f_21_AW_OT.423.1.11.2025_Truqap_BIA.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Uzupełnienie do zlecenia 21/2025",
+   "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/021/AW/21_AW_OT.423.1.11.2025_Truqap_Uzupelnienia.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "b0fe7e48e0db6dfe692bcb68a435366096149938efb25f48b8c9c5b7b71796b5",
+   "rozmiar": 6285298,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/021_AW_b0fe7e48_21_AW_OT.423.1.11.2025_Truqap_Uzupelnienia.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 21/2025",
+   "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/021/AWA/21_AWA_OT.423.1.11.2025_Truqap_24.04.2025_BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "644fb20b557f075f2950774d30f1e31756ef8383c328c19843e0d2ff5bf95c72",
+   "rozmiar": 1817362,
+   "tekst": "teksty/aotmit/2025/021/AWA_644fb20b55.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/021_AWA_644fb20b_21_AWA_OT.423.1.11.2025_Truqap_24.04.2025_BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 21/2025",
+   "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/021/UW/21_UW_FORM_OT.423.1.11.2025_Truqap.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "5e96d4245a7ac662546c241c7f904e487946561938202f5e4b7011c895b9e7b1",
+   "rozmiar": 50308,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/021_UW_5e96d424_21_UW_FORM_OT.423.1.11.2025_Truqap.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 53/2025 do zlecenia 21/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/021/SRP/U_127_20250505_s_53_Truqap_w%20ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "6a650f6ac509d027190d403fd24933f38549dc403ee6d599c34bedfcdbce87de",
+   "rozmiar": 434737,
+   "tekst": "teksty/aotmit/2025/021/SRP_6a650f6ac5.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/021_SRP_6a650f6a_U_127_20250505_s_53_Truqap_w_20ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja 56/2025 do zlecenia 21/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/021/REK/2025%2005%2007%20BP%20RP%2056_2025%20Truqap%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "07541ef9ec7db747d9ca77f32a20cf450dff8bcee3d074c1d3e3f5e6f1369e6f",
+   "rozmiar": 307638,
+   "tekst": "teksty/aotmit/2025/021/REK_07541ef9ec.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/021_REK_07541ef9_2025_2005_2007_20BP_20RP_2056_2025_20Truqap_20BIP_REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "Aleksandra Konieczna",
+  "Joanna Kufel-Grabowska",
+  "Anna Kupiecka",
+  "Krzysztof Kornas"
+ ],
+ "awa_tytul": "Wniosek o objęcie refundacją leku Truqap (kapiwasertyb) w ramach programu lekowego B.9.FM. „Leczenie chorych na raka piersi (ICD-10: C50)””",
+ "awa_nr": "OT.423.1.11.2025",
+ "utworzono": "2025-03-04 13:42:21",
+ "poprawiono": "2025-06-10 10:59:35",
+ "data_wplyniecia": "2025-02-19",
+ "nr": "21/2025",
+ "lp": 21,
+ "rok": 2025,
+ "produkt_lista": "Truqap, Capivasertibum, tabl. powl., 200 mg, 64 szt., GTIN: 05000456083126; Truqap, Capivasertibum, tabl. powl., 160 mg, 64 szt. GTIN: 05000456083119",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

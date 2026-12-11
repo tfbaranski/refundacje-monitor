@@ -1,0 +1,100 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/8969-52-2025-zlc",
+ "pola": {
+  "produkt": "Abecma, Idecabtagenum vicleucelum, Dyspersja do infuzji, 260 – 500 x 106 komórek,1 worek, kod GTIN: 08027950801800",
+  "wskazanie": "wynikające ze złożonego wniosku",
+  "podstawa": "art. 35 ust. 1 ust. ref.",
+  "znak": "PLR.4500.161.2025.17.PRU; 31.03.2025",
+  "dotyczy": "Przygotowania analizy weryfikacyjnej, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "24.07.2025r. BIP – 52/2025, analiza nr OT.423.1.27.2025 prof. dr hab. n. med. Krzysztof Jamroziak hematolog, specjalista chorób wewnętrznych Eksperci zwracają szczególną uwagę na potrzebę kliniczną refundacji skutecznych leków od 3-4 linii leczenia opornego/progresywnego szpiczaka plazmocytowego, wskazując wnioskowaną technologię jako najszybszą i najskuteczniejszą. Uwagi nie wypływają na wnioskowanie z AWA. dr n. med. Agata Tyczyńska specjalista onkologii klinicznej i hematologii prof. dr hab. n. med. Artur Jurczyszyn hematolog, specjalista chorób wewnętrznych Łukasz Rokicki Prezes Zarządu Fundacji Carita Przedstawione uwagi są stanowiskami organizacji pacjenckich/pacjentów popierającymi refundację ocenianej technologii, zwracają szczególną uwagę na jej korzystne efekty, jednak nie odnoszą się do treści samej analizy weryfikacyjnej. Uwagi nie wypływają na wnioskowanie z AWA. Joanna Konarzewska-Król Dyrektorka Fundacji Onkologicznej Nadzieja Pola Król Prezeska Życie z Rakiem - Fundacja Onkologiczna Anna Leoniuk Anna Kupiecka Prezeska Fundacja OnkoCafe"
+ },
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 52/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/052/AW/52_Abecma%20APD%20v_1.0%20(wersja%20czarna).pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "244a94048dfb22f23d225bbe70a762428db28895eea9f0e2f63e8bcd4b277954",
+   "rozmiar": 3331799,
+   "tekst": "teksty/aotmit/2025/052/AW_244a94048d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/052_AW_244a9404_52_Abecma_20APD_20v_1.0_20_wersja_20czarna_.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 52/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/052/AW/52_Abecma%20AKL%20v_1.0%20(wersja%20czarna).pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "6df1f86b664b984d94d50ff65b9e2255e3df96d362cdd75f0bd4027dd18ba693",
+   "rozmiar": 7790615,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/052_AW_6df1f86b_52_Abecma_20AKL_20v_1.0_20_wersja_20czarna_.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 52/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/052/AW/52_Abecma%20AE%20v_1.01%20(wersja%20czarna).pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "36eb10f189f75f3a05179c1c1dac8399e600216b3c6fff710c400443138457d7",
+   "rozmiar": 2031385,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/052_AW_36eb10f1_52_Abecma_20AE_20v_1.01_20_wersja_20czarna_.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 52/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/052/AWA/52_AWA%20Abecma%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "8a1245e749bc59bfe623dc0667825e70895c5072b347c15e05a14234533ee324",
+   "rozmiar": 8055155,
+   "tekst": "teksty/aotmit/2025/052/AWA_8a1245e749.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/052_AWA_8a1245e7_52_AWA_20Abecma_20BIP_REOPTR.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 52/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/052/UW/52_UW_FORM_Abecma.docx",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "cb31d1ca526f2d0dbbc5788800107f77ba9d9de8acd0339316af52e32857df14",
+   "rozmiar": 47056,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/052_UW_cb31d1ca_52_UW_FORM_Abecma.docx"
+  },
+  {
+   "typ": "SRP",
+   "nazwa": "SRP 99/2025 do zlecenia 52/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/052/SRP/U_228_20250728_s_99_Abecma_w%20ref_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "e7d8bec6a09bc6355d5afe01f1a35acbb468a0288b04a08ff06dbe6dd7366bbc",
+   "rozmiar": 393342,
+   "tekst": "teksty/aotmit/2025/052/SRP_e7d8bec6a0.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/052_SRP_e7d8bec6_U_228_20250728_s_99_Abecma_w_20ref_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 106/2025 do zlecenia 52/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/052/REK/BP%20RP%20nr%20106_2025%20Abecma%20BIP%20REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "339015a468af6a1603a8523c0c2d575b8443773b36b5449b3152ca51566dbf8c",
+   "rozmiar": 490747,
+   "tekst": "teksty/aotmit/2025/052/REK_339015a468.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/052_REK_339015a4_BP_20RP_20nr_20106_2025_20Abecma_20BIP_20REOPTR.pdf"
+  }
+ ],
+ "zglaszajacy": [
+  "prof. dr hab. n. med. Krzysztof Jamroziak hematolog, specjalista chorób wewnętrznych",
+  "dr n. med. Agata Tyczyńska specjalista onkologii klinicznej i hematologii",
+  "prof. dr hab. n. med. Artur Jurczyszyn hematolog, specjalista chorób wewnętrznych",
+  "Łukasz Rokicki Prezes Zarządu Fundacji Carita",
+  "Joanna Konarzewska-Król Dyrektorka Fundacji Onkologicznej Nadzieja",
+  "Pola Król Prezeska Życie z Rakiem - Fundacja Onkologiczna",
+  "Anna Leoniuk",
+  "Anna Kupiecka Prezeska Fundacja OnkoCafe"
+ ],
+ "awa_tytul": "Abecma (idekabtagen wikleucel) w ramach programu lekowego „Leczenie chorych na szpiczaka plazmocytowego (ICD-10 C90.0)”",
+ "awa_nr": "BIP – 52/2025, analiza nr OT.423.1.27.2025",
+ "utworzono": "2025-04-16 14:43:38",
+ "poprawiono": "2025-08-18 16:42:53",
+ "data_wplyniecia": "2025-03-31",
+ "nr": "52/2025",
+ "lp": 52,
+ "rok": 2025,
+ "produkt_lista": "Abecma, Idecabtagenum vicleucelum, Dyspersja do infuzji, 260 – 500 x 106 komórek,1 worek, kod GTIN: 08027950801800",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

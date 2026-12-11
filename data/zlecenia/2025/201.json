@@ -1,0 +1,52 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9330-201-2025-zlc",
+ "pola": {
+  "produkt": "Zasadność wprowadzenia zmian zgodnie z projektem programu B.27. LECZENIE PRZEWLEKŁYCH ZAKAŻEŃ PŁUC U ŚWIADCZENIOBIORCÓW ZMUKOWISCYDOZĄ (ICD-10: E84)",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4504.31.2025.2.SGÓ; 11.09.2025",
+  "dotyczy": "Przygotowania opinii Prezesa Agencji"
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "Raport",
+   "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/201/RPT/Raport%20zmiana%20B.27.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "db4d3c973e6395603622250096c8997701a1205001418719af8e2f769d25eb29",
+   "rozmiar": 776544,
+   "tekst": "teksty/aotmit/2025/201/RPT_db4d3c973e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/201_RPT_db4d3c97_Raport_20zmiana_20B.27.pdf"
+  },
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 200/2025 do zlecenia: 201/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/201/ORP/20251112%20uchwała%20367%20opinia%20200%20zmiany%20w%20programie%20lekowym%20B.27%20artykuł%2031s_zacz_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "ef9739aa16a6e462295b19195507358f3804a7a3459ae18f933b4db08140d913",
+   "rozmiar": 328814,
+   "tekst": "teksty/aotmit/2025/201/ORP_ef9739aa16.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/201_ORP_ef9739aa_20251112_20uchwaa_20367_20opinia_20200_20zmiany_20w_20programie_20lekowym_20B.27_20artyku_2031s_zacz_REOPTR.pdf"
+  },
+  {
+   "typ": "OPZ",
+   "nazwa": "Opinia nr 106/2025 do zlecenia 201/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/201/OPZ/Opinia%20Prezesa%20zmiany%20PL%20B.27_BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "9cbe97b50b3f97839c7ccf26d755f00f7153fa035a06b6092022ca69e6ecde8b",
+   "rozmiar": 356872,
+   "tekst": "teksty/aotmit/2025/201/OPZ_9cbe97b50b.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/201_OPZ_9cbe97b5_Opinia_20Prezesa_20zmiany_20PL_20B.27_BIP.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-11-05 11:20:43",
+ "poprawiono": "2025-11-21 09:50:50",
+ "data_wplyniecia": "2025-09-11",
+ "nr": "201/2025",
+ "lp": 201,
+ "rok": 2025,
+ "produkt_lista": "Zasadność wprowadzenia zmian zgodnie z projektem programu B.27. LECZENIE PRZEWLEKŁYCH ZAKAŻEŃ PŁUC U ŚWIADCZENIOBIORCÓW ZMUKOWISCYDOZĄ (ICD-10: E84)",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}

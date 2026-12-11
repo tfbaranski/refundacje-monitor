@@ -1,0 +1,53 @@
+{
+ "url": "https://bip.aotm.gov.pl/zlecenia-mz-2025/1054-materialy-2025/9004-66-2025-zlc",
+ "pola": {
+  "produkt": "Zasadność zmiany kategorii dostępności refundacyjnej dla produktów leczniczych z substancją czynną nilotynib z lek stosowany w ramach programu lekowego: B.14. „Leczenie chorych na przewlekłą białaczkę szpikową (ICD-10: C92.1)” na lek stosowany w ramach chemioterapii: we wskazaniu określonym stanem klinicznym",
+  "podstawa": "art. 31 n pkt 5",
+  "znak": "PLR2.4504.65.2025.1.PR; 26.02.2025",
+  "dotyczy": "Przygotowania materiałów analitycznych, opinii Rady Przejrzystości",
+  "ORP": "Informujemy, że w wyniku ponownej analizy zasadności przeniesienia produktów leczniczych zawierających substancje czynne bosutynib i nilotynib z programu lekowego B.14. „Leczenie chorych na przewlekłą białaczkę szpikową (ICD-10:C92.1)” do katalogu leków refundowanych w chemioterapii, Rada Przejrzystości wydała opinię nr 86/2025 z dnia 19 maja 2025 r., która zastępuje opinie Rady Przejrzystości nr 72/2025 i 73/2025 z dnia 5 maja 2025 r."
+ },
+ "dokumenty": [
+  {
+   "typ": "RPT",
+   "nazwa": "RPT",
+   "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/066/RPT/66%20RPT%20OT.422.0.24.2025%20zmiana%20kategorii%20nilotynib%20BP.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "b8b1c95ff4d1f77e9cace971bcbf8f1c2433b52d3ef3b85233c6630dcc1ca1a3",
+   "rozmiar": 711867,
+   "tekst": "teksty/aotmit/2025/066/RPT_b8b1c95ff4.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/066_RPT_b8b1c95f_66_20RPT_20OT.422.0.24.2025_20zmiana_20kategorii_20nilotynib_20BP.pdf"
+  },
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 73/2025 do zlecenia 66/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/066/ORP/U_124_20250505_o_73_nilotynib_inna_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "52a02bfcc69d55a740bd3a91597456478ce7a76d31b9a9aa8019982ca93fcf17",
+   "rozmiar": 285970,
+   "tekst": "teksty/aotmit/2025/066/ORP_52a02bfcc6.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/066_ORP_52a02bfc_U_124_20250505_o_73_nilotynib_inna_zacz.pdf"
+  },
+  {
+   "typ": "ORP",
+   "nazwa": "ORP 86/2025 do zlecenia 66/2025",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/066/ORP/U_149_20250519_o_86_bosutynib_nilotynib_inna_zacz.pdf",
+   "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00",
+   "sha": "06977d18797800e9dbb5097e0e4dca79e332bc71206f1e3f6f6cdc10fd924483",
+   "rozmiar": 274984,
+   "tekst": "teksty/aotmit/2025/066/ORP_06977d1879.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/066_ORP_06977d18_U_149_20250519_o_86_bosutynib_nilotynib_inna_zacz.pdf"
+  }
+ ],
+ "zglaszajacy": [],
+ "awa_tytul": null,
+ "awa_nr": null,
+ "utworzono": "2025-05-07 11:28:31",
+ "poprawiono": "2025-06-02 15:52:24",
+ "data_wplyniecia": "2025-02-26",
+ "nr": "66/2025",
+ "lp": 66,
+ "rok": 2025,
+ "produkt_lista": "Zasadność zmiany kategorii dostępności refundacyjnej dla produktów leczniczych z substancją czynną nilotynib z lek stosowany w ramach programu lekowego: B.14. „Leczenie chorych na przewlekłą białaczkę szpikową (ICD-10: C92.1)” na lek stosowany w ramach chemioterapii: we wskazaniu określonym stanem klinicznym",
+ "pierwsze_wykrycie": "2026-12-11T06:01:31+00:00"
+}
