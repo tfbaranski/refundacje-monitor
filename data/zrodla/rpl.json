@@ -80,6 +80,26 @@
    "podmiot": "Ipsen Pharma",
    "nazwa": "Dysport"
   },
+  "05909991072872": {
+   "podmiot": "Baxalta Innovations GmbH",
+   "nazwa": "HyQvia"
+  },
+  "05909991072889": {
+   "podmiot": "Baxalta Innovations GmbH",
+   "nazwa": "HyQvia"
+  },
+  "05909991072896": {
+   "podmiot": "Baxalta Innovations GmbH",
+   "nazwa": "HyQvia"
+  },
+  "05909991072902": {
+   "podmiot": "Baxalta Innovations GmbH",
+   "nazwa": "HyQvia"
+  },
+  "05909991072926": {
+   "podmiot": "Baxalta Innovations GmbH",
+   "nazwa": "HyQvia"
+  },
   "05909991096106": {
    "podmiot": "Janssen-Cilag International N.V.",
    "nazwa": "Invokana"
@@ -91,6 +111,14 @@
   "05909991245443": {
    "podmiot": "Novartis Europharm Limited",
    "nazwa": "Entresto"
+  },
+  "00351167136201": {
+   "podmiot": "Vertex Pharmaceuticals (Ireland) Ltd.",
+   "nazwa": "Kalydeco"
+  },
+  "05908229300176": {
+   "podmiot": "Bayer AG",
+   "nazwa": "Xofigo"
   },
   "05901571320038": {
    "podmiot": "Les Laboratoires Servier",
@@ -112,6 +140,18 @@
    "podmiot": "Novo Nordisk A/S",
    "nazwa": "Tresiba"
   },
+  "05909991138523": {
+   "podmiot": "Boehringer Ingelheim International GmbH",
+   "nazwa": "Jardiance"
+  },
+  "05909991138516": {
+   "podmiot": "Boehringer Ingelheim International GmbH",
+   "nazwa": "Jardiance"
+  },
+  "05909991138493": {
+   "podmiot": "Boehringer Ingelheim International GmbH",
+   "nazwa": "Jardiance"
+  },
   "05909991138509": {
    "podmiot": "Boehringer Ingelheim International GmbH",
    "nazwa": "Jardiance"
@@ -131,6 +171,14 @@
   "05909991257521": {
    "podmiot": "Alk-Abello A/S",
    "nazwa": "Acarizax"
+  },
+  "05909991219130": {
+   "podmiot": "Eli Lilly Nederland B.V.",
+   "nazwa": "Trulicity"
+  },
+  "05909991219161": {
+   "podmiot": "Eli Lilly Nederland B.V.",
+   "nazwa": "Trulicity"
   },
   "05909991203832": {
    "podmiot": "Novartis Europharm Limited",
@@ -267,6 +315,10 @@
   "08054083013916": {
    "podmiot": "AbbVie Deutschland GmbH & Co. KG",
    "nazwa": "Venclyxto"
+  },
+  "05902768001143": {
+   "podmiot": "Roche Registration GmbH",
+   "nazwa": "Alecensa"
   },
   "05909991315924": {
    "podmiot": "Sanofi Winthrop Industrie",
@@ -412,6 +464,14 @@
    "podmiot": "Novartis Europharm Limited",
    "nazwa": "Kymriah"
   },
+  "05909991438487": {
+   "podmiot": "Kite Pharma EU B.V.",
+   "nazwa": "Yescarta"
+  },
+  "05909991413385": {
+   "podmiot": "Ablynx NV",
+   "nazwa": "Cablivi"
+  },
   "03573994003946": {
    "podmiot": "Pierre Fabre Medicament",
    "nazwa": "Braftovi"
@@ -452,6 +512,10 @@
    "podmiot": "Novo Nordisk A/S",
    "nazwa": "Ozempic"
   },
+  "07613421040529": {
+   "podmiot": "Novartis Europharm Limited",
+   "nazwa": "Luxturna"
+  },
   "05909991415242": {
    "podmiot": "Astellas Pharma Europe B.V.",
    "nazwa": "Xtandi"
@@ -459,6 +523,10 @@
   "05038903004233": {
    "podmiot": "Kyowa Kirin Holdings B.V.",
    "nazwa": "Poteligeo"
+  },
+  "00642621076103": {
+   "podmiot": "Takeda Pharmaceuticals International AG",
+   "nazwa": "Takhzyro"
   },
   "05055813900103": {
    "podmiot": "Jazz Pharmaceuticals Ireland Ltd",
@@ -483,6 +551,18 @@
   "05909991439804": {
    "podmiot": "CSL Behring GmbH",
    "nazwa": "Respreeza"
+  },
+  "04150152358903": {
+   "podmiot": "pharmaand GmbH",
+   "nazwa": "Rubraca"
+  },
+  "04150152359153": {
+   "podmiot": "pharmaand GmbH",
+   "nazwa": "Rubraca"
+  },
+  "04150152359214": {
+   "podmiot": "pharmaand GmbH",
+   "nazwa": "Rubraca"
   },
   "05397203001428": {
    "podmiot": "Chiesi Farmaceutici S.p.A.",
@@ -584,6 +664,22 @@
    "podmiot": "neuraxpharm Arzneimittel GmbH",
    "nazwa": "Bupropion Neuraxpharm"
   },
+  "05909991443849": {
+   "podmiot": "Aflofarm Farmacja Polska Sp. z o.o.",
+   "nazwa": "Actimodan"
+  },
+  "05909991443856": {
+   "podmiot": "Aflofarm Farmacja Polska Sp. z o.o.",
+   "nazwa": "Actimodan"
+  },
+  "07640133688244": {
+   "podmiot": "Bristol-Myers Squibb Pharma EEIG",
+   "nazwa": "Reblozyl"
+  },
+  "07640133688251": {
+   "podmiot": "Bristol-Myers Squibb Pharma EEIG",
+   "nazwa": "Reblozyl"
+  },
   "07613326024891": {
    "podmiot": "Roche Registration GmbH",
    "nazwa": "Rozlytrek"
@@ -591,6 +687,106 @@
   "07613326024624": {
    "podmiot": "Roche Registration GmbH",
    "nazwa": "Rozlytrek"
+  },
+  "05397227701083": {
+   "podmiot": "Novartis Europharm Limited",
+   "nazwa": "Zolgensma"
+  },
+  "05397227701106": {
+   "podmiot": "Novartis Europharm Limited",
+   "nazwa": "Zolgensma"
+  },
+  "05397227701137": {
+   "podmiot": "Novartis Europharm Limited",
+   "nazwa": "Zolgensma"
+  },
+  "05397227701168": {
+   "podmiot": "Novartis Europharm Limited",
+   "nazwa": "Zolgensma"
+  },
+  "05397227701199": {
+   "podmiot": "Novartis Europharm Limited",
+   "nazwa": "Zolgensma"
+  },
+  "05397227702844": {
+   "podmiot": "Novartis Europharm Limited",
+   "nazwa": "Zolgensma"
+  },
+  "05397227702875": {
+   "podmiot": "Novartis Europharm Limited",
+   "nazwa": "Zolgensma"
+  },
+  "05397227702905": {
+   "podmiot": "Novartis Europharm Limited",
+   "nazwa": "Zolgensma"
+  },
+  "05397227701090": {
+   "podmiot": "Novartis Europharm Limited",
+   "nazwa": "Zolgensma"
+  },
+  "05397227701120": {
+   "podmiot": "Novartis Europharm Limited",
+   "nazwa": "Zolgensma"
+  },
+  "05397227701151": {
+   "podmiot": "Novartis Europharm Limited",
+   "nazwa": "Zolgensma"
+  },
+  "05397227701182": {
+   "podmiot": "Novartis Europharm Limited",
+   "nazwa": "Zolgensma"
+  },
+  "05397227702837": {
+   "podmiot": "Novartis Europharm Limited",
+   "nazwa": "Zolgensma"
+  },
+  "05397227702868": {
+   "podmiot": "Novartis Europharm Limited",
+   "nazwa": "Zolgensma"
+  },
+  "05397227702899": {
+   "podmiot": "Novartis Europharm Limited",
+   "nazwa": "Zolgensma"
+  },
+  "05397227701113": {
+   "podmiot": "Novartis Europharm Limited",
+   "nazwa": "Zolgensma"
+  },
+  "05397227701144": {
+   "podmiot": "Novartis Europharm Limited",
+   "nazwa": "Zolgensma"
+  },
+  "05397227702851": {
+   "podmiot": "Novartis Europharm Limited",
+   "nazwa": "Zolgensma"
+  },
+  "05397227701175": {
+   "podmiot": "Novartis Europharm Limited",
+   "nazwa": "Zolgensma"
+  },
+  "05397227702820": {
+   "podmiot": "Novartis Europharm Limited",
+   "nazwa": "Zolgensma"
+  },
+  "05397227702882": {
+   "podmiot": "Novartis Europharm Limited",
+   "nazwa": "Zolgensma"
+  },
+  "05397227702912": {
+   "podmiot": "Novartis Europharm Limited",
+   "nazwa": "Zolgensma"
+  },
+  "00351167143902": {
+   "podmiot": "Vertex Pharmaceuticals (Ireland) Ltd.",
+   "nazwa": "Kaftrio"
+  },
+  "08720165565009": {
+   "podmiot": "Blueprint Medicines (Netherlands) B.V.",
+   "nazwa": "AYVAKYT"
+  },
+  "08720165565016": {
+   "podmiot": "Blueprint Medicines (Netherlands) B.V.",
+   "nazwa": "AYVAKYT"
   },
   "05415062353677": {
    "podmiot": "Pfizer Europe MA EEIG",
@@ -696,9 +892,17 @@
    "podmiot": "Aurovitas Pharma Polska Sp. z o.o.",
    "nazwa": "Bellix"
   },
+  "05056261700055": {
+   "podmiot": "Porton Biopharma Limited",
+   "nazwa": "Erwinase"
+  },
   "05900411009164": {
    "podmiot": "Adamed Pharma S.A.",
    "nazwa": "Solitombo"
+  },
+  "07613326032322": {
+   "podmiot": "Roche Registration GmbH",
+   "nazwa": "Enspryng"
   },
   "05000456070058": {
    "podmiot": "AstraZeneca AB",
@@ -731,6 +935,22 @@
   "07613326029353": {
    "podmiot": "Roche Registration GmbH",
    "nazwa": "Polivy"
+  },
+  "05413787222452": {
+   "podmiot": "UCB Pharma S.A.",
+   "nazwa": "Bimzelx"
+  },
+  "05391524462890": {
+   "podmiot": "BioMarin International Ltd.",
+   "nazwa": "Voxzogo"
+  },
+  "05391524462906": {
+   "podmiot": "BioMarin International Ltd.",
+   "nazwa": "Voxzogo"
+  },
+  "05391524462913": {
+   "podmiot": "BioMarin International Ltd.",
+   "nazwa": "Voxzogo"
   },
   "09088885500694": {
    "podmiot": "Incyte Biosciences Distribution B.V.",
@@ -808,6 +1028,10 @@
    "podmiot": "Swedish Orphan Biovitrum AB (publ)",
    "nazwa": "Aspaveli"
   },
+  "00351167149409": {
+   "podmiot": "Vertex Pharmaceuticals (Ireland) Ltd.",
+   "nazwa": "Kaftrio"
+  },
   "05415062386538": {
    "podmiot": "Pfizer Europe MA EEIG",
    "nazwa": "Paxlovid"
@@ -819,6 +1043,10 @@
   "04057598013581": {
    "podmiot": "Bayer AG",
    "nazwa": "Kerendia"
+  },
+  "05702150155733": {
+   "podmiot": "H. Lundbeck A/S",
+   "nazwa": "Vyepti"
   },
   "05415062388037": {
    "podmiot": "Pfizer Europe MA EEIG",
@@ -892,9 +1120,17 @@
    "podmiot": "Blueprint Medicines (Netherlands) B.V.",
    "nazwa": "AYVAKYT"
   },
+  "08720165565153": {
+   "podmiot": "Blueprint Medicines (Netherlands) B.V.",
+   "nazwa": "AYVAKYT"
+  },
   "08054083024189": {
    "podmiot": "AbbVie Deutschland GmbH & Co. KG",
    "nazwa": "Rinvoq"
+  },
+  "05909991404741": {
+   "podmiot": "Sanofi Winthrop Industrie",
+   "nazwa": "Dupixent"
   },
   "08053689862294": {
    "podmiot": "IBSA Farmaceutici Italia S.r.l.",
@@ -951,6 +1187,10 @@
   "05413868121582": {
    "podmiot": "Janssen-Cilag International N.V.",
    "nazwa": "TECVAYLI"
+  },
+  "05038256999927": {
+   "podmiot": "Otsuka Pharmaceutical Netherlands B.V.",
+   "nazwa": "Lupkynis"
   },
   "04150181110077": {
    "podmiot": "Alnylam Netherlands B.V.",
@@ -1741,6 +1981,9 @@
   "tysabri": [
    "Biogen Netherlands B.V."
   ],
+  "petinimid": [
+   "G.L. Pharma GmbH"
+  ],
   "intuniv": [
    "Takeda Pharmaceuticals International AG"
   ],
@@ -1754,6 +1997,12 @@
    "Viatris Healthcare Limited",
    "InPharm Sp. z o.o.",
    "Delfarma Sp. z o.o."
+  ],
+  "kuvan": [
+   "BioMarin International Ltd."
+  ],
+  "grazax": [
+   "Alk-Abello A/S"
   ],
   "dysport": [
    "Ipsen Pharma"
@@ -1778,6 +2027,9 @@
   "vyndaqel": [
    "Pfizer Europe MA EEIG"
   ],
+  "ilaris": [
+   "Novartis Europharm Limited"
+  ],
   "forxiga": [
    "AstraZeneca AB"
   ],
@@ -1786,6 +2038,9 @@
   ],
   "perjeta": [
    "Roche Registration GmbH"
+  ],
+  "hyqvia": [
+   "Baxalta Innovations GmbH"
   ],
   "xtandi": [
    "Astellas Pharma Europe B.V."
@@ -1806,6 +2061,9 @@
   ],
   "entresto": [
    "Novartis Europharm Limited"
+  ],
+  "ferriprox": [
+   "Chiesi Farmaceutici S.p.A."
   ],
   "fycompa": [
    "Eisai GmbH"
@@ -1829,6 +2087,9 @@
   "tresiba": [
    "Novo Nordisk A/S"
   ],
+  "revestive": [
+   "Takeda Pharmaceuticals International AG Ireland Branch"
+  ],
   "jardiance": [
    "Boehringer Ingelheim International GmbH"
   ],
@@ -1849,6 +2110,9 @@
   ],
   "acarizax": [
    "Alk-Abello A/S"
+  ],
+  "trulicity": [
+   "Eli Lilly Nederland B.V."
   ],
   "cosentyx": [
    "Novartis Europharm Limited"
@@ -1921,6 +2185,9 @@
   ],
   "berinert 2000": [
    "CSL Behring GmbH"
+  ],
+  "alecensa": [
+   "Roche Registration GmbH"
   ],
   "suliqua": [
    "Sanofi Winthrop Industrie"
@@ -2006,6 +2273,12 @@
   "kymriah": [
    "Novartis Europharm Limited"
   ],
+  "yescarta": [
+   "Kite Pharma EU B.V."
+  ],
+  "cablivi": [
+   "Ablynx NV"
+  ],
   "braftovi": [
    "Pierre Fabre Medicament"
   ],
@@ -2015,8 +2288,17 @@
   "imfinzi": [
    "AstraZeneca AB"
   ],
+  "verzenios": [
+   "Eli Lilly Nederland B.V."
+  ],
+  "luxturna": [
+   "Novartis Europharm Limited"
+  ],
   "poteligeo": [
    "Kyowa Kirin Holdings B.V."
+  ],
+  "takhzyro": [
+   "Takeda Pharmaceuticals International AG"
   ],
   "epidyolex": [
    "Jazz Pharmaceuticals Ireland Ltd"
@@ -2076,8 +2358,17 @@
    "GlaxoSmithKline (Ireland) Limited",
    "GlaxoSmithKline Trading Services Limited"
   ],
+  "actimodan": [
+   "Aflofarm Farmacja Polska Sp. z o.o."
+  ],
+  "reblozyl": [
+   "Bristol-Myers Squibb Pharma EEIG"
+  ],
   "rozlytrek": [
    "Roche Registration GmbH"
+  ],
+  "zolgensma": [
+   "Novartis Europharm Limited"
   ],
   "ayvakyt": [
    "Blueprint Medicines (Netherlands) B.V."
@@ -2127,8 +2418,14 @@
   "bellix": [
    "Aurovitas Pharma Polska Sp. z o.o."
   ],
+  "erwinase": [
+   "Porton Biopharma Limited"
+  ],
   "solitombo": [
    "Adamed Pharma S.A."
+  ],
+  "enspryng": [
+   "Roche Registration GmbH"
   ],
   "efmody": [
    "Immedica Pharma AB",
@@ -2190,6 +2487,9 @@
   ],
   "kerendia": [
    "Bayer AG"
+  ],
+  "vyepti": [
+   "H. Lundbeck A/S"
   ],
   "ngenla": [
    "Pfizer Europe MA EEIG"
@@ -2259,6 +2559,9 @@
   ],
   "tecvayli": [
    "Janssen-Cilag International N.V."
+  ],
+  "lupkynis": [
+   "Otsuka Pharmaceutical Netherlands B.V."
   ],
   "amvuttra": [
    "Alnylam Netherlands B.V."
@@ -2397,6 +2700,9 @@
   ],
   "krazati": [
    "Bristol-Myers Squibb Pharma EEIG"
+  ],
+  "skyclarys": [
+   "Biogen Netherlands B.V."
   ],
   "elvanse": [
    "Takeda Pharmaceuticals International AG Ireland Branch"
