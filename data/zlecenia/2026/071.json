@@ -14,8 +14,8 @@
    "sha": "abe1f8d7ea148ab8a5fb241e63ed820e0cab6be7f71a2cff31f8716fe36cc399",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/071/RPT_abe1f8d7ea.txt",
-   "rozmiar": 428651,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/071_RPT_abe1f8d7_Zasady_20tworzenia_20wykazu_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/071_RPT_abe1f8d7_Zasady_20tworzenia_20wykazu_REOPTR.pdf",
+   "rozmiar": 428651
   },
   {
    "typ": "RPT",
@@ -24,8 +24,8 @@
    "sha": "30444a975213fbd13f182791f06243f0c780ef7cea285dea62dbd7128bff38ac",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/071/RPT_30444a9752.txt",
-   "rozmiar": 330070,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/071_RPT_30444a97_Materiay_20analityczne_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/071_RPT_30444a97_Materiay_20analityczne_REOPTR.pdf",
+   "rozmiar": 330070
   },
   {
    "typ": "REK",
@@ -34,8 +34,8 @@
    "sha": "82d0f87cc27763d8eceb92e20d83e17c42def587054c93fcfc3b5c7a31df68d3",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/071/REK_82d0f87cc2.txt",
-   "rozmiar": 170652,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/071_REK_82d0f87c_Wykaz_2030a_20gastroenterologia_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/071_REK_82d0f87c_Wykaz_2030a_20gastroenterologia_REOPTR.pdf",
+   "rozmiar": 170652
   }
  ],
  "zglaszajacy": [],

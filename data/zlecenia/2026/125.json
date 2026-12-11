@@ -16,8 +16,8 @@
    "sha": "43e9aeca09314d60a35947d9dc4b210a45dc77093073e72210354d7e0c7b6122",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/125/AW_43e9aeca09.txt",
-   "rozmiar": 7517610,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/125_AW_43e9aeca_125_OTOW.4130.9.2026_Codaxor_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/125_AW_43e9aeca_125_OTOW.4130.9.2026_Codaxor_APD.pdf",
+   "rozmiar": 7517610
   },
   {
    "typ": "AW",
@@ -25,8 +25,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/125/AW/125_OTOW.4130.9.2026_Codaxor_AK.pdf",
    "sha": "fe3e90aee27bc721f33a62ba5277db007b26434591a70ccd8fe6fc112c7e0f28",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 9759658,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/125_AW_fe3e90ae_125_OTOW.4130.9.2026_Codaxor_AK.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/125_AW_fe3e90ae_125_OTOW.4130.9.2026_Codaxor_AK.pdf",
+   "rozmiar": 9759658
   },
   {
    "typ": "AW",
@@ -34,8 +34,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/125/AW/125_OTOW.4130.9.2026_Codaxor_AE.pdf",
    "sha": "c7f85e3cd15d31cd45bd1a858c781795703b2cdde074f111ebf599128eb8bdc8",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 3474940,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/125_AW_c7f85e3c_125_OTOW.4130.9.2026_Codaxor_AE.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/125_AW_c7f85e3c_125_OTOW.4130.9.2026_Codaxor_AE.pdf",
+   "rozmiar": 3474940
   },
   {
    "typ": "AW",
@@ -43,8 +43,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/125/AW/125_OTOW.4130.9.2026_Codaxor_BIA.pdf",
    "sha": "e4c1d2b4abf597c43b84573d086f6a35cd4a8e97777ee68c24360f707240e665",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 3469604,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/125_AW_e4c1d2b4_125_OTOW.4130.9.2026_Codaxor_BIA.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/125_AW_e4c1d2b4_125_OTOW.4130.9.2026_Codaxor_BIA.pdf",
+   "rozmiar": 3469604
   },
   {
    "typ": "AW",
@@ -52,8 +52,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/125/AW/125_OTOW.4130.9.2026_Codaxor_UZUP.pdf",
    "sha": "792c572fd0e5e831d5aad867c5e0883d532599c246a9e783b5a15498b82ccd39",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 4716187,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/125_AW_792c572f_125_OTOW.4130.9.2026_Codaxor_UZUP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/125_AW_792c572f_125_OTOW.4130.9.2026_Codaxor_UZUP.pdf",
+   "rozmiar": 4716187
   },
   {
    "typ": "AWA",
@@ -62,8 +62,8 @@
    "sha": "d86f4fe85d45db58fe818e65d6c5d7beef1094290746e48050c71dc5a8c301f3",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/125/AWA_d86f4fe85d.txt",
-   "rozmiar": 6043744,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/125_AWA_d86f4fe8_125_OTOW.4130.9.2026_Codaxor_BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/125_AWA_d86f4fe8_125_OTOW.4130.9.2026_Codaxor_BIP.pdf",
+   "rozmiar": 6043744
   },
   {
    "typ": "UW",
@@ -71,8 +71,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/125/UW/125_uwagi_do_analizy%20OTOW.4130.9.2026_Codaxor.docx",
    "sha": "3f5e84b69e82c3effe578c8771b90166fddf4b3d29c39cfcc4fc098d6e5cf7a6",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 44358,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/125_UW_3f5e84b6_125_uwagi_do_analizy_20OTOW.4130.9.2026_Codaxor.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/125_UW_3f5e84b6_125_uwagi_do_analizy_20OTOW.4130.9.2026_Codaxor.docx",
+   "rozmiar": 44358
   },
   {
    "typ": "SRP",
@@ -81,8 +81,8 @@
    "sha": "6b9b608ed86c9968cf0234877b40283d91bc0f6c6ac85ef38bc844cf870081f9",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/125/SRP_6b9b608ed8.txt",
-   "rozmiar": 386700,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/125_SRP_6b9b608e_261102.317.173_20Codaxor_20artyku_2035_20zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/125_SRP_6b9b608e_261102.317.173_20Codaxor_20artyku_2035_20zacz.pdf",
+   "rozmiar": 386700
   },
   {
    "typ": "REK",
@@ -91,8 +91,8 @@
    "sha": "a2705f8c93329851e94ce708602be9d54ffc721db7872474f5d0c1dcf02d3d5c",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/125/REK_a2705f8c93.txt",
-   "rozmiar": 676011,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/125_REK_a2705f8c_Rekomendacja_20179_2026_20Codaxor_20Biuletyn_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/125_REK_a2705f8c_Rekomendacja_20179_2026_20Codaxor_20Biuletyn_REOPTR.pdf",
+   "rozmiar": 676011
   }
  ],
  "zglaszajacy": [

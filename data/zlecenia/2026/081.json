@@ -15,8 +15,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/081/AW/81_AW_Filspari_APD_2026_01_23_czarne_bezpieczne.pdf",
    "sha": "956df82e55d0b29a4f683fd9b146829c474533a7cb502138b68cec64bcf596a1",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 8872803,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/081_AW_956df82e_81_AW_Filspari_APD_2026_01_23_czarne_bezpieczne.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/081_AW_956df82e_81_AW_Filspari_APD_2026_01_23_czarne_bezpieczne.pdf",
+   "rozmiar": 8872803
   },
   {
    "typ": "AW",
@@ -24,8 +24,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/081/AW/81_AW_Filspari_AK_2026_01_23_czarne_bezpieczne.pdf",
    "sha": "0884fa9e51fc3306b524022e092ecbe63dd2caf7edc1803619f1fdd9c7e09db8",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 21694588,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/081_AW_0884fa9e_81_AW_Filspari_AK_2026_01_23_czarne_bezpieczne.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/081_AW_0884fa9e_81_AW_Filspari_AK_2026_01_23_czarne_bezpieczne.pdf",
+   "rozmiar": 21694588
   },
   {
    "typ": "AW",
@@ -33,8 +33,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/081/AW/81_AW_Filspari_AE_2026_01_23_czarne_bezpieczne.pdf",
    "sha": "e5ce82a00dcc2e5dab7b081ba5236589168bcfef0ebec75dfa756f39b4738542",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 8970795,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/081_AW_e5ce82a0_81_AW_Filspari_AE_2026_01_23_czarne_bezpieczne.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/081_AW_e5ce82a0_81_AW_Filspari_AE_2026_01_23_czarne_bezpieczne.pdf",
+   "rozmiar": 8970795
   },
   {
    "typ": "AW",
@@ -42,8 +42,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/081/AW/81_AW_Filspari_BIA_2026_01_23_czarne_bezpieczne.pdf",
    "sha": "260c101c1499049b7e80f6489fffdcd1e58bf547a91348688a4607607d3e4f7f",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 7970543,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/081_AW_260c101c_81_AW_Filspari_BIA_2026_01_23_czarne_bezpieczne.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/081_AW_260c101c_81_AW_Filspari_BIA_2026_01_23_czarne_bezpieczne.pdf",
+   "rozmiar": 7970543
   },
   {
    "typ": "AW",
@@ -51,8 +51,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/081/AW/81_AW_Filspari_odpowiedzi_minimalne_czarne_bezpieczne.pdf",
    "sha": "f0fa567cb768eb2d0cfe506a2eb30982f6021dc3dc1b1adadf335a1ca247fe30",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 11974244,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/081_AW_f0fa567c_81_AW_Filspari_odpowiedzi_minimalne_czarne_bezpieczne.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/081_AW_f0fa567c_81_AW_Filspari_odpowiedzi_minimalne_czarne_bezpieczne.pdf",
+   "rozmiar": 11974244
   },
   {
    "typ": "AWA",
@@ -61,8 +61,8 @@
    "sha": "72435bce41c0c0a9a5e587c9abd35eab3bc262750cb06e2c2771c37e58ef6916",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/081/AWA_72435bce41.txt",
-   "rozmiar": 1341679,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/081_AWA_72435bce_81_AWA_20Filspari_20BIP_20do_20zabezpieczenia_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/081_AWA_72435bce_81_AWA_20Filspari_20BIP_20do_20zabezpieczenia_REOPTR.pdf",
+   "rozmiar": 1341679
   },
   {
    "typ": "UW",
@@ -70,8 +70,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/081/UW/81_UW_FORM_OTAP.4131.6.2026_Filspari.docx",
    "sha": "0b5d88f11dc4b86c88f341ec7ba9f38ba1945a2bb4a42ae0a3b1bd311aad7505",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 47075,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/081_UW_0b5d88f1_81_UW_FORM_OTAP.4131.6.2026_Filspari.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/081_UW_0b5d88f1_81_UW_FORM_OTAP.4131.6.2026_Filspari.docx",
+   "rozmiar": 47075
   },
   {
    "typ": "SRP",
@@ -80,8 +80,8 @@
    "sha": "dd44fbce297269fa03de6efd731d758baad36a434c9b362ae73e6903e3043277",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/081/SRP_dd44fbce29.txt",
-   "rozmiar": 575407,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/081_SRP_dd44fbce_260831.251.125_20Filspari_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/081_SRP_dd44fbce_260831.251.125_20Filspari_20artyku_2035_20zacz_20BIP_20REOPTR.pdf",
+   "rozmiar": 575407
   },
   {
    "typ": "REK",
@@ -90,8 +90,8 @@
    "sha": "a3aceaa739432e5bd11fe43a80452ec855ac19f7c3dca162aaf6d18e02e9dadf",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/081/REK_a3aceaa739.txt",
-   "rozmiar": 645189,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/081_REK_a3aceaa7_2026_2009_2002_20Rekomendacja_20131_2026_20Filspari_20Publikacja_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/081_REK_a3aceaa7_2026_2009_2002_20Rekomendacja_20131_2026_20Filspari_20Publikacja_REOPTR.pdf",
+   "rozmiar": 645189
   }
  ],
  "zglaszajacy": [

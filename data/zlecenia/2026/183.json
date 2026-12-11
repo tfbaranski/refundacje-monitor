@@ -15,8 +15,8 @@
    "sha": "a30a0e170b8dfc44a60d8d0b5b06c19e57d5f46a60b23f66040eba892d8fa22b",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/183/RPT_a30a0e170b.txt",
-   "rozmiar": 600580,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/183_RPT_a30a0e17_Raport_Reanstep_Nerki_Dorosli_BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/183_RPT_a30a0e17_Raport_Reanstep_Nerki_Dorosli_BIP.pdf",
+   "rozmiar": 600580
   },
   {
    "typ": "SRP",
@@ -25,8 +25,8 @@
    "sha": "924f5065fcfbfec7be2214f5ab6418d046995c4bf6e5df70d8b89653ff7620c4",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/183/SRP_924f5065fc.txt",
-   "rozmiar": 393658,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/183_SRP_924f5065_20261026.298.156_20Renastep_20artyku_2039_20zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/183_SRP_924f5065_20261026.298.156_20Renastep_20artyku_2039_20zacz.pdf",
+   "rozmiar": 393658
   },
   {
    "typ": "REK",
@@ -35,8 +35,8 @@
    "sha": "dd7273604eead3ae3478ec9e6ea46463db0d4867421a715dfff98e1f8287e89f",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/183/REK_dd7273604e.txt",
-   "rozmiar": 658821,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/183_REK_dd727360_Rekomendacja_20nr_20162_2026_20Renastep_20BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/183_REK_dd727360_Rekomendacja_20nr_20162_2026_20Renastep_20BIP.pdf",
+   "rozmiar": 658821
   }
  ],
  "zglaszajacy": [],

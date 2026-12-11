@@ -14,8 +14,8 @@
    "sha": "d35c0e888dfc997fcc19a31cd82a253934df4508bdd4b5db03f0c2454e6832a8",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/103/RPT_d35c0e888d.txt",
-   "rozmiar": 2305902,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/103_RPT_d35c0e88_RAPORT_20Wskaznik_20albumina_20do_20kreatyniny_20w_20probce_20moczu.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/103_RPT_d35c0e88_RAPORT_20Wskaznik_20albumina_20do_20kreatyniny_20w_20probce_20moczu.pdf",
+   "rozmiar": 2305902
   },
   {
    "typ": "SRP",
@@ -24,8 +24,8 @@
    "sha": "26edca5a039a5d0965d18a6db63a452a7cab0fe00048f9176510c1aa21541b8e",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/103/SRP_26edca5a03.txt",
-   "rozmiar": 418376,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/103_SRP_26edca5a_260914.265.133_20Wskaznik_20albumina-kreatynina_20artyku_2031h_20zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/103_SRP_26edca5a_260914.265.133_20Wskaznik_20albumina-kreatynina_20artyku_2031h_20zacz.pdf",
+   "rozmiar": 418376
   },
   {
    "typ": "REK",
@@ -34,8 +34,8 @@
    "sha": "f7d49adf5a9464f3441bfe8b4cc312fd836b16f167182b77c1d318dd896b55ce",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/103/REK_f7d49adf5a.txt",
-   "rozmiar": 162176,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/103_REK_f7d49adf_Rekomendacja_20139_202026_20Wskaznik_20albumina_kreatynina.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/103_REK_f7d49adf_Rekomendacja_20139_202026_20Wskaznik_20albumina_kreatynina.pdf",
+   "rozmiar": 162176
   }
  ],
  "zglaszajacy": [],

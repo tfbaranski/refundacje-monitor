@@ -14,8 +14,8 @@
    "sha": "8eeadd391699d88dfebf09d9d2fd0842ecb3f8c439a16dc57504c71aae45bbad",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/102/RPT_8eeadd3916.txt",
-   "rozmiar": 2939247,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/102_RPT_8eeadd39_Raport_20Kompleksowa_20opieka_20specjalistyczna_20bariatryczna_20-_20kwalifikacja_20.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/102_RPT_8eeadd39_Raport_20Kompleksowa_20opieka_20specjalistyczna_20bariatryczna_20-_20kwalifikacja_20.pdf",
+   "rozmiar": 2939247
   },
   {
    "typ": "SRP",
@@ -24,8 +24,8 @@
    "sha": "3f7c80e1f8144df810bc27a17dc8ac28c3523ce573b0403ce13b1e84926f478c",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/102/SRP_3f7c80e1f8.txt",
-   "rozmiar": 473177,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/102_SRP_3f7c80e1_Stanowisko_20Rady_20Przejrzystosci_20_KOS_BAR_.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/102_SRP_3f7c80e1_Stanowisko_20Rady_20Przejrzystosci_20_KOS_BAR_.pdf",
+   "rozmiar": 473177
   },
   {
    "typ": "REK",
@@ -34,8 +34,8 @@
    "sha": "97889caa326055c8dcb5b09c05e933eb6c5aff2dd95e4ca3614fdf5f8a345332",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/102/REK_97889caa32.txt",
-   "rozmiar": 702831,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/102_REK_97889caa_Rekomendacja_2093_202026_20.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/102_REK_97889caa_Rekomendacja_2093_202026_20.pdf",
+   "rozmiar": 702831
   }
  ],
  "zglaszajacy": [],

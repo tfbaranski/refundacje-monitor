@@ -15,8 +15,8 @@
    "sha": "3c0bec00995830803250e946247d5ea3e4cfe7baf37bc903835e9548049a8a1a",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/093/RPT_3c0bec0099.txt",
-   "rozmiar": 1096523,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/093_RPT_3c0bec00_093_DRTM.4121.1.2026_20Zmiany_20w_20programie_20B.44._20BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/093_RPT_3c0bec00_093_DRTM.4121.1.2026_20Zmiany_20w_20programie_20B.44._20BIP_REOPTR.pdf",
+   "rozmiar": 1096523
   },
   {
    "typ": "ORP",
@@ -25,8 +25,8 @@
    "sha": "28217034674f45b40a3e1761cfd1c06a5e781f309492ce80df543e606b3d5550",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/093/ORP_2821703467.txt",
-   "rozmiar": 408132,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/093_ORP_28217034_260629.178.94_20Program_20lekowy_20B.44_20artyku_2031s_20zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/093_ORP_28217034_260629.178.94_20Program_20lekowy_20B.44_20artyku_2031s_20zacz.pdf",
+   "rozmiar": 408132
   },
   {
    "typ": "OPZ",
@@ -35,8 +35,8 @@
    "sha": "72b595539f8ad8b5943a9afc5fe7eaa66bf5faec62db83b3bc0b7061d4f7d974",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/093/OPZ_72b595539f.txt",
-   "rozmiar": 303754,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/093_OPZ_72b59553_2026_2007_2003_20Opinia_20zmiany_20program_20lekowy_20B.44_20Biulety_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/093_OPZ_72b59553_2026_2007_2003_20Opinia_20zmiany_20program_20lekowy_20B.44_20Biulety_REOPTR.pdf",
+   "rozmiar": 303754
   }
  ],
  "zglaszajacy": [],

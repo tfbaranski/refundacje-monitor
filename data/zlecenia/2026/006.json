@@ -16,8 +16,8 @@
    "sha": "6c25b8956bb8088356ba634afb792ade02c31a8c7b434b8673c801606419a644",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/006/AW_6c25b8956b.txt",
-   "rozmiar": 4165133,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/006_AW_6c25b895_6_Lyvdelzi_DOWM.4131.2.2026_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/006_AW_6c25b895_6_Lyvdelzi_DOWM.4131.2.2026_APD.pdf",
+   "rozmiar": 4165133
   },
   {
    "typ": "AW",
@@ -25,8 +25,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/006/AW/6_Lyvdelzi_DOWM.4131.2.2026_AKL.pdf",
    "sha": "bf4d506219a1b045a45b1ab46d47fc9f7b6b9b6619ce1ea6471061d89467627a",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 7392831,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/006_AW_bf4d5062_6_Lyvdelzi_DOWM.4131.2.2026_AKL.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/006_AW_bf4d5062_6_Lyvdelzi_DOWM.4131.2.2026_AKL.pdf",
+   "rozmiar": 7392831
   },
   {
    "typ": "AW",
@@ -34,8 +34,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/006/AW/6_Lyvdelzi_DOWM.4131.2.2026_AE.pdf",
    "sha": "d2f296e40ce4f86397a492d3ffff804d955d91faf66a7846d6b3a8cf8bebccf3",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 11107510,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/006_AW_d2f296e4_6_Lyvdelzi_DOWM.4131.2.2026_AE.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/006_AW_d2f296e4_6_Lyvdelzi_DOWM.4131.2.2026_AE.pdf",
+   "rozmiar": 11107510
   },
   {
    "typ": "AW",
@@ -43,8 +43,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/006/AW/6_Lyvdelzi_DOWM.4131.2.2026_BIA.pdf",
    "sha": "f32b83efea76fa0e6be578b0e97424c2940ba36a8b81aa1f952c4f3add8e0d61",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 4767305,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/006_AW_f32b83ef_6_Lyvdelzi_DOWM.4131.2.2026_BIA.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/006_AW_f32b83ef_6_Lyvdelzi_DOWM.4131.2.2026_BIA.pdf",
+   "rozmiar": 4767305
   },
   {
    "typ": "AW",
@@ -52,8 +52,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/006/AW/6_Lyvdelzi_DOWM.4131.2.2026_AE_i_BIA.pdf",
    "sha": "ef3e5cc78c68bce1561afc99ab437d463c45bdb7cfae8a24c95f0d01ff342e2b",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 2317193,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/006_AW_ef3e5cc7_6_Lyvdelzi_DOWM.4131.2.2026_AE_i_BIA.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/006_AW_ef3e5cc7_6_Lyvdelzi_DOWM.4131.2.2026_AE_i_BIA.pdf",
+   "rozmiar": 2317193
   },
   {
    "typ": "AW",
@@ -61,8 +61,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/006/AW/6_Lyvdelzi_DOWM.4131.2.2026_odp_wym_min.pdf",
    "sha": "d08549012f9b7af2ecc3c03fd966d32963cb69c32b2d268a38ed5fcfd4f2ac4d",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 663365,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/006_AW_d0854901_6_Lyvdelzi_DOWM.4131.2.2026_odp_wym_min.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/006_AW_d0854901_6_Lyvdelzi_DOWM.4131.2.2026_odp_wym_min.pdf",
+   "rozmiar": 663365
   },
   {
    "typ": "AWA",
@@ -71,8 +71,8 @@
    "sha": "3327ad7f5f681c7e9bbf142a2479c21cc56853f237418d4d49a19c917846e254",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/006/AWA_3327ad7f5f.txt",
-   "rozmiar": 1335133,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/006_AWA_3327ad7f_6_Lyvdelzi_DOWM.4131.2.2026_AWA_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/006_AWA_3327ad7f_6_Lyvdelzi_DOWM.4131.2.2026_AWA_BIP_REOPTR.pdf",
+   "rozmiar": 1335133
   },
   {
    "typ": "AWA",
@@ -81,8 +81,8 @@
    "sha": "b3a4fd0cbe4dea12f48865659f264cdbf18457e09807b5df31fffcc5a4f13192",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/006/AWA_b3a4fd0cbe.txt",
-   "rozmiar": 179349,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/006_AWA_b3a4fd0c_6_20ERRATA_20DOWM.4131.2.2026_20Lyvdelzi_20BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/006_AWA_b3a4fd0c_6_20ERRATA_20DOWM.4131.2.2026_20Lyvdelzi_20BIP_REOPTR.pdf",
+   "rozmiar": 179349
   },
   {
    "typ": "UW",
@@ -90,8 +90,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/006/UW/6%20formularz%20uwag%20DOWM.4131.2.2026%20Lyvdelzi.docx",
    "sha": "47a360febdd196e7ad5b4b5c4667c2bb640b9d0c6a0f5c85ac53f970128881a8",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 44551,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/006_UW_47a360fe_6_20formularz_20uwag_20DOWM.4131.2.2026_20Lyvdelzi.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/006_UW_47a360fe_6_20formularz_20uwag_20DOWM.4131.2.2026_20Lyvdelzi.docx",
+   "rozmiar": 44551
   },
   {
    "typ": "SRP",
@@ -100,8 +100,8 @@
    "sha": "e7da48b0f011cb713615f3ff9bf0f4d3bb0e7924075d5a40435c62c811af5d9d",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/006/SRP_e7da48b0f0.txt",
-   "rozmiar": 417428,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/006_SRP_e7da48b0_260427.129.55_20Lyvdelzi_20zapalenie_20drog_20zociowych_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/006_SRP_e7da48b0_260427.129.55_20Lyvdelzi_20zapalenie_20drog_20zociowych_20artyku_2035_20zacz_20BIP_20REOPTR.pdf",
+   "rozmiar": 417428
   },
   {
    "typ": "REK",
@@ -110,8 +110,8 @@
    "sha": "c0292df99ea8b7e048be9efe4d931100448af7b920130c170fa88dddee578b79",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/006/REK_c0292df99e.txt",
-   "rozmiar": 440162,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/006_REK_c0292df9_2026_2004_2028_20Rekomendacja_2060_2026_20Lyvdelzi_Publikacja_20BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/006_REK_c0292df9_2026_2004_2028_20Rekomendacja_2060_2026_20Lyvdelzi_Publikacja_20BIP_REOPTR.pdf",
+   "rozmiar": 440162
   }
  ],
  "zglaszajacy": [

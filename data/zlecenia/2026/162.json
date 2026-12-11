@@ -14,8 +14,8 @@
    "sha": "0ddda17d1e643eef72535e618c92541855a4feb546fe6de981fb52af09676c4d",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/162/RPT_0ddda17d1e.txt",
-   "rozmiar": 1424557,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/162_RPT_0ddda17d_Raport.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/162_RPT_0ddda17d_Raport.pdf",
+   "rozmiar": 1424557
   },
   {
    "typ": "SRP",
@@ -24,8 +24,8 @@
    "sha": "ceedf1bf3c5c764865f4e80ca86cefb02a1ed8754a58a0beb38f9175c17dab78",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/162/SRP_ceedf1bf3c.txt",
-   "rozmiar": 417012,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/162_SRP_ceedf1bf_260831.250.124_20Porada_20infekcyjna_20artyku_2031c_20zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/162_SRP_ceedf1bf_260831.250.124_20Porada_20infekcyjna_20artyku_2031c_20zacz.pdf",
+   "rozmiar": 417012
   },
   {
    "typ": "REK",
@@ -34,8 +34,8 @@
    "sha": "3045e9f09ffb9893f17689e4b35d5e206bd6cfa3ae5dea9bcec01c015d5e4067",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/162/REK_3045e9f09f.txt",
-   "rozmiar": 653623,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/162_REK_3045e9f0_Rekomendacja_20130_202026_20Porada_20infekcyjna_20pielegniarki.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/162_REK_3045e9f0_Rekomendacja_20130_202026_20Porada_20infekcyjna_20pielegniarki.pdf",
+   "rozmiar": 653623
   }
  ],
  "zglaszajacy": [],

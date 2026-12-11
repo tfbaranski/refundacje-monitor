@@ -16,8 +16,8 @@
    "sha": "0bf3ffdbb6debb3b9c6dff09447112e9bda2dbd5cd7e8044dd00bd9afcb4474e",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/013/AW_0bf3ffdbb6.txt",
-   "rozmiar": 1201873,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/013_AW_0bf3ffdb_13_Voraxaze_DOWM.4131.4.2026_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/013_AW_0bf3ffdb_13_Voraxaze_DOWM.4131.4.2026_APD.pdf",
+   "rozmiar": 1201873
   },
   {
    "typ": "AW",
@@ -25,8 +25,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/013/AW/13_Voraxaze_DOWM.4131.4.2026_%20analiza%20wykonalności%20programu%20lekowego_REOPTR.pdf",
    "sha": "3570b7c8ea6ae4c3f0a53796ec99d9c4786ff21cd4b52bb9c49573fec1215e52",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 471996,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/013_AW_3570b7c8_13_Voraxaze_DOWM.4131.4.2026__20analiza_20wykonalnosci_20programu_20lekowego_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/013_AW_3570b7c8_13_Voraxaze_DOWM.4131.4.2026__20analiza_20wykonalnosci_20programu_20lekowego_REOPTR.pdf",
+   "rozmiar": 471996
   },
   {
    "typ": "AW",
@@ -34,8 +34,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/013/AW/13_Voraxaze_DOWM.4131.4.2026_AKL.pdf",
    "sha": "ef25415347e541cf8fa4a5317295b9968d110de5e4c854489bdbed71c826cd22",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 3783417,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/013_AW_ef254153_13_Voraxaze_DOWM.4131.4.2026_AKL.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/013_AW_ef254153_13_Voraxaze_DOWM.4131.4.2026_AKL.pdf",
+   "rozmiar": 3783417
   },
   {
    "typ": "AW",
@@ -43,8 +43,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/013/AW/13_Voraxaze_DOWM.4131.4.2026_AE.pdf",
    "sha": "4136b7ac3b673123d82caf2e41b2519cd147fd8764485dfd169b25f245ccf627",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 3751530,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/013_AW_4136b7ac_13_Voraxaze_DOWM.4131.4.2026_AE.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/013_AW_4136b7ac_13_Voraxaze_DOWM.4131.4.2026_AE.pdf",
+   "rozmiar": 3751530
   },
   {
    "typ": "AW",
@@ -52,8 +52,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/013/AW/13_Voraxaze_DOWM.4131.4.2026_BIA.pdf",
    "sha": "71a277121cd7a6f79b6913a085dc125f3f418a7fed1df11b884da42a7ae730d9",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 1192597,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/013_AW_71a27712_13_Voraxaze_DOWM.4131.4.2026_BIA.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/013_AW_71a27712_13_Voraxaze_DOWM.4131.4.2026_BIA.pdf",
+   "rozmiar": 1192597
   },
   {
    "typ": "AW",
@@ -61,8 +61,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/013/AW/13_Voraxaze_DOWM.4131.4.2026_odp_wym_min.pdf",
    "sha": "5d4aa37b53b6d8ba6fe2db7f252de75d163da1b677b4ebe9fd8f35f8b2ccca9b",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 221002,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/013_AW_5d4aa37b_13_Voraxaze_DOWM.4131.4.2026_odp_wym_min.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/013_AW_5d4aa37b_13_Voraxaze_DOWM.4131.4.2026_odp_wym_min.pdf",
+   "rozmiar": 221002
   },
   {
    "typ": "AWA",
@@ -71,8 +71,8 @@
    "sha": "ba044d0934cac42da9e009eed15c29e2ed0ebc8f1660b5e8d38c2a3e615ae62a",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/013/AWA_ba044d0934.txt",
-   "rozmiar": 1053113,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/013_AWA_ba044d09_13_Voraxaze_DOWM.4131.4.2026_AWA_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/013_AWA_ba044d09_13_Voraxaze_DOWM.4131.4.2026_AWA_BIP_REOPTR.pdf",
+   "rozmiar": 1053113
   },
   {
    "typ": "UW",
@@ -80,8 +80,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/013/UW/13%20formularz%20uwag%20DOWM.4131.4.2026%20Voraxaze.docx",
    "sha": "3ef1f78a48cb836e72f52a9a76117d2d6289362e3de502b0fcf90c5b7e3bd772",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 44552,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/013_UW_3ef1f78a_13_20formularz_20uwag_20DOWM.4131.4.2026_20Voraxaze.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/013_UW_3ef1f78a_13_20formularz_20uwag_20DOWM.4131.4.2026_20Voraxaze.docx",
+   "rozmiar": 44552
   },
   {
    "typ": "SRP",
@@ -90,8 +90,8 @@
    "sha": "6fc000ed2c991af24c199a689817306523b8e6ced646a76f97543bc3e47ce89e",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/013/SRP_6fc000ed2c.txt",
-   "rozmiar": 498387,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/013_SRP_6fc000ed_260504.136.60_20Voraxaze_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/013_SRP_6fc000ed_260504.136.60_20Voraxaze_20artyku_2035_20zacz_20BIP_20REOPTR.pdf",
+   "rozmiar": 498387
   },
   {
    "typ": "REK",
@@ -100,8 +100,8 @@
    "sha": "36aebcaf114323744586ecf0870ced765223b378c567b8058ac1ffe85b6d0043",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/013/REK_36aebcaf11.txt",
-   "rozmiar": 516327,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/013_REK_36aebcaf_Rekomendacja_20nr_2065_2026_20do_20zlecenia_20MZ_20nr_2013_2026_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/013_REK_36aebcaf_Rekomendacja_20nr_2065_2026_20do_20zlecenia_20MZ_20nr_2013_2026_REOPTR.pdf",
+   "rozmiar": 516327
   }
  ],
  "zglaszajacy": [

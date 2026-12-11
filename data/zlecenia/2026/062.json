@@ -15,8 +15,8 @@
    "sha": "c37e848967b4fc447c2ae371c64bc2daa655bf9f5bc0eae260e45b7612a0641e",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/062/RPT_c37e848967.txt",
-   "rozmiar": 585127,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/062_RPT_c37e8489_Raport_Iwilfin_BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/062_RPT_c37e8489_Raport_Iwilfin_BIP.pdf",
+   "rozmiar": 585127
   },
   {
    "typ": "SRP",
@@ -25,8 +25,8 @@
    "sha": "700cedcf3ee1ea43d573b9b499c7446f6b554302ab849a3f3fefc7c6fca70306",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/062/SRP_700cedcf3e.txt",
-   "rozmiar": 374686,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/062_SRP_700cedcf_260706.182.86_20Iwilfin_20artyku_2039_20zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/062_SRP_700cedcf_260706.182.86_20Iwilfin_20artyku_2039_20zacz.pdf",
+   "rozmiar": 374686
   },
   {
    "typ": "REK",
@@ -35,8 +35,8 @@
    "sha": "8bfc59f8b70cedfda95df26199bb85a0737dd43a8ccd9fc6a46d2ad4399cde4f",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/062/REK_8bfc59f8b7.txt",
-   "rozmiar": 658490,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/062_REK_8bfc59f8_2026_2007_2010_20Rekomendacja_2092_2026_20Iwilfin_20Biuletyn.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/062_REK_8bfc59f8_2026_2007_2010_20Rekomendacja_2092_2026_20Iwilfin_20Biuletyn.pdf",
+   "rozmiar": 658490
   }
  ],
  "zglaszajacy": [],

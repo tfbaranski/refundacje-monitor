@@ -17,8 +17,8 @@
    "sha": "6d1158589e6d647d661b03d06e7a8a8ef81d71bcbed68425a0da0434e54618c9",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/009/AW_6d1158589e.txt",
-   "rozmiar": 1572863,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/009_AW_6d115858_9_AW_OTAD.4131.2.2026_Skyrizi_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/009_AW_6d115858_9_AW_OTAD.4131.2.2026_Skyrizi_APD.pdf",
+   "rozmiar": 1572863
   },
   {
    "typ": "AW",
@@ -26,8 +26,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/009/AW/9_AW_OTAD.4131.2.2026_Skyrizi_AKL.pdf",
    "sha": "72ddb8edb328c4a236338322cf3ef5a5d4c26edab60dbfcb1d02dac3eae7b8f5",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 3697589,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/009_AW_72ddb8ed_9_AW_OTAD.4131.2.2026_Skyrizi_AKL.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/009_AW_72ddb8ed_9_AW_OTAD.4131.2.2026_Skyrizi_AKL.pdf",
+   "rozmiar": 3697589
   },
   {
    "typ": "AW",
@@ -35,8 +35,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/009/AW/9_AW_OTAD.4131.2.2026_Skyrizi_AE.pdf",
    "sha": "d8afbcd04388afa6449bbdf2fd268b9dfcc82c7981e54e20ae7bcc6c918c0ce2",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 3436487,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/009_AW_d8afbcd0_9_AW_OTAD.4131.2.2026_Skyrizi_AE.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/009_AW_d8afbcd0_9_AW_OTAD.4131.2.2026_Skyrizi_AE.pdf",
+   "rozmiar": 3436487
   },
   {
    "typ": "AW",
@@ -44,8 +44,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/009/AW/9_AW_OTAD.4131.2.2026_Skyrizi_BIA.pdf",
    "sha": "cdc44811b720b681fd43e4131901ce258d354a0b52da8602d43844092bd84bda",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 981962,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/009_AW_cdc44811_9_AW_OTAD.4131.2.2026_Skyrizi_BIA.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/009_AW_cdc44811_9_AW_OTAD.4131.2.2026_Skyrizi_BIA.pdf",
+   "rozmiar": 981962
   },
   {
    "typ": "AW",
@@ -53,8 +53,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/009/AW/9_AW_OTAD.4131.2.2026_Skyrizi_ODP.pdf",
    "sha": "869493a65d0d21d9d27f2b0bf9d4f620bd661a07ec02d6b05d9fb25fad000e32",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 309159,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/009_AW_869493a6_9_AW_OTAD.4131.2.2026_Skyrizi_ODP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/009_AW_869493a6_9_AW_OTAD.4131.2.2026_Skyrizi_ODP.pdf",
+   "rozmiar": 309159
   },
   {
    "typ": "AWA",
@@ -63,8 +63,8 @@
    "sha": "b081a4d30a5c687e7cacb3b3264a4de954615c8fe9859e9fed85485e46fbc83d",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/009/AWA_b081a4d30a.txt",
-   "rozmiar": 1138116,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/009_AWA_b081a4d3_9_AWA_OTAD.4131.2.2026_Skyrizi_BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/009_AWA_b081a4d3_9_AWA_OTAD.4131.2.2026_Skyrizi_BIP.pdf",
+   "rozmiar": 1138116
   },
   {
    "typ": "UW",
@@ -72,8 +72,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/009/UW/9_UW_FORM_OTAD.4131.2.2026_Skyrizi.docx",
    "sha": "1b09915770bdea3d7432b9ccd67934e9ae3f3ad2cc5452afbb406cfef82fca40",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 43906,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/009_UW_1b099157_9_UW_FORM_OTAD.4131.2.2026_Skyrizi.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/009_UW_1b099157_9_UW_FORM_OTAD.4131.2.2026_Skyrizi.docx",
+   "rozmiar": 43906
   },
   {
    "typ": "SRP",
@@ -82,8 +82,8 @@
    "sha": "5976a498d44a37f3645cfd8e195d6bba796049f6fab59027e5396a8ee64ff78e",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/009/SRP_5976a498d4.txt",
-   "rozmiar": 396960,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/009_SRP_5976a498_260330.077.38_20Skyrizi_20zapalenie_20jelita_20artyku_2035_zacz_20_2__BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/009_SRP_5976a498_260330.077.38_20Skyrizi_20zapalenie_20jelita_20artyku_2035_zacz_20_2__BIP_REOPTR.pdf",
+   "rozmiar": 396960
   },
   {
    "typ": "REK",
@@ -92,8 +92,8 @@
    "sha": "5294148aab61ba7357a6afe038acb6e467154062d3635a36fcc968fb7feaa6cc",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/009/REK_5294148aab.txt",
-   "rozmiar": 399132,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/009_REK_5294148a_2026_2004_2002_20Rekomendacja_2042_2026_20Skyrizi_20publikacja_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/009_REK_5294148a_2026_2004_2002_20Rekomendacja_2042_2026_20Skyrizi_20publikacja_REOPTR.pdf",
+   "rozmiar": 399132
   }
  ],
  "zglaszajacy": [

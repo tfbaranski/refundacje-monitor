@@ -14,8 +14,8 @@
    "sha": "cf96278a11d1dd15af8894ea2c8bebf30ea46846823542afc335f188ddaf92c9",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/042/RPT_cf96278a11.txt",
-   "rozmiar": 4535032,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/042_RPT_cf96278a_DMiOSZ.4100.1.2026_20Raport_20Endoprotezoplastyka_20robotowa_zakreslenia_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/042_RPT_cf96278a_DMiOSZ.4100.1.2026_20Raport_20Endoprotezoplastyka_20robotowa_zakreslenia_REOPTR.pdf",
+   "rozmiar": 4535032
   },
   {
    "typ": "SRP",
@@ -24,8 +24,8 @@
    "sha": "9f03c0c894fd611695265f0509a7c671eb63f35f4484337ca2346c329e037e1c",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/042/SRP_9f03c0c894.txt",
-   "rozmiar": 368934,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/042_SRP_9f03c0c8_261026.299.157_20endoprotezoplastyki_20kolana_20artyku_2031c_20zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/042_SRP_9f03c0c8_261026.299.157_20endoprotezoplastyki_20kolana_20artyku_2031c_20zacz.pdf",
+   "rozmiar": 368934
   },
   {
    "typ": "REK",
@@ -34,8 +34,8 @@
    "sha": "7d17b2e783461b12b448eda8c1319a4abb24efa2f3a8a1f4b9d9657bf01cd879",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/042/REK_7d17b2e783.txt",
-   "rozmiar": 174470,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/042_REK_7d17b2e7_Rekomendacja_20163_202026_20Endoprotezoplastyka_20kolana_20wspomagana_20robotowo.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/042_REK_7d17b2e7_Rekomendacja_20163_202026_20Endoprotezoplastyka_20kolana_20wspomagana_20robotowo.pdf",
+   "rozmiar": 174470
   }
  ],
  "zglaszajacy": [],

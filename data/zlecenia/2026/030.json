@@ -16,8 +16,8 @@
    "sha": "10653d706791efda8c50d1cf04d106801e634a90c4a7073c0c4f045d885dca18",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/030/AW_10653d7067.txt",
-   "rozmiar": 11534426,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/030_AW_10653d70_30_AW_OTAD.4132.1.2026_Cabometyx_AKL.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/030_AW_10653d70_30_AW_OTAD.4132.1.2026_Cabometyx_AKL.pdf",
+   "rozmiar": 11534426
   },
   {
    "typ": "AW",
@@ -26,8 +26,8 @@
    "sha": "8b88a20398ce6f7f23fee2028f6c1d5efb59de78d362708f1291c30bb39b0f8a",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/030/AW_8b88a20398.txt",
-   "rozmiar": 9252544,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/030_AW_8b88a203_30_AW_OTAD.4132.1.2026_Cabometyx_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/030_AW_8b88a203_30_AW_OTAD.4132.1.2026_Cabometyx_APD.pdf",
+   "rozmiar": 9252544
   },
   {
    "typ": "AW",
@@ -35,8 +35,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/030/AW/30_AW_OTAD.4132.1.2026_Cabometyx_AE.pdf",
    "sha": "1bfd9eac26c22f83677f09eee1c1638a5fc5ab23f097dae05f4fde238cb57475",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 11797086,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/030_AW_1bfd9eac_30_AW_OTAD.4132.1.2026_Cabometyx_AE.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/030_AW_1bfd9eac_30_AW_OTAD.4132.1.2026_Cabometyx_AE.pdf",
+   "rozmiar": 11797086
   },
   {
    "typ": "AW",
@@ -44,8 +44,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/030/AW/30_AW_OTAD.4132.1.2026_Cabometyx_BIA.pdf",
    "sha": "cac345e44af84cc0fb07c86d391736e699bb6c65eb0a2d0565250cc19d9ff1b6",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 5956519,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/030_AW_cac345e4_30_AW_OTAD.4132.1.2026_Cabometyx_BIA.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/030_AW_cac345e4_30_AW_OTAD.4132.1.2026_Cabometyx_BIA.pdf",
+   "rozmiar": 5956519
   },
   {
    "typ": "AW",
@@ -53,8 +53,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/030/AW/30_AW_OTAD.4132.1.2026_Cabometyx_ODP.pdf",
    "sha": "d8cb50088be8d71804eb74804ab94e68f57329dbc83f43a5da68b4f483ec1f41",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 264338,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/030_AW_d8cb5008_30_AW_OTAD.4132.1.2026_Cabometyx_ODP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/030_AW_d8cb5008_30_AW_OTAD.4132.1.2026_Cabometyx_ODP.pdf",
+   "rozmiar": 264338
   },
   {
    "typ": "AWA",
@@ -63,8 +63,8 @@
    "sha": "7d0f62872bc65d3955a7e0424986b60f7bd7cd3032c6b111dbd7ef4021168fc0",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/030/AWA_7d0f62872b.txt",
-   "rozmiar": 839148,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/030_AWA_7d0f6287_30_AW_OTAD.4132.1.2026_Cabometyx_BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/030_AWA_7d0f6287_30_AW_OTAD.4132.1.2026_Cabometyx_BIP.pdf",
+   "rozmiar": 839148
   },
   {
    "typ": "UW",
@@ -72,8 +72,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/030/UW/30_UW_FORM_OTAD.4132.1.2026_Cabometyx.docx",
    "sha": "4d27783092a3ba2b153dd9b86acfd5da313b6f34d1d9d893bf24c10cf02d49bb",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 44326,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/030_UW_4d277830_30_UW_FORM_OTAD.4132.1.2026_Cabometyx.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/030_UW_4d277830_30_UW_FORM_OTAD.4132.1.2026_Cabometyx.docx",
+   "rozmiar": 44326
   },
   {
    "typ": "SRP",
@@ -82,8 +82,8 @@
    "sha": "53c5e839f2c16b7617a07c929179d57504d23cf681d2a9fd89b0055bb75ab808",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/030/SRP_53c5e839f2.txt",
-   "rozmiar": 474252,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/030_SRP_53c5e839_260601.158.71_20Cabometyx_20artyku_2035_zacz_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/030_SRP_53c5e839_260601.158.71_20Cabometyx_20artyku_2035_zacz_BIP_REOPTR.pdf",
+   "rozmiar": 474252
   },
   {
    "typ": "REK",
@@ -92,8 +92,8 @@
    "sha": "6dd1185455d5cf3c84d7d6679a9972a075c6989a285f4e1590e0d18e24e1478f",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/030/REK_6dd1185455.txt",
-   "rozmiar": 412798,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/030_REK_6dd11854_2026_2006_2002_20Rekomendacja_2076_2026_20Cabometyx_20Publikacja_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/030_REK_6dd11854_2026_2006_2002_20Rekomendacja_2076_2026_20Cabometyx_20Publikacja_REOPTR.pdf",
+   "rozmiar": 412798
   }
  ],
  "zglaszajacy": [

@@ -14,8 +14,8 @@
    "sha": "9f380276e407ccc3482720ad49dfa9f4c88809138a132b707cb1d22f75df2231",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/066/RPT_9f380276e4.txt",
-   "rozmiar": 638069,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/066_RPT_9f380276_Raport_20analityczny_20_1_.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/066_RPT_9f380276_Raport_20analityczny_20_1_.pdf",
+   "rozmiar": 638069
   },
   {
    "typ": "SRP",
@@ -24,8 +24,8 @@
    "sha": "1e8ddd76b5ddf6bba2647bf410c2b4114ba3eea387a174b8ae7799377a7d0724",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/066/SRP_1e8ddd76b5.txt",
-   "rozmiar": 370329,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/066_SRP_1e8ddd76_260518.146.63_20Centrum_20Zdrowia_20Psychicznego_20artyku_2031c_20zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/066_SRP_1e8ddd76_260518.146.63_20Centrum_20Zdrowia_20Psychicznego_20artyku_2031c_20zacz.pdf",
+   "rozmiar": 370329
   },
   {
    "typ": "REK",
@@ -34,8 +34,8 @@
    "sha": "f82168106ade8162ba3e0e5e0617ff4cbbc483fcbce3d263342ec489ff03df12",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/066/REK_f82168106a.txt",
-   "rozmiar": 170278,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/066_REK_f8216810_Rekomendacja_2068_202026_20Centrum_20Zdrowia_20Psychicznego.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/066_REK_f8216810_Rekomendacja_2068_202026_20Centrum_20Zdrowia_20Psychicznego.pdf",
+   "rozmiar": 170278
   }
  ],
  "zglaszajacy": [],

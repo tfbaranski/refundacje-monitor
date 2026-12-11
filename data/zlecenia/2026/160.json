@@ -16,8 +16,8 @@
    "sha": "6c29ab42b44e96f93f68331e4b55c620458c59bd4eee666639655c74040c6c5c",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/160/AW_6c29ab42b4.txt",
-   "rozmiar": 8074978,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/160_AW_6c29ab42_160_AW_Nucala_OTLI.4131.5.2026_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/160_AW_6c29ab42_160_AW_Nucala_OTLI.4131.5.2026_APD.pdf",
+   "rozmiar": 8074978
   },
   {
    "typ": "AW",
@@ -25,8 +25,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/160/AW/160_AW_Nucala_OTLI.4131.5.2026_AKL.pdf",
    "sha": "a1e56e3371a6269ff9ec09a0ddeb333ecc8539523f2980aca862394a6787426a",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 27956991,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/160_AW_a1e56e33_160_AW_Nucala_OTLI.4131.5.2026_AKL.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/160_AW_a1e56e33_160_AW_Nucala_OTLI.4131.5.2026_AKL.pdf",
+   "rozmiar": 27956991
   },
   {
    "typ": "AW",
@@ -34,8 +34,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/160/AW/160_AW_Nucala_OTLI.4131.5.2026_AE.pdf",
    "sha": "d2be0f38754ca6e0b266ca4e618f6bdc36ba55c1c3bcd5c2637665f940522b2b",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 11791516,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/160_AW_d2be0f38_160_AW_Nucala_OTLI.4131.5.2026_AE.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/160_AW_d2be0f38_160_AW_Nucala_OTLI.4131.5.2026_AE.pdf",
+   "rozmiar": 11791516
   },
   {
    "typ": "AW",
@@ -43,8 +43,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/160/AW/160_AW_Nucala_OTLI.4131.5.2026_BIA.pdf",
    "sha": "728041561e461f2bace3e84c71fe28dbd2c347f564fc2276f72b21fdc69c1e81",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 8447146,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/160_AW_72804156_160_AW_Nucala_OTLI.4131.5.2026_BIA.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/160_AW_72804156_160_AW_Nucala_OTLI.4131.5.2026_BIA.pdf",
+   "rozmiar": 8447146
   },
   {
    "typ": "AWA",
@@ -53,8 +53,8 @@
    "sha": "3f4f2fa65155f00ad86908ce3bdc2623b06bd50fea05ebb4043eabadfc57790f",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/160/AWA_3f4f2fa651.txt",
-   "rozmiar": 6778376,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/160_AWA_3f4f2fa6_160_AWA_Nucala_OTLI.4131.5.2026.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/160_AWA_3f4f2fa6_160_AWA_Nucala_OTLI.4131.5.2026.pdf",
+   "rozmiar": 6778376
   },
   {
    "typ": "UW",
@@ -62,8 +62,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/160/UW/160_UW_FORM_OTLI.4131.5.2026_Nucala.docx",
    "sha": "bcd6d0b8863d468bd3c4696f4a2c18e6c6602909234530e5fa50cb1bcf7d2b8c",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 42623,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/160_UW_bcd6d0b8_160_UW_FORM_OTLI.4131.5.2026_Nucala.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/160_UW_bcd6d0b8_160_UW_FORM_OTLI.4131.5.2026_Nucala.docx",
+   "rozmiar": 42623
   },
   {
    "typ": "SRP",
@@ -72,8 +72,8 @@
    "sha": "fc04b179bc1f2ac910d613a9e3595c5c6ca67d1f626d460c5d8dc83e88d2195d",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/160/SRP_fc04b179bc.txt",
-   "rozmiar": 479034,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/160_SRP_fc04b179_261026.302.160_20Nucala_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/160_SRP_fc04b179_261026.302.160_20Nucala_20artyku_2035_20zacz_20BIP_20REOPTR.pdf",
+   "rozmiar": 479034
   },
   {
    "typ": "REK",
@@ -82,8 +82,8 @@
    "sha": "18d67fc2e17e130f5a7fde9f87d99ca6cc30dff0f1a3249e9a8a25a71a3234d8",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/160/REK_18d67fc2e1.txt",
-   "rozmiar": 795840,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/160_REK_18d67fc2_Rekomendacja_20nr_20166_2026_20do_20zlecenia_20160_2026_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/160_REK_18d67fc2_Rekomendacja_20nr_20166_2026_20do_20zlecenia_20160_2026_REOPTR.pdf",
+   "rozmiar": 795840
   }
  ],
  "zglaszajacy": [

@@ -16,8 +16,8 @@
    "sha": "b5ca919302a19a6badccc86ed2ce77df8814d02180e37321d3f50d4cc34533e7",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/049/AW_b5ca919302.txt",
-   "rozmiar": 1857032,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/049_AW_b5ca9193_49_AW_Izamby_OTAD.4130.1.2026_APD_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/049_AW_b5ca9193_49_AW_Izamby_OTAD.4130.1.2026_APD_REOPTR.pdf",
+   "rozmiar": 1857032
   },
   {
    "typ": "AW",
@@ -25,8 +25,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/049/AW/_REOPTR.pdf",
    "sha": "f7e117e2c613db1ebc65ea7246d6ee2ac0309aff154e00bd18ad0637d7cfe2f7",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 3736514,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/049_AW_f7e117e2__REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/049_AW_f7e117e2__REOPTR.pdf",
+   "rozmiar": 3736514
   },
   {
    "typ": "AW",
@@ -34,8 +34,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/049/AW/49_AW_Izamby_OTAD.4130.1.2026_AE_REOPTR.pdf",
    "sha": "cabc1cd3ad531c0f61b4078ce371e7008acb0bcb08d912c6ceefd87aa4181595",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 6747366,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/049_AW_cabc1cd3_49_AW_Izamby_OTAD.4130.1.2026_AE_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/049_AW_cabc1cd3_49_AW_Izamby_OTAD.4130.1.2026_AE_REOPTR.pdf",
+   "rozmiar": 6747366
   },
   {
    "typ": "AW",
@@ -43,8 +43,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/049/AW/49_AW_Izamby_OTAD.4130.1.2026_BIA_REOPTR.pdf",
    "sha": "cb9e903f59b05676a7f45ae34ca8eaee61f809357e7d7f5420468922002d5224",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 1071269,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/049_AW_cb9e903f_49_AW_Izamby_OTAD.4130.1.2026_BIA_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/049_AW_cb9e903f_49_AW_Izamby_OTAD.4130.1.2026_BIA_REOPTR.pdf",
+   "rozmiar": 1071269
   },
   {
    "typ": "AW",
@@ -52,8 +52,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/049/AW/49_AW_Izamby_OTAD.4130.1.2026_odpowiedz_wym_min_REOPTR.pdf",
    "sha": "c803c338a72dca26655e73d3f5ad13b40904867184c52378e83d73a141ff3712",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 582378,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/049_AW_c803c338_49_AW_Izamby_OTAD.4130.1.2026_odpowiedz_wym_min_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/049_AW_c803c338_49_AW_Izamby_OTAD.4130.1.2026_odpowiedz_wym_min_REOPTR.pdf",
+   "rozmiar": 582378
   },
   {
    "typ": "AWA",
@@ -62,8 +62,8 @@
    "sha": "a9d26062e9bdf0860d81e839f0e167a6c75f4776df9cf502e6beb62588d40b92",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/049/AWA_a9d26062e9.txt",
-   "rozmiar": 1093859,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/049_AWA_a9d26062_49_OTAD.4130.1.2026_AWA_Izamby_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/049_AWA_a9d26062_49_OTAD.4130.1.2026_AWA_Izamby_BIP_REOPTR.pdf",
+   "rozmiar": 1093859
   },
   {
    "typ": "UW",
@@ -71,8 +71,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/049/UW/49_Formularz%20uwag_OTAD.4130.1.2026_Izamby.docx",
    "sha": "f04273e0db218ba4d5bed7fa14443da3b1ec0a01b72cc41a81ea4e9dd5c2c3e5",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 44707,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/049_UW_f04273e0_49_Formularz_20uwag_OTAD.4130.1.2026_Izamby.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/049_UW_f04273e0_49_Formularz_20uwag_OTAD.4130.1.2026_Izamby.docx",
+   "rozmiar": 44707
   },
   {
    "typ": "SRP",
@@ -81,8 +81,8 @@
    "sha": "1abe4bab0dfdf1c7be66fbbe823056aa359299a26943da36748db810ce1c65b5",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/049/SRP_1abe4bab0d.txt",
-   "rozmiar": 501583,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/049_SRP_1abe4bab_260629.177.83_20Izamby_20artyku_2035_20zacz_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/049_SRP_1abe4bab_260629.177.83_20Izamby_20artyku_2035_20zacz_20REOPTR.pdf",
+   "rozmiar": 501583
   },
   {
    "typ": "REK",
@@ -91,8 +91,8 @@
    "sha": "dc19f9415ab770d4799725a2eef7a40627df0e0f701309c30cc6c0857df32048",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/049/REK_dc19f9415a.txt",
-   "rozmiar": 698518,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/049_REK_dc19f941_2026_2007_2003_20Rekomendacja_2089_2026_20Izamby_20Publikacja_20BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/049_REK_dc19f941_2026_2007_2003_20Rekomendacja_2089_2026_20Izamby_20Publikacja_20BIP_REOPTR.pdf",
+   "rozmiar": 698518
   }
  ],
  "zglaszajacy": [

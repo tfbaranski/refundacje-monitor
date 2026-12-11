@@ -16,8 +16,8 @@
    "sha": "57af39610951bbaaeac33e8cf48e63083af648ed663d9e8dc46212e954fcecfd",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/172/AW_57af396109.txt",
-   "rozmiar": 1825617,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/172_AW_57af3961_172_OTOW.4131.11.2026_Kisunla_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/172_AW_57af3961_172_OTOW.4131.11.2026_Kisunla_APD.pdf",
+   "rozmiar": 1825617
   },
   {
    "typ": "AW",
@@ -25,8 +25,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/172/AW/172_OTOW.4131.11.2026_Kisunla_AKL.pdf",
    "sha": "df8c19ba5c5d3655262947cfe69280c2d8cb8dde862a23e4b200ef46a384952f",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 3810951,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/172_AW_df8c19ba_172_OTOW.4131.11.2026_Kisunla_AKL.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/172_AW_df8c19ba_172_OTOW.4131.11.2026_Kisunla_AKL.pdf",
+   "rozmiar": 3810951
   },
   {
    "typ": "AW",
@@ -34,8 +34,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/172/AW/172_OTOW.4131.11.2026_Kisunla_AE.pdf",
    "sha": "a283be72502a3b61d1fd997ffa599aeb207646c452552dbb0fff2f961786fb19",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 1481445,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/172_AW_a283be72_172_OTOW.4131.11.2026_Kisunla_AE.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/172_AW_a283be72_172_OTOW.4131.11.2026_Kisunla_AE.pdf",
+   "rozmiar": 1481445
   },
   {
    "typ": "AW",
@@ -43,8 +43,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/172/AW/172_OTOW.4131.11.2026_Kisunla_BIA.pdf",
    "sha": "313e8826b7b004454047284506d61fd42e08481f325b3051c46a1987227e84d2",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 5683381,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/172_AW_313e8826_172_OTOW.4131.11.2026_Kisunla_BIA.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/172_AW_313e8826_172_OTOW.4131.11.2026_Kisunla_BIA.pdf",
+   "rozmiar": 5683381
   },
   {
    "typ": "AW",
@@ -52,8 +52,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/172/AW/172_OTOW.4131.11.2026_Kisunla_Uzupełnienia.pdf",
    "sha": "20cbca068a9a11ffcece17b75999050d587c4874ac41c6bf22a4bac5fec4cd1f",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 1383321,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/172_AW_20cbca06_172_OTOW.4131.11.2026_Kisunla_Uzupenienia.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/172_AW_20cbca06_172_OTOW.4131.11.2026_Kisunla_Uzupenienia.pdf",
+   "rozmiar": 1383321
   },
   {
    "typ": "AWA",
@@ -62,8 +62,8 @@
    "sha": "0ec0d4ff03e3fa506a0871aaeefed3b17982dc948fab07892837f45aa4e8d6fb",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/172/AWA_0ec0d4ff03.txt",
-   "rozmiar": 2065095,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/172_AWA_0ec0d4ff_OTOW.4131.11.2026_20Kisunla_20BIP_2016.11_20zabezp.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/172_AWA_0ec0d4ff_OTOW.4131.11.2026_20Kisunla_20BIP_2016.11_20zabezp.pdf",
+   "rozmiar": 2065095
   },
   {
    "typ": "UW",
@@ -71,8 +71,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/172/UW/172%20formularz%20uwag%20OTOW.4131.11.2026%20Kisunla.docx",
    "sha": "2f0a5ce035a1221b3e109e937f87e1afb93f82db4873f90cdf42fd205e531df1",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 45483,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/172_UW_2f0a5ce0_172_20formularz_20uwag_20OTOW.4131.11.2026_20Kisunla.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/172_UW_2f0a5ce0_172_20formularz_20uwag_20OTOW.4131.11.2026_20Kisunla.docx",
+   "rozmiar": 45483
   },
   {
    "typ": "SRP",
@@ -81,8 +81,8 @@
    "sha": "4bde8481b819e857c8515de3a55afcdc1faebb638ded6c3b4865867d9f269999",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/172/SRP_4bde8481b8.txt",
-   "rozmiar": 598040,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/172_SRP_4bde8481_261116.323.176_20Kisunla_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/172_SRP_4bde8481_261116.323.176_20Kisunla_20artyku_2035_20zacz_20BIP_20REOPTR.pdf",
+   "rozmiar": 598040
   },
   {
    "typ": "REK",
@@ -91,8 +91,8 @@
    "sha": "5c524008bc4aded4572abe194468cc41d3b6f66c33a4783726115e485b825c4c",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/172/REK_5c524008bc.txt",
-   "rozmiar": 687362,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/172_REK_5c524008_Rekomendacja_20183_2026_20Kisunla_20Biuletyn_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/172_REK_5c524008_Rekomendacja_20183_2026_20Kisunla_20Biuletyn_REOPTR.pdf",
+   "rozmiar": 687362
   }
  ],
  "zglaszajacy": [

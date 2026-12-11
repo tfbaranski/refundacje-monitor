@@ -15,8 +15,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/126/AW/126_OTOW.4131.10.2026_Wegovy_APD.pdf",
    "sha": "ce439fe5ccfea5a704f0cc8d96eb49758247715eb5a8e3b88c62b990b58070fa",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 17377641,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/126_AW_ce439fe5_126_OTOW.4131.10.2026_Wegovy_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/126_AW_ce439fe5_126_OTOW.4131.10.2026_Wegovy_APD.pdf",
+   "rozmiar": 17377641
   },
   {
    "typ": "AW",
@@ -24,8 +24,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/126/AW/126_OTOW.4131.10.2026_Wegovy_AK.pdf",
    "sha": "8e512b64e2b9a3d0a46980508452ce80b262db47ff380ae814b4402298e5ed54",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 41290703,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/126_AW_8e512b64_126_OTOW.4131.10.2026_Wegovy_AK.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/126_AW_8e512b64_126_OTOW.4131.10.2026_Wegovy_AK.pdf",
+   "rozmiar": 41290703
   },
   {
    "typ": "AW",
@@ -33,8 +33,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/126/AW/126_OTOW.4131.10.2026_Wegovy_AE.pdf",
    "sha": "e93d5b8a7b63b43f4d2fe00277512fa82ba5ecbaccb6343e993417c51da20ac9",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 19527348,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/126_AW_e93d5b8a_126_OTOW.4131.10.2026_Wegovy_AE.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/126_AW_e93d5b8a_126_OTOW.4131.10.2026_Wegovy_AE.pdf",
+   "rozmiar": 19527348
   },
   {
    "typ": "AW",
@@ -42,8 +42,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/126/AW/126_OTOW.4131.10.2026_Wegovy_BIA.pdf",
    "sha": "788d4f8b590adae13a1bed306bff013c8702a012243286c4fc140cdb89d670eb",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 18072567,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/126_AW_788d4f8b_126_OTOW.4131.10.2026_Wegovy_BIA.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/126_AW_788d4f8b_126_OTOW.4131.10.2026_Wegovy_BIA.pdf",
+   "rozmiar": 18072567
   },
   {
    "typ": "AW",
@@ -51,8 +51,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/126/AW/126_OTOW.4131.10.2026_Wegovy_UZUP.pdf",
    "sha": "1a3f8d02829a5d4c65279b4f1d713c0299ddcc2d98a1e04082b9586023ca75b5",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 29543289,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/126_AW_1a3f8d02_126_OTOW.4131.10.2026_Wegovy_UZUP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/126_AW_1a3f8d02_126_OTOW.4131.10.2026_Wegovy_UZUP.pdf",
+   "rozmiar": 29543289
   },
   {
    "typ": "AWA",
@@ -61,8 +61,8 @@
    "sha": "dd23ca80602150694422dd71eae97b19781634c7a12e4d7e586da71caebb1398",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/126/AWA_dd23ca8060.txt",
-   "rozmiar": 2192390,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/126_AWA_dd23ca80_126_OTOW.4131.10.2026_Wegovy_AWA_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/126_AWA_dd23ca80_126_OTOW.4131.10.2026_Wegovy_AWA_BIP_REOPTR.pdf",
+   "rozmiar": 2192390
   },
   {
    "typ": "UW",
@@ -70,8 +70,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/126/UW/126_uwagi_do_analizy%20OTOW.4131.10.2026_Wegovy.docx",
    "sha": "cadaaf6dc934a47babc072aaf722f631fbf7aeaecfe84373a6dd20d4c4ee3251",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 44202,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/126_UW_cadaaf6d_126_uwagi_do_analizy_20OTOW.4131.10.2026_Wegovy.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/126_UW_cadaaf6d_126_uwagi_do_analizy_20OTOW.4131.10.2026_Wegovy.docx",
+   "rozmiar": 44202
   },
   {
    "typ": "SRP",
@@ -80,8 +80,8 @@
    "sha": "ca9c55118aefba1d4c1cd78018f5eb333d969931e6b3f8703bf092762da8991a",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/126/SRP_ca9c55118a.txt",
-   "rozmiar": 624103,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/126_SRP_ca9c5511_260928.276.138_20Wegovy_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/126_SRP_ca9c5511_260928.276.138_20Wegovy_20artyku_2035_20zacz_20BIP_20REOPTR.pdf",
+   "rozmiar": 624103
   },
   {
    "typ": "REK",
@@ -90,8 +90,8 @@
    "sha": "cfc0c756199892183a7cfe80db83bd53f9e3018dc40ffd055134c30879602739",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/126/REK_cfc0c75619.txt",
-   "rozmiar": 721735,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/126_REK_cfc0c756_Rekomendacja_20144_2026_20do_20zlecenia_20126_2026_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/126_REK_cfc0c756_Rekomendacja_20144_2026_20do_20zlecenia_20126_2026_REOPTR.pdf",
+   "rozmiar": 721735
   }
  ],
  "zglaszajacy": [],

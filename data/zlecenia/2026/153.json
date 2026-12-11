@@ -14,8 +14,8 @@
    "sha": "41c42454ec1be21057dd442367fd8ca9dab6278e9432f9ac09ace00a0eefef26",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/153/RPT_41c42454ec.txt",
-   "rozmiar": 428747,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/153_RPT_41c42454_Raport_Syrolimus_off-label_BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/153_RPT_41c42454_Raport_Syrolimus_off-label_BIP.pdf",
+   "rozmiar": 428747
   },
   {
    "typ": "ORP",
@@ -24,8 +24,8 @@
    "sha": "8d2f9fb84bee0c4fa74d835266ddc144412e875d4bdeb6bb3972c6acd56fb9ff",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/153/ORP_8d2f9fb84b.txt",
-   "rozmiar": 389198,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/153_ORP_8d2f9fb8_260914.271.133_20Sirolimusum_20artyku_2040_20zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/153_ORP_8d2f9fb8_260914.271.133_20Sirolimusum_20artyku_2040_20zacz.pdf",
+   "rozmiar": 389198
   }
  ],
  "zglaszajacy": [],

@@ -16,8 +16,8 @@
    "sha": "bce2d490da793f0967e3ef6d5123fdf329752c7e955ef1bd70c85de340eb22fb",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/163/AW_bce2d490da.txt",
-   "rozmiar": 6495870,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/163_AW_bce2d490_163_Rybrevant_DOWM.4131.11.2026_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/163_AW_bce2d490_163_Rybrevant_DOWM.4131.11.2026_APD.pdf",
+   "rozmiar": 6495870
   },
   {
    "typ": "AW",
@@ -25,8 +25,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/163/AW/163_Rybrevant_DOWM.4131.11.2026_AKL.pdf",
    "sha": "0fc28abd5e9fa661b1445d378fb50dda069db86ca53233b283163bd24fa0f8a0",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 9915201,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/163_AW_0fc28abd_163_Rybrevant_DOWM.4131.11.2026_AKL.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/163_AW_0fc28abd_163_Rybrevant_DOWM.4131.11.2026_AKL.pdf",
+   "rozmiar": 9915201
   },
   {
    "typ": "AW",
@@ -34,8 +34,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/163/AW/163_Rybrevant_DOWM.4131.11.2026_AE.pdf",
    "sha": "4cd266e3cc95e378955f475d410512ccf0044515ea7b82bceee822ef610e283a",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 5313231,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/163_AW_4cd266e3_163_Rybrevant_DOWM.4131.11.2026_AE.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/163_AW_4cd266e3_163_Rybrevant_DOWM.4131.11.2026_AE.pdf",
+   "rozmiar": 5313231
   },
   {
    "typ": "AW",
@@ -43,8 +43,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/163/AW/163_Rybrevant_DOWM.4131.11.2026_BIA.pdf",
    "sha": "395edcd6bc70adc616ff30492f6dcc09639bad9f1e949ded577ee04f0f114522",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 3957854,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/163_AW_395edcd6_163_Rybrevant_DOWM.4131.11.2026_BIA.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/163_AW_395edcd6_163_Rybrevant_DOWM.4131.11.2026_BIA.pdf",
+   "rozmiar": 3957854
   },
   {
    "typ": "AW",
@@ -52,8 +52,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/163/AW/163_Rybrevant_DOWM.4131.11.2026_odp_wym_min.pdf",
    "sha": "09a942bb3e296bc98121535cde96091d7188a88e0a9a8bf4c8fec78646e55b2e",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 1410609,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/163_AW_09a942bb_163_Rybrevant_DOWM.4131.11.2026_odp_wym_min.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/163_AW_09a942bb_163_Rybrevant_DOWM.4131.11.2026_odp_wym_min.pdf",
+   "rozmiar": 1410609
   },
   {
    "typ": "AWA",
@@ -62,8 +62,8 @@
    "sha": "42647913eaeb138780f87268064a07047be1b7f655943ffae98e4096833a239f",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/163/AWA_42647913ea.txt",
-   "rozmiar": 1643538,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/163_AWA_42647913_163_Rybrevant_DOWM.4131.11.2026_AWA_BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/163_AWA_42647913_163_Rybrevant_DOWM.4131.11.2026_AWA_BIP.pdf",
+   "rozmiar": 1643538
   },
   {
    "typ": "UW",
@@ -71,8 +71,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/163/UW/163%20formularz%20uwag%20DOWM.4131.11.2026%20Rybrevant.docx",
    "sha": "58d98bb68aee4fbd13539309f6a6f405feb9c9972ba359dc7602723b92f4116d",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 44480,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/163_UW_58d98bb6_163_20formularz_20uwag_20DOWM.4131.11.2026_20Rybrevant.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/163_UW_58d98bb6_163_20formularz_20uwag_20DOWM.4131.11.2026_20Rybrevant.docx",
+   "rozmiar": 44480
   },
   {
    "typ": "SRP",
@@ -81,8 +81,8 @@
    "sha": "3f465989a58dea1ff3c85f8a57c8068f2ee9d07b5fc37b9b2a09ac027adc152e",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/163/SRP_3f465989a5.txt",
-   "rozmiar": 497210,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/163_SRP_3f465989_261130.332.183_20Rybrevant_20II_20i_20kolejne_20linie_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/163_SRP_3f465989_261130.332.183_20Rybrevant_20II_20i_20kolejne_20linie_20artyku_2035_20zacz_20BIP_20REOPTR.pdf",
+   "rozmiar": 497210
   },
   {
    "typ": "REK",
@@ -91,8 +91,8 @@
    "sha": "dc18bbade5fb565aaf15b7b6e7a66a3099e828f43e3df1c9495e5bb5f1789e8b",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/163/REK_dc18bbade5.txt",
-   "rozmiar": 682832,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/163_REK_dc18bbad_Rekomendacja_20nr_20190_2026_20do_20zlecenia_20163_2026_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/163_REK_dc18bbad_Rekomendacja_20nr_20190_2026_20do_20zlecenia_20163_2026_REOPTR.pdf",
+   "rozmiar": 682832
   }
  ],
  "zglaszajacy": [

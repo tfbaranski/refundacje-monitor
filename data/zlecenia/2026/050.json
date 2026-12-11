@@ -16,8 +16,8 @@
    "sha": "f5de8f20e7b21f88e497285715d2ab9787c6e5d5591f3e68846bb4be097f5275",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/050/AW_f5de8f20e7.txt",
-   "rozmiar": 1106143,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/050_AW_f5de8f20_50_AW_Rinvoq_GCA_OTAD.4131.8.2026_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/050_AW_f5de8f20_50_AW_Rinvoq_GCA_OTAD.4131.8.2026_APD.pdf",
+   "rozmiar": 1106143
   },
   {
    "typ": "AW",
@@ -25,8 +25,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/050/AW/50_AW_Rinvoq_GCA_OTAD.4131.8.2026_AKL.pdf",
    "sha": "904e8166a2dfd5ddb90aa43418eda151d539beb0bea5a9a22bcda42ed308d153",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 4455884,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/050_AW_904e8166_50_AW_Rinvoq_GCA_OTAD.4131.8.2026_AKL.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/050_AW_904e8166_50_AW_Rinvoq_GCA_OTAD.4131.8.2026_AKL.pdf",
+   "rozmiar": 4455884
   },
   {
    "typ": "AW",
@@ -34,8 +34,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/050/AW/50_AW_Rinvoq_GCA_OTAD.4131.8.2026_AE.pdf",
    "sha": "06b16cfbf3cfc12fa1380b89d28a9b9521ebecbced500506151e16117d9121d7",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 1303776,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/050_AW_06b16cfb_50_AW_Rinvoq_GCA_OTAD.4131.8.2026_AE.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/050_AW_06b16cfb_50_AW_Rinvoq_GCA_OTAD.4131.8.2026_AE.pdf",
+   "rozmiar": 1303776
   },
   {
    "typ": "AW",
@@ -43,8 +43,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/050/AW/50_AW_Rinvoq_GCA_OTAD.4131.8.2026_BIA.pdf",
    "sha": "377667159893663aaa5f8cb8331140ee2173ddd40296b765d3bac110aa54ebdd",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 741405,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/050_AW_37766715_50_AW_Rinvoq_GCA_OTAD.4131.8.2026_BIA.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/050_AW_37766715_50_AW_Rinvoq_GCA_OTAD.4131.8.2026_BIA.pdf",
+   "rozmiar": 741405
   },
   {
    "typ": "AW",
@@ -52,8 +52,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/050/AW/50_AW_Rinvoq_GCA_OTAD.4131.8.2026_odpowiedz_wym_min.pdf",
    "sha": "107783f367c8de0c05880b6d52797b43bd5495d050f91ccce2a25a2589f323f0",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 379747,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/050_AW_107783f3_50_AW_Rinvoq_GCA_OTAD.4131.8.2026_odpowiedz_wym_min.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/050_AW_107783f3_50_AW_Rinvoq_GCA_OTAD.4131.8.2026_odpowiedz_wym_min.pdf",
+   "rozmiar": 379747
   },
   {
    "typ": "AWA",
@@ -62,8 +62,8 @@
    "sha": "5918ff6f3eb30d8913535e84b776d2d31c0141149bf82f58eb07bc9153197cc0",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/050/AWA_5918ff6f3e.txt",
-   "rozmiar": 870128,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/050_AWA_5918ff6f_50_OTAD.4131.8.2026_AWA_Rinvoq_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/050_AWA_5918ff6f_50_OTAD.4131.8.2026_AWA_Rinvoq_BIP_REOPTR.pdf",
+   "rozmiar": 870128
   },
   {
    "typ": "UW",
@@ -71,8 +71,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/050/UW/50_Formularz%20uwag_OTAD.4131.8.2026_Rinvoq.docx",
    "sha": "fc67b72cea8d688bb6e061b5dab125b9a6ab8d17b3a700904a8f91952c42f184",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 44176,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/050_UW_fc67b72c_50_Formularz_20uwag_OTAD.4131.8.2026_Rinvoq.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/050_UW_fc67b72c_50_Formularz_20uwag_OTAD.4131.8.2026_Rinvoq.docx",
+   "rozmiar": 44176
   },
   {
    "typ": "SRP",
@@ -81,8 +81,8 @@
    "sha": "fae2f06cc9c67e3ae992f09c6e059d48ad8dbac8ff1a910a1b3b2dc0046898a3",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/050/SRP_fae2f06cc9.txt",
-   "rozmiar": 500430,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/050_SRP_fae2f06c_260706.180.84_20Rinvoq_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/050_SRP_fae2f06c_260706.180.84_20Rinvoq_20artyku_2035_20zacz_20BIP_20REOPTR.pdf",
+   "rozmiar": 500430
   },
   {
    "typ": "REK",
@@ -91,8 +91,8 @@
    "sha": "4850beed057a3ced1b44d3d526e725c20a976aa309014f44dde137cc9437e187",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/050/REK_4850beed05.txt",
-   "rozmiar": 761321,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/050_REK_4850beed_2026_2007_2009_20Rekomendacja_2090_2026_20Rinvoq_20Publikacja_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/050_REK_4850beed_2026_2007_2009_20Rekomendacja_2090_2026_20Rinvoq_20Publikacja_REOPTR.pdf",
+   "rozmiar": 761321
   }
  ],
  "zglaszajacy": [

@@ -15,8 +15,8 @@
    "sha": "344c17ab63fedb9c8923d77e80c7773d15a88f186604e965527601b34d3cdef5",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/043/SRP_344c17ab63.txt",
-   "rozmiar": 378085,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/043_SRP_344c17ab_260608.170.78_20hydroksykobalamina_20artyku_2039_20zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/043_SRP_344c17ab_260608.170.78_20hydroksykobalamina_20artyku_2039_20zacz.pdf",
+   "rozmiar": 378085
   },
   {
    "typ": "RPT",
@@ -25,8 +25,8 @@
    "sha": "e30f1092bfa1a11c3481550c2004732e53ee6fa96f24fac841c721d9d692e8c0",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/043/RPT_e30f1092bf.txt",
-   "rozmiar": 631881,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/043_RPT_e30f1092_OTOW.414.2.2026_20hydroksykobalamina_20BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/043_RPT_e30f1092_OTOW.414.2.2026_20hydroksykobalamina_20BIP.pdf",
+   "rozmiar": 631881
   },
   {
    "typ": "REK",
@@ -35,8 +35,8 @@
    "sha": "4e7c803b7b45b06ee0ea412348e62bbf0e183632b7b5588143956ca27eddc5aa",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/043/REK_4e7c803b7b.txt",
-   "rozmiar": 442948,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/043_REK_4e7c803b_Rekomendacja_20nr_2083_2026_20hydroksykobalamina_20BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/043_REK_4e7c803b_Rekomendacja_20nr_2083_2026_20hydroksykobalamina_20BIP_REOPTR.pdf",
+   "rozmiar": 442948
   }
  ],
  "zglaszajacy": [],

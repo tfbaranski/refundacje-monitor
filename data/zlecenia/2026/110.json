@@ -14,8 +14,8 @@
    "sha": "08399ede8b3fdc5e091b428730a9c09d9e22b6fb5abbe2381ddcec630a959d39",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/110/ORP_08399ede8b.txt",
-   "rozmiar": 351236,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/110_ORP_08399ede_260728.213.108_20Zmiany_20w_20programie_20lekowym_20B.160._20artyku_2031s_20zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/110_ORP_08399ede_260728.213.108_20Zmiany_20w_20programie_20lekowym_20B.160._20artyku_2031s_20zacz.pdf",
+   "rozmiar": 351236
   },
   {
    "typ": "OPZ",
@@ -24,8 +24,8 @@
    "sha": "67c1c221204a8a4505b019a1a4ba284db53ae6c9ca3a45285cc4962603cd741a",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/110/OPZ_67c1c22120.txt",
-   "rozmiar": 240882,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/110_OPZ_67c1c221_2026_2007_2028_20Opinia_2055_2026_20Zmiany_20program_20B.160.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/110_OPZ_67c1c221_2026_2007_2028_20Opinia_2055_2026_20Zmiany_20program_20B.160.pdf",
+   "rozmiar": 240882
   }
  ],
  "zglaszajacy": [],

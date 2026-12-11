@@ -15,8 +15,8 @@
    "sha": "ac72a4adfc4cb99945de0c80c5a61dc05f95b928a99174c0f4d4f2c3dd236ab9",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/169/RPT_ac72a4adfc.txt",
-   "rozmiar": 1630157,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/169_RPT_ac72a4ad_DWOK.414.6.2026_Opzelura_raport.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/169_RPT_ac72a4ad_DWOK.414.6.2026_Opzelura_raport.pdf",
+   "rozmiar": 1630157
   },
   {
    "typ": "SRP",
@@ -25,8 +25,8 @@
    "sha": "8c3baf26aca4d19d1008de5da1678fd75413f7d88251104714afb1321ff5b24c",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/169/SRP_8c3baf26ac.txt",
-   "rozmiar": 363756,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/169_SRP_8c3baf26_260907.260.132_20Opzelura_20artyku_2039_20zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/169_SRP_8c3baf26_260907.260.132_20Opzelura_20artyku_2039_20zacz.pdf",
+   "rozmiar": 363756
   },
   {
    "typ": "REK",
@@ -35,8 +35,8 @@
    "sha": "f924f25828a2a1354578f69deb0ae96c789e1807474fa0201e8ef8f9b1db01b7",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/169/REK_f924f25828.txt",
-   "rozmiar": 646651,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/169_REK_f924f258_2026_2009_2010_20Rekomendacja_20138_2026_20Opzelura_20Biuletyn.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/169_REK_f924f258_2026_2009_2010_20Rekomendacja_20138_2026_20Opzelura_20Biuletyn.pdf",
+   "rozmiar": 646651
   }
  ],
  "zglaszajacy": [],

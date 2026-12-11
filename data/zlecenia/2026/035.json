@@ -16,8 +16,8 @@
    "sha": "21e15eb8c3c12756d1808a7929b3edff062e006557dc7373c9af61525e5007b7",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/035/AW_21e15eb8c3.txt",
-   "rozmiar": 10023194,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/035_AW_21e15eb8_035_AW_DWOK.4131.2.2026_Iqirvo_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/035_AW_21e15eb8_035_AW_DWOK.4131.2.2026_Iqirvo_APD.pdf",
+   "rozmiar": 10023194
   },
   {
    "typ": "AW",
@@ -25,8 +25,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/035/AW/035_AW_DWOK.4131.2.2026_Iqirvo_AKL.pdf",
    "sha": "9e077d2cbe748bca7d9f505b21ba5678fe26fd40510f7cda6856655befe62824",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 24146802,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/035_AW_9e077d2c_035_AW_DWOK.4131.2.2026_Iqirvo_AKL.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/035_AW_9e077d2c_035_AW_DWOK.4131.2.2026_Iqirvo_AKL.pdf",
+   "rozmiar": 24146802
   },
   {
    "typ": "AW",
@@ -34,8 +34,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/035/AW/035_AW_DWOK.4131.2.2026_Iqirvo_AE.pdf",
    "sha": "b3136f40175274e8260a861c51b7d8201100490de85bcada9393801fd81fc565",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 11894427,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/035_AW_b3136f40_035_AW_DWOK.4131.2.2026_Iqirvo_AE.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/035_AW_b3136f40_035_AW_DWOK.4131.2.2026_Iqirvo_AE.pdf",
+   "rozmiar": 11894427
   },
   {
    "typ": "AW",
@@ -43,8 +43,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/035/AW/035_AW_DWOK.4131.2.2026_Iqirvo_BIA.pdf",
    "sha": "f732a59e0d15f15971cc39174d44afb9ce0b6b711762654e99c2276909f3107a",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 3107797,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/035_AW_f732a59e_035_AW_DWOK.4131.2.2026_Iqirvo_BIA.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/035_AW_f732a59e_035_AW_DWOK.4131.2.2026_Iqirvo_BIA.pdf",
+   "rozmiar": 3107797
   },
   {
    "typ": "AW",
@@ -52,8 +52,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/035/AW/035_AW_DWOK.4131.2.2026_Iqirvo_ODP.pdf",
    "sha": "e95aa93a317a50189d132175e0e4919608061600bbbd484685fc7d0397704bf6",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 1133777,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/035_AW_e95aa93a_035_AW_DWOK.4131.2.2026_Iqirvo_ODP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/035_AW_e95aa93a_035_AW_DWOK.4131.2.2026_Iqirvo_ODP.pdf",
+   "rozmiar": 1133777
   },
   {
    "typ": "AWA",
@@ -62,8 +62,8 @@
    "sha": "699ff2af4e19ce0306807684e0937fbff075306ac1eb5367984c30a711c66056",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/035/AWA_699ff2af4e.txt",
-   "rozmiar": 1346195,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/035_AWA_699ff2af_035_DWOK.4131.2.2026_20RAPORT_20Iqirvo_20BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/035_AWA_699ff2af_035_DWOK.4131.2.2026_20RAPORT_20Iqirvo_20BIP_REOPTR.pdf",
+   "rozmiar": 1346195
   },
   {
    "typ": "AWA",
@@ -72,8 +72,8 @@
    "sha": "0142939b07029f292fb948f5819d6917110b59e59dfa30486dde5ead063f20bb",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/035/AWA_0142939b07.txt",
-   "rozmiar": 197057,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/035_AWA_0142939b_035_20ERRATA_20DWOK.4131.2.2026_20Iqirvo.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/035_AWA_0142939b_035_20ERRATA_20DWOK.4131.2.2026_20Iqirvo.pdf",
+   "rozmiar": 197057
   },
   {
    "typ": "UW",
@@ -81,8 +81,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/035/UW/035%20uwagi%20do%20analizy%20DWOK.4131.2.2026%20Iqirvo.docx",
    "sha": "fac64636c6cb66a6684021beb1281cebe7fbcc1e9b4a00676c2ba733e6a9abfe",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 37365,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/035_UW_fac64636_035_20uwagi_20do_20analizy_20DWOK.4131.2.2026_20Iqirvo.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/035_UW_fac64636_035_20uwagi_20do_20analizy_20DWOK.4131.2.2026_20Iqirvo.docx",
+   "rozmiar": 37365
   },
   {
    "typ": "SRP",
@@ -91,8 +91,8 @@
    "sha": "36da5d2c6507560d20899fd2932940c4ee08cdecdda91cd5d17d6db7de90dd7d",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/035/SRP_36da5d2c65.txt",
-   "rozmiar": 492495,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/035_SRP_36da5d2c_260601.159.72_20Iqirvo_20artyku_2035_zacz_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/035_SRP_36da5d2c_260601.159.72_20Iqirvo_20artyku_2035_zacz_BIP_REOPTR.pdf",
+   "rozmiar": 492495
   },
   {
    "typ": "REK",
@@ -101,8 +101,8 @@
    "sha": "b1f1ec029e7682424f54bb69f54e3c62085ba1b86caa253644c786adf06df587",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/035/REK_b1f1ec029e.txt",
-   "rozmiar": 596475,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/035_REK_b1f1ec02_2026_2006_2002_20Rekomendacja_2077_2026_20Iqirvo_20Biuletyn_REOPR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/035_REK_b1f1ec02_2026_2006_2002_20Rekomendacja_2077_2026_20Iqirvo_20Biuletyn_REOPR.pdf",
+   "rozmiar": 596475
   }
  ],
  "zglaszajacy": [

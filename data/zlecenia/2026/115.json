@@ -15,8 +15,8 @@
    "sha": "4961d41cb42b53233331c7ca32917cd1b235696653f9dd513b6ded3dad9ff31b",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/115/RPT_4961d41cb4.txt",
-   "rozmiar": 1107223,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/115_RPT_4961d41c_OTOW.414.5.2026_Raxone.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/115_RPT_4961d41c_OTOW.414.5.2026_Raxone.pdf",
+   "rozmiar": 1107223
   },
   {
    "typ": "SRP",
@@ -25,8 +25,8 @@
    "sha": "72f293b01a684e5c6962a9c467f100b15df9016875a51281011e079bc11581d6",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/115/SRP_72f293b01a.txt",
-   "rozmiar": 387768,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/115_SRP_72f293b0_261116.325.178_20Raxone_20artyku_2039_20zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/115_SRP_72f293b0_261116.325.178_20Raxone_20artyku_2039_20zacz.pdf",
+   "rozmiar": 387768
   },
   {
    "typ": "REK",
@@ -35,8 +35,8 @@
    "sha": "b7e387aae1b36da00bdd33f6af8696ae2b86daab486d6c643c7374e24e28ea70",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/115/REK_b7e387aae1.txt",
-   "rozmiar": 664916,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/115_REK_b7e387aa_Rekomendacja_20nr_20185_2026_20do_20zlecenia_20MZ_20nr_20115_2026_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/115_REK_b7e387aa_Rekomendacja_20nr_20185_2026_20do_20zlecenia_20MZ_20nr_20115_2026_REOPTR.pdf",
+   "rozmiar": 664916
   }
  ],
  "zglaszajacy": [],

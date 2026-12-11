@@ -15,8 +15,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/072/AW/72_AW_Tepmetko_OTAD.4131.9.2026_APD.pdf",
    "sha": "2031334038f4fee550ee2052b95af8b6dd1ec8f74b803f5b6dcd9340e91d75c4",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 16697440,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/072_AW_20313340_72_AW_Tepmetko_OTAD.4131.9.2026_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/072_AW_20313340_72_AW_Tepmetko_OTAD.4131.9.2026_APD.pdf",
+   "rozmiar": 16697440
   },
   {
    "typ": "AW",
@@ -24,8 +24,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/072/AW/72_AW_Tepmetko_OTAD.4131.9.2026_AKL.pdf",
    "sha": "8eed5ac3b0eade5dfd6163c5837ec234621ef4367d8520ec094414b52402a5e4",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 29719125,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/072_AW_8eed5ac3_72_AW_Tepmetko_OTAD.4131.9.2026_AKL.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/072_AW_8eed5ac3_72_AW_Tepmetko_OTAD.4131.9.2026_AKL.pdf",
+   "rozmiar": 29719125
   },
   {
    "typ": "AW",
@@ -33,8 +33,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/072/AW/72_AW_Tepmetko_OTAD.4131.9.2026_AE.pdf",
    "sha": "c5e5e87b46b39e97fbb9e9bdee19153fcbc6141bb3f072bf4fb37da1b2c07dc9",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 14071314,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/072_AW_c5e5e87b_72_AW_Tepmetko_OTAD.4131.9.2026_AE.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/072_AW_c5e5e87b_72_AW_Tepmetko_OTAD.4131.9.2026_AE.pdf",
+   "rozmiar": 14071314
   },
   {
    "typ": "AW",
@@ -42,8 +42,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/072/AW/72_AW_Tepmetko_OTAD.4131.9.2026_BIA.pdf",
    "sha": "4646fd595079bf02f20ddca73cd08d0f2290b25948a1a7d8cae8106d72cefe2c",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 10825748,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/072_AW_4646fd59_72_AW_Tepmetko_OTAD.4131.9.2026_BIA.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/072_AW_4646fd59_72_AW_Tepmetko_OTAD.4131.9.2026_BIA.pdf",
+   "rozmiar": 10825748
   },
   {
    "typ": "AW",
@@ -51,8 +51,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/072/AW/72_AW_Tepmetko_OTAD.4131.9.2026_odpowiedz_wym_min.pdf",
    "sha": "ae9c452fc6471cc2d0b9de1a2bd2e0086f33ed558d4dc91d2d759c34326b57eb",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 3934473,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/072_AW_ae9c452f_72_AW_Tepmetko_OTAD.4131.9.2026_odpowiedz_wym_min.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/072_AW_ae9c452f_72_AW_Tepmetko_OTAD.4131.9.2026_odpowiedz_wym_min.pdf",
+   "rozmiar": 3934473
   },
   {
    "typ": "AWA",
@@ -61,8 +61,8 @@
    "sha": "553baf63a37cfae14f3c95efdde9e3914c657fc0c0ae514ecf8ddff387963885",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/072/AWA_553baf63a3.txt",
-   "rozmiar": 971584,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/072_AWA_553baf63_Tepmetko_20_tepotynib_20raport_20BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/072_AWA_553baf63_Tepmetko_20_tepotynib_20raport_20BIP_REOPTR.pdf",
+   "rozmiar": 971584
   },
   {
    "typ": "UW",
@@ -70,8 +70,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/072/UW/72_UW_FORM_%20OTAD.4131.9.2026_Tepmetko.docx",
    "sha": "81d8bb2eaaa8d2144f17c7a96e6ef470e120272fa58d6d67e13639e50bcbb9e5",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 44776,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/072_UW_81d8bb2e_72_UW_FORM__20OTAD.4131.9.2026_Tepmetko.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/072_UW_81d8bb2e_72_UW_FORM__20OTAD.4131.9.2026_Tepmetko.docx",
+   "rozmiar": 44776
   },
   {
    "typ": "SRP",
@@ -80,8 +80,8 @@
    "sha": "a32a417be49c432fb34ba53fa84b038b0ea2f9c878afa1b5009787cee8ea7cb0",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/072/SRP_a32a417be4.txt",
-   "rozmiar": 483468,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/072_SRP_a32a417b_260728.217.108_20Tepmetko_20artyku_2035_zacz_20BIP_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/072_SRP_a32a417b_260728.217.108_20Tepmetko_20artyku_2035_zacz_20BIP_20REOPTR.pdf",
+   "rozmiar": 483468
   },
   {
    "typ": "REK",
@@ -90,8 +90,8 @@
    "sha": "0c8640809f8a5c3c561588cd6d137efd90136001e4cb23994671d2236c2cf656",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/072/REK_0c8640809f.txt",
-   "rozmiar": 687364,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/072_REK_0c864080_Rekomendacja_20nr_20114_2026_20do_20zlecenia_20MZ_20nr_2072_2026_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/072_REK_0c864080_Rekomendacja_20nr_20114_2026_20do_20zlecenia_20MZ_20nr_2072_2026_REOPTR.pdf",
+   "rozmiar": 687364
   }
  ],
  "zglaszajacy": [

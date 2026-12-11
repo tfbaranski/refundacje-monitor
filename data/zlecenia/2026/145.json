@@ -14,8 +14,8 @@
    "sha": "d4fbe35d3cc9580c9e57afbad403966fc31a645f092e3431d1bcd35b241e9468",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/145/RPT_d4fbe35d3c.txt",
-   "rozmiar": 1700774,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/145_RPT_d4fbe35d_2026_2010_2001_20Koordynowana_20opieka_20neurofibromatozy_20RAPORT_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/145_RPT_d4fbe35d_2026_2010_2001_20Koordynowana_20opieka_20neurofibromatozy_20RAPORT_BIP_REOPTR.pdf",
+   "rozmiar": 1700774
   },
   {
    "typ": "RPT",
@@ -24,8 +24,8 @@
    "sha": "da07124d1a00631a5e6ba4f1c91a5ceaa455107dbe23f871e9f9d7b1ed499a72",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/145/RPT_da07124d1a.txt",
-   "rozmiar": 537297,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/145_RPT_da07124d_Materiay_20uzupeniajace_20do_20Raportu.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/145_RPT_da07124d_Materiay_20uzupeniajace_20do_20Raportu.pdf",
+   "rozmiar": 537297
   },
   {
    "typ": "SRP",
@@ -34,8 +34,8 @@
    "sha": "938a8c66cfee93a72639bd10e07dc3a2c4cb2e704a21307166ba3bd87ff21fa4",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/145/SRP_938a8c66cf.txt",
-   "rozmiar": 404813,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/145_SRP_938a8c66_261005.283.145_20Neurofibromatoza_20artyku_2031c_20_2__REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/145_SRP_938a8c66_261005.283.145_20Neurofibromatoza_20artyku_2031c_20_2__REOPTR.pdf",
+   "rozmiar": 404813
   },
   {
    "typ": "REK",
@@ -44,8 +44,8 @@
    "sha": "8e217a12a1dda1f962c59d0cdbb5a336717f8512a0ab1e856890f7a942e5c9a5",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/145/REK_8e217a12a1.txt",
-   "rozmiar": 657040,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/145_REK_8e217a12_Rekomendacja_20151_202026_20Opieka_20koordynowana_20w_20neurofibromatozach_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/145_REK_8e217a12_Rekomendacja_20151_202026_20Opieka_20koordynowana_20w_20neurofibromatozach_REOPTR.pdf",
+   "rozmiar": 657040
   }
  ],
  "zglaszajacy": [],

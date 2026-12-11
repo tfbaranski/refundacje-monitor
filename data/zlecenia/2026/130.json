@@ -16,8 +16,8 @@
    "sha": "c889802ac5b6360ffabd5d9dbdf0ab7d6a900d1d386da532a7c01b3eab5553aa",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/130/AW_c889802ac5.txt",
-   "rozmiar": 11534621,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/130_AW_c889802a_AW_Keytruda_SC_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/130_AW_c889802a_AW_Keytruda_SC_APD.pdf",
+   "rozmiar": 11534621
   },
   {
    "typ": "AW",
@@ -25,8 +25,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/130/AW/AW_Keytruda_SC_AKL.pdf",
    "sha": "e3102f2109311f1400b353903ed618d763e1cc387972bdac9240406acf088823",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 7274501,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/130_AW_e3102f21_AW_Keytruda_SC_AKL.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/130_AW_e3102f21_AW_Keytruda_SC_AKL.pdf",
+   "rozmiar": 7274501
   },
   {
    "typ": "AW",
@@ -34,8 +34,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/130/AW/AW_Keytruda_SC_CMA.pdf",
    "sha": "4b32757b3f6c9502edce6cdd0f81ed69fa566e04b8481227b9dd0eed2facdcbe",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 2716104,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/130_AW_4b32757b_AW_Keytruda_SC_CMA.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/130_AW_4b32757b_AW_Keytruda_SC_CMA.pdf",
+   "rozmiar": 2716104
   },
   {
    "typ": "AW",
@@ -43,8 +43,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/130/AW/AW_Keytruda_SC_BIA.pdf",
    "sha": "2acc5dc77ce8037da1a1e99eb69e2729a7b444f3c117c0d65c4bd9ab2ab688de",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 10630642,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/130_AW_2acc5dc7_AW_Keytruda_SC_BIA.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/130_AW_2acc5dc7_AW_Keytruda_SC_BIA.pdf",
+   "rozmiar": 10630642
   },
   {
    "typ": "AW",
@@ -52,8 +52,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/130/AW/AW_Keytruda_SC_odpowiedz_wym_min.pdf",
    "sha": "0814b3ebaac711907ce6d444769bda8f3604bf565cee9ae2a16c93ee7667c71b",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 1072988,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/130_AW_0814b3eb_AW_Keytruda_SC_odpowiedz_wym_min.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/130_AW_0814b3eb_AW_Keytruda_SC_odpowiedz_wym_min.pdf",
+   "rozmiar": 1072988
   },
   {
    "typ": "AWA",
@@ -62,8 +62,8 @@
    "sha": "6adc5358ab4c5388bdb7a7f417b050f0dcd53107e5dd967e2ad9e365370d67d5",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/130/AWA_6adc5358ab.txt",
-   "rozmiar": 1485471,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/130_AWA_6adc5358_AWA_Keytruda_SC_raport_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/130_AWA_6adc5358_AWA_Keytruda_SC_raport_BIP_REOPTR.pdf",
+   "rozmiar": 1485471
   },
   {
    "typ": "UW",
@@ -71,8 +71,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/130/UW/UW_FORM_Keytruda_SC.docx",
    "sha": "1ec8eb5a39e222d15028ad4626deffe8f14c0ad656f47d3822b2d7215b8504eb",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 44383,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/130_UW_1ec8eb5a_UW_FORM_Keytruda_SC.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/130_UW_1ec8eb5a_UW_FORM_Keytruda_SC.docx",
+   "rozmiar": 44383
   },
   {
    "typ": "SRP",
@@ -81,8 +81,8 @@
    "sha": "8e9cd9ed1b3179445f8ecc4165f273be3aa38a4e4cc29cd216d7d23a3ebdfcc3",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/130/SRP_8e9cd9ed1b.txt",
-   "rozmiar": 551589,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/130_SRP_8e9cd9ed_261028.308.164_20Keytruda_20program_20lekowy_20B.4_20artyku_2035_20BIP_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/130_SRP_8e9cd9ed_261028.308.164_20Keytruda_20program_20lekowy_20B.4_20artyku_2035_20BIP_20REOPTR.pdf",
+   "rozmiar": 551589
   },
   {
    "typ": "REK",
@@ -91,8 +91,8 @@
    "sha": "90c23fddcd3b4a6cc84823c1c605f3782af88c85b0e355ccb4bfaf584ddc091a",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/130/REK_90c23fddcd.txt",
-   "rozmiar": 614776,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/130_REK_90c23fdd_2026_2010_2030_20Rekomendacja_20170_2026_20Keytruda_B4_20Publikacja_REOPRT.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/130_REK_90c23fdd_2026_2010_2030_20Rekomendacja_20170_2026_20Keytruda_B4_20Publikacja_REOPRT.pdf",
+   "rozmiar": 614776
   }
  ],
  "zglaszajacy": [],

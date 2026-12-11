@@ -16,8 +16,8 @@
    "sha": "1e5acf2d06d8f8e93d7754350818f44a29a90ae22d56b725c4ef7be3954f0709",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/120/AW_1e5acf2d06.txt",
-   "rozmiar": 1968463,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/120_AW_1e5acf2d_120_AW_OTOW.4131.9.2026_Gazyvaro_APD_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/120_AW_1e5acf2d_120_AW_OTOW.4131.9.2026_Gazyvaro_APD_REOPTR.pdf",
+   "rozmiar": 1968463
   },
   {
    "typ": "AW",
@@ -25,8 +25,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/120/AW/120_AW_OTOW.4131.9.2026_Gazyvaro_AKL_REOPTR.pdf",
    "sha": "8a1b50510ca831c2ab0a9ce725a282df431f824edf7bd3d02cb8a637b7b6dfe0",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 4012056,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/120_AW_8a1b5051_120_AW_OTOW.4131.9.2026_Gazyvaro_AKL_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/120_AW_8a1b5051_120_AW_OTOW.4131.9.2026_Gazyvaro_AKL_REOPTR.pdf",
+   "rozmiar": 4012056
   },
   {
    "typ": "AW",
@@ -34,8 +34,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/120/AW/120_AW_OTOW.4131.9.2026_Gazyvaro_AE_REOPTR.pdf",
    "sha": "2dd4782974f4597ec771fbe5406a5bc73ae1a465a8807470b52beeb494779a90",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 1176699,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/120_AW_2dd47829_120_AW_OTOW.4131.9.2026_Gazyvaro_AE_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/120_AW_2dd47829_120_AW_OTOW.4131.9.2026_Gazyvaro_AE_REOPTR.pdf",
+   "rozmiar": 1176699
   },
   {
    "typ": "AW",
@@ -43,8 +43,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/120/AW/120_AW_OTOW.4131.9.2026_Gazyvaro_BIA_REOPTR.pdf",
    "sha": "813f7acdf71b525e8fb3f77adee3d41da256ef9ea53390c0fc82de8f3698879e",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 1282938,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/120_AW_813f7acd_120_AW_OTOW.4131.9.2026_Gazyvaro_BIA_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/120_AW_813f7acd_120_AW_OTOW.4131.9.2026_Gazyvaro_BIA_REOPTR.pdf",
+   "rozmiar": 1282938
   },
   {
    "typ": "AW",
@@ -52,8 +52,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/120/AW/120_AW_OTOW.4131.9.2026_Gazyvaro_Aneks_REOPTR.pdf",
    "sha": "38db3a6b2ccb1f52db030549e7d36980658294746fd8d7903452f3eebf76e3a3",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 990378,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/120_AW_38db3a6b_120_AW_OTOW.4131.9.2026_Gazyvaro_Aneks_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/120_AW_38db3a6b_120_AW_OTOW.4131.9.2026_Gazyvaro_Aneks_REOPTR.pdf",
+   "rozmiar": 990378
   },
   {
    "typ": "AWA",
@@ -62,8 +62,8 @@
    "sha": "3e9633b369c201a7d19c3a95b669846326784633ed0831bc2296fe7824c76aeb",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/120/AWA_3e9633b369.txt",
-   "rozmiar": 1117474,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/120_AWA_3e9633b3_120_AWA_OTOW.4131.9.2026_Gazyvaro_BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/120_AWA_3e9633b3_120_AWA_OTOW.4131.9.2026_Gazyvaro_BIP.pdf",
+   "rozmiar": 1117474
   },
   {
    "typ": "UW",
@@ -71,8 +71,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/120/UW/120_UW_FORM_OTOW.4131.9.2026_Gazyvaro.docx",
    "sha": "0f0170e7db012c5e723e2a9c954c628e5cd339a7076e6e52bd6874ffaa54f207",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 44373,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/120_UW_0f0170e7_120_UW_FORM_OTOW.4131.9.2026_Gazyvaro.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/120_UW_0f0170e7_120_UW_FORM_OTOW.4131.9.2026_Gazyvaro.docx",
+   "rozmiar": 44373
   },
   {
    "typ": "SRP",
@@ -81,8 +81,8 @@
    "sha": "477093f89db44d99af4b29a6a65b3817b2c6512a3926fcb49ae582720a3f7f88",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/120/SRP_477093f89d.txt",
-   "rozmiar": 530901,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/120_SRP_477093f8_20261019.296.154_20Gazywaro_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/120_SRP_477093f8_20261019.296.154_20Gazywaro_20artyku_2035_20zacz_20BIP_20REOPTR.pdf",
+   "rozmiar": 530901
   },
   {
    "typ": "REK",
@@ -91,8 +91,8 @@
    "sha": "3d2bad67c7ca0c5bb05c830fa0ca86700ab880dddcd623713ddb00cb184f2fab",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/120/REK_3d2bad67c7.txt",
-   "rozmiar": 654645,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/120_REK_3d2bad67_Rekomendacja_20160_2026_20Gazyvaro_20Publikacja_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/120_REK_3d2bad67_Rekomendacja_20160_2026_20Gazyvaro_20Publikacja_REOPTR.pdf",
+   "rozmiar": 654645
   }
  ],
  "zglaszajacy": [

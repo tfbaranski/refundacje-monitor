@@ -14,8 +14,8 @@
    "sha": "a6a6b975f26fe92dcb7817b0ce64891ce737b69c8c81e99b767f7545750c3257",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/194/ORP_a6a6b975f2.txt",
-   "rozmiar": 598342,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/194_ORP_a6a6b975_261102.320.143_20Zmiany_20w_20programie_20lekowym_20B.125_20artyku_2031s_20zacz_20BIP_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/194_ORP_a6a6b975_261102.320.143_20Zmiany_20w_20programie_20lekowym_20B.125_20artyku_2031s_20zacz_20BIP_20REOPTR.pdf",
+   "rozmiar": 598342
   },
   {
    "typ": "REK",
@@ -24,8 +24,8 @@
    "sha": "f5481fb4cc8c4b7b7a73e52fce3ca8533ab09cab7659101ae65f3ed3fc17d88e",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/194/REK_f5481fb4cc.txt",
-   "rozmiar": 378290,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/194_REK_f5481fb4_Opinia_2078_2026_20zmiany_20B.125_20BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/194_REK_f5481fb4_Opinia_2078_2026_20zmiany_20B.125_20BIP_REOPTR.pdf",
+   "rozmiar": 378290
   }
  ],
  "zglaszajacy": [],

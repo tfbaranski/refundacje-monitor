@@ -16,8 +16,8 @@
    "sha": "cc50b2228a74de015919ce20f78437d175ca6d70d9789179253b2728f598de22",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/078/AW_cc50b2228a.txt",
-   "rozmiar": 26719118,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/078_AW_cc50b222_078_AW_OTAP.4130.9_Triplixam_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/078_AW_cc50b222_078_AW_OTAP.4130.9_Triplixam_APD.pdf",
+   "rozmiar": 26719118
   },
   {
    "typ": "AW",
@@ -25,8 +25,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/078/AW/078_AW_OTAP.4130.9_Triplixam_AKL.pdf",
    "sha": "439c4b3572aa000fb7aa10c2514d72a4dd3de10709beaa16229a6d3abaa0d95b",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 27611643,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/078_AW_439c4b35_078_AW_OTAP.4130.9_Triplixam_AKL.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/078_AW_439c4b35_078_AW_OTAP.4130.9_Triplixam_AKL.pdf",
+   "rozmiar": 27611643
   },
   {
    "typ": "AW",
@@ -34,8 +34,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/078/AW/078_AW_OTAP.4130.9_Triplixam_AE.pdf",
    "sha": "79cede4987a37ed9280543e3dcd842e88772d2740f47110531fc2088ecd85054",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 11465631,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/078_AW_79cede49_078_AW_OTAP.4130.9_Triplixam_AE.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/078_AW_79cede49_078_AW_OTAP.4130.9_Triplixam_AE.pdf",
+   "rozmiar": 11465631
   },
   {
    "typ": "AW",
@@ -43,8 +43,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/078/AW/078_AW_OTAP.4130.9_Triplixam_BIA.pdf",
    "sha": "6917cdfb6fc4c1cde8683a60a68c92f2d9bf76217e5853add0e4b1f6f23ca7f5",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 6336479,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/078_AW_6917cdfb_078_AW_OTAP.4130.9_Triplixam_BIA.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/078_AW_6917cdfb_078_AW_OTAP.4130.9_Triplixam_BIA.pdf",
+   "rozmiar": 6336479
   },
   {
    "typ": "AW",
@@ -52,8 +52,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/078/AW/078_AW_OTAP.4130.9_Triplixam_ODP.pdf",
    "sha": "81643ef01e8cb500b442445545504fa6df943193f13c369df3f129da3b4c0fb9",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 199174,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/078_AW_81643ef0_078_AW_OTAP.4130.9_Triplixam_ODP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/078_AW_81643ef0_078_AW_OTAP.4130.9_Triplixam_ODP.pdf",
+   "rozmiar": 199174
   },
   {
    "typ": "AWA",
@@ -62,8 +62,8 @@
    "sha": "596832684af5e79cdb642743fcfe82a0c39ab14b0940706a84b28489d60f1adc",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/078/AWA_596832684a.txt",
-   "rozmiar": 681021,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/078_AWA_59683268_OTAP.4130.9.2026_20Triplixam_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/078_AWA_59683268_OTAP.4130.9.2026_20Triplixam_BIP_REOPTR.pdf",
+   "rozmiar": 681021
   },
   {
    "typ": "UW",
@@ -71,8 +71,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/078/UW/078_UW_FORM_OTAP.4130.9.2026_Triplixam.docx",
    "sha": "7261ddf914a5fc5990c763883649c698fd820193cd509ea3f5b3f6a7b07d048f",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 44524,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/078_UW_7261ddf9_078_UW_FORM_OTAP.4130.9.2026_Triplixam.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/078_UW_7261ddf9_078_UW_FORM_OTAP.4130.9.2026_Triplixam.docx",
+   "rozmiar": 44524
   },
   {
    "typ": "SRP",
@@ -81,8 +81,8 @@
    "sha": "8f2f8ab69629977e2a883ca8f4c41aa0ee3ed86b400c5082c3e62e9b62a053ac",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/078/SRP_8f2f8ab696.txt",
-   "rozmiar": 489699,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/078_SRP_8f2f8ab6_260824.242.121_20Triplixam_20artyku_2035_zacz_20BIP_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/078_SRP_8f2f8ab6_260824.242.121_20Triplixam_20artyku_2035_zacz_20BIP_20REOPTR.pdf",
+   "rozmiar": 489699
   },
   {
    "typ": "REK",
@@ -91,8 +91,8 @@
    "sha": "99a99bac1b03ce5095db7ca9197c7bace354e383b532fd7d34bb2c5844aa40a7",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/078/REK_99a99bac1b.txt",
-   "rozmiar": 636490,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/078_REK_99a99bac_Rekomendacja_20127_2026_20Triplixam_do_20zlecenia_20MZ_20nr_2078_2026_BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/078_REK_99a99bac_Rekomendacja_20127_2026_20Triplixam_do_20zlecenia_20MZ_20nr_2078_2026_BIP.pdf",
+   "rozmiar": 636490
   }
  ],
  "zglaszajacy": [],

@@ -14,8 +14,8 @@
    "sha": "0e0472feaa4bde04a6cc0f37eadb88f51cbe572016c8529cf06f99d398b91b57",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/014/RPT_0e0472feaa.txt",
-   "rozmiar": 2835728,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/014_RPT_0e0472fe_DOZKiWJ.4100.1.2026_20raport_do_20zabezpieczenia_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/014_RPT_0e0472fe_DOZKiWJ.4100.1.2026_20raport_do_20zabezpieczenia_REOPTR.pdf",
+   "rozmiar": 2835728
   },
   {
    "typ": "SRP",
@@ -24,8 +24,8 @@
    "sha": "3bd09669453827bd5c435f38eaddd725313bb2786737a2d1a4c89502993b8fdb",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/014/SRP_3bd0966945.txt",
-   "rozmiar": 418655,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/014_SRP_3bd09669_260407.081.40_20Test_20Oncotype_20artyku_2031c_zacz_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/014_SRP_3bd09669_260407.081.40_20Test_20Oncotype_20artyku_2031c_zacz_20REOPTR.pdf",
+   "rozmiar": 418655
   },
   {
    "typ": "REK",
@@ -34,8 +34,8 @@
    "sha": "1b6b965fd34fa0b7b7bedd990f6d26d1ec00fc2560db126f7f479862f4bea055",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/014/REK_1b6b965fd3.txt",
-   "rozmiar": 723414,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/014_REK_1b6b965f_Rekomendacja_2044_202026_20test_20wielogenowy_20w_20ocenie_20prognostycznej_20raka_20piersi_20BIP_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/014_REK_1b6b965f_Rekomendacja_2044_202026_20test_20wielogenowy_20w_20ocenie_20prognostycznej_20raka_20piersi_20BIP_20REOPTR.pdf",
+   "rozmiar": 723414
   }
  ],
  "zglaszajacy": [],

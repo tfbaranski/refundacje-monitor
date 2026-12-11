@@ -14,8 +14,8 @@
    "sha": "0261700cd2b99bc3379c28af13edfc10d527ab120cad6fa691a1a7241095719c",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/063/RPT_0261700cd2.txt",
-   "rozmiar": 2231637,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/063_RPT_0261700c_2026_2005_2027_20RAPORT_20Przeciwciaa_20cukrzyca_20typu_201_20BIP_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/063_RPT_0261700c_2026_2005_2027_20RAPORT_20Przeciwciaa_20cukrzyca_20typu_201_20BIP_20REOPTR.pdf",
+   "rozmiar": 2231637
   },
   {
    "typ": "SRP",
@@ -24,8 +24,8 @@
    "sha": "8e19ef1fda77dad5772fe66cd30a428806ca6e3645519c10b2dbb3e3cbd57400",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/063/SRP_8e19ef1fda.txt",
-   "rozmiar": 384036,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/063_SRP_8e19ef1f_260601.157.70_20Diagnostyka_20cukrzycy_20artyku_2031c_zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/063_SRP_8e19ef1f_260601.157.70_20Diagnostyka_20cukrzycy_20artyku_2031c_zacz.pdf",
+   "rozmiar": 384036
   },
   {
    "typ": "REK",
@@ -34,8 +34,8 @@
    "sha": "86b7891246319003eba7353f8c4f0c85f6a5a5edc049956c3c7478cb88472de7",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/063/REK_86b7891246.txt",
-   "rozmiar": 177487,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/063_REK_86b78912_Rekomendacja_2075_202026_20Diagnostyka_20autoimmunologicznego_20podoza_20cukrzycy.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/063_REK_86b78912_Rekomendacja_2075_202026_20Diagnostyka_20autoimmunologicznego_20podoza_20cukrzycy.pdf",
+   "rozmiar": 177487
   }
  ],
  "zglaszajacy": [],

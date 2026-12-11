@@ -15,8 +15,8 @@
    "sha": "3228696e75624d8edaf46ffcfca3588e0332b6229a6f5b80582feac7cf29eba0",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/077/RPT_3228696e75.txt",
-   "rozmiar": 517465,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/077_RPT_3228696e_DWOK.414.3.2026_Lorenzo_Oil_raport.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/077_RPT_3228696e_DWOK.414.3.2026_Lorenzo_Oil_raport.pdf",
+   "rozmiar": 517465
   },
   {
    "typ": "SRP",
@@ -25,8 +25,8 @@
    "sha": "dc5a6a12e3ceb3b23c9e1a4aea25cd4550ce123ad09fdc0c51b5c0d2651caae9",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/077/SRP_dc5a6a12e3.txt",
-   "rozmiar": 382879,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/077_SRP_dc5a6a12_260803.223.113_20Lorenzo_s_20Oil_20artyku_2039_20zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/077_SRP_dc5a6a12_260803.223.113_20Lorenzo_s_20Oil_20artyku_2039_20zacz.pdf",
+   "rozmiar": 382879
   },
   {
    "typ": "REK",
@@ -35,8 +35,8 @@
    "sha": "b401eaa43366a5520e29b0b560ec14f10a3c8d0824d5ca1b8c9a3aabdbbd37a6",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/077/REK_b401eaa433.txt",
-   "rozmiar": 579648,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/077_REK_b401eaa4_2026_2008_2007_20Rekomendacja_20119_2026_20Lorenzo_s_20Oil_20Biuletyn.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/077_REK_b401eaa4_2026_2008_2007_20Rekomendacja_20119_2026_20Lorenzo_s_20Oil_20Biuletyn.pdf",
+   "rozmiar": 579648
   }
  ],
  "zglaszajacy": [],

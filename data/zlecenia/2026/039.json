@@ -16,8 +16,8 @@
    "sha": "264ae6277e1dda839b58bf7237c6573ed91b5d5fd3c4753581762f6be4584fa9",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/039/AW_264ae6277e.txt",
-   "rozmiar": 1560112,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/039_AW_264ae627_039_OTOW.4131.2.2026_Brineura_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/039_AW_264ae627_039_OTOW.4131.2.2026_Brineura_APD.pdf",
+   "rozmiar": 1560112
   },
   {
    "typ": "AW",
@@ -25,8 +25,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/039/AW/039_OTOW.4131.2.2026_Brineura_AKL.pdf",
    "sha": "6f30b94066753490fe30a176670c5792db629cf57739cc6c0f2495a1fbaeedab",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 5462837,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/039_AW_6f30b940_039_OTOW.4131.2.2026_Brineura_AKL.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/039_AW_6f30b940_039_OTOW.4131.2.2026_Brineura_AKL.pdf",
+   "rozmiar": 5462837
   },
   {
    "typ": "AW",
@@ -34,8 +34,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/039/AW/039_OTOW.4131.2.2026_Brineura_AE.pdf",
    "sha": "13b6d832e0c20ccd712a08433f72be8b41d8180ef3df12e6919e0c4f361240ab",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 2356363,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/039_AW_13b6d832_039_OTOW.4131.2.2026_Brineura_AE.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/039_AW_13b6d832_039_OTOW.4131.2.2026_Brineura_AE.pdf",
+   "rozmiar": 2356363
   },
   {
    "typ": "AW",
@@ -43,8 +43,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/039/AW/039_OTOW.4131.2.2026_Brineura_BIA.pdf",
    "sha": "1603baa5d85905be3deafb297144f4dc63a373cef065ca92d62067fccab0217c",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 920115,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/039_AW_1603baa5_039_OTOW.4131.2.2026_Brineura_BIA.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/039_AW_1603baa5_039_OTOW.4131.2.2026_Brineura_BIA.pdf",
+   "rozmiar": 920115
   },
   {
    "typ": "AW",
@@ -52,8 +52,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/039/AW/039_OTOW.4131.2.2026_Brineura_ODP.pdf",
    "sha": "4e78c17bb9e8e2e2870ae9fd615c1562805e6460b5adf549a0410942e06d4d95",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 434539,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/039_AW_4e78c17b_039_OTOW.4131.2.2026_Brineura_ODP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/039_AW_4e78c17b_039_OTOW.4131.2.2026_Brineura_ODP.pdf",
+   "rozmiar": 434539
   },
   {
    "typ": "AWA",
@@ -62,8 +62,8 @@
    "sha": "8cfc722950bb09fbfb7304cfe1a6db756d34751da818baa30fd09a77b608fd02",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/039/AWA_8cfc722950.txt",
-   "rozmiar": 2029607,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/039_AWA_8cfc7229_039_OTOW.4131.2.2026_Brineura_AWA_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/039_AWA_8cfc7229_039_OTOW.4131.2.2026_Brineura_AWA_BIP_REOPTR.pdf",
+   "rozmiar": 2029607
   },
   {
    "typ": "UW",
@@ -71,8 +71,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/039/UW/039%20formularz%20uwag%20OTOW.4131.2.2026%20Brineura.docx",
    "sha": "1ea2d7b8cb3e811e297b1cc3c3fb725f108df85fedfde537bb6c838da3de9a48",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 44034,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/039_UW_1ea2d7b8_039_20formularz_20uwag_20OTOW.4131.2.2026_20Brineura.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/039_UW_1ea2d7b8_039_20formularz_20uwag_20OTOW.4131.2.2026_20Brineura.docx",
+   "rozmiar": 44034
   },
   {
    "typ": "SRP",
@@ -81,8 +81,8 @@
    "sha": "608c2661d4a135bc98042d453c338dc3586f9cc566a93e01c392943783035ac2",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/039/SRP_608c2661d4.txt",
-   "rozmiar": 509776,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/039_SRP_608c2661_260629.174.80_20Brineura_20artyku_2035_20zacz_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/039_SRP_608c2661_260629.174.80_20Brineura_20artyku_2035_20zacz_20REOPTR.pdf",
+   "rozmiar": 509776
   },
   {
    "typ": "REK",
@@ -91,8 +91,8 @@
    "sha": "d21038684144cf549911a0e4155e10c2e35f572d3c85f9b6ff86b7a5dc0f3254",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/039/REK_d210386841.txt",
-   "rozmiar": 726712,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/039_REK_d2103868_Rekomendacja_2086_2026_20do_20zlecenia_2039_2026_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/039_REK_d2103868_Rekomendacja_2086_2026_20do_20zlecenia_2039_2026_REOPTR.pdf",
+   "rozmiar": 726712
   }
  ],
  "zglaszajacy": [

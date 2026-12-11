@@ -16,8 +16,8 @@
    "sha": "5d9a2155df95ecd835270caad82c0a5998fa0e4734bb5a4353569167bc61013c",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/141/AW_5d9a2155df.txt",
-   "rozmiar": 8997690,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/141_AW_5d9a2155_141_Veltassa_analiza_20problemu_20decyzyjnego.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/141_AW_5d9a2155_141_Veltassa_analiza_20problemu_20decyzyjnego.pdf",
+   "rozmiar": 8997690
   },
   {
    "typ": "AW",
@@ -25,8 +25,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/141/AW/141_Veltassa_analiza%20kliniczna%20_cz1.pdf",
    "sha": "75a70ca5386805c497dc39a4bac14e2cf384c776e3e4b2777128c7cf8a04e128",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 32091652,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/141_AW_75a70ca5_141_Veltassa_analiza_20kliniczna_20_cz1.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/141_AW_75a70ca5_141_Veltassa_analiza_20kliniczna_20_cz1.pdf",
+   "rozmiar": 32091652
   },
   {
    "typ": "AW",
@@ -34,8 +34,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/141/AW/141_Veltassa_analiza%20kliniczna%20_cz2.pdf",
    "sha": "14be9973d270b00356ed89220585752f55fa9a900f46dae5c35285b87a58b4a7",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 36901125,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/141_AW_14be9973_141_Veltassa_analiza_20kliniczna_20_cz2.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/141_AW_14be9973_141_Veltassa_analiza_20kliniczna_20_cz2.pdf",
+   "rozmiar": 36901125
   },
   {
    "typ": "AW",
@@ -43,8 +43,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/141/AW/141_Veltassa_analiza%20ekonomiczna_cz1.pdf",
    "sha": "2eb5bb620d4245000c3d1c5d40aa07aba56c6a2d02c49d60b4a91ed79d57eb09",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 36714899,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/141_AW_2eb5bb62_141_Veltassa_analiza_20ekonomiczna_cz1.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/141_AW_2eb5bb62_141_Veltassa_analiza_20ekonomiczna_cz1.pdf",
+   "rozmiar": 36714899
   },
   {
    "typ": "AW",
@@ -52,8 +52,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/141/AW/141_Veltassa_analiza%20ekonomiczna_cz2.pdf",
    "sha": "cfc92a87d3fb50509ea13985c9f82b9c8c18921c4c85e7f1d52b781e4886e08e",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 34011027,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/141_AW_cfc92a87_141_Veltassa_analiza_20ekonomiczna_cz2.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/141_AW_cfc92a87_141_Veltassa_analiza_20ekonomiczna_cz2.pdf",
+   "rozmiar": 34011027
   },
   {
    "typ": "AW",
@@ -61,8 +61,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/141/AW/141_Veltassa_analiza%20wpływu%20na%20budżet.pdf",
    "sha": "42840d9f359a74feea23d16a40b572cb1deba4b7b09304e1bf841c26093fee6b",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 14255090,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/141_AW_42840d9f_141_Veltassa_analiza_20wpywu_20na_20budzet.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/141_AW_42840d9f_141_Veltassa_analiza_20wpywu_20na_20budzet.pdf",
+   "rozmiar": 14255090
   },
   {
    "typ": "AW",
@@ -70,8 +70,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/141/AW/141_Veltassa_uzupełnienia.pdf",
    "sha": "a14e012dacbd38ff0c4b58c2237411c7afc7dd5c3d30ec6b64a81012d2761867",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 276013,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/141_AW_a14e012d_141_Veltassa_uzupenienia.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/141_AW_a14e012d_141_Veltassa_uzupenienia.pdf",
+   "rozmiar": 276013
   },
   {
    "typ": "AWA",
@@ -80,8 +80,8 @@
    "sha": "78fc4268fc9a07830647da24199527d965cd5c4738e6c1a73270f590629c0655",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/141/AWA_78fc4268fc.txt",
-   "rozmiar": 1133307,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/141_AWA_78fc4268_141_AWA_20Veltassa_20raport_20BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/141_AWA_78fc4268_141_AWA_20Veltassa_20raport_20BIP_REOPTR.pdf",
+   "rozmiar": 1133307
   },
   {
    "typ": "UW",
@@ -89,8 +89,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/141/UW/141_UW_FORM_%20OTAD.4130.3.2026_Veltassa.docx",
    "sha": "1dc9fc2350b29ec7d3590b146604ea507a7bea0bfa342f955de3748eee1c5740",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 44523,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/141_UW_1dc9fc23_141_UW_FORM__20OTAD.4130.3.2026_Veltassa.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/141_UW_1dc9fc23_141_UW_FORM__20OTAD.4130.3.2026_Veltassa.docx",
+   "rozmiar": 44523
   },
   {
    "typ": "SRP",
@@ -99,8 +99,8 @@
    "sha": "0b4cba5b7396dae9394b104247edad790ed4a68645847b379115fc85c434b8a3",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/141/SRP_0b4cba5b73.txt",
-   "rozmiar": 496773,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/141_SRP_0b4cba5b_261026.301.159_20Veltassa_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/141_SRP_0b4cba5b_261026.301.159_20Veltassa_20artyku_2035_20zacz_20BIP_20REOPTR.pdf",
+   "rozmiar": 496773
   },
   {
    "typ": "REK",
@@ -109,8 +109,8 @@
    "sha": "42296271da2cb95b73461a60dca4bd7a9ea8eab8f2720a0e662d0f8116010bb9",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/141/REK_42296271da.txt",
-   "rozmiar": 695783,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/141_REK_42296271_Rekomendacja_20165_2026_20Veltassa_20Biuletyn_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/141_REK_42296271_Rekomendacja_20165_2026_20Veltassa_20Biuletyn_REOPTR.pdf",
+   "rozmiar": 695783
   }
  ],
  "zglaszajacy": [

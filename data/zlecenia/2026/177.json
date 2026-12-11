@@ -15,8 +15,8 @@
    "sha": "25e832937a8595ee366c179125881327efd584a2a8ecf6ba0ee87e9b66933d5a",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/177/RPT_25e832937a.txt",
-   "rozmiar": 461756,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/177_RPT_25e83293_Raport_Xiaflex_BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/177_RPT_25e83293_Raport_Xiaflex_BIP.pdf",
+   "rozmiar": 461756
   },
   {
    "typ": "SRP",
@@ -25,8 +25,8 @@
    "sha": "efdd99ee763d40dac58952def6fcdd87e01ce16dd96db2ba8a2e8ee3dc0174aa",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/177/SRP_efdd99ee76.txt",
-   "rozmiar": 378045,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/177_SRP_efdd99ee_261012.287.149_20Xiaflex_20artyku_2039_20zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/177_SRP_efdd99ee_261012.287.149_20Xiaflex_20artyku_2039_20zacz.pdf",
+   "rozmiar": 378045
   },
   {
    "typ": "REK",
@@ -35,8 +35,8 @@
    "sha": "3302dcd201ac94827f3661e6fe5c616c933b0e2172e890cf12edee88df509e96",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/177/REK_3302dcd201.txt",
-   "rozmiar": 615365,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/177_REK_3302dcd2_2026_2010_2014_20Rekomendacja_20155_2026_20Xiaflex_20_publikacja_20BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/177_REK_3302dcd2_2026_2010_2014_20Rekomendacja_20155_2026_20Xiaflex_20_publikacja_20BIP.pdf",
+   "rozmiar": 615365
   }
  ],
  "zglaszajacy": [],

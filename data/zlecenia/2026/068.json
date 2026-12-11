@@ -14,8 +14,8 @@
    "sha": "5f1ba22fa2489b6d3448c748809f070126bb8751e40677f374417a940a239d5f",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/068/RPT_5f1ba22fa2.txt",
-   "rozmiar": 1607463,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/068_RPT_5f1ba22f_Raport_20analityczny_20Powiatowe_20Centrum_20Zdrowia_BIP_2_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/068_RPT_5f1ba22f_Raport_20analityczny_20Powiatowe_20Centrum_20Zdrowia_BIP_2_REOPTR.pdf",
+   "rozmiar": 1607463
   },
   {
    "typ": "SRP",
@@ -24,8 +24,8 @@
    "sha": "09df028b5e7662cd346ac2b715b6394b4774752e8d6ce58496244385da51c65c",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/068/SRP_09df028b5e.txt",
-   "rozmiar": 391590,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/068_SRP_09df028b_260525.151.67_20Powiatowe_20Centrum_20Zdrowia_20artyku_2031c_20zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/068_SRP_09df028b_260525.151.67_20Powiatowe_20Centrum_20Zdrowia_20artyku_2031c_20zacz.pdf",
+   "rozmiar": 391590
   },
   {
    "typ": "REK",
@@ -34,8 +34,8 @@
    "sha": "b9bee99ec137a39c755bf1eb5280a40a4dd50324e499001ae21c5b92be728458",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/068/REK_b9bee99ec1.txt",
-   "rozmiar": 712316,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/068_REK_b9bee99e_Rekomendacja_2072_202026_20Powiatowe_20Centrum_20Zdrowia.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/068_REK_b9bee99e_Rekomendacja_2072_202026_20Powiatowe_20Centrum_20Zdrowia.pdf",
+   "rozmiar": 712316
   }
  ],
  "zglaszajacy": [],

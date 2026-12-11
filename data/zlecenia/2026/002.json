@@ -16,8 +16,8 @@
    "sha": "16a803c828558b39230a3762194c2a6bcd4ea38af9ee93fc2c2ddbfef54dc3de",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/002/AW_16a803c828.txt",
-   "rozmiar": 6842135,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/002_AW_16a803c8_002_AW_OTLI.4131.1.2026_Nubeqa_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/002_AW_16a803c8_002_AW_OTLI.4131.1.2026_Nubeqa_APD.pdf",
+   "rozmiar": 6842135
   },
   {
    "typ": "AW",
@@ -25,8 +25,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/002/AW/002_AW_OTLI.4131.1.2026_Nubeqa_AK.pdf",
    "sha": "227a051a20a158e1afaedbb99ae52c42fbccb82115b8725fa0371330966ec516",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 7434826,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/002_AW_227a051a_002_AW_OTLI.4131.1.2026_Nubeqa_AK.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/002_AW_227a051a_002_AW_OTLI.4131.1.2026_Nubeqa_AK.pdf",
+   "rozmiar": 7434826
   },
   {
    "typ": "AW",
@@ -34,8 +34,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/002/AW/002_AW_OTLI.4131.1.2026_Nubeqa_AE.pdf",
    "sha": "f2d63d13beb2002e2dd4a0fa263d6fa7a160c7a31c12e9b3b4122843770a658e",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 2808464,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/002_AW_f2d63d13_002_AW_OTLI.4131.1.2026_Nubeqa_AE.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/002_AW_f2d63d13_002_AW_OTLI.4131.1.2026_Nubeqa_AE.pdf",
+   "rozmiar": 2808464
   },
   {
    "typ": "AW",
@@ -43,8 +43,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/002/AW/002_AW_OTLI.4131.1.2026_Nubeqa_BIA.pdf",
    "sha": "a3db918c94b91a3ebb242f08838efaf32951d6221f417e4d71721746509f3b17",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 2907046,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/002_AW_a3db918c_002_AW_OTLI.4131.1.2026_Nubeqa_BIA.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/002_AW_a3db918c_002_AW_OTLI.4131.1.2026_Nubeqa_BIA.pdf",
+   "rozmiar": 2907046
   },
   {
    "typ": "AW",
@@ -52,8 +52,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/002/AW/002_AW_OTLI.4131.1.2026_Nubeqa_UZUP.pdf",
    "sha": "a693bc21edb58117866b7cc94fc63951e922134c38ff0046c37ee591f8ab5ba6",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 536153,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/002_AW_a693bc21_002_AW_OTLI.4131.1.2026_Nubeqa_UZUP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/002_AW_a693bc21_002_AW_OTLI.4131.1.2026_Nubeqa_UZUP.pdf",
+   "rozmiar": 536153
   },
   {
    "typ": "AWA",
@@ -62,8 +62,8 @@
    "sha": "48136a8d5820398975d0e618446171ec8a1a058849b5160aabf0e74555010a1b",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/002/AWA_48136a8d58.txt",
-   "rozmiar": 6309614,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/002_AWA_48136a8d_002_AW_OTLI.4131.1.2026_Nubeqa_BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/002_AWA_48136a8d_002_AW_OTLI.4131.1.2026_Nubeqa_BIP.pdf",
+   "rozmiar": 6309614
   },
   {
    "typ": "UW",
@@ -71,8 +71,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/002/UW/2_UW_FORM_OTLI.4131.1.2026_Nubeqa.docx",
    "sha": "5476d4a1bd29785c4fbdd191d9119402752f8f53735e1f69d2046c24bc1c047a",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 41596,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/002_UW_5476d4a1_2_UW_FORM_OTLI.4131.1.2026_Nubeqa.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/002_UW_5476d4a1_2_UW_FORM_OTLI.4131.1.2026_Nubeqa.docx",
+   "rozmiar": 41596
   },
   {
    "typ": "SRP",
@@ -81,8 +81,8 @@
    "sha": "b006831e62036df944242714ff2a08e9acac618e47ebfb05da7ef10518e70e0d",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/002/SRP_b006831e62.txt",
-   "rozmiar": 420548,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/002_SRP_b006831e_260421.121.51_20Nubeqa_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/002_SRP_b006831e_260421.121.51_20Nubeqa_20artyku_2035_20zacz_20BIP_20REOPTR.pdf",
+   "rozmiar": 420548
   },
   {
    "typ": "REK",
@@ -91,8 +91,8 @@
    "sha": "24fdb0c1ebe54edf58595d515f2cbf608451999e7ef6e642fdaa69532c9291b0",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/002/REK_24fdb0c1eb.txt",
-   "rozmiar": 411762,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/002_REK_24fdb0c1_2026_2004_2023_20Rekomendacja_20nr_2055_20Nubeqa_20Publikacja_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/002_REK_24fdb0c1_2026_2004_2023_20Rekomendacja_20nr_2055_20Nubeqa_20Publikacja_REOPTR.pdf",
+   "rozmiar": 411762
   }
  ],
  "zglaszajacy": [

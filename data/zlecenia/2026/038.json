@@ -15,8 +15,8 @@
    "sha": "713513f72e7c65da54ee5af679c0570298e5978695356b39c6c736ca4cc69f36",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/038/ORP_713513f72e.txt",
-   "rozmiar": 382141,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/038_ORP_713513f7_260511.141.80_20Zmiany_20w_20B.38_20Niskorososc_20B.38_20artyku_2031s_zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/038_ORP_713513f7_260511.141.80_20Zmiany_20w_20B.38_20Niskorososc_20B.38_20artyku_2031s_zacz.pdf",
+   "rozmiar": 382141
   },
   {
    "typ": "OPZ",
@@ -25,8 +25,8 @@
    "sha": "ce6ef9fdb68ced77e0e6f9930f1843889d33fd9e1d9118f425abc029914b05e3",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/038/OPZ_ce6ef9fdb6.txt",
-   "rozmiar": 278493,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/038_OPZ_ce6ef9fd_2026_2005_2012_20Opina_20zmiany_20program_20lekowy_20B.38_20Biuletyn.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/038_OPZ_ce6ef9fd_2026_2005_2012_20Opina_20zmiany_20program_20lekowy_20B.38_20Biuletyn.pdf",
+   "rozmiar": 278493
   }
  ],
  "zglaszajacy": [],

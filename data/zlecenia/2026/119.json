@@ -16,8 +16,8 @@
    "sha": "d7d17f931abe22e2ed60acd76666a5acab8fb301fcb11a3aefbdf4f962583684",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/119/AW_d7d17f931a.txt",
-   "rozmiar": 1198566,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/119_AW_d7d17f93_119_AW_APD_Aspaveli_20C3G_20zaczernione.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/119_AW_d7d17f93_119_AW_APD_Aspaveli_20C3G_20zaczernione.pdf",
+   "rozmiar": 1198566
   },
   {
    "typ": "AW",
@@ -25,8 +25,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/119/AW/119_AW_AKL_Aspaveli%20C3G%20zaczernione.pdf",
    "sha": "81b591987b175afa1006cb0e2dff769dac3861a23f84169b7c75be0864260dce",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 2646930,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/119_AW_81b59198_119_AW_AKL_Aspaveli_20C3G_20zaczernione.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/119_AW_81b59198_119_AW_AKL_Aspaveli_20C3G_20zaczernione.pdf",
+   "rozmiar": 2646930
   },
   {
    "typ": "AW",
@@ -34,8 +34,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/119/AW/119_AW_AE_Aspaveli%20C3G%20zaczernione.pdf",
    "sha": "2c75042bcb4decece6c0fb47485d8ca46afef82ba059f3103739ac646a6c84ca",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 1703373,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/119_AW_2c75042b_119_AW_AE_Aspaveli_20C3G_20zaczernione.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/119_AW_2c75042b_119_AW_AE_Aspaveli_20C3G_20zaczernione.pdf",
+   "rozmiar": 1703373
   },
   {
    "typ": "AW",
@@ -43,8 +43,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/119/AW/119_AW_BIA_Aspaveli%20C3G%20zaczernione.pdf",
    "sha": "feff59bc353b76e44c49f75d5e8aa8789cd7b75d0a21d29aea95914af05a907d",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 1130062,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/119_AW_feff59bc_119_AW_BIA_Aspaveli_20C3G_20zaczernione.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/119_AW_feff59bc_119_AW_BIA_Aspaveli_20C3G_20zaczernione.pdf",
+   "rozmiar": 1130062
   },
   {
    "typ": "AW",
@@ -52,8 +52,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/119/AW/119_AW_Odpowiedzi%20na%20minimalne_Aspaveli%20%20zaczernione.pdf",
    "sha": "439c6aed20adb1d11c4e103bb331337fe85001bf33d7a6969f7529f25ff69348",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 389311,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/119_AW_439c6aed_119_AW_Odpowiedzi_20na_20minimalne_Aspaveli_20_20zaczernione.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/119_AW_439c6aed_119_AW_Odpowiedzi_20na_20minimalne_Aspaveli_20_20zaczernione.pdf",
+   "rozmiar": 389311
   },
   {
    "typ": "AW",
@@ -61,8 +61,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/119/AW/119_AW_Uzupełnienie%20danych%20klinicznych%20Aspaveli%20zaczernione.pdf",
    "sha": "280208b83a21bbf0db08a833d6ad69d0d0f9e2a492dc7b4c145dbbe4115e19e0",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 706246,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/119_AW_280208b8_119_AW_Uzupenienie_20danych_20klinicznych_20Aspaveli_20zaczernione.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/119_AW_280208b8_119_AW_Uzupenienie_20danych_20klinicznych_20Aspaveli_20zaczernione.pdf",
+   "rozmiar": 706246
   },
   {
    "typ": "AWA",
@@ -71,8 +71,8 @@
    "sha": "ae6d0c40e5986187c568c4208198ff59fdab31393ea43dc170e1c70e01c6fbac",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/119/AWA_ae6d0c40e5.txt",
-   "rozmiar": 1300300,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/119_AWA_ae6d0c40_119_AWA_20Aspaveli_20BIP_20do_20zabezpieczenia_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/119_AWA_ae6d0c40_119_AWA_20Aspaveli_20BIP_20do_20zabezpieczenia_REOPTR.pdf",
+   "rozmiar": 1300300
   },
   {
    "typ": "UW",
@@ -80,8 +80,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/119/UW/119_UW_FORM_OTAP.4131.8.2026_Aspaveli.docx",
    "sha": "bf3f14f2a5093aa984ecab2b4b35a2e4730a1002048f53cd90cd0e0e8684562a",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 46861,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/119_UW_bf3f14f2_119_UW_FORM_OTAP.4131.8.2026_Aspaveli.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/119_UW_bf3f14f2_119_UW_FORM_OTAP.4131.8.2026_Aspaveli.docx",
+   "rozmiar": 46861
   },
   {
    "typ": "SRP",
@@ -90,8 +90,8 @@
    "sha": "8ff1100da4b4dfaea0f6d21ffaae5a7574ddceb77d353e4a0ab19e1e8fb27fef",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/119/SRP_8ff1100da4.txt",
-   "rozmiar": 581282,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/119_SRP_8ff1100d_260907.259.131_20Aspaveli_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/119_SRP_8ff1100d_260907.259.131_20Aspaveli_20artyku_2035_20zacz_20BIP_20REOPTR.pdf",
+   "rozmiar": 581282
   },
   {
    "typ": "REK",
@@ -100,8 +100,8 @@
    "sha": "43f5ef3476b6790648fe80293d8bfcbbc83a391f3f480acb3eceb0281536c34a",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/119/REK_43f5ef3476.txt",
-   "rozmiar": 637521,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/119_REK_43f5ef34_Rekomendacja_20137_2026_20Aspaveli_20Biuletyn_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/119_REK_43f5ef34_Rekomendacja_20137_2026_20Aspaveli_20Biuletyn_REOPTR.pdf",
+   "rozmiar": 637521
   }
  ],
  "zglaszajacy": [

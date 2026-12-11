@@ -16,8 +16,8 @@
    "sha": "6ba1a96b5598d0fe79fc7753ce92549704fef157258953578c0e4203a1f13c99",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/111/AW_6ba1a96b55.txt",
-   "rozmiar": 2449275,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/111_AW_6ba1a96b_111_AW_OTOW.4131.6.2026_APD_Akeega.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/111_AW_6ba1a96b_111_AW_OTOW.4131.6.2026_APD_Akeega.pdf",
+   "rozmiar": 2449275
   },
   {
    "typ": "AW",
@@ -25,8 +25,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/111/AW/111_AW_OTOW.4131.6.2026_AKL_Akeega.pdf",
    "sha": "ef6dec5c8b1fbcc6dbac4df41a7d84777736ab6a1d9f9319a62b6e0ca9fd5dda",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 3676061,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/111_AW_ef6dec5c_111_AW_OTOW.4131.6.2026_AKL_Akeega.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/111_AW_ef6dec5c_111_AW_OTOW.4131.6.2026_AKL_Akeega.pdf",
+   "rozmiar": 3676061
   },
   {
    "typ": "AW",
@@ -34,8 +34,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/111/AW/111_AW_OTOW.4131.6.2026_AE_Akeega.pdf",
    "sha": "705e844d83069e46e62b04a8936c1147e5253502c48c7f2162aeb08ae221fdb2",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 2766646,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/111_AW_705e844d_111_AW_OTOW.4131.6.2026_AE_Akeega.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/111_AW_705e844d_111_AW_OTOW.4131.6.2026_AE_Akeega.pdf",
+   "rozmiar": 2766646
   },
   {
    "typ": "AW",
@@ -43,8 +43,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/111/AW/111_AW_OTOW.4131.6.2026_BIA_Akeega.pdf",
    "sha": "295694cdc8161804d9e679eb24ad05a0274bfdc2bb497bdff2259f809de522e0",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 1209452,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/111_AW_295694cd_111_AW_OTOW.4131.6.2026_BIA_Akeega.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/111_AW_295694cd_111_AW_OTOW.4131.6.2026_BIA_Akeega.pdf",
+   "rozmiar": 1209452
   },
   {
    "typ": "AW",
@@ -52,8 +52,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/111/AW/111_AW_OTOW.4131.6.2026_ODP1_Akeega.pdf",
    "sha": "7296a63eb747e0fd4dc72acc7401ecd59c754e2323ff373451c7a1439caf9181",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 1133164,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/111_AW_7296a63e_111_AW_OTOW.4131.6.2026_ODP1_Akeega.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/111_AW_7296a63e_111_AW_OTOW.4131.6.2026_ODP1_Akeega.pdf",
+   "rozmiar": 1133164
   },
   {
    "typ": "AW",
@@ -61,8 +61,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/111/AW/111_AW_OTOW.4131.6.2026_ODP2_Akeega.pdf",
    "sha": "901b5dbbc809d5c4a86ee1e31cbb8648d7b872dd2b1323c74c7ca30eaba1a19f",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 757033,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/111_AW_901b5dbb_111_AW_OTOW.4131.6.2026_ODP2_Akeega.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/111_AW_901b5dbb_111_AW_OTOW.4131.6.2026_ODP2_Akeega.pdf",
+   "rozmiar": 757033
   },
   {
    "typ": "AWA",
@@ -71,8 +71,8 @@
    "sha": "b054700ac1dab7ae72a4efd55a92aeec3deab6de907c361ebdd14cdfb805ce1a",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/111/AWA_b054700ac1.txt",
-   "rozmiar": 1285839,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/111_AWA_b054700a_111_OTOW.4131.6.2026_Akeega_AWA_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/111_AWA_b054700a_111_OTOW.4131.6.2026_Akeega_AWA_BIP_REOPTR.pdf",
+   "rozmiar": 1285839
   },
   {
    "typ": "UW",
@@ -80,8 +80,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/111/UW/111_UW_FORM_OTOW.4131.6.2026_Akeega.docx",
    "sha": "16c9327290f93f25d3b26cb943607f5118c5e4fdb73100a0773df026af8469d4",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 44241,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/111_UW_16c93272_111_UW_FORM_OTOW.4131.6.2026_Akeega.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/111_UW_16c93272_111_UW_FORM_OTOW.4131.6.2026_Akeega.docx",
+   "rozmiar": 44241
   },
   {
    "typ": "SRP",
@@ -90,8 +90,8 @@
    "sha": "a6cf47364308b285eb5efe224d0cab3c6a14cc56011a44bf32de7cd61cd138ad",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/111/SRP_a6cf473643.txt",
-   "rozmiar": 533943,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/111_SRP_a6cf4736_260928.277.139_20Akeega_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/111_SRP_a6cf4736_260928.277.139_20Akeega_20artyku_2035_20zacz_20BIP_20REOPTR.pdf",
+   "rozmiar": 533943
   },
   {
    "typ": "REK",
@@ -100,8 +100,8 @@
    "sha": "9e751cedb8e85c8c835e8cf29816eafe30d92130dbeaad4d27d3d601e6c35d20",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/111/REK_9e751cedb8.txt",
-   "rozmiar": 686518,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/111_REK_9e751ced_Rekomendacja_20145_2026_20Akeega_20Publikacja_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/111_REK_9e751ced_Rekomendacja_20145_2026_20Akeega_20Publikacja_REOPTR.pdf",
+   "rozmiar": 686518
   }
  ],
  "zglaszajacy": [

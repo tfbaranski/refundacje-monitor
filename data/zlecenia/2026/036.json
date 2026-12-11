@@ -14,8 +14,8 @@
    "sha": "8322a3506ad7726a5847e1ae34df94213c735164dbffc2ff822a88de1f721b13",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/036/RPT_8322a3506a.txt",
-   "rozmiar": 9490852,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/036_RPT_8322a350_Raport_20analityczny_20Badanie_20dna_20oka_20z_20zastosowaniem_20fundukamery_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/036_RPT_8322a350_Raport_20analityczny_20Badanie_20dna_20oka_20z_20zastosowaniem_20fundukamery_20REOPTR.pdf",
+   "rozmiar": 9490852
   },
   {
    "typ": "SRP",
@@ -24,8 +24,8 @@
    "sha": "d2d0f1ddf226f65ecb23e94dc6ad4362e4fb3809f9d54b8643af43fc5035ff13",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/036/SRP_d2d0f1ddf2.txt",
-   "rozmiar": 292151,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/036_SRP_d2d0f1dd_260323.073.36_20Badanie_20dna_20oka_20artyku_2031c.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/036_SRP_d2d0f1dd_260323.073.36_20Badanie_20dna_20oka_20artyku_2031c.pdf",
+   "rozmiar": 292151
   },
   {
    "typ": "REK",
@@ -34,8 +34,8 @@
    "sha": "8163e0448b5e5b357c56140793f17de4c142b617492d98615371dc1b695dd93e",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/036/REK_8163e0448b.txt",
-   "rozmiar": 176358,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/036_REK_8163e044_Rekomendacja_2040_202026_20badanie_20dna_20oka_20za_20pomoca_20funduskamery.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/036_REK_8163e044_Rekomendacja_2040_202026_20badanie_20dna_20oka_20za_20pomoca_20funduskamery.pdf",
+   "rozmiar": 176358
   }
  ],
  "zglaszajacy": [],

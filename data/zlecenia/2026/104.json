@@ -15,8 +15,8 @@
    "sha": "183e376870a8faf15707201386a88d5c7968b8f877deea4cf5099856299572a4",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/104/RPT_183e376870.txt",
-   "rozmiar": 266476,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/104_RPT_183e3768_Raport_Ryplazim.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/104_RPT_183e3768_Raport_Ryplazim.pdf",
+   "rozmiar": 266476
   },
   {
    "typ": "SRP",
@@ -25,8 +25,8 @@
    "sha": "b547b3b153174b58da7052f912c3da3fcc4a5e775a736eff74cc5e63cd59c0a9",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/104/SRP_b547b3b153.txt",
-   "rozmiar": 372010,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/104_SRP_b547b3b1_260803.222.112_20Ryplazim_20artyku_2039.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/104_SRP_b547b3b1_260803.222.112_20Ryplazim_20artyku_2039.pdf",
+   "rozmiar": 372010
   },
   {
    "typ": "REK",
@@ -35,8 +35,8 @@
    "sha": "bc96f7c73132b6ce496069018cf441849d3cbf8cdadf852831388413b8b22614",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/104/REK_bc96f7c731.txt",
-   "rozmiar": 704558,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/104_REK_bc96f7c7_2026_2008_2013_20Rekomendacja_20118_2026_20Ryplazim_20Biuletyn.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/104_REK_bc96f7c7_2026_2008_2013_20Rekomendacja_20118_2026_20Ryplazim_20Biuletyn.pdf",
+   "rozmiar": 704558
   }
  ],
  "zglaszajacy": [],

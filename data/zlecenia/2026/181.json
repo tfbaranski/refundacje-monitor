@@ -16,8 +16,8 @@
    "sha": "9f45926200554269a9225dc46f8674504435e163c1c6458450c85ba0c5ed99ac",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/181/AW_9f45926200.txt",
-   "rozmiar": 8500275,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/181_AW_9f459262_181_AW_OTAP.4131.12.2026_Libtayo_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/181_AW_9f459262_181_AW_OTAP.4131.12.2026_Libtayo_APD.pdf",
+   "rozmiar": 8500275
   },
   {
    "typ": "AW",
@@ -25,8 +25,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/181/AW/181_AW_OTAP.4131.12.2026_Libtayo_AKL.pdf",
    "sha": "280dc96655b00aa3b13e8513e57db7f748fddcf9888224bf37c6818f693865a0",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 11614495,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/181_AW_280dc966_181_AW_OTAP.4131.12.2026_Libtayo_AKL.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/181_AW_280dc966_181_AW_OTAP.4131.12.2026_Libtayo_AKL.pdf",
+   "rozmiar": 11614495
   },
   {
    "typ": "AW",
@@ -34,8 +34,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/181/AW/181_AW_OTAP.4131.12.2026_Libtayo_AE.pdf",
    "sha": "f41232aa82dc627c7919c3246f7508b2ebca0ff0c4e018321a95a0e12498d7ac",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 13744979,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/181_AW_f41232aa_181_AW_OTAP.4131.12.2026_Libtayo_AE.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/181_AW_f41232aa_181_AW_OTAP.4131.12.2026_Libtayo_AE.pdf",
+   "rozmiar": 13744979
   },
   {
    "typ": "AW",
@@ -43,8 +43,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/181/AW/181_AW_OTAP.4131.12.2026_Libtayo_BIA.pdf",
    "sha": "d9a76647e6d3018e92d8db4a732d411b8404098e0fe8a2a14923ecf41118e89b",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 5230826,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/181_AW_d9a76647_181_AW_OTAP.4131.12.2026_Libtayo_BIA.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/181_AW_d9a76647_181_AW_OTAP.4131.12.2026_Libtayo_BIA.pdf",
+   "rozmiar": 5230826
   },
   {
    "typ": "AW",
@@ -52,8 +52,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/181/AW/181_AW_OTAP.4131.12.2026_Libtayo_ODP.pdf",
    "sha": "73f114b64cd0dead760d00ae020f657c59d5ccd2a5fc725a18fd234c1ee9f3e4",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 164043,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/181_AW_73f114b6_181_AW_OTAP.4131.12.2026_Libtayo_ODP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/181_AW_73f114b6_181_AW_OTAP.4131.12.2026_Libtayo_ODP.pdf",
+   "rozmiar": 164043
   },
   {
    "typ": "AWA",
@@ -62,8 +62,8 @@
    "sha": "6ff389da3c32a5b2edb0cd16fa83f2c643aa6df209315a4ba2f77c9fca20da00",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/181/AWA_6ff389da3c.txt",
-   "rozmiar": 800400,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/181_AWA_6ff389da_OTAP.4131.12.2026_20Libtayo_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/181_AWA_6ff389da_OTAP.4131.12.2026_20Libtayo_BIP_REOPTR.pdf",
+   "rozmiar": 800400
   },
   {
    "typ": "UW",
@@ -71,8 +71,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/181/UW/181_formularz%20uwag_Libtayo_OTAP.4131.12.2026.docx",
    "sha": "b6f43447bfc2e30dff80f0237d81f9d2d4a47ac1a6d00f102baa3d76e8ee56d9",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 44348,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/181_UW_b6f43447_181_formularz_20uwag_Libtayo_OTAP.4131.12.2026.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/181_UW_b6f43447_181_formularz_20uwag_Libtayo_OTAP.4131.12.2026.docx",
+   "rozmiar": 44348
   }
  ],
  "zglaszajacy": [],

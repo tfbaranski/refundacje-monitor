@@ -16,8 +16,8 @@
    "sha": "8a0193281bf0ccf273325b781e51ee14e55c1f84e245b35334adb695e9b7d01a",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/020/AW_8a0193281b.txt",
-   "rozmiar": 12067640,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/020_AW_8a019328_020_AW_OTOW.4130.5.2026_Influvac_APD_AK.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/020_AW_8a019328_020_AW_OTOW.4130.5.2026_Influvac_APD_AK.pdf",
+   "rozmiar": 12067640
   },
   {
    "typ": "AW",
@@ -25,8 +25,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/020/AW/020_AW_OTOW.4130.5.2026_Influvac_AE.pdf",
    "sha": "c7c087c9656972b15256b6c3dc3a72a7573a0ad23978a362daeb253a84132752",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 3477301,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/020_AW_c7c087c9_020_AW_OTOW.4130.5.2026_Influvac_AE.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/020_AW_c7c087c9_020_AW_OTOW.4130.5.2026_Influvac_AE.pdf",
+   "rozmiar": 3477301
   },
   {
    "typ": "AW",
@@ -34,8 +34,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/020/AW/020_AW_OTOW.4130.5.2026_Influvac_BIA.pdf",
    "sha": "1661c528134bdeb9e60caa81c62f169268609e5bbf97af883c6101fffa4d4e22",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 2426739,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/020_AW_1661c528_020_AW_OTOW.4130.5.2026_Influvac_BIA.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/020_AW_1661c528_020_AW_OTOW.4130.5.2026_Influvac_BIA.pdf",
+   "rozmiar": 2426739
   },
   {
    "typ": "AW",
@@ -49,8 +49,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/020/AW/020_AW_OTOW.4130.5.2026_Influvac_UZUP.pdf",
    "sha": "b4a1f7c68cba98edc15d9bca5485955dd79b999d196b04ed2262adc0573ba4ed",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 250523,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/020_AW_b4a1f7c6_020_AW_OTOW.4130.5.2026_Influvac_UZUP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/020_AW_b4a1f7c6_020_AW_OTOW.4130.5.2026_Influvac_UZUP.pdf",
+   "rozmiar": 250523
   },
   {
    "typ": "AWA",
@@ -59,8 +59,8 @@
    "sha": "537d753e06d0c6eb89715c0c5a68c1817fd85dae350abd75e239315d8290ea13",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/020/AWA_537d753e06.txt",
-   "rozmiar": 940355,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/020_AWA_537d753e_020_OTOW.4130.5.2026_Influvac_AWA_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/020_AWA_537d753e_020_OTOW.4130.5.2026_Influvac_AWA_BIP_REOPTR.pdf",
+   "rozmiar": 940355
   },
   {
    "typ": "UW",
@@ -68,8 +68,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/020/UW/020%20uwagi%20do%20analizy%20OTOW.4130.5.2026%20Influvac.docx",
    "sha": "d917318a530256801a90d84afd402f79e0d4bf67a252b9c959d6012ffd97fc69",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 44477,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/020_UW_d917318a_020_20uwagi_20do_20analizy_20OTOW.4130.5.2026_20Influvac.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/020_UW_d917318a_020_20uwagi_20do_20analizy_20OTOW.4130.5.2026_20Influvac.docx",
+   "rozmiar": 44477
   },
   {
    "typ": "SRP",
@@ -78,8 +78,8 @@
    "sha": "f6d345982ec466237b05e5674180ed07faafb8ace1e708afc0ebd64d874e12a9",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/020/SRP_f6d345982e.txt",
-   "rozmiar": 424047,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/020_SRP_f6d34598_260427.130.56_20Influvac_20grypa_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/020_SRP_f6d34598_260427.130.56_20Influvac_20grypa_20artyku_2035_20zacz_20BIP_20REOPTR.pdf",
+   "rozmiar": 424047
   },
   {
    "typ": "REK",
@@ -88,8 +88,8 @@
    "sha": "1ae30883b7220bc7926877dd9ee4fe94c0fcd0ab28ade4c7c6aaf5de5e4fd0aa",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/020/REK_1ae30883b7.txt",
-   "rozmiar": 464846,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/020_REK_1ae30883_Rekomendacja_20nr_2062_2026_20do_20zlecenia_20MZ_20nr_2020_2026_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/020_REK_1ae30883_Rekomendacja_20nr_2062_2026_20do_20zlecenia_20MZ_20nr_2020_2026_REOPTR.pdf",
+   "rozmiar": 464846
   }
  ],
  "zglaszajacy": [

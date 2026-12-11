@@ -15,8 +15,8 @@
    "sha": "8abacd798f152a028400ef88947a4a4a662eb9538db28133773e6222dc3ebea6",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/056/RPT_8abacd798f.txt",
-   "rozmiar": 669407,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/056_RPT_8abacd79_56_OTLI.414.2.2026_Lyfnua_Raport_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/056_RPT_8abacd79_56_OTLI.414.2.2026_Lyfnua_Raport_REOPTR.pdf",
+   "rozmiar": 669407
   },
   {
    "typ": "SRP",
@@ -25,8 +25,8 @@
    "sha": "5924632acf9f26af3e2ac450c89162a978b22f09c6384d66380923e03bfee649",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/056/SRP_5924632acf.txt",
-   "rozmiar": 536619,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/056_SRP_5924632a_260824.244.123_20Lyfnua_20artyku_2039_20zacz_20BIP_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/056_SRP_5924632a_260824.244.123_20Lyfnua_20artyku_2039_20zacz_20BIP_20REOPTR.pdf",
+   "rozmiar": 536619
   },
   {
    "typ": "REK",
@@ -35,8 +35,8 @@
    "sha": "cecfe91668b223bcdbe5420bc5ef313435ceebb2f5328cd592d131940c817596",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/056/REK_cecfe91668.txt",
-   "rozmiar": 644479,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/056_REK_cecfe916_2026_2008_2031_20Rekomendacja_20nr_20129_2026_20Lyfnua_BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/056_REK_cecfe916_2026_2008_2031_20Rekomendacja_20nr_20129_2026_20Lyfnua_BIP.pdf",
+   "rozmiar": 644479
   }
  ],
  "zglaszajacy": [],

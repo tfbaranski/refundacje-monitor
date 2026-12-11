@@ -16,8 +16,8 @@
    "sha": "b17c1e5382bdf07fb1cd781dcd2b387119c2824eca15fd3735e2f9f5e94d10c4",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/098/AW_b17c1e5382.txt",
-   "rozmiar": 26180485,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/098_AW_b17c1e53_098_AW_OTAP.4130.10.2026_Diaflix-Combo_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/098_AW_b17c1e53_098_AW_OTAP.4130.10.2026_Diaflix-Combo_APD.pdf",
+   "rozmiar": 26180485
   },
   {
    "typ": "AW",
@@ -25,8 +25,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/098/AW/098_AW_OTAP.4130.10.2026_Diaflix-Combo_AKL.pdf",
    "sha": "59975e96d188704bf8377e0b562e0f5bec4488fc9694fce146a30882eebf5bee",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 16537790,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/098_AW_59975e96_098_AW_OTAP.4130.10.2026_Diaflix-Combo_AKL.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/098_AW_59975e96_098_AW_OTAP.4130.10.2026_Diaflix-Combo_AKL.pdf",
+   "rozmiar": 16537790
   },
   {
    "typ": "AW",
@@ -34,8 +34,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/098/AW/098_AW_OTAP.4130.10.2026_Diaflix-Combo_AE.pdf",
    "sha": "23614368ac2e3b9fc5c495a5573f99934dee32cf88fa5d21fc5c65699c856ed1",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 16818532,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/098_AW_23614368_098_AW_OTAP.4130.10.2026_Diaflix-Combo_AE.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/098_AW_23614368_098_AW_OTAP.4130.10.2026_Diaflix-Combo_AE.pdf",
+   "rozmiar": 16818532
   },
   {
    "typ": "AW",
@@ -43,8 +43,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/098/AW/098_AW_OTAP.4130.10.2026_Diaflix-Combo_BIA.pdf",
    "sha": "ca17e13764d20ccd0f99f4befd881df541082332816b76ec07656530cdfe8045",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 3903806,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/098_AW_ca17e137_098_AW_OTAP.4130.10.2026_Diaflix-Combo_BIA.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/098_AW_ca17e137_098_AW_OTAP.4130.10.2026_Diaflix-Combo_BIA.pdf",
+   "rozmiar": 3903806
   },
   {
    "typ": "AW",
@@ -52,8 +52,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/098/AW/098_AW_OTAP.4130.10.2026_Diaflix-Combo_odp_wym_min.pdf",
    "sha": "e5002987a710e266467877648dacef82afd57d3f8b74f02e10f1b5a82e0fac4b",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 258627,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/098_AW_e5002987_098_AW_OTAP.4130.10.2026_Diaflix-Combo_odp_wym_min.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/098_AW_e5002987_098_AW_OTAP.4130.10.2026_Diaflix-Combo_odp_wym_min.pdf",
+   "rozmiar": 258627
   },
   {
    "typ": "AWA",
@@ -62,8 +62,8 @@
    "sha": "3213e26ac3a748b8a4d5b4692227ba2994c1c6478608f8bbf912723990817da7",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/098/AWA_3213e26ac3.txt",
-   "rozmiar": 1216329,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/098_AWA_3213e26a_098_AWA_OTAP.4130.10.2026_Diaflix-Combo_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/098_AWA_3213e26a_098_AWA_OTAP.4130.10.2026_Diaflix-Combo_BIP_REOPTR.pdf",
+   "rozmiar": 1216329
   },
   {
    "typ": "UW",
@@ -71,8 +71,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/098/UW/098_UW_FORM_OTAP.4130.10.2026_Diaflix-Combo.docx",
    "sha": "d113383577417bfa9691b9f05da98c0fb1a2ac7ca7b4d0317a0a771dcc632537",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 44386,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/098_UW_d1133835_098_UW_FORM_OTAP.4130.10.2026_Diaflix-Combo.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/098_UW_d1133835_098_UW_FORM_OTAP.4130.10.2026_Diaflix-Combo.docx",
+   "rozmiar": 44386
   },
   {
    "typ": "SRP",
@@ -81,8 +81,8 @@
    "sha": "a68591287e6093bb73e4a764f48d3d88d9ebabf83f542d84ffc73d30dde23bb4",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/098/SRP_a68591287e.txt",
-   "rozmiar": 539143,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/098_SRP_a6859128_260817.231.115_20Diaflix_20Combo_20artyku_2035_20BIP_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/098_SRP_a6859128_260817.231.115_20Diaflix_20Combo_20artyku_2035_20BIP_20REOPTR.pdf",
+   "rozmiar": 539143
   },
   {
    "typ": "REK",
@@ -91,8 +91,8 @@
    "sha": "a905429103a5dcabd3d8fa5c83bc037472f7642d476c123511ef4ca1380f3efa",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/098/REK_a905429103.txt",
-   "rozmiar": 637191,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/098_REK_a9054291_2026_2008_2018_20Rekomendacja_20121_2026_20Diaflix_20Combo_20Publikacja_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/098_REK_a9054291_2026_2008_2018_20Rekomendacja_20121_2026_20Diaflix_20Combo_20Publikacja_REOPTR.pdf",
+   "rozmiar": 637191
   }
  ],
  "zglaszajacy": [

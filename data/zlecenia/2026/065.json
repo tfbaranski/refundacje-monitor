@@ -15,8 +15,8 @@
    "sha": "db42feccbe4d570b12dc419d2fcd231b07b6136e5c5e1ed0de46708afb16afed",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/065/RPT_db42feccbe.txt",
-   "rozmiar": 847256,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/065_RPT_db42fecc_DWOK.414.2.2026_Ogsiveo_20v_201.0.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/065_RPT_db42fecc_DWOK.414.2.2026_Ogsiveo_20v_201.0.pdf",
+   "rozmiar": 847256
   },
   {
    "typ": "SRP",
@@ -25,8 +25,8 @@
    "sha": "78e491eff348c5712feaba7fce27e0af4ecd5d967e246f3a58d4875764275722",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/065/SRP_78e491eff3.txt",
-   "rozmiar": 373683,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/065_SRP_78e491ef_260601.161.74_20Ogsiveo_20artyku_2039_zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/065_SRP_78e491ef_260601.161.74_20Ogsiveo_20artyku_2039_zacz.pdf",
+   "rozmiar": 373683
   },
   {
    "typ": "REK",
@@ -35,8 +35,8 @@
    "sha": "d9a4343afc8b1d6a49c8d63254be1437f158a41f1adf53a4e19df92864d2f368",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/065/REK_d9a4343afc.txt",
-   "rozmiar": 469055,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/065_REK_d9a4343a_2026_2006_2010_20Rekomendacja_2079_2026_20Ogsiveo_20Biuletyn.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/065_REK_d9a4343a_2026_2006_2010_20Rekomendacja_2079_2026_20Ogsiveo_20Biuletyn.pdf",
+   "rozmiar": 469055
   }
  ],
  "zglaszajacy": [],

@@ -13,57 +13,57 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 1/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/001/AW/001_AW_OTAP.4130.1.2026_Ladinorm_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-10T16:20:23+00:00",
    "sha": "63be958614f28de3f5ac34141e71b8cad53ed760d78944e9f1edd43614344167",
-   "rozmiar": 1570815,
+   "pierwsze_wykrycie": "2026-12-10T16:20:23+00:00",
    "tekst": "teksty/aotmit/2026/001/AW_63be958614.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/001_AW_63be9586_001_AW_OTAP.4130.1.2026_Ladinorm_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/001_AW_63be9586_001_AW_OTAP.4130.1.2026_Ladinorm_APD.pdf",
+   "rozmiar": 1570815
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 1/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/001/AW/001_AW_OTAP.4130.1.2026_Ladinorm_AK.pdf",
-   "pierwsze_wykrycie": "2026-12-10T16:20:23+00:00",
    "sha": "1e6ddc6008c6caf1764c905760ec192f40ac26173c3c274bf1ae5668bb4cb961",
-   "rozmiar": 654293,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/001_AW_1e6ddc60_001_AW_OTAP.4130.1.2026_Ladinorm_AK.pdf"
+   "pierwsze_wykrycie": "2026-12-10T16:20:23+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/001_AW_1e6ddc60_001_AW_OTAP.4130.1.2026_Ladinorm_AK.pdf",
+   "rozmiar": 654293
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 1/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/001/AW/001_AW_OTAP.4130.1.2026_Ladinorm_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-10T16:20:23+00:00",
    "sha": "ca42ab776a197ddc49d3814aaca4cd661d3810b9c4b8000863b48d079650926d",
-   "rozmiar": 991337,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/001_AW_ca42ab77_001_AW_OTAP.4130.1.2026_Ladinorm_AE.pdf"
+   "pierwsze_wykrycie": "2026-12-10T16:20:23+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/001_AW_ca42ab77_001_AW_OTAP.4130.1.2026_Ladinorm_AE.pdf",
+   "rozmiar": 991337
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 1/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/001/AW/001_AW_OTAP.4130.1.2026_Ladinorm_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-10T16:20:23+00:00",
    "sha": "7d8faa0311019b1b846db9f44250a0bb7a743449173158e08d69d26ff6636069",
-   "rozmiar": 1229461,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/001_AW_7d8faa03_001_AW_OTAP.4130.1.2026_Ladinorm_BIA.pdf"
+   "pierwsze_wykrycie": "2026-12-10T16:20:23+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/001_AW_7d8faa03_001_AW_OTAP.4130.1.2026_Ladinorm_BIA.pdf",
+   "rozmiar": 1229461
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 1/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/001/AW/001_AW_OTAP.4130.1.2026_Ladinorm_ODP.pdf",
-   "pierwsze_wykrycie": "2026-12-10T16:20:23+00:00",
    "sha": "0fcf5a3f13a7251fd0a1e2be8dfc82faf09321e7139e695b455b1acc6cbde237",
-   "rozmiar": 202661,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/001_AW_0fcf5a3f_001_AW_OTAP.4130.1.2026_Ladinorm_ODP.pdf"
+   "pierwsze_wykrycie": "2026-12-10T16:20:23+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/001_AW_0fcf5a3f_001_AW_OTAP.4130.1.2026_Ladinorm_ODP.pdf",
+   "rozmiar": 202661
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 1/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/001/AWA/OTAP.4130.1.2026%20Ladinorm_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T16:20:23+00:00",
    "sha": "004c35259ca36fa9eb090b34c17b9eb4672ac042569c50f6ddd9de10be07fb59",
-   "rozmiar": 657563,
+   "pierwsze_wykrycie": "2026-12-10T16:20:23+00:00",
    "tekst": "teksty/aotmit/2026/001/AWA_004c35259c.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/001_AWA_004c3525_OTAP.4130.1.2026_20Ladinorm_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/001_AWA_004c3525_OTAP.4130.1.2026_20Ladinorm_BIP_REOPTR.pdf",
+   "rozmiar": 657563
   },
   {
    "typ": "UW",
@@ -75,21 +75,21 @@
    "typ": "SRP",
    "nazwa": "SRP 52/2026 do zlecenia: 1/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/001/SRP/260421.122.52%20Ladinorm%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-10T16:20:23+00:00",
    "sha": "0b061886f5182cff6444377f2339b731fc9833a830974e7faa429c29b6b258db",
-   "rozmiar": 434324,
+   "pierwsze_wykrycie": "2026-12-10T16:20:23+00:00",
    "tekst": "teksty/aotmit/2026/001/SRP_0b061886f5.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/001_SRP_0b061886_260421.122.52_20Ladinorm_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/001_SRP_0b061886_260421.122.52_20Ladinorm_20artyku_2035_20zacz_20BIP_20REOPTR.pdf",
+   "rozmiar": 434324
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 56/2026 do zlecenia 1/2026",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/001/REK/2026%2004%2023%20Rekomendacja%2056_2026%20Ladinorm%20Biuletyn.pdf",
-   "pierwsze_wykrycie": "2026-12-10T16:20:23+00:00",
    "sha": "2623615e58e5ff38f494044d08a42f333b1149df3717cb6b3c812eade3a074c8",
-   "rozmiar": 511816,
+   "pierwsze_wykrycie": "2026-12-10T16:20:23+00:00",
    "tekst": "teksty/aotmit/2026/001/REK_2623615e58.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/001_REK_2623615e_2026_2004_2023_20Rekomendacja_2056_2026_20Ladinorm_20Biuletyn.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/001_REK_2623615e_2026_2004_2023_20Rekomendacja_2056_2026_20Ladinorm_20Biuletyn.pdf",
+   "rozmiar": 511816
   }
  ],
  "zglaszajacy": [],

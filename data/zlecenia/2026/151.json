@@ -14,8 +14,8 @@
    "sha": "8a76bd54584cdf938fcd417bc30a69e37557cf9691ed7b5eb50393769fd07574",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/151/RPT_8a76bd5458.txt",
-   "rozmiar": 514299,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/151_RPT_8a76bd54_Raport_Mykofenolan_off-label_BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/151_RPT_8a76bd54_Raport_Mykofenolan_off-label_BIP.pdf",
+   "rozmiar": 514299
   },
   {
    "typ": "ORP",
@@ -24,8 +24,8 @@
    "sha": "55d9781f68fd9f6c4db92839aaf6a497040be82eff6e5f0831b332cdf1523da6",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/151/ORP_55d9781f68.txt",
-   "rozmiar": 373020,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/151_ORP_55d9781f_260914.272.134_20Mycophenolas_20mofetil_20artyku_2040_20zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/151_ORP_55d9781f_260914.272.134_20Mycophenolas_20mofetil_20artyku_2040_20zacz.pdf",
+   "rozmiar": 373020
   }
  ],
  "zglaszajacy": [],

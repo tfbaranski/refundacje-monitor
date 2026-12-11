@@ -15,8 +15,8 @@
    "sha": "7879de39b482f7fd393040bcc7d43bfbfe1328335ee0343c0c71bc47322e375a",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/116/REK_7879de39b4.txt",
-   "rozmiar": 1782305,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/116_REK_7879de39_2025_2007_2002_20Obwieszczenie_20Rekomendacja_2084_202026-sig.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/116_REK_7879de39_2025_2007_2002_20Obwieszczenie_20Rekomendacja_2084_202026-sig.pdf",
+   "rozmiar": 1782305
   },
   {
    "typ": "REK",
@@ -25,8 +25,8 @@
    "sha": "058c7c225461dea187ba38d7ed2784ff557743f44a96fc9d3dad8357568ea4a7",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/116/REK_058c7c2254.txt",
-   "rozmiar": 86113,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/116_REK_058c7c22_Akceptacja_20MZ.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/116_REK_058c7c22_Akceptacja_20MZ.pdf",
+   "rozmiar": 86113
   },
   {
    "typ": "REK",
@@ -35,8 +35,8 @@
    "sha": "e509ca137f710050f8bcdafd18c88bf58a7d10e72a8fba8cf2e21f0b9ea489db",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/116/REK_e509ca137f.txt",
-   "rozmiar": 477886,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/116_REK_e509ca13_Raport_20DMiAS.53.1.2026.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/116_REK_e509ca13_Raport_20DMiAS.53.1.2026.pdf",
+   "rozmiar": 477886
   },
   {
    "typ": "REK",
@@ -45,8 +45,8 @@
    "sha": "d72e744cc6239b71cd4a54fc8a179fdd715f93fe3b66200428a3bf1c6d1bf83c",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/116/REK_d72e744cc6.txt",
-   "rozmiar": 196832,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/116_REK_d72e744c_Zaacznik_201_20do_20raportu.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/116_REK_d72e744c_Zaacznik_201_20do_20raportu.pdf",
+   "rozmiar": 196832
   }
  ],
  "zglaszajacy": [],

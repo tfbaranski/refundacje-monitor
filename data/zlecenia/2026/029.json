@@ -15,8 +15,8 @@
    "sha": "75b2f6dffea3540826c1a1667e5354ee5dd50111eb7f67fdc124153f99ef6f38",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/029/SRP_75b2f6dffe.txt",
-   "rozmiar": 382542,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/029_SRP_75b2f6df_260511.142.62_20Kygevvi_20artyku_2039_zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/029_SRP_75b2f6df_260511.142.62_20Kygevvi_20artyku_2039_zacz.pdf",
+   "rozmiar": 382542
   },
   {
    "typ": "RPT",
@@ -25,8 +25,8 @@
    "sha": "69e388c4f6922ff4a0e051244c1d9a483a74169f29f42544d236c56d6882664e",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/029/RPT_69e388c4f6.txt",
-   "rozmiar": 305812,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/029_RPT_69e388c4_OTAD.414.1.2026_Kygevvi.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/029_RPT_69e388c4_OTAD.414.1.2026_Kygevvi.pdf",
+   "rozmiar": 305812
   },
   {
    "typ": "REK",
@@ -35,8 +35,8 @@
    "sha": "b32b60cd26e9d1a9f347e3b9ab13a10601cd4e19b99cec3e68275351a18a990a",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/029/REK_b32b60cd26.txt",
-   "rozmiar": 416835,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/029_REK_b32b60cd_Rekomendacja_20nr_2067_2026_20do_20zlecenia_20MZ_20nr_2029_2026_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/029_REK_b32b60cd_Rekomendacja_20nr_2067_2026_20do_20zlecenia_20MZ_20nr_2029_2026_REOPTR.pdf",
+   "rozmiar": 416835
   }
  ],
  "zglaszajacy": [],

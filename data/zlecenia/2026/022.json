@@ -15,8 +15,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/022/AW/22_AW_Jaypirca_OTAD.4131.4.2026_APD.pdf",
    "sha": "3748270c1bb85df2764c9069b6f2fd12bc5c1d68f826161cdf02b73a54a1ade4",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 6854817,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/022_AW_3748270c_22_AW_Jaypirca_OTAD.4131.4.2026_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/022_AW_3748270c_22_AW_Jaypirca_OTAD.4131.4.2026_APD.pdf",
+   "rozmiar": 6854817
   },
   {
    "typ": "AW",
@@ -24,8 +24,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/022/AW/22_AW_Jaypirca_OTAD.4131.4.2026_AKL.pdf",
    "sha": "45abf76dec4199581949eae74634fd114ded23505dd27ecd1a9faf2c52d0b4fb",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 11624344,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/022_AW_45abf76d_22_AW_Jaypirca_OTAD.4131.4.2026_AKL.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/022_AW_45abf76d_22_AW_Jaypirca_OTAD.4131.4.2026_AKL.pdf",
+   "rozmiar": 11624344
   },
   {
    "typ": "AW",
@@ -33,8 +33,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/022/AW/22_AW_Jaypirca_OTAD.4131.4.2026_AE.pdf",
    "sha": "578319f8ca061310442a508c923c21486a8ef2e3c8c01c481680a0229882a8f1",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 5530718,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/022_AW_578319f8_22_AW_Jaypirca_OTAD.4131.4.2026_AE.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/022_AW_578319f8_22_AW_Jaypirca_OTAD.4131.4.2026_AE.pdf",
+   "rozmiar": 5530718
   },
   {
    "typ": "AW",
@@ -42,8 +42,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/022/AW/22_AW_Jaypirca_OTAD.4131.4.2026_BIA.pdf",
    "sha": "91848fc860f13add0459eed9fe220142ec97e672edaf2478c4397c2018c811e4",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 5707015,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/022_AW_91848fc8_22_AW_Jaypirca_OTAD.4131.4.2026_BIA.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/022_AW_91848fc8_22_AW_Jaypirca_OTAD.4131.4.2026_BIA.pdf",
+   "rozmiar": 5707015
   },
   {
    "typ": "AW",
@@ -51,8 +51,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/022/AW/22_AW_Jaypirca_OTAD.4131.4.2026_odpowiedz_wym_min.pdf",
    "sha": "5dc9a2bfa471218cf1e1ceb584693751f5e830e7013b6b636133569c2e67fa96",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 6417311,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/022_AW_5dc9a2bf_22_AW_Jaypirca_OTAD.4131.4.2026_odpowiedz_wym_min.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/022_AW_5dc9a2bf_22_AW_Jaypirca_OTAD.4131.4.2026_odpowiedz_wym_min.pdf",
+   "rozmiar": 6417311
   },
   {
    "typ": "AWA",
@@ -61,8 +61,8 @@
    "sha": "bc8d81ebfda6431fe9b838caf2b7b46da323f192b6d6186c2000c97257b8c42e",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/022/AWA_bc8d81ebfd.txt",
-   "rozmiar": 1283818,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/022_AWA_bc8d81eb_22_OTAD.4131.4.2026_AWA_Jaypirca_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/022_AWA_bc8d81eb_22_OTAD.4131.4.2026_AWA_Jaypirca_BIP_REOPTR.pdf",
+   "rozmiar": 1283818
   },
   {
    "typ": "UW",
@@ -70,8 +70,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/022/UW/22_Formularz%20uwag_OTAD.4131.4.2026_Jaypirca.docx",
    "sha": "70b998ad38c6745d4e5d3e32336b9633cef969c28c2511209112bb2a1097edf6",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 44457,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/022_UW_70b998ad_22_Formularz_20uwag_OTAD.4131.4.2026_Jaypirca.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/022_UW_70b998ad_22_Formularz_20uwag_OTAD.4131.4.2026_Jaypirca.docx",
+   "rozmiar": 44457
   },
   {
    "typ": "SRP",
@@ -80,8 +80,8 @@
    "sha": "fa093afc11b58f1dac6c0180024ec950832cfdce2816ef4877b34d6284a2b324",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/022/SRP_fa093afc11.txt",
-   "rozmiar": 460649,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/022_SRP_fa093afc_260420.115.46_20Jaypirca_20biaaczka_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/022_SRP_fa093afc_260420.115.46_20Jaypirca_20biaaczka_20artyku_2035_20zacz_20BIP_20REOPTR.pdf",
+   "rozmiar": 460649
   },
   {
    "typ": "REK",
@@ -90,8 +90,8 @@
    "sha": "64b1f32894ac147069c174fe8b1ddf67e6eb406c3570ad0dc7fa25f2539aa6fd",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/022/REK_64b1f32894.txt",
-   "rozmiar": 489200,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/022_REK_64b1f328_2026_2004_2030_20Rekomendacja_2050_2026_20Jaypirca_Publikacja_20BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/022_REK_64b1f328_2026_2004_2030_20Rekomendacja_2050_2026_20Jaypirca_Publikacja_20BIP_REOPTR.pdf",
+   "rozmiar": 489200
   }
  ],
  "zglaszajacy": [

@@ -15,8 +15,8 @@
    "sha": "9bac73ba9fd023ebf3b98670555a81b970f3ac18cc48ae089765967b029d3864",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/187/RPT_9bac73ba9f.txt",
-   "rozmiar": 784352,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/187_RPT_9bac73ba_OTOW.414.8.2026_Raxone.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/187_RPT_9bac73ba_OTOW.414.8.2026_Raxone.pdf",
+   "rozmiar": 784352
   },
   {
    "typ": "SRP",
@@ -25,8 +25,8 @@
    "sha": "0d2732429510fe534ddf6d68f74153bae26978641e37b9c7c1c0ac7d3104a0ea",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/187/SRP_0d27324295.txt",
-   "rozmiar": 380248,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/187_SRP_0d273242_261116.326.179_20Raxone_20pediatria_20artyku_2039_20zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/187_SRP_0d273242_261116.326.179_20Raxone_20pediatria_20artyku_2039_20zacz.pdf",
+   "rozmiar": 380248
   },
   {
    "typ": "REK",
@@ -35,8 +35,8 @@
    "sha": "cc09913edd9b44b71e87a7bfdb29640e976f7a171d614e8276bcd45be3fa0d29",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/187/REK_cc09913edd.txt",
-   "rozmiar": 678782,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/187_REK_cc09913e_Rekomendacja_20nr_20186_2026_20do_20zlecenia_20MZ_20nr_20187_2026_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/187_REK_cc09913e_Rekomendacja_20nr_20186_2026_20do_20zlecenia_20MZ_20nr_20187_2026_REOPTR.pdf",
+   "rozmiar": 678782
   }
  ],
  "zglaszajacy": [],

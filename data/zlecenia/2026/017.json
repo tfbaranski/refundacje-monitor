@@ -15,8 +15,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/017/AW/17_AW_4131.1.2026_APD.pdf",
    "sha": "47ee3b8e2b65357f37e2e8a88ff2b8f7bb52b705d3e91e199c6bce3d3ed6ee25",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 57362853,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/017_AW_47ee3b8e_17_AW_4131.1.2026_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/017_AW_47ee3b8e_17_AW_4131.1.2026_APD.pdf",
+   "rozmiar": 57362853
   },
   {
    "typ": "AW",
@@ -24,8 +24,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/017/AW/17_AW_4131.1.2026_AKL.pdf",
    "sha": "aa212d281d573fa53a12a41b66835bb54bc0df0fe0f2e98e2e7dafc9cfe0a432",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 39839664,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/017_AW_aa212d28_17_AW_4131.1.2026_AKL.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/017_AW_aa212d28_17_AW_4131.1.2026_AKL.pdf",
+   "rozmiar": 39839664
   },
   {
    "typ": "AW",
@@ -33,8 +33,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/017/AW/17_AW_4131.1.2026_AE.pdf",
    "sha": "425cf0a4a5ecb6aa80297c754dee6b935447b456fa3496f65e618206d67b0f0a",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 13664620,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/017_AW_425cf0a4_17_AW_4131.1.2026_AE.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/017_AW_425cf0a4_17_AW_4131.1.2026_AE.pdf",
+   "rozmiar": 13664620
   },
   {
    "typ": "AW",
@@ -42,8 +42,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/017/AW/17_AW_4131.1.2026_BIA.pdf",
    "sha": "6603294c040b014e613233cd31b930a7f13f71ae6b66b7ad2656e74b151eb09e",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 11798534,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/017_AW_6603294c_17_AW_4131.1.2026_BIA.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/017_AW_6603294c_17_AW_4131.1.2026_BIA.pdf",
+   "rozmiar": 11798534
   },
   {
    "typ": "AW",
@@ -51,8 +51,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/017/AW/17_AW_4131.1.2026_ODP.pdf",
    "sha": "5dbb660116bbb70a8af4ba479cbedd36ec68fce8b62baa44c7789c7ed467643a",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 9085431,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/017_AW_5dbb6601_17_AW_4131.1.2026_ODP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/017_AW_5dbb6601_17_AW_4131.1.2026_ODP.pdf",
+   "rozmiar": 9085431
   },
   {
    "typ": "AWA",
@@ -61,8 +61,8 @@
    "sha": "b76b991dfb60007376c6226d55b398b0b87536471644586f093a17bc763679d9",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/017/AWA_b76b991dfb.txt",
-   "rozmiar": 971856,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/017_AWA_b76b991d_017_Braftovi_DWOK.4131.1.2026_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/017_AWA_b76b991d_017_Braftovi_DWOK.4131.1.2026_BIP_REOPTR.pdf",
+   "rozmiar": 971856
   },
   {
    "typ": "UW",
@@ -70,8 +70,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/017/UW/017%20uwagi%20do%20analizy%20DWOK.4131.1.2026%20Braftovi.docx",
    "sha": "13b178c21e886ca9a8d135b566f00c49cba424e0c75793b03fab4a852030274a",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "rozmiar": 37198,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/017_UW_13b178c2_017_20uwagi_20do_20analizy_20DWOK.4131.1.2026_20Braftovi.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/017_UW_13b178c2_017_20uwagi_20do_20analizy_20DWOK.4131.1.2026_20Braftovi.docx",
+   "rozmiar": 37198
   },
   {
    "typ": "SRP",
@@ -80,8 +80,8 @@
    "sha": "b85012cf638be425a60deac1d3491538c282c28cc9822130364d8c39d6b303bb",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/017/SRP_b85012cf63.txt",
-   "rozmiar": 288171,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/017_SRP_b85012cf_260420.116.47_20Braftovi_20artyku_2035_20zacz_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/017_SRP_b85012cf_260420.116.47_20Braftovi_20artyku_2035_20zacz_REOPTR.pdf",
+   "rozmiar": 288171
   },
   {
    "typ": "REK",
@@ -90,8 +90,8 @@
    "sha": "4d101a92cfb997f9af2b7b3032c29715dce9b474637b823d33706d8eaa6e3140",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "tekst": "teksty/aotmit/2026/017/REK_4d101a92cf.txt",
-   "rozmiar": 406464,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/017_REK_4d101a92_Rekomendacja_20nr_2051_2026_20do_20zlecenia_20MZ_20nr_2017_2026_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/017_REK_4d101a92_Rekomendacja_20nr_2051_2026_20do_20zlecenia_20MZ_20nr_2017_2026_REOPTR.pdf",
+   "rozmiar": 406464
   }
  ],
  "zglaszajacy": [],
