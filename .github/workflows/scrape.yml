@@ -16,6 +16,9 @@ on:
       tylko:
         description: "aotmit,rp,ke,obw,rpl (puste = wszystko)"
         default: ""
+      lata:
+        description: "lata zleceń MZ do przejrzenia, np. 2023,2024 (puste = bieżący i poprzedni)"
+        default: ""
       zmiany:
         description: "1 = zapisuj zmiany do maila; 0 = przebieg porządkowy bez powiadomień"
         default: "1"
@@ -40,7 +43,8 @@ jobs:
           ARCHIWUM: ${{ github.event.inputs.archiwum || '1' }}
         run: |
           T="${{ github.event.inputs.tylko }}"
-          python scraper/run.py ${T:+--tylko $T}
+          L="${{ github.event.inputs.lata }}"
+          python scraper/run.py ${T:+--tylko $T} ${L:+--lata $L}
       - name: Analiza
         if: always()
         env:

@@ -348,7 +348,7 @@ function renderStats(){
   const ob=o=>{const a=R.filter(p=>p.obszar===o).map(p=>p.dlugosc_dni).sort((x,y)=>x-y);return a.length?`${o}: mediana ${mies(med(a))} (${a.length})`:''};
   const byY={};R.forEach(p=>{const y=p.refundacja_od.slice(0,4);(byY[y]=byY[y]||[]).push(p.dlugosc_dni)});
   $('#stats').innerHTML=`<h2>Długość procesu do refundacji</h2>
-    <p class="note">Od wniosku (szacunek: wpłynięcie zlecenia − 30 dni roboczych) do wejścia w życie obwieszczenia. ${d.length} refundowanych produktów, w tym ${R.filter(p=>p.refundacja_od>today).length} z obwieszczeniem, które dopiero wejdzie w życie. Dane obejmują zlecenia MZ od 2025 r., więc refundacje z 2025 r. to tylko szybsze procesy (wniosek złożony najwcześniej pod koniec 2024 r.).</p>
+    <p class="note">Od wniosku (szacunek: wpłynięcie zlecenia − 30 dni roboczych) do wejścia w życie obwieszczenia. ${d.length} refundowanych produktów, w tym ${R.filter(p=>p.refundacja_od>today).length} z obwieszczeniem, które dopiero wejdzie w życie. Dane obejmują zlecenia MZ od ${Math.min(...ALL.map(p=>+p.rok))} r., więc w najwcześniejszym roku refundacji są tylko szybsze procesy. Dokumenty Komisji Ekonomicznej MZ publikuje od czerwca 2024 r.</p>
     <div class="kpis st6">
       <div class="kpi"><b>${mies(med(d))}</b><span>mediana</span></div>
       <div class="kpi"><b>${mies(avg)}</b><span>średnio</span></div>

@@ -17,7 +17,9 @@ import aotmit, mz, archive  # noqa: E402
 
 NOW = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
 ARGS = sys.argv[1:]
-YEARS = [int(a) for a in (ARGS[ARGS.index("--lata") + 1].split(",") if "--lata" in ARGS else ["2025", "2026"])]
+_Y = dt.date.today().year
+YEARS = [int(a) for a in (ARGS[ARGS.index("--lata") + 1].split(",") if "--lata" in ARGS and ARGS[ARGS.index("--lata") + 1] else [_Y - 1, _Y])]
+OD_ROKU = 2023  # historia: protokoły RP, KE, obwieszczenia i projekty od tego roku (zlecenia starszych lat pobiera się raz: --lata 2023,2024)
 NO_FILES = "--bez-plikow" in ARGS
 stan = load(DATA / "stan.json", {}) or {}
 stan.setdefault("zrodla", {})
@@ -64,6 +66,8 @@ def process_docs(rec, old, year):
                 if k in prev:
                     d[k] = prev[k]
         d.setdefault("pierwsze_wykrycie", NOW)
+        if d.get("archiwum") and not archive.exists(d["archiwum"]):
+            d.pop("archiwum")  # adres zapisany mimo odrzucenia (limit plików w wydaniu) – wgraj ponownie
         need_text = text_pages(d) is not None and not d.get("tekst")
         need_arch = archive.enabled() and not d.get("archiwum")
         if NO_FILES or not (need_text or need_arch):
@@ -139,7 +143,7 @@ def run_rp():
     try:
         prot = aotmit.protokoly_rp()
         for x in prot:
-            if int(x["data"][:4]) >= min(YEARS):
+            if int(x["data"][:4]) >= OD_ROKU:
                 x["tekst"] = text_store("rp", "protokol_" + x["nr"].replace("/", "_"), x["url"])
         save(DATA / "zrodla" / "rp_protokoly.json", prot)
         mark("rp_protokoly", True, {"protokoly": len(prot)})
@@ -166,7 +170,7 @@ def run_rp():
 
 def run_ke():
     try:
-        docs = mz.ke_documents(min(YEARS))
+        docs = mz.ke_documents(OD_ROKU)
         old = {d["url"]: d for d in load(DATA / "zrodla" / "ke.json", [])}
         for d in docs:
             if d["url"] in old:
@@ -174,13 +178,14 @@ def run_ke():
             d.setdefault("pierwsze_wykrycie", NOW)
             key = f"{d['rodzaj']}_{d['od'] or 'x'}_{d['url'].rsplit('/', 1)[-1][:8]}"
             d["tekst"] = text_store("ke", key, d["url"], ext=d.get("plik") or ".pdf")
-            if archive.enabled() and not (old.get(d["url"]) or {}).get("archiwum"):
+            prev_arch = (old.get(d["url"]) or {}).get("archiwum")
+            if prev_arch and archive.exists(prev_arch):
+                d["archiwum"] = prev_arch
+            elif archive.enabled() and not NO_FILES:
                 try:
-                    d["archiwum"] = archive.upload(f"archiwum-{min(YEARS)}", f"KE_{key}.pdf", download(d["url"]))
+                    d["archiwum"] = archive.upload(f"archiwum-{(d['od'] or str(min(YEARS)))[:4]}", f"KE_{key}.pdf", download(d["url"]))
                 except Exception as e:
                     print("  ! archiwum KE", e)
-            elif old.get(d["url"], {}).get("archiwum"):
-                d["archiwum"] = old[d["url"]]["archiwum"]
         save(DATA / "zrodla" / "ke.json", docs)
         mark("ke", bool(docs), {"dokumenty": len(docs)})
     except Exception as e:
@@ -218,13 +223,17 @@ def xlsx_rows(b):
 
 def run_obwieszczenia():
     try:
-        items = mz.obwieszczenia(min(YEARS))
+        items = mz.obwieszczenia(OD_ROKU)
         old = {o["url"]: o for o in load(DATA / "zrodla" / "obwieszczenia.json", [])}
         gt_dir = DATA / "obwieszczenia"
+        used = set()
         for o in items:
             prev = old.get(o["url"], {})
             o["pierwsze_wykrycie"] = prev.get("pierwsze_wykrycie", NOW)
             key = f"{o['rodzaj']}_{o['wejscie']}" + ("_zm" if o["zmieniajace"] else "")
+            if key in used:  # dwa obwieszczenia na ten sam dzień (np. 24 i 30.08.2023 na 1.09.2023)
+                key += f"_{o.get('publikacja') or len(used)}"
+            used.add(key)
             o["klucz"] = key
             pod = next((a for a in o["zalaczniki"] if re.search(r"podsumowanie", a["nazwa"], re.I)), None)
             if pod:

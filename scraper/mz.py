@@ -56,15 +56,24 @@ def ke_documents(min_year=2026):
     return out
 
 
-def _list_pages(path, rx):
-    s = soup(GOV + path)
+def _list_pages(path, rx, min_year=None, max_pages=40):
+    """Lista na gov.pl jest stronicowana (?page=N, od najnowszych) – czytamy kolejne strony aż do min_year."""
     out = []
-    for a in s.select("main a, article a"):
-        t = norm(a.get_text(" "))
-        if re.search(rx, t, re.I):
-            href = urljoin(GOV, a["href"].split("?")[0])
-            if not any(o["url"] == href for o in out):
-                out.append({"tytul": t, "url": href})
+    for page in range(1, max_pages + 1):
+        s = soup(GOV + path + (f"?page={page}" if page > 1 else ""))
+        new, years = 0, []
+        for a in s.select("main a, article a"):
+            t = norm(a.get_text(" "))
+            if re.search(rx, t, re.I):
+                href = urljoin(GOV, a["href"].split("?")[0])
+                if not any(o["url"] == href for o in out):
+                    out.append({"tytul": t, "url": href})
+                    new += 1
+                    w = _wejscie(t)
+                    if w:
+                        years.append(int(w[:4]))
+        if not new or (min_year and years and max(years) < min_year):
+            break
     return out
 
 
@@ -79,7 +88,7 @@ def obwieszczenia(min_year=2026):
     out = []
     for rodzaj, path, rx in (("obwieszczenie", OBW_LIST, r"^Obwieszczenie Ministra Zdrowia"),
                              ("projekt", PROJ_LIST, r"^Projekt obwieszczenia")):
-        for it in _list_pages(path, rx):
+        for it in _list_pages(path, rx, min_year):
             w = _wejscie(it["tytul"])
             if not w or int(w[:4]) < min_year:
                 continue

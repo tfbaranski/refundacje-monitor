@@ -16,14 +16,19 @@ def _h():
     return {"Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}", "Accept": "application/vnd.github+json"}
 
 
-def _release(tag):
+LIMIT = 990  # GitHub przyjmuje najwyżej 1000 plików w jednym wydaniu – dalej „archiwum-<rok>-2”, „-3”…
+
+
+def _release(tag, create=True):
     if tag in _rel:
         return _rel[tag]
     repo = os.environ["GITHUB_REPOSITORY"]
     r = requests.get(f"{API}/repos/{repo}/releases/tags/{tag}", headers=_h(), timeout=60)
     if r.status_code == 404:
+        if not create:
+            return None
         r = requests.post(f"{API}/repos/{repo}/releases", headers=_h(), timeout=60,
-                          json={"tag_name": tag, "name": f"Archiwum dokumentów {tag.split('-')[-1]}",
+                          json={"tag_name": tag, "name": f"Archiwum dokumentów {tag.replace('archiwum-', '')}",
                                 "body": "Kopie dokumentów pobranych przez monitor (AOTMiT, MZ). Dodawane automatycznie."})
     r.raise_for_status()
     rel = r.json()
@@ -38,6 +43,33 @@ def _release(tag):
     return _rel[tag]
 
 
+def _parts(base):
+    """Wydania jednego roku: archiwum-2025, archiwum-2025-2, …"""
+    out, i = [], 1
+    while True:
+        t = base if i == 1 else f"{base}-{i}"
+        r = _release(t, create=(i == 1))
+        if not r:
+            return out
+        out.append((t, r))
+        i += 1
+
+
+def find(base, name):
+    for t, (rel, names) in _parts(base):
+        if name in names:
+            return asset_url(t, name)
+    return None
+
+
+def exists(url):
+    """Czy plik spod adresu archiwum naprawdę jest w wydaniu (wcześniej przy limicie 1000 plików zapisywano błędne adresy)."""
+    if not enabled() or not url:
+        return bool(url)
+    m = re.search(r"/releases/download/(archiwum-\d{4})(?:-\d+)?/([^/]+)$", url)
+    return bool(m and find(m[1], m[2]))
+
+
 def safe_name(s):
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
     s = re.sub(r"[^A-Za-z0-9._-]+", "_", s).strip("_")
@@ -50,17 +82,23 @@ def asset_url(tag, name):
 
 
 def upload(tag, name, data: bytes):
-    """Wgrywa plik (jeśli go jeszcze nie ma). Zwraca publiczny URL albo None."""
+    """Wgrywa plik (jeśli go jeszcze nie ma) do wydania roku (tag = archiwum-<rok>). Zwraca publiczny URL albo None."""
     if not enabled():
         return None
-    rel, names = _release(tag)
     name = safe_name(name)
-    if name not in names:
-        up = rel["upload_url"].split("{")[0]
-        r = requests.post(up, params={"name": name}, data=data, timeout=600,
-                          headers={**_h(), "Content-Type": "application/octet-stream"})
-        if r.status_code not in (201, 422):
-            print(f"  archiwum: błąd {r.status_code} dla {name}")
-            return None
-        names.add(name)
-    return asset_url(tag, name)
+    u = find(tag, name)
+    if u:
+        return u
+    parts = _parts(tag)
+    t, (rel, names) = parts[-1]
+    if len(names) >= LIMIT:
+        t = f"{tag}-{len(parts) + 1}"
+        rel, names = _release(t)
+    up = rel["upload_url"].split("{")[0]
+    r = requests.post(up, params={"name": name}, data=data, timeout=600,
+                      headers={**_h(), "Content-Type": "application/octet-stream"})
+    if r.status_code != 201:
+        print(f"  archiwum: błąd {r.status_code} dla {name}: {r.text[:150]}")
+        return None
+    names.add(name)
+    return asset_url(t, name)
