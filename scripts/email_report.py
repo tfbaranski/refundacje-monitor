@@ -8,9 +8,9 @@ Wysyłka przez Resend (SMTP smtp.resend.com, użytkownik „resend”, hasło = 
   RESEND_API_KEY, MAIL_FROM (adres w domenie zweryfikowanej w Resend), MAIL_TO (adresy po przecinku).
 Klucz Resend może być też w SMTP_PASSWORD (bez SMTP_HOST). Alternatywnie dowolny SMTP: SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASSWORD. Bez klucza i SMTP_HOST działa jak --podglad.
 """
-import datetime as dt, html, json, os, smtplib, ssl, sys
+import datetime as dt, html, json, os, re, smtplib, ssl, sys
 from email.message import EmailMessage
-from email.utils import make_msgid, formatdate
+from email.utils import make_msgid, formatdate, parseaddr, formataddr
 from pathlib import Path
 from urllib.parse import quote
 from zoneinfo import ZoneInfo
@@ -105,6 +105,19 @@ def smtp_conf():
     return None
 
 
+def nadawca():
+    """Nadawca w formacie przyjmowanym przez Resend: „Nazwa <adres@domena>” (odporny na spacje, cudzysłowy, nową linię)."""
+    raw = (os.environ.get("MAIL_FROM") or os.environ.get("SMTP_USER") or "").strip().strip('"\'').strip()
+    name, addr = parseaddr(raw)
+    if "@" not in addr:
+        m = re.search(r"[\w.+-]+@[\w-]+(\.[\w-]+)+", raw)
+        addr = m.group(0) if m else addr
+    if "@" not in addr:
+        sys.exit("MAIL_FROM nie zawiera poprawnego adresu e-mail.")
+    print("Nadawca: adres w domenie", addr.split("@")[1], "| nazwa:", "tak" if name else "nie")
+    return formataddr((name or "Monitor refundacji", addr))
+
+
 def send(msg):
     host, port, user, pwd = smtp_conf()
     ctx = ssl.create_default_context()
@@ -147,7 +160,7 @@ def main():
         print(f"Podgląd: {outdir / 'raport.html'} · temat: {subj}")
         return
     msg = EmailMessage()
-    msg["Subject"], msg["From"] = subj, os.environ.get("MAIL_FROM") or os.environ["SMTP_USER"]
+    msg["Subject"], msg["From"] = subj, nadawca()
     msg["To"] = os.environ["MAIL_TO"]
     msg["Date"], msg["Message-ID"] = formatdate(localtime=True), make_msgid(domain="programylekowe.info.pl")
     msg.set_content(text_version(g, period))
