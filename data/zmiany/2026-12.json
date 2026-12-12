@@ -234,5 +234,201 @@
   "program": null,
   "rodzaj": "nowy_proces",
   "opis": "Nowe zlecenie MZ: Ladinorm, Ramiprilum + Bisoprololi fumaras, kaps. twarde, 5 mg + 5 mg, 30 szt., GTIN: 05995327198385; Ladinorm, Ramiprilum + Bisoprololi fumaras, kaps. twarde, "
+ },
+ {
+  "czas": "2026-12-12T07:13:37+00:00",
+  "id": "204/2026",
+  "produkt": "Delanxara",
+  "program": null,
+  "rodzaj": "dokument",
+  "typ": "AW",
+  "opis": "Nowy dokument: Analiza problemu decyzyjnego do zlecenia 204/2026",
+  "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/204/AW/204_AW_Delanxara%20APD%20(wersja%20czarna).pdf"
+ },
+ {
+  "czas": "2026-12-12T07:13:37+00:00",
+  "id": "204/2026",
+  "produkt": "Delanxara",
+  "program": null,
+  "rodzaj": "dokument",
+  "typ": "AW",
+  "opis": "Nowy dokument: Analiza kliniczna do zlecenia 204/2026",
+  "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/204/AW/204_Delanxara%20AKL%20(wersja%20czarna).pdf"
+ },
+ {
+  "czas": "2026-12-12T07:13:37+00:00",
+  "id": "204/2026",
+  "produkt": "Delanxara",
+  "program": null,
+  "rodzaj": "dokument",
+  "typ": "AW",
+  "opis": "Nowy dokument: Analiza ekonomiczna do zlecenia 204/2026",
+  "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/204/AW/204_AW_Delanxara%20AE%20(wersja%20czarna).pdf"
+ },
+ {
+  "czas": "2026-12-12T07:13:37+00:00",
+  "id": "204/2026",
+  "produkt": "Delanxara",
+  "program": null,
+  "rodzaj": "dokument",
+  "typ": "AW",
+  "opis": "Nowy dokument: Analiza wpływu na system ochrony zdrowia do zlecenia 204/2026",
+  "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/204/AW/204_AW_Delanxara%20BIA%20(wersja%20czarna).pdf"
+ },
+ {
+  "czas": "2026-12-12T07:13:37+00:00",
+  "id": "204/2026",
+  "produkt": "Delanxara",
+  "program": null,
+  "rodzaj": "dokument",
+  "typ": "AW",
+  "opis": "Nowy dokument: Ankes do zlecenia 204/2026",
+  "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/204/AW/204_AW_Delanxara%20ANEKS%20(wersja%20czarna).pdf"
+ },
+ {
+  "czas": "2026-12-12T07:13:37+00:00",
+  "id": "204/2026",
+  "produkt": "Delanxara",
+  "program": null,
+  "rodzaj": "dokument",
+  "typ": "AWA",
+  "opis": "Nowy dokument: Analiza weryfikacyjna Agencji do zlecenia 204/2026",
+  "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/204/AWA/204_AWA%20Delanxara%20BIP.pdf"
+ },
+ {
+  "czas": "2026-12-12T07:13:37+00:00",
+  "id": "204/2026",
+  "produkt": "Delanxara",
+  "program": null,
+  "rodzaj": "dokument",
+  "typ": "UW",
+  "opis": "Nowy dokument: Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 204/2026",
+  "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/204/UW/204_UW_FORM_%20Delanxara.docx"
+ },
+ {
+  "czas": "2026-12-12T07:13:37+00:00",
+  "id": "204/2026",
+  "produkt": "Delanxara",
+  "program": null,
+  "rodzaj": "status",
+  "opis": "Status: Zlecenie MZ do AOTMiT → Analiza weryfikacyjna AOTMiT"
+ },
+ {
+  "czas": "2026-12-12T07:13:37+00:00",
+  "id": "188/2026",
+  "produkt": "Orserdu",
+  "program": "B.9.FM",
+  "rodzaj": "dokument",
+  "typ": "REK",
+  "opis": "Nowy dokument: Rekomendacja nr 191/2026 do zlecenia 188/2026",
+  "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/188/REK/Rekomendacja%20191_2026%20Orserdu%20Publikacja%20BIP_REOPTR.pdf"
+ },
+ {
+  "czas": "2026-12-12T07:13:37+00:00",
+  "id": "188/2026",
+  "produkt": "Orserdu",
+  "program": "B.9.FM",
+  "rodzaj": "status",
+  "opis": "Status: Stanowisko Rady Przejrzystości → Rekomendacja Prezesa AOTMiT"
+ },
+ {
+  "czas": "2026-12-12T07:13:37+00:00",
+  "id": "188/2026",
+  "produkt": "Orserdu",
+  "program": "B.9.FM",
+  "rodzaj": "rekomendacja",
+  "opis": "Rekomendacja Prezesa AOTMiT: negatywna",
+  "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/188/REK/Rekomendacja%20191_2026%20Orserdu%20Publikacja%20BIP_REOPTR.pdf"
+ },
+ {
+  "czas": "2026-12-12T07:13:37+00:00",
+  "id": "185/2026",
+  "produkt": "Triam 40 mg Lichtensteein",
+  "program": null,
+  "rodzaj": "dokument",
+  "typ": "RPT",
+  "opis": "Nowy dokument: Raport",
+  "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/185/RPT/Raport_Triam_BIP.pdf"
+ },
+ {
+  "czas": "2026-12-12T07:13:37+00:00",
+  "id": "180/2026",
+  "produkt": "Saphnelo",
+  "program": "B.150",
+  "rodzaj": "dokument",
+  "typ": "REK",
+  "opis": "Nowy dokument: Rekomendacja nr 194/2026 do zlecenia 180/2026",
+  "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/180/REK/Rekomendacja%20194_2026%20Saphnelo%20Publikacja%20BIP_REOPTR.pdf"
+ },
+ {
+  "czas": "2026-12-12T07:13:37+00:00",
+  "id": "180/2026",
+  "produkt": "Saphnelo",
+  "program": "B.150",
+  "rodzaj": "status",
+  "opis": "Status: Zaplanowane na Radzie Przejrzystości → Rekomendacja Prezesa AOTMiT"
+ },
+ {
+  "czas": "2026-12-12T07:13:37+00:00",
+  "id": "180/2026",
+  "produkt": "Saphnelo",
+  "program": "B.150",
+  "rodzaj": "rekomendacja",
+  "opis": "Rekomendacja Prezesa AOTMiT: pozytywna",
+  "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/180/REK/Rekomendacja%20194_2026%20Saphnelo%20Publikacja%20BIP_REOPTR.pdf"
+ },
+ {
+  "czas": "2026-12-12T07:13:37+00:00",
+  "id": "179/2026",
+  "produkt": "Keytruda",
+  "program": "B.50",
+  "rodzaj": "dokument",
+  "typ": "REK",
+  "opis": "Nowy dokument: Rekomendacja nr 193/2026 do zlecenia 179/2026",
+  "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/179/REK/Rekomendacja%20193_2026%20Keytruda_B.50_Publikacja_REOPTR.pdf"
+ },
+ {
+  "czas": "2026-12-12T07:13:37+00:00",
+  "id": "179/2026",
+  "produkt": "Keytruda",
+  "program": "B.50",
+  "rodzaj": "status",
+  "opis": "Status: Zaplanowane na Radzie Przejrzystości → Rekomendacja Prezesa AOTMiT"
+ },
+ {
+  "czas": "2026-12-12T07:13:37+00:00",
+  "id": "179/2026",
+  "produkt": "Keytruda",
+  "program": "B.50",
+  "rodzaj": "rekomendacja",
+  "opis": "Rekomendacja Prezesa AOTMiT: warunkowa",
+  "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/179/REK/Rekomendacja%20193_2026%20Keytruda_B.50_Publikacja_REOPTR.pdf"
+ },
+ {
+  "czas": "2026-12-12T07:13:37+00:00",
+  "id": "75/2026",
+  "produkt": "Plenadren",
+  "program": null,
+  "rodzaj": "dokument",
+  "typ": "REK",
+  "opis": "Nowy dokument: Rekomendacja nr 192/2026 do zlecenia 75/2026",
+  "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/075/REK/Rekomendacja%20192_2026%20Plenadren%20Biuletyn.pdf"
+ },
+ {
+  "czas": "2026-12-12T07:13:37+00:00",
+  "id": "75/2026",
+  "produkt": "Plenadren",
+  "program": null,
+  "rodzaj": "status",
+  "opis": "Status: Stanowisko Rady Przejrzystości → Rekomendacja Prezesa AOTMiT"
+ },
+ {
+  "czas": "2026-12-12T07:13:37+00:00",
+  "id": "75/2026",
+  "produkt": "Plenadren",
+  "program": null,
+  "rodzaj": "rekomendacja",
+  "opis": "Rekomendacja Prezesa AOTMiT: pozytywna",
+  "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/075/REK/Rekomendacja%20192_2026%20Plenadren%20Biuletyn.pdf"
  }
 ]

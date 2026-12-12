@@ -12,31 +12,31 @@
    "typ": "SRP",
    "nazwa": "SRP 84/2025 do zlecenia 74/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/074/SRP/U_204_20250714_s_84_Nadolol_import_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e3871ecc157067658733f68c12ce9b7d7992192acd1c6a3e17222b4a9ff6b16a",
-   "rozmiar": 252725,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/074/SRP_e3871ecc15.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/074_SRP_e3871ecc_U_204_20250714_s_84_Nadolol_import_zacz.pdf"
+   "rozmiar": 252725,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/074_SRP_e3871ecc_U_204_20250714_s_84_Nadolol_import_zacz.pdf"
   },
   {
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/074/RPT/74_OT.4211.13.2025_Nadolol_raport%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "898d675457ae1390af33fac126fea8777c66b843d957657e4c1e163bafe1b294",
-   "rozmiar": 3924412,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/074/RPT_898d675457.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/074_RPT_898d6754_74_OT.4211.13.2025_Nadolol_raport_20BIP.pdf"
+   "rozmiar": 3924412,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/074_RPT_898d6754_74_OT.4211.13.2025_Nadolol_raport_20BIP.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 91/2025 do zlecenia MZ nr 74/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/074/REK/2025%2007%2017%20BP%20RP%20nr%2091_2025%20Nadolol%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "d8747c864e313fa426fd41fb8be20d6a224be64338011e1d367de94a26411b53",
-   "rozmiar": 443810,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/074/REK_d8747c864e.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/074_REK_d8747c86_2025_2007_2017_20BP_20RP_20nr_2091_2025_20Nadolol_20BIP.pdf"
+   "rozmiar": 443810,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/074_REK_d8747c86_2025_2007_2017_20BP_20RP_20nr_2091_2025_20Nadolol_20BIP.pdf"
   }
  ],
  "zglaszajacy": [],

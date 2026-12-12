@@ -13,29 +13,29 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 77/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/077/AW/77_AW_OT.423.0.12.2025_Staloral_pylki_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "0ca989c7fff8a2ac67ce4ea0db59e161ee2d8feb689d11e3a1edd59f0528f17b",
-   "rozmiar": 2515157,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/077/AW_0ca989c7ff.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/077_AW_0ca989c7_77_AW_OT.423.0.12.2025_Staloral_pylki_APD.pdf"
+   "rozmiar": 2515157,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/077_AW_0ca989c7_77_AW_OT.423.0.12.2025_Staloral_pylki_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 77/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/077/AW/77_AW_OT.423.0.12.2025_Staloral_pylki_AKL_REOPTR%202.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a5e16a6a9157a02c6517e7893a5961aadedbc82f0d56eb76587833dc5cafc3c4",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 3851409,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/077_AW_a5e16a6a_77_AW_OT.423.0.12.2025_Staloral_pylki_AKL_REOPTR_202.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/077_AW_a5e16a6a_77_AW_OT.423.0.12.2025_Staloral_pylki_AKL_REOPTR_202.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 77/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/077/AW/77_AW_OT.423.0.12.2025_Staloral_pylki_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "d985e9ea0383886189e79eaa535d97795a5a92ec0b625a87536afbd9184a761f",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 14450190,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/077_AW_d985e9ea_77_AW_OT.423.0.12.2025_Staloral_pylki_AE.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/077_AW_d985e9ea_77_AW_OT.423.0.12.2025_Staloral_pylki_AE.pdf"
   },
   {
    "typ": "AW",
@@ -47,50 +47,50 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 77/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/077/AWA/77_AWA_OT.423.0.12.2025_Staloral_pylki_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "286746ee74c70387927cdfe8e0be4d161473100e4c856be17a1c20b44087a3e7",
-   "rozmiar": 2016072,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/077/AWA_286746ee74.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/077_AWA_286746ee_77_AWA_OT.423.0.12.2025_Staloral_pylki_BIP_REOPTR.pdf"
+   "rozmiar": 2016072,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/077_AWA_286746ee_77_AWA_OT.423.0.12.2025_Staloral_pylki_BIP_REOPTR.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Errata do Analizy weryfikacyjnej Agencji do zlecenia 77/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/077/AWA/77%20ERRATA%20OT.423.0.12.2025%20Staloral%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ec09ad54f43b19076dad6e9a7a69f73d95e371d58ad1a7b72c5ccece297e082f",
-   "rozmiar": 170705,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/077/AWA_ec09ad54f4.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/077_AWA_ec09ad54_77_20ERRATA_20OT.423.0.12.2025_20Staloral_20BIP_REOPTR.pdf"
+   "rozmiar": 170705,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/077_AWA_ec09ad54_77_20ERRATA_20OT.423.0.12.2025_20Staloral_20BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 77/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/077/UW/77_UW_OT.423.0.12.2025_Staloral_pylki.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "db50ba669c32726ec1feda3e6732697138d2e191b5c21c4497c39de692aa04de",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 34766,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/077_UW_db50ba66_77_UW_OT.423.0.12.2025_Staloral_pylki.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/077_UW_db50ba66_77_UW_OT.423.0.12.2025_Staloral_pylki.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 102/2025 do zlecenia 77/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/077/SRP/U_234_20250804_s_102_Staloral%20300_w%20ref_zacz_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "7ee65884ae699c7b5bec44d1c096e954f06fafcfdc5d012debcfb4b617de37c7",
-   "rozmiar": 439569,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/077/SRP_7ee65884ae.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/077_SRP_7ee65884_U_234_20250804_s_102_Staloral_20300_w_20ref_zacz_BIP_REOPTR.pdf"
+   "rozmiar": 439569,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/077_SRP_7ee65884_U_234_20250804_s_102_Staloral_20300_w_20ref_zacz_BIP_REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 109/2025 do zlecenia MZ nr 77/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/077/REK/2025%2008%2006%20BP%20RP%20nr%20109_2025%20Staloral%20300%20PYŁKI%20publikacja%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b495d5fd13c9df55401383151621ec22c4af38e52ddec4003ffb6c8fc6584299",
-   "rozmiar": 390972,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/077/REK_b495d5fd13.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/077_REK_b495d5fd_2025_2008_2006_20BP_20RP_20nr_20109_2025_20Staloral_20300_20PYKI_20publikacja_20REOPTR.pdf"
+   "rozmiar": 390972,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/077_REK_b495d5fd_2025_2008_2006_20BP_20RP_20nr_20109_2025_20Staloral_20300_20PYKI_20publikacja_20REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

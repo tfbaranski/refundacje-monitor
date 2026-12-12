@@ -11,21 +11,21 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/073/RPT/73_OT.422.1.1.2025%20off%20transplciowosc%20raport.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e47e28467dbbd1645152450b6f76f69d20a29ca2f91bba2974e7af6e1ef90e23",
-   "rozmiar": 964355,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/073/RPT_e47e28467d.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/073_RPT_e47e2846_73_OT.422.1.1.2025_20off_20transplciowosc_20raport.pdf"
+   "rozmiar": 964355,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/073_RPT_e47e2846_73_OT.422.1.1.2025_20off_20transplciowosc_20raport.pdf"
   },
   {
    "typ": "ORP",
    "nazwa": "ORP 82/2025 do zlecenia 73/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/073/ORP/U_142_20250513_o_82_F64.0_transpłciowosc_off%20label_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9ba09722cadada39c2ee23662b48d568d8769d10f6125b3b335e29b8061dcd66",
-   "rozmiar": 309281,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/073/ORP_9ba09722ca.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/073_ORP_9ba09722_U_142_20250513_o_82_F64.0_transpciowosc_off_20label_zacz.pdf"
+   "rozmiar": 309281,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/073_ORP_9ba09722_U_142_20250513_o_82_F64.0_transpciowosc_off_20label_zacz.pdf"
   }
  ],
  "zglaszajacy": [],

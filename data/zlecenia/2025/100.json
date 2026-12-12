@@ -13,86 +13,86 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 100/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/100/AW/100_Tevimbra_1LSQ_OT.423.1.41.2025_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "232ca9d738d88fbd6f869f7a2e7c72bea13f97a0a28fcf6a15e13b0e11f393e3",
-   "rozmiar": 7125516,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/100/AW_232ca9d738.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/100_AW_232ca9d7_100_Tevimbra_1LSQ_OT.423.1.41.2025_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/100_AW_232ca9d7_100_Tevimbra_1LSQ_OT.423.1.41.2025_APD.pdf",
+   "rozmiar": 7125516
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 100/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/100/AW/100_Tevimbra_1LSQ_OT.423.1.41.2025_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "1849cf4dd438e1730e41b2f6769cba87fda3660075b5488a2a863a174aa88df8",
-   "rozmiar": 12128796,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/100_AW_1849cf4d_100_Tevimbra_1LSQ_OT.423.1.41.2025_AKL.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/100_AW_1849cf4d_100_Tevimbra_1LSQ_OT.423.1.41.2025_AKL.pdf",
+   "rozmiar": 12128796
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 100/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/100/AW/100_Tevimbra_1LSQ_OT.423.1.41.2025_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "81c14b0cf532c3b51cfa1a7aeee39a7577f23177cd198db2f41c9e53b873b53b",
-   "rozmiar": 12067673,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/100_AW_81c14b0c_100_Tevimbra_1LSQ_OT.423.1.41.2025_AE.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/100_AW_81c14b0c_100_Tevimbra_1LSQ_OT.423.1.41.2025_AE.pdf",
+   "rozmiar": 12067673
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 100/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/100/AW/100_Tevimbra_1LSQ_OT.423.1.41.2025_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "8d5959fed506cd58c33b29273d67993a659e5f3b51d013bb0d636d5a7bbfa93e",
-   "rozmiar": 6099693,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/100_AW_8d5959fe_100_Tevimbra_1LSQ_OT.423.1.41.2025_BIA.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/100_AW_8d5959fe_100_Tevimbra_1LSQ_OT.423.1.41.2025_BIA.pdf",
+   "rozmiar": 6099693
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 100/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/100/AW/100_Tevimbra_1LSQ_OT.423.1.41.2025_odp_wym_min.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "58ac8fe16e08b9a2ebc7c2ac1d8a6249d20c108ca2dad054c08d2bc7acf59d9d",
-   "rozmiar": 1200075,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/100_AW_58ac8fe1_100_Tevimbra_1LSQ_OT.423.1.41.2025_odp_wym_min.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/100_AW_58ac8fe1_100_Tevimbra_1LSQ_OT.423.1.41.2025_odp_wym_min.pdf",
+   "rozmiar": 1200075
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 100/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/100/AWA/100_OT.423.1.41.2025_Tevimbra_1L_SQ_%20AWA_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "3feea5958cdeb8f96891c9e9afc8790c25c66e0d87f21cfbe7773f521bcd3f9c",
-   "rozmiar": 909402,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/100/AWA_3feea5958c.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/100_AWA_3feea595_100_OT.423.1.41.2025_Tevimbra_1L_SQ__20AWA_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/100_AWA_3feea595_100_OT.423.1.41.2025_Tevimbra_1L_SQ__20AWA_BIP_REOPTR.pdf",
+   "rozmiar": 909402
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 100/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/100/UW/100_UW_FORM_OT.423.1.41.2025_Tevimbra.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "cf21f7fe2313afa1d257aad536580c53e6d3456fb40d361a1d64776d0b1adfd1",
-   "rozmiar": 36502,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/100_UW_cf21f7fe_100_UW_FORM_OT.423.1.41.2025_Tevimbra.docx"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/100_UW_cf21f7fe_100_UW_FORM_OT.423.1.41.2025_Tevimbra.docx",
+   "rozmiar": 36502
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 123/2025 do zlecenia: 100/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/100/SRP/20250929%20u%20304%20s%20123%20Tevimbra%20I%20linia%20NDRP%20zacz%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "4359823dd29f069eef2d5e55395574e3485508adf4dd7bd1bc82ef4940a1f2dd",
-   "rozmiar": 477340,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/100/SRP_4359823dd2.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/100_SRP_4359823d_20250929_20u_20304_20s_20123_20Tevimbra_20I_20linia_20NDRP_20zacz_20BIP_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/100_SRP_4359823d_20250929_20u_20304_20s_20123_20Tevimbra_20I_20linia_20NDRP_20zacz_20BIP_20REOPTR.pdf",
+   "rozmiar": 477340
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 131/2025 do zlecenia MZ nr 100/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/100/REK/2025%2010%2002%20Rekomendacja%20131_2025%20Tevimbra%20I%20linia%20publikacja%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ad24de29df85d8f51899d4aba7287fbbbbca1d7eae872a6c3b79951178fc8400",
-   "rozmiar": 359087,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/100/REK_ad24de29df.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/100_REK_ad24de29_2025_2010_2002_20Rekomendacja_20131_2025_20Tevimbra_20I_20linia_20publikacja_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/100_REK_ad24de29_2025_2010_2002_20Rekomendacja_20131_2025_20Tevimbra_20I_20linia_20publikacja_20REOPTR.pdf",
+   "rozmiar": 359087
   }
  ],
  "zglaszajacy": [

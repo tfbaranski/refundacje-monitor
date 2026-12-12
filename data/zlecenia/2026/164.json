@@ -43,8 +43,8 @@
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/164/AW/BIA_Rybrevant_SC_Papillon_v1_0_minimalne_zaczernione.pdf",
    "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/164_AW_e3b0c442_BIA_Rybrevant_SC_Papillon_v1_0_minimalne_zaczernione.pdf",
-   "rozmiar": 0
+   "rozmiar": 0,
+   "archiwum": null
   },
   {
    "typ": "AW",

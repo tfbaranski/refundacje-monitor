@@ -13,66 +13,66 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 96/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/096/AW/96_AW_DRe.423.1.3.2025_Tevimbra__B.58_I_linia_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c6df4066fff5ae8cb58263f211cd1f6d8c43d84c39de9f7a63985e3d1414c010",
-   "rozmiar": 5453611,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/096/AW_c6df4066ff.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/096_AW_c6df4066_96_AW_DRe.423.1.3.2025_Tevimbra__B.58_I_linia_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/096_AW_c6df4066_96_AW_DRe.423.1.3.2025_Tevimbra__B.58_I_linia_APD.pdf",
+   "rozmiar": 5453611
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 96/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/096/AW/96_AW_DRe.423.1.3.2025_Tevimbra__B.58_I_linia_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "2568260c3633d874dc49aeb963356dcf725ba886462e3237c9cb5fef77290d31",
-   "rozmiar": 11322965,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/096_AW_2568260c_96_AW_DRe.423.1.3.2025_Tevimbra__B.58_I_linia_AKL.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/096_AW_2568260c_96_AW_DRe.423.1.3.2025_Tevimbra__B.58_I_linia_AKL.pdf",
+   "rozmiar": 11322965
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 96/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/096/AW/96_AW_DRe.423.1.3.2025_Tevimbra_B.58_I_linia_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ed524572c47caa64d21e60da0bf4a3de9c82b97506c702d7164c39a592220b94",
-   "rozmiar": 13584221,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/096_AW_ed524572_96_AW_DRe.423.1.3.2025_Tevimbra_B.58_I_linia_AE.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/096_AW_ed524572_96_AW_DRe.423.1.3.2025_Tevimbra_B.58_I_linia_AE.pdf",
+   "rozmiar": 13584221
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 96/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/096/AW/96_AW_DRe.423.1.3.2025_Tevimbra_B.58_I_linia_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "1faef55a550af44a0bdd1a1b53082a2f0ddece4aed995f5152c3557789e076c4",
-   "rozmiar": 5729376,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/096_AW_1faef55a_96_AW_DRe.423.1.3.2025_Tevimbra_B.58_I_linia_BIA.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/096_AW_1faef55a_96_AW_DRe.423.1.3.2025_Tevimbra_B.58_I_linia_BIA.pdf",
+   "rozmiar": 5729376
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 96/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/096/AW/96_AW_DRe.423.1.3.2025_Tevimbra_B.58_I_linia_uzup.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b2c2fbd1120c1dc56207b2bb9a28a03b8e6c8c72141c932c2a3c4c7af6de6975",
-   "rozmiar": 1086643,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/096_AW_b2c2fbd1_96_AW_DRe.423.1.3.2025_Tevimbra_B.58_I_linia_uzup.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/096_AW_b2c2fbd1_96_AW_DRe.423.1.3.2025_Tevimbra_B.58_I_linia_uzup.pdf",
+   "rozmiar": 1086643
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 96/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/096/AW/96_AW_DRe.423.1.3.2025_Tevimbra_B.58_I_linia_odp_wym_min.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "7b534c6f08d9fa41d774f0cc659ec297fb0d797a437e77d1b171f0640c6d3659",
-   "rozmiar": 630366,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/096_AW_7b534c6f_96_AW_DRe.423.1.3.2025_Tevimbra_B.58_I_linia_odp_wym_min.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/096_AW_7b534c6f_96_AW_DRe.423.1.3.2025_Tevimbra_B.58_I_linia_odp_wym_min.pdf",
+   "rozmiar": 630366
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 96/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/096/AWA/96_AWA_DRe.423.1.3.2025_Tevimbra_B.58_I_linia_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b357f4466c543a8e16c534701b5a73e1f3a8e8512f8dfc77863aa8567212fe6b",
-   "rozmiar": 1181540,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/096/AWA_b357f4466c.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/096_AWA_b357f446_96_AWA_DRe.423.1.3.2025_Tevimbra_B.58_I_linia_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/096_AWA_b357f446_96_AWA_DRe.423.1.3.2025_Tevimbra_B.58_I_linia_BIP_REOPTR.pdf",
+   "rozmiar": 1181540
   },
   {
    "typ": "UW",
@@ -84,21 +84,21 @@
    "typ": "SRP",
    "nazwa": "SRP 136/2025 do zlecenia: 96/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/096/SRP/20251006%20uchwała%20319%20stanowisko%20136%20Tevimbra%20I%20linia%20przełyk%20artykuł%2035%20zacz%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "74f7f3d720ba1194c686dbc8919ac968e1778e66e2c725e445b62c2cce780056",
-   "rozmiar": 368276,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/096/SRP_74f7f3d720.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/096_SRP_74f7f3d7_20251006_20uchwaa_20319_20stanowisko_20136_20Tevimbra_20I_20linia_20przeyk_20artyku_2035_20zacz_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/096_SRP_74f7f3d7_20251006_20uchwaa_20319_20stanowisko_20136_20Tevimbra_20I_20linia_20przeyk_20artyku_2035_20zacz_20REOPTR.pdf",
+   "rozmiar": 368276
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 142/2025 do zlecenia 96/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/096/REK/RP%20nr%20142%202025%20Tevimbra%20ESCC%20I%20linia%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "d32bd228f71f433f8029424c21cfdb3880f37b4099dcb5ed0baaac1b724d3f2e",
-   "rozmiar": 476132,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/096/REK_d32bd228f7.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/096_REK_d32bd228_RP_20nr_20142_202025_20Tevimbra_20ESCC_20I_20linia_20BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/096_REK_d32bd228_RP_20nr_20142_202025_20Tevimbra_20ESCC_20I_20linia_20BIP_REOPTR.pdf",
+   "rozmiar": 476132
   }
  ],
  "zglaszajacy": [

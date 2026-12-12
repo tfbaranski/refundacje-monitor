@@ -11,21 +11,21 @@
    "typ": "ORP",
    "nazwa": "Opinia 112/2025 do zlecenia 94/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/094/ORP/U_189_20250630_o_112_paclitaxelum_inna_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "3d2c4ad2683745c2289b6f6ff81fc5cb26f6dcf95419814ae00e0ea51d0d25f9",
-   "rozmiar": 257027,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/094/ORP_3d2c4ad268.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/094_ORP_3d2c4ad2_U_189_20250630_o_112_paclitaxelum_inna_zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/094_ORP_3d2c4ad2_U_189_20250630_o_112_paclitaxelum_inna_zacz.pdf",
+   "rozmiar": 257027
   },
   {
    "typ": "RPT",
    "nazwa": "RPT",
    "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/094/RPT/94_OT.422.0.31.2025_Paklitaksel_BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "3894544c6b255e84c202ea81bb0b02764167b5627b3c4bad786bdd8d4a2e907d",
-   "rozmiar": 515007,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/094/RPT_3894544c6b.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/094_RPT_3894544c_94_OT.422.0.31.2025_Paklitaksel_BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/094_RPT_3894544c_94_OT.422.0.31.2025_Paklitaksel_BIP.pdf",
+   "rozmiar": 515007
   }
  ],
  "zglaszajacy": [],

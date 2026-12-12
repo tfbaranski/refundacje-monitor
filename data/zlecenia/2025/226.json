@@ -13,76 +13,76 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 226/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/226/AW/226_Prevenar_20_OTAP.423.4.1.2025_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9c15e5443749d1185d59a4505d74d61bda5a385a905254db8c29487c1090d150",
-   "rozmiar": 24631391,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/226_AW_9c15e544_226_Prevenar_20_OTAP.423.4.1.2025_APD.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/226_AW_9c15e544_226_Prevenar_20_OTAP.423.4.1.2025_APD.pdf",
+   "rozmiar": 24631391
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 226/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/226/AW/226_Prevenar_20_OTAP.423.4.1.2025_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "0c4f712932c624dd7ac45303805c537ad1d5c7306b018bbd91e51b025f95baf7",
-   "rozmiar": 36935392,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/226_AW_0c4f7129_226_Prevenar_20_OTAP.423.4.1.2025_AKL.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/226_AW_0c4f7129_226_Prevenar_20_OTAP.423.4.1.2025_AKL.pdf",
+   "rozmiar": 36935392
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 226/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/226/AW/226_Prevenar_20_OTAP.423.4.1.2025_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9cc91d8d071705b8c42e0a4b1c3f0240090a1d4e943864346ebc4d599bd62fcf",
-   "rozmiar": 12767211,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/226_AW_9cc91d8d_226_Prevenar_20_OTAP.423.4.1.2025_AE.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/226_AW_9cc91d8d_226_Prevenar_20_OTAP.423.4.1.2025_AE.pdf",
+   "rozmiar": 12767211
   },
   {
    "typ": "AW",
    "nazwa": "Aneks do zlecenia 226/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/226/AW/226_Prevenar_20_OTAP.423.4.1.2025_odp_wym_min.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "18427cd7c1cff2416536d1a19d7183b26ec347f148fb6cf7557c1db3eef01872",
-   "rozmiar": 6299970,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/226_AW_18427cd7_226_Prevenar_20_OTAP.423.4.1.2025_odp_wym_min.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/226_AW_18427cd7_226_Prevenar_20_OTAP.423.4.1.2025_odp_wym_min.pdf",
+   "rozmiar": 6299970
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 226/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/226/AWA/226_Prevenar_20_OTAP.423.4.1.2025_AWA_BIP%20korekta_2_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "cb6d14433aaca18e9ff13b0a166a9623df9c801d39f5e7e5dbeeab26d69d8bcb",
-   "rozmiar": 782903,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/226/AWA_cb6d14433a.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/226_AWA_cb6d1443_226_Prevenar_20_OTAP.423.4.1.2025_AWA_BIP_20korekta_2_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/226_AWA_cb6d1443_226_Prevenar_20_OTAP.423.4.1.2025_AWA_BIP_20korekta_2_REOPTR.pdf",
+   "rozmiar": 782903
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 226/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/226/UW/226%20formularz%20uwag%20OTAP.423.4.1.2025%20Prevenar%2020.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b83f957b3e36902cf350987a776b532b044ee6d2431bf4c5cddf1c2a1b96acf5",
-   "rozmiar": 43725,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/226_UW_b83f957b_226_20formularz_20uwag_20OTAP.423.4.1.2025_20Prevenar_2020.docx"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/226_UW_b83f957b_226_20formularz_20uwag_20OTAP.423.4.1.2025_20Prevenar_2020.docx",
+   "rozmiar": 43725
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 48/2026 do zlecenia 226/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/226/REK/2026%2004%2015%20Rekomendacja%20wniosek%20refundacyjny%20Prevenar%2020%20Biuletyn_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "45ff5eb099855c697186f5091de5017b63e05a01fcbf147f3e2b44e36a65e5c6",
-   "rozmiar": 536155,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/226/REK_45ff5eb099.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/226_REK_45ff5eb0_2026_2004_2015_20Rekomendacja_20wniosek_20refundacyjny_20Prevenar_2020_20Biuletyn_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/226_REK_45ff5eb0_2026_2004_2015_20Rekomendacja_20wniosek_20refundacyjny_20Prevenar_2020_20Biuletyn_REOPTR.pdf",
+   "rozmiar": 536155
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 44/2026 do zlecenia: 226/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/226/SRP/260413.105.44%20Prevenar%20artykuł%2035_zacz_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "8a520e58b9ded314e5d0097727f557f84bcd045e0bfc301303b49574ddbaed42",
-   "rozmiar": 413126,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/226/SRP_8a520e58b9.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/226_SRP_8a520e58_260413.105.44_20Prevenar_20artyku_2035_zacz_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/226_SRP_8a520e58_260413.105.44_20Prevenar_20artyku_2035_zacz_BIP_REOPTR.pdf",
+   "rozmiar": 413126
   }
  ],
  "zglaszajacy": [

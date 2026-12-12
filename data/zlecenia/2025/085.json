@@ -11,31 +11,31 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/085/RPT/WS.420.10.2025%20RAPORT_LITT_BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "962a4cb052958a4a2bc8a5a2f864fdb57e4898968ef2a1c38d72a1f0f8758704",
-   "rozmiar": 2841557,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/085/RPT_962a4cb052.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/085_RPT_962a4cb0_WS.420.10.2025_20RAPORT_LITT_BIP.pdf"
+   "rozmiar": 2841557,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/085_RPT_962a4cb0_WS.420.10.2025_20RAPORT_LITT_BIP.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 159/2025 do zlecenia 85/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/085/SRP/20251103%20uchwała%20356%20stanowisko%20159%20laserowa%20terapia%20termiczna%20artykuł%2031c_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "98d354b4a40be4f06e623e8a79a2c2652cb45bd2c43e8f2ee82a3b57d4af5fed",
-   "rozmiar": 327572,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/085/SRP_98d354b4a4.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/085_SRP_98d354b4_20251103_20uchwaa_20356_20stanowisko_20159_20laserowa_20terapia_20termiczna_20artyku_2031c_zacz.pdf"
+   "rozmiar": 327572,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/085_SRP_98d354b4_20251103_20uchwaa_20356_20stanowisko_20159_20laserowa_20terapia_20termiczna_20artyku_2031c_zacz.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja Prezesa nr 167/2025 do zlecenia 85/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/085/REK/Rekomendacja%20167_2025%20Śródmiąższowa%20terapia%20termiczna%20-%20kwalifikacja%20świadczenia_egz%20zew-sig%20(1).pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9a2877eaaa68cfc842f50c0fecb8dad497a84caae4815a16ca363d7f53570440",
-   "rozmiar": 529217,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/085/REK_9a2877eaaa.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/085_REK_9a2877ea_Rekomendacja_20167_2025_20Srodmiazszowa_20terapia_20termiczna_20-_20kwalifikacja_20swiadczenia_egz_20zew-sig_20_1_.pdf"
+   "rozmiar": 529217,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/085_REK_9a2877ea_Rekomendacja_20167_2025_20Srodmiazszowa_20terapia_20termiczna_20-_20kwalifikacja_20swiadczenia_egz_20zew-sig_20_1_.pdf"
   }
  ],
  "zglaszajacy": [],

@@ -13,95 +13,95 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 36/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/036/AW/36_AW_OT.423.0.7.2025_Acarizax_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "957c4c4afed468db845c5f067bd932fa54f0d4767dc4fca4f093a5d82608aa27",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 15051555,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/036_AW_957c4c4a_36_AW_OT.423.0.7.2025_Acarizax_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/036_AW_957c4c4a_36_AW_OT.423.0.7.2025_Acarizax_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 36/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/036/AW/36_AW_OT.423.0.7.2025_Acarizax_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "1a386031e907a4fb4b01c1bf27f774151a58f5ebd38a093894ce01f183a58d54",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 15239703,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/036_AW_1a386031_36_AW_OT.423.0.7.2025_Acarizax_AKL.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/036_AW_1a386031_36_AW_OT.423.0.7.2025_Acarizax_AKL.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 36/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/036/AW/36_AW_OT.423.0.7.2025_Acarizax_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "3052adc738b65a65fcc6375a32a4127764a3614cc3c26884472a3d71ba70add1",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 14886935,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/036_AW_3052adc7_36_AW_OT.423.0.7.2025_Acarizax_AE.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/036_AW_3052adc7_36_AW_OT.423.0.7.2025_Acarizax_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 36/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/036/AW/36_AW_OT.423.0.7.2025_Acarizax_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f9526250e4f8125fca2180d0f2e4008558497ca1d2af0f10079393b93127f09b",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 9889548,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/036_AW_f9526250_36_AW_OT.423.0.7.2025_Acarizax_BIA.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/036_AW_f9526250_36_AW_OT.423.0.7.2025_Acarizax_BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 36/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/036/AW/36_AW_OT.423.0.7.2025_Acarizax_odp_wym_min.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "68a4d1ab16fc323d3759c0769b756dda66afb1310d12a798cf353dd85814c410",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 9283258,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/036_AW_68a4d1ab_36_AW_OT.423.0.7.2025_Acarizax_odp_wym_min.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/036_AW_68a4d1ab_36_AW_OT.423.0.7.2025_Acarizax_odp_wym_min.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 36/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/036/AWA/OT.423.0.7.2025%20AWA%20Acarizax%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ccf348da5e3ed508168c80940ba6bd0d45eef269ec9a9dd829f155ade7f508a2",
-   "rozmiar": 1702213,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/036/AWA_ccf348da5e.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/036_AWA_ccf348da_OT.423.0.7.2025_20AWA_20Acarizax_20BIP_REOPTR.pdf"
+   "rozmiar": 1702213,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/036_AWA_ccf348da_OT.423.0.7.2025_20AWA_20Acarizax_20BIP_REOPTR.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Errata do analizy weryfikacyjnej agencji do zlecenia 36/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/036/AWA/36%20ERRATA%20OT.423.0.7.2024%20Acarizax%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f39bda4fecde77b6de356451672c749e28e884e4725ac0ec95bd4c6af15d45b1",
-   "rozmiar": 282522,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/036/AWA_f39bda4fec.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/036_AWA_f39bda4f_36_20ERRATA_20OT.423.0.7.2024_20Acarizax_20BIP_REOPTR.pdf"
+   "rozmiar": 282522,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/036_AWA_f39bda4f_36_20ERRATA_20OT.423.0.7.2024_20Acarizax_20BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 36/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/036/UW/36_UW_OT.423.0.7.2025_Acarizax.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "0787d36056c0a65b74a300e97e3f9f1c45ca9b195f5e970c67474eacbb07509d",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 34597,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/036_UW_0787d360_36_UW_OT.423.0.7.2025_Acarizax.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/036_UW_0787d360_36_UW_OT.423.0.7.2025_Acarizax.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 79/2025 do zlecenia 36/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/036/SRP/U_191_20250630_s_79_Acarizax_w%20ref_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "8fa76d33fd1871b422c0b971c8bb77574becb86fd592f294c31dc5e00df8fc3a",
-   "rozmiar": 275151,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/036/SRP_8fa76d33fd.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/036_SRP_8fa76d33_U_191_20250630_s_79_Acarizax_w_20ref_zacz.pdf"
+   "rozmiar": 275151,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/036_SRP_8fa76d33_U_191_20250630_s_79_Acarizax_w_20ref_zacz.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 86/2025 do zlecenia 36/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/036/REK/BP%20RP%2086_2025%20Acarizax%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "395f50d79325264daa8de547f5b4a2ac51e784bd2fd272c2864fd2a650680c5f",
-   "rozmiar": 414265,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/036/REK_395f50d793.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/036_REK_395f50d7_BP_20RP_2086_2025_20Acarizax_20BIP_20REOPTR.pdf"
+   "rozmiar": 414265,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/036_REK_395f50d7_BP_20RP_2086_2025_20Acarizax_20BIP_20REOPTR.pdf"
   }
  ],
  "zglaszajacy": [],

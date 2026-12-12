@@ -11,31 +11,31 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/156/RPT/2025.09.25%20RAPORT_%20oznaczenie%20stężenia%20mitotanu_korekta_zakreslen_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "99281ec090e4c2b7b9e778fbfcff82f57945f56560b1f80108f30d50b2d72928",
-   "rozmiar": 1079867,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/156/RPT_99281ec090.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/156_RPT_99281ec0_2025.09.25_20RAPORT__20oznaczenie_20stezenia_20mitotanu_korekta_zakreslen_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/156_RPT_99281ec0_2025.09.25_20RAPORT__20oznaczenie_20stezenia_20mitotanu_korekta_zakreslen_REOPTR.pdf",
+   "rozmiar": 1079867
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 127/2025 do zlecenia: 156/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/156/SRP/20250930%20uchwała%20308%20stanowisko%20127%20mitotan%20artykuł%2031c_zacz_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "0abda6e0cfe02ab029c21975c70723657583d0e9134dca4443622a139c52e53c",
-   "rozmiar": 325775,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/156/SRP_0abda6e0cf.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/156_SRP_0abda6e0_20250930_20uchwaa_20308_20stanowisko_20127_20mitotan_20artyku_2031c_zacz_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/156_SRP_0abda6e0_20250930_20uchwaa_20308_20stanowisko_20127_20mitotan_20artyku_2031c_zacz_REOPTR.pdf",
+   "rozmiar": 325775
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 134/2025 do zlecenia 156/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/156/REK/Rekomendacja%20nr%20134_2025%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f66d25c61e5d14bc4974ef1d343bbf6743ff33599fa1a2bc9b32ee3a80d35eab",
-   "rozmiar": 375112,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/156/REK_f66d25c61e.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/156_REK_f66d25c6_Rekomendacja_20nr_20134_2025_20BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/156_REK_f66d25c6_Rekomendacja_20nr_20134_2025_20BIP.pdf",
+   "rozmiar": 375112
   }
  ],
  "zglaszajacy": [],

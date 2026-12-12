@@ -13,85 +13,85 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 148/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/148/AW/148_AW_DRe.423.3.2.2025_Itulazax_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9fbfc4ddba507100aa03eeae71b782bd437088e9f1ddd80f3f669dda95641b51",
-   "rozmiar": 12964172,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/148_AW_9fbfc4dd_148_AW_DRe.423.3.2.2025_Itulazax_APD.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/148_AW_9fbfc4dd_148_AW_DRe.423.3.2.2025_Itulazax_APD.pdf",
+   "rozmiar": 12964172
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 148/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/148/AW/148_AW_DRe.423.3.2.2025_Itulazax_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "33579f3d7dc310121228c9f794a2da1497b5705f416c9d9bc2348433792286b4",
-   "rozmiar": 14408102,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/148_AW_33579f3d_148_AW_DRe.423.3.2.2025_Itulazax_AKL.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/148_AW_33579f3d_148_AW_DRe.423.3.2.2025_Itulazax_AKL.pdf",
+   "rozmiar": 14408102
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 148/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/148/AW/148_AW_DRe.423.3.2.2025_Itulazax_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "eaa6c4c7fbbdb65af2437bab202d57081b39af9dfcc80f696e2322e34514a2f7",
-   "rozmiar": 9395530,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/148_AW_eaa6c4c7_148_AW_DRe.423.3.2.2025_Itulazax_AE.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/148_AW_eaa6c4c7_148_AW_DRe.423.3.2.2025_Itulazax_AE.pdf",
+   "rozmiar": 9395530
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 148/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/148/AW/148_AW_DRe.423.3.2.2025_Itulazax_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "145de4cde7ee8ad8cdfe9f451de7d0a68585783e282ea7d3fda7e336d60ee94f",
-   "rozmiar": 9708471,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/148_AW_145de4cd_148_AW_DRe.423.3.2.2025_Itulazax_BIA.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/148_AW_145de4cd_148_AW_DRe.423.3.2.2025_Itulazax_BIA.pdf",
+   "rozmiar": 9708471
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 148/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/148/AW/148_AW_DRe.423.3.2.2025_Itulazax_aneks.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "5eab16185ff4eb25b1246ee7055951ec4fc3f2de377ba9438f3e44638a34939c",
-   "rozmiar": 4351169,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/148_AW_5eab1618_148_AW_DRe.423.3.2.2025_Itulazax_aneks.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/148_AW_5eab1618_148_AW_DRe.423.3.2.2025_Itulazax_aneks.pdf",
+   "rozmiar": 4351169
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 148/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/148/AWA/148_AWA_DRe.423.3.2.2025_Itulazax_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "3ed1c3fbbeaf68e5ddcc3fa31de934bc4ba4d2e3b32129b6b3809ea38b4381f7",
-   "rozmiar": 1338668,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/148/AWA_3ed1c3fbbe.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/148_AWA_3ed1c3fb_148_AWA_DRe.423.3.2.2025_Itulazax_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/148_AWA_3ed1c3fb_148_AWA_DRe.423.3.2.2025_Itulazax_BIP_REOPTR.pdf",
+   "rozmiar": 1338668
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 148/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/148/UW/148_UW_FORM_DRe.423.3.2.2025_Itulazax.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "4b7e81c88f152b0d7c781489b654a0e4c0c58a6bd010f471cbdc4963aa273c37",
-   "rozmiar": 37158,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/148_UW_4b7e81c8_148_UW_FORM_DRe.423.3.2.2025_Itulazax.docx"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/148_UW_4b7e81c8_148_UW_FORM_DRe.423.3.2.2025_Itulazax.docx",
+   "rozmiar": 37158
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 152/2025 do zlecenia: 148/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/148/SRP/20251027%20uchwała%20349%20stanowisko%20152%20Itulazax%20artykuł%2035%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "592a7971bc8d5474d885ef02126755c09d1946b29ef9f1b5d80f633daab57523",
-   "rozmiar": 326468,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/148/SRP_592a7971bc.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/148_SRP_592a7971_20251027_20uchwaa_20349_20stanowisko_20152_20Itulazax_20artyku_2035_20zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/148_SRP_592a7971_20251027_20uchwaa_20349_20stanowisko_20152_20Itulazax_20artyku_2035_20zacz.pdf",
+   "rozmiar": 326468
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 160/2025 do zlecenia 148/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/148/REK/Itulazax%20160_2025%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "fe975c5ab3aa5b1a7a85a204380d1b5f91750df8f3a423f027888a8c22b8c11e",
-   "rozmiar": 385516,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/148/REK_fe975c5ab3.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/148_REK_fe975c5a_Itulazax_20160_2025_20BIP_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/148_REK_fe975c5a_Itulazax_20160_2025_20BIP_20REOPTR.pdf",
+   "rozmiar": 385516
   }
  ],
  "zglaszajacy": [],

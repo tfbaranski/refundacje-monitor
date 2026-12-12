@@ -13,94 +13,94 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 220/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/220/AW/220_OTOW.423.2.5.2025_Agamree_APD_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "6c70d5d6529af5f264ca385013861b5471179fde8c910f89c7a5864063d953ca",
-   "rozmiar": 11222246,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/220_AW_6c70d5d6_220_OTOW.423.2.5.2025_Agamree_APD_REOPTR.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/220_AW_6c70d5d6_220_OTOW.423.2.5.2025_Agamree_APD_REOPTR.pdf",
+   "rozmiar": 11222246
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 220/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/220/AW/220_OTOW.423.2.5.2025_Agamree_AKL_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c3583adaaf65e0df0d6595333d08e19f436ac0cfec73a2216bfc44cf8c6d749e",
-   "rozmiar": 15003066,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/220_AW_c3583ada_220_OTOW.423.2.5.2025_Agamree_AKL_REOPTR.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/220_AW_c3583ada_220_OTOW.423.2.5.2025_Agamree_AKL_REOPTR.pdf",
+   "rozmiar": 15003066
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 220/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/220/AW/220_OTOW.423.2.5.2025_Agamree_AE_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9382a4ea2f1412d753a08fcba9e6c7e0c6d2b14c8f0de30b07ed75bb6d5b86ee",
-   "rozmiar": 35743998,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/220_AW_9382a4ea_220_OTOW.423.2.5.2025_Agamree_AE_REOPTR.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/220_AW_9382a4ea_220_OTOW.423.2.5.2025_Agamree_AE_REOPTR.pdf",
+   "rozmiar": 35743998
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 220/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/220/AW/220_OTOW.423.2.5.202_Agamree_BIA_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "4ad853f9b4da6f507ccba36df2b41382405462073cb5310a0a24af9cecbf4241",
-   "rozmiar": 26033429,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/220_AW_4ad853f9_220_OTOW.423.2.5.202_Agamree_BIA_REOPTR.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/220_AW_4ad853f9_220_OTOW.423.2.5.202_Agamree_BIA_REOPTR.pdf",
+   "rozmiar": 26033429
   },
   {
    "typ": "AW",
    "nazwa": "AE_BIA_aktualizacja do zlecenia 220/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/220/AW/220_OTOW.423.2.5.2025_Agamree_AE_BIA_aktualizacja_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "1d760bc15e47a909f749fd123b92e3f6b024a0f80354d6a4b7bf6af3ece26363",
-   "rozmiar": 8095635,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/220_AW_1d760bc1_220_OTOW.423.2.5.2025_Agamree_AE_BIA_aktualizacja_REOPTR.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/220_AW_1d760bc1_220_OTOW.423.2.5.2025_Agamree_AE_BIA_aktualizacja_REOPTR.pdf",
+   "rozmiar": 8095635
   },
   {
    "typ": "AW",
    "nazwa": "Aneks do zlecenia 220/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/220/AW/220_OTOW.423.2.5.2025_Agamree_ODP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "5d1c9e20b63640d33dcd698a9db55671888d97f2d675d131da5dcc0946fe8e3f",
-   "rozmiar": 10727893,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/220_AW_5d1c9e20_220_OTOW.423.2.5.2025_Agamree_ODP_REOPTR.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/220_AW_5d1c9e20_220_OTOW.423.2.5.2025_Agamree_ODP_REOPTR.pdf",
+   "rozmiar": 10727893
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 220/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/220/AWA/OTOW.423.2.5.2025%20Agamree%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "6755b3ce2b9d0a00cba7ff32207974f6d7384b2952cb26afe6057c387d1f0096",
-   "rozmiar": 11312279,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/220/AWA_6755b3ce2b.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/220_AWA_6755b3ce_OTOW.423.2.5.2025_20Agamree_20BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/220_AWA_6755b3ce_OTOW.423.2.5.2025_20Agamree_20BIP_REOPTR.pdf",
+   "rozmiar": 11312279
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 220/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/220/UW/220%20formularz%20uwag%20OTOW.423.2.5.2025%20Agamree.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ab9c5b7afd76b0fef1644646f749ae3e1a9b9bb30b0c6df8a43525a9968ab131",
-   "rozmiar": 37256,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/220_UW_ab9c5b7a_220_20formularz_20uwag_20OTOW.423.2.5.2025_20Agamree.docx"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/220_UW_ab9c5b7a_220_20formularz_20uwag_20OTOW.423.2.5.2025_20Agamree.docx",
+   "rozmiar": 37256
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 25/2026 do zlecenia: 220/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/220/SRP/260223.045.25%20Agamree%20artykuł%2035%20zacz%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9c924ad99e9112f2df80f3a6ce5e333314bfa09b74d452109f28797b9c00ad1b",
-   "rozmiar": 409526,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/220/SRP_9c924ad99e.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/220_SRP_9c924ad9_260223.045.25_20Agamree_20artyku_2035_20zacz_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/220_SRP_9c924ad9_260223.045.25_20Agamree_20artyku_2035_20zacz_20REOPTR.pdf",
+   "rozmiar": 409526
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 30/2026 do zlecenia MZ 220/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/220/REK/2026%2002%2024%20Rekomendacja%2030_2026%20Agamree_do%20publikacji%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "925a299074fb32c3ef64cebb1caa0535bb197970ea38caa3ce16330033e9ba87",
-   "rozmiar": 464185,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/220/REK_925a299074.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/220_REK_925a2990_2026_2002_2024_20Rekomendacja_2030_2026_20Agamree_do_20publikacji_20BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/220_REK_925a2990_2026_2002_2024_20Rekomendacja_2030_2026_20Agamree_do_20publikacji_20BIP_REOPTR.pdf",
+   "rozmiar": 464185
   }
  ],
  "zglaszajacy": [

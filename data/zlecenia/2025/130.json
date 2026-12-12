@@ -11,11 +11,11 @@
    "typ": "ORP",
    "nazwa": "147/2025 do zlecenia 130/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/130/ORP/U_256_20250811_o_147_tocilizumab%20B.135_off-label_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f4a0febc904ccaa367059ad33365a31f0ddca96aef07e3462d7c99a98d7c62a5",
-   "rozmiar": 306562,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/130/ORP_f4a0febc90.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/130_ORP_f4a0febc_U_256_20250811_o_147_tocilizumab_20B.135_off-label_zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/130_ORP_f4a0febc_U_256_20250811_o_147_tocilizumab_20B.135_off-label_zacz.pdf",
+   "rozmiar": 306562
   }
  ],
  "zglaszajacy": [],

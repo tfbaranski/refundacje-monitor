@@ -13,85 +13,85 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 20/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/020/AW/20_AW_OT.423.1.10.2025_Opdivo_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "070c2d5b3c042e631f54a34e92e46bc927b60a50d4a08ba56a26718a94f7ee57",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 23222199,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/020_AW_070c2d5b_20_AW_OT.423.1.10.2025_Opdivo_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/020_AW_070c2d5b_20_AW_OT.423.1.10.2025_Opdivo_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 20/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/020/AW/20_AW_OT.423.1.10.2025_Opdivo_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "18da7d3afc8e52cd6f671c4a3a17c59fe455687fa33b64dfb20a01868f8aa3a6",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 19666349,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/020_AW_18da7d3a_20_AW_OT.423.1.10.2025_Opdivo_AKL.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/020_AW_18da7d3a_20_AW_OT.423.1.10.2025_Opdivo_AKL.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 20/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/020/AW/20_AW_OT.423.1.10.2025_Opdivo_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "dcbeb2485691e16b7b54d13c06c590d0e7b8c2d9b35f17e27f21eb9a3babdb08",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 13786870,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/020_AW_dcbeb248_20_AW_OT.423.1.10.2025_Opdivo_AE.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/020_AW_dcbeb248_20_AW_OT.423.1.10.2025_Opdivo_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 20/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/020/AW/20_AW_OT.423.1.10.2025_Opdivo_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "1b9236c8369a72c30777b5658e05d9936336542a77f52cf09efacc0c03a023ea",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 18139447,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/020_AW_1b9236c8_20_AW_OT.423.1.10.2025_Opdivo_BIA.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/020_AW_1b9236c8_20_AW_OT.423.1.10.2025_Opdivo_BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 20/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/020/AW/20_AW_OT.423.1.10.2025_Opdivo_ODP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "78f76153eb0a8258aaa0773b21b87f1fb3fb2eb0c020d2a63d447b50cc764a8a",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 3774272,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/020_AW_78f76153_20_AW_OT.423.1.10.2025_Opdivo_ODP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/020_AW_78f76153_20_AW_OT.423.1.10.2025_Opdivo_ODP.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 20/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/020/AWA/020_AWA_OT.423.1.10.2025_Opdivo_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a5d9151d283028c621076bb53d237ced1f5a3dc4c0d9438034deabfced4a7e50",
-   "rozmiar": 1328721,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/020/AWA_a5d9151d28.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/020_AWA_a5d9151d_020_AWA_OT.423.1.10.2025_Opdivo_BIP_REOPTR.pdf"
+   "rozmiar": 1328721,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/020_AWA_a5d9151d_020_AWA_OT.423.1.10.2025_Opdivo_BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 20/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/020/UW/020_UW_FORM_OT.423.1.10.2025_Opdivo.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b6e2a531d8e9210818647892727b96233a5cc076e610fd7fa2857bedd4555d62",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 52411,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/020_UW_b6e2a531_020_UW_FORM_OT.423.1.10.2025_Opdivo.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/020_UW_b6e2a531_020_UW_FORM_OT.423.1.10.2025_Opdivo.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 50/2025 do zlecenia 20/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/020/SRP/U_120_20250505_s_50_Opdivo_w%20ref_zacz_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f13b3cb54b0991106c3ef9270a4fbab73f99d9c11dc4dc811c00942639c49215",
-   "rozmiar": 413919,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/020/SRP_f13b3cb54b.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/020_SRP_f13b3cb5_U_120_20250505_s_50_Opdivo_w_20ref_zacz_REOPTR.pdf"
+   "rozmiar": 413919,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/020_SRP_f13b3cb5_U_120_20250505_s_50_Opdivo_w_20ref_zacz_REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja 54/2025 do zlecenia 20/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/020/REK/2025%2005%2006%20Rekomendacja%20nr%2054%202025%20Opdivo%20uroteliany%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "0af0006e8eae503a84cc318d2bc35b5f293d9fdef7deaf5c51dce88e7c63093d",
-   "rozmiar": 317359,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/020/REK_0af0006e8e.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/020_REK_0af0006e_2025_2005_2006_20Rekomendacja_20nr_2054_202025_20Opdivo_20uroteliany_20BIP_REOPTR.pdf"
+   "rozmiar": 317359,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/020_REK_0af0006e_2025_2005_2006_20Rekomendacja_20nr_2054_202025_20Opdivo_20uroteliany_20BIP_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

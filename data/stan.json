@@ -19,8 +19,8 @@
    }
   },
   "aotmit_zlecenia_2025": {
-   "ostatnia_proba": "2026-12-11T07:31:12+00:00",
-   "ok": "2026-12-11T07:31:12+00:00",
+   "ostatnia_proba": "2026-12-12T06:16:43+00:00",
+   "ok": "2026-12-12T06:16:43+00:00",
    "blad": null,
    "info": {
     "zlecenia": 242,
@@ -28,25 +28,25 @@
    }
   },
   "aotmit_zlecenia_2026": {
-   "ostatnia_proba": "2026-12-11T07:31:12+00:00",
+   "ostatnia_proba": "2026-12-12T06:16:43+00:00",
    "ok": "2026-12-11T07:31:12+00:00",
-   "blad": null,
+   "blad": "HTTPError('403 Client Error: Forbidden for url: https://api.github.com/repos/tfbaranski/refundacje-monitor/releases/tags/archiwum-2026-3')",
    "info": {
     "zlecenia": 236,
     "odczytane": 236
    }
   },
   "ke": {
-   "ostatnia_proba": "2026-12-11T12:00:20+00:00",
-   "ok": "2026-12-11T12:00:20+00:00",
+   "ostatnia_proba": "2026-12-12T06:16:43+00:00",
+   "ok": "2026-12-12T06:16:43+00:00",
    "blad": null,
    "info": {
     "dokumenty": 288
    }
   },
   "obwieszczenia": {
-   "ostatnia_proba": "2026-12-11T12:00:20+00:00",
-   "ok": "2026-12-11T12:00:20+00:00",
+   "ostatnia_proba": "2026-12-12T06:16:43+00:00",
+   "ok": "2026-12-12T06:16:43+00:00",
    "blad": null,
    "info": {
     "obwieszczenia": 20,
@@ -54,32 +54,32 @@
    }
   },
   "rp_plan": {
-   "ostatnia_proba": "2026-12-11T12:00:20+00:00",
-   "ok": "2026-12-11T12:00:20+00:00",
+   "ostatnia_proba": "2026-12-12T06:16:43+00:00",
+   "ok": "2026-12-12T06:16:43+00:00",
    "blad": null,
    "info": {
     "pozycje": 1523
    }
   },
   "rp_posiedzenia": {
-   "ostatnia_proba": "2026-12-11T12:00:20+00:00",
-   "ok": "2026-12-11T12:00:20+00:00",
+   "ostatnia_proba": "2026-12-12T06:16:43+00:00",
+   "ok": "2026-12-12T06:16:43+00:00",
    "blad": null,
    "info": {
-    "komunikaty": 3
+    "komunikaty": 2
    }
   },
   "rp_protokoly": {
-   "ostatnia_proba": "2026-12-11T12:00:20+00:00",
-   "ok": "2026-12-11T12:00:20+00:00",
+   "ostatnia_proba": "2026-12-12T06:16:43+00:00",
+   "ok": "2026-12-12T06:16:43+00:00",
    "blad": null,
    "info": {
     "protokoly": 48
    }
   },
   "rpl": {
-   "ostatnia_proba": "2026-12-11T13:17:19+00:00",
-   "ok": "2026-12-11T13:17:19+00:00",
+   "ostatnia_proba": "2026-12-12T06:16:43+00:00",
+   "ok": "2026-12-12T06:16:43+00:00",
    "blad": null,
    "info": {
     "gtin": 494,
@@ -87,6 +87,6 @@
    }
   }
  },
- "ostatni_przebieg": "2026-12-11T13:17:19+00:00",
- "czas_s": 5
+ "ostatni_przebieg": "2026-12-12T06:16:43+00:00",
+ "czas_s": 3414
 }

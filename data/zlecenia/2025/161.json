@@ -12,31 +12,31 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/161/RPT/161_DWOK.414.1.2026_Tyrvaya_Biuletyn.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ab1e8bf9cc1f8e217be2f69a8630290c96d711a5cc8389d4f9cabd588c29512b",
-   "rozmiar": 1161489,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/161/RPT_ab1e8bf9cc.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/161_RPT_ab1e8bf9_161_DWOK.414.1.2026_Tyrvaya_Biuletyn.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/161_RPT_ab1e8bf9_161_DWOK.414.1.2026_Tyrvaya_Biuletyn.pdf",
+   "rozmiar": 1161489
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 23/2026 do zlecenia: 161/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/161/SRP/260216.042.23%20Tyrvaya%20artykuł%2039%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "4569b0c2ea8095c92aa7923359ace484eb77ab79f896bc0fe50e8912cd5fb0ab",
-   "rozmiar": 281664,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/161/SRP_4569b0c2ea.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/161_SRP_4569b0c2_260216.042.23_20Tyrvaya_20artyku_2039_20zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/161_SRP_4569b0c2_260216.042.23_20Tyrvaya_20artyku_2039_20zacz.pdf",
+   "rozmiar": 281664
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/161/REK/161_REK_20260220_Rekomendacja_27_2026_Tyrvaya_Biuletyn.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a7692c21a4e4708ad896ffc9580895f0a267577260d946082f50fb65e8d7e5be",
-   "rozmiar": 423924,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/161/REK_a7692c21a4.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/161_REK_a7692c21_161_REK_20260220_Rekomendacja_27_2026_Tyrvaya_Biuletyn.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/161_REK_a7692c21_161_REK_20260220_Rekomendacja_27_2026_Tyrvaya_Biuletyn.pdf",
+   "rozmiar": 423924
   }
  ],
  "zglaszajacy": [],

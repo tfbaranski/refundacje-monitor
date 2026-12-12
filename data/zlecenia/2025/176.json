@@ -13,86 +13,86 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 176/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/176/AW/176_AW_DAS.423.1.10.2025_Welireg_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f0776899b97b09e0303c1cf3bdf6bf718bdbfb76d3dd906e99139478c9fa01ed",
-   "rozmiar": 4674006,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/176/AW_f0776899b9.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/176_AW_f0776899_176_AW_DAS.423.1.10.2025_Welireg_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/176_AW_f0776899_176_AW_DAS.423.1.10.2025_Welireg_APD.pdf",
+   "rozmiar": 4674006
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 176/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/176/AW/176_AW_DAS.423.1.10.2025_Welireg_AK.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "07f3e7e760fa7a09f7e67d7cfd7a3b1edf7701dc709126ed7baea69f8324e81d",
-   "rozmiar": 8030637,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/176_AW_07f3e7e7_176_AW_DAS.423.1.10.2025_Welireg_AK.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/176_AW_07f3e7e7_176_AW_DAS.423.1.10.2025_Welireg_AK.pdf",
+   "rozmiar": 8030637
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 176/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/176/AW/176_AW_DAS.423.1.10.2025_Welireg_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "bc46334503b31f27e25ba100388a0bcaf5d394078623466af2c0215f0e764c75",
-   "rozmiar": 11356358,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/176_AW_bc463345_176_AW_DAS.423.1.10.2025_Welireg_AE.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/176_AW_bc463345_176_AW_DAS.423.1.10.2025_Welireg_AE.pdf",
+   "rozmiar": 11356358
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 176/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/176/AW/176_AW_DAS.423.1.10.2025_Welireg_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "243b08d5df67fbec4d767fbafa1187e6e97848de9abb8c884b8fc67672dba213",
-   "rozmiar": 3506369,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/176_AW_243b08d5_176_AW_DAS.423.1.10.2025_Welireg_BIA.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/176_AW_243b08d5_176_AW_DAS.423.1.10.2025_Welireg_BIA.pdf",
+   "rozmiar": 3506369
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 176/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/176/AW/176_AW_DAS.423.1.10.2025_Welireg_UZUP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "3d8a05ab859e34d47efc9cb97439861deb69f7d11f36552880d4aa08708d372b",
-   "rozmiar": 129333,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/176_AW_3d8a05ab_176_AW_DAS.423.1.10.2025_Welireg_UZUP.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/176_AW_3d8a05ab_176_AW_DAS.423.1.10.2025_Welireg_UZUP.pdf",
+   "rozmiar": 129333
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 176/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/176/AWA/176_DAS.423.1.10.2025_Welireg_AWA_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "58aa75b50d37e5806ea03b09081c150144249c23e54e07ef35072488ea3737f9",
-   "rozmiar": 1245320,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/176/AWA_58aa75b50d.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/176_AWA_58aa75b5_176_DAS.423.1.10.2025_Welireg_AWA_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/176_AWA_58aa75b5_176_DAS.423.1.10.2025_Welireg_AWA_BIP_REOPTR.pdf",
+   "rozmiar": 1245320
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 176/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/176/UW/176%20uwagi%20do%20analizy%20DAS.423.1.10.2025%20Welireg.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c54c6f214bb1782605248fc0b211f6ced4c0e4bd1daf37230329dd06742a30e8",
-   "rozmiar": 37459,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/176_UW_c54c6f21_176_20uwagi_20do_20analizy_20DAS.423.1.10.2025_20Welireg.docx"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/176_UW_c54c6f21_176_20uwagi_20do_20analizy_20DAS.423.1.10.2025_20Welireg.docx",
+   "rozmiar": 37459
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 181/2025 do zlecenia 176/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/176/SRP/20251215%20uchwała%20394%20stanowisko%20181%20Welireg%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9a4b6894bff6c039de11476b50aef737c440ec8c394142c1aad6abe17b453392",
-   "rozmiar": 447050,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/176/SRP_9a4b6894bf.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/176_SRP_9a4b6894_20251215_20uchwaa_20394_20stanowisko_20181_20Welireg_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/176_SRP_9a4b6894_20251215_20uchwaa_20394_20stanowisko_20181_20Welireg_20artyku_2035_20zacz_20BIP_20REOPTR.pdf",
+   "rozmiar": 447050
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja 197/2025 do zlecenia 176/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/176/REK/2025%2012%2017%20Rekomendacja%20197_2025%20Welireg%20Publikacja_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a26663e8bf90736e9dbdd394822df7041f7cc1a97f76f150d35db5c846f78816",
-   "rozmiar": 431329,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/176/REK_a26663e8bf.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/176_REK_a26663e8_2025_2012_2017_20Rekomendacja_20197_2025_20Welireg_20Publikacja_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/176_REK_a26663e8_2025_2012_2017_20Rekomendacja_20197_2025_20Welireg_20Publikacja_REOPTR.pdf",
+   "rozmiar": 431329
   }
  ],
  "zglaszajacy": [

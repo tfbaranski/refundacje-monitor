@@ -13,86 +13,86 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 217/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/217/AW/217_AW_Darzalex_OTAD.423.2.7.2025_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "5f6fab79ca6268787c075d96da681dcbeb276a33dd21600eff7ed783767cb4d0",
-   "rozmiar": 6829093,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/217/AW_5f6fab79ca.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/217_AW_5f6fab79_217_AW_Darzalex_OTAD.423.2.7.2025_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/217_AW_5f6fab79_217_AW_Darzalex_OTAD.423.2.7.2025_APD.pdf",
+   "rozmiar": 6829093
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 217/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/217/AW/217_AW_Darzalex_OTAD.423.2.7.2025_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "3e596eb8f56ac2edb61a18affa458afa48b2f854d624bcc92c63bbc64075a31c",
-   "rozmiar": 9453184,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/217_AW_3e596eb8_217_AW_Darzalex_OTAD.423.2.7.2025_AKL.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/217_AW_3e596eb8_217_AW_Darzalex_OTAD.423.2.7.2025_AKL.pdf",
+   "rozmiar": 9453184
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 217/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/217/AW/217_AW_Darzalex_OTAD.423.2.7.2025_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f45c50b840a35f099dcffb7a2326f4510c66b9389f2ad32441e8d01bb4e717b6",
-   "rozmiar": 7719373,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/217_AW_f45c50b8_217_AW_Darzalex_OTAD.423.2.7.2025_AE.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/217_AW_f45c50b8_217_AW_Darzalex_OTAD.423.2.7.2025_AE.pdf",
+   "rozmiar": 7719373
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 217/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/217/AW/217_AW_Darzalex_OTAD.423.2.7.2025_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "5b5f7ae0dd7d4eb60bb74ede741544c404eeffc660cf002173e939610d8f1061",
-   "rozmiar": 2859181,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/217_AW_5b5f7ae0_217_AW_Darzalex_OTAD.423.2.7.2025_BIA.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/217_AW_5b5f7ae0_217_AW_Darzalex_OTAD.423.2.7.2025_BIA.pdf",
+   "rozmiar": 2859181
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 217/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/217/AW/217_AW_Darzalex_OTAD.423.2.7.2025_odpowiedz_wym_min.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "956d792c90348da3f39b2d279177434016a40e37774ede25fa1f9a5f570ec351",
-   "rozmiar": 667729,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/217_AW_956d792c_217_AW_Darzalex_OTAD.423.2.7.2025_odpowiedz_wym_min.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/217_AW_956d792c_217_AW_Darzalex_OTAD.423.2.7.2025_odpowiedz_wym_min.pdf",
+   "rozmiar": 667729
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 217/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/217/AWA/217_Darzalex_OTAD.423.2.7.2025_raport_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "0d5fb70f19d7ad00d9a21123f02ef649b43fd8fb2cad8f3e0da76fea80bb8f3e",
-   "rozmiar": 949496,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/217/AWA_0d5fb70f19.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/217_AWA_0d5fb70f_217_Darzalex_OTAD.423.2.7.2025_raport_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/217_AWA_0d5fb70f_217_Darzalex_OTAD.423.2.7.2025_raport_BIP_REOPTR.pdf",
+   "rozmiar": 949496
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 217/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/217/UW/217%20Formularz%20uwag%20OTAD.423.2.7.2025%20Darzalex.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b7b122eca3bd4a08e79babbf09d88b71e1f54a64140a7b24db5b4bac1eecaa94",
-   "rozmiar": 44266,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/217_UW_b7b122ec_217_20Formularz_20uwag_20OTAD.423.2.7.2025_20Darzalex.docx"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/217_UW_b7b122ec_217_20Formularz_20uwag_20OTAD.423.2.7.2025_20Darzalex.docx",
+   "rozmiar": 44266
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 29/2026 do zlecenia: 217/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/217/SRP/260302.052.29%20Darzalex%20artykuł%2035%20zacz%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "26f84a38019e19a180d9560c7b17170d8e968301077236ea52aeba286de46eac",
-   "rozmiar": 433130,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/217/SRP_26f84a3801.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/217_SRP_26f84a38_260302.052.29_20Darzalex_20artyku_2035_20zacz_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/217_SRP_26f84a38_260302.052.29_20Darzalex_20artyku_2035_20zacz_20REOPTR.pdf",
+   "rozmiar": 433130
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 33/2026 do zlecenia MZ 227/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/217/REK/Rekomendacja%20nr%2033_2026%20do%20zlecenia%20MZ%20nr%20217_2025_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "d329d7755e0586d7c9178c5677db43e2dca8944bb31dec12259039996d779255",
-   "rozmiar": 390628,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/217/REK_d329d7755e.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/217_REK_d329d775_Rekomendacja_20nr_2033_2026_20do_20zlecenia_20MZ_20nr_20217_2025_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/217_REK_d329d775_Rekomendacja_20nr_2033_2026_20do_20zlecenia_20MZ_20nr_20217_2025_REOPTR.pdf",
+   "rozmiar": 390628
   }
  ],
  "zglaszajacy": [

@@ -13,76 +13,76 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 219/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/219/AW/Beyonttra_APD@2026.01.19_zaczernione_bezpieczne.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "095ecb5f0119ff6fbb951cb60bf2500c507965c14114b600d3073ae8f69728aa",
-   "rozmiar": 9774433,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/219_AW_095ecb5f_Beyonttra_APD_2026.01.19_zaczernione_bezpieczne.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/219_AW_095ecb5f_Beyonttra_APD_2026.01.19_zaczernione_bezpieczne.pdf",
+   "rozmiar": 9774433
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 219/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/219/AW/Beyonttra_AKL@2026.02.03_czarne_bezpieczne.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "d0cb0612e07720ec944c8020400be665dc117a161c4d9e874aed90cb81ab5f88",
-   "rozmiar": 20413013,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/219_AW_d0cb0612_Beyonttra_AKL_2026.02.03_czarne_bezpieczne.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/219_AW_d0cb0612_Beyonttra_AKL_2026.02.03_czarne_bezpieczne.pdf",
+   "rozmiar": 20413013
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 219/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/219/AW/Beyonttra_CMA@2025.02.17_czarne_bezpieczne.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a6428e69efb485ec29503b9a0080ca290cfb0012974a26b5de3db051e4f33d56",
-   "rozmiar": 3014653,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/219_AW_a6428e69_Beyonttra_CMA_2025.02.17_czarne_bezpieczne.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/219_AW_a6428e69_Beyonttra_CMA_2025.02.17_czarne_bezpieczne.pdf",
+   "rozmiar": 3014653
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 219/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/219/AW/Beyonttra_BIA@2026.02.17_czarne_bezpieczne.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "d4d603df657d53bf61b0152aea6ac95718867ddbd8260d83935d9a5645718e3f",
-   "rozmiar": 4597375,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/219_AW_d4d603df_Beyonttra_BIA_2026.02.17_czarne_bezpieczne.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/219_AW_d4d603df_Beyonttra_BIA_2026.02.17_czarne_bezpieczne.pdf",
+   "rozmiar": 4597375
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 219/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/219/AWA/2026%2002%2017%20Analiza%20Beyonttra%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9fc0e5f687e1cd28c5d64e71ccba83b62d5bf060c035e78a1ee2049bcf95212b",
-   "rozmiar": 8061132,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/219/AWA_9fc0e5f687.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/219_AWA_9fc0e5f6_2026_2002_2017_20Analiza_20Beyonttra_20BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/219_AWA_9fc0e5f6_2026_2002_2017_20Analiza_20Beyonttra_20BIP_REOPTR.pdf",
+   "rozmiar": 8061132
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 219/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/219/UW/219_UW_FORM_OTAP.423.2.4.2025_Beyonttra.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a676a29a376513959196462c6ea427608e3fb76b4247897659b08a300b58ee44",
-   "rozmiar": 47135,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/219_UW_a676a29a_219_UW_FORM_OTAP.423.2.4.2025_Beyonttra.docx"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/219_UW_a676a29a_219_UW_FORM_OTAP.423.2.4.2025_Beyonttra.docx",
+   "rozmiar": 47135
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 28/2026 do zlecenia: 219/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/219/SRP/260302.051.28%20Beyonttra%20artykuł%2035%20zacz%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "3babac5c7ac948cb5c9ff1c7babdc872380c06e636eef9668ff6046df5be5d12",
-   "rozmiar": 404887,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/219/SRP_3babac5c7a.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/219_SRP_3babac5c_260302.051.28_20Beyonttra_20artyku_2035_20zacz_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/219_SRP_3babac5c_260302.051.28_20Beyonttra_20artyku_2035_20zacz_20REOPTR.pdf",
+   "rozmiar": 404887
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 32/2026 do zlecenia 219/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/219/REK/2026%2003%2002%20Rekomendacja%20Beyonttra%20Publikacja_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "0385cbdf7084a9c5155bb98bd23445da86f81d5fb47f7eb68c84a77b1dfbda7c",
-   "rozmiar": 444734,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/219/REK_0385cbdf70.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/219_REK_0385cbdf_2026_2003_2002_20Rekomendacja_20Beyonttra_20Publikacja_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/219_REK_0385cbdf_2026_2003_2002_20Rekomendacja_20Beyonttra_20Publikacja_REOPTR.pdf",
+   "rozmiar": 444734
   }
  ],
  "zglaszajacy": [

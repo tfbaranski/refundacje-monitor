@@ -13,86 +13,86 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 163/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/163/AW/Zał.2_IBRANCE%201L%20mBC%20HER2-%20APD%20v_1.0%20(wersja%20czarna)_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ef964536b96cdafeeebf67e50f3a4bf555052fd462d315c62011c4adf8b5b99b",
-   "rozmiar": 2653838,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/163/AW_ef964536b9.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/163_AW_ef964536_Za.2_IBRANCE_201L_20mBC_20HER2-_20APD_20v_1.0_20_wersja_20czarna__REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/163_AW_ef964536_Za.2_IBRANCE_201L_20mBC_20HER2-_20APD_20v_1.0_20_wersja_20czarna__REOPTR.pdf",
+   "rozmiar": 2653838
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 163/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/163/AW/Zał.3_IBRANCE%201L%20mBC%20HER2-%20AKL%20v_1.0%20(wersja%20czarna)_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c2418ab78c84236c6ee7a43f27a6763d6f46e7961311f98d97d1f7f544d52c0c",
-   "rozmiar": 5410000,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/163_AW_c2418ab7_Za.3_IBRANCE_201L_20mBC_20HER2-_20AKL_20v_1.0_20_wersja_20czarna__REOPTR.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/163_AW_c2418ab7_Za.3_IBRANCE_201L_20mBC_20HER2-_20AKL_20v_1.0_20_wersja_20czarna__REOPTR.pdf",
+   "rozmiar": 5410000
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 163/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/163/AW/Zał.4_IBRANCE%201L%20mBC%20HER2-%20AE%20v_1.0%20(wersja%20czarna)_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "89a43f3025a3a31ac27921a7fdca47465bcfbfd02007b4505d364dadf78fb36d",
-   "rozmiar": 1060334,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/163_AW_89a43f30_Za.4_IBRANCE_201L_20mBC_20HER2-_20AE_20v_1.0_20_wersja_20czarna__REOPTR.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/163_AW_89a43f30_Za.4_IBRANCE_201L_20mBC_20HER2-_20AE_20v_1.0_20_wersja_20czarna__REOPTR.pdf",
+   "rozmiar": 1060334
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 163/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/163/AW/Zał.5_IBRANCE%201L%20mBC%20HER2-%20BIA%20v_1.0%20(wersja%20czarna)_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "24558547d56eeb42265b50933914d12d9e2608d17158aa7a206f8bdb7864231e",
-   "rozmiar": 1058271,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/163_AW_24558547_Za.5_IBRANCE_201L_20mBC_20HER2-_20BIA_20v_1.0_20_wersja_20czarna__REOPTR.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/163_AW_24558547_Za.5_IBRANCE_201L_20mBC_20HER2-_20BIA_20v_1.0_20_wersja_20czarna__REOPTR.pdf",
+   "rozmiar": 1058271
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 163/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/163/AW/Zał.1_Odpowiedzi%20na%20minimalne%20Ibrance%20v_1.01%20(wersja%20czarna)_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "379ba4e26cd8fda98687bca5e58b5ffe7f3e85798e70c9c2900775cb7d977968",
-   "rozmiar": 193257,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/163_AW_379ba4e2_Za.1_Odpowiedzi_20na_20minimalne_20Ibrance_20v_1.01_20_wersja_20czarna__REOPTR.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/163_AW_379ba4e2_Za.1_Odpowiedzi_20na_20minimalne_20Ibrance_20v_1.01_20_wersja_20czarna__REOPTR.pdf",
+   "rozmiar": 193257
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 163/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/163/AWA/DCh.423.1.2.2025%20Ibrance%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "987f80f71d796e4d071e016f5a77d6d64bedff0e13e144c06d445c4f365104a7",
-   "rozmiar": 878962,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/163/AWA_987f80f71d.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/163_AWA_987f80f7_DCh.423.1.2.2025_20Ibrance_20BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/163_AWA_987f80f7_DCh.423.1.2.2025_20Ibrance_20BIP_REOPTR.pdf",
+   "rozmiar": 878962
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 163/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/163/UW/163%20uwagi%20do%20analizy%20DCh.423.1.2.2025%20Ibrance.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f8cd376d7761fd9ffca43bdc9712a3392006461011abb07fbff4ba208c47bf47",
-   "rozmiar": 44349,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/163_UW_f8cd376d_163_20uwagi_20do_20analizy_20DCh.423.1.2.2025_20Ibrance.docx"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/163_UW_f8cd376d_163_20uwagi_20do_20analizy_20DCh.423.1.2.2025_20Ibrance.docx",
+   "rozmiar": 44349
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja 191/2025 do zlecenia 163/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/163/REK/2025%2012%2012%20Rekomendacja%20191_2025%20Ibrance%20publikacja_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "5538f122d0413eac9e8e8046408dd34e851f88bced4d2ad5f5a522dcb4d62441",
-   "rozmiar": 399719,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/163/REK_5538f122d0.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/163_REK_5538f122_2025_2012_2012_20Rekomendacja_20191_2025_20Ibrance_20publikacja_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/163_REK_5538f122_2025_2012_2012_20Rekomendacja_20191_2025_20Ibrance_20publikacja_REOPTR.pdf",
+   "rozmiar": 399719
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 176/2025 do zlecenia: 163/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/163/SRP/20251208%20uchwała%20387%20stanowisko%20176%20Ibrance%20%20artykuł%2035%20zacz%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "25e97a89ec50a951927bae1653bf1368fb247d65408d537d92e404569e69dc9c",
-   "rozmiar": 343329,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/163/SRP_25e97a89ec.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/163_SRP_25e97a89_20251208_20uchwaa_20387_20stanowisko_20176_20Ibrance_20_20artyku_2035_20zacz_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/163_SRP_25e97a89_20251208_20uchwaa_20387_20stanowisko_20176_20Ibrance_20_20artyku_2035_20zacz_20REOPTR.pdf",
+   "rozmiar": 343329
   }
  ],
  "zglaszajacy": [],

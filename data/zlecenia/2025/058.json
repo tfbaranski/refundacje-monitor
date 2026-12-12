@@ -12,31 +12,31 @@
    "typ": "SRP",
    "nazwa": "SRP 96/2025 do zlecenia 58/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/058/SRP/U_225_20250723_s_96_Intuniv_import_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "0927815035c0ba43d51fa7e4b610abb1fac76aea008562c1569cc7736ae259c6",
-   "rozmiar": 325013,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/058/SRP_0927815035.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/058_SRP_09278150_U_225_20250723_s_96_Intuniv_import_zacz.pdf"
+   "rozmiar": 325013,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/058_SRP_09278150_U_225_20250723_s_96_Intuniv_import_zacz.pdf"
   },
   {
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/058/RPT/OT.4211.8.2025_Intuniv.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "d50997f4b9b96265d03bc3c9892ff8d922fb2ee6c8cb3926cee19696b1ba99db",
-   "rozmiar": 787779,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/058/RPT_d50997f4b9.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/058_RPT_d50997f4_OT.4211.8.2025_Intuniv.pdf"
+   "rozmiar": 787779,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/058_RPT_d50997f4_OT.4211.8.2025_Intuniv.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 103/2025 do zlecenia MZ nr 58/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/058/REK/2025%2007%2025%20%20BP%20RP%20nr%20103_2025%20Intuniv%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "17dcaab8c05823742d3c6ad7a2021029493154de3f1a3f9f6baa6faab947a593",
-   "rozmiar": 432332,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/058/REK_17dcaab8c0.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/058_REK_17dcaab8_2025_2007_2025_20_20BP_20RP_20nr_20103_2025_20Intuniv_20BIP.pdf"
+   "rozmiar": 432332,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/058_REK_17dcaab8_2025_2007_2025_20_20BP_20RP_20nr_20103_2025_20Intuniv_20BIP.pdf"
   }
  ],
  "zglaszajacy": [],

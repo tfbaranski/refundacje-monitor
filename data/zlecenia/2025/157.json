@@ -13,95 +13,95 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 157/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/157/AW/Kayfanda%20APD%20v_1.0%20(wersja%20czarna)_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "7bb40896525979dc6e76e5b456842bafcf965b3552c4c4f612f48017455e05ea",
-   "rozmiar": 1190970,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/157/AW_7bb4089652.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/157_AW_7bb40896_Kayfanda_20APD_20v_1.0_20_wersja_20czarna__REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/157_AW_7bb40896_Kayfanda_20APD_20v_1.0_20_wersja_20czarna__REOPTR.pdf",
+   "rozmiar": 1190970
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 157/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/157/AW/Kayfanda%20AKL%20v_1.0%20(wersja%20czarna)_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "99b1fcce049fe60212103d58c6e644530701e92619496069d8fa8fb91d796883",
-   "rozmiar": 3183811,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/157_AW_99b1fcce_Kayfanda_20AKL_20v_1.0_20_wersja_20czarna__REOPTR.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/157_AW_99b1fcce_Kayfanda_20AKL_20v_1.0_20_wersja_20czarna__REOPTR.pdf",
+   "rozmiar": 3183811
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do Analizy klinicznej do zlecenia 157/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/157/AW/Kayfanda%20-%20Uzupełnienie%20Analizy%20Klinicznej%20(wersja%20czarna)_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9e1a56c453f342953fb57b775c9b4b5d746842c51a5e73b8766ffb6c230119dc",
-   "rozmiar": 537554,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/157_AW_9e1a56c4_Kayfanda_20-_20Uzupenienie_20Analizy_20Klinicznej_20_wersja_20czarna__REOPTR.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/157_AW_9e1a56c4_Kayfanda_20-_20Uzupenienie_20Analizy_20Klinicznej_20_wersja_20czarna__REOPTR.pdf",
+   "rozmiar": 537554
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 157/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/157/AW/Kayfanda%20AE%20v_1.0%20(wersja%20czarna)_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a0fafb0d431e7aba35c8af69ff58a77b99387c0632b5d68a25a8f99cff3038bc",
-   "rozmiar": 1346224,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/157_AW_a0fafb0d_Kayfanda_20AE_20v_1.0_20_wersja_20czarna__REOPTR.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/157_AW_a0fafb0d_Kayfanda_20AE_20v_1.0_20_wersja_20czarna__REOPTR.pdf",
+   "rozmiar": 1346224
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do Analizy ekonomicznej do zlecenia 157/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/157/AW/Kayfanda%20-%20Uzupełnienie%20Analizy%20Ekonomicznej%20(wersja%20czarna)_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "89d9d5adee1fb70764dcc220586e418a396003846f2eaa427acf4adcba721833",
-   "rozmiar": 902721,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/157_AW_89d9d5ad_Kayfanda_20-_20Uzupenienie_20Analizy_20Ekonomicznej_20_wersja_20czarna__REOPTR.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/157_AW_89d9d5ad_Kayfanda_20-_20Uzupenienie_20Analizy_20Ekonomicznej_20_wersja_20czarna__REOPTR.pdf",
+   "rozmiar": 902721
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 157/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/157/AW/Kayfanda%20BIA%20v_1.0%20(wersja%20czarna)_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "de2ac56fa1a93157c804090ed882b6450c6dd6d72013a3870004724280cd1457",
-   "rozmiar": 1030610,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/157_AW_de2ac56f_Kayfanda_20BIA_20v_1.0_20_wersja_20czarna__REOPTR.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/157_AW_de2ac56f_Kayfanda_20BIA_20v_1.0_20_wersja_20czarna__REOPTR.pdf",
+   "rozmiar": 1030610
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 157/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/157/AWA/2025%2011%2019%20Analiza%20Kayfanda%20Biuletyn_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e4fef1a8aa618d97ba9956ee33f5fddbb167da62a2ea04d34a714a14a78e8515",
-   "rozmiar": 6767732,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/157/AWA_e4fef1a8aa.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/157_AWA_e4fef1a8_2025_2011_2019_20Analiza_20Kayfanda_20Biuletyn_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/157_AWA_e4fef1a8_2025_2011_2019_20Analiza_20Kayfanda_20Biuletyn_REOPTR.pdf",
+   "rozmiar": 6767732
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 157/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/157/UW/157_UW_FORM_DAS.423.1.6.2025_Kayfanda.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "87d1d5ec51c4315d78f17d38a9296aeb1ed20da9345216f90452bfb0d4d70988",
-   "rozmiar": 46939,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/157_UW_87d1d5ec_157_UW_FORM_DAS.423.1.6.2025_Kayfanda.docx"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/157_UW_87d1d5ec_157_UW_FORM_DAS.423.1.6.2025_Kayfanda.docx",
+   "rozmiar": 46939
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 173/2025 do zlecenia: 157/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/157/SRP/20251201%20uchwała%20382%20stanowisko%20173%20Kayfanda%20artykuł%2035_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f539d9cf26ac7c18c723acf1f2e2169f03f8b10815c84a5668ba35f4a378e6eb",
-   "rozmiar": 374273,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/157/SRP_f539d9cf26.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/157_SRP_f539d9cf_20251201_20uchwaa_20382_20stanowisko_20173_20Kayfanda_20artyku_2035_zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/157_SRP_f539d9cf_20251201_20uchwaa_20382_20stanowisko_20173_20Kayfanda_20artyku_2035_zacz.pdf",
+   "rozmiar": 374273
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 187/2025 do zlecenia 157/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/157/REK/2025%2012%2003%20Rekomendacja%20187_2025%20Kayfanda%20Biuletyn_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "3b749e5276a0f5a0e484fb4aa9318647f0bb590ee24e67f9fa902f1328f106e0",
-   "rozmiar": 438894,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/157/REK_3b749e5276.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/157_REK_3b749e52_2025_2012_2003_20Rekomendacja_20187_2025_20Kayfanda_20Biuletyn_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/157_REK_3b749e52_2025_2012_2003_20Rekomendacja_20187_2025_20Kayfanda_20Biuletyn_REOPTR.pdf",
+   "rozmiar": 438894
   }
  ],
  "zglaszajacy": [

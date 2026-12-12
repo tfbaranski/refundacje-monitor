@@ -13,87 +13,87 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 79/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/079/AW/79_AW_OT.423.1.37.2025_Ozurdex_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "efcb14f28e9e0c8b03659b2f1ca8dd4a300593281684f6872d4039f5bad09c14",
-   "rozmiar": 1023746,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/079/AW_efcb14f28e.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/079_AW_efcb14f2_79_AW_OT.423.1.37.2025_Ozurdex_APD.pdf"
+   "rozmiar": 1023746,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/079_AW_efcb14f2_79_AW_OT.423.1.37.2025_Ozurdex_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 79/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/079/AW/79_AW_OT.423.1.37.2025_Ozurdex_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "47311c534a013331820fcbbcc385f393f598eeb4b1fa68c4e1e8526693e56ec6",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 3520708,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/079_AW_47311c53_79_AW_OT.423.1.37.2025_Ozurdex_AKL.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/079_AW_47311c53_79_AW_OT.423.1.37.2025_Ozurdex_AKL.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 79/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/079/AW/79_AW_OT.423.1.37.2025_Ozurdex_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "8c775718a73f9da167004fe0acf36c15ef26164d63514888430f641123f45f66",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 756030,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/079_AW_8c775718_79_AW_OT.423.1.37.2025_Ozurdex_AE.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/079_AW_8c775718_79_AW_OT.423.1.37.2025_Ozurdex_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 79/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/079/AW/79_AW_OT.423.1.37.2025_Ozurdex_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "854a0629e9748e64d380a0a149ca123fa3cb7e840d2fef7a0c0b73d36ae18070",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 727993,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/079_AW_854a0629_79_AW_OT.423.1.37.2025_Ozurdex_BIA.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/079_AW_854a0629_79_AW_OT.423.1.37.2025_Ozurdex_BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 79/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/079/AW/79_AW_OT.423.1.37.2025_Ozurdex_APD_Uzupelnienia.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "83c3c468e4cef1373bf3210f3a59c31e76bba3a6a41db0fea3e9f1264970c715",
-   "rozmiar": 297575,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/079/AW_83c3c468e4.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/079_AW_83c3c468_79_AW_OT.423.1.37.2025_Ozurdex_APD_Uzupelnienia.pdf"
+   "rozmiar": 297575,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/079_AW_83c3c468_79_AW_OT.423.1.37.2025_Ozurdex_APD_Uzupelnienia.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 79/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/079/AWA/79_AWA_OT.423.1.37.2025_Ozurdex_08.08.2025_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "89dbb0a6cf9eb57925a27afe89eff7ed9c18b4f52cecb31645f3d17cd6f29c7b",
-   "rozmiar": 1917381,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/079/AWA_89dbb0a6cf.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/079_AWA_89dbb0a6_79_AWA_OT.423.1.37.2025_Ozurdex_08.08.2025_BIP_REOPTR.pdf"
+   "rozmiar": 1917381,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/079_AWA_89dbb0a6_79_AWA_OT.423.1.37.2025_Ozurdex_08.08.2025_BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 79/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/079/UW/79_UW_FORM_OT.423.1.37.2025_Ozurdex.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9cd192cc72dd6943eac136f06e693c872d0f70765d052611798b36ea52ad2956",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 34901,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/079_UW_9cd192cc_79_UW_FORM_OT.423.1.37.2025_Ozurdex.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/079_UW_9cd192cc_79_UW_FORM_OT.423.1.37.2025_Ozurdex.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 110/2025 do zlecenia 79/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/079/SRP/U_257_20250818_s_110_Ozurdex_w_ref_zacz_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "13d967e8dbb8ce8144dcf606c937bfb579c09a210f19aacae7fb543ff7240421",
-   "rozmiar": 426673,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/079/SRP_13d967e8db.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/079_SRP_13d967e8_U_257_20250818_s_110_Ozurdex_w_ref_zacz_REOPTR.pdf"
+   "rozmiar": 426673,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/079_SRP_13d967e8_U_257_20250818_s_110_Ozurdex_w_ref_zacz_REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 17/2025 do zlecenia MZ 79/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/079/REK/2025%2008%2022%20BP%20Rekomendacja%20nr%20117%202025%20Ozurdex%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b196d4ac3aa02906739cae01e2875512eaaeb4e465cee8921cc5effa6d0be312",
-   "rozmiar": 385694,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/079/REK_b196d4ac3a.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/079_REK_b196d4ac_2025_2008_2022_20BP_20Rekomendacja_20nr_20117_202025_20Ozurdex_20BIP_20REOPTR.pdf"
+   "rozmiar": 385694,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/079_REK_b196d4ac_2025_2008_2022_20BP_20Rekomendacja_20nr_20117_202025_20Ozurdex_20BIP_20REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

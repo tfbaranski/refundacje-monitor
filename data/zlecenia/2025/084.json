@@ -13,86 +13,86 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 84/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/084/AW/84_AW_Tepkinly_OT.423.1.38.2025_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ac77fb062bfba58389ed2550b03d1946677afc524b9c864869ef93de68fb2170",
-   "rozmiar": 1083125,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/084/AW_ac77fb062b.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/084_AW_ac77fb06_84_AW_Tepkinly_OT.423.1.38.2025_APD.pdf"
+   "rozmiar": 1083125,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/084_AW_ac77fb06_84_AW_Tepkinly_OT.423.1.38.2025_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 84/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/084/AW/84_AW_Tepkinly_OT.423.1.38.2025_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "0d10b0e36f5d7002f9471fcbfef6fd6f1b04d2e2bb1417f43f62138564da65cc",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 4868173,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/084_AW_0d10b0e3_84_AW_Tepkinly_OT.423.1.38.2025_AKL.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/084_AW_0d10b0e3_84_AW_Tepkinly_OT.423.1.38.2025_AKL.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 84/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/084/AW/84_AW_Tepkinly_OT.423.1.38.2025_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "336d8a7b8743b3b03820789fd27eab0363e0a1a13f88acc0b621b1469c126600",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 1302121,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/084_AW_336d8a7b_84_AW_Tepkinly_OT.423.1.38.2025_AE.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/084_AW_336d8a7b_84_AW_Tepkinly_OT.423.1.38.2025_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 84/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/084/AW/84_AW_Tepkinly_OT.423.1.38.2025_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "381266ab48880308afbc1ffc46b1d1a094a9160efa3046cb6ea3315447126a24",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 700770,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/084_AW_381266ab_84_AW_Tepkinly_OT.423.1.38.2025_BIA.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/084_AW_381266ab_84_AW_Tepkinly_OT.423.1.38.2025_BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Aneks do zlecenia 84/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/084/AW/84_AW_Tepkinly_OT.423.1.38.2025_aneks.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "4abadbc0ab02ff7857762cc2846fb0f9248a19ec251aa919c78519910117adb2",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 1215360,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/084_AW_4abadbc0_84_AW_Tepkinly_OT.423.1.38.2025_aneks.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/084_AW_4abadbc0_84_AW_Tepkinly_OT.423.1.38.2025_aneks.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 84/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/084/AWA/84_AWA_OT.423.1.38.2025_Tepkinly%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "451661d67b86ca4e9f2fc5e8d310e684d0dfd5b7211b5bb5d1c044355566118c",
-   "rozmiar": 814731,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/084/AWA_451661d67b.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/084_AWA_451661d6_84_AWA_OT.423.1.38.2025_Tepkinly_20BIP_REOPTR.pdf"
+   "rozmiar": 814731,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/084_AWA_451661d6_84_AWA_OT.423.1.38.2025_Tepkinly_20BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 84/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/084/UW/84_UW_OT.423.1.38.2025_Tepkinly.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "5138ee8055a71cc18f75ac64b282bda1905745c9c53db41527528724277a6abe",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 40972,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/084_UW_5138ee80_84_UW_OT.423.1.38.2025_Tepkinly.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/084_UW_5138ee80_84_UW_OT.423.1.38.2025_Tepkinly.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 112/2025 do zlecenia: 84/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/084/SRP/U_270_20250825_s_112_Tepkinly_w%20ref_zacz_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a6a461a5f5b5e86ee49638586357931b4e71e8494a9e24c2fa187bd71f0034e1",
-   "rozmiar": 350027,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/084/SRP_a6a461a5f5.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/084_SRP_a6a461a5_U_270_20250825_s_112_Tepkinly_w_20ref_zacz_REOPTR.pdf"
+   "rozmiar": 350027,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/084_SRP_a6a461a5_U_270_20250825_s_112_Tepkinly_w_20ref_zacz_REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja 119/2025 do zlecenia 84/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/084/REK/2025%2008%2029%20Rekomendacja%20119%202025%20Tepkinly%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e00bb69724db98cc01f7095b98b77a1a2b7aa925376ff06beaf774f41bd57869",
-   "rozmiar": 373907,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/084/REK_e00bb69724.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/084_REK_e00bb697_2025_2008_2029_20Rekomendacja_20119_202025_20Tepkinly_20BIP_REOPTR.pdf"
+   "rozmiar": 373907,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/084_REK_e00bb697_2025_2008_2029_20Rekomendacja_20119_202025_20Tepkinly_20BIP_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

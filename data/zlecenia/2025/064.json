@@ -17,11 +17,11 @@
    "typ": "ORP",
    "nazwa": "ORP 77/2025 do zlecenia 64/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/064/ORP/U_133_20250512_o_77_zmiany%20w%20PL%20B.113._inna.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "6e27defc89c7d2b9195b865dec5b64f196c6e7e69944f551e644bbc15114b3e2",
-   "rozmiar": 299737,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/064/ORP_6e27defc89.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/064_ORP_6e27defc_U_133_20250512_o_77_zmiany_20w_20PL_20B.113._inna.pdf"
+   "rozmiar": 299737,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/064_ORP_6e27defc_U_133_20250512_o_77_zmiany_20w_20PL_20B.113._inna.pdf"
   }
  ],
  "zglaszajacy": [],

@@ -13,76 +13,76 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 109/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/109/AW/109_PolprilPlus_DPL.423.3.2.2025_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a91df5b342464cdc15a94f2ca5bb601e6b1334780966ba6573dcd98e5c954138",
-   "rozmiar": 25011030,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/109_AW_a91df5b3_109_PolprilPlus_DPL.423.3.2.2025_APD.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/109_AW_a91df5b3_109_PolprilPlus_DPL.423.3.2.2025_APD.pdf",
+   "rozmiar": 25011030
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 109/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/109/AW/109_PolprilPlus_DPL.423.3.2.2025_AK.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "bdb6c9b192a1f06c8ba3570a04804810415afb247b5e7baf7f07c2bb039b3d23",
-   "rozmiar": 15256437,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/109_AW_bdb6c9b1_109_PolprilPlus_DPL.423.3.2.2025_AK.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/109_AW_bdb6c9b1_109_PolprilPlus_DPL.423.3.2.2025_AK.pdf",
+   "rozmiar": 15256437
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 109/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/109/AW/109_PolprilPlus_DPL.423.3.2.2025_CMA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "567f12d305e5642836af337761efd5e1a9df1ba36cca64cb434a881ae9e826af",
-   "rozmiar": 15298891,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/109_AW_567f12d3_109_PolprilPlus_DPL.423.3.2.2025_CMA.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/109_AW_567f12d3_109_PolprilPlus_DPL.423.3.2.2025_CMA.pdf",
+   "rozmiar": 15298891
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 109/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/109/AW/109_PolprilPlus_DPL.423.3.2.2025_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "0f32f21310544701f681c771204a1b420d931fad6c668b80091796f43d2b0a8a",
-   "rozmiar": 10269176,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/109_AW_0f32f213_109_PolprilPlus_DPL.423.3.2.2025_BIA.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/109_AW_0f32f213_109_PolprilPlus_DPL.423.3.2.2025_BIA.pdf",
+   "rozmiar": 10269176
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 109/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/109/AWA/DPL.423.3.2.2025%20Polpril%20Plus%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "03f3df18be0d758d32aef0306e9c353500e8c27d3050a400cb84cb1a779fcfeb",
-   "rozmiar": 680293,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/109/AWA_03f3df18be.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/109_AWA_03f3df18_DPL.423.3.2.2025_20Polpril_20Plus_20BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/109_AWA_03f3df18_DPL.423.3.2.2025_20Polpril_20Plus_20BIP_REOPTR.pdf",
+   "rozmiar": 680293
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 109/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/109/UW/109_UW_FORM_DPL.423.3.2.2025_Polpril_Plus.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f43987746a5db654eb881f9b8028a92bf4f2b22e19082552e6bd986146a8031e",
-   "rozmiar": 44081,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/109_UW_f4398774_109_UW_FORM_DPL.423.3.2.2025_Polpril_Plus.docx"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/109_UW_f4398774_109_UW_FORM_DPL.423.3.2.2025_Polpril_Plus.docx",
+   "rozmiar": 44081
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 133/2025 do zlecenia: 109/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/109/SRP/20251006%20uchwała%20316%20stanowisko%20133%20Polpril%20Plus%20artykuł%2035%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a1a58a2f15fd60dc8fd84fd4866733164af6fc05a1f7db63dcfc97463182f0c1",
-   "rozmiar": 299095,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/109/SRP_a1a58a2f15.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/109_SRP_a1a58a2f_20251006_20uchwaa_20316_20stanowisko_20133_20Polpril_20Plus_20artyku_2035_20zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/109_SRP_a1a58a2f_20251006_20uchwaa_20316_20stanowisko_20133_20Polpril_20Plus_20artyku_2035_20zacz.pdf",
+   "rozmiar": 299095
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 145/2025 do zlecenia MZ nr 109/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/109/REK/2025%2010%2006%20Rekomendacja%20145_2025%20Polpril%20Plus%20publikacja%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "167d503aa34229bd5baafe7e93f1ecb94e61eef91d8d19f32d25e0b374662ba7",
-   "rozmiar": 354504,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/109/REK_167d503aa3.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/109_REK_167d503a_2025_2010_2006_20Rekomendacja_20145_2025_20Polpril_20Plus_20publikacja_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/109_REK_167d503a_2025_2010_2006_20Rekomendacja_20145_2025_20Polpril_20Plus_20publikacja_20REOPTR.pdf",
+   "rozmiar": 354504
   }
  ],
  "zglaszajacy": [],

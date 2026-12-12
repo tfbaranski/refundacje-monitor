@@ -5,14 +5,81 @@
   "wskazanie": "wynikające ze złożonego wniosku",
   "podstawa": "art. 35 ust. 1 ust. ref.",
   "znak": "PLR.4500.2186.2026; 20.10.2026",
-  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji"
+  "dotyczy": "Przygotowania analizy weryfikacyjnej Agencji, stanowiska Rady Przejrzystości, rekomendacji Prezesa Agencji",
+  "termin_uwag": "18.12.2026r."
  },
- "dokumenty": [],
+ "dokumenty": [
+  {
+   "typ": "AW",
+   "nazwa": "Analiza problemu decyzyjnego do zlecenia 204/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/204/AW/204_AW_Delanxara%20APD%20(wersja%20czarna).pdf",
+   "pierwsze_wykrycie": "2026-12-12T06:16:43+00:00",
+   "sha": "ffb3448c7e46b6ef63f4878c7f24e5762402c752b4e657b1d1deb7efe4210dec",
+   "rozmiar": 3803523,
+   "tekst": "teksty/aotmit/2026/204/AW_ffb3448c7e.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026-2/204_AW_ffb3448c_204_AW_Delanxara_20APD_20_wersja_20czarna_.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza kliniczna do zlecenia 204/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/204/AW/204_Delanxara%20AKL%20(wersja%20czarna).pdf",
+   "pierwsze_wykrycie": "2026-12-12T06:16:43+00:00",
+   "sha": "81470582eed14540555707c4e7f4a499fba6d66b3b8c9e4d8ddc7744ecf14951",
+   "rozmiar": 5503762,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026-2/204_AW_81470582_204_Delanxara_20AKL_20_wersja_20czarna_.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza ekonomiczna do zlecenia 204/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/204/AW/204_AW_Delanxara%20AE%20(wersja%20czarna).pdf",
+   "pierwsze_wykrycie": "2026-12-12T06:16:43+00:00",
+   "sha": "3ebb108f521bd9e6283d04ed8abc5f8357afec173408fa7f9045f2adebc27a2b",
+   "rozmiar": 6424416,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026-2/204_AW_3ebb108f_204_AW_Delanxara_20AE_20_wersja_20czarna_.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 204/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/204/AW/204_AW_Delanxara%20BIA%20(wersja%20czarna).pdf",
+   "pierwsze_wykrycie": "2026-12-12T06:16:43+00:00",
+   "sha": "1cbc8c5678a8d40d9ca87a77b062b1ba3fb279fe32f6475da8fff8f80a6fe3b9",
+   "rozmiar": 1033207,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026-2/204_AW_1cbc8c56_204_AW_Delanxara_20BIA_20_wersja_20czarna_.pdf"
+  },
+  {
+   "typ": "AW",
+   "nazwa": "Ankes do zlecenia 204/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/204/AW/204_AW_Delanxara%20ANEKS%20(wersja%20czarna).pdf",
+   "pierwsze_wykrycie": "2026-12-12T06:16:43+00:00",
+   "sha": "efccb5394195e23ab44ca2a6b5ee25c3a090d2a9722955ce8fe4fd35558e4cfb",
+   "rozmiar": 1466786,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026-2/204_AW_efccb539_204_AW_Delanxara_20ANEKS_20_wersja_20czarna_.pdf"
+  },
+  {
+   "typ": "AWA",
+   "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 204/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/204/AWA/204_AWA%20Delanxara%20BIP.pdf",
+   "pierwsze_wykrycie": "2026-12-12T06:16:43+00:00",
+   "sha": "b7db71230f887f2ddc9924aebcf4cacc9e4e3ad672dca17a36f1649664d2b73e",
+   "rozmiar": 11195856,
+   "tekst": "teksty/aotmit/2026/204/AWA_b7db71230f.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026-2/204_AWA_b7db7123_204_AWA_20Delanxara_20BIP.pdf"
+  },
+  {
+   "typ": "UW",
+   "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 204/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/204/UW/204_UW_FORM_%20Delanxara.docx",
+   "pierwsze_wykrycie": "2026-12-12T06:16:43+00:00",
+   "sha": "f2ca3c112d0837a708bc7470b7ca30bfb1226485a99959b162c1559482315e82",
+   "rozmiar": 44895,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026-2/204_UW_f2ca3c11_204_UW_FORM__20Delanxara.docx"
+  }
+ ],
  "zglaszajacy": [],
  "awa_tytul": null,
  "awa_nr": null,
  "utworzono": "2026-10-30 14:46:29",
- "poprawiono": "2026-10-30 14:46:29",
+ "poprawiono": "2026-12-11 13:43:13",
  "data_wplyniecia": "2026-10-20",
  "nr": "204/2026",
  "lp": 204,

@@ -13,85 +13,85 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 227/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/227/AW/227_AW_OTOW.423.4.3.2025_Poltixa_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c9b61cecf44c1dce84f23a9d97f09adf4a9df05704ab6ea82606c776ca906b81",
-   "rozmiar": 13427982,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/227_AW_c9b61cec_227_AW_OTOW.423.4.3.2025_Poltixa_APD.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/227_AW_c9b61cec_227_AW_OTOW.423.4.3.2025_Poltixa_APD.pdf",
+   "rozmiar": 13427982
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 227/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/227/AW/227_AW_OTOW.423.4.3.2025_Poltixa_AK.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ff03f0e3e8ec4ac61884bd7450e6cc1f398963f40d3d07566dadba5f0dd54d60",
-   "rozmiar": 36655987,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/227_AW_ff03f0e3_227_AW_OTOW.423.4.3.2025_Poltixa_AK.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/227_AW_ff03f0e3_227_AW_OTOW.423.4.3.2025_Poltixa_AK.pdf",
+   "rozmiar": 36655987
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 227/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/227/AW/227_AW_OTOW.423.4.3.2025_Poltixa_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "25310ec20b339835bebf9081a1af980dc66a8ee99d17efe563b92ef55a62e52a",
-   "rozmiar": 6247688,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/227_AW_25310ec2_227_AW_OTOW.423.4.3.2025_Poltixa_AE.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/227_AW_25310ec2_227_AW_OTOW.423.4.3.2025_Poltixa_AE.pdf",
+   "rozmiar": 6247688
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 227/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/227/AW/227_AW_OTOW.423.4.3.2025_Poltixa_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a108e90a02f4f763424d370224e91ff24815279f612f03a60da9cd6927f26ecb",
-   "rozmiar": 6571918,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/227_AW_a108e90a_227_AW_OTOW.423.4.3.2025_Poltixa_BIA.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/227_AW_a108e90a_227_AW_OTOW.423.4.3.2025_Poltixa_BIA.pdf",
+   "rozmiar": 6571918
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 227/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/227/AW/227_AW_OTOW.423.4.3.2025_Poltixa_UZUP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c697fcd591d2a249908d0613e34e402fc3a98c942d29c2b256a02e7a2b834704",
-   "rozmiar": 1900793,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/227_AW_c697fcd5_227_AW_OTOW.423.4.3.2025_Poltixa_UZUP.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/227_AW_c697fcd5_227_AW_OTOW.423.4.3.2025_Poltixa_UZUP.pdf",
+   "rozmiar": 1900793
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 227/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/227/AWA/227_OTOW.423.4.3.2025_Poltixa_AWA_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "120682519e99d3537299f76c8f80a73b54b07faf4b92ac7891b67536c2fc8afb",
-   "rozmiar": 1178460,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/227/AWA_120682519e.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/227_AWA_12068251_227_OTOW.423.4.3.2025_Poltixa_AWA_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/227_AWA_12068251_227_OTOW.423.4.3.2025_Poltixa_AWA_BIP_REOPTR.pdf",
+   "rozmiar": 1178460
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 227/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/227/UW/227%20uwagi%20do%20analizy%20OTOW.423.4.3.2025%20Poltixa.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "34dd7c000c8c9b0de93ac1e1a646d7bd601701b2cbe5ecfaad558cd8a11f5d39",
-   "rozmiar": 44239,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/227_UW_34dd7c00_227_20uwagi_20do_20analizy_20OTOW.423.4.3.2025_20Poltixa.docx"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/227_UW_34dd7c00_227_20uwagi_20do_20analizy_20OTOW.423.4.3.2025_20Poltixa.docx",
+   "rozmiar": 44239
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 26/2026 do zlecenia: 227/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/227/SRP/260223.046.26%20Poltixa%20artykuł%2035%20zacz%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e7bf1a93bd602169a19be7045e48e8e3a5870847a6964328fb674cae1d16d851",
-   "rozmiar": 411828,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/227/SRP_e7bf1a93bd.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/227_SRP_e7bf1a93_260223.046.26_20Poltixa_20artyku_2035_20zacz_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/227_SRP_e7bf1a93_260223.046.26_20Poltixa_20artyku_2035_20zacz_20REOPTR.pdf",
+   "rozmiar": 411828
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 29/2026 do zlecenia 227/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/227/REK/2026%2002%2023%20Rekomendacja%20wniosek%20refundacyjny%20Poltixa%20Publikacja_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "6514ea06cc7185712952f1de593e7cede4c8afd5c9a0faf1d379e2c4c3b56f99",
-   "rozmiar": 443545,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/227/REK_6514ea06cc.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/227_REK_6514ea06_2026_2002_2023_20Rekomendacja_20wniosek_20refundacyjny_20Poltixa_20Publikacja_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/227_REK_6514ea06_2026_2002_2023_20Rekomendacja_20wniosek_20refundacyjny_20Poltixa_20Publikacja_REOPTR.pdf",
+   "rozmiar": 443545
   }
  ],
  "zglaszajacy": [

@@ -13,85 +13,85 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 15/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/015/AW/15_AW_OT.423.0.5.2025_Bellix_APD_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "eb502380bfb097fc90559cd518e81e36c738626457ff65f15d6539c582b9cb70",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 10633831,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/015_AW_eb502380_15_AW_OT.423.0.5.2025_Bellix_APD_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/015_AW_eb502380_15_AW_OT.423.0.5.2025_Bellix_APD_REOPTR.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 15/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/015/AW/15_AW_OT.423.0.5.2025_Bellix_AKL_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ec34ee25e6b18d2ea3016c207add2a9b3c117c1f00366f6a83ab8654e8236e14",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 30912160,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/015_AW_ec34ee25_15_AW_OT.423.0.5.2025_Bellix_AKL_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/015_AW_ec34ee25_15_AW_OT.423.0.5.2025_Bellix_AKL_REOPTR.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 15/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/015/AW/15_AW_OT.423.0.5.2025_Bellix_AE_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9826bed13e591faacebb2ab8d546353bbe1efae63540e98701233e2aee24374b",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 4941736,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/015_AW_9826bed1_15_AW_OT.423.0.5.2025_Bellix_AE_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/015_AW_9826bed1_15_AW_OT.423.0.5.2025_Bellix_AE_REOPTR.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 15/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/015/AW/15_AW_OT.423.0.5.2025_Bellix_BIA_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "fcbd1736763ad2f2f493d978434f457a60f9d47f19b1328fd3d672a19a4f73d8",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 3896796,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/015_AW_fcbd1736_15_AW_OT.423.0.5.2025_Bellix_BIA_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/015_AW_fcbd1736_15_AW_OT.423.0.5.2025_Bellix_BIA_REOPTR.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 15/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/015/AW/15_AW_OT.423.0.5.2025_Bellix%20odp%20wym%20min_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a4582776151166ca8a9d4b1d4d3ea5989eac4475d8ef98964f6aba4a2d0836d3",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 407958,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/015_AW_a4582776_15_AW_OT.423.0.5.2025_Bellix_20odp_20wym_20min_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/015_AW_a4582776_15_AW_OT.423.0.5.2025_Bellix_20odp_20wym_20min_REOPTR.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 15/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/015/AWA/15_AWA_OT%20AWA%20Bellix%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a0ebaa49d2ea607f7017d3c68471b3e44aae9a6af6ab24dcda4158b03c967b64",
-   "rozmiar": 13019736,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/015/AWA_a0ebaa49d2.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/015_AWA_a0ebaa49_15_AWA_OT_20AWA_20Bellix_20BIP_REOPTR.pdf"
+   "rozmiar": 13019736,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/015_AWA_a0ebaa49_15_AWA_OT_20AWA_20Bellix_20BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 15/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/015/UW/15_UW_OT.423.0.5.2025_Bellix.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b459bee3ff80e9b85c18c01d663b64bdf40353ba9b9fac2725f96639e3e4dbc1",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 49849,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/015_UW_b459bee3_15_UW_OT.423.0.5.2025_Bellix.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/015_UW_b459bee3_15_UW_OT.423.0.5.2025_Bellix.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 48/2025 do zlecenia 15/20255",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/015/SRP/U_118_20250428_s_48_Bellix_w_ref_zacz_BIP_REOPTR%201.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "560594e00d02ff798ccf09512ead5b2eb63a4eee60cde2c9e2ad5f13ad3317c6",
-   "rozmiar": 373217,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/015/SRP_560594e00d.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/015_SRP_560594e0_U_118_20250428_s_48_Bellix_w_ref_zacz_BIP_REOPTR_201.pdf"
+   "rozmiar": 373217,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/015_SRP_560594e0_U_118_20250428_s_48_Bellix_w_ref_zacz_BIP_REOPTR_201.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja 52/2025 do zlecenia 15/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/015/REK/2025%2004%2030%20BP%20RP%20nr%2052%202025%20Bellix_publikacja_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "16ab8cdbb058a2c6978cb4e2d7c36ab5b05fcd27c120244783b8c08dda83855e",
-   "rozmiar": 292025,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/015/REK_16ab8cdbb0.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/015_REK_16ab8cdb_2025_2004_2030_20BP_20RP_20nr_2052_202025_20Bellix_publikacja_REOPTR.pdf"
+   "rozmiar": 292025,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/015_REK_16ab8cdb_2025_2004_2030_20BP_20RP_20nr_2052_202025_20Bellix_publikacja_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [],

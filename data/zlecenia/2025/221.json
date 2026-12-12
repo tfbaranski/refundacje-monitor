@@ -43,40 +43,40 @@
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 221/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/221/AWA/221_OTAD.423.2.9.2025_AWA_Alyftrek_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9658fbafa9f8faa64dcf4e9ad883e1843c7735ef67b54d4cbbfd778e33ff2462",
-   "rozmiar": 1353440,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/221/AWA_9658fbafa9.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/221_AWA_9658fbaf_221_OTAD.423.2.9.2025_AWA_Alyftrek_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/221_AWA_9658fbaf_221_OTAD.423.2.9.2025_AWA_Alyftrek_BIP_REOPTR.pdf",
+   "rozmiar": 1353440
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 221/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/221/UW/221_UW_Alyftrek_OTAD.423.2.9.2025.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "47d7eb06ca0f1fa05a70ceec0d5449e8eceff6c4290252eb9b08bf8875b7bfe4",
-   "rozmiar": 46257,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/221_UW_47d7eb06_221_UW_Alyftrek_OTAD.423.2.9.2025.docx"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/221_UW_47d7eb06_221_UW_Alyftrek_OTAD.423.2.9.2025.docx",
+   "rozmiar": 46257
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 20/2026 do zlecenia 221/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/221/SRP/260209.036.20%20Alyftrek%20artykuł%2035%20zacz%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "700314236096f312c0d69898c2f00204b289dad31516c13d753d2448b75a1d81",
-   "rozmiar": 465170,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/221/SRP_7003142360.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/221_SRP_70031423_260209.036.20_20Alyftrek_20artyku_2035_20zacz_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/221_SRP_70031423_260209.036.20_20Alyftrek_20artyku_2035_20zacz_20REOPTR.pdf",
+   "rozmiar": 465170
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 24/2026 do zlecenia 221/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/221/REK/2026%2002%2017%20Rekomendacja%2024_2026%20Alyftrek%20Publikacja_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "d6e6e71d342fe4eab78edf50e4f6479cc44452b25973c9063430ccab1273ae93",
-   "rozmiar": 433324,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/221/REK_d6e6e71d34.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/221_REK_d6e6e71d_2026_2002_2017_20Rekomendacja_2024_2026_20Alyftrek_20Publikacja_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/221_REK_d6e6e71d_2026_2002_2017_20Rekomendacja_2024_2026_20Alyftrek_20Publikacja_REOPTR.pdf",
+   "rozmiar": 433324
   }
  ],
  "zglaszajacy": [

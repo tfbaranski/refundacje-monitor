@@ -11,31 +11,31 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/155/RPT/DMiOSZ.420.1.2025%20Raport%20psychiatria%20sadowa%20zaczerwieniona_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9d28f2ada3a642083fae59fc8f6783895056532f135f2ee5726001eaed3d13fa",
-   "rozmiar": 2930465,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/155/RPT_9d28f2ada3.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/155_RPT_9d28f2ad_DMiOSZ.420.1.2025_20Raport_20psychiatria_20sadowa_20zaczerwieniona_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/155_RPT_9d28f2ad_DMiOSZ.420.1.2025_20Raport_20psychiatria_20sadowa_20zaczerwieniona_REOPTR.pdf",
+   "rozmiar": 2930465
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 17/2026 do zlecenia 155/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/155/SRP/260203.032.17%20Psychiatria%20sądowa%20artykuł%2031c_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "05a323261dfbcd67178fce076fa5a0a4e12ce0be78e7409b9ca12d333015bce5",
-   "rozmiar": 293725,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/155/SRP_05a323261d.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/155_SRP_05a32326_260203.032.17_20Psychiatria_20sadowa_20artyku_2031c_zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/155_SRP_05a32326_260203.032.17_20Psychiatria_20sadowa_20artyku_2031c_zacz.pdf",
+   "rozmiar": 293725
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/155/REK/Rekomendacja%2021%202026%20Świadczenie%20ambulatoryjnej%20psychiatrii%20sądowej%20w%20ramach%20środka%20zabezpieczającego.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a3c72cd6550a9d5dee022e72eef43ad66c1d6074b6c17617e63c2b9d60c41e3c",
-   "rozmiar": 176453,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/155/REK_a3c72cd655.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/155_REK_a3c72cd6_Rekomendacja_2021_202026_20Swiadczenie_20ambulatoryjnej_20psychiatrii_20sadowej_20w_20ramach_20srodka_20zabezpieczajacego.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/155_REK_a3c72cd6_Rekomendacja_2021_202026_20Swiadczenie_20ambulatoryjnej_20psychiatrii_20sadowej_20w_20ramach_20srodka_20zabezpieczajacego.pdf",
+   "rozmiar": 176453
   }
  ],
  "zglaszajacy": [],

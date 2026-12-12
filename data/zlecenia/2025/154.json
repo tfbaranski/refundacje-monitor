@@ -11,31 +11,31 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/154/RPT/DOZKiWJ.4212.1.2025%20RAPORT%20do%20zabezpieczenia_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "028d87074732842949140a762d644e1133139f74655861199eff91b6918e380e",
-   "rozmiar": 1523943,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/154/RPT_028d870747.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/154_RPT_028d8707_DOZKiWJ.4212.1.2025_20RAPORT_20do_20zabezpieczenia_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/154_RPT_028d8707_DOZKiWJ.4212.1.2025_20RAPORT_20do_20zabezpieczenia_REOPTR.pdf",
+   "rozmiar": 1523943
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 126/2025 do zlecenia: 154/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/154/SRP/20250930%20uchwała%20307%20stanowisko%20126%20opieka%20paliatywna%20artykuł%2031h_zacz_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "36d09197890348b5e7add592749d41767320150b04ba4758867e96188a80f3ea",
-   "rozmiar": 316095,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/154/SRP_36d0919789.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/154_SRP_36d09197_20250930_20uchwaa_20307_20stanowisko_20126_20opieka_20paliatywna_20artyku_2031h_zacz_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/154_SRP_36d09197_20250930_20uchwaa_20307_20stanowisko_20126_20opieka_20paliatywna_20artyku_2031h_zacz_REOPTR.pdf",
+   "rozmiar": 316095
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 130/2025 do zlecenia 154/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/154/REK/Rekomendacja%20nr%20130_2025%20Opieka%20paliatywna%20i%20hospicyjna%20-%20zmiana%20technologii%20medycznej.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ffec8eabb595a9bf602b29c9a00f5d829888ac3dd88ad4f9b20072d82a213b25",
-   "rozmiar": 226590,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/154/REK_ffec8eabb5.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/154_REK_ffec8eab_Rekomendacja_20nr_20130_2025_20Opieka_20paliatywna_20i_20hospicyjna_20-_20zmiana_20technologii_20medycznej.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/154_REK_ffec8eab_Rekomendacja_20nr_20130_2025_20Opieka_20paliatywna_20i_20hospicyjna_20-_20zmiana_20technologii_20medycznej.pdf",
+   "rozmiar": 226590
   }
  ],
  "zglaszajacy": [],

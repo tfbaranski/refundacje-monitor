@@ -11,11 +11,11 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/131/RPT/OT.422.1.8.2025_RTX_off_B.150_BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "92d7d4dafb399eff5710547a332d5f8c8d8a252330b9c02f5b78c461483ded91",
-   "rozmiar": 1720180,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/131/RPT_92d7d4dafb.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/131_RPT_92d7d4da_OT.422.1.8.2025_RTX_off_B.150_BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/131_RPT_92d7d4da_OT.422.1.8.2025_RTX_off_B.150_BIP.pdf",
+   "rozmiar": 1720180
   }
  ],
  "zglaszajacy": [],

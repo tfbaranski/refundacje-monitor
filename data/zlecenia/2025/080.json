@@ -13,85 +13,85 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 80/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/080/AW/80_AW_OT.423.0.13.2025_Oralair_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b87805a409a0a145e654cf4fe888cb0a77f3c17f911a48ecc9d6ca7ae7af481d",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 9274143,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/080_AW_b87805a4_80_AW_OT.423.0.13.2025_Oralair_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/080_AW_b87805a4_80_AW_OT.423.0.13.2025_Oralair_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 80/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/080/AW/80_AW_OT.423.0.13.2025_Oralair_AKL_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c822de1995deaf6451c36038360759e08638165176cb987e2ceff8f6a748be97",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 2173653,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/080_AW_c822de19_80_AW_OT.423.0.13.2025_Oralair_AKL_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/080_AW_c822de19_80_AW_OT.423.0.13.2025_Oralair_AKL_REOPTR.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 80/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/080/AW/80_AW_OT.423.0.13.2025_Oralair_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "97105b8b95a385a9fdf4f098850179f31cc2bd6f9db34ec7506f3605fbabff1a",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 9009805,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/080_AW_97105b8b_80_AW_OT.423.0.13.2025_Oralair_AE.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/080_AW_97105b8b_80_AW_OT.423.0.13.2025_Oralair_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 80/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/080/AW/80_AW_OT.423.0.13.2025_Oralair_BIA_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f3aad185ce9af5285a74b3dc1f20afe36a48f7da2c25afed0260a3bf4bbc7bd0",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 4769201,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/080_AW_f3aad185_80_AW_OT.423.0.13.2025_Oralair_BIA_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/080_AW_f3aad185_80_AW_OT.423.0.13.2025_Oralair_BIA_REOPTR.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 80/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/080/AW/80_AW_OT.423.0.13.2025_Oralair_ODP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "1a5a63d4a247514c25c7119a9b367af5c7c30e81c5326cdc996ab37b7a067e7a",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 6090388,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/080_AW_1a5a63d4_80_AW_OT.423.0.13.2025_Oralair_ODP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/080_AW_1a5a63d4_80_AW_OT.423.0.13.2025_Oralair_ODP_REOPTR.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 80/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/080/AWA/080_AWA_OT.423.0.13.2025_Oralair_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "eb4c21f83e9fc93a75e30882ffaeffa5bfb1bb539fe3ef91c11838c2673b0a67",
-   "rozmiar": 2064266,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/080/AWA_eb4c21f83e.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/080_AWA_eb4c21f8_080_AWA_OT.423.0.13.2025_Oralair_REOPTR.pdf"
+   "rozmiar": 2064266,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/080_AWA_eb4c21f8_080_AWA_OT.423.0.13.2025_Oralair_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 80/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/080/UW/080_UW_FORM_OT.423.0.13.2025_Oralair.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "bd90723e1625c34e56398a1ebe6bb3005e4ed096c23d7775aad7fdccba37a63f",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 37062,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/080_UW_bd90723e_080_UW_FORM_OT.423.0.13.2025_Oralair.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/080_UW_bd90723e_080_UW_FORM_OT.423.0.13.2025_Oralair.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 104/2025 do zlecenia 80/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/080/SRP/U_236_20250804_s_104_Oralair%20100%20IR%20&%20300%20IR_w%20ref_zacz_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "02580b11d98c1b391788381c4c69dca8190554828e52c5710cdf8c8faa2c9c6c",
-   "rozmiar": 461410,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/080/SRP_02580b11d9.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/080_SRP_02580b11_U_236_20250804_s_104_Oralair_20100_20IR_20_20300_20IR_w_20ref_zacz_BIP_REOPTR.pdf"
+   "rozmiar": 461410,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/080_SRP_02580b11_U_236_20250804_s_104_Oralair_20100_20IR_20_20300_20IR_w_20ref_zacz_BIP_REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 111/2025 do zlecenia 80/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/080/REK/2025%2008%2006%20BP%20RP%20111_2025%20Oralair%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "2dcac4144a15d53d3a809e36018658a9e1f41026200300790f329ff3838ddd96",
-   "rozmiar": 422605,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/080/REK_2dcac4144a.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/080_REK_2dcac414_2025_2008_2006_20BP_20RP_20111_2025_20Oralair_20BIP_20REOPTR.pdf"
+   "rozmiar": 422605,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/080_REK_2dcac414_2025_2008_2006_20BP_20RP_20111_2025_20Oralair_20BIP_20REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

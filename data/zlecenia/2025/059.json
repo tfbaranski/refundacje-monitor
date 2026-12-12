@@ -12,31 +12,31 @@
    "typ": "SRP",
    "nazwa": "SRP 82/2025 do zlecenia 59/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/059/SRP/U_196_20250707_s_82_Arginine%202000%20AA_import_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "2a4ccd003741c101482c7c6bdcbe4f610be60d1f26d9ec5099382fed9086f5eb",
-   "rozmiar": 268608,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/059/SRP_2a4ccd0037.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/059_SRP_2a4ccd00_U_196_20250707_s_82_Arginine_202000_20AA_import_zacz.pdf"
+   "rozmiar": 268608,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/059_SRP_2a4ccd00_U_196_20250707_s_82_Arginine_202000_20AA_import_zacz.pdf"
   },
   {
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/059/RPT/59_OT.4211.9.2025_Arginina_BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "2c34a0b27da0bb09e4e8fcb5a8809431ca9cd078f5ea4d3c746663deba22eb95",
-   "rozmiar": 2309574,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/059/RPT_2c34a0b27d.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/059_RPT_2c34a0b2_59_OT.4211.9.2025_Arginina_BIP.pdf"
+   "rozmiar": 2309574,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/059_RPT_2c34a0b2_59_OT.4211.9.2025_Arginina_BIP.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 89/2025 do zlecenia MZ nr 59/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/059/REK/2025%2007%2010%20BP%20RP%20nr%2089_2025%20Arginine_2000%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e324dacbcfeb524bf1f92bd4b5b30b4b74305f73341fc46902c4d22edeab6126",
-   "rozmiar": 407345,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/059/REK_e324dacbcf.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/059_REK_e324dacb_2025_2007_2010_20BP_20RP_20nr_2089_2025_20Arginine_2000_20BIP.pdf"
+   "rozmiar": 407345,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/059_REK_e324dacb_2025_2007_2010_20BP_20RP_20nr_2089_2025_20Arginine_2000_20BIP.pdf"
   }
  ],
  "zglaszajacy": [],

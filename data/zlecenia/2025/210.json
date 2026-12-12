@@ -11,11 +11,11 @@
    "typ": "ORP",
    "nazwa": "ORP 20/2026 do zlecenia: 210/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/210/ORP/260216.044.20%20blinatumomab%20artykuł%2040_zacz%20BIP%20REOPTR%201.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c89d1eb6bba0e1be6bf807347d2cb8b002290d7d32f66d8884d6d7ae8bd98d95",
-   "rozmiar": 422196,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/210/ORP_c89d1eb6bb.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/210_ORP_c89d1eb6_260216.044.20_20blinatumomab_20artyku_2040_zacz_20BIP_20REOPTR_201.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/210_ORP_c89d1eb6_260216.044.20_20blinatumomab_20artyku_2040_zacz_20BIP_20REOPTR_201.pdf",
+   "rozmiar": 422196
   }
  ],
  "zglaszajacy": [],

@@ -13,86 +13,86 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 233/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/233/AW/APD_Veyvondi_VWD_v2.0_zaczerniona.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "2aac7972adc5eb360a1d21d493be8401eb958412b2335c1d98e4ac358b906628",
-   "rozmiar": 10579745,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/233/AW_2aac7972ad.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/233_AW_2aac7972_APD_Veyvondi_VWD_v2.0_zaczerniona.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/233_AW_2aac7972_APD_Veyvondi_VWD_v2.0_zaczerniona.pdf",
+   "rozmiar": 10579745
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 233/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/233/AW/AKL_Veyvondi%20_VWD_v1.0_zaczerniona.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "5c3c090b9de3b99af8cd3eebdc5747d9a55ad59ceea37beec508398451746157",
-   "rozmiar": 8587973,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/233_AW_5c3c090b_AKL_Veyvondi_20_VWD_v1.0_zaczerniona.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/233_AW_5c3c090b_AKL_Veyvondi_20_VWD_v1.0_zaczerniona.pdf",
+   "rozmiar": 8587973
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 233/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/233/AW/AE_Veyvondi_VWD_po_uzupełnieniach_zaczerniona.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "3a007bda14cbeb3313c8586a48a025a43f6a871e5f0fe11d3778c03e1e5f91ea",
-   "rozmiar": 10352512,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/233_AW_3a007bda_AE_Veyvondi_VWD_po_uzupenieniach_zaczerniona.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/233_AW_3a007bda_AE_Veyvondi_VWD_po_uzupenieniach_zaczerniona.pdf",
+   "rozmiar": 10352512
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 233/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/233/AW/BIA_Veyvondi_VWD_po_uzupełnieniach_zaczerniona.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "db447aea1b6fb86d0b6dc08a416df4259b41411be3e965aed79fe33102ddf4c5",
-   "rozmiar": 8239140,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/233_AW_db447aea_BIA_Veyvondi_VWD_po_uzupenieniach_zaczerniona.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/233_AW_db447aea_BIA_Veyvondi_VWD_po_uzupenieniach_zaczerniona.pdf",
+   "rozmiar": 8239140
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 233/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/233/AW/Wymagania_min_odpowiedź_zaczerniona.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f45e6528110933be7634a2a5847d51ce3399274be6b68a2c15bf8b93e447bff7",
-   "rozmiar": 7379711,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/233_AW_f45e6528_Wymagania_min_odpowiedz_zaczerniona.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/233_AW_f45e6528_Wymagania_min_odpowiedz_zaczerniona.pdf",
+   "rozmiar": 7379711
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 233/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/233/AWA/2026%2004%2029%20Analiza%20Veyvondi%20Narodowy%20Program%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b0bca7ec21307d619bec0ef2d07bced04655cf55a6c2d91942bb97042687991e",
-   "rozmiar": 1181202,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/233/AWA_b0bca7ec21.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/233_AWA_b0bca7ec_2026_2004_2029_20Analiza_20Veyvondi_20Narodowy_20Program_20BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/233_AWA_b0bca7ec_2026_2004_2029_20Analiza_20Veyvondi_20Narodowy_20Program_20BIP_REOPTR.pdf",
+   "rozmiar": 1181202
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 233/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/233/UW/233_UW_FORM_OTAP.47.1.2026_Veyvondi.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "7254a4459cf72eabd87e0158feda409ec34a6f2cabce4bdb27a979d40fd03ef4",
-   "rozmiar": 47805,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/233_UW_7254a445_233_UW_FORM_OTAP.47.1.2026_Veyvondi.docx"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/233_UW_7254a445_233_UW_FORM_OTAP.47.1.2026_Veyvondi.docx",
+   "rozmiar": 47805
   },
   {
    "typ": "ORP",
    "nazwa": "ORP 79/2026 do zlecenia: 233/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/233/ORP/260511.140.79%20Veyvondi%20hemofilia%20artykuł%2031s_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "4098f1a362b7ecdeab6e3a1a471e177c39cb479bbe18c033c7e280a2630fd787",
-   "rozmiar": 392534,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/233/ORP_4098f1a362.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/233_ORP_4098f1a3_260511.140.79_20Veyvondi_20hemofilia_20artyku_2031s_zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/233_ORP_4098f1a3_260511.140.79_20Veyvondi_20hemofilia_20artyku_2031s_zacz.pdf",
+   "rozmiar": 392534
   },
   {
    "typ": "OPZ",
    "nazwa": "Opinia 34/2026 do zlecenia: 233/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/233/OPZ/2026%2005%2018%20Narodowy%20Program%20Opinia%20Veyvondi%20Publikacja_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9336bf1c27fe76e6e89e615910a67046cd7c98124ec07fdd4314d9986cc32b42",
-   "rozmiar": 261988,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/233/OPZ_9336bf1c27.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/233_OPZ_9336bf1c_2026_2005_2018_20Narodowy_20Program_20Opinia_20Veyvondi_20Publikacja_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/233_OPZ_9336bf1c_2026_2005_2018_20Narodowy_20Program_20Opinia_20Veyvondi_20Publikacja_REOPTR.pdf",
+   "rozmiar": 261988
   }
  ],
  "zglaszajacy": [

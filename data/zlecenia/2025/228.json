@@ -12,31 +12,31 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/228/RPT/228%20OTOW.4211.1.2025%20Anamix%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f68742ccebe93e381f961f1a6997942faf5bf8380a3413d1ea4dd64bd248c34d",
-   "rozmiar": 537968,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/228/RPT_f68742cceb.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/228_RPT_f68742cc_228_20OTOW.4211.1.2025_20Anamix_20BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/228_RPT_f68742cc_228_20OTOW.4211.1.2025_20Anamix_20BIP.pdf",
+   "rozmiar": 537968
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 33/2026 do zlecenia: 228/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/228/SRP/260316.065.33%20MSUD%20artykuł%2039%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "10d7f2a052476f92b18a9b9cf8669e9d1c58fa2eb39639c9df00ef27e353cb07",
-   "rozmiar": 289806,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/228/SRP_10d7f2a052.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/228_SRP_10d7f2a0_260316.065.33_20MSUD_20artyku_2039_20zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/228_SRP_10d7f2a0_260316.065.33_20MSUD_20artyku_2039_20zacz.pdf",
+   "rozmiar": 289806
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 37/2026 do zlecenia MZ 228/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/228/REK/2026%2003%2020%20BP%20Rekomendacja%20nr%2037_2026%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "563dedc0a6041abf85085adce894c4f65533809b9833caef1334c5ce4a6a00db",
-   "rozmiar": 311771,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/228/REK_563dedc0a6.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/228_REK_563dedc0_2026_2003_2020_20BP_20Rekomendacja_20nr_2037_2026_20BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/228_REK_563dedc0_2026_2003_2020_20BP_20Rekomendacja_20nr_2037_2026_20BIP.pdf",
+   "rozmiar": 311771
   }
  ],
  "zglaszajacy": [],

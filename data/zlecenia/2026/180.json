@@ -73,6 +73,16 @@
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/180_UW_1f83a428_180_20formularz_20uwag_20DOWM.4131.12.2026_20Saphnelo.docx",
    "rozmiar": 44693
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 194/2026 do zlecenia 180/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/180/REK/Rekomendacja%20194_2026%20Saphnelo%20Publikacja%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-12T06:16:43+00:00",
+   "sha": "a05ce3d82d72dbea4367dc1f5805230bd9927cd60be680a8fff07a3410f75012",
+   "rozmiar": 680721,
+   "tekst": "teksty/aotmit/2026/180/REK_a05ce3d82d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026-2/180_REK_a05ce3d8_Rekomendacja_20194_2026_20Saphnelo_20Publikacja_20BIP_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [
@@ -85,7 +95,7 @@
  "awa_tytul": "Wniosek o objęcie refundacją leku Saphnelo (anifrolumabum) w ramach programu lekowego: B.150. „Leczenie chorych z toczniem rumieniowatym układowym (TRU, SLE) (ICD-10: M32)”",
  "awa_nr": "BIP – 180/2026, analiza nr DOWM.4131.12.2026",
  "utworzono": "2026-09-16 16:43:38",
- "poprawiono": "2026-12-07 16:01:09",
+ "poprawiono": "2026-12-11 10:52:50",
  "data_wplyniecia": "2026-09-15",
  "nr": "180/2026",
  "lp": 180,

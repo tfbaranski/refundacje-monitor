@@ -13,96 +13,96 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 191/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/191/AW/APD_Opdivo_HCC_czarne_bezp.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "d265b8f307ac6d2ea7d026b6cfd7b0ea720e878cfd36d61643da08b8342aeffa",
-   "rozmiar": 17651391,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/191_AW_d265b8f3_APD_Opdivo_HCC_czarne_bezp.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/191_AW_d265b8f3_APD_Opdivo_HCC_czarne_bezp.pdf",
+   "rozmiar": 17651391
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 191/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/191/AW/SR_Opdivo_HCC_czarne_bezp.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c2e89ea10d1159271410053ad96a11ad2a973ac2c66e9ebe695603803f55e2b4",
-   "rozmiar": 24869199,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/191_AW_c2e89ea1_SR_Opdivo_HCC_czarne_bezp.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/191_AW_c2e89ea1_SR_Opdivo_HCC_czarne_bezp.pdf",
+   "rozmiar": 24869199
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 191/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/191/AW/CEA_Opdivo_HCC_czarne_bezp.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "15a9afb1b401d0007885c88f113f6eb264da118354d0be4edde2f4287c99812b",
-   "rozmiar": 16097875,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/191_AW_15a9afb1_CEA_Opdivo_HCC_czarne_bezp.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/191_AW_15a9afb1_CEA_Opdivo_HCC_czarne_bezp.pdf",
+   "rozmiar": 16097875
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 191/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/191/AW/BIA_Opdivo_HCC_czarne_bezp.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "43e14d2f0798b279f6a4f3b64a00d027dce4cdf4c92436179e65a9f565feff72",
-   "rozmiar": 17889535,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/191_AW_43e14d2f_BIA_Opdivo_HCC_czarne_bezp.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/191_AW_43e14d2f_BIA_Opdivo_HCC_czarne_bezp.pdf",
+   "rozmiar": 17889535
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 191/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/191/AWA/2025%2010%2029%20Analiza%20Opdivo%20Yervoy%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e1572c205dff244bbb6db0f4e32295a33484fab0fa1c711a1007fb0b27f9231b",
-   "rozmiar": 4681489,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/191/AWA_e1572c205d.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/191_AWA_e1572c20_2025_2010_2029_20Analiza_20Opdivo_20Yervoy_20BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/191_AWA_e1572c20_2025_2010_2029_20Analiza_20Opdivo_20Yervoy_20BIP_REOPTR.pdf",
+   "rozmiar": 4681489
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 191/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/191/UW/191_UW_FORM_DAS.423.1.8.2025_Opdivo_Yervoy.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "96052652ece084a23f49490c85a79878b2f2d3bb5c47ee531b9ca19830652ff0",
-   "rozmiar": 50277,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/191_UW_96052652_191_UW_FORM_DAS.423.1.8.2025_Opdivo_Yervoy.docx"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/191_UW_96052652_191_UW_FORM_DAS.423.1.8.2025_Opdivo_Yervoy.docx",
+   "rozmiar": 50277
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 166/2025 do zlecenia: 191/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/191/SRP/20251112%20uchwała%20365%20stanowisko%20166%20Opdivo%20artykuł%2035%20zacz%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "5565cedae8c22c49de6b01a0fb52ddded48a04e5be2f0ad17bdcc20a987bca3d",
-   "rozmiar": 361773,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/191/SRP_5565cedae8.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/191_SRP_5565ceda_20251112_20uchwaa_20365_20stanowisko_20166_20Opdivo_20artyku_2035_20zacz_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/191_SRP_5565ceda_20251112_20uchwaa_20365_20stanowisko_20166_20Opdivo_20artyku_2035_20zacz_20REOPTR.pdf",
+   "rozmiar": 361773
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 167/2025 do zlecenia: 191/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/191/SRP/20251112%20uchwała%20366%20stanowisko%20167%20Yervoy%20artykuł%2035%20zacz%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "2cec31b900309adc615b34b8793110e4332255738cd92098e31922fa0711c866",
-   "rozmiar": 397614,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/191/SRP_2cec31b900.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/191_SRP_2cec31b9_20251112_20uchwaa_20366_20stanowisko_20167_20Yervoy_20artyku_2035_20zacz_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/191_SRP_2cec31b9_20251112_20uchwaa_20366_20stanowisko_20167_20Yervoy_20artyku_2035_20zacz_20REOPTR.pdf",
+   "rozmiar": 397614
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 175/2025 do zlecenia MZ nr 191/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/191/REK/Rekomendacja%20nr%20175_2025%20do%20zlecenia%20MZ%20nr%20191_2025_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "516b97658f0a216bdf1b4a9a85d229a34df942dfb426a33b4ded766fbdf3b6e8",
-   "rozmiar": 422567,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/191/REK_516b97658f.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/191_REK_516b9765_Rekomendacja_20nr_20175_2025_20do_20zlecenia_20MZ_20nr_20191_2025_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/191_REK_516b9765_Rekomendacja_20nr_20175_2025_20do_20zlecenia_20MZ_20nr_20191_2025_REOPTR.pdf",
+   "rozmiar": 422567
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 176/2025 do zlecenia MZ nr 191/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/191/REK/Rekomendacja%20nr%20176_2025%20do%20zlecenia%20MZ%20nr%20191_2025_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c549f2f72dc36280a58e80290232e06e8368b12207bd6d816bd5e71b0c897eaa",
-   "rozmiar": 424996,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/191/REK_c549f2f72d.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/191_REK_c549f2f7_Rekomendacja_20nr_20176_2025_20do_20zlecenia_20MZ_20nr_20191_2025_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/191_REK_c549f2f7_Rekomendacja_20nr_20176_2025_20do_20zlecenia_20MZ_20nr_20191_2025_REOPTR.pdf",
+   "rozmiar": 424996
   }
  ],
  "zglaszajacy": [

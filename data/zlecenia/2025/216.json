@@ -11,31 +11,31 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/216/RPT/DMiOSZ.420.2.2025%20Osocze%20fibryna%20Raport%20zakreslenia_REOPTR%20(1).pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "22664930d67c7caf873ad8c03b8303f3f37eb752aaaa8d03448407bc724b4862",
-   "rozmiar": 3203818,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/216/RPT_22664930d6.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/216_RPT_22664930_DMiOSZ.420.2.2025_20Osocze_20fibryna_20Raport_20zakreslenia_REOPTR_20_1_.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/216_RPT_22664930_DMiOSZ.420.2.2025_20Osocze_20fibryna_20Raport_20zakreslenia_REOPTR_20_1_.pdf",
+   "rozmiar": 3203818
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 169/2025 do zlecenia 216/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/216/SRP/20251124%20uchwała%20376%20stanowisko%20169%20osocze%20fibryna%20artykuł%2031c_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "70f7a7208c93b49793c9955858e4ab53342a1f1a265b18775e5f778110e4bc38",
-   "rozmiar": 321995,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/216/SRP_70f7a7208c.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/216_SRP_70f7a720_20251124_20uchwaa_20376_20stanowisko_20169_20osocze_20fibryna_20artyku_2031c_zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/216_SRP_70f7a720_20251124_20uchwaa_20376_20stanowisko_20169_20osocze_20fibryna_20artyku_2031c_zacz.pdf",
+   "rozmiar": 321995
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja Prezesa nr 183/2025 do zlecenia 216/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/216/REK/Rekomendacja%20183%202025%20aktualizacja%20rekomendacji%2050_2022.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ef06daf0cc62127b6b92862d4cabcf1d95870b809b3e1f79cde7959cfd978dd9",
-   "rozmiar": 217342,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/216/REK_ef06daf0cc.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/216_REK_ef06daf0_Rekomendacja_20183_202025_20aktualizacja_20rekomendacji_2050_2022.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/216_REK_ef06daf0_Rekomendacja_20183_202025_20aktualizacja_20rekomendacji_2050_2022.pdf",
+   "rozmiar": 217342
   }
  ],
  "zglaszajacy": [],

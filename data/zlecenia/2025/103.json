@@ -13,106 +13,106 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 103/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/103/AW/103_AW_DAS.423.1.1.2025_Imfinzi_Imjudo_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a52baefe3569eeb0e0987d05be40da511eefaed0eb12ada39f97553f0b6111ff",
-   "rozmiar": 2418657,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/103/AW_a52baefe35.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/103_AW_a52baefe_103_AW_DAS.423.1.1.2025_Imfinzi_Imjudo_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/103_AW_a52baefe_103_AW_DAS.423.1.1.2025_Imfinzi_Imjudo_APD.pdf",
+   "rozmiar": 2418657
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 103/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/103/AW/103_AW_DAS.423.1.1.2025_Imfinzi_Imjudo_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "3b56b843fbee126ceb2f09f91cd5b9ff8ce6353d66ae81c5de9ca4ad4fa5ea2e",
-   "rozmiar": 3837435,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/103_AW_3b56b843_103_AW_DAS.423.1.1.2025_Imfinzi_Imjudo_AKL.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/103_AW_3b56b843_103_AW_DAS.423.1.1.2025_Imfinzi_Imjudo_AKL.pdf",
+   "rozmiar": 3837435
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 103/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/103/AW/103_AW_DAS.423.1.1.2025_Imfinzi_Imjudo_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "27dcf826f43cf12675cad2ce8375f5080f79a55abe67bd56c3fb0baaa0125136",
-   "rozmiar": 2114764,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/103_AW_27dcf826_103_AW_DAS.423.1.1.2025_Imfinzi_Imjudo_AE.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/103_AW_27dcf826_103_AW_DAS.423.1.1.2025_Imfinzi_Imjudo_AE.pdf",
+   "rozmiar": 2114764
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 103/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/103/AW/103_AW_DAS.423.1.1.2025_Imfinzi_Imjudo_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "bfa7bf5345ef5bd4cc935ddd8a889fb72ad7b4d0f7c050f152c2e87c78e4aab5",
-   "rozmiar": 1130882,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/103_AW_bfa7bf53_103_AW_DAS.423.1.1.2025_Imfinzi_Imjudo_BIA.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/103_AW_bfa7bf53_103_AW_DAS.423.1.1.2025_Imfinzi_Imjudo_BIA.pdf",
+   "rozmiar": 1130882
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 103/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/103/AW/103_AW_DAS.423.1.1.2025_Imfinzi_Imjudo_ODP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "01302e18e34482783589308e7d203b4708d4d53881877bda4bbeebd346b5e9c0",
-   "rozmiar": 1461264,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/103_AW_01302e18_103_AW_DAS.423.1.1.2025_Imfinzi_Imjudo_ODP.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/103_AW_01302e18_103_AW_DAS.423.1.1.2025_Imfinzi_Imjudo_ODP.pdf",
+   "rozmiar": 1461264
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 103/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/103/AWA/103_AWA_DAS.423.1.1.2025_Infimzi_Imjudo_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "694a3eaf46956930b50096a48609b355f208a9c9285f077d482c27135ab6b0c4",
-   "rozmiar": 1465258,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/103/AWA_694a3eaf46.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/103_AWA_694a3eaf_103_AWA_DAS.423.1.1.2025_Infimzi_Imjudo_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/103_AWA_694a3eaf_103_AWA_DAS.423.1.1.2025_Infimzi_Imjudo_REOPTR.pdf",
+   "rozmiar": 1465258
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 103/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/103/UW/103_UW_FORM_OT.423.1.1.2025_Imfinzi_Imjudo.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "38d00db38cb633767103c638d86f98f87633d585d77959c09c7db7eb87c54808",
-   "rozmiar": 40281,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/103_UW_38d00db3_103_UW_FORM_OT.423.1.1.2025_Imfinzi_Imjudo.docx"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/103_UW_38d00db3_103_UW_FORM_OT.423.1.1.2025_Imfinzi_Imjudo.docx",
+   "rozmiar": 40281
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 119/2025 do zlecenia: 103/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/103/SRP/U_284_20250915_s_119_Imfinzi_w%20ref_zacz_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "85f926262f5121047ff3133d7ef1cce34226e87cf1f64c1066fbf169ee54880e",
-   "rozmiar": 415810,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/103/SRP_85f926262f.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/103_SRP_85f92626_U_284_20250915_s_119_Imfinzi_w_20ref_zacz_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/103_SRP_85f92626_U_284_20250915_s_119_Imfinzi_w_20ref_zacz_BIP_REOPTR.pdf",
+   "rozmiar": 415810
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 120/2025 do zlecenia: 103/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/103/SRP/U_285_20250915_s_120_Imjudo_w%20ref_zacz_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "63f9c1c9fbbca80ae15683fd580e72c2e72749aa7714bf2735150358f456f952",
-   "rozmiar": 415769,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/103/SRP_63f9c1c9fb.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/103_SRP_63f9c1c9_U_285_20250915_s_120_Imjudo_w_20ref_zacz_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/103_SRP_63f9c1c9_U_285_20250915_s_120_Imjudo_w_20ref_zacz_BIP_REOPTR.pdf",
+   "rozmiar": 415769
   },
   {
    "typ": "REK",
    "nazwa": "1. Rekomendacja nr 126/2025 do zlecenia MZ nr 103/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/103/REK/2025%2009%2017%20Rekomendacja%20126_2025%20Imfinzi%20publikacja%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e2b94de7ec85938f7716ef97ffb8afba0ad064fcaeb0665b4e61d1401ba7ca8d",
-   "rozmiar": 357869,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/103/REK_e2b94de7ec.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/103_REK_e2b94de7_2025_2009_2017_20Rekomendacja_20126_2025_20Imfinzi_20publikacja_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/103_REK_e2b94de7_2025_2009_2017_20Rekomendacja_20126_2025_20Imfinzi_20publikacja_20REOPTR.pdf",
+   "rozmiar": 357869
   },
   {
    "typ": "REK",
    "nazwa": "2. Rekomendacja nr 127/2025 do zlecenia MZ nr 103/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/103/REK/2025%2009%2017%20Rekomendacja%20127_2025%20Imjudo%20publikacja%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ec81cf746a2a494e9ae080164072e927261903a5836883fcb67f238fef2e1f37",
-   "rozmiar": 355028,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/103/REK_ec81cf746a.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/103_REK_ec81cf74_2025_2009_2017_20Rekomendacja_20127_2025_20Imjudo_20publikacja_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/103_REK_ec81cf74_2025_2009_2017_20Rekomendacja_20127_2025_20Imjudo_20publikacja_20REOPTR.pdf",
+   "rozmiar": 355028
   }
  ],
  "zglaszajacy": [

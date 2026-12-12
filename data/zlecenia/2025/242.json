@@ -12,11 +12,11 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/242/RPT/OT.422.1.5.2025%20Valsartanum_Indapamidum%20Raport_zakreślenia_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "af6fde769531efbf34ba67dfb6c3719d829f9729aee78c44037ffb6e44942e49",
-   "rozmiar": 1053952,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/242/RPT_af6fde7695.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/242_RPT_af6fde76_OT.422.1.5.2025_20Valsartanum_Indapamidum_20Raport_zakreslenia_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/242_RPT_af6fde76_OT.422.1.5.2025_20Valsartanum_Indapamidum_20Raport_zakreslenia_REOPTR.pdf",
+   "rozmiar": 1053952
   }
  ],
  "zglaszajacy": [],

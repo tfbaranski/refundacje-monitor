@@ -11,21 +11,21 @@
    "typ": "RPT",
    "nazwa": "RPT",
    "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/067/RPT/OT.422.0.21.2025_Toujeo_raport%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e1f20092a5457df7c2021dbe57030b7ffa5919069b0d79b03a356d678d3d186b",
-   "rozmiar": 4450734,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/067/RPT_e1f20092a5.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/067_RPT_e1f20092_OT.422.0.21.2025_Toujeo_raport_20BIP_REOPTR.pdf"
+   "rozmiar": 4450734,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/067_RPT_e1f20092_OT.422.0.21.2025_Toujeo_raport_20BIP_REOPTR.pdf"
   },
   {
    "typ": "ORP",
    "nazwa": "ORP 74/2025 do zlecenia 67/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/067/ORP/U_126_20250505_o_74_Toujeo_inna_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "dbb3555a9e7a942882516aa41f367a3596ed3ac169c399bd5c8a996ecd1ac783",
-   "rozmiar": 283671,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/067/ORP_dbb3555a9e.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/067_ORP_dbb3555a_U_126_20250505_o_74_Toujeo_inna_zacz.pdf"
+   "rozmiar": 283671,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/067_ORP_dbb3555a_U_126_20250505_o_74_Toujeo_inna_zacz.pdf"
   }
  ],
  "zglaszajacy": [],

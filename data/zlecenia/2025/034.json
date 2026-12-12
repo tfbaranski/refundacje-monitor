@@ -13,94 +13,94 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 34/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/034/AW/Epipen_APD_2025_02_22_czarne_bezpieczne.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9b146ec526b358c126e6941ef25bd035bdcc3ccb5a886ba6ed32197dc87fcbd9",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 10051868,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/034_AW_9b146ec5_Epipen_APD_2025_02_22_czarne_bezpieczne.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/034_AW_9b146ec5_Epipen_APD_2025_02_22_czarne_bezpieczne.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 34/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/034/AW/Epipen_AKL_2025_02_24_v1_czarne_bezpieczne.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "02b0c0a24b0b9965769b736f6d547edcec6bdc8c21bb9819e1608892c8e8b7b2",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 25641255,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/034_AW_02b0c0a2_Epipen_AKL_2025_02_24_v1_czarne_bezpieczne.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/034_AW_02b0c0a2_Epipen_AKL_2025_02_24_v1_czarne_bezpieczne.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 34/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/034/AW/EpiPen_CCA_2025_02_24_czarne_bezpieczne.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "2d4227641d7ec59d55fdf0fb46d63753cae3ac5b4fbd9c3db670db71478208e3",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 4591137,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/034_AW_2d422764_EpiPen_CCA_2025_02_24_czarne_bezpieczne.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/034_AW_2d422764_EpiPen_CCA_2025_02_24_czarne_bezpieczne.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza minimializacji kosztów do zlecenia 34/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/034/AW/EpiPen_CMA_2025_02_24_czarne_bezpieczne.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f2a965629c95816ade316ec8ba2c3e31252bd6509937f9b15cb9316cd133b0e7",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 4469305,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/034_AW_f2a96562_EpiPen_CMA_2025_02_24_czarne_bezpieczne.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/034_AW_f2a96562_EpiPen_CMA_2025_02_24_czarne_bezpieczne.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 34/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/034/AW/EpiPen_BIA_2025_02_24_czarne_bezpieczne.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "57f5f5b9143071be30a481bcc98b0464770ba14a16c05b5e7874f73140d94f58",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 4293586,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/034_AW_57f5f5b9_EpiPen_BIA_2025_02_24_czarne_bezpieczne.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/034_AW_57f5f5b9_EpiPen_BIA_2025_02_24_czarne_bezpieczne.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 34/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/034/AW/EpiPen_odpowiedzi_minimalne_2025_04_18_czarne_bezpieczne.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "36c562cf522ebd9e7b697b622edd48310b26aa46a2fd97a7f78d21da66bea609",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 2075351,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/034_AW_36c562cf_EpiPen_odpowiedzi_minimalne_2025_04_18_czarne_bezpieczne.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/034_AW_36c562cf_EpiPen_odpowiedzi_minimalne_2025_04_18_czarne_bezpieczne.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 34/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/034/AWA/2025%2004%2029%20OT%20AWA%20EpiPen%20BIP%201_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "36896862d6a543e4f7bf6fc8f050000f01b87d4fdf51e308b5b36f61de0a053d",
-   "rozmiar": 8582983,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/034/AWA_36896862d6.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/034_AWA_36896862_2025_2004_2029_20OT_20AWA_20EpiPen_20BIP_201_REOPTR.pdf"
+   "rozmiar": 8582983,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/034_AWA_36896862_2025_2004_2029_20OT_20AWA_20EpiPen_20BIP_201_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 34/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/034/UW/34_UW_FORM_EpiPen.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "64dc940f46703b6c8be65734e947f33be5b040b6f1a6bcdf167444078ee0cdad",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 62674,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/034_UW_64dc940f_34_UW_FORM_EpiPen.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/034_UW_64dc940f_34_UW_FORM_EpiPen.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 60/2025 do zlecenia 34/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/034/SRP/U_139_20250513_s_60_EpiPen_w%20ref_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "7891bbe05573e977a0000dca30215456c42c692509430eada76686f060ec72dd",
-   "rozmiar": 261611,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/034/SRP_7891bbe055.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/034_SRP_7891bbe0_U_139_20250513_s_60_EpiPen_w_20ref_zacz.pdf"
+   "rozmiar": 261611,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/034_SRP_7891bbe0_U_139_20250513_s_60_EpiPen_w_20ref_zacz.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 64/2025 do zlecenia MZ nr 34/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/034/REK/2025%2005%2015%20BP%20Rekomendacja%20nr%2064%202025%20EpiPen%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "3d63193c9091a6e63c35fe81a6fb2ee834aaf2562018580c58745ec71d442081",
-   "rozmiar": 311918,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/034/REK_3d63193c90.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/034_REK_3d63193c_2025_2005_2015_20BP_20Rekomendacja_20nr_2064_202025_20EpiPen_20BIP_REOPTR.pdf"
+   "rozmiar": 311918,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/034_REK_3d63193c_2025_2005_2015_20BP_20Rekomendacja_20nr_2064_202025_20EpiPen_20BIP_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [],

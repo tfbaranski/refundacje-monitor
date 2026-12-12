@@ -12,10 +12,10 @@
    "typ": "inne",
    "nazwa": "Opracowanie dotyczące ujednolicenia zapisów programu lekowego B.101 „Leczenie pacjentów z zaburzeniami lipidowymi (ICD-10: E78.01, I21, I22, I25)”",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/113/Opracowanie%20dotyczące%20ujednolicenia%20zapisów%20programu%20lekowego%20B.101%20„Leczenie%20pacjentów%20z%20zaburzeniami%20lipidowymi%20(ICD-10%20E78.01,%20I21,%20I22,%20I25)”.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "428669b231a9cb52ab603c93c88ac409c0be217b23b5811602a1115ee8a3cef1",
-   "rozmiar": 1047665,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/9b2_Opracowanie_20dotyczace_20ujednolicenia_20zapisow_20programu_20lekowego_20B.101_20Leczenie_20pacjentow_20z_20zaburzeniami_20lipidowymi_20_ICD-10_20E78.01_20I21_20I22_20I25_.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/9b2_Opracowanie_20dotyczace_20ujednolicenia_20zapisow_20programu_20lekowego_20B.101_20Leczenie_20pacjentow_20z_20zaburzeniami_20lipidowymi_20_ICD-10_20E78.01_20I21_20I22_20I25_.pdf",
+   "rozmiar": 1047665
   }
  ],
  "zglaszajacy": [],

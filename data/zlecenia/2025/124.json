@@ -13,86 +13,86 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 124/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/124/AW/124_Lazcluze_Rybrevant_OT.423.1.44.2025_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "55ef6e11abf479613eccc4e1bb97e076bbf86200b0cc5f6550a560441ef8679e",
-   "rozmiar": 8230533,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/124/AW_55ef6e11ab.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/124_AW_55ef6e11_124_Lazcluze_Rybrevant_OT.423.1.44.2025_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/124_AW_55ef6e11_124_Lazcluze_Rybrevant_OT.423.1.44.2025_APD.pdf",
+   "rozmiar": 8230533
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 124/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/124/AW/124_Lazcluze_Rybrevant_OT.423.1.44.2025_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "39f6fcbb984f54e25359c82ff21560ee8f3afaca7041d8d6034d1ace1b75c117",
-   "rozmiar": 13436608,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/124_AW_39f6fcbb_124_Lazcluze_Rybrevant_OT.423.1.44.2025_AKL.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/124_AW_39f6fcbb_124_Lazcluze_Rybrevant_OT.423.1.44.2025_AKL.pdf",
+   "rozmiar": 13436608
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 124/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/124/AW/124_Lazcluze_Rybrevant_OT.423.1.44.2025_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b6128ae12f435154d652301d466c4754d459e7b6a4da9dc4af4ec90c85d0d252",
-   "rozmiar": 10208948,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/124_AW_b6128ae1_124_Lazcluze_Rybrevant_OT.423.1.44.2025_AE.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/124_AW_b6128ae1_124_Lazcluze_Rybrevant_OT.423.1.44.2025_AE.pdf",
+   "rozmiar": 10208948
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 124/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/124/AW/124_Lazcluze_Rybrevant_OT.423.1.44.2025_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "fb517e3889f28893f654892196174c5ada04361e14ee2e3f305ce5a197d1f6fc",
-   "rozmiar": 7050664,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/124_AW_fb517e38_124_Lazcluze_Rybrevant_OT.423.1.44.2025_BIA.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/124_AW_fb517e38_124_Lazcluze_Rybrevant_OT.423.1.44.2025_BIA.pdf",
+   "rozmiar": 7050664
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 124/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/124/AW/124_Lazcluze_Rybrevant_OT.423.1.44.2025_uzupełnienia.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b62f6eacd3a2e706facc1d8258d39702d3d532345844f67e66608e3469f3719f",
-   "rozmiar": 514074,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/124_AW_b62f6eac_124_Lazcluze_Rybrevant_OT.423.1.44.2025_uzupenienia.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/124_AW_b62f6eac_124_Lazcluze_Rybrevant_OT.423.1.44.2025_uzupenienia.pdf",
+   "rozmiar": 514074
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 124/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/124/AWA/124_AWA_OT.423.1.44.2025_Lazcluze%20Rybrevant%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "bb945cc0111fc93cca10aae2e9cc777eb758b3716b37ff361950399d9600c45b",
-   "rozmiar": 895050,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/124/AWA_bb945cc011.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/124_AWA_bb945cc0_124_AWA_OT.423.1.44.2025_Lazcluze_20Rybrevant_20BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/124_AWA_bb945cc0_124_AWA_OT.423.1.44.2025_Lazcluze_20Rybrevant_20BIP.pdf",
+   "rozmiar": 895050
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 124/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/124/UW/124_UW_OT.423.1.44.2025_Lazcluze%20Rybrevant.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "3df16aa7bc6189f6f57a59a54efd8807ec18aab0f9d38e52dd210848a462d7f6",
-   "rozmiar": 41785,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/124_UW_3df16aa7_124_UW_OT.423.1.44.2025_Lazcluze_20Rybrevant.docx"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/124_UW_3df16aa7_124_UW_OT.423.1.44.2025_Lazcluze_20Rybrevant.docx",
+   "rozmiar": 41785
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 131/2025 do zlecenia: 124/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/124/SRP/20250930%20uchwała%20312%20stanowisko%20131%20Lazcluze%20artykuł%2035_zacz_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "14f60cbec79f03d1c1b667a63b7620d94191e43fea416362d384940a9c3b84a8",
-   "rozmiar": 409082,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/124/SRP_14f60cbec7.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/124_SRP_14f60cbe_20250930_20uchwaa_20312_20stanowisko_20131_20Lazcluze_20artyku_2035_zacz_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/124_SRP_14f60cbe_20250930_20uchwaa_20312_20stanowisko_20131_20Lazcluze_20artyku_2035_zacz_BIP_REOPTR.pdf",
+   "rozmiar": 409082
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 138/2025 do zlecenia 124/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/124/REK/BIP%20RP%20nr%20138_2025%20Lazcluze%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "10672b47780dc2b0573f6bf150bda4850bab2e5b40d5e2d6a5e314005dc12676",
-   "rozmiar": 431853,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/124/REK_10672b4778.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/124_REK_10672b47_BIP_20RP_20nr_20138_2025_20Lazcluze_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/124_REK_10672b47_BIP_20RP_20nr_20138_2025_20Lazcluze_20REOPTR.pdf",
+   "rozmiar": 431853
   }
  ],
  "zglaszajacy": [

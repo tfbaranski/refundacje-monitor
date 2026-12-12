@@ -11,21 +11,21 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/182/RPT/OT.422.0.42.2025%20zmiany%20PL%20B.129.FM_BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "80d2d0e5692194a3143d00ec0d1bbb52c71bff89414660ae4a4a1ff9f1236c81",
-   "rozmiar": 675920,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/182/RPT_80d2d0e569.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/182_RPT_80d2d0e5_OT.422.0.42.2025_20zmiany_20PL_20B.129.FM_BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/182_RPT_80d2d0e5_OT.422.0.42.2025_20zmiany_20PL_20B.129.FM_BIP.pdf",
+   "rozmiar": 675920
   },
   {
    "typ": "ORP",
    "nazwa": "ORP 129/2025 do zlecenia: 182/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/182/ORP/20251013%20uchwała%20328%20opinia%20187%20B.129%20hiperoksaluria%20artykuł%2031s_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "70b2895c371bf534bd51f85c3068126bd63e4e1f491c1c51be046b47213e023b",
-   "rozmiar": 303389,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/182/ORP_70b2895c37.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/182_ORP_70b2895c_20251013_20uchwaa_20328_20opinia_20187_20B.129_20hiperoksaluria_20artyku_2031s_zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/182_ORP_70b2895c_20251013_20uchwaa_20328_20opinia_20187_20B.129_20hiperoksaluria_20artyku_2031s_zacz.pdf",
+   "rozmiar": 303389
   }
  ],
  "zglaszajacy": [],

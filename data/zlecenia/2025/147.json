@@ -13,85 +13,85 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 147/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/147/AW/147_AW_DRe.423.1.5.2025_Rystiggo_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "03b064f1751819af936289b51ed4d9635692f5f5b7eb5e12a2bb039502408e8f",
-   "rozmiar": 19484487,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/147_AW_03b064f1_147_AW_DRe.423.1.5.2025_Rystiggo_APD.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/147_AW_03b064f1_147_AW_DRe.423.1.5.2025_Rystiggo_APD.pdf",
+   "rozmiar": 19484487
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 147/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/147/AW/147_AW_DRe.423.1.5.2025_Rystiggo_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "81017804cdb491ae872f628c251d272791beeff41fdd116fb8b55119edaf75c0",
-   "rozmiar": 17295728,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/147_AW_81017804_147_AW_DRe.423.1.5.2025_Rystiggo_AKL.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/147_AW_81017804_147_AW_DRe.423.1.5.2025_Rystiggo_AKL.pdf",
+   "rozmiar": 17295728
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 147/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/147/AW/147_AW_DRe.423.1.5.2025_Rystiggo_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a43a0b8839bc3fac332e94c13846735bad0df3a16ce944a1805d8039635758f9",
-   "rozmiar": 12323474,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/147_AW_a43a0b88_147_AW_DRe.423.1.5.2025_Rystiggo_AE.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/147_AW_a43a0b88_147_AW_DRe.423.1.5.2025_Rystiggo_AE.pdf",
+   "rozmiar": 12323474
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 147/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/147/AW/147_AW_DRe.423.1.5.2025_Rystiggo_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "77cb82600a733d5dce5409296d8feb378479fddf90a8806c39e0bf49b899314d",
-   "rozmiar": 8836317,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/147_AW_77cb8260_147_AW_DRe.423.1.5.2025_Rystiggo_BIA.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/147_AW_77cb8260_147_AW_DRe.423.1.5.2025_Rystiggo_BIA.pdf",
+   "rozmiar": 8836317
   },
   {
    "typ": "AW",
    "nazwa": "Aneks do zlecenia 147/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/147/AW/147_AW_DRe.423.1.5.2025_Rystiggo_Aneks.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "2e208098cb82ad774b88f2db3ceff95bc4281dea28ca484396e73ed55941e408",
-   "rozmiar": 10873246,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/147_AW_2e208098_147_AW_DRe.423.1.5.2025_Rystiggo_Aneks.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/147_AW_2e208098_147_AW_DRe.423.1.5.2025_Rystiggo_Aneks.pdf",
+   "rozmiar": 10873246
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 147/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/147/AWA/DRe.423.1.5.2025_Rystiggo_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "edf4cd30853ced7cdd725db63b375ad7d6b5dd704097b24d59d06dfed11aef38",
-   "rozmiar": 1175993,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/147/AWA_edf4cd3085.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/147_AWA_edf4cd30_DRe.423.1.5.2025_Rystiggo_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/147_AWA_edf4cd30_DRe.423.1.5.2025_Rystiggo_BIP_REOPTR.pdf",
+   "rozmiar": 1175993
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 147/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/147/UW/147%20uwagi%20do%20analizy%20DRe.423.1.5.2025_Rystiggo.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "fcc7433f951ef867a9a5e9875ffffe264f43562c1deea7f8a6472a294f2380d1",
-   "rozmiar": 36858,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/147_UW_fcc7433f_147_20uwagi_20do_20analizy_20DRe.423.1.5.2025_Rystiggo.docx"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/147_UW_fcc7433f_147_20uwagi_20do_20analizy_20DRe.423.1.5.2025_Rystiggo.docx",
+   "rozmiar": 36858
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 164/2025 do zlecenia: 147/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/147/SRP/20251112%20uchwała%20363%20stanowisko%20164%20Rystiggo%20artykuł%2035_zacz_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "1802f52aa3852774b7df414b92d7cc33ac7aaa101dffc9d49e8235771c5afc9f",
-   "rozmiar": 420891,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/147/SRP_1802f52aa3.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/147_SRP_1802f52a_20251112_20uchwaa_20363_20stanowisko_20164_20Rystiggo_20artyku_2035_zacz_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/147_SRP_1802f52a_20251112_20uchwaa_20363_20stanowisko_20164_20Rystiggo_20artyku_2035_zacz_BIP_REOPTR.pdf",
+   "rozmiar": 420891
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 173/2025 do zlecenia 147/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/147/REK/2025%2011%2017%20Rekomendacja%20173_2025%20Rystiggo%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "8e4d68ec06ca468219ff428329e878f5fb575d9182517a5563113f3f25f05a39",
-   "rozmiar": 436592,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/147/REK_8e4d68ec06.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/147_REK_8e4d68ec_2025_2011_2017_20Rekomendacja_20173_2025_20Rystiggo_20BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/147_REK_8e4d68ec_2025_2011_2017_20Rekomendacja_20173_2025_20Rystiggo_20BIP_REOPTR.pdf",
+   "rozmiar": 436592
   }
  ],
  "zglaszajacy": [

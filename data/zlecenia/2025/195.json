@@ -13,85 +13,85 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 195/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/195/AW/Keytruda_RCC_APD_2025_08_14_czarne_bezpieczne.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "37cd9845d56495abd23ff4b448e80d078d705dbb1f7726b29d20967fe453cca8",
-   "rozmiar": 32676425,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/195_AW_37cd9845_Keytruda_RCC_APD_2025_08_14_czarne_bezpieczne.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/195_AW_37cd9845_Keytruda_RCC_APD_2025_08_14_czarne_bezpieczne.pdf",
+   "rozmiar": 32676425
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 195/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/195/AW/Keytruda_RCC_AK_2025_08_14_czarne_bezpieczne.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e21183b57a25193670611f2bbd340e98acd113d8f1b653620fbdf03f8cd26075",
-   "rozmiar": 33271155,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/195_AW_e21183b5_Keytruda_RCC_AK_2025_08_14_czarne_bezpieczne.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/195_AW_e21183b5_Keytruda_RCC_AK_2025_08_14_czarne_bezpieczne.pdf",
+   "rozmiar": 33271155
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 195/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/195/AW/Keytruda_RCC_AE_2025_08_14_czarne_bezpieczne.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e68cecbbdf00c8fdb5788d497e4485e2fa398af452ca34882b3ebb998473ff49",
-   "rozmiar": 8387840,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/195_AW_e68cecbb_Keytruda_RCC_AE_2025_08_14_czarne_bezpieczne.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/195_AW_e68cecbb_Keytruda_RCC_AE_2025_08_14_czarne_bezpieczne.pdf",
+   "rozmiar": 8387840
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 195/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/195/AW/Keytruda_RCC_BIA_2025_08_14_czarne_bezpieczne.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "4cb63bd2263d2057aeea182e616bb2ab9e02be703eef931283340df04aa31bab",
-   "rozmiar": 12893606,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/195_AW_4cb63bd2_Keytruda_RCC_BIA_2025_08_14_czarne_bezpieczne.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/195_AW_4cb63bd2_Keytruda_RCC_BIA_2025_08_14_czarne_bezpieczne.pdf",
+   "rozmiar": 12893606
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 195/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/195/AW/Keytruda_RCC_odpowiedzi_minimalne_2025_12_22_czarne_bezpieczne.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "984eff864ec44fd73d1acac3c33557b8affd561039f0655650c708f0fe25719b",
-   "rozmiar": 4201391,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/195_AW_984eff86_Keytruda_RCC_odpowiedzi_minimalne_2025_12_22_czarne_bezpieczne.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/195_AW_984eff86_Keytruda_RCC_odpowiedzi_minimalne_2025_12_22_czarne_bezpieczne.pdf",
+   "rozmiar": 4201391
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 195/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/195/AWA/OTAP.423.2.1.2025%20Keytruda_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "42429784ebe96ba55296136e17251ad9b803feec2ba8c94b772afec8bddabe2b",
-   "rozmiar": 718603,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/195/AWA_42429784eb.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/195_AWA_42429784_OTAP.423.2.1.2025_20Keytruda_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/195_AWA_42429784_OTAP.423.2.1.2025_20Keytruda_BIP_REOPTR.pdf",
+   "rozmiar": 718603
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 195/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/195/UW/195%20formularz%20uwag%20OTAP.423.2.1.2025%20Keytruda.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "bc3665165d8367c83d9b940174c3ff4a487d244bbe248f79758dbfd437b34fca",
-   "rozmiar": 43926,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/195_UW_bc366516_195_20formularz_20uwag_20OTAP.423.2.1.2025_20Keytruda.docx"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/195_UW_bc366516_195_20formularz_20uwag_20OTAP.423.2.1.2025_20Keytruda.docx",
+   "rozmiar": 43926
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 11/2026 do zlecenia 195/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/195/SRP/260202.024.11%20Keytruda%20B.10%20artykuł%2035%20zacz%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "dfcf0e36900b947a1175325344cee3c372173d9ae7203f5b1270cae086e24625",
-   "rozmiar": 443927,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/195/SRP_dfcf0e3690.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/195_SRP_dfcf0e36_260202.024.11_20Keytruda_20B.10_20artyku_2035_20zacz_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/195_SRP_dfcf0e36_260202.024.11_20Keytruda_20B.10_20artyku_2035_20zacz_20REOPTR.pdf",
+   "rozmiar": 443927
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 15/2026 do zlecenia MZ nr 195/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/195/REK/2026%2002%2004%20Rekomendacja%2015_2026%20Keytruda%20publikacja_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "7a90b89517eba3c4849a5aefe65e9d87393c402f978e166686db880e94448389",
-   "rozmiar": 416052,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/195/REK_7a90b89517.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/195_REK_7a90b895_2026_2002_2004_20Rekomendacja_2015_2026_20Keytruda_20publikacja_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/195_REK_7a90b895_2026_2002_2004_20Rekomendacja_2015_2026_20Keytruda_20publikacja_REOPTR.pdf",
+   "rozmiar": 416052
   }
  ],
  "zglaszajacy": [],

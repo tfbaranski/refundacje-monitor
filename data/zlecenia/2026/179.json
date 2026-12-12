@@ -73,6 +73,16 @@
    "pierwsze_wykrycie": "2026-12-10T15:45:20+00:00",
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/179_UW_b55ffc23_179_UW_FORM_OTOW.4131.12.2026_Keytruda.docx",
    "rozmiar": 44498
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 193/2026 do zlecenia 179/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/179/REK/Rekomendacja%20193_2026%20Keytruda_B.50_Publikacja_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-12T06:16:43+00:00",
+   "sha": "416374b4477c51f8b5134c8c196986f4e3dc62caf452d32fb445a0e09761f3ea",
+   "rozmiar": 672206,
+   "tekst": "teksty/aotmit/2026/179/REK_416374b447.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026-2/179_REK_416374b4_Rekomendacja_20193_2026_20Keytruda_B.50_Publikacja_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [
@@ -85,7 +95,7 @@
  "awa_tytul": "Wniosek o objęcie refundacją produktu leczniczego Keytruda (pembrolizumab i.v.) w ramach programu lekowego B.50. „Leczenie chorych na raka jajnika, raka jajowodu lub raka otrzewnej (ICD-10: C56, C57, C48)”, w połączeniu z paklitakselem z lub bez bewacyzumabu w leczeniu dorosłych pacjentek z opornym na platynę rakiem jajnika, rakiem jajowodu lub pierwotnym rakiem otrzewnej z ekspresją PD-L1 z CPS ≥ 1, po niepowodzeniu od jednej do dwóch linii leczenia systemowego.",
  "awa_nr": "OTOW.4131.12.2026",
  "utworzono": "2026-09-09 15:54:38",
- "poprawiono": "2026-12-07 15:35:16",
+ "poprawiono": "2026-12-11 10:52:18",
  "data_wplyniecia": null,
  "nr": "179/2026",
  "lp": 179,

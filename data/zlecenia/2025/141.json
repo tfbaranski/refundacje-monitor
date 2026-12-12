@@ -11,31 +11,31 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/141/RPT/2025.08.19%20WS.420.11.2025%20M-CHAT%20do%20zabezpieczenia_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "fbddaecd0598136d5678463bba54ebbd7c523f0657976c1cb509606113eb67f9",
-   "rozmiar": 1893324,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/141/RPT_fbddaecd05.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/141_RPT_fbddaecd_2025.08.19_20WS.420.11.2025_20M-CHAT_20do_20zabezpieczenia_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/141_RPT_fbddaecd_2025.08.19_20WS.420.11.2025_20M-CHAT_20do_20zabezpieczenia_REOPTR.pdf",
+   "rozmiar": 1893324
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 113/2025 do zlecenia: 141/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/141/SRP/U_273_20250825_s_113_M-Chat_spektrum%20autyzmu_kw%20śwad_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "1b94827c7da9eadbcd5b34e3e7c5cfcf7fc1e939b3f1a34b0c0817e8d95f8066",
-   "rozmiar": 293212,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/141/SRP_1b94827c7d.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/141_SRP_1b94827c_U_273_20250825_s_113_M-Chat_spektrum_20autyzmu_kw_20swad_zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/141_SRP_1b94827c_U_273_20250825_s_113_M-Chat_spektrum_20autyzmu_kw_20swad_zacz.pdf",
+   "rozmiar": 293212
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja 120/2025 do zlecenia 141/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/141/REK/2025%2008%2028%20BP%20Rekomendacja%20nr%20120%202025%20M-CHAT%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "92fddca3a8bcea624118f28cdf40dca26ac570440f602ce0dc719a4116dabc94",
-   "rozmiar": 368378,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/141/REK_92fddca3a8.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/141_REK_92fddca3_2025_2008_2028_20BP_20Rekomendacja_20nr_20120_202025_20M-CHAT_20BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/141_REK_92fddca3_2025_2008_2028_20BP_20Rekomendacja_20nr_20120_202025_20M-CHAT_20BIP.pdf",
+   "rozmiar": 368378
   }
  ],
  "zglaszajacy": [],

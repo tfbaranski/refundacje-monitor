@@ -13,85 +13,85 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 8/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/008/AW/8_AW_OT.423.1.3.2025_Uplizna_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b39421eb39b59cc3f5b470199244b30f3c8890ed0b1a1ba78cbed7fe7b7a08e5",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 12789560,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/008_AW_b39421eb_8_AW_OT.423.1.3.2025_Uplizna_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/008_AW_b39421eb_8_AW_OT.423.1.3.2025_Uplizna_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 8/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/008/AW/8_AW_OT.423.1.3.2025_Uplizna_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "4a8fba6780c73caf7d66a651b50c801df820a684834a1df5e92c9e54699c8220",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 13323711,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/008_AW_4a8fba67_8_AW_OT.423.1.3.2025_Uplizna_AKL.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/008_AW_4a8fba67_8_AW_OT.423.1.3.2025_Uplizna_AKL.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 8/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/008/AW/8_AW_OT.423.1.3.2025_Uplizna_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ccaab88aab7d952283e333927a9a0af39bbe68d35e237302bf02a2972fe75462",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 14711065,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/008_AW_ccaab88a_8_AW_OT.423.1.3.2025_Uplizna_AE.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/008_AW_ccaab88a_8_AW_OT.423.1.3.2025_Uplizna_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 8/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/008/AW/8_AW_OT.423.1.3.2025_Uplizna_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c4ef180e01cb4f13c15384abd3ca2a2b7766f3510013a0f01a05bfdcdd78e9c1",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 9570103,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/008_AW_c4ef180e_8_AW_OT.423.1.3.2025_Uplizna_BIA.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/008_AW_c4ef180e_8_AW_OT.423.1.3.2025_Uplizna_BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 8/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/008/AW/8_AW_OT.423.1.3.2025_Uplizna_odp_wym_min.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "958997dd89228cfb5e2432dfc2a5c666b8e8743f096048402baefbdccacfb62e",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 3730310,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/008_AW_958997dd_8_AW_OT.423.1.3.2025_Uplizna_odp_wym_min.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/008_AW_958997dd_8_AW_OT.423.1.3.2025_Uplizna_odp_wym_min.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 8/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/008/AWA/8_AWA_OT.423.1.3.2025_Uplizna_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "011b2ab92db742643e910ebf96bc876d1e8d49fb7d4e697ca92ec564374ec620",
-   "rozmiar": 1655661,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/008/AWA_011b2ab92d.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/008_AWA_011b2ab9_8_AWA_OT.423.1.3.2025_Uplizna_BIP_REOPTR.pdf"
+   "rozmiar": 1655661,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/008_AWA_011b2ab9_8_AWA_OT.423.1.3.2025_Uplizna_BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 8/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/008/UW/8_UW_FORM_OT.423.1.3.2025_Uplizna.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a53dc837d6a09bfaa3904e2f2425f94f204a80a1bc7fdd0621d89d262cd87d9e",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 56299,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/008_UW_a53dc837_8_UW_FORM_OT.423.1.3.2025_Uplizna.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/008_UW_a53dc837_8_UW_FORM_OT.423.1.3.2025_Uplizna.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 54/2025 do zlecenia 8/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/008/SRP/U_130_20250512_s_54_Uplizna_w%20ref_zacz_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a0955fddddfea2a84224160b2e96ad1a89c14c668adfaa0453c0beadaad4679a",
-   "rozmiar": 394230,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/008/SRP_a0955fdddd.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/008_SRP_a0955fdd_U_130_20250512_s_54_Uplizna_w_20ref_zacz_REOPTR.pdf"
+   "rozmiar": 394230,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/008_SRP_a0955fdd_U_130_20250512_s_54_Uplizna_w_20ref_zacz_REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 58/2025 do zlecenia MZ nr 8/2025",
    "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/008/REK/2025%2005%2013%20BP%20Rekomendacja%20nr%2058%202025%20Uplizna%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "30877e99cd85da6e6cc4d5dc9cce574234450951a7084764c1b55c52d0676dfc",
-   "rozmiar": 352349,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/008/REK_30877e99cd.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/008_REK_30877e99_2025_2005_2013_20BP_20Rekomendacja_20nr_2058_202025_20Uplizna_20BIP_REOPTR.pdf"
+   "rozmiar": 352349,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/008_REK_30877e99_2025_2005_2013_20BP_20Rekomendacja_20nr_2058_202025_20Uplizna_20BIP_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

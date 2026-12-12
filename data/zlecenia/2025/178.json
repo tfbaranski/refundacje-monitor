@@ -13,85 +13,85 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 178/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/178/AW/178_AW_DRe.423.1.7.2025_Vyloy_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "3a41a289edd38067a5c0fed76a9db45d51815213b41dc7aaac442582cc0c36a9",
-   "rozmiar": 15691803,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/178_AW_3a41a289_178_AW_DRe.423.1.7.2025_Vyloy_APD.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/178_AW_3a41a289_178_AW_DRe.423.1.7.2025_Vyloy_APD.pdf",
+   "rozmiar": 15691803
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 178/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/178/AW/178_AW_DRe.423.1.7.2025_Vyloy_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "473c329d9d300e06d4e08e08e7a6f5f19ec087ad7e5cf8a380d0121b1b686ba9",
-   "rozmiar": 118848676,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/178_AW_473c329d_178_AW_DRe.423.1.7.2025_Vyloy_AKL.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/178_AW_473c329d_178_AW_DRe.423.1.7.2025_Vyloy_AKL.pdf",
+   "rozmiar": 118848676
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 178/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/178/AW/178_AW_DRe.423.1.7.2025_Vyloy_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "0702fbd3112b5f82d38247b5e9339cdccb79def6c70bee0eae568849dd2aa6e2",
-   "rozmiar": 9120815,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/178_AW_0702fbd3_178_AW_DRe.423.1.7.2025_Vyloy_AE.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/178_AW_0702fbd3_178_AW_DRe.423.1.7.2025_Vyloy_AE.pdf",
+   "rozmiar": 9120815
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 178/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/178/AW/178_AW_DRe.423.1.7.2025_Vyloy_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f5f22a46b21fe682d3ff1195c3fcfb7d3e53bfeb9d2da7e063383d35470e189d",
-   "rozmiar": 6745114,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/178_AW_f5f22a46_178_AW_DRe.423.1.7.2025_Vyloy_BIA.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/178_AW_f5f22a46_178_AW_DRe.423.1.7.2025_Vyloy_BIA.pdf",
+   "rozmiar": 6745114
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 178/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/178/AW/178_AW_DRe.423.1.7.2025_Vyloy_ODP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "bb056475549311e81418f5119667ad67a931f7340e05ba5a053057c956a6a553",
-   "rozmiar": 6662821,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/178_AW_bb056475_178_AW_DRe.423.1.7.2025_Vyloy_ODP.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/178_AW_bb056475_178_AW_DRe.423.1.7.2025_Vyloy_ODP.pdf",
+   "rozmiar": 6662821
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 178/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/178/AWA/178_Vyloy_DRe.423.1.7.2025_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "6424a08dfd498b0a9e0581477ce8adafcd5827782c695c63580e374ba1000d47",
-   "rozmiar": 1878150,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/178/AWA_6424a08dfd.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/178_AWA_6424a08d_178_Vyloy_DRe.423.1.7.2025_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/178_AWA_6424a08d_178_Vyloy_DRe.423.1.7.2025_BIP_REOPTR.pdf",
+   "rozmiar": 1878150
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 178/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/178/UW/178%20uwagi%20do%20analizy%20DRe.423.1.7.2025_Vyloy.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "08889f7a31da1265c08248699e1d7cc32d31e24f11dc6502c2ae521cfbdb5ffe",
-   "rozmiar": 37136,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/178_UW_08889f7a_178_20uwagi_20do_20analizy_20DRe.423.1.7.2025_Vyloy.docx"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/178_UW_08889f7a_178_20uwagi_20do_20analizy_20DRe.423.1.7.2025_Vyloy.docx",
+   "rozmiar": 37136
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 189/2025 do zlecenia: 178/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/178/SRP/20251222%20uchwała%20406%20stanowisko%20189%20Vyloy%20artykuł%2035%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e20d7edc5779fe983b49a6b26754b4e6cb0edc8664b9e558bd50ca21ea342629",
-   "rozmiar": 321872,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/178/SRP_e20d7edc57.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/178_SRP_e20d7edc_20251222_20uchwaa_20406_20stanowisko_20189_20Vyloy_20artyku_2035_20zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/178_SRP_e20d7edc_20251222_20uchwaa_20406_20stanowisko_20189_20Vyloy_20artyku_2035_20zacz.pdf",
+   "rozmiar": 321872
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 1/2026 do zlecenia MZ 178/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/178/REK/2026%2001%2002%20Rekomendacja%201_2026%20Vyloy%20Publikacja%20korekta_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b6699f85803ee91cec1d6cbf737ed3135da32016d49aeb1477df887d9a2a3a98",
-   "rozmiar": 416493,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/178/REK_b6699f8580.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/178_REK_b6699f85_2026_2001_2002_20Rekomendacja_201_2026_20Vyloy_20Publikacja_20korekta_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/178_REK_b6699f85_2026_2001_2002_20Rekomendacja_201_2026_20Vyloy_20Publikacja_20korekta_REOPTR.pdf",
+   "rozmiar": 416493
   }
  ],
  "zglaszajacy": [

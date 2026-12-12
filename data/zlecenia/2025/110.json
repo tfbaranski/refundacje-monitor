@@ -13,96 +13,96 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 110/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/110/AW/110_AW_DRe.423.3.1.2025_Capvaxive_AKL_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "879de9a0bc20e4c84ceb4e8d53a4e2c4e112d6a0253a658b95925e5b2adf5324",
-   "rozmiar": 4334511,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/110/AW_879de9a0bc.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/110_AW_879de9a0_110_AW_DRe.423.3.1.2025_Capvaxive_AKL_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/110_AW_879de9a0_110_AW_DRe.423.3.1.2025_Capvaxive_AKL_REOPTR.pdf",
+   "rozmiar": 4334511
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 110/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/110/AW/110_AW_DRe.423.3.1.2025_Capvaxive_AE_BIA_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "0ff0a44487361e684666f68bceca3122e03d917d9dedf2128a689cfb2fa25de4",
-   "rozmiar": 2448148,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/110_AW_0ff0a444_110_AW_DRe.423.3.1.2025_Capvaxive_AE_BIA_REOPTR.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/110_AW_0ff0a444_110_AW_DRe.423.3.1.2025_Capvaxive_AE_BIA_REOPTR.pdf",
+   "rozmiar": 2448148
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 110/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/110/AW/110_AW_DRe.423.3.1.2025_Capvaxive_APD_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f00034d9645aaeb4d8109d580de145704bfacf12060db139fcd377e77aee7f2f",
-   "rozmiar": 2018916,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/110/AW_f00034d964.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/110_AW_f00034d9_110_AW_DRe.423.3.1.2025_Capvaxive_APD_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/110_AW_f00034d9_110_AW_DRe.423.3.1.2025_Capvaxive_APD_REOPTR.pdf",
+   "rozmiar": 2018916
   },
   {
    "typ": "AW",
    "nazwa": "Aneks do zlecenia 110/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/110/AW/110_AW_DRe.423.3.1.2025_Capvaxive_Aneks_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "25bc64306bf35813f7c97825548294aff5e610d9d510dc991ed98677f480e357",
-   "rozmiar": 794505,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/110_AW_25bc6430_110_AW_DRe.423.3.1.2025_Capvaxive_Aneks_REOPTR.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/110_AW_25bc6430_110_AW_DRe.423.3.1.2025_Capvaxive_Aneks_REOPTR.pdf",
+   "rozmiar": 794505
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 110/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/110/AWA/110%20analiza%20DRe.423.3.1.2025%20Capvaxive%20Biuletyn_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "48a47aa1262a011b7add3b943cc368db1d0a6aa6860716567ad589e75650653e",
-   "rozmiar": 959070,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/110/AWA_48a47aa126.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/110_AWA_48a47aa1_110_20analiza_20DRe.423.3.1.2025_20Capvaxive_20Biuletyn_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/110_AWA_48a47aa1_110_20analiza_20DRe.423.3.1.2025_20Capvaxive_20Biuletyn_REOPTR.pdf",
+   "rozmiar": 959070
   },
   {
    "typ": "AW",
    "nazwa": "Errata do Analizy Weryfikacyjnej Agencji do zlecenia 110/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/184/AW/110%20ERRATA%20DRe.423.3.1.2025%20Capvaxive%20Biuletyn_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "0ba09675f661ab85a2aab5a24fca527978b0e628e7c57acc1703bb6474bd9285",
-   "rozmiar": 86732,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/110_AW_0ba09675_110_20ERRATA_20DRe.423.3.1.2025_20Capvaxive_20Biuletyn_REOPTR.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/110_AW_0ba09675_110_20ERRATA_20DRe.423.3.1.2025_20Capvaxive_20Biuletyn_REOPTR.pdf",
+   "rozmiar": 86732
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 110/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/110/UW/110%20uwagi%20do%20analizy%20DRe.423.3.1.2025%20Capvaxive.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "0ccca9af073ef8bf7e2447aa43795326a887bcf6b3d60e8ea2f65008680ba391",
-   "rozmiar": 37088,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/110_UW_0ccca9af_110_20uwagi_20do_20analizy_20DRe.423.3.1.2025_20Capvaxive.docx"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/110_UW_0ccca9af_110_20uwagi_20do_20analizy_20DRe.423.3.1.2025_20Capvaxive.docx",
+   "rozmiar": 37088
   },
   {
    "typ": "REK",
    "nazwa": "ERRATA",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/110/REK/110%20ERRATA%20DRe.423.3.1.2025%20Capvaxive%20Biuletyn_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "820aadf5ef0792a84fbd8bf3c324ac71787961a26a8af4652b1e4c7fbf68c50c",
-   "rozmiar": 86732,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/110_REK_820aadf5_110_20ERRATA_20DRe.423.3.1.2025_20Capvaxive_20Biuletyn_REOPTR.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/110_REK_820aadf5_110_20ERRATA_20DRe.423.3.1.2025_20Capvaxive_20Biuletyn_REOPTR.pdf",
+   "rozmiar": 86732
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 165/2025 do zlecenia: 110/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/110/SRP/20251112%20uchwała%20364%20stanowisko%20165%20Capvaxive%20artykuł%2035_zacz_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9deb75e0e91857e544dc79896890a588b913d46776c37268a2b373dcdcdeefe9",
-   "rozmiar": 453463,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/110/SRP_9deb75e0e9.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/110_SRP_9deb75e0_20251112_20uchwaa_20364_20stanowisko_20165_20Capvaxive_20artyku_2035_zacz_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/110_SRP_9deb75e0_20251112_20uchwaa_20364_20stanowisko_20165_20Capvaxive_20artyku_2035_zacz_BIP_REOPTR.pdf",
+   "rozmiar": 453463
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 174/2025 do zlecenia MZ nr 110/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/110/REK/2025%2011%2017%20%20Rekomendacja%20174_2025%20Capvaxive%20publikacja_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "bf5ec82dfe2b2ba88b475e0d900f418e426c0a922ba5c12d822dc91db7c7a5d7",
-   "rozmiar": 394923,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/110/REK_bf5ec82dfe.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/110_REK_bf5ec82d_2025_2011_2017_20_20Rekomendacja_20174_2025_20Capvaxive_20publikacja_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/110_REK_bf5ec82d_2025_2011_2017_20_20Rekomendacja_20174_2025_20Capvaxive_20publikacja_REOPTR.pdf",
+   "rozmiar": 394923
   }
  ],
  "zglaszajacy": [

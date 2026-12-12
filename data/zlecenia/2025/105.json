@@ -13,85 +13,85 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 105/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/105/AW/105_AW_DAS.423.3.1.2025_Legrex_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "7143a4145dc69d6678363b89c718d7153e84098e16f6e720d8bc4e745dff7af8",
-   "rozmiar": 18252562,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/105_AW_7143a414_105_AW_DAS.423.3.1.2025_Legrex_APD.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/105_AW_7143a414_105_AW_DAS.423.3.1.2025_Legrex_APD.pdf",
+   "rozmiar": 18252562
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 105/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/105/AW/105_AW_DAS.423.3.1.2025_Legrex_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b4503fea5999a9b10327834346831ab4f718f84a05dd9d51d45f28849cca656e",
-   "rozmiar": 26671366,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/105_AW_b4503fea_105_AW_DAS.423.3.1.2025_Legrex_AKL.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/105_AW_b4503fea_105_AW_DAS.423.3.1.2025_Legrex_AKL.pdf",
+   "rozmiar": 26671366
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 105/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/105/AW/105_AW_DAS.423.3.1.2025_Legrex_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "09e9ec2e89cd504b6f003212521532e45da57c4d8a1b8cd929814b1e3197aca2",
-   "rozmiar": 9702964,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/105_AW_09e9ec2e_105_AW_DAS.423.3.1.2025_Legrex_AE.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/105_AW_09e9ec2e_105_AW_DAS.423.3.1.2025_Legrex_AE.pdf",
+   "rozmiar": 9702964
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 105/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/105/AW/105_AW_DAS.423.3.1.2025_Legrex_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "dba31906f0d9b5a5eff100b6761455a0d48bf18e5ec61c91cec26d1efa4754f9",
-   "rozmiar": 6870299,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/105_AW_dba31906_105_AW_DAS.423.3.1.2025_Legrex_BIA.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/105_AW_dba31906_105_AW_DAS.423.3.1.2025_Legrex_BIA.pdf",
+   "rozmiar": 6870299
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 105/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/105/AW/105_AW_DAS.423.3.1.2025_Legrex_ODP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "25eb25a5fe77a886fb498dd24cf48d1640af8348662f6b77069f9cebff1d9da7",
-   "rozmiar": 8376989,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/105_AW_25eb25a5_105_AW_DAS.423.3.1.2025_Legrex_ODP.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/105_AW_25eb25a5_105_AW_DAS.423.3.1.2025_Legrex_ODP.pdf",
+   "rozmiar": 8376989
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 105/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/105/AWA/105_AWA_DAS.423.3.1.2025_Legrex_90_OZW_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e7e20b94efbb1b1924137a3a37265fbe11105080704563dbc38777e141291aca",
-   "rozmiar": 1663378,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/105/AWA_e7e20b94ef.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/105_AWA_e7e20b94_105_AWA_DAS.423.3.1.2025_Legrex_90_OZW_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/105_AWA_e7e20b94_105_AWA_DAS.423.3.1.2025_Legrex_90_OZW_BIP_REOPTR.pdf",
+   "rozmiar": 1663378
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 105/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/105/UW/105_UW_FORM_DAS.423.3.1.2025_Legrex_90.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f7a9c6a4018503cdce288b3a71b80bfeedfeae12a21a5e34e74e1d1a8f549dd8",
-   "rozmiar": 37305,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/105_UW_f7a9c6a4_105_UW_FORM_DAS.423.3.1.2025_Legrex_90.docx"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/105_UW_f7a9c6a4_105_UW_FORM_DAS.423.3.1.2025_Legrex_90.docx",
+   "rozmiar": 37305
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 150/2025 do zlecenia: 105/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/105/SRP/20251027%20uchwała%20347%20stanowisko%20150%20Legrex%20OZW%20artykuł%2035_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f458733186fa79eb9bb06e4e98c59fba05131cb75a5ebd5d33af99f2771c0dfc",
-   "rozmiar": 303144,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/105/SRP_f458733186.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/105_SRP_f4587331_20251027_20uchwaa_20347_20stanowisko_20150_20Legrex_20OZW_20artyku_2035_zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/105_SRP_f4587331_20251027_20uchwaa_20347_20stanowisko_20150_20Legrex_20OZW_20artyku_2035_zacz.pdf",
+   "rozmiar": 303144
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 159/2025 do zlecenia 105/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/105/REK/BIP%20Rekomendacja%20159_2025%20Legrex%20ostre%20zespoły%20wieńcowe%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b1636b8cd23865af33e8627d7c66391381c360f4b872a6349478eae5955ec3b8",
-   "rozmiar": 428372,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/105/REK_b1636b8cd2.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/105_REK_b1636b8c_BIP_20Rekomendacja_20159_2025_20Legrex_20ostre_20zespoy_20wiencowe_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/105_REK_b1636b8c_BIP_20Rekomendacja_20159_2025_20Legrex_20ostre_20zespoy_20wiencowe_20REOPTR.pdf",
+   "rozmiar": 428372
   }
  ],
  "zglaszajacy": [

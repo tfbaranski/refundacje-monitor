@@ -11,31 +11,31 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/200/RPT/WS.420.7.2025%20Przezoskrzelowa%20biopsja%20Raport%20zakreslenia_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f763f6de027f326eb655f3ea117faf75ed51ee2623976f4d35af501a005f496f",
-   "rozmiar": 3015089,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/200/RPT_f763f6de02.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/200_RPT_f763f6de_WS.420.7.2025_20Przezoskrzelowa_20biopsja_20Raport_20zakreslenia_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/200_RPT_f763f6de_WS.420.7.2025_20Przezoskrzelowa_20biopsja_20Raport_20zakreslenia_REOPTR.pdf",
+   "rozmiar": 3015089
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 161/2025 do zlecenia: 200/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/200/SRP/20251112%20uchwała%20360%20stanowisko%20161%20przezoskrzelowa%20biopsja%20artykuł%2031c_zacz_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "d078db80ffef87f531af89313780abbda9a2d41fddbb96205a0c701b8efa77c9",
-   "rozmiar": 402726,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/200/SRP_d078db80ff.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/200_SRP_d078db80_20251112_20uchwaa_20360_20stanowisko_20161_20przezoskrzelowa_20biopsja_20artyku_2031c_zacz_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/200_SRP_d078db80_20251112_20uchwaa_20360_20stanowisko_20161_20przezoskrzelowa_20biopsja_20artyku_2031c_zacz_REOPTR.pdf",
+   "rozmiar": 402726
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja Prezesa nr 170/2025 do zlecenia 200/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/200/REK/Rekomendacja%20170_2025%20%20Przezoskrzelowa%20biopsja%20z%20wykorzystaniem%20nawigacji%20elektromagnetycznej%20-%20kwalifikacja%20świadczenia.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "15f092f3bf2ced605eb84819f27ecebf8580b87bd64162b043996e27b5556313",
-   "rozmiar": 382516,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/200/REK_15f092f3bf.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/200_REK_15f092f3_Rekomendacja_20170_2025_20_20Przezoskrzelowa_20biopsja_20z_20wykorzystaniem_20nawigacji_20elektromagnetycznej_20-_20kwalifikacja_20swiadczenia.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/200_REK_15f092f3_Rekomendacja_20170_2025_20_20Przezoskrzelowa_20biopsja_20z_20wykorzystaniem_20nawigacji_20elektromagnetycznej_20-_20kwalifikacja_20swiadczenia.pdf",
+   "rozmiar": 382516
   }
  ],
  "zglaszajacy": [],

@@ -13,85 +13,85 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 6/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/006/AW/6_AW_Trimbow_OT.423.0.3.2025_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "420bf9814533e7083b3712c77c490682f9ecad46fa3fd1c29d9aff80add9325e",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 22204831,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/006_AW_420bf981_6_AW_Trimbow_OT.423.0.3.2025_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/006_AW_420bf981_6_AW_Trimbow_OT.423.0.3.2025_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 6/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/006/AW/6_AW_Trimbow_OT.423.0.3.2025_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "660eb7277545d8f7dd6809bba3e7fdfa4b360ae346b5ae51468762209d1b203f",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 21041485,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/006_AW_660eb727_6_AW_Trimbow_OT.423.0.3.2025_AKL.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/006_AW_660eb727_6_AW_Trimbow_OT.423.0.3.2025_AKL.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 6/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/006/AW/6_AW_Trimbow_OT.423.0.3.2025_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b2cd1b11adda76241596a694c087137d7cea338e107e469f1f07ed41785b114b",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 11132498,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/006_AW_b2cd1b11_6_AW_Trimbow_OT.423.0.3.2025_AE.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/006_AW_b2cd1b11_6_AW_Trimbow_OT.423.0.3.2025_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 6/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/006/AW/6_AW_Trimbow_OT.423.0.3.2025_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "3993283dcd5b36a2c333cf28f0114a5dd3964bfc450b20bd4e79189beeaf2dba",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 8501324,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/006_AW_3993283d_6_AW_Trimbow_OT.423.0.3.2025_BIA.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/006_AW_3993283d_6_AW_Trimbow_OT.423.0.3.2025_BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 6/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/006/AW/6_AW_Trimbow_OT.423.0.3.2025_odp_wym_min.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "0ec2855f75d01c3c6e9f3946fdddd4d575d04188dd5352c779a6d8c463973bd7",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 3060291,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/006_AW_0ec2855f_6_AW_Trimbow_OT.423.0.3.2025_odp_wym_min.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/006_AW_0ec2855f_6_AW_Trimbow_OT.423.0.3.2025_odp_wym_min.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 6/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/006/AWA/6_OT.423.0.3.2025%20Trimbow%20AWA_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "be8c002f00417bf1c9b396dcc6dcc4975fe42d453c2370f671f3e19d22371c27",
-   "rozmiar": 1181573,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/006/AWA_be8c002f00.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/006_AWA_be8c002f_6_OT.423.0.3.2025_20Trimbow_20AWA_BIP_REOPTR.pdf"
+   "rozmiar": 1181573,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/006_AWA_be8c002f_6_OT.423.0.3.2025_20Trimbow_20AWA_BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 6/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/006/UW/6_UW_FORM_OT.423.0.3.2025_Trimbow.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ab95c47d1e89e8abf33eae073595a4c2d29c2ca821481f97c7c76e6a43a12de5",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 50018,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/006_UW_ab95c47d_6_UW_FORM_OT.423.0.3.2025_Trimbow.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/006_UW_ab95c47d_6_UW_FORM_OT.423.0.3.2025_Trimbow.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 58/2025 do zlecenia 6/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/006/SRP/U_136_20250512_s_58_Trimbow%20POChP_w%20ref_zacz_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "d27bd7e23a3e3a8dff463c7a8e533df6c678789f6c4fc4bee526a5c0073f9ed1",
-   "rozmiar": 396652,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/006/SRP_d27bd7e23a.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/006_SRP_d27bd7e2_U_136_20250512_s_58_Trimbow_20POChP_w_20ref_zacz_REOPTR.pdf"
+   "rozmiar": 396652,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/006_SRP_d27bd7e2_U_136_20250512_s_58_Trimbow_20POChP_w_20ref_zacz_REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja 62/2025 do zlecenia 006/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/006/REK/2025%2005%2016%20BP%20RP%20nr%2062_2025%20Trimbow%20publikacja_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "33cc566da01ee58e1c7e49273e1903dcf34d80bc170963aca05b8280f246904b",
-   "rozmiar": 291427,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/006/REK_33cc566da0.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/006_REK_33cc566d_2025_2005_2016_20BP_20RP_20nr_2062_2025_20Trimbow_20publikacja_REOPTR.pdf"
+   "rozmiar": 291427,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/006_REK_33cc566d_2025_2005_2016_20BP_20RP_20nr_2062_2025_20Trimbow_20publikacja_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

@@ -12,31 +12,31 @@
    "typ": "SRP",
    "nazwa": "SRP 193/2025 do zlecenia: 181/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/181/SRP/20251222%20uchwała%20410%20stanowisko%20193%20Paediatric%20Seravit%20artykuł%2039%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "fd0b697b0db530ce831385599dd95fcc6561a9452d94adb76e715e6fad1b157e",
-   "rozmiar": 308155,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/181/SRP_fd0b697b0d.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/181_SRP_fd0b697b_20251222_20uchwaa_20410_20stanowisko_20193_20Paediatric_20Seravit_20artyku_2039_20zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/181_SRP_fd0b697b_20251222_20uchwaa_20410_20stanowisko_20193_20Paediatric_20Seravit_20artyku_2039_20zacz.pdf",
+   "rozmiar": 308155
   },
   {
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/181/RPT/Paediatric-Seravit_Raport_BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "8334009f8462a0812b726e44a61cd61812658ac08332f7fe12c2eeaa945e7a0e",
-   "rozmiar": 526216,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/181/RPT_8334009f84.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/181_RPT_8334009f_Paediatric-Seravit_Raport_BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/181_RPT_8334009f_Paediatric-Seravit_Raport_BIP.pdf",
+   "rozmiar": 526216
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 2/2026 do zlecenia MZ nr 181/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/181/REK/2026%2001%2008%20BP%20Rekomendacja%20nr%202_2026%20Paediatric%20Seravit%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "6b5716eaa03c95b5fecf91f712fa658f6a165a21c6c772081c635d6f07320bfd",
-   "rozmiar": 301198,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/181/REK_6b5716eaa0.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/181_REK_6b5716ea_2026_2001_2008_20BP_20Rekomendacja_20nr_202_2026_20Paediatric_20Seravit_20BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/181_REK_6b5716ea_2026_2001_2008_20BP_20Rekomendacja_20nr_202_2026_20Paediatric_20Seravit_20BIP.pdf",
+   "rozmiar": 301198
   }
  ],
  "zglaszajacy": [],

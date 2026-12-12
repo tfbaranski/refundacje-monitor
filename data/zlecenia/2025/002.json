@@ -13,113 +13,113 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 2/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/002/AW/02_AW_OT.423.0.1.2025_Arexvy_APD_v_2.0.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "dc4feff656a6622fd3d1f3eb498cfe34910bc14a7cfa2e4238a25d97bf057dfa",
-   "rozmiar": 3355049,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/002/AW_dc4feff656.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/002_AW_dc4feff6_02_AW_OT.423.0.1.2025_Arexvy_APD_v_2.0.pdf"
+   "rozmiar": 3355049,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/002_AW_dc4feff6_02_AW_OT.423.0.1.2025_Arexvy_APD_v_2.0.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 2/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/002/AW/02_AW_OT.423.0.1.2025_Arexvy_AK_v_2.0.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "75d37ef8f181693abf7dae106054a7a5903fe6be02ea48b7743d0bf982cc60f4",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 15908178,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/002_AW_75d37ef8_02_AW_OT.423.0.1.2025_Arexvy_AK_v_2.0.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/002_AW_75d37ef8_02_AW_OT.423.0.1.2025_Arexvy_AK_v_2.0.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 2/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/002/AW/02_AW_OT.423.0.1.2025_Arexvy_AE_v_1.5.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "39ebcb10ad76c89c9bf5f3bf86d3818f916e34c8665dc00cd2b16c08bc14eeaa",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 7973698,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/002_AW_39ebcb10_02_AW_OT.423.0.1.2025_Arexvy_AE_v_1.5.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/002_AW_39ebcb10_02_AW_OT.423.0.1.2025_Arexvy_AE_v_1.5.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 2/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/002/AW/02_AW_OT.423.0.1.2025_Arexvy_AE_v_2.0.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "93ae17ad2f6e519354032a62ee7033345a54700feaddf87b77ef7e134aaf62b8",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 723530,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/002_AW_93ae17ad_02_AW_OT.423.0.1.2025_Arexvy_AE_v_2.0.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/002_AW_93ae17ad_02_AW_OT.423.0.1.2025_Arexvy_AE_v_2.0.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 2/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/002/AW/02_AW_OT.423.0.1.2025_Arexvy_BIA_v_1.5.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "467c19da25d107fb668adb9444622054cfa9aef39ed3a58ac36f1c9e24cbe44c",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 6554809,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/002_AW_467c19da_02_AW_OT.423.0.1.2025_Arexvy_BIA_v_1.5.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/002_AW_467c19da_02_AW_OT.423.0.1.2025_Arexvy_BIA_v_1.5.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 2/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/002/AW/02_AW_OT.423.0.1.2025_Arexvy_BIA_v_2.0.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "57783bf0e6199ecb0b2b13f831fc344258238e05f916e498100b3e62d20b850e",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 960775,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/002_AW_57783bf0_02_AW_OT.423.0.1.2025_Arexvy_BIA_v_2.0.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/002_AW_57783bf0_02_AW_OT.423.0.1.2025_Arexvy_BIA_v_2.0.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 2/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/002/AW/02_AW_OT.423.0.1.2025_Arexvy_ODP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "bc21687bb75864d2e34fac803457b43d8c41bff94ac7e27d9d9231f61f7f802c",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 250986,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/002_AW_bc21687b_02_AW_OT.423.0.1.2025_Arexvy_ODP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/002_AW_bc21687b_02_AW_OT.423.0.1.2025_Arexvy_ODP.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 2/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/002/AWA/02_AWA_OT.423.0.1.2025_Arexvy_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "8ba238852d18b1fc55dd5aee868c0d64ae4725d1ffbda74064e476b4cd9d0af7",
-   "rozmiar": 1549916,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/002/AWA_8ba238852d.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/002_AWA_8ba23885_02_AWA_OT.423.0.1.2025_Arexvy_REOPTR.pdf"
+   "rozmiar": 1549916,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/002_AWA_8ba23885_02_AWA_OT.423.0.1.2025_Arexvy_REOPTR.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Errata do analizy weryfikacyjnej agencji do zlecenia 2/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/002/AWA/OT.423.0.1.2025_AWA_Arexvy_errata_BIP_Rot.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "2b8128052941a636145f39954ada8a3f3bcc2323b2cd9d7e316f5c462b9e04a9",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 272127,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/002_AWA_2b812805_OT.423.0.1.2025_AWA_Arexvy_errata_BIP_Rot.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/002_AWA_2b812805_OT.423.0.1.2025_AWA_Arexvy_errata_BIP_Rot.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 2/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/002/UW/02_UW_FORM_OT.423.0.1.2025_Arexvy.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "4d22393d35e835a65852f886fe4be65b23b3a22969d6d587f04e0a0eea086850",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 52576,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/002_UW_4d22393d_02_UW_FORM_OT.423.0.1.2025_Arexvy.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/002_UW_4d22393d_02_UW_FORM_OT.423.0.1.2025_Arexvy.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 59/2025 do zlecenia 2/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/002/SRP/U_138_20250513_s_59_Arexvy_w%20ref_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "1e9b993c98d758730fadb59fe4e4a1f1721f2f1ca9e7a018a33397391432b01c",
-   "rozmiar": 288689,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/002/SRP_1e9b993c98.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/002_SRP_1e9b993c_U_138_20250513_s_59_Arexvy_w_20ref_zacz.pdf"
+   "rozmiar": 288689,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/002_SRP_1e9b993c_U_138_20250513_s_59_Arexvy_w_20ref_zacz.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja 63/2025 do zlecenia 002/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/002/REK/2025%2005%2016%20BP%20Rekomendacja%20nr%2063%202025%20Arexvy%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ddc70e1c3183c20c7a190875233f27088a38bd0d3e79779b5321fe430bdab7e0",
-   "rozmiar": 340612,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/002/REK_ddc70e1c31.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/002_REK_ddc70e1c_2025_2005_2016_20BP_20Rekomendacja_20nr_2063_202025_20Arexvy_20BIP_REOPTR.pdf"
+   "rozmiar": 340612,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/002_REK_ddc70e1c_2025_2005_2016_20BP_20Rekomendacja_20nr_2063_202025_20Arexvy_20BIP_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

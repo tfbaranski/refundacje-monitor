@@ -13,95 +13,95 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 40/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/040/AW/40_AW_Praluent_OT.423.1.22.2025_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c590a34c61e6107f33b21160a2701586dee6c7dd32d66279040aa138a4b8403d",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 17056418,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/040_AW_c590a34c_40_AW_Praluent_OT.423.1.22.2025_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/040_AW_c590a34c_40_AW_Praluent_OT.423.1.22.2025_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 40/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/040/AW/40_AW_Praluent_OT.423.1.22.2025_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "76861c509d2e6bcc8a1d61b6920c63e48113fa7b63c25bc3f3aaa1be96c52176",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 14363031,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/040_AW_76861c50_40_AW_Praluent_OT.423.1.22.2025_AKL.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/040_AW_76861c50_40_AW_Praluent_OT.423.1.22.2025_AKL.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 40/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/040/AW/40_AW_Praluent_OT.423.1.22.2025_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "0bcda16683b181cc7bce6b7783671572dc8339ae3b6795eb99991e462853e7bb",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 22069114,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/040_AW_0bcda166_40_AW_Praluent_OT.423.1.22.2025_AE.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/040_AW_0bcda166_40_AW_Praluent_OT.423.1.22.2025_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 40/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/040/AW/40_AW_Praluent_OT.423.1.22.2025_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e1a14052fcf17a86f9c755c783911ea7d45e607fa86645217a32b6cb9a9fd482",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 13015879,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/040_AW_e1a14052_40_AW_Praluent_OT.423.1.22.2025_BIA.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/040_AW_e1a14052_40_AW_Praluent_OT.423.1.22.2025_BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 40/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/040/AW/40_AW_Praluent_OT.423.1.22.2025_odp_wym_min.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e7c2a779b7879db05c681d7b29fd3b012f53810654a06cd2253b7719fd204a55",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 3198219,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/040_AW_e7c2a779_40_AW_Praluent_OT.423.1.22.2025_odp_wym_min.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/040_AW_e7c2a779_40_AW_Praluent_OT.423.1.22.2025_odp_wym_min.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 40/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/040/AWA/40_OT.423.1.22.2025_Praluent_AWA_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "3a536be4a2c114804956144a9463d0949d02f6c03f77dcd7b9ddd1d2beffc5b2",
-   "rozmiar": 2676137,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/040/AWA_3a536be4a2.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/040_AWA_3a536be4_40_OT.423.1.22.2025_Praluent_AWA_BIP_REOPTR.pdf"
+   "rozmiar": 2676137,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/040_AWA_3a536be4_40_OT.423.1.22.2025_Praluent_AWA_BIP_REOPTR.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Errata do Analizy weryfikacyjnej Agencji do zlecenia 40/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/040/AWA/40_OT.423.1.22.2025_ERRATA_AWA_Praluent_BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "76f112cce26fbc4b79491dfc8b127350acc1932ed9ade99cbb720dcb384b485c",
-   "rozmiar": 175992,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/040/AWA_76f112cce2.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/040_AWA_76f112cc_40_OT.423.1.22.2025_ERRATA_AWA_Praluent_BIP.pdf"
+   "rozmiar": 175992,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/040_AWA_76f112cc_40_OT.423.1.22.2025_ERRATA_AWA_Praluent_BIP.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 40/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/040/UW/40_UW_OT.423.1.22.2025_Praluent.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "2fefd726960d3c05ceefad6b9450aac8536c82bcbbd0e66a4ff89982a47e6534",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 51845,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/040_UW_2fefd726_40_UW_OT.423.1.22.2025_Praluent.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/040_UW_2fefd726_40_UW_OT.423.1.22.2025_Praluent.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 87/2025 do zlecenia 40/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/040/SRP/U_213_20250721_s_87_Praluent_w_ref_zacz_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "828c2306dd92261134838a71de925c9ea9c9b17ce73d53f746436dffd83254e5",
-   "rozmiar": 527620,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/040/SRP_828c2306dd.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/040_SRP_828c2306_U_213_20250721_s_87_Praluent_w_ref_zacz_BIP_REOPTR.pdf"
+   "rozmiar": 527620,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/040_SRP_828c2306_U_213_20250721_s_87_Praluent_w_ref_zacz_BIP_REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 95/2025 do zlecenia MZ nr 40/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/040/REK/2025%2007%2025%20BP%20RP%20nr%2095_2025%20Praluent%20publikacja%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "fdae023b998f07a76acc8ccd7295f3dd1e0788541f46fb06985bf460b0e36976",
-   "rozmiar": 463023,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/040/REK_fdae023b99.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/040_REK_fdae023b_2025_2007_2025_20BP_20RP_20nr_2095_2025_20Praluent_20publikacja_20BIP_20REOPTR.pdf"
+   "rozmiar": 463023,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/040_REK_fdae023b_2025_2007_2025_20BP_20RP_20nr_2095_2025_20Praluent_20publikacja_20BIP_20REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

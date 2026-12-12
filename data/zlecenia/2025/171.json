@@ -12,31 +12,31 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/171/RPT/DCh.4221.2.2025%20Rezurock%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b35461e89f55c182677612da3153addb01a5ff44d57d7b1f6b04337bebd78518",
-   "rozmiar": 514203,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/171/RPT_b35461e89f.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/171_RPT_b35461e8_DCh.4221.2.2025_20Rezurock_20BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/171_RPT_b35461e8_DCh.4221.2.2025_20Rezurock_20BIP_REOPTR.pdf",
+   "rozmiar": 514203
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 193/2025 do zlecenia 171/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/171/REK/Rekomendacja%20nr%20193_2025%20do%20zlecenia%20171_2025.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a624c0dda6ad245d4f78fa91d87274e3e312b9145f9b447d7f37a15f17cf9174",
-   "rozmiar": 419035,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/171/REK_a624c0dda6.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/171_REK_a624c0dd_Rekomendacja_20nr_20193_2025_20do_20zlecenia_20171_2025.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/171_REK_a624c0dd_Rekomendacja_20nr_20193_2025_20do_20zlecenia_20171_2025.pdf",
+   "rozmiar": 419035
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 177/2025 do zlecenia: 171/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/171/SRP/20251208%20uchwała%20388%20stanowisko%20177%20Rezurock%20artykuł%2039%20%20zacz_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "42a1a56ac080cf0a91e23533ae1ac84781952907c1684840ce0e9372059b4728",
-   "rozmiar": 304569,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/171/SRP_42a1a56ac0.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/171_SRP_42a1a56a_20251208_20uchwaa_20388_20stanowisko_20177_20Rezurock_20artyku_2039_20_20zacz_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/171_SRP_42a1a56a_20251208_20uchwaa_20388_20stanowisko_20177_20Rezurock_20artyku_2039_20_20zacz_REOPTR.pdf",
+   "rozmiar": 304569
   }
  ],
  "zglaszajacy": [],

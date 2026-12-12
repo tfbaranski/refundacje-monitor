@@ -13,85 +13,85 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 193/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/193/AW/193_AW_OTAD.423.2.4.2025_Krazati_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c91a0719fed3efbb3a38dbb33b1e7cd73baa772500f9bb3c2be070d269be3511",
-   "rozmiar": 17022863,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/193_AW_c91a0719_193_AW_OTAD.423.2.4.2025_Krazati_APD.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/193_AW_c91a0719_193_AW_OTAD.423.2.4.2025_Krazati_APD.pdf",
+   "rozmiar": 17022863
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 193/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/193/AW/193_AW_OTAD.423.2.4.2025_Krazati_AK.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "d69541cf1fa122cdd99806199917e3feaa68de5ac6829766708e0043b8d24f4e",
-   "rozmiar": 20772536,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/193_AW_d69541cf_193_AW_OTAD.423.2.4.2025_Krazati_AK.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/193_AW_d69541cf_193_AW_OTAD.423.2.4.2025_Krazati_AK.pdf",
+   "rozmiar": 20772536
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 193/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/193/AW/193_AW_OTAD.423.2.4.2025_Krazati_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9230e7c4f82cdc55ccc0f99b442b752ce0024e72b37f28c1f47bc38beeadcf93",
-   "rozmiar": 11168196,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/193_AW_9230e7c4_193_AW_OTAD.423.2.4.2025_Krazati_AE.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/193_AW_9230e7c4_193_AW_OTAD.423.2.4.2025_Krazati_AE.pdf",
+   "rozmiar": 11168196
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 193/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/193/AW/193_AW_OTAD.423.2.4.2025_Krazati_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "8fb4278648f28184f389776535f59521ead2848a9b8daf401d686dd1c814e6f5",
-   "rozmiar": 11026038,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/193_AW_8fb42786_193_AW_OTAD.423.2.4.2025_Krazati_BIA.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/193_AW_8fb42786_193_AW_OTAD.423.2.4.2025_Krazati_BIA.pdf",
+   "rozmiar": 11026038
   },
   {
    "typ": "AW",
    "nazwa": "Aneks do zlecenia 193/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/193/AW/193_AW_OTAD.423.2.4.2025_Krazati_ODP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ab027008921b9af5c84fd3dcfcbf93e8498bc8b4d90bf0e5f94c3af116230c7e",
-   "rozmiar": 3677076,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/193_AW_ab027008_193_AW_OTAD.423.2.4.2025_Krazati_ODP.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/193_AW_ab027008_193_AW_OTAD.423.2.4.2025_Krazati_ODP.pdf",
+   "rozmiar": 3677076
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 193/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/193/AWA/193_AWA_OTAD.423.2.4.2025_Krazati_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "99fa636a1d78558d3075dcedd3a894f92e399cdc9127c8b27c7be466ef211851",
-   "rozmiar": 1146120,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/193/AWA_99fa636a1d.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/193_AWA_99fa636a_193_AWA_OTAD.423.2.4.2025_Krazati_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/193_AWA_99fa636a_193_AWA_OTAD.423.2.4.2025_Krazati_BIP_REOPTR.pdf",
+   "rozmiar": 1146120
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 193/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/193/UW/193_UW_FORM_OTAD.423.2.4.2025_Krazati.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "17a2e61e5338324b841b989ab69fba6a39be8fb6085c22f145b34c54775868ef",
-   "rozmiar": 44245,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/193_UW_17a2e61e_193_UW_FORM_OTAD.423.2.4.2025_Krazati.docx"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/193_UW_17a2e61e_193_UW_FORM_OTAD.423.2.4.2025_Krazati.docx",
+   "rozmiar": 44245
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 8/2026 do zlecenia: 193/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/193/SRP/260126.016.8%20Krazati%20artykuł%2035%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "2613a1351ffe49bd36aa2deb3c83c58d0724330366c1571d8581199d36d93854",
-   "rozmiar": 293442,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/193/SRP_2613a1351f.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/193_SRP_2613a135_260126.016.8_20Krazati_20artyku_2035_20zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/193_SRP_2613a135_260126.016.8_20Krazati_20artyku_2035_20zacz.pdf",
+   "rozmiar": 293442
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 12/2026 do zlecenia 193/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/193/REK/2026%2001%2027%20Rekomendacja%2012_2026%20Krazati%20Publikacja_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b3fdd81cbd1f778be31073119c367fd429c61648033c6908ded173a2c312aa44",
-   "rozmiar": 407907,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/193/REK_b3fdd81cbd.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/193_REK_b3fdd81c_2026_2001_2027_20Rekomendacja_2012_2026_20Krazati_20Publikacja_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/193_REK_b3fdd81c_2026_2001_2027_20Rekomendacja_2012_2026_20Krazati_20Publikacja_REOPTR.pdf",
+   "rozmiar": 407907
   }
  ],
  "zglaszajacy": [

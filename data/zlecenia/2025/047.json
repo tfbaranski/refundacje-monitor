@@ -11,31 +11,31 @@
    "typ": "ORP",
    "nazwa": "ORP 61/2025 do zlecenia 47/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/047/ORP/U_101_20250414_o_61_PL_B23_inna_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "845062ed0a2e005553ed9dbc7cdd0e13d7e483ac1b51de861bb5601f4b56785d",
-   "rozmiar": 288532,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/047/ORP_845062ed0a.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/047_ORP_845062ed_U_101_20250414_o_61_PL_B23_inna_zacz.pdf"
+   "rozmiar": 288532,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/047_ORP_845062ed_U_101_20250414_o_61_PL_B23_inna_zacz.pdf"
   },
   {
    "typ": "RPT",
    "nazwa": "RPT",
    "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/047/RPT/OT.422.0.17.2025%20zmiany%20PL%20B.23%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "847afdfbb60a43c44454e4a239ac8e9327857c56911e403cf1f2051f2a0da3b0",
-   "rozmiar": 660265,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/047/RPT_847afdfbb6.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/047_RPT_847afdfb_OT.422.0.17.2025_20zmiany_20PL_20B.23_20BIP_REOPTR.pdf"
+   "rozmiar": 660265,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/047_RPT_847afdfb_OT.422.0.17.2025_20zmiany_20PL_20B.23_20BIP_REOPTR.pdf"
   },
   {
    "typ": "OPZ",
    "nazwa": "Opinia nr 32/2025 do zlecenia MZ nr 47/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/047/OPZ/2025%2004%2015%20BP%20zmiana%20opisu%20PL%20B.23%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "157ab37f5a378114826c4e6c440f13811776944870a3cb2ef602ff36b3dc3ea0",
-   "rozmiar": 297043,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/047/OPZ_157ab37f5a.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/047_OPZ_157ab37f_2025_2004_2015_20BP_20zmiana_20opisu_20PL_20B.23_20BIP.pdf"
+   "rozmiar": 297043,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/047_OPZ_157ab37f_2025_2004_2015_20BP_20zmiana_20opisu_20PL_20B.23_20BIP.pdf"
   }
  ],
  "zglaszajacy": [],

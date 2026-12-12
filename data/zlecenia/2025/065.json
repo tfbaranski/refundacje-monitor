@@ -12,31 +12,31 @@
    "typ": "RPT",
    "nazwa": "RPT",
    "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/065/RPT/65%20RPT%20OT.422.0.23.2025%20zmiana%20kategorii%20bosutynib%20BP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "85ac8992c9cd49fce6e3b4efafca21bab5c86b7fd204c9d180b82adac27413dc",
-   "rozmiar": 723343,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/065/RPT_85ac8992c9.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/065_RPT_85ac8992_65_20RPT_20OT.422.0.23.2025_20zmiana_20kategorii_20bosutynib_20BP.pdf"
+   "rozmiar": 723343,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/065_RPT_85ac8992_65_20RPT_20OT.422.0.23.2025_20zmiana_20kategorii_20bosutynib_20BP.pdf"
   },
   {
    "typ": "ORP",
    "nazwa": "ORP 72/2025 do zlecenia 65/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/065/ORP/U_123_20250505_o_72_bosutynib_inna_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a08360ccf7f8e741c4b9d6c6a77947cd3da47a8419f29c01cf6faef7b882cd98",
-   "rozmiar": 282608,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/065/ORP_a08360ccf7.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/065_ORP_a08360cc_U_123_20250505_o_72_bosutynib_inna_zacz.pdf"
+   "rozmiar": 282608,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/065_ORP_a08360cc_U_123_20250505_o_72_bosutynib_inna_zacz.pdf"
   },
   {
    "typ": "ORP",
    "nazwa": "ORP 86/2025 do zlecenia 65/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/065/ORP/U_149_20250519_o_86_bosutynib_nilotynib_inna_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "06977d18797800e9dbb5097e0e4dca79e332bc71206f1e3f6f6cdc10fd924483",
-   "rozmiar": 274984,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/065/ORP_06977d1879.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/065_ORP_06977d18_U_149_20250519_o_86_bosutynib_nilotynib_inna_zacz.pdf"
+   "rozmiar": 274984,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/065_ORP_06977d18_U_149_20250519_o_86_bosutynib_nilotynib_inna_zacz.pdf"
   }
  ],
  "zglaszajacy": [],

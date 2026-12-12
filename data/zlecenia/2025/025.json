@@ -12,31 +12,31 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/025/RPT/OT.4211.3.2025_Albendazol_Micro_Labs_1491%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c2e2397e00380720dad9057e069b6b80e833d22b0494c417489eee8c0df75b5d",
-   "rozmiar": 660425,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/025/RPT_c2e2397e00.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/025_RPT_c2e2397e_OT.4211.3.2025_Albendazol_Micro_Labs_1491_20BIP_REOPTR.pdf"
+   "rozmiar": 660425,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/025_RPT_c2e2397e_OT.4211.3.2025_Albendazol_Micro_Labs_1491_20BIP_REOPTR.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 44/2025 do zlecenia 25/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/025/SRP/U_105_20250414_s_44_Albendazol%20Micro%20Labs_import_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "4eb8576a4d6d128b1d893bc744d78abd9bb222b7a5c2cd68b1188cefb935fe39",
-   "rozmiar": 259634,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/025/SRP_4eb8576a4d.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/025_SRP_4eb8576a_U_105_20250414_s_44_Albendazol_20Micro_20Labs_import_zacz.pdf"
+   "rozmiar": 259634,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/025_SRP_4eb8576a_U_105_20250414_s_44_Albendazol_20Micro_20Labs_import_zacz.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 48/2025 do zlecenia 25/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/025/REK/2025%2004%2025%20BP%20RP%20nr%2048_2025%20Albendazol%20Micro%20Labs%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ee39d7cc28d3a487ba1a264ba993753b996fd82b35474bbaf9f9c16c7dec3ac8",
-   "rozmiar": 416389,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/025/REK_ee39d7cc28.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/025_REK_ee39d7cc_2025_2004_2025_20BP_20RP_20nr_2048_2025_20Albendazol_20Micro_20Labs_20BIP.pdf"
+   "rozmiar": 416389,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/025_REK_ee39d7cc_2025_2004_2025_20BP_20RP_20nr_2048_2025_20Albendazol_20Micro_20Labs_20BIP.pdf"
   }
  ],
  "zglaszajacy": [],

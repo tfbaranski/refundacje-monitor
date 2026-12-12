@@ -11,21 +11,21 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/151/RPT/Transtuzumab_Raport_BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "56ef3546b8f6c5c05e47ea7da37c6fe67cc3507af25068aa671b75b6735349c5",
-   "rozmiar": 628072,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/151/RPT_56ef3546b8.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/151_RPT_56ef3546_Transtuzumab_Raport_BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/151_RPT_56ef3546_Transtuzumab_Raport_BIP.pdf",
+   "rozmiar": 628072
   },
   {
    "typ": "ORP",
    "nazwa": "OPR 193/2025 do zlecenia 151/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/151/ORP/20251020%20uchwała%20340%20opinia%20193%20trastuzumab%20pertuzumab%20artykuł%2040_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "7ab7c2d76b00cc0f0f4003647ed724cd844a1fe33ddce7ecb1b8152679276fb1",
-   "rozmiar": 307950,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/151/ORP_7ab7c2d76b.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/151_ORP_7ab7c2d7_20251020_20uchwaa_20340_20opinia_20193_20trastuzumab_20pertuzumab_20artyku_2040_zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/151_ORP_7ab7c2d7_20251020_20uchwaa_20340_20opinia_20193_20trastuzumab_20pertuzumab_20artyku_2040_zacz.pdf",
+   "rozmiar": 307950
   }
  ],
  "zglaszajacy": [],

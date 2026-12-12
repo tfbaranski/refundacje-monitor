@@ -83,6 +83,16 @@
    "tekst": "teksty/aotmit/2026/188/SRP_ce55a8f80d.txt",
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/188_SRP_ce55a8f8_261130.333.184_20Orserdu_20artyku_2035_20zacz_20BIP_20REOPTR.pdf",
    "rozmiar": 477846
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 191/2026 do zlecenia 188/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/188/REK/Rekomendacja%20191_2026%20Orserdu%20Publikacja%20BIP_REOPTR.pdf",
+   "pierwsze_wykrycie": "2026-12-12T06:16:43+00:00",
+   "sha": "c03a71953a1440bc8aa221dcb47c4bb92ed5f8b14cbf50f6a48e65b844e65762",
+   "rozmiar": 693187,
+   "tekst": "teksty/aotmit/2026/188/REK_c03a71953a.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026-2/188_REK_c03a7195_Rekomendacja_20191_2026_20Orserdu_20Publikacja_20BIP_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [
@@ -102,7 +112,7 @@
  "awa_tytul": "Wniosek o objęcie refundacją leku Orserdu (elacestrantu dichlorowodorek) w ramach programu lekowego: B.9.FM. „Leczenie chorych na raka piersi (ICD-10: C50)”",
  "awa_nr": "OTAD.4131.27.2026",
  "utworzono": "2026-09-28 15:43:03",
- "poprawiono": "2026-12-02 15:20:14",
+ "poprawiono": "2026-12-11 10:50:01",
  "data_wplyniecia": "2026-09-22",
  "nr": "188/2026",
  "lp": 188,

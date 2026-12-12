@@ -13,77 +13,77 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 169/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/169/AW/Tecentriq%20IPSOS%20APD%20v_1.0%20(wersja%20czarna).pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "71f12c66067d81b8d9727eeed3fb532c1cfbd2e78b54d0a2da6b87dc7e3541d6",
-   "rozmiar": 6509708,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/169/AW_71f12c6606.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/169_AW_71f12c66_Tecentriq_20IPSOS_20APD_20v_1.0_20_wersja_20czarna_.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/169_AW_71f12c66_Tecentriq_20IPSOS_20APD_20v_1.0_20_wersja_20czarna_.pdf",
+   "rozmiar": 6509708
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 169/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/169/AW/Tecentriq%20IPSOS%20AKL%20v_1.0%20(wersja%20czarna).pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "dea1ba9669ba445eb9d35ef3dc9f060360c39bab20fbc2752fda3f03e21ad681",
-   "rozmiar": 2993099,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/169_AW_dea1ba96_Tecentriq_20IPSOS_20AKL_20v_1.0_20_wersja_20czarna_.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/169_AW_dea1ba96_Tecentriq_20IPSOS_20AKL_20v_1.0_20_wersja_20czarna_.pdf",
+   "rozmiar": 2993099
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 169/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/169/AW/Zał%202.%20Tecentriq%20IPSOS%20AE%20v_1.1%20(wersja%20czarna).pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "1a26782b14016606844aa00544461868df942a290597295c0ad6774eb0e65eb8",
-   "rozmiar": 3077335,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/169_AW_1a26782b_Za_202._20Tecentriq_20IPSOS_20AE_20v_1.1_20_wersja_20czarna_.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/169_AW_1a26782b_Za_202._20Tecentriq_20IPSOS_20AE_20v_1.1_20_wersja_20czarna_.pdf",
+   "rozmiar": 3077335
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 169/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/169/AW/Zał%203.%20Tecentriq%20IPSOS%20BIA%20v_1.1%20(wersja%20czarna).pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "76e013a656e413a7406abe9f9cc5ab61677bfc4d604b5c2263747af69a16ef22",
-   "rozmiar": 1565013,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/169_AW_76e013a6_Za_203._20Tecentriq_20IPSOS_20BIA_20v_1.1_20_wersja_20czarna_.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/169_AW_76e013a6_Za_203._20Tecentriq_20IPSOS_20BIA_20v_1.1_20_wersja_20czarna_.pdf",
+   "rozmiar": 1565013
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 169/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/169/AWA/2025%2012%2003%20Analiza%20Tecentriq%20BIP%20i.v._REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "5ef02db5bbfa6c6dcff69ff44a1aacf15e0ba5e9f6d717e3c42bcc04a25ca3bc",
-   "rozmiar": 6539308,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/169/AWA_5ef02db5bb.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/169_AWA_5ef02db5_2025_2012_2003_20Analiza_20Tecentriq_20BIP_20i.v._REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/169_AWA_5ef02db5_2025_2012_2003_20Analiza_20Tecentriq_20BIP_20i.v._REOPTR.pdf",
+   "rozmiar": 6539308
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 169/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/169/UW/169_UW_FORM_DAS.423.1.9.2025_Tecentriq%20i.v..docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "8c354f38467622a13aeb8f6b98fcc69b59ef495af6d626ea3ee3382146255d39",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 47728,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/169_UW_8c354f38_169_UW_FORM_DAS.423.1.9.2025_Tecentriq_20i.v..docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/169_UW_8c354f38_169_UW_FORM_DAS.423.1.9.2025_Tecentriq_20i.v..docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 182/2025 do zlecenia 169/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/169/SRP/20251215%20uchwała%20395%20stanowisko%20182%20Tecentriq%20i.v.%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "33f296f2b5c2e44b7007545bd83b0f7004595f0b898f174f9e7b17fcf951ed7e",
-   "rozmiar": 421358,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/169/SRP_33f296f2b5.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/169_SRP_33f296f2_20251215_20uchwaa_20395_20stanowisko_20182_20Tecentriq_20i.v._20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/169_SRP_33f296f2_20251215_20uchwaa_20395_20stanowisko_20182_20Tecentriq_20i.v._20artyku_2035_20zacz_20BIP_20REOPTR.pdf",
+   "rozmiar": 421358
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 198_2025 do zlecenia Tecentriq 169_2025_REOPTR.pdf",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/169/REK/Rekomendacja%20nr%20198_2025%20do%20zlecenia%20Tecentriq%20169_2025_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "2c5ed421b418d03d09781c4ac77a3697e4bc6e79d8d715f0ebb18ea750f1f98b",
-   "rozmiar": 460990,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/169/REK_2c5ed421b4.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/169_REK_2c5ed421_Rekomendacja_20nr_20198_2025_20do_20zlecenia_20Tecentriq_20169_2025_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/169_REK_2c5ed421_Rekomendacja_20nr_20198_2025_20do_20zlecenia_20Tecentriq_20169_2025_REOPTR.pdf",
+   "rozmiar": 460990
   }
  ],
  "zglaszajacy": [

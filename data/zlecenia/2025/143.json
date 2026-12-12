@@ -11,21 +11,21 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/143/RPT/2025%2008%2020%20OT%20pazopanib%20zmiana%20kategorii%20raport%205226.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b392a0cd82125b7b4a4c9844ec3f14ac12b24d059f072de8e22ad5c0c92bb216",
-   "rozmiar": 522913,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/143/RPT_b392a0cd82.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/143_RPT_b392a0cd_2025_2008_2020_20OT_20pazopanib_20zmiana_20kategorii_20raport_205226.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/143_RPT_b392a0cd_2025_2008_2020_20OT_20pazopanib_20zmiana_20kategorii_20raport_205226.pdf",
+   "rozmiar": 522913
   },
   {
    "typ": "ORP",
    "nazwa": "ORP 159/2025 do zlecenia: 143/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/143/ORP/U_271_20250825_o_159_pazopanibum_inna_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "78d2c84612687617426d4942e2c608fdb5f09cc85f8ff29cca3ffd6020977cf8",
-   "rozmiar": 364296,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/143/ORP_78d2c84612.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/143_ORP_78d2c846_U_271_20250825_o_159_pazopanibum_inna_zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/143_ORP_78d2c846_U_271_20250825_o_159_pazopanibum_inna_zacz.pdf",
+   "rozmiar": 364296
   }
  ],
  "zglaszajacy": [],

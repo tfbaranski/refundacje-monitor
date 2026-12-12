@@ -11,21 +11,21 @@
    "typ": "ORP",
    "nazwa": "ORP 71/2025 do zlecenia 27/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/027/ORP/U_122_20250505_o_71_ewerolimus_inna_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "4dad5e6daf09da52654b4765930e01236c72b54669b2d6c6a34b3d7a6f20ef74",
-   "rozmiar": 282665,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/027/ORP_4dad5e6daf.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/027_ORP_4dad5e6d_U_122_20250505_o_71_ewerolimus_inna_zacz.pdf"
+   "rozmiar": 282665,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/027_ORP_4dad5e6d_U_122_20250505_o_71_ewerolimus_inna_zacz.pdf"
   },
   {
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/027/RPT/OT.422.0.18.2025%20zmiana%20kategorii%20ewerolimus_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "51c3866438da0ef91ddf0576d3fd9098408ffdd8640b56d53184d771608bbcfe",
-   "rozmiar": 588219,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/027/RPT_51c3866438.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/027_RPT_51c38664_OT.422.0.18.2025_20zmiana_20kategorii_20ewerolimus_BIP_REOPTR.pdf"
+   "rozmiar": 588219,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/027_RPT_51c38664_OT.422.0.18.2025_20zmiana_20kategorii_20ewerolimus_BIP_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [],

@@ -13,77 +13,77 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 51/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/051/AW/51_PutterPro_WS.423.2.2025_APD_AK.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "db7113b2b657c5979a502d9a160f5d808cbe9f3e3de6b352f62da8b4863b7868",
-   "rozmiar": 8002240,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/051/AW_db7113b2b6.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/051_AW_db7113b2_51_PutterPro_WS.423.2.2025_APD_AK.pdf"
+   "rozmiar": 8002240,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/051_AW_db7113b2_51_PutterPro_WS.423.2.2025_APD_AK.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 51/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/051/AW/51_PutterPro_WS.423.2.2025_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "471a408e5ce257d9f58632a6cd3357c125322270ef6c822ce147843b47e4933d",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 2813714,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/051_AW_471a408e_51_PutterPro_WS.423.2.2025_AE.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/051_AW_471a408e_51_PutterPro_WS.423.2.2025_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 51/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/051/AW/51_PutterPro_WS.423.2.2025_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "2345b79640cc3d8e153958639f1f46a82c589ba3d58c9491777894fcd6f84c68",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 3019819,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/051_AW_2345b796_51_PutterPro_WS.423.2.2025_BIA.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/051_AW_2345b796_51_PutterPro_WS.423.2.2025_BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 51/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/051/AW/51%20Putterpro_WS.423.2.2025_odpowiedz_minimalne.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "23b67587b1bdec4e7674220f8ef78c5bf4c32d6082ad326eb1ce0f8e51180976",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 209355,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/051_AW_23b67587_51_20Putterpro_WS.423.2.2025_odpowiedz_minimalne.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/051_AW_23b67587_51_20Putterpro_WS.423.2.2025_odpowiedz_minimalne.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 51/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/051/AWA/51_AWA_WS.423.2.2025_PutterPro2%20PutterPro2Lite%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "2dc2fcdb4fbbb294fdfc8f75702768ff73e9dc116036d454acb08aabc446ba7a",
-   "rozmiar": 1498293,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/051/AWA_2dc2fcdb4f.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/051_AWA_2dc2fcdb_51_AWA_WS.423.2.2025_PutterPro2_20PutterPro2Lite_20BIP_REOPTR.pdf"
+   "rozmiar": 1498293,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/051_AWA_2dc2fcdb_51_AWA_WS.423.2.2025_PutterPro2_20PutterPro2Lite_20BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 51/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/051/UW/51_UW_FORM_WS.423.2.2025_PutterPro%202%20i%20PutterPro%202%20Lite.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "1fe724bb74848d34a8d4e2b632213851731d7ae40d022bd791d176dd901d21b9",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 50189,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/051_UW_1fe724bb_51_UW_FORM_WS.423.2.2025_PutterPro_202_20i_20PutterPro_202_20Lite.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/051_UW_1fe724bb_51_UW_FORM_WS.423.2.2025_PutterPro_202_20i_20PutterPro_202_20Lite.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 75/2025 do zlecenia 51/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/051/SRP/U_181_20250616_s_75_PutterPro2%20Lite_w%20ref_korekta_zacz_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "33b605b84806bbaa6aeffc941b4e97682034f77ea3409a8b952690dd2cb71ea3",
-   "rozmiar": 382053,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/051/SRP_33b605b848.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/051_SRP_33b605b8_U_181_20250616_s_75_PutterPro2_20Lite_w_20ref_korekta_zacz_BIP_REOPTR.pdf"
+   "rozmiar": 382053,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/051_SRP_33b605b8_U_181_20250616_s_75_PutterPro2_20Lite_w_20ref_korekta_zacz_BIP_REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 82/2025 do zlecenia 51/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/051/REK/BP%20RP%20nr%2082%202025%20PütterPro%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "86fb87963f12de98c4d2dd1af1aff2d46200b4bac9d7ab5929329218857766af",
-   "rozmiar": 314272,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/051/REK_86fb87963f.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/051_REK_86fb8796_BP_20RP_20nr_2082_202025_20PutterPro_20BIP_REOPTR.pdf"
+   "rozmiar": 314272,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/051_REK_86fb8796_BP_20RP_20nr_2082_202025_20PutterPro_20BIP_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [],

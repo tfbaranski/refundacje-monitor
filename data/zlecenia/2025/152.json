@@ -11,31 +11,31 @@
    "typ": "SRP",
    "nazwa": "SRP 134/2025 do zlecenia: 152/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/152/SRP/20251006%20uchwała%20317%20stanowisko%20134%20stomatologia%20artykuł%2031c%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "003e4332a7aba907f37195cdc6d857f564f350c01a7d97511687fb6e0001dc81",
-   "rozmiar": 311716,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/152/SRP_003e4332a7.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/152_SRP_003e4332_20251006_20uchwaa_20317_20stanowisko_20134_20stomatologia_20artyku_2031c_20zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/152_SRP_003e4332_20251006_20uchwaa_20317_20stanowisko_20134_20stomatologia_20artyku_2031c_20zacz.pdf",
+   "rozmiar": 311716
   },
   {
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/152/RPT/2025%2009%2030%20WS.420.6.2025%20RAPORT%20Płytka%20przedsionkowa.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "cdb9934805be5f9c10d5105426b2288196f5105fe58a4b582e6e3f2c153b1caf",
-   "rozmiar": 1698246,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/152/RPT_cdb9934805.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/152_RPT_cdb99348_2025_2009_2030_20WS.420.6.2025_20RAPORT_20Pytka_20przedsionkowa.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/152_RPT_cdb99348_2025_2009_2030_20WS.420.6.2025_20RAPORT_20Pytka_20przedsionkowa.pdf",
+   "rozmiar": 1698246
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 140/2025 do zlecenia 152/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/152/REK/2025%2010%2015%20BP%20Rekomendacja%20nr%20140%202025%20std%20płytka%20przed%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a5acff26572e535d7a673ed1a806923eba9c18dbb837d06653e97eb37873893c",
-   "rozmiar": 402223,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/152/REK_a5acff2657.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/152_REK_a5acff26_2025_2010_2015_20BP_20Rekomendacja_20nr_20140_202025_20std_20pytka_20przed_20BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/152_REK_a5acff26_2025_2010_2015_20BP_20Rekomendacja_20nr_20140_202025_20std_20pytka_20przed_20BIP.pdf",
+   "rozmiar": 402223
   }
  ],
  "zglaszajacy": [],

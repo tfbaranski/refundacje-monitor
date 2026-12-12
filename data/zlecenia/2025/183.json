@@ -11,11 +11,11 @@
    "typ": "OPZ",
    "nazwa": "Opinia nr 99/2025 do zlecenia 183/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/183/OPZ/BIP%20zmiana%20w%20PL%20B.129.FM.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "31ffa91e0cb254dabae03898ebba3817805e61b4fc1096d51132edde12f1098c",
-   "rozmiar": 291129,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/183/OPZ_31ffa91e0c.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/183_OPZ_31ffa91e_BIP_20zmiana_20w_20PL_20B.129.FM.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/183_OPZ_31ffa91e_BIP_20zmiana_20w_20PL_20B.129.FM.pdf",
+   "rozmiar": 291129
   }
  ],
  "zglaszajacy": [],

@@ -11,31 +11,31 @@
    "typ": "SRP",
    "nazwa": "SRP 52/2025 do zlecenia 62/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/062/SRP/U_125_20250505_s_52_opieka%20onkologiczna_kwalifikacja%20św_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b1aea58c956800d922e6978d30f2c44bad7b53878bc122869839ab7b9f9eb97d",
-   "rozmiar": 273087,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/062/SRP_b1aea58c95.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/062_SRP_b1aea58c_U_125_20250505_s_52_opieka_20onkologiczna_kwalifikacja_20sw_zacz.pdf"
+   "rozmiar": 273087,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/062_SRP_b1aea58c_U_125_20250505_s_52_opieka_20onkologiczna_kwalifikacja_20sw_zacz.pdf"
   },
   {
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/062/RPT/2025%2004%2030%20WS%20RAPORT%20Lung%20Cancer%20Unit%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b77d0f55c08331e12b166bc178a79882017d7900689ac874c642dd3f96d6172c",
-   "rozmiar": 1568130,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/062/RPT_b77d0f55c0.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/062_RPT_b77d0f55_2025_2004_2030_20WS_20RAPORT_20Lung_20Cancer_20Unit_20BIP_REOPTR.pdf"
+   "rozmiar": 1568130,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/062_RPT_b77d0f55_2025_2004_2030_20WS_20RAPORT_20Lung_20Cancer_20Unit_20BIP_REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja 57/2025 do zlecenia 62/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/062/REK/BP%20RP_57_2025_Lung%20cancer%20unit.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e1ae97e964173c941b51e18bb4619a08935d5f0014a01799166068d72a3e82fe",
-   "rozmiar": 387378,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/062/REK_e1ae97e964.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/062_REK_e1ae97e9_BP_20RP_57_2025_Lung_20cancer_20unit.pdf"
+   "rozmiar": 387378,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/062_REK_e1ae97e9_BP_20RP_57_2025_Lung_20cancer_20unit.pdf"
   }
  ],
  "zglaszajacy": [],

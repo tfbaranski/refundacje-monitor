@@ -11,11 +11,11 @@
    "typ": "ORP",
    "nazwa": "ORP 130/2025 do zlecenia 121/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/121/ORP/U_231_20250728_o_130_nivolumab%20ipilimumab_off%20label_zacz_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ed2697a830d0e17ec42f0aefaeee091d43fb90eac237d5b218873d29a673e7fe",
-   "rozmiar": 286465,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/121/ORP_ed2697a830.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/121_ORP_ed2697a8_U_231_20250728_o_130_nivolumab_20ipilimumab_off_20label_zacz_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/121_ORP_ed2697a8_U_231_20250728_o_130_nivolumab_20ipilimumab_off_20label_zacz_REOPTR.pdf",
+   "rozmiar": 286465
   }
  ],
  "zglaszajacy": [],

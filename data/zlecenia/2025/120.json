@@ -11,11 +11,11 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/120/RPT/OT.422.1.7.2025_PL_NIV+IPI_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "bbac86bf604d40b4708c4c509909f15bf4539f7ab611acf7195bc9edeae7bb0f",
-   "rozmiar": 1213589,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/120/RPT_bbac86bf60.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/120_RPT_bbac86bf_OT.422.1.7.2025_PL_NIV_IPI_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/120_RPT_bbac86bf_OT.422.1.7.2025_PL_NIV_IPI_BIP_REOPTR.pdf",
+   "rozmiar": 1213589
   }
  ],
  "zglaszajacy": [],

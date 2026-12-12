@@ -12,31 +12,31 @@
    "typ": "SRP",
    "nazwa": "SRP 39/2025 do zlecenia 26/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/026/SRP/U_90_20250331_s_39_Lamprene_import_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "01841c14a75480adc271fc9eaabd4ad70b566f7f75147e31e56d1db9a9660708",
-   "rozmiar": 259031,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/026/SRP_01841c14a7.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/026_SRP_01841c14_U_90_20250331_s_39_Lamprene_import_zacz.pdf"
+   "rozmiar": 259031,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/026_SRP_01841c14_U_90_20250331_s_39_Lamprene_import_zacz.pdf"
   },
   {
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/026/RPT/OT.4211.4.2025_Lamprene_raport_BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f7181ef21e706992d26ba230f64afa3b9a74e2a1a56c235ac136e318f9e0acf6",
-   "rozmiar": 1133183,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/026/RPT_f7181ef21e.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/026_RPT_f7181ef2_OT.4211.4.2025_Lamprene_raport_BIP.pdf"
+   "rozmiar": 1133183,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/026_RPT_f7181ef2_OT.4211.4.2025_Lamprene_raport_BIP.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 39/2025 do zlecenia 26/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/026/REK/2025%2004%2011%20BP%20Rekomendacja%20nr%2039%202025%20Lamprene%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "4f40aaa2f7d967a4e6b38feb0ea0a415b70eec207dd4c892c62aa12c6282a414",
-   "rozmiar": 412425,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/026/REK_4f40aaa2f7.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/026_REK_4f40aaa2_2025_2004_2011_20BP_20Rekomendacja_20nr_2039_202025_20Lamprene_20BIP_REOPTR.pdf"
+   "rozmiar": 412425,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/026_REK_4f40aaa2_2025_2004_2011_20BP_20Rekomendacja_20nr_2039_202025_20Lamprene_20BIP_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [],

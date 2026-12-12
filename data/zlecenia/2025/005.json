@@ -13,85 +13,85 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 5/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/005/AW/005_AW_Qalsody_OT.423.1.8.2025_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "6f149b9b3bffbd7ca17be1b7b249e7a1c8776442fd84009e072ef064e5044529",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 12086023,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/005_AW_6f149b9b_005_AW_Qalsody_OT.423.1.8.2025_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/005_AW_6f149b9b_005_AW_Qalsody_OT.423.1.8.2025_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 5/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/005/AW/005_AW_Qalsody_OT.423.1.8.2025_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "503b7d3eb4ffdebbd5bb7ae6818ec5efdfaa7bc59aacd16031ea4c602c96d080",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 15159555,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/005_AW_503b7d3e_005_AW_Qalsody_OT.423.1.8.2025_AKL.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/005_AW_503b7d3e_005_AW_Qalsody_OT.423.1.8.2025_AKL.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 5/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/005/AW/005_AW_Qalsody_OT.423.1.8.2025_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "99de5deaae253345040fb6c4233b4b8aa66444ed1a2c28a120bf8f5b8de2f552",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 13710583,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/005_AW_99de5dea_005_AW_Qalsody_OT.423.1.8.2025_AE.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/005_AW_99de5dea_005_AW_Qalsody_OT.423.1.8.2025_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 5/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/005/AW/005_AW_Qalsody_OT.423.1.8.2025_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "44c0e89b78280c8ab8f3e063a6037224da8530be8771bee84c10cd8282f1bc44",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 5701743,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/005_AW_44c0e89b_005_AW_Qalsody_OT.423.1.8.2025_BIA.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/005_AW_44c0e89b_005_AW_Qalsody_OT.423.1.8.2025_BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 5/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/005/AW/005_AW_Qalsody_OT.423.1.8.2025_odp%20wym%20min.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "2975c4fd2494e05405d7ed7b62a9fc0e9a28aabefe2d0625018fcebf548f3363",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 2535132,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/005_AW_2975c4fd_005_AW_Qalsody_OT.423.1.8.2025_odp_20wym_20min.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/005_AW_2975c4fd_005_AW_Qalsody_OT.423.1.8.2025_odp_20wym_20min.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia5/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/005/AWA/005_AWA_Qalsody_OT.423.1.8.2025.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "3d58b1af1293e68005aad9945dab5b3495a1ba91266d6c19dcd5642dc0a752a1",
-   "rozmiar": 1266060,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/005/AWA_3d58b1af12.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/005_AWA_3d58b1af_005_AWA_Qalsody_OT.423.1.8.2025.pdf"
+   "rozmiar": 1266060,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/005_AWA_3d58b1af_005_AWA_Qalsody_OT.423.1.8.2025.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 5/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/005/UW/005_UW_FORM_OT.423.1.8.2025_Qalsody.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "230ba4316cb3946d2dc1ad265d791fa355d90af8da0fe9352bcc5d610a48ddba",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 61011,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/005_UW_230ba431_005_UW_FORM_OT.423.1.8.2025_Qalsody.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/005_UW_230ba431_005_UW_FORM_OT.423.1.8.2025_Qalsody.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 56/2025 do zlecenia 5/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/005/SRP/U_132_20250512_s_56_Qalsody_w%20ref_zacz_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c92b896d2ce56813bdef987dc61bdec1e07ef1f457b90d253be453702301a82d",
-   "rozmiar": 400715,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/005/SRP_c92b896d2c.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/005_SRP_c92b896d_U_132_20250512_s_56_Qalsody_w_20ref_zacz_REOPTR.pdf"
+   "rozmiar": 400715,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/005_SRP_c92b896d_U_132_20250512_s_56_Qalsody_w_20ref_zacz_REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 59/2025 do zlecenia MZ nr 5/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/005/REK/2025%2005%2014%20BP%20Rekomendacja%20nr%2059%202025%20Qalsody%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "4f9e12cfa88125140377f09fefeb85aa54c116423c270c4d72dc768aa5baa8b8",
-   "rozmiar": 336588,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/005/REK_4f9e12cfa8.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/005_REK_4f9e12cf_2025_2005_2014_20BP_20Rekomendacja_20nr_2059_202025_20Qalsody_20BIP_REOPTR.pdf"
+   "rozmiar": 336588,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/005_REK_4f9e12cf_2025_2005_2014_20BP_20Rekomendacja_20nr_2059_202025_20Qalsody_20BIP_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

@@ -27,13 +27,23 @@
    "tekst": "teksty/aotmit/2026/075/SRP_039f2a45ab.txt",
    "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026/075_SRP_039f2a45_261130.334.185_20Plenadren_20artyku_2039_20zacz_20.pdf",
    "rozmiar": 378308
+  },
+  {
+   "typ": "REK",
+   "nazwa": "Rekomendacja nr 192/2026 do zlecenia 75/2026",
+   "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/075/REK/Rekomendacja%20192_2026%20Plenadren%20Biuletyn.pdf",
+   "pierwsze_wykrycie": "2026-12-12T06:16:43+00:00",
+   "sha": "e952004d3d78062fe6d45d63930e27608a0c4bdb0bc21b5c1602329963a2ae6a",
+   "rozmiar": 592115,
+   "tekst": "teksty/aotmit/2026/075/REK_e952004d3d.txt",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2026-2/075_REK_e952004d_Rekomendacja_20192_2026_20Plenadren_20Biuletyn.pdf"
   }
  ],
  "zglaszajacy": [],
  "awa_tytul": null,
  "awa_nr": null,
  "utworzono": "2026-05-25 16:02:12",
- "poprawiono": "2026-12-02 15:22:36",
+ "poprawiono": "2026-12-11 10:54:51",
  "data_wplyniecia": "2026-05-14",
  "nr": "75/2026",
  "lp": 75,

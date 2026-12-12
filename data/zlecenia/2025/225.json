@@ -12,31 +12,31 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/225/RPT/Raport_Quviviq.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "2f2a2df5acf0a9f9ccbff219960fcd54b2fccae6f2be9a5a9afd24fd39f5416b",
-   "rozmiar": 1948186,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/225/RPT_2f2a2df5ac.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/225_RPT_2f2a2df5_Raport_Quviviq.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/225_RPT_2f2a2df5_Raport_Quviviq.pdf",
+   "rozmiar": 1948186
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 5/2026 do zlecenia: 225/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/225/SRP/260119.009.5%20Quviviq%20artykuł%2039_zacz_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a07be1f50ce8e7739db73d9149f4c8813d578e4d4e563d64d0c45dce921f97ab",
-   "rozmiar": 284617,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/225/SRP_a07be1f50c.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/225_SRP_a07be1f5_260119.009.5_20Quviviq_20artyku_2039_zacz_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/225_SRP_a07be1f5_260119.009.5_20Quviviq_20artyku_2039_zacz_REOPTR.pdf",
+   "rozmiar": 284617
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacji Prezesa nr 9/2026 do zlecenia MZ 225/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/225/REK/2026%2001%2021%20Rekomendacja%209_2026%20Quviviq%20Biuletyn.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "0153b2150d2323ff2c4774746bac66daf4a98404f9bbd264722eba74c867ab87",
-   "rozmiar": 408398,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/225/REK_0153b2150d.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/225_REK_0153b215_2026_2001_2021_20Rekomendacja_209_2026_20Quviviq_20Biuletyn.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/225_REK_0153b215_2026_2001_2021_20Rekomendacja_209_2026_20Quviviq_20Biuletyn.pdf",
+   "rozmiar": 408398
   }
  ],
  "zglaszajacy": [],

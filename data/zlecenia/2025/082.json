@@ -12,31 +12,31 @@
    "typ": "SRP",
    "nazwa": "SRP 132/2025 do zlecenia: 82/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/082/SRP/20250930%20uchwała%20313%20stanowisko%20132%20EAA%20artykuł%2039_zacz_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9d1f7ece99d9446f5c19d1dd196d112a4781a7828505d3645fe8da869e49a939",
-   "rozmiar": 296551,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/082/SRP_9d1f7ece99.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/082_SRP_9d1f7ece_20250930_20uchwaa_20313_20stanowisko_20132_20EAA_20artyku_2039_zacz_REOPTR.pdf"
+   "rozmiar": 296551,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/082_SRP_9d1f7ece_20250930_20uchwaa_20313_20stanowisko_20132_20EAA_20artyku_2039_zacz_REOPTR.pdf"
   },
   {
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/082/RPT/OT.4211.11.2025_EAA%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9833c15ef5212a9cfce29e19380af8caaade364b645fce129fb5189affc29441",
-   "rozmiar": 585412,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/082/RPT_9833c15ef5.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/082_RPT_9833c15e_OT.4211.11.2025_EAA_20BIP.pdf"
+   "rozmiar": 585412,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/082_RPT_9833c15e_OT.4211.11.2025_EAA_20BIP.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 139/2025 do zlecenia 82/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/082/REK/2025%2010%2014%20BP%20RP%20nr%20139_2025%20EAA%20ZEW%20PAK.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "d9cd445309b2d9f3c7e1359486817927da81e52788fcc987441b1b852e31ec52",
-   "rozmiar": 368212,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/082/REK_d9cd445309.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/082_REK_d9cd4453_2025_2010_2014_20BP_20RP_20nr_20139_2025_20EAA_20ZEW_20PAK.pdf"
+   "rozmiar": 368212,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/082_REK_d9cd4453_2025_2010_2014_20BP_20RP_20nr_20139_2025_20EAA_20ZEW_20PAK.pdf"
   }
  ],
  "zglaszajacy": [],

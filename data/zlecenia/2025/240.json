@@ -12,11 +12,11 @@
    "typ": "ORP",
    "nazwa": "ORP 64/2026 do zlecenia: 240/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/240/ORP/260413.108.64%20Mycophenolas%20mofetil%20choroba%20śródmiąższowa%20płuc%20artykuł%2040_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "36c7be852a595d8591a58dbcdfef55d572f92e3784d2f416eef02bc1aa99363f",
-   "rozmiar": 316524,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/240/ORP_36c7be852a.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/240_ORP_36c7be85_260413.108.64_20Mycophenolas_20mofetil_20choroba_20srodmiazszowa_20puc_20artyku_2040_zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/240_ORP_36c7be85_260413.108.64_20Mycophenolas_20mofetil_20choroba_20srodmiazszowa_20puc_20artyku_2040_zacz.pdf",
+   "rozmiar": 316524
   }
  ],
  "zglaszajacy": [],

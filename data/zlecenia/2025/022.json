@@ -13,85 +13,85 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 22/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/022/AW/22_APD_Cibinqo_AZS_czarne.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "25759d32fea6932c0919fcdae2b0c7b93ca51042b855d294bb2000dbc41e3792",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 14141175,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/022_AW_25759d32_22_APD_Cibinqo_AZS_czarne.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/022_AW_25759d32_22_APD_Cibinqo_AZS_czarne.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 22/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/022/AW/22_AKL_Cibinqo_AZS_czarne.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "394ed1fa309a94b04740b4b0ac449a466eb484ca678d8de5ee2e6b4cf6f184ad",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 67547161,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/022_AW_394ed1fa_22_AKL_Cibinqo_AZS_czarne.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/022_AW_394ed1fa_22_AKL_Cibinqo_AZS_czarne.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 22/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/022/AW/22_AE_Cibinqo_AZS_czarne.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "8e4ca28aa79bdc4c257e073f471b46e4c7ccc8c7a2aa73a47ce7291bf3d88150",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 14661203,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/022_AW_8e4ca28a_22_AE_Cibinqo_AZS_czarne.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/022_AW_8e4ca28a_22_AE_Cibinqo_AZS_czarne.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 22/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/022/AW/22_BIA_Cibinqo_AZS_czarne.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "d1cb7384d03c1fdcad807dcefea0e728aacbad0f74d3cff942899b93a235c2a4",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 7358082,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/022_AW_d1cb7384_22_BIA_Cibinqo_AZS_czarne.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/022_AW_d1cb7384_22_BIA_Cibinqo_AZS_czarne.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 22/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/022/AW/22_Certara%20Cibinqo_AZS%20-%20odpowiedź_czarne.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "cc446232f38eddee288ae9ffef1e2ceef93a5cea46287ca4553ebae8faf6c0db",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 8848676,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/022_AW_cc446232_22_Certara_20Cibinqo_AZS_20-_20odpowiedz_czarne.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/022_AW_cc446232_22_Certara_20Cibinqo_AZS_20-_20odpowiedz_czarne.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 22/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/022/AWA/22_AWA_OT.423.1.12.2025_Cibinqo_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "580086972193e997d95374b44655c18a7af5a38f241c3fa8c8f96976e18c7e7c",
-   "rozmiar": 1483076,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/022/AWA_5800869721.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/022_AWA_58008697_22_AWA_OT.423.1.12.2025_Cibinqo_BIP_REOPTR.pdf"
+   "rozmiar": 1483076,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/022_AWA_58008697_22_AWA_OT.423.1.12.2025_Cibinqo_BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 22/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/022/UW/22_UW_FORM_OT.423.1.12.2025_Cibinqo.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "344e4ace42c8e240d7df2585f154b64e406d08de22fc11b46a0dcbb440d1a954",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 57057,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/022_UW_344e4ace_22_UW_FORM_OT.423.1.12.2025_Cibinqo.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/022_UW_344e4ace_22_UW_FORM_OT.423.1.12.2025_Cibinqo.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 70/2025 do zlecenia 22/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/022/SRP/U_166_20250609_s_70_Cibinqo_w%20ref_zacz_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "977c06e73b7eae6b26824a4bf0b3fdb457fc13d0dfa95ec70247a58347f66133",
-   "rozmiar": 439152,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/022/SRP_977c06e73b.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/022_SRP_977c06e7_U_166_20250609_s_70_Cibinqo_w_20ref_zacz_REOPTR.pdf"
+   "rozmiar": 439152,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/022_SRP_977c06e7_U_166_20250609_s_70_Cibinqo_w_20ref_zacz_REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 76/2025 do zlecenia MZ nr 22/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/022/REK/2025%2006%2026%20BP%20Rekomendacja%20nr%2076%202025%20Cibinqo%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "7ec52f4127a9d54d43d34f16941e9d63309119c885eba80678b334d7f21a316e",
-   "rozmiar": 389325,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/022/REK_7ec52f4127.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/022_REK_7ec52f41_2025_2006_2026_20BP_20Rekomendacja_20nr_2076_202025_20Cibinqo_20BIP_REOPTR.pdf"
+   "rozmiar": 389325,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/022_REK_7ec52f41_2025_2006_2026_20BP_20Rekomendacja_20nr_2076_202025_20Cibinqo_20BIP_REOPTR.pdf"
   }
  ],
  "zglaszajacy": [],

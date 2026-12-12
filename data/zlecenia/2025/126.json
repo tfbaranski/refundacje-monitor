@@ -12,31 +12,31 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/126/RPT/OT.422.0.41.2025%20zmiany%20PL%20B.128FM%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a5d139e790bc4a3e42cc5d127e4fcff38048499388d091267acb7b480a97f822",
-   "rozmiar": 674525,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/126/RPT_a5d139e790.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/126_RPT_a5d139e7_OT.422.0.41.2025_20zmiany_20PL_20B.128FM_20BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/126_RPT_a5d139e7_OT.422.0.41.2025_20zmiany_20PL_20B.128FM_20BIP.pdf",
+   "rozmiar": 674525
   },
   {
    "typ": "ORP",
    "nazwa": "ORP 140/2025 do zlecenia 126/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/126/ORP/U_249_20250811_o_140_ostra%20porfiria%20wątrobowa_inna_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f41579014a8c61204d492e9ddd71eeef5bd0ce730209d1cbe39c86a35c450d6c",
-   "rozmiar": 315737,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/126/ORP_f41579014a.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/126_ORP_f4157901_U_249_20250811_o_140_ostra_20porfiria_20watrobowa_inna_zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/126_ORP_f4157901_U_249_20250811_o_140_ostra_20porfiria_20watrobowa_inna_zacz.pdf",
+   "rozmiar": 315737
   },
   {
    "typ": "OPZ",
    "nazwa": "Opinia 72/2025 do zlecenia 126/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/126/OPZ/BP.422.25.2025.MWJ%20zmiany%20w%20B.128%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a8bff90fec3c73c90d93d9318b12f5efb1e0b785c9146710b08abfe3300fe1eb",
-   "rozmiar": 300371,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/126/OPZ_a8bff90fec.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/126_OPZ_a8bff90f_BP.422.25.2025.MWJ_20zmiany_20w_20B.128_20BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/126_OPZ_a8bff90f_BP.422.25.2025.MWJ_20zmiany_20w_20B.128_20BIP.pdf",
+   "rozmiar": 300371
   }
  ],
  "zglaszajacy": [],

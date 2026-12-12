@@ -11,31 +11,31 @@
    "typ": "SRP",
    "nazwa": "SRP 91/2025 do zlecenia 99/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/099/SRP/U_220_20250723_s_91_rak%20plua_NDTK_kw_sw_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "cb1576fdf70b16bb51693bc2ecd48d8156b41ce4838275e59be0568e29b838e0",
-   "rozmiar": 382538,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/099/SRP_cb1576fdf7.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/099_SRP_cb1576fd_U_220_20250723_s_91_rak_20plua_NDTK_kw_sw_zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/099_SRP_cb1576fd_U_220_20250723_s_91_rak_20plua_NDTK_kw_sw_zacz.pdf",
+   "rozmiar": 382538
   },
   {
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/099/RPT/2025.07.18_Raport_NDTK_program_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a2e981ea46aef5d7f0ee0fe45c8eea0331dcf2e68db1e9fee2444a261ee2c501",
-   "rozmiar": 1533767,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/099/RPT_a2e981ea46.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/099_RPT_a2e981ea_2025.07.18_Raport_NDTK_program_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/099_RPT_a2e981ea_2025.07.18_Raport_NDTK_program_REOPTR.pdf",
+   "rozmiar": 1533767
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja 98/2025 do zlecenia 99/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/099/REK/2025%2007%2025%20RP%2098%202025%20NDTK_BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ae3658c5b41e3b9e29daa7939aa539c003201b4a3741b4d7d7c9d2238ae6e4a6",
-   "rozmiar": 456469,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/099/REK_ae3658c5b4.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/099_REK_ae3658c5_2025_2007_2025_20RP_2098_202025_20NDTK_BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/099_REK_ae3658c5_2025_2007_2025_20RP_2098_202025_20NDTK_BIP.pdf",
+   "rozmiar": 456469
   }
  ],
  "zglaszajacy": [],

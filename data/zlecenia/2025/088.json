@@ -11,21 +11,21 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/088/RPT/88_OT.422.1.4.2025_cetuksymab_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "67d29752ea64ff1d56dccf6d98a9dd030d2fb074ad41194be488d63d842e970a",
-   "rozmiar": 869009,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/088/RPT_67d29752ea.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/088_RPT_67d29752_88_OT.422.1.4.2025_cetuksymab_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/088_RPT_67d29752_88_OT.422.1.4.2025_cetuksymab_BIP_REOPTR.pdf",
+   "rozmiar": 869009
   },
   {
    "typ": "ORP",
    "nazwa": "ORP 109/2025 do zlecenia 88/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/088/ORP/U_184_20250616_o_109_cetuksymab_off%20label_zacz_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "db67329cdae91b56b62edc4e92b68d104eba4c7bcd90a8f7f9454f1ab2a07873",
-   "rozmiar": 425603,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/088/ORP_db67329cda.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/088_ORP_db67329c_U_184_20250616_o_109_cetuksymab_off_20label_zacz_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/088_ORP_db67329c_U_184_20250616_o_109_cetuksymab_off_20label_zacz_BIP_REOPTR.pdf",
+   "rozmiar": 425603
   }
  ],
  "zglaszajacy": [],

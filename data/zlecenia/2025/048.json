@@ -13,86 +13,86 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 48/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/048/AW/48_AW_Breyanzi_OT.423.1.25.2025_APD_BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "1baa69821e41ad0afe53bc287fd45c9e5b1b203a786d5b9fa05fb7627b587bc2",
-   "rozmiar": 57239719,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/048/AW_1baa69821e.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/048_AW_1baa6982_48_AW_Breyanzi_OT.423.1.25.2025_APD_BIP.pdf"
+   "rozmiar": 57239719,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/048_AW_1baa6982_48_AW_Breyanzi_OT.423.1.25.2025_APD_BIP.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 48/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/048/AW/48_AW_Breyanzi_OT.423.1.25.2025_AKL_BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "6edec892c7a5b0bfd698d2290d552b012a64f2e7aa06e1e34e1cb0e64988f4e3",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 58638710,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/048_AW_6edec892_48_AW_Breyanzi_OT.423.1.25.2025_AKL_BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/048_AW_6edec892_48_AW_Breyanzi_OT.423.1.25.2025_AKL_BIP.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 48/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/048/AW/48_AW_Breyanzi_OT.423.1.25.2025_AE_BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "fbb92c1d03bcc9f60d2e29910d8736e211f7568dad42b75cc2901314619ae3a8",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 22367925,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/048_AW_fbb92c1d_48_AW_Breyanzi_OT.423.1.25.2025_AE_BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/048_AW_fbb92c1d_48_AW_Breyanzi_OT.423.1.25.2025_AE_BIP.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 48/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/048/AW/48_AW_Breyanzi_OT.423.1.25.2025_BIA_BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "28abe10df71f54643da46e8a8e6c94ee9440c006ddb6ecaf86900cdf17d3ad3e",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 4576678,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/048_AW_28abe10d_48_AW_Breyanzi_OT.423.1.25.2025_BIA_BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/048_AW_28abe10d_48_AW_Breyanzi_OT.423.1.25.2025_BIA_BIP.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza racjonalizacyjna do zlecenia 48/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/048/AW/48_AW_Breyanzi_OT.423.1.25.2025_odp%20wym%20min%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b2118c6fc0c6b9c219fe539746e3bb501dfbce2e30bbd0329772c48177e6ff70",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 552194,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/048_AW_b2118c6f_48_AW_Breyanzi_OT.423.1.25.2025_odp_20wym_20min_20BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/048_AW_b2118c6f_48_AW_Breyanzi_OT.423.1.25.2025_odp_20wym_20min_20BIP.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 48/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/048/AWA/48_OT.423.1.25.2025_AWA_Breyanzi_BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "9a6a74afb85470e04920ffd4424b7ac2f542fa3f6c418c585503448893d3e949",
-   "rozmiar": 12095758,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/048/AWA_9a6a74afb8.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/048_AWA_9a6a74af_48_OT.423.1.25.2025_AWA_Breyanzi_BIP.pdf"
+   "rozmiar": 12095758,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/048_AWA_9a6a74af_48_OT.423.1.25.2025_AWA_Breyanzi_BIP.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 48/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/048/UW/48_UW_FORM_OT.423.1.25.2025_Breyanzi.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c61644fd71577ec391de9a9329871b2a00f31f73991c5f36b79de8bfef13397d",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 45314,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/048_UW_c61644fd_48_UW_FORM_OT.423.1.25.2025_Breyanzi.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/048_UW_c61644fd_48_UW_FORM_OT.423.1.25.2025_Breyanzi.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 101/2025 do zlecenia 48/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/048/SRP/U_230_20250728_s_101_Breyanzi_w%20ref_zacz_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "5871e56ea041183d26d93fad458dd1fd5b50afec097f11b0a6cf4e79b82acf72",
-   "rozmiar": 479680,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/048/SRP_5871e56ea0.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/048_SRP_5871e56e_U_230_20250728_s_101_Breyanzi_w_20ref_zacz_BIP_REOPTR.pdf"
+   "rozmiar": 479680,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/048_SRP_5871e56e_U_230_20250728_s_101_Breyanzi_w_20ref_zacz_BIP_REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja 108/2025 do zlecenia 48/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/048/REK/2025%2007%2031%20BP%20Rekomendacja%20nr%20108%202025%20Breyanzi%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "1d6a663521ee358994e21a0a1f338070a38aae9c9bcb1538ae9b3fe10118cbb1",
-   "rozmiar": 396602,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/048/REK_1d6a663521.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/048_REK_1d6a6635_2025_2007_2031_20BP_20Rekomendacja_20nr_20108_202025_20Breyanzi_20BIP_20REOPTR.pdf"
+   "rozmiar": 396602,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/048_REK_1d6a6635_2025_2007_2031_20BP_20Rekomendacja_20nr_20108_202025_20Breyanzi_20BIP_20REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

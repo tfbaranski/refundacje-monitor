@@ -13,85 +13,85 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 12/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/012/AW/12_AW_Fruzaqla_OT.423.1.6.2025_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b16779b96834efb655f69ea26d8171de746eb27ba9c87032d43e05959cbcd184",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 18169573,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/012_AW_b16779b9_12_AW_Fruzaqla_OT.423.1.6.2025_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/012_AW_b16779b9_12_AW_Fruzaqla_OT.423.1.6.2025_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 12/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/012/AW/12_AW_Fruzaqla_OT.423.1.6.2025_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e62029f307cdea1e608dc1959b4f496bc647a2c78631b033568e1ead4e8f31eb",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 12358895,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/012_AW_e62029f3_12_AW_Fruzaqla_OT.423.1.6.2025_AKL.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/012_AW_e62029f3_12_AW_Fruzaqla_OT.423.1.6.2025_AKL.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 12/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/012/AW/12_AW_Fruzaqla_OT.423.1.6.2025_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "0148f68c8260a4a0577c97f99ef434a71d63d82b34b4787bec9008eeacc0c0d0",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 10428897,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/012_AW_0148f68c_12_AW_Fruzaqla_OT.423.1.6.2025_AE.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/012_AW_0148f68c_12_AW_Fruzaqla_OT.423.1.6.2025_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 12/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/012/AW/12_AW_Fruzaqla_OT.423.1.6.2025_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c77545c8c9d0ec913f0d156459ffa79eec1301f0a6272354d0c67e31b0cecabd",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 8183107,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/012_AW_c77545c8_12_AW_Fruzaqla_OT.423.1.6.2025_BIA.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/012_AW_c77545c8_12_AW_Fruzaqla_OT.423.1.6.2025_BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 12/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/012/AW/12_AW_Fruzaqla_OT.423.1.6.2025_odp_wym_min.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "067793fdc3c3343970dac4b1c62a23aea734823d1bad2803da0768246304985e",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 5032787,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/012_AW_067793fd_12_AW_Fruzaqla_OT.423.1.6.2025_odp_wym_min.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/012_AW_067793fd_12_AW_Fruzaqla_OT.423.1.6.2025_odp_wym_min.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 12/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/012/AWA/12_OT.423.1.6.2025_Fruzaqla_AWA_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "8ea2a32bd42636c66c64d64b062bbe3a0fbc1318fdbb90bd8b754549d62e7ab0",
-   "rozmiar": 1015260,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/012/AWA_8ea2a32bd4.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/012_AWA_8ea2a32b_12_OT.423.1.6.2025_Fruzaqla_AWA_BIP_REOPTR.pdf"
+   "rozmiar": 1015260,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/012_AWA_8ea2a32b_12_OT.423.1.6.2025_Fruzaqla_AWA_BIP_REOPTR.pdf"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 45/2025 do zlecenia 12/2025",
    "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/012/SRP/U_112_20250422_s_45_Fruzaqla_w_ref_zacz_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "da167c0cb3286709fa83024d6e586574b55a9f7301435fce276cc7573d41ebb8",
-   "rozmiar": 378418,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/012/SRP_da167c0cb3.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/012_SRP_da167c0c_U_112_20250422_s_45_Fruzaqla_w_ref_zacz_BIP_REOPTR.pdf"
+   "rozmiar": 378418,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/012_SRP_da167c0c_U_112_20250422_s_45_Fruzaqla_w_ref_zacz_BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 12/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/012/UW/12_UW_FORM_OT.423.1.6.2025_Fruzaqla.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "15a503fad7520234821053372304a6b97e9f912f1513b021d0da60a26093fa4e",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 61356,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/012_UW_15a503fa_12_UW_FORM_OT.423.1.6.2025_Fruzaqla.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/012_UW_15a503fa_12_UW_FORM_OT.423.1.6.2025_Fruzaqla.docx"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 49/2025 do zlecenia 12/2025",
    "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/012/REK/BP%20RP%2049_2025%20Fruzaqla%20BIP_REOPTR%202.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "2e2102cf59e878025729075a9fd19026f0bb4033275839603f71725b85d6c31d",
-   "rozmiar": 384391,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/012/REK_2e2102cf59.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/012_REK_2e2102cf_BP_20RP_2049_2025_20Fruzaqla_20BIP_REOPTR_202.pdf"
+   "rozmiar": 384391,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/012_REK_2e2102cf_BP_20RP_2049_2025_20Fruzaqla_20BIP_REOPTR_202.pdf"
   }
  ],
  "zglaszajacy": [],

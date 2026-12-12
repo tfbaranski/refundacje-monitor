@@ -11,11 +11,11 @@
    "typ": "ORP",
    "nazwa": "ORP 146/2025 do zlecenia 128/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/128/ORP/U_255_20250811_o_146_rytuksymab%20B.135_off-label_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "6f46fba67f4d2fdcaf225c5198c81c495814908b2b5ce6441e238f9be70c31ba",
-   "rozmiar": 319549,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/128/ORP_6f46fba67f.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/128_ORP_6f46fba6_U_255_20250811_o_146_rytuksymab_20B.135_off-label_zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/128_ORP_6f46fba6_U_255_20250811_o_146_rytuksymab_20B.135_off-label_zacz.pdf",
+   "rozmiar": 319549
   }
  ],
  "zglaszajacy": [],

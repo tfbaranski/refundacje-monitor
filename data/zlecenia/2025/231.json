@@ -12,31 +12,31 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/231/RPT/DOWM.414.1.2026%20Tript-OH%20oraz%20Levotonine%20raport_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "88ce8d8b434aa538b35b91735b1d04d0a050a58d9113715604ee5d34b5200501",
-   "rozmiar": 3943253,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/231/RPT_88ce8d8b43.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/231_RPT_88ce8d8b_DOWM.414.1.2026_20Tript-OH_20oraz_20Levotonine_20raport_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/231_RPT_88ce8d8b_DOWM.414.1.2026_20Tript-OH_20oraz_20Levotonine_20raport_REOPTR.pdf",
+   "rozmiar": 3943253
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 24/2026 do zlecenia: 231/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/231/SRP/260216.043.24%20Tript-OH,%20Levotonite%20artykuł%2039_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "b7351b0104ade9b78bd7205cdeaf4cb18a7cb2428254342a431474c9473d3081",
-   "rozmiar": 317379,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/231/SRP_b7351b0104.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/231_SRP_b7351b01_260216.043.24_20Tript-OH_20Levotonite_20artyku_2039_zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/231_SRP_b7351b01_260216.043.24_20Tript-OH_20Levotonite_20artyku_2039_zacz.pdf",
+   "rozmiar": 317379
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja Prezesa nr 28/2026 do zlecenia MZ 231/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/231/REK/2026%2002%2020%20Rekomendacja%2028_2026%20Tript-OH%20i%20Levotonine%20Biuletyn.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "43907614cafb5d0e85cccb3a7925897eb0e6e4d5a98127cc5d2fdf037d62c4a3",
-   "rozmiar": 406533,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/231/REK_43907614ca.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/231_REK_43907614_2026_2002_2020_20Rekomendacja_2028_2026_20Tript-OH_20i_20Levotonine_20Biuletyn.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/231_REK_43907614_2026_2002_2020_20Rekomendacja_2028_2026_20Tript-OH_20i_20Levotonine_20Biuletyn.pdf",
+   "rozmiar": 406533
   }
  ],
  "zglaszajacy": [],

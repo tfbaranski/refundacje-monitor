@@ -11,21 +11,21 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/173/RPT/2025%2009%2010%20OT%20aflibercept%20zmiana%20kategorii%20raport%205409%20OT%201.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "14626628cc7aa6c213b573ef9f676bbdb8e62517af8c90ad7f05c15b159dc9bd",
-   "rozmiar": 2089098,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/173/RPT_14626628cc.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/173_RPT_14626628_2025_2009_2010_20OT_20aflibercept_20zmiana_20kategorii_20raport_205409_20OT_201.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/173_RPT_14626628_2025_2009_2010_20OT_20aflibercept_20zmiana_20kategorii_20raport_205409_20OT_201.pdf",
+   "rozmiar": 2089098
   },
   {
    "typ": "ORP",
    "nazwa": "ORP 166/2025 do zlecenia 173/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/173/ORP/U_287_20250915_o_166_aflibercept_inna_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ec9321af7f8461d39bd2543c3ee73f13f9e64c3327b372f3f91aa0c71f0e0ffc",
-   "rozmiar": 282884,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/173/ORP_ec9321af7f.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/173_ORP_ec9321af_U_287_20250915_o_166_aflibercept_inna_zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/173_ORP_ec9321af_U_287_20250915_o_166_aflibercept_inna_zacz.pdf",
+   "rozmiar": 282884
   }
  ],
  "zglaszajacy": [],

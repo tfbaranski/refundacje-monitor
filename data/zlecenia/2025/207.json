@@ -13,86 +13,86 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 207/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/207/AW/207_AW_OTOW.423.2.4.2025_Keytruda%20APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f7712f2cb5e1647c6def045d814b70de596ae75b15c70549cd37bf610036f044",
-   "rozmiar": 2916045,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/207/AW_f7712f2cb5.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/207_AW_f7712f2c_207_AW_OTOW.423.2.4.2025_Keytruda_20APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/207_AW_f7712f2c_207_AW_OTOW.423.2.4.2025_Keytruda_20APD.pdf",
+   "rozmiar": 2916045
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 207/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/207/AW/207_AW_OTOW.423.2.4.2025_Keytruda%20AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "fbbc01bb9a4986127237f15c6d215093ed92540b95595b1edb673618545b25f0",
-   "rozmiar": 3858878,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/207_AW_fbbc01bb_207_AW_OTOW.423.2.4.2025_Keytruda_20AKL.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/207_AW_fbbc01bb_207_AW_OTOW.423.2.4.2025_Keytruda_20AKL.pdf",
+   "rozmiar": 3858878
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 207/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/207/AW/207_AW_OTOW.423.2.4.2025_Keytruda%20AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "22ba185da45d9a2e096737c9e8da8c2254044e658adde1d0469e08d107ad3244",
-   "rozmiar": 2944373,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/207_AW_22ba185d_207_AW_OTOW.423.2.4.2025_Keytruda_20AE.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/207_AW_22ba185d_207_AW_OTOW.423.2.4.2025_Keytruda_20AE.pdf",
+   "rozmiar": 2944373
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 207/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/207/AW/207_AW_OTOW.423.2.4.2025_Keytruda%20BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "db93036d865dd6ff9a9cf29d85f99f6b80114615ec0a694e3ba40fa8f1064201",
-   "rozmiar": 2308586,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/207_AW_db93036d_207_AW_OTOW.423.2.4.2025_Keytruda_20BIA.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/207_AW_db93036d_207_AW_OTOW.423.2.4.2025_Keytruda_20BIA.pdf",
+   "rozmiar": 2308586
   },
   {
    "typ": "AW",
    "nazwa": "Aneks do zlecenia 207/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/207/AW/207_AW_OTOW.423.2.4.2025_Keytruda%20aneks.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "606e289a49cf09fdea4b5957c09dbe9740ab43f49617b5bfa3381a1d52010242",
-   "rozmiar": 2792537,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/207_AW_606e289a_207_AW_OTOW.423.2.4.2025_Keytruda_20aneks.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/207_AW_606e289a_207_AW_OTOW.423.2.4.2025_Keytruda_20aneks.pdf",
+   "rozmiar": 2792537
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 207/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/207/AWA/207_Keytruda_OTOW.423.2.4.2025_AWA_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "d042eca0b7404e5cbd8b7e1e2ee09ab274f20a65c24c5ff1a7305296225bb32d",
-   "rozmiar": 1295480,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/207/AWA_d042eca0b7.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/207_AWA_d042eca0_207_Keytruda_OTOW.423.2.4.2025_AWA_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/207_AWA_d042eca0_207_Keytruda_OTOW.423.2.4.2025_AWA_BIP_REOPTR.pdf",
+   "rozmiar": 1295480
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 207/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/207/UW/207%20uwagi%20do%20analizy%20OTOW.423.2.4.2025_Keytruda.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "fbc60abde5a9d9137b256109e909ee77c5a6da5ad6dd725673785c6921c87595",
-   "rozmiar": 36907,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/207_UW_fbc60abd_207_20uwagi_20do_20analizy_20OTOW.423.2.4.2025_Keytruda.docx"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/207_UW_fbc60abd_207_20uwagi_20do_20analizy_20OTOW.423.2.4.2025_Keytruda.docx",
+   "rozmiar": 36907
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 4/2026 do zlecenia: 207/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/207/SRP/260119.008.4%20Keytruda%20artykuł%2035%20zacz%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "bf22d2222e8dfb1e3fc5ca6d052dbcd1f0857453b720e01449f22550da2dc511",
-   "rozmiar": 419923,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/207/SRP_bf22d2222e.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/207_SRP_bf22d222_260119.008.4_20Keytruda_20artyku_2035_20zacz_20BIP_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/207_SRP_bf22d222_260119.008.4_20Keytruda_20artyku_2035_20zacz_20BIP_20REOPTR.pdf",
+   "rozmiar": 419923
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 8/2026 do zlecenia MZ nr 207/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/207/REK/2026%2001%2021%20Rekomendacja%208_2026%20Keytruda%20publikacja_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a7419eebd7347cef7466a29d0aaf8c9576756d12c33cdd6e696e30c006f21fe5",
-   "rozmiar": 422767,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/207/REK_a7419eebd7.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/207_REK_a7419eeb_2026_2001_2021_20Rekomendacja_208_2026_20Keytruda_20publikacja_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/207_REK_a7419eeb_2026_2001_2021_20Rekomendacja_208_2026_20Keytruda_20publikacja_REOPTR.pdf",
+   "rozmiar": 422767
   }
  ],
  "zglaszajacy": [],

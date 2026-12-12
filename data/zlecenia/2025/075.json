@@ -13,77 +13,77 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 75/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/075/AW/Padcev%201L%20APD%20v_1.0%20(wersja%20czarna).pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "f32dd403a4d25d5b07482605be457e141736d85ccec0181e8f1f296683971fd5",
-   "rozmiar": 2180215,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/075/AW_f32dd403a4.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/075_AW_f32dd403_Padcev_201L_20APD_20v_1.0_20_wersja_20czarna_.pdf"
+   "rozmiar": 2180215,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/075_AW_f32dd403_Padcev_201L_20APD_20v_1.0_20_wersja_20czarna_.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 75/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/075/AW/Padcev%201L%20AKL%20v_1.0%20(wersja%20czarna).pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "de8ca01d411e445ef650c104a0f8e901286b4bbcec3f210198d48e9fee2d55e8",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 5196339,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/075_AW_de8ca01d_Padcev_201L_20AKL_20v_1.0_20_wersja_20czarna_.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/075_AW_de8ca01d_Padcev_201L_20AKL_20v_1.0_20_wersja_20czarna_.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 75/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/075/AW/Padcev%201L%20AE%20v_1.0%20(wersja%20czarna).pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "ebf5a8044e1e04bb20a5dc98f57fc54c2a4835da5d24ac409daa9a6d127f8b1c",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 2377222,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/075_AW_ebf5a804_Padcev_201L_20AE_20v_1.0_20_wersja_20czarna_.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/075_AW_ebf5a804_Padcev_201L_20AE_20v_1.0_20_wersja_20czarna_.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 75/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/075/AW/Padcev%201L%20BIA%20v_1.0%20(wersja%20czarna).pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "7cc436bec2e4b7f80eabb3377c79014d0795ae6f38c63e7fe072a1a7e7c40177",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 1501818,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/075_AW_7cc436be_Padcev_201L_20BIA_20v_1.0_20_wersja_20czarna_.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/075_AW_7cc436be_Padcev_201L_20BIA_20v_1.0_20_wersja_20czarna_.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 75/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/075/AWA/2025%2007%2009%20OT%20AWA%20Padcev%20BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "7b109a3dedc8ab560a1de7d73c5d80e8ef74890abfa1fe6c9609fd3767cfb95d",
-   "rozmiar": 8014229,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/075/AWA_7b109a3ded.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/075_AWA_7b109a3d_2025_2007_2009_20OT_20AWA_20Padcev_20BIP_REOPTR.pdf"
+   "rozmiar": 8014229,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/075_AWA_7b109a3d_2025_2007_2009_20OT_20AWA_20Padcev_20BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 75/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/075/UW/75_UW_FORM_Padcev.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "77e768e081654d0191dbc187c766974dd81e5b2355e75a931c57f87ef2c9e26c",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 46375,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/075_UW_77e768e0_75_UW_FORM_Padcev.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/075_UW_77e768e0_75_UW_FORM_Padcev.docx"
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 90/2025 do zlecenia 75/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/075/SRP/U_217_20250721_s_90_Padcev_w_ref_zacz_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "70b8f40079668a2baa5c6df834144e7b2a6d0f6aa22f68636f5a75260af9e74b",
-   "rozmiar": 440909,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/075/SRP_70b8f40079.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/075_SRP_70b8f400_U_217_20250721_s_90_Padcev_w_ref_zacz_REOPTR.pdf"
+   "rozmiar": 440909,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/075_SRP_70b8f400_U_217_20250721_s_90_Padcev_w_ref_zacz_REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 97/2025 do zlecenia 75/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/075/REK/RP%20nr%2097_2025%20Padcev%20PEV%20BIP%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "00b012cf04fc8ee1207c360ed117d9877402490a8370a059dc9e06cbad00cd23",
-   "rozmiar": 448470,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/075/REK_00b012cf04.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/075_REK_00b012cf_RP_20nr_2097_2025_20Padcev_20PEV_20BIP_20REOPTR.pdf"
+   "rozmiar": 448470,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/075_REK_00b012cf_RP_20nr_2097_2025_20Padcev_20PEV_20BIP_20REOPTR.pdf"
   }
  ],
  "zglaszajacy": [

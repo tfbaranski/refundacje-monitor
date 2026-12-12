@@ -13,86 +13,86 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 145/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/145/AW/145_APD_Akantior_zaczernione_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "d48d96805becdb2f241c80c79f90558343fbc81ec9135b0b263458f2bf09cadb",
-   "rozmiar": 1517390,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/145/AW_d48d96805b.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/145_AW_d48d9680_145_APD_Akantior_zaczernione_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/145_AW_d48d9680_145_APD_Akantior_zaczernione_REOPTR.pdf",
+   "rozmiar": 1517390
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 145/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/145/AW/145_AKL_Akantior%20AKL_zaczernione_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "95f7f387978be435843b6cd7fbf7dd9e5f1a533fca583bbe420c79bc104194cd",
-   "rozmiar": 2715786,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/145_AW_95f7f387_145_AKL_Akantior_20AKL_zaczernione_REOPTR.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/145_AW_95f7f387_145_AKL_Akantior_20AKL_zaczernione_REOPTR.pdf",
+   "rozmiar": 2715786
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 145/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/145/AW/145_AE_Akantior_zaczernione_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "34051cd580b6164eafa70cfac7d3d9d1d6e5fd530772484b197fa415cfa392af",
-   "rozmiar": 1704283,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/145_AW_34051cd5_145_AE_Akantior_zaczernione_REOPTR.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/145_AW_34051cd5_145_AE_Akantior_zaczernione_REOPTR.pdf",
+   "rozmiar": 1704283
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 145/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/145/AW/145_BIA_Akantior_zaczernione_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a19282aebdfc89e310ef4033ec781f306b547f49d86c36dc7af523c8bd9f67c2",
-   "rozmiar": 1342151,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/145_AW_a19282ae_145_BIA_Akantior_zaczernione_REOPTR.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/145_AW_a19282ae_145_BIA_Akantior_zaczernione_REOPTR.pdf",
+   "rozmiar": 1342151
   },
   {
    "typ": "AW",
    "nazwa": "Aneks do zlecenia 145/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/145/AW/145_Akantior_minimalne_zaczernione_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "55f24b8e6294b1925ff8c1614f03fcde74ecf5def02086b4449578f4fa594508",
-   "rozmiar": 347120,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/145_AW_55f24b8e_145_Akantior_minimalne_zaczernione_REOPTR.pdf"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/145_AW_55f24b8e_145_Akantior_minimalne_zaczernione_REOPTR.pdf",
+   "rozmiar": 347120
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 145/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/145/AWA/145_Akantior_DCh.423.1.1.2025_AWA_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "7c847bd52ee0656ae2a1e1ef98515aba4254692a3a3dcbb6daaeaf1271e371bb",
-   "rozmiar": 781064,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/145/AWA_7c847bd52e.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/145_AWA_7c847bd5_145_Akantior_DCh.423.1.1.2025_AWA_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/145_AWA_7c847bd5_145_Akantior_DCh.423.1.1.2025_AWA_BIP_REOPTR.pdf",
+   "rozmiar": 781064
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 145/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/145/UW/145%20uwagi%20do%20analizy%20DCh.423.1.1.2025%20Akantior.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "1484e46f08b13358983fe1c1394ef75a6b28404bd7c38188197793939c9bbf63",
-   "rozmiar": 36988,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/145_UW_1484e46f_145_20uwagi_20do_20analizy_20DCh.423.1.1.2025_20Akantior.docx"
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/145_UW_1484e46f_145_20uwagi_20do_20analizy_20DCh.423.1.1.2025_20Akantior.docx",
+   "rozmiar": 36988
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja 172/2025 do zlecenia 145/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/145/REK/2025%2011%2017%20Rekomendacja%20172_2025%20Akantior%20Publikacja_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "862ba926cf22401352c28c6cd9f6660faae609b6c4c38a1675f3c416db22891f",
-   "rozmiar": 440818,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/145/REK_862ba926cf.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/145_REK_862ba926_2025_2011_2017_20Rekomendacja_20172_2025_20Akantior_20Publikacja_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/145_REK_862ba926_2025_2011_2017_20Rekomendacja_20172_2025_20Akantior_20Publikacja_REOPTR.pdf",
+   "rozmiar": 440818
   },
   {
    "typ": "SRP",
    "nazwa": "SRP 163/2025 do zlecenia: 145/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/145/SRP/20251112%20uchwała%20362%20stanowisko%20163%20Akantior%20artykuł%2035%20zacz%20REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "eb208c5ef5cc34a52c853ce0fbd299460db339118bb2e0501a8094b86c3cd24b",
-   "rozmiar": 340903,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/145/SRP_eb208c5ef5.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/145_SRP_eb208c5e_20251112_20uchwaa_20362_20stanowisko_20163_20Akantior_20artyku_2035_20zacz_20REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/145_SRP_eb208c5e_20251112_20uchwaa_20362_20stanowisko_20163_20Akantior_20artyku_2035_20zacz_20REOPTR.pdf",
+   "rozmiar": 340903
   }
  ],
  "zglaszajacy": [

@@ -13,85 +13,85 @@
    "typ": "AW",
    "nazwa": "Analiza problemu decyzyjnego do zlecenia 14/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/014/AW/14_AW_Tagrisso_OT.423.1.7.2025_APD.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c0fa01d6c1015a0439deb8cfe890b59b64281279df8a75c0ba9e0da315bf726b",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 23407835,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/014_AW_c0fa01d6_14_AW_Tagrisso_OT.423.1.7.2025_APD.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/014_AW_c0fa01d6_14_AW_Tagrisso_OT.423.1.7.2025_APD.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza kliniczna do zlecenia 14/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/014/AW/14_AW_Tagrisso_OT.423.1.7.2025_AKL.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "0800cbc45f7c9d7ada141f71066d82b9f54b816fb13b23f9eb1ce80b5d6af803",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 20941523,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/014_AW_0800cbc4_14_AW_Tagrisso_OT.423.1.7.2025_AKL.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/014_AW_0800cbc4_14_AW_Tagrisso_OT.423.1.7.2025_AKL.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza ekonomiczna do zlecenia 14/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/014/AW/14_AW_Tagrisso_OT.423.1.7.2025_AE.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "27a3922589ac84117918c70b9a42210f85b22db1f3e787823c9038ee5659f11c",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 11680703,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/014_AW_27a39225_14_AW_Tagrisso_OT.423.1.7.2025_AE.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/014_AW_27a39225_14_AW_Tagrisso_OT.423.1.7.2025_AE.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Analiza wpływu na system ochrony zdrowia do zlecenia 14/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/014/AW/14_AW_Tagrisso_OT.423.1.7.2025_BIA.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "cbcaf177edc27673451d098abbc6a5b6753b48eca4f46a94a37f399acfb4beec",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 8707210,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/014_AW_cbcaf177_14_AW_Tagrisso_OT.423.1.7.2025_BIA.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/014_AW_cbcaf177_14_AW_Tagrisso_OT.423.1.7.2025_BIA.pdf"
   },
   {
    "typ": "AW",
    "nazwa": "Uzupełnienie do zlecenia 14/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/014/AW/14_AW_Tagrisso_OT.423.1.7.2025_odp_wym_min.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e6b455c2b28771453b7cf77cc46b75e2ab2a7cbb2832e500e9c0a8283c4af511",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 2304010,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/014_AW_e6b455c2_14_AW_Tagrisso_OT.423.1.7.2025_odp_wym_min.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/014_AW_e6b455c2_14_AW_Tagrisso_OT.423.1.7.2025_odp_wym_min.pdf"
   },
   {
    "typ": "AWA",
    "nazwa": "Analiza weryfikacyjna Agencji do zlecenia 14/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/014/AWA/14_OT.423.1.7.2025_Tagrisso_AWA_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "8ca1547f1f36e4f1015118607233255ad3803e0d525ddc0caf4b01a3552714d3",
-   "rozmiar": 1510099,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/014/AWA_8ca1547f1f.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/014_AWA_8ca1547f_14_OT.423.1.7.2025_Tagrisso_AWA_BIP_REOPTR.pdf"
+   "rozmiar": 1510099,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/014_AWA_8ca1547f_14_OT.423.1.7.2025_Tagrisso_AWA_BIP_REOPTR.pdf"
   },
   {
    "typ": "UW",
    "nazwa": "Formularz zgłaszania uwag do analizy weryfikacyjnej zlecenia 14/2025",
    "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/014/UW/14_UW_FORM_OT.423.1.7.2025_Tagrisso.docx",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "0946c11d4ec6c8685714ebcedadbfbaf3409d55e5865333c034c87388e545f49",
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "rozmiar": 61230,
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/014_UW_0946c11d_14_UW_FORM_OT.423.1.7.2025_Tagrisso.docx"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/014_UW_0946c11d_14_UW_FORM_OT.423.1.7.2025_Tagrisso.docx"
   },
   {
    "typ": "SRP",
    "nazwa": ": SRP 42/2025 do zlecenia 14/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/014/SRP/U_103_20250414_s_42_Tagrisso_w_ref_zacz_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "76db6fab5f4c9d3037620e7a22cf63e5a8cc868976fbd8c83a20164617648978",
-   "rozmiar": 400944,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/014/SRP_76db6fab5f.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/014_SRP_76db6fab_U_103_20250414_s_42_Tagrisso_w_ref_zacz_REOPTR.pdf"
+   "rozmiar": 400944,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/014_SRP_76db6fab_U_103_20250414_s_42_Tagrisso_w_ref_zacz_REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 46/2025 do zlecenia 14/2025",
    "url": "https://bip.aotm.gov.pl/bip2024/assets/files/zlecenia_mz/2025/014/REK/BP%20RP%2046_2025%20Tagrisso%20BIP_REOPTR%201.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "65a918b1bcb59a50ffa8a95932cf636e965a77a685c76ce16cd621bfdd9514e7",
-   "rozmiar": 371656,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/014/REK_65a918b1bc.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/014_REK_65a918b1_BP_20RP_2046_2025_20Tagrisso_20BIP_REOPTR_201.pdf"
+   "rozmiar": 371656,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/014_REK_65a918b1_BP_20RP_2046_2025_20Tagrisso_20BIP_REOPTR_201.pdf"
   }
  ],
  "zglaszajacy": [

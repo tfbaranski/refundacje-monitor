@@ -11,11 +11,11 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/127/RPT/127_RPT_OT.422.1.9.2025_Rytuksymab_B.135_BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "c6517c63dadbdbe1c4d1d533097c824400bd251aa262c5e402f8f3db7a7835df",
-   "rozmiar": 2694987,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/127/RPT_c6517c63da.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/127_RPT_c6517c63_127_RPT_OT.422.1.9.2025_Rytuksymab_B.135_BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/127_RPT_c6517c63_127_RPT_OT.422.1.9.2025_Rytuksymab_B.135_BIP.pdf",
+   "rozmiar": 2694987
   }
  ],
  "zglaszajacy": [],

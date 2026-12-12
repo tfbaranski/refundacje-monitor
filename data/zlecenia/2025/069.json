@@ -11,21 +11,21 @@
    "typ": "ORP",
    "nazwa": "ORP 78/2025 do zlecenia 69/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/069/ORP/U_134_20250512_o_78_zmiany%20w%20PL%20B.158.FM_inna_zacz_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "53c06d87ec976447d619beb1125c5b4344c0ba4e1a9377521b4a15cffa694336",
-   "rozmiar": 376040,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/069/ORP_53c06d87ec.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/069_ORP_53c06d87_U_134_20250512_o_78_zmiany_20w_20PL_20B.158.FM_inna_zacz_BIP_REOPTR.pdf"
+   "rozmiar": 376040,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/069_ORP_53c06d87_U_134_20250512_o_78_zmiany_20w_20PL_20B.158.FM_inna_zacz_BIP_REOPTR.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Opinia nr 38/2025 do zlecenia MZ nr 69/2025/",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/069/REK/2025%2005%2015%20BP%20zmiana%20opisu%20PL%20B.158%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "e4c0285418b14a74ee5f7027683ce5730b1e7716b0566d1ef2cd0552f7415815",
-   "rozmiar": 580126,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/069/REK_e4c0285418.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/069_REK_e4c02854_2025_2005_2015_20BP_20zmiana_20opisu_20PL_20B.158_20BIP.pdf"
+   "rozmiar": 580126,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/069_REK_e4c02854_2025_2005_2015_20BP_20zmiana_20opisu_20PL_20B.158_20BIP.pdf"
   }
  ],
  "zglaszajacy": [],

@@ -11,11 +11,11 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/235/RPT/Raport_zmiany_PL_B31_BIP_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "035ffbcaa9d3c3a79566def4d8f9aff1dda0247e2f126eb06c7c9aa825466e4e",
-   "rozmiar": 5078334,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/235/RPT_035ffbcaa9.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/235_RPT_035ffbca_Raport_zmiany_PL_B31_BIP_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/235_RPT_035ffbca_Raport_zmiany_PL_B31_BIP_REOPTR.pdf",
+   "rozmiar": 5078334
   }
  ],
  "zglaszajacy": [],

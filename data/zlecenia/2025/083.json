@@ -12,31 +12,31 @@
    "typ": "SRP",
    "nazwa": "SRP 80/2025 do zlecenia 83/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/083/SRP/U_192_20250630_s_80_HCU_Import_zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "79e470e264ab499a0b59119f5a35798a9e9b86fd3c53fa2a6e1e07dfa25af3c1",
-   "rozmiar": 279649,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/083/SRP_79e470e264.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/083_SRP_79e470e2_U_192_20250630_s_80_HCU_Import_zacz.pdf"
+   "rozmiar": 279649,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/083_SRP_79e470e2_U_192_20250630_s_80_HCU_Import_zacz.pdf"
   },
   {
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/083/RPT/OT.4211.12.2025_HCU.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "509b5ecef2f4a16020d97c1df7857ed48ea6a0310e7c7aeb3e9972740730360c",
-   "rozmiar": 924863,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/083/RPT_509b5ecef2.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/083_RPT_509b5ece_OT.4211.12.2025_HCU.pdf"
+   "rozmiar": 924863,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/083_RPT_509b5ece_OT.4211.12.2025_HCU.pdf"
   },
   {
    "typ": "REK",
    "nazwa": "Rekomendacja nr 87/2025 do zlecenia MZ nr 83/2025.",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/083/REK/2025%2007%2001%20BP%20Rekomendacja%20nr%2087_2025%20HCU%20BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "afb4462b1aa9b58ae99de1027cd158e8b0e5e22ed9b616c5217ac2de7c636e59",
-   "rozmiar": 348272,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/083/REK_afb4462b1a.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/083_REK_afb4462b_2025_2007_2001_20BP_20Rekomendacja_20nr_2087_2025_20HCU_20BIP.pdf"
+   "rozmiar": 348272,
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025-2/083_REK_afb4462b_2025_2007_2001_20BP_20Rekomendacja_20nr_2087_2025_20HCU_20BIP.pdf"
   }
  ],
  "zglaszajacy": [],

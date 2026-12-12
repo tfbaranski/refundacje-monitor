@@ -13,21 +13,21 @@
    "typ": "RPT",
    "nazwa": "Raport",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/153/RPT/Dabrafenb_Raport_BIP.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "027573923879fb5a5713b5d64c1771aebabf97bf9b9c3d21207b9beb00752b43",
-   "rozmiar": 489682,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/153/RPT_0275739238.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/153_RPT_02757392_Dabrafenb_Raport_BIP.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/153_RPT_02757392_Dabrafenb_Raport_BIP.pdf",
+   "rozmiar": 489682
   },
   {
    "typ": "ORP",
    "nazwa": "OPR 194/2025 do zlecenia 153/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/153/ORP/20251020%20uchwała%20341%20opinia%20194%20dabrafenib%20trametynib%20artykuł%2040%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "a6768840adaad2c36cc79ed2beaaad801b52c253e822b9f36b23b9f717bdb7b2",
-   "rozmiar": 311765,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/153/ORP_a6768840ad.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/153_ORP_a6768840_20251020_20uchwaa_20341_20opinia_20194_20dabrafenib_20trametynib_20artyku_2040_20zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/153_ORP_a6768840_20251020_20uchwaa_20341_20opinia_20194_20dabrafenib_20trametynib_20artyku_2040_20zacz.pdf",
+   "rozmiar": 311765
   }
  ],
  "zglaszajacy": [],

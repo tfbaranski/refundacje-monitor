@@ -11,21 +11,21 @@
    "typ": "ORP",
    "nazwa": "ORP 21/2026 do zlecenia: 236/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/236/ORP/260223.047.21%20tętnicze%20nadciśnienie%20płucne%20artykuł%2031s%20zacz.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "bee817ed5bb9eee6f60139fcfa34bcba35e9ba241a263bf245e7ba1539178276",
-   "rozmiar": 292926,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/236/ORP_bee817ed5b.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/236_ORP_bee817ed_260223.047.21_20tetnicze_20nadcisnienie_20pucne_20artyku_2031s_20zacz.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/236_ORP_bee817ed_260223.047.21_20tetnicze_20nadcisnienie_20pucne_20artyku_2031s_20zacz.pdf",
+   "rozmiar": 292926
   },
   {
    "typ": "REK",
    "nazwa": "Opinia nr 10/2026 do zlecenia MZ nr 236/2025",
    "url": "https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/236/REK/Opinia%20nr%2010_2026%20do%20zlecenia%20MZ%20nr%20236_2025_REOPTR.pdf",
-   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "sha": "879c9f432feacb7beab1354f0897d1cf94066080c24ca1e99d398ee629358d91",
-   "rozmiar": 269998,
+   "pierwsze_wykrycie": "2026-12-11T07:31:12+00:00",
    "tekst": "teksty/aotmit/2025/236/REK_879c9f432f.txt",
-   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/236_REK_879c9f43_Opinia_20nr_2010_2026_20do_20zlecenia_20MZ_20nr_20236_2025_REOPTR.pdf"
+   "archiwum": "https://github.com/tfbaranski/refundacje-monitor/releases/download/archiwum-2025/236_REK_879c9f43_Opinia_20nr_2010_2026_20do_20zlecenia_20MZ_20nr_20236_2025_REOPTR.pdf",
+   "rozmiar": 269998
   }
  ],
  "zglaszajacy": [],
